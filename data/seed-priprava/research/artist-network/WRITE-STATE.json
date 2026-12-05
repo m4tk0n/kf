@@ -48,13 +48,13 @@
     "counter_file": "counters.json",
     "status_file": "status.json",
     "expected_links": [
-      "Event 000029 (Slunečná, 1984-09-xx) links Mrtvý miminka 000057, Plexis 000058 and Zastávka Mileč 000059; venue remains null because the rented hall is unidentified.",
-      "Event 000030 (Kladno, 1984-10-xx) links A 64 000060, Plexis 000058 and Mrtvý miminka 000057; venue_name is Divadelní klub but no venue profile is created because the exact historic object is not identified.",
-      "Event 000031 (Stará Lysá, 1985-xx-xx) links Mrtvý miminka 000057, Plexis 000058 and Radegast 000021; F.P.B. is excluded from confirmed lineup because sources conflict on whether it performed.",
+      "Event 000032 (Slunečná, 1984-09-xx) links Mrtvý miminka 000057, Plexis 000058 and Zastávka Mileč 000059; venue remains null because the rented hall is unidentified.",
+      "Event 000033 (Kladno, 1984-10-xx) links A 64 000060, Plexis 000058 and Mrtvý miminka 000057; venue_name is Divadelní klub but no venue profile is created because the exact historic object is not identified.",
+      "Event 000034 (Stará Lysá, 1985-xx-xx) links Mrtvý miminka 000057, Plexis 000058 and Radegast 000021; F.P.B. is excluded from confirmed lineup because sources conflict on whether it performed.",
       "Mrtvý miminka canonical name is supported by ČT Bigbít; MM, M M and Mrtvá miminka are aliases, not separate profiles.",
       "Plexis P.M. is the early name of Plexis; Zastávka Mileč's M.P. provoz is an alias, not a separate band; A 64's early name Plastelína is an alias.",
       "Legacy IDs 000668, 000037, 000611 and 000231 are preserved in archived source dossiers only and are not reused in the active catalogue.",
-      "No new venue or tour is created; all event venues are unknown or insufficiently identified."
+      "Temporary event IDs 000029–000031 are retired for this transaction; final event IDs are 000032–000034. No venue or tour is created."
     ],
     "checklist": {
       "audit_previous_transaction_and_recent_commits": true,
@@ -65,19 +65,19 @@
       "create_plexis_profile": true,
       "create_zastavka_milec_profile": true,
       "create_a64_profile": true,
-      "create_slunecna_event": false,
-      "create_kladno_event": false,
-      "create_stara_lysa_event": false,
-      "update_band_and_event_indexes": false,
-      "reserve_counters": false,
-      "validate_all_json_and_links": false,
+      "create_slunecna_event": true,
+      "create_kladno_event": true,
+      "create_stara_lysa_event": true,
+      "update_band_and_event_indexes": true,
+      "reserve_counters": true,
+      "validate_all_json_and_links": true,
       "update_checkpoint_and_work_log": false,
       "update_status_last": false,
       "final_read_back": false,
       "final_commit": false
     },
-    "notes": "Recovery required: a concurrent Orchestr Bissext transaction exposed pre-existing active event IDs 000029 (1980), 000030 (1984) and 000031 (1990), plus venue 000015, after this transaction had reserved/written event IDs 000029–000031. Existing records are preserved. This transaction's three event records are being reassigned to fresh IDs 000032–000034; 000029–000031 are explicitly retired for this transaction and will not be reused. Band profiles 000057–000060 are unique. Production import=false.",
-    "validation": "",
+    "notes": "Recovery completed for ID collisions. Temporary event IDs 000029–000031 were retired and their files removed; replacement events 000032–000034 are active and indexed. Concurrently existing venue 000015 Baráčnická rychta is counted. Current active tree: 60 bands, 15 venues, 31 events, 0 tours; counters: 60/15/34/0. No same-type duplicate IDs. Research note and checkpoint/status still to be written. Production import=false.",
+    "validation": "Fresh read-back verified all 4 new band profiles and 3 final event records; all parse as JSON, filenames match record IDs, and sources arrays are nonempty. Band indexes A/M/P/Z contain 000060/000057/000058/000059 exactly once. Event indexes 1984 and 1985 contain 000032/000033 and 000034 respectively; retired IDs 000029–000031 are absent from files and indexes. Event band_id references resolve to active band profiles: 000057, 000058, 000059, 000060 and existing Radegast 000021. Current Git tree counts 60/15/31/0, no duplicate IDs by type. Counters last allocated IDs 60/15/34/0. Production import=false.",
     "retired_ids": {
       "event": [
         "000029",
@@ -89,6 +89,9 @@
       "json/event/cz/1984/09/1984-09-xx_000029_punkova-svatba-slunecna.json",
       "json/event/cz/1984/10/1984-10-xx_000030_kladno-a64-plexis-mrtvy-miminka.json",
       "json/event/cz/1985/xx/1985-xx-xx_000031_stara-lysa-punkova-akce.json"
+    ],
+    "research_files": [
+      "research/artist-network/mrtvy-miminka-1984-1985.md"
     ]
   },
   "last_completed": {
