@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Našrot, Pardubice, březen 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární archiv Našrotu uvádí samostatný pardubický koncert během březnového víkendu po koncertu v Liberci; přesný den, venue a další účinkující nejsou uvedeni.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000651",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a další účinkující nejsou doloženi."
+  ]
+}
