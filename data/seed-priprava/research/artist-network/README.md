@@ -2583,3 +2583,9 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Punk.cz eviduje na stránce „Rockfesty, Rockpaleta, Punkce, Jihočeská pravda“ dvanáct obrazových položek označených Rockfest 88, poskytnutých uživatelem Benym. Obsah jednotlivých snímků zatím nebyl přístupný textovému načtení; jde o stopu k dalším stranám zpravodaje, nikoli o ověřený přepis.
 - Popmuseum u Melodie výslovně uvádí, že online nezveřejňuje kompletní skeny jednotlivých čísel, pouze obálky a obsahy ročníků; fyzická čísla jsou dostupná v badatelně. Melodie 6/1988, s. 10–11, proto zůstává k přímému přečtení v knihovně.
 - Podrobnosti a odkazy jsou v `rockfest-1988-tvrde-jadro.md`. Žádné entity, ID, vazby, indexy ani čítače se neměnily.
+
+## F.P.B. – kontrola Rockfest 1988 (2026-12-05)
+
+- Musicbase potvrzuje, že nová sestava F.P.B. hrála Rockfest 1987 a následný pokus Milana Nového o obnovení kapely nebyl úspěšný; ČT Bigbít vymezuje působení 1980–1987.
+- Plakát přesto uvádí F.P.B. na 1. 4. 1988. Bez dalšího dokladu z roku 1988 zůstává účast pouze `scheduled`; nelze ji označit za performed ani s jistotou tvrdit, že se jednorázově neuskutečnila.
+- Zdroj doplněn do profilu band 000019 a podrobnosti do `rockfest-1988-tvrde-jadro.md`. Žádná nová ID ani změna eventu/indexů/čítačů.
