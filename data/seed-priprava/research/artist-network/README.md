@@ -1398,3 +1398,11 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 1. Navázat na Našrot 1997–2000 podle oficiální chronologie https://www.nasrot.cz/page/historie-1997-2002/s45.aspx; ověřovat jednotlivé koncerty, festivaly, hosty a místa, nepřebírat neurčené line-upy jako potvrzené.
 2. Vrátit se k otevřeným identitám Mechanický Pomeranč, P.S., Ambivalency, Mass Craft a Ksichties pouze při nalezení nezávislého pramene.
 3. Prověřit, zda existují dobové plakáty nebo záznamy, které zpřesní data a místa akcí z července–prosince 1996; žádný den ani venue nedoplňovat odhadem.
+
+
+### Doplňující ověření profilů a archivní stopa (2026-12-05)
+- Houpací koně **000817**: doplněno album *Záříjen* (1996) a sestava uvedená u nahrávky – Jiří Imlauf, Jan Brambůrek a Jan Strnad – podle katalogu CzechMusic. Profil i source dossier byly rozšířeny.
+- Mass Craft **000818**: retrospektivní bio bubeníka Daddy Mike na Bandzone uvádí působení s MC Henry D. na desítkách koncertů a festivalů v letech 1995–1998 a označuje Mass Craft jako hardcore-rap. Profil proto již není pouze anonymní: období a žánr jsou doplněny, město původu a úplná sestava zůstávají neznámé.
+- Insania **000812**: veřejně indexované výsledky ABS/eBadatelny pro varianty Insania, Skimmed a doložená jména členů nepřinesly přímý archivní záznam. Tento výsledek není považován za dokončenou negativní rešerši; přímé hledání v aplikaci eBadatelna, rejstřících a případný tematický dotaz ABS zůstávají otevřené. Oficiální eBadatelna výslovně upozorňuje na neúplnost zpřístupněných fondů a doporučuje obrátit se na archiv, pokud se hledaný svazek nenajde.
+- Doplněny/ověřeny source dossiers pro kapely **000811–000819** a event **000626**; vytvořen chybějící source dossier Jolly Joker **000816**. Eventový index CZ/1996 obsahuje všech sedm záznamů 000621–000627 a kapelní indexy CZ/K, I, N, U, A, J, H a M obsahují příslušné nové identity.
+- Auditní maxima a čítače jsou sjednoceny: band **819**, venue **181**, event **627**, tour **5**. Žádné nové venue nebylo založeno; Rock Café používá existující ID **000004**. Produkční import neproveden.
