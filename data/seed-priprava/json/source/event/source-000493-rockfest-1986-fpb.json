@@ -1,0 +1,50 @@
+{
+  "type": "event",
+  "title": "Rockfest 1986 – F.P.B.",
+  "url": "https://www.supraphonline.cz/album/672075-rockfest-live-1986/lp?trackId=6306199",
+  "domain": "supraphonline.cz",
+  "reliability": "official_release_metadata_and_institutional_band_history",
+  "note": "F.P.B. je potvrzeným účinkujícím prvního Rockfestu 1986 v Paláci kultury. ČT Bigbít uvádí jejich vystoupení; Supraphonline/PHR uvádí, že živý záznam Rockfest Live 1986 byl dokončen 29. 6. 1986 v Paláci kultury. Přesný den setu se nepřenáší na celý festivalový event.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/118-f-p-b/",
+      "note": "ČT Bigbít: F.P.B. odehráli koncert na prvním Rockfestu 1986."
+    },
+    {
+      "url": "https://www.supraphonline.cz/album/672075-rockfest-live-1986/lp?trackId=6306199",
+      "note": "PHR/Supraphonline: nahrávka dokončena 29. 6. 1986 v Paláci kultury; tracklist živého setu F.P.B."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000493",
+      "fields": [
+        "title",
+        "date",
+        "start_date",
+        "end_date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000156",
+      "fields": [
+        "name",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000066",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
