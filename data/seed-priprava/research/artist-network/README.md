@@ -2665,5 +2665,7 @@ Prověřit další koncerty Nátěrové hmoty ve východních Čechách, zejmén
 - Detailní síť, profily k doplnění, jazykové hledání a ABS dotazy jsou v `naterova-hmota-hradek-1988-network.md`. Přímé fulltextové dotazy v eBadatelně a individuální ABS rešerše šesti nových kapel zůstávají otevřené; webové vyhledávání omezené na ebadatelna.cz není považováno za negativní archivní výsledek.
 - Zatím žádná nová kapela ani venue ID; aktivní event 000020 má jedinou strukturovanou kapelní vazbu na existující profil 000029. Ostatní potvrzené účinkující zůstávají v lineup_note do ověření identit a dokončení archivní rešerše.
 
+- Dílčí ABS nález: oficiální PDF APOPČB_2.pdf, s. 114, obsahuje evidenční záznam „Pavel Doležal, 16. 10. 1966“, krycí jméno KAMIL, S1 III/3. Není prokázáno, že jde o kytaristu „Pafku“ z Kmitacího Adaptéru/N.V.Ú.; jméno ani krycí jméno s kapelou nespojovat bez nezávislého ověření. Detail v `naterova-hmota-hradek-1988-network.md`.
+
 ### Další přesné pokračování
 Provést samostatné ABS/eBadatelna dotazy pro Našrot, Gumovej Knedlík, Kmitací Adaptér/N.V.Ú., Záře, Hudební hluch a Naše žití visí na vlásku (včetně doložených variant názvů a osob). Poté vytvořit úplné či poctivě označené částečné profily a doplnit event 000020 o všechny potvrzené structured lineup vazby. Zachovat rozdíl mezi Kmitacím Adaptérem a N.V.Ú. jako dvěma názvovými fázemi jedné kapely, Křečový žíly neuvádět jako performed a nepřidělovat venue bez přesného objektu.
