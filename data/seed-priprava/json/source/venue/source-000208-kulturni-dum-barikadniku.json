@@ -1,0 +1,32 @@
+{
+  "type": "venue",
+  "title": "Kulturní dům Barikádníků (Barča) – Praha 10",
+  "url": "https://kdbarikadniku.cz/",
+  "domain": "kdbarikadniku.cz",
+  "reliability": "official_venue_and_municipal_history",
+  "note": "Oficiální adresa současného KD Barikádníků je Saratovská 3420/2a, Praha 10. Kronika Prahy 10 potvrzuje lidové označení Barča a historickou adresu Saratovská 20; Našrotův archiv potvrzuje koncert v březnu 1994.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000208",
+      "fields": [
+        "name",
+        "short_name",
+        "city",
+        "address",
+        "website_url",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000797",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
