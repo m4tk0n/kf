@@ -1891,3 +1891,14 @@ Pokračovat zářím 1994: turné **Mechanical Destruction** (Lomnice nad Popelk
 
 ### Další krok – Našrot
 Pokračovat říjnem až prosincem 1994: Kamenná, Hradec Králové, Brno, Jihlava, Olomouc (M.A.C. OF MAD), Ostrava, Pardubice, zahraniční koncerty Žilina (Deus Pacis, Kabát) a Drážďany (Aaron Braxley), dále Chraníšov, Brno, Nová Paka a Klub 007. U zahraničních skupin ověřit identitu a vazbu před založením profilů.
+
+
+## Našrot – dokončení roku 1994 (2026-12-05)
+
+- Doplněny eventy **000781–000787** za říjen: Kamenná, Hradec Králové, Brno, Jihlava, Olomouc (s M.A.C. OF MAD 000799), Ostrava a Pardubice.
+- Zahraniční eventy: **000788** Žilina (společně s Deus Pacis a Kabátem; identity zatím čekají na ověření) a **000789** Drážďany (s berlínskými Aaron Braxley; profil čeká na ověření). V prosinci doplněny **000790** Chraníšov, **000791** Brno, **000792** Nová Paka (ĎETI a S.H.I.T.) a **000793** Klub 007 Praha.
+- Všechny eventy mají samostatné source dossiers. Aktualizovány indexy CZ/SK/DE 1994, profil Našrotu a jeho source dossier. Neověřené spoluúčinkující nejsou vedeny jako potvrzené profily.
+- Rok 1994 uzavřen. Counters: band **868**, venue **195**, event **793**, tour **6**. Produkční import neproveden.
+
+### Další krok – Našrot
+Začít rok **1995**: lednová/únorová pauza a Mírovka s Red Nose; HC festival Scrape ’n’ Bastards v pražském Belmondu; březnové Futurum a U Kroupů v Havlíčkově Brodě; dále jarní a letní koncerty, zahraniční vazby a turné 4 Maniacs Tour (podzim 1995). Neopakovat již existující eventy 000607–000611.
