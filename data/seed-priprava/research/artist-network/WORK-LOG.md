@@ -1,13 +1,3 @@
-## Krok 46 – Závěrečný read-back Antirockfestu a uzavření transakce
-- Datum a čas: 2026-12-05 14:26 CET
-- Status.json byl zapsán jako poslední datový soubor. Zpětné načtení potvrzuje completed 55/11/24/0 a shodu s counters.json 55/11/24/0.
-- Finální aktivní Git tree: 55 band / 11 venue / 24 event / 0 tour; žádné duplicitní ID v rámci typů.
-- Read-back potvrdil Orchestr Bissext 000054, MCH Band 000055, Statek Janka Soldána 000011, Antirockfest 000024, rozšířený event 000021, profily 000031/000036/000043/000048/000053 a indexy M/O, CZ venue a CZ 1986 events.
-- Event 000021 má pět unikátních kapelních vazeb; event 000024 má pět unikátních band_id a osobu Otakara Veverku bez band_id. Datum Antirockfestu zůstává pouze rok 1986; žádný přesný den nebyl domyšlen.
-- WRITE-STATE bude uzavřen jako committed po závěrečném ověření journalu. Produkční import neproveden.
-
-
-
 ## Krok 47 – MCH Band: Gorleben a zahraniční koncertní větev
 - Datum a čas: 2026-12-05 14:31 CET
 - Audit před pokračováním: poslední transakce antirockfest-86-kamenec-1986-20261205-27 je committed; counters/status 55/11/24/0; aktivní tree 55 band / 11 venue / 24 event; bez duplicitních ID. Volná aktivní ID: band 000056, venues 000012–000014, events 000025–000028. MCH Band 000055 je již aktivní, profil má 6 zdrojů.
@@ -17,6 +7,7 @@
 - Šanov 1: aktivní profil v katalogu chybí; ČT Bigbít a CzechMusic potvrzují vznik v Teplicích v září 1987, zakládající sestavu a diskografii. Veřejný webový indexový dotaz site:ebadatelna.cz na „Šanov 1“ nepřinesl jednoznačný výsledek; přímé eBadatelna/fulltext zůstávají otevřené.
 - Gorleben je program/nahrávka MCH Bandu, ne samostatná kapela. MCH Band vystupoval na Antirockfestu 86 jako Extempore; to není další kapela.
 - Zatím žádné katalogové entity, indexy ani counters nebyly změněny. Produkční import neproveden.
+
 
 
 ## Krok 48 – Uzavření MCH Band / Gorleben / zahraniční síť
@@ -29,6 +20,7 @@
 - Současný katalog: 56/14/28/0. Produkční import neproveden.
 - Další větev: Orchestr Bissext 000054 / É Ucho Debil Accord Band; následně Hally Belly 000053, Stará dobrá ruční práce 000048, Posádková 000043 a Křečové žíly 000036.
 
+
 ## Krok 49 – Mrtvý miminka 1984–1985 a oprava kolize ID; rozšíření Orchestr Bissext
 - Datum: 2026-12-05
 - Před zápisem ověřen Git strom, poslední commit a stav journalu. Souběžná transakce Mrtvý miminka měla rezervována ID 000029–000031, zatímco paralelní větev Orchestr Bissext již tato čísla použila. Kolize byla odhalena před uzavřením transakce; žádný existující band ani venue nebyl přepsán.
@@ -38,6 +30,7 @@
 - Založeno venue 000015 Baráčnická rychta; adresa zůstává null. Eventy Orchestru Bissext původně rezervované jako 000029–000031 byly odstraněny kvůli kolizi; znovu budou založeny až po uzavření současné transakce s ID 000035–000037.
 - Event 000002 (Chromkův pražský parník 1988) doplněn o USTR fotografický popisek Orchestru Bissext na parníku Vokna. Totožnost akce není potvrzena a line-up zůstává prázdný.
 - Aktuální aktivní počty po dokončení recovery: 60 band / 15 venue / 31 event / 0 tour; counters high-water 60/15/34/0. Produkční import neproveden.
+
 
 ## Krok 50 – Mrtvý miminka: Slunečná, Kladno a Stará Lysá (1984–1985)
 - Datum a čas: 2026-12-05 14:46 CET
@@ -52,3 +45,13 @@
 - Změněné soubory: 4 band profily 000057–000060, 3 eventy 000032–000034, indexy A/M/P/Z a CZ 1984/1985, counters.json, checkpoint README, tento WORK-LOG, REPAIR-LOG, research note mrtvy-miminka-1984-1985.md a následně status.json/WRITE-STATE.
 - Read-back: všech 7 nových entit parsuje; soubory odpovídají ID, zdroje jsou vyplněny, band_id vazby vedou na aktivní profily, indexy obsahují každou novou položku právě jednou. Git tree: 60 band, 15 venue, 31 event, 0 tour; bez duplicitních ID. Counters 60/15/34/0 (poslední přidělená ID), status byl po aktualizaci checkpointu zapsán s počty 60/15/31/0.
 - Produkční import neproveden. Další větev: IQ:60; poté Igelit & Contingent, Visací zámek a Bon Pari.
+
+## Krok 50 – Orchestr Bissext: první koncert, Javornice a poslední vystoupení
+- Datum: 2026-12-05
+- Po uzavření recovery transakce Mrtvý miminka byly eventy Orchestru Bissext znovu založeny s novými ID 000035–000037; retired ID 000029–000031 nebyla znovu použita.
+- Event 000035: první vystoupení É Ucho Debil Accord Band ve Velichově u Žatce před Vánocemi 1980; přesný den a objekt neznámé.
+- Event 000036: koncert v Javornici u Rychnova v lednu 1984; přesný den a sál neznámé.
+- Event 000037: poslední koncert Orchestru Bissext dne 13. 6. 1990 v Baráčnické rychtě 000015 v Lounech.
+- Všechny tři eventy propojeny s kontinuální identitou Orchestr Bissext / É Ucho Debil Accord Band 000054. Indexy CZ 1980, 1984 a 1990 aktualizovány a read-back ověřen.
+- Parník Vokna 1988 zůstává pouze možnou souvislostí s eventem 000002; bez důkazu totožnosti nebyl Orchestr Bissext přidán do line-upu.
+- Aktivní katalog: 60 band / 15 venue / 34 event / 0 tour; counters high-water 60/15/37/0. ID 000029–000031 retired. Produkční import neproveden.
