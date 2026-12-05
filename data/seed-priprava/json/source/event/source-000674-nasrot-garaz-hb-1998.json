@@ -1,0 +1,48 @@
+{
+  "type": "event",
+  "title": "Našrot + Zima + -123min + Perpetuum Debile – Garáž, Havlíčkův Brod, prosinec 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu potvrzuje koncert v příležitostné tovární hale Garáž v Havlíčkově Brodě, přibližně 500 návštěvníků a účast Zima, -123min 000835 a Perpetuum Debile 000821. Identita Zima zůstává neověřená; přesný den a adresa haly nejsou uvedeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000674",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000835",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000821",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a adresa venue nejsou doloženy."
+  ]
+}
