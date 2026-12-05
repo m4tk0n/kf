@@ -54,3 +54,13 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Soubor přejmenován na `1988-xx-xx_000002_chromekuv-koncert-na-parniku.json`; index `indexe_cz_1988.json` aktualizován a starý soubor odstraněn.
 - Obsah, ID, datum a vazby eventu se neměnily. Nejde o kolizi ID; jde o opravu konvence názvů souborů.
 - Produkční import neproveden.
+
+## Krok 22 – Povinný audit a uzavření nedokončené transakce
+- Datum: 2026-12-05
+- Záměr: před pokračováním ověřit poslední zápisy, ID, duplicity, vazby, indexy, čítače a stav transakce.
+- Provedeno: načten aktuální HEAD `cf03ffc987f1b2db426c80292844c8a2fd69d7df`; zkontrolován kompletní aktivní strom katalogu. Počty: 25 band / 8 venue / 14 event / 0 tour. ID v rámci každého typu jsou jedinečná a souvislá od 000001; chybějící ID ani duplicitní aktivní soubory nenalezeny.
+- Indexy: všechny event indexy CZ 1985–1988 a SK 1987–1988 dohromady odkazují na 14 aktivních eventů; indexy míst CZ/SK odkazují na všech 8 aktivních venue. Opravený název eventu 000002 odpovídá indexu.
+- Detailní vazby poslední transakce: event 000010 → venue 000005; účinkující Zóna A 000004, HNF 000001 a Masomlejn 000002, všichni `performed`. Čerstvý read-back eventu, místa a všech tří profilů potvrzen.
+- Nález: `WRITE-STATE.json` zůstával `prepared` a checklist byl celý false, ačkoli entity, profily, index a dokumentace již byly uloženy. Counters a status odpovídají 25/8/14/0.
+- Oprava: auditní dokumentace doplněna; WRITE-STATE uzavřen na `committed` až po následném read-backu. Produkční import neproveden.
+- Omezení: kontrola potvrzuje integritu aktivních ID a indexů a vazby poslední transakce; neprohlašuje úplnou věcnou revizi všech historických zdrojů a všech 14 event lineupů.
