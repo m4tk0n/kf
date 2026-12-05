@@ -137,3 +137,10 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 
 - Z primárního koncertního archivu Zóny A vytvořen event 000013: Zóna A 000004, Tři sestry 000025, Visací zámek 000023 a Masomlejn 000002; venue Internát Mladá Garda 000005. Všechny čtyři účasti jsou performed; pořadí ani konkrétní sál nejsou doloženy, billing=null.
 - Aktualizovány všechny čtyři band profily a vytvořen indexe_sk_1988.json. Event counter navýšen z 12 na 13; band/venue/tour counters beze změny. Produkční import neproveden.
+
+
+## DK Vajnorská – Bratislava, 9. 4. 1988 (2026-12-05)
+
+- Z primárního koncertního archivu Zóny A vytvořen event 000014; Zóna A 000004 je confirmed performed. Mandragora je uvedena pouze v poznámce jako neidentifikovaný spoluúčinkující, bez band_id.
+- Založeno venue 000008 Dom kultúry Vajnorská, adresa Vajnorská 21, Bratislava. Adresa potvrzena majetkovou evidencí hlavního města; současné Stredisko kultúry sídlí na stejné adrese. Sál a historická institucionální kontinuita nejsou doloženy nad rámec shody místa.
+- Aktualizovány indexv_sk, indexe_sk_1988, profil Zóny A, counters a status. Čítače 25/8/14/0. Produkční import neproveden.
