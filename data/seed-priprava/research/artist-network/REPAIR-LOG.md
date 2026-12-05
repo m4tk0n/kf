@@ -325,3 +325,11 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Aktualizovány indexy `indexb_cz_s`, `indexv_cz`, `indexv_pl`, `indexv_dk`, `indexe_cz_1985`; vytvořeny `indexe_sk_1986`, `indexe_pl_1989`, `indexe_dk_1989`. Kontrola všech osmi indexů: bez duplicitních položek a se správnými relativními cestami.
 - Aktivní Git tree: 56 band / 14 venue / 28 event / 0 tour. Kontrola ID podle názvů souborů: bez duplicit v rámci typů; maxima band 000056, venue 000014, event 000028.
 - Counters již byly rezervovány na 56/14/28/0; status zůstával 55/11/24/0 a byl zapsán až po aktualizaci checkpointu a pracovního/repair logu. Produkční import neproveden.
+
+
+## Kolize ID Mrtvý miminka × Orchestr Bissext – 2026-12-05
+- Souběžná transakce Mrtvý miminka rezervovala event ID 000029–000031 ve chvíli, kdy paralelní větev Orchestr Bissext vytvořila tři historické eventy se stejnými ID. Git strom ukázal duplicitní event ID 000029, 000030 a 000031.
+- Původní Orchestr event soubory 000029–000031 byly odstraněny; obsah je zachován v kontextu pro nové založení po dokončení transakce, s novými ID 000035–000037. Venue 000015 Baráčnická rychta a aktualizovaný profil Orchestr Bissext 000054 zůstávají.
+- Transakce Mrtvý miminka přečíslovala své eventy na 000032 (Slunečná), 000033 (Kladno) a 000034 (Stará Lysá). Staré soubory 000029–000031 byly odstraněny; indexy 1984/1985 byly opraveny na nové cesty.
+- Band profily 000057–000060 jsou jedinečné. Aktuální Git strom: 60 kapel, 15 míst, 31 akcí, 0 turné; event high-water counter 34 kvůli retired ID 29–31. Aktivní ID bez duplicit.
+- Counters reconciled to band=60, venue=15, event=34, tour=0. Status bude zapsán až po finálním read-backu. Produkční import neproveden.
