@@ -1,0 +1,43 @@
+{
+  "type": "event",
+  "title": "Našrot + Nšo-či + F-Band + Dead Camel – Chrudim, květen 1999",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive_and_independent_band_history",
+  "note": "Primární chronologie Našrotu potvrzuje úspěšné vystoupení na androšské akci v Chrudimi v květnu 1999 a jmenuje Nšo-či, F-Band a Dead Camel. Nšo-či je nezávisle identifikována jako punková skupina z Uherského Hradiště/Kroměříže; F-Band a Dead Camel zůstávají bez bezpečné identifikace.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000676",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000838",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy.",
+    "F-Band a Dead Camel nejsou bez nezávislého důkazu propojeny s jinými stejnojmennými projekty."
+  ]
+}
