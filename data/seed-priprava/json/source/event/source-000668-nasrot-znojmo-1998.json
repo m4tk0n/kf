@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Našrot – Znojmo, listopad 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí koncert ve Znojmě v listopadu 1998. Poznámka o supportu je ironický výčet alkoholických nápojů, nikoli další kapely. Přesný den a venue nejsou uvedeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000668",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy."
+  ]
+}
