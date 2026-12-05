@@ -4,7 +4,7 @@
   "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
   "domain": "nasrot.cz",
   "reliability": "primary_artist_archive",
-  "note": "Našrot zde v srpnu 1993 odehrál první veřejnou zkoušku nového repertoáru. Oficiální chronologie uvádí také Red Nose, Drunk President a Charlie the Bomber; poslední dvě identity zatím nejsou ověřeny.",
+  "note": "Našrot zde v srpnu 1993 odehrál první veřejnou zkoušku nového repertoáru. Oficiální chronologie jmenuje Red Nose, Drunk President a Charlie the Bomber; jejich identity jsou doloženy profily 000810, 000875 a 000874.",
   "links": [
     {
       "entity_type": "event",
@@ -28,6 +28,26 @@
       "id": "000810",
       "fields": [
         "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000875",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000874",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
       ]
     }
   ]
