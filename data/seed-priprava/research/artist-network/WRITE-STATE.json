@@ -70,8 +70,8 @@
       "update_indexes": true,
       "read_back_entities": true,
       "validate_links_and_sources": true,
-      "update_checkpoint": false,
-      "update_work_log": false,
+      "update_checkpoint": true,
+      "update_work_log": true,
       "update_status": false,
       "final_commit": false
     },
@@ -100,7 +100,9 @@
         "event": 9,
         "tour": 0
       },
-      "source_checks": "All new band, venue and event JSON files contain inline sources with URL and claim-specific note. All JSON files parsed on fresh GitHub read-back; index references match created file paths."
+      "source_checks": "All new band, venue and event JSON files contain inline sources with URL and claim-specific note. All JSON files parsed on fresh GitHub read-back; index references match created file paths.",
+      "checkpoint_sha": "5c1804d221700c9c9565489b19f98364d07be0df",
+      "work_log_sha": "3cd996bdbf9043ea9ca7f669efcdb57fac005fe7"
     }
   },
   "last_completed": {
