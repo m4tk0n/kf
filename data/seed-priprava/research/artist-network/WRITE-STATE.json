@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "hradek-1988-extended-lineup-and-hudebni-hluch-20261205-24",
     "prepared_at": "2026-12-05",
@@ -63,35 +63,155 @@
       "ABS identity candidates are not asserted as confirmed; Jiří Rakaš and Pavel Doležal entries remain qualified, unlinked archival candidates pending identity verification."
     ],
     "checklist": {
-      "audit_counters_and_indexes": false,
-      "verify_target_ids_and_names": false,
-      "create_gumovej_knedlik": false,
-      "create_hudebni_hluch": false,
-      "create_kmitaci_adapter": false,
-      "create_nasrot": false,
-      "create_nase_ziti": false,
-      "create_zare": false,
-      "create_krecovy_zily": false,
-      "create_maama": false,
-      "create_roznov_event": false,
-      "update_hradek_event_lineup": false,
-      "normalize_hradek_location_and_path": false,
-      "update_naterova_profile": false,
-      "update_band_indexes": false,
-      "update_event_indexes": false,
-      "update_counters": false,
-      "update_status": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_repair_log": false,
-      "read_back": false,
-      "final_commit": false
+      "audit_counters_and_indexes": true,
+      "verify_target_ids_and_names": true,
+      "create_gumovej_knedlik": true,
+      "create_hudebni_hluch": true,
+      "create_kmitaci_adapter": true,
+      "create_nasrot": true,
+      "create_nase_ziti": true,
+      "create_zare": true,
+      "create_krecovy_zily": true,
+      "create_maama": true,
+      "create_roznov_event": true,
+      "update_hradek_event_lineup": true,
+      "normalize_hradek_location_and_path": true,
+      "update_naterova_profile": true,
+      "update_band_indexes": true,
+      "update_event_indexes": true,
+      "update_counters": true,
+      "update_status": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_repair_log": true,
+      "read_back": true,
+      "final_commit": true
     },
     "notes": "No venue IDs are allocated because neither Hrádek nor Rožnov sources identify an exact building. Do not model members as a separate field. Do not conflate old legacy IDs (e.g. legacy N.V.Ú. 000029) with current active ID 000029 Nátěrová hmota. Jankova svatba 25.1.1986 is a separate open event branch; its eight other named acts require their own profiles and are not included in this transaction.",
-    "completed_at": null,
-    "validation": null
+    "completed_at": "2026-12-05",
+    "validation": "Final read-back passed. Eight new band JSON files 000030–000037 parse; identity_id equals id, each has sources and description. Existing band 000029 Nátěrová hmota updated. Event 000020 parses, has seven performed band links [000029,000033,000030,000032,000035,000031,000034], all targets exist; no billing order invented. Event 000021 parses, links Hudební hluch 000031 to Rožnov pod Radhoštěm in 1986 with date precision year only and venue_id=null. Event 000020 normalized to Hrádek u Nechanic based on multiple ČT Bigbít profiles; Našrot's Hrádek u Hořic variant preserved in note and source. Old event path deleted, new path indexed once. Band indexes G/H/K/M/N/Z and event indexes CZ 1986/1988 include all new/changed records; no duplicate IDs. Active tree counts 37 bands, 9 venues, 21 events; counters and status both 37/9/21/0. Research note, checkpoint, work log and repair log read back. ABS name candidates Jiří Rakaš and Pavel Doležal remain explicitly unlinked; no StB collaboration inferred. No venue IDs allocated; production import=false."
   },
   "last_completed": {
+    "transaction_id": "hradek-1988-extended-lineup-and-hudebni-hluch-20261205-24",
+    "completed_at": "2026-12-05",
+    "entity_ids": [
+      "000030",
+      "000031",
+      "000032",
+      "000033",
+      "000034",
+      "000035",
+      "000036",
+      "000037",
+      "000020",
+      "000021"
+    ],
+    "files": [
+      {
+        "path": "json/band/cz/g/000030_gumovej-knedlik.json",
+        "blob_sha": "a66122f3681f11a03ddb371fb8e0631fac4db922"
+      },
+      {
+        "path": "json/band/cz/h/000031_hudebni-hluch.json",
+        "blob_sha": "de526f37cd9d91ee143df3d92ffcc23acc770ee6"
+      },
+      {
+        "path": "json/band/cz/k/000032_kmitaci-adapter.json",
+        "blob_sha": "a5556ff51978518476280a4a99957364b5199ea5"
+      },
+      {
+        "path": "json/band/cz/n/000033_nasrot.json",
+        "blob_sha": "827cf46c4f320a4a2dfd2131582fd12384019f85"
+      },
+      {
+        "path": "json/band/cz/n/000034_nase-ziti-visi-na-vlasku.json",
+        "blob_sha": "83275ea9a39a6d64c0b2b4eb8da2db6ef397e74d"
+      },
+      {
+        "path": "json/band/cz/z/000035_zare.json",
+        "blob_sha": "9585ba6bda315803d4f3d10585d9c1aa149cd4cf"
+      },
+      {
+        "path": "json/band/cz/k/000036_krecovy-zily.json",
+        "blob_sha": "03bbcd68481164c8924953398399f68c7d98f996"
+      },
+      {
+        "path": "json/band/cz/m/000037_maama.json",
+        "blob_sha": "f6785f80d1a7f78ad38431dbba48afd9642b677a"
+      },
+      {
+        "path": "json/band/cz/n/000029_naterova-hmota.json",
+        "blob_sha": "dbfb39a163894a124d0b14a6899a893c28485b4d"
+      },
+      {
+        "path": "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce.json",
+        "blob_sha": "24ac684322ba95e272bf3283500ec1f337eddf72"
+      },
+      {
+        "path": "json/event/cz/1986/xx/1986-xx-xx_000021_koncert-hudebniho-hluchu.json",
+        "blob_sha": "884671a7b5ce1346582198c80afe21f8fdb0a669"
+      },
+      {
+        "path": "json/index/indexb_cz_g.json",
+        "blob_sha": "68edc68ab9407ae85e63832a7f4b0f0e04b488c6"
+      },
+      {
+        "path": "json/index/indexb_cz_h.json",
+        "blob_sha": "30579022a1d2b400f255dc8133b92ccb60a8b593"
+      },
+      {
+        "path": "json/index/indexb_cz_k.json",
+        "blob_sha": "b5721e884938361656128481dd92171da3718d98"
+      },
+      {
+        "path": "json/index/indexb_cz_m.json",
+        "blob_sha": "ac811fe15e9a5636db3fb3f11aa4ec6ccd3e24e2"
+      },
+      {
+        "path": "json/index/indexb_cz_n.json",
+        "blob_sha": "e9fd6449a089fc39306996896576f0b29349519c"
+      },
+      {
+        "path": "json/index/indexb_cz_z.json",
+        "blob_sha": "fe4d1157354bb884e3fd1dfc6a1b1b47b10f3485"
+      },
+      {
+        "path": "json/index/indexe_cz_1986.json",
+        "blob_sha": "7a72ee77bfc5f8df3cbdbe5ed5aed15caf04ceb3"
+      },
+      {
+        "path": "json/index/indexe_cz_1988.json",
+        "blob_sha": "b8747ea73b69984c2e2c35f89ebeebcc37325a29"
+      },
+      {
+        "path": "counters.json",
+        "blob_sha": "2a0aff0480cd15ccaf97aa4d533316f01b4a457f"
+      },
+      {
+        "path": "status.json",
+        "blob_sha": "75e079d14c7bef5f25a76aeed2fc3bd91cbabd4c"
+      },
+      {
+        "path": "research/artist-network/README.md",
+        "blob_sha": "88f467aa0e5a886864c1bea2e8abc2ea88bc9cd6"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "ce6ce0772671ef57bb14f284ec9df8a20ba7ec00"
+      },
+      {
+        "path": "research/artist-network/REPAIR-LOG.md",
+        "blob_sha": "4037fca06cc851f46edb1b441743c8af8ffaa89a"
+      },
+      {
+        "path": "research/artist-network/naterova-hmota-hradek-1988-network.md",
+        "blob_sha": "9abd9216f18ac85538909b319196356be17cbaaa"
+      }
+    ],
+    "validation": "Read-back passed; counters/status 37/9/21/0; no duplicate IDs; production import=false."
+  },
+  "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
+  "previous_last_completed": {
     "transaction_id": "hradek-u-horic-naterova-hmota-may-1988-event-20261205-23",
     "completed_at": "2026-12-05",
     "entity_ids": [
@@ -133,6 +253,5 @@
       }
     ],
     "validation": "All transaction writes read back; counters/status/index consistent; event 000020 and band 000029 linked; no venue ID or new band ID; production import=false."
-  },
-  "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
+  }
 }
