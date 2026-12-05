@@ -74,9 +74,10 @@ The `json/source/` directory must mirror the catalogue directory tree exactly. S
 - Venues: `json/source/venue/{iso2}/`, mirroring `json/venue/{iso2}/`.
 - Events: `json/source/event/{iso2}/{year}/{month}/`, mirroring `json/event/{iso2}/{year}/{month}/`.
 - Tours: `json/tour/{year}/` and `json/source/tour/{year}/`, where `{year}` is the calendar year of the tour's first concert (its starting date). The source tree mirrors the tour catalogue tree.
-- Use the same country code, initial, year and month partition values as the corresponding catalogue entity. Example: `json/source/band/cz/n/`.
-- Source filenames are numbered by the entity they document; there is no independent global source-ID sequence. Include the entity type and current entity ID in each filename, for example `band_000001_01.json` or `event_000001_01.json`. The final suffix distinguishes multiple source files for the same entity.
+- Use the same country code, initial, year and month partition values as the corresponding catalogue entity.
+- **Exactly one source file per entity.** A band, event, venue or tour must never have multiple source files. The single source file contains all references, citations, archival identifiers, research notes and evidence for that entity; append new findings to that file rather than creating another one.
+- Source filenames include the entity type and its current entity ID, for example `band_000001.json`, `event_000001.json`, `venue_000001.json` or `tour_000001.json`.
 - The entity ID in a source filename and its content must match the new record it supports. Never carry an old catalogue ID into a newly created source filename or use an old ID as a current entity link.
-- If one document supports several entities, associate it with a clearly identified primary entity and record the other supported entities explicitly in the source content; do not create ambiguous filenames or duplicate source identities.
-- Existing source files with legacy IDs remain archival research material until their claims and entity associations are rechecked. They are not active source records for the rebuilt catalogue merely because they exist in the archive.
-- Before writing, check the corresponding source leaf directory for an existing matching file and choose the next unused suffix.
+- If one document supports several entities, reference it from each entity's own single source file. Do not create a shared source file or duplicate entity source files.
+- Existing source files with legacy IDs remain archival research material until their claims and entity associations are rechecked. They are not active source records for the rebuilt catalogue merely because they exist.
+- Before writing, check the corresponding source leaf directory for the entity's existing source file. If it exists, update it; do not create a second file.
