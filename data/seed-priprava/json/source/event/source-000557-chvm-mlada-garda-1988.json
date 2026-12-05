@@ -1,0 +1,45 @@
+{
+  "type": "event",
+  "title": "CHVM – Mladá Garda, 1988",
+  "url": "https://www.chvm.sk/chvm-rarity/",
+  "domain": "chvm.sk",
+  "reliability": "high",
+  "note": "Oficiální archiv CHVM potvrzuje koncert v roce 1988; Masomlejn byl plánován jako předkapela, ale kvůli sněhové kalamitě nedorazil.",
+  "sources": [
+    {
+      "url": "https://www.chvm.sk/chvm-rarity/",
+      "note": "Přímé svědectví CHVM o koncertu, nedorazivším Masomlejnu a improvizaci nových skladeb."
+    },
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Zóna A uvádí samostatný koncert na Mladé Gardě 23. 4. 1988 s jiným doloženým programem; bez dokladu se neslučuje s koncertem CHVM."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000557",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000659",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000128",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
