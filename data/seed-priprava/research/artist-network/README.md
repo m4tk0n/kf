@@ -1923,3 +1923,14 @@ Pokračovat rokem **1995** od Mírovky a HC festivalu Scrape ’n’ Bastards; n
 
 ### Další krok – Našrot
 Provést kontrolu úplnosti a vazeb roku **1996** proti oficiální historii, zejména odlišit odehrané akce od neuskutečněného Trutnova a nepotvrzeného vystoupení s Pearl Jam. Poté pokračovat kontrolou 1997–2000 a nakonec se vrátit k úplným začátkům 1988–1991, kde je třeba ověřit úplnost prvních koncertů a všech spoluúčinkujících.
+
+
+## Našrot – audit roku 1996 a kontrola návaznosti (2026-12-05)
+
+- Provedena kontrola oficiální chronologie 1992–1996 proti CZ indexu 1996 a existujícím eventům **000612–000627**; samostatně ověřen festivalový event **000591 – JAM ’96**.
+- Rok 1996 je pokryt: únor Havlíčkův Brod (000612), Chraníšov (000613), Domažlice (000614); březen Hořice (000615); duben plánovaný/neuskutečněný Belmondo (000617) a odehraný Pardubice (000616); květen Nová Včelnice (000618); červen JAM ’96 (000591) a Cibulka (000620); červenec Doubí u Turnova (000621); září Brno (000622) a Oudoleň (000623); říjen Pardubice (000624) a festival Náměšť nad Oslavou (000625); listopad Tuněchody (000619); prosinec Rock Café Praha (000626) a Nová Paka (000627).
+- **JAM ’96:** event 000591 již existuje a správně propojuje Našrot 000207; ověřeno datum 20.–21. 6. 1996, areál Džbán a první den Našrotu 20. 6. podle dobové recenze Rock & Pop 8/96, videozáznamu kapely, ČT Bigbít a festivalových archivních přehledů. Žádný nový event nebyl zakládán.
+- **Trutnov 1996:** Našrot nedorazil kvůli zranění Jouzovy ruky; nepřidávat jako odehraný koncert. **Pearl Jam:** úvaha o Našrot jako předkapele nebyla potvrzena a kapela nevystoupila; žádný event ani vazba se nezakládá.
+- Nevyřešené identity zůstávají výslovně otevřené: hradecká kytarová skupina v Hořicích; Mechanický Pomeranč v Brně; P.S. v Oudoleni. Neznámé venue a přesné dny nebyly doplňovány odhadem. Nezjištěny další chybějící doložené akce v rámci oficiální chronologie.
+- Kontrola návaznosti: counters a indexy již obsahují pokračování Našrotu 1997–2000 (eventy 000628–000708); tato období proto nebudou znovu zakládána. Další větev se vrací k neúplným raným rokům **1988–1991**, počínaje ověřením úplnosti prvních koncertů a všech spoluúčinkujících. U každé historické kapely/projektu do 31. 12. 1990 paralelně provádět archivní rešerši ABS podle aktuální metodiky.
+- Counters beze změny: band **868**, venue **195**, event **831**, tour **7**. Produkční import neproveden.
