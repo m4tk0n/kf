@@ -1,47 +1,55 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "modry-tanky-rockfest-1987-photo-date-conflict-20261205-18",
+    "transaction_id": "modry-tanky-noutonice-debut-event-202603-000015-20261205-19",
     "prepared_at": "2026-12-05",
-    "operation": "document_punkcz_1987_photo_caption_conflict_without_creating_unsupported_event",
+    "operation": "create_month_precision_noutonice_debut_event_from_voknoviny_and_ct_sources",
     "entity_types": [
-      "band",
-      "research"
+      "event",
+      "band"
     ],
     "reserved_ids": {
       "band": [],
       "venue": [],
-      "event": [],
+      "event": [
+        "000015"
+      ],
       "tour": []
     },
     "entity_files": [
-      "json/band/cz/m/000024_modry-tanky.json"
+      "json/event/cz/1988/03/1988-03-xx_000015_modry-tanky-prvni-koncert-noutonice.json",
+      "json/band/cz/m/000024_modry-tanky.json",
+      "json/band/cz/t/000025_tri-sestry.json"
     ],
-    "index_files": [],
+    "index_files": [
+      "json/index/indexe_cz_1988.json"
+    ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Punk.cz discussion dated 14 January 2008 contains a photo captioned Modry Tanky Rock fest Praha 1987.",
-      "The linked photo is a live performance image, but the caption/date/performer identity are not independently authenticated.",
-      "CT Bigbit and later Fobiazine/Pork Pie histories place the band's concert debut in March 1988 at Noutonice; the Punk.cz caption conflicts with these accounts.",
-      "No 1987 event or event-band link is created pending verification of the photograph's date and identity."
+      "Voknoviny 05, page 3 contemporaneously reports the debut performance of Modry Tanky, followed by Tři sestry and Demoliční četa.",
+      "ČT Bigbit identifies the debut event as March 1988 in Noutonice; exact day and pub name are not given.",
+      "Create event 000015 at month precision, city Noutonice, venue_id=null and descriptive venue_name only; do not invent exact day or venue identity.",
+      "Link Modry Tanky 000024 and Tři sestry 000025; keep Demoliční četa as unresolved mention in lineup_note until its identity is verified.",
+      "Update indexe_cz_1988, counters event 14->15, status events 14->15; no new band or venue ID."
     ],
     "checklist": {
-      "read_forum_context": true,
-      "inspect_linked_photo": true,
-      "compare_band_histories": true,
-      "update_band_profile": true,
-      "update_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_repair_log": true,
-      "update_status": true,
-      "read_back": true,
-      "final_commit": true
+      "read_sources": false,
+      "verify_event_not_existing": false,
+      "create_event": false,
+      "update_modry_profile": false,
+      "update_tri_sestry_profile": false,
+      "update_event_index": false,
+      "update_counters": false,
+      "update_status": false,
+      "update_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_repair_log": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "Evidence conflict only. No new IDs, event records, event lineups, indexes or counters.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back verified band 000024 contains Punk.cz 2008 discussion and mt1.jpg as an unresolved 1987 photo caption, while CT Bigbit, Fobiazine and Pork Pie place the first concert in Noutonice in March 1988. The discrepancy is recorded in research note, checkpoint, WORK-LOG, REPAIR-LOG and status. No 1987 event was created; event 000006 remains with Modry Tanky first Friday performance as performed. No new IDs, indexes or counters changed. Production import=false."
+    "notes": "Month-precision event. Exact Saturday and pub name remain unknown. Demoliční četa is mentioned by contemporary source but identity unresolved; do not create or link a band profile."
   },
   "last_completed": {
     "transaction_id": "modry-tanky-rockfest-1987-photo-date-conflict-20261205-18",
