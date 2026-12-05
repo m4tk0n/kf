@@ -1,0 +1,38 @@
+{
+  "type": "event",
+  "title": "První koncert V3S – VŠ klub 011 Strahov",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2671-v3s/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "historical_reference",
+  "note": "ČT Bigbít uvádí první koncert V3S v první polovině roku 1984 ve vysokoškolském klubu 011 na Strahovských kolejích. Přesný den a další účinkující nejsou uvedeni.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000897",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000917",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000209",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
