@@ -1,12 +1,11 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "rockovy-kolotac-1987-profile-history-audit-20261205-11",
-    "prepared_at": "2026-12-05T12:30:00+01:00",
-    "operation": "audit_existing_event_and_complete_linked_band_histories",
+    "transaction_id": "rockfest-1988-festival-level-appearances-20261205-12",
+    "prepared_at": "2026-12-05",
+    "operation": "document_festival_level_participation_without_inventing_day_level_links",
     "entity_types": [
-      "event",
       "band"
     ],
     "reserved_ids": {
@@ -16,36 +15,29 @@
       "tour": []
     },
     "entity_files": [
-      "json/event/sk/1987/04/1987-04-11_000010_rockovy-kolotac.json",
-      "json/band/cz/h/000001_hnf.json",
-      "json/band/sk/z/000004_zona-a.json",
-      "json/band/cz/m/000002_masomlejn.json"
+      "json/band/cz/m/000020_majkluv-strycek.json",
+      "json/band/cz/u/000022_uz-jsme-doma.json"
     ],
-    "index_files": [
-      "json/index/indexe_sk_1987.json"
-    ],
+    "index_files": [],
     "counter_file": "counters.json",
     "expected_links": [
-      "Existing event 000010, 1987-04-11, Internát Mladá Garda venue 000005.",
-      "Existing lineup HNF 000001, Zóna A 000004, Masomlejn 000002; all performed.",
-      "No new IDs; update band history text and source notes only."
+      "Majkluv strycek is confirmed at Rockfest 1988 by a Popmuseum photograph, but exact day/scene is not stated.",
+      "Už jsme doma has surviving video footage from Rockfest 1988 according to ČT Bigbít, but exact day/scene is not stated.",
+      "Do not change event 000006 day-level scheduled status without exact date evidence; do not allocate new IDs."
     ],
     "checklist": {
-      "read_existing_event": true,
-      "validate_venue_and_lineup": true,
-      "update_hnf_profile": true,
-      "update_zona_a_profile": true,
-      "update_masomlejn_profile": true,
-      "read_back_profiles": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_repair_log": true,
-      "validate_indexes_and_counters": true,
-      "final_commit": true
+      "read_existing_profiles": false,
+      "verify_sources": false,
+      "update_majkl_profile": false,
+      "update_ujd_profile": false,
+      "write_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_repair_log": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "Primary source is Zóna A official concert archive; independent surviving HNF live recording is labeled 11 April 1987 at Rockový kolotoč, Mladá Garda. Existing event 000010 is authoritative; do not create duplicate. Production import=false.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back: event 000010 (1987-04-11) links venue 000005 and HNF 000001, Zóna A 000004, Masomlejn 000002; all participation statuses performed. All three profiles and venue read back. Active catalogue inventory: 25 bands, 8 venues, 14 events, 0 tours; IDs unique within each type. Event indexes for CZ 1985–1988 and SK 1987–1988 cover all 14 events; venue indexes cover all 8 venues. Counters and status agree at 25/8/14/0. Audit docs and repair log updated. Production import=false."
+    "notes": "Festival-level evidence is not sufficient to attach these bands as performed to the 1988-04-01 day-specific event 000006. F.P.B. remains scheduled only; no 1988 performance evidence found."
   },
   "last_completed": {
     "transaction_id": "rockovy-kolotac-1987-profile-history-audit-20261205-11",
