@@ -141,3 +141,16 @@ Zdroje:
 - Punk.cz, diskuse z 14. 1. 2008, příspěvek Kilča: https://www.punk.cz/index.asp?menu=1750&pgf0=1300&tot0=1631
 - Připojená fotografie `mt1.jpg`: https://www.punk.cz/data/USR_001_USR_IMAGES/mt1.jpg
 - Srovnávací chronologie: ČT Bigbít https://www.ceskatelevize.cz/specialy/bigbit/kapely/2474-modry-tanky ; Fobiazine https://www.fobiazine.net/article/13583/modry-tanky-vsechno-je-spatne-zpatky-na-stromy ; Pork Pie https://porkpie-ezin.blogspot.com/2021/01/svobodu-vam-vezou-modry-tanky.html
+
+## Koncertní premiéra Modrých tanků v Noutonicích – dobové Voknoviny (2026-12-05)
+
+- Voknoviny č. 5, s. 3, obsahují dobovou reportáž „Bigbít — Kačer Mimóza“. Autor popisuje sobotní koncert v malé vesnici nedaleko Prahy a pořadí vystoupení: první Modrý tanky (jejich „křest“), druhé Tři sestry, třetí Demoliční četa. Po příchodu „bengálů“ byla produkce ukončena.
+- ČT Bigbít identifikuje koncertní premiéru Modrých tanků jako březen 1988 v Noutonicích a uvádí stejné spoluúčinkující. Kombinace dobové reportáže a ČT tak potvrzuje akci, její měsíc, obec a pořadí prvních dvou kapel.
+- Založen event 000015 s datem `1988-03-xx`, městem Noutonice, `venue_id=null` a popisným `venue_name` „Hospoda v Noutonicích (název nezjištěn)“. Přesná sobota ani název hospody nejsou v pramenech uvedeny.
+- Modrý tanky 000024 a Tři sestry 000025 jsou propojeny jako `performed` v pořadí 1 a 2. Demoliční četa je v dobovém prameni uvedena jako třetí, ale zatím není ověřeno, zda jde o skupinu SGT – Demoliční četa z dochované nahrávky z pražského Edenu (červen 1987). Proto zůstává pouze v `lineup_note` bez band_id a bez nového profilu.
+- Tato dobová zpráva podporuje koncertní premiéru v roce 1988 a zvyšuje pravděpodobnost, že popisek fotografie Modrých tanků na Punk.cz „Rockfest Praha 1987“ je chybný; sama však neprokazuje, že kapela před březnem 1988 nikde nevystoupila. Rozpor u fotografie zůstává otevřený.
+
+Zdroje:
+- Voknoviny č. 5, s. 3, „Bigbít — Kačer Mimóza“: https://www.vons.cz/data/pdf/voknoviny/voknoviny_05.pdf#page=3
+- ČT Bigbít, Modrý tanky: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2474-modry-tanky
+- Možná identita Demoliční čety – SGT, živý záznam Eden, červen 1987: https://www.youtube.com/watch?v=vTbL4NfoesA (zatím nepropojeno s noutonickou kapelou).
