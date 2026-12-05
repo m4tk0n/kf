@@ -2649,3 +2649,10 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 
 ### Další přesné pokračování
 Prověřit další koncerty Nátěrové hmoty ve východních Čechách, zejména ověřit její účast na akci v Hrádku u Hořic v květnu 1988. Rozlišit skutečně odehrané vystoupení od pouhé zmínky či plánované účasti; současně dohledat dochovaný jaroměřský živý záznam a vyřešit rozpor prvního koncertu.
+
+## Nátěrová hmota – Hrádek u Hořic, květen 1988 (2026-12-05)
+
+- Oficiální historie Našrotu uvádí Nátěrovou hmotu mezi kapelami, které se představily na undergroundové akci v Hrádku u Hořic v květnu 1988.
+- Založen event 000020 s datem 1988-05-xx; Nátěrová hmota 000029 je propojena jako performed. Venue_id=null, protože přesný prostor není doložen.
+- Zdroj uvádí také Našrot, Kmitací Adaptér, Záři, Hudební Hluch, Naše Žití Visí na Vlásku a zkušební set Gumového Knedlíku; Křečové žíly se měly objevit, ale nepřijely. Tyto identity zatím zůstávají v lineup_note bez band_id, dokud nebudou ověřeny a doplněny profily.
+- Index CZ 1988 a counters/status aktualizovány na 20 akcí. Podrobnosti: `naterova-hmota-domecek-1986.md`.
