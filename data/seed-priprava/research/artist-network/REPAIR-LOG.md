@@ -154,3 +154,11 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Bez nových ID a bez změny indexů/čítačů. Produkční import neproveden.
 
 - Dodatečný audit stromu: u existujícího eventu 000002 byl chybný název souboru bez `_` mezi ID a slugem. Soubor přejmenován na `1988-xx-xx_000002_chromekuv-koncert-na-parniku.json`, indexe_cz_1988.json přesměrován na novou cestu, původní soubor odstraněn. ID ani obsah entity se nezměnily; po opravě zůstává jediný soubor pro event 000002.
+
+## Oprava nedokončeného WRITE-STATE – Rockový kolotoč (2026-12-05)
+
+- Nález: transakce `rockovy-kolotac-1987-profile-history-audit-20261205-11` zůstala v `WRITE-STATE.json` označená jako `prepared`; všechny položky checklistu byly false, přestože aktualizované profily HNF 000001, Zóna A 000004 a Masomlejn 000002, event 000010 a související dokumentace byly již uloženy.
+- Read-back: event 000010 má datum 1987-04-11, venue_id 000005 a účinkující 000004/000001/000002, všichni `performed`. Venue 000005 je Internát Mladá Garda, Račianska 103, Bratislava. Všechny tři band profily existují a obsahují příslušnou historii a zdroje.
+- Inventura aktivního katalogu: band 25/25 jedinečných ID, venue 8/8, event 14/14, tour 0. Žádné duplicitní ID ani chybějící ID v aktivních názvech souborů. Event indexy CZ 1985–1988 a SK 1987–1988 pokrývají všech 14 eventů; venue indexy CZ/SK pokrývají všech 8 míst. Counters a status shodně 25/8/14/0.
+- Oprava: checklist transakce byl po kontrole skutečných uložených dat a dokumentace nastaven na true a transakce uzavřena jako `committed`; `last_completed` aktualizován aktuálními blob SHA.
+- Produkční import neproveden. Audit neznamená úplnou věcnou revizi všech historických událostí; potvrzuje inventuru aktivních ID/indexů a detailní vazby poslední transakce.
