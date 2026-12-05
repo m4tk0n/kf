@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2867-brix-bar-band/",
   "domain": "ceskatelevize.cz",
   "reliability": "primary_reference",
-  "note": "ČT Bigbít uvádí Brix Bar Band jako hlavní identitu a názvy Kilashica Band, Invalid a Krokodýlova skupina jako varianty. Uvádí působiště Uničov–Libina, období od konce 70. let, sestavu stabilizovanou kolem roku 1982, Zdeňka Dudku/Krokodýla, hudební charakter a nahrávku Uničov 85, na níž je kapela označena Invalid. Doplněna personální větev Zdeňka Dudky (Obelisk, HK Botulin Band, Josef Novák, Pokojíček) a Janka Soldána (Bílkovy myši); doložena fotografie Kilashica Bandu na tajném festivalu v Oskavě 1987. Vedlejší projekty nejsou automaticky zakládány jako samostatné punkové profily bez žánrového ověření.",
+  "note": "ČT Bigbít uvádí Brix Bar Band jako hlavní identitu a názvy Kilashica Band, Invalid a Krokodýlova skupina jako varianty. Uvádí působiště Uničov–Libina, období od konce 70. let, sestavu stabilizovanou kolem roku 1982, Zdeňka Dudku/Krokodýla, hudební charakter a nahrávku Uničov 85, na níž je kapela označena Invalid. Doplněna personální větev Zdeňka Dudky (Obelisk, HK Botulin Band, Josef Novák, Pokojíček) a Janka Soldána (Bílkovy myši); doložena fotografie Kilashica Bandu na tajném festivalu v Oskavě 1987. Vedlejší projekty nejsou automaticky zakládány jako samostatné punkové profily bez žánrového ověření. Musicbase potvrzuje další hudební vazbu Zdeňka Dudky na kapelu Dvě hodiny pohromadě.",
   "links": [
     {
       "entity_type": "band",
@@ -36,6 +36,14 @@
         "venue_id",
         "lineup"
       ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000906",
+      "fields": [
+        "name",
+        "description"
+      ]
     }
   ],
   "sources": [
@@ -54,6 +62,10 @@
     {
       "url": "https://www.pametnaroda.cz/cs/sedlar-miroslav-1958",
       "note": "Paměť národa: Miroslav Sedlář v projektu Josef Novák."
+    },
+    {
+      "url": "https://musicbase.net/sten-vlc",
+      "note": "Sten Vlč: Zdeněk Dudka / Krokodýl vystupoval také s Dvě hodiny pohromadě."
     }
   ]
 }
