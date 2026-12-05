@@ -226,3 +226,13 @@ Diplomová práce Lukáše Haberlanda uvádí, že Brix Bar Band vznikl v Libin�
 - Lukáš Haberland, *Kapitoly z undergroundu na severní Moravě v letech 1970–1989*: https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf
 
 Produkční import neproveden.
+
+
+## Oskava 1985, Jankova svatba a personální vazba Dvě hodiny pohromadě (2026-12-05)
+
+- Jan Soldán podle Paměti národa pořádal v roce 1985 tři menší tajné festivaly na zahradě bývalého mlýna Jaroslava Bílka v Oskavě. Mezi skupiny, které na některém z těchto festivalů vystoupily, patřily Posádková Hudba Marného Slávy, Dvě hodiny pohromadě, Bílkovy myši a Pod hladinou; účinkoval také divadelní soubor Hurvínkova koloběžka. Fotografie Rostislava Zapletala dokládá Dvě hodiny pohromadě na festivalu v Oskavě v roce 1985. Jednotlivé kapely nelze přiřadit ke konkrétnímu ze tří festivalů, proto nejsou vytvářeny tři samostatné eventy.
+- Statek Janka Soldána 000086 je podle ČT Bigbít lokalizován do Oskavy-Libiny. Jan Soldán podle Paměti národa bydlel v bývalém mlýně na okraji Oskavy u Jaroslava Bílka a na jejich zahradě pořádal festivaly. Totožnost usedlosti je velmi pravděpodobná, ale ne výslovně prokázaná; venue 000086 se proto zachovává bez vytváření duplicitního místa.
+- Musicbase v profilu Stena Vlče uvádí Zdeňka „Krokodýla“ Dudku s kapelou **Dvě hodiny pohromadě 000906**. Jde o personální vazbu mezi Brix Bar Bandem 000900 a Dvěma hodinami pohromadě; přesné období spolupráce není známo.
+- INFOCH 4/1987, s. 29, katalogizuje nahrávky Jankovy svatby a uvádí názvy Františkův odpočinek a Hudba pod psa. U Hudebního hluchu je varianta „Hudební sluch“, poslední kapela je uvedena jako „Přísidents“. Tyto záznamy se liší od devíti kapel vyjmenovaných Janem Soldánem v Paměti národa; bez dalšího dokladu nejsou považovány za potvrzené další samostatné kapely.
+- Oskava 1987: fotografický popisek Kilashica Bandu zůstává u profilu Brix Bar Bandu. Eventový záznam byl odstraněn, protože ID 000873 patří Festivalu Jana Soldána v Libině 1985.
+- Counters: band 906, venue 198, event 873, tour 7. Produkční import neproveden.
