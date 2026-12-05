@@ -1,0 +1,90 @@
+{
+  "type": "event",
+  "id": "000020",
+  "title": "Undergroundová akce",
+  "date": "1988-05-xx",
+  "start_date": "1988-05-xx",
+  "end_date": "1988-05-xx",
+  "country": "CZ",
+  "city": "Hrádek u Nechanic",
+  "venue_id": null,
+  "venue_name": null,
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000029",
+      "name": "Nátěrová hmota",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000033",
+      "name": "Našrot",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000030",
+      "name": "Gumovej Knedlík",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000032",
+      "name": "Kmitací Adapter / N.V.Ú.",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000035",
+      "name": "Záře",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000031",
+      "name": "Hudební hluch",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000034",
+      "name": "Naše žití visí na vlásku",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "lineup_note": "Oficiální historie Našrotu uvádí undergroundovou akci v květnu 1988 a jmenuje Nátěrovou hmotu, Našrot, zkušební set Gumového Knedlíku s Jouzou, Kmitací Adapter, Záři, Hudební hluch a Naše žití visí na vlásku. ČT Bigbít nezávisle potvrzuje první koncert Našrotu v Hrádku u Nechanic v květnu 1988, první vystoupení N.V.Ú. v Hrádku, účast Záře na Hrádku č. 3 v květnu a poslední vystoupení Našeho žití v Hrádku u Nechanic. Místo je proto normalizováno na Hrádek u Nechanic; Našrotův primární archiv používá variantu „Hrádek u Hořic“, která je zachována jako zdrojová varianta. Kmitací Adapter a N.V.Ú. jsou jedna kapelní identita v přejmenování. Gumovej Knedlík zde odehrál zkušební set s Jouzou; účast je přesto performed. Křečové žíly se měly objevit, ale nedorazily a nejsou součástí line-upu. Pořadí vystoupení ani přesný den nejsou doloženy. Konkrétní sál nebo objekt není identifikován, venue_id=null.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "note": "Primární archiv Našrotu: květen 1988, Hrádek u Hořic, první koncert Našrotu, zkušební set Gumového Knedlíku s Jouzou a seznam dalších účinkujících; Křečové žíly nedorazily."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2610-nasrot/",
+      "note": "ČT Bigbít nezávisle datuje první koncert Našrotu do května 1988 v Hrádku u Nechanic."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2678-kmitaci-adapter-n-v-u-neprichazi-v-uvahu/",
+      "note": "ČT Bigbít uvádí první vystoupení N.V.Ú. v Hrádku u Nechanic v květnu 1988 a vysvětluje přejmenování Kmitacího Adaptéru."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2700-zare/",
+      "note": "ČT Bigbít dokládá Záři na třetí undergroundové akci Hrádek v květnu 1988."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2742-nase-ziti-visi-na-vlasku",
+      "note": "ČT Bigbít uvádí poslední vystoupení Našeho žití v Hrádku u Nechanic při Robertově svatbě; květnové datum vychází z primárního seznamu Našrotu."
+    }
+  ]
+}
