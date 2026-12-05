@@ -2,16 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 16 – profil Tři sestry a otevřená vazba na Rockfest 1988
-- Datum/čas: 2026-12-05 21:40 Europe/Prague (čas přípravy journalu)
-- Záměr: prověřit další účastníky scény Tvrdé jádro, kteří nejsou uvedeni na reprodukovaném plakátu.
-- Provedeno: ČT Bigbít, oficiální web Tří sester, oficiální diskografie a další historické profily porovnány s programovým plakátem ÚSTR.
-- Zjištění: ČT Bigbít výslovně potvrzuje vystoupení Tří sester na Rockfestu 1988 v rámci scény Tvrdé jádro v dubnu; přesný den však neuvádí. Plakát pro 1. 4. Tři sestry neobsahuje. Přímá vazba na jednodenní event 000006 proto zůstává otevřená.
-- Změněné soubory/ID: nový profil Tři sestry 000025; rozšířen indexb_cz_t.json; aktualizován checkpoint a counters/status.
-- Ověření: profil obsahuje historii od roku 1985, doložené rané sestavy, diskografii a šest zdrojů. Tři sestry zatím nejsou připojeny k eventu, aby nedošlo k nepodloženému zpřesnění data.
-- Stav: status.json aktualizován, profil, index a dokumentace znovu načteny a validovány; journal uzavřen jako committed.
-
-
 ## Krok 17 – ověření skutečných účastníků Rockfestu 1988
 - Datum/čas: 2026-12-05 12:19 Europe/Prague
 - Záměr: zkontrolovat poslední změny a oddělit plánovaný program Rockfestu 1988 od doložených vystoupení.
@@ -57,3 +47,10 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Změněné soubory: profily HNF 000001, Zóna A 000004, Masomlejn 000002; status, README checkpoint, WORK-LOG, REPAIR-LOG a WRITE-STATE.
 - Produkční import neproveden.
 - Stav: entity a dokumentace zapsány; po read-back bude transakce uzavřena.
+
+
+## Krok 21 – Oprava názvu souboru eventu 000002
+- Při úplné kontrole aktivního JSON stromu nalezen jediný problém formátu názvu: event 000002 měl chybějící `_` mezi ID a slugem.
+- Soubor přejmenován na `1988-xx-xx_000002_chromekuv-koncert-na-parniku.json`; index `indexe_cz_1988.json` aktualizován a starý soubor odstraněn.
+- Obsah, ID, datum a vazby eventu se neměnily. Nejde o kolizi ID; jde o opravu konvence názvů souborů.
+- Produkční import neproveden.
