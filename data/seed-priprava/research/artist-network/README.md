@@ -2134,3 +2134,12 @@ Prověřit původ a sestavy Františkova odpočinku a Hudby pod psa, ověřit, z
 
 ### Další pokračování
 Dohledat úplnější line-up svatby Romana Moravce z dobových záznamů a fotografií, prověřit kapely z okruhu Povinné slepoty a Hally Belly, a následně rekonstruovat další koncerty v Libině, Obědném a Oskavě v letech 1986–1987. Zachovat rozpor data 8./9. 11. 1986, dokud nebude nalezen další nezávislý pramen.
+
+
+## Archivní stopa ABS – Obědné 1986 (2026-12-05)
+
+- Ve veřejném inventáři Archivu bezpečnostních složek byl nalezen **AKR 36, inv. č. 1539, karton 208**, regest „Volná mládež – underground“ (časový rozsah 1986). Uvádí koncerty nelegálních skupin v Obědném a jmenuje **Povinnou slepotu**, **Hali Beli**, „Duševní deprese – Otřes“, **Hurvínkovu koloběžku**, **Starou dobrou ruční práci** a **Otřes** z Rožnova pod Radhoštěm.
+- Shoda s eventem **000876 – svatba Romana Moravce 8. 11. 1986** je pravděpodobná, ale inventární regest neuvádí přesné datum ani název akce. Proto zůstává v potvrzeném line-upu 000876 pouze Hally Belly, jejichž vystoupení nezávisle potvrzuje Antonín Mikšík. Povinná slepota a Stará dobrá ruční práce jsou vedeny jen jako skupiny doložené v Obědném v roce 1986, ne jako potvrzení jejich účasti na svatbě.
+- „Duševní deprese – Otřes“ se bez dalšího pramene nerozděluje na dvě kapely. Hurvínkova koloběžka je divadelní soubor; „Otřes“ zatím není identifikován. Nové profily ani eventy nebyly vytvořeny bez ověření.
+- Založen výzkumný soubor [abs-akr36-1539-obedne-1986.md](abs-akr36-1539-obedne-1986.md). Veřejný inventář je pouze archivní pomůcka; vlastní archivní jednotka nebyla přímo prostudována. Další krok je vyžádat nebo studovat **AKR 36, inv. 1539, karton 208**.
+- Counters: **band 910, venue 198, event 876, tour 7**. Produkční import neproveden.
