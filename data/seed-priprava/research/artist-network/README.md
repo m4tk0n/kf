@@ -1959,3 +1959,15 @@ Prověřit úplnost prvních akcí a sporné lokalizace: Hrádek u Hořic / Hrá
 
 ### Další krok – Našrot 1991 / 1992
 Dokončit otevřené hraniční záznamy: Knyk u Havlíčkova Brodu (konec 1990 nebo začátek 1991; doložené kapely Našrot, Jerry & the Alligators, Gumovej knedlík/Vždy Redy a Lord), koncert Pod Stalinem (datum nejisté), a ověřit, zda klubová akce za legalizaci marihuany a Humpolec lze doplnit o dobové materiály. Poté projít úplný rok 1992 znovu proti indexům a rozšířit line-upy, zejména rakouské koncerty z června 1992 (Eberschwang/Bulldog Rock Festival, Timmelkamm a Innsbruck), včetně zahraničních kapel a venue.
+
+
+## Našrot – první polovina roku 1992 a rakouské koncerty (2026-12-05)
+
+- Doplněny chybějící eventy **000846–000858** podle oficiální chronologie 1988–1992: leden – Praha-Ládví se Serious Music 000387 (**000846**) a o dva dny později Bunkr (**000847**), kde Našrot odmítl hrát kvůli špatnému zvuku, zatímco Chirurgia 000388 vystoupila; únor – Liberec s Krucipüsk 000811 (**000848**); březen – Plzeň (**000849**) a Sokolov (**000850**); duben – Jihlava (**000851**) a Klub 007 Praha (**000852**); květen – Liberec (**000853**), Blansko (**000854**) a Brno / undergroundová zahrada (**000855**).
+- Rakousko, červen 1992: **000856 Bulldog Rock Festival, Eberschwang** (Našrot + rakouský Stand To Fall 000872; oficiální chronologie jmenuje také Wreckless Eric a Tav Falco), **000857 Timelkam** (Našrot + americký Seaweed 000873) a **000858 Innsbruck** (koncert v neidentifikovaném squatu; poslední vystoupení původní tříčlenné sestavy).
+- Založeny profily **Stand To Fall 000872** (Linz, Rakousko; SR-Archiv) a **Seaweed 000873** (Tacoma, USA; Sub Pop a MusicBrainz). Wreckless Eric a Tav Falco jsou sóloví interpreti, proto nejsou násilně převáděni na kapelní entity. „Bránili jsme revoluci“ v Plzni, možná Serious Music v Blansku a možná Gnu v klubu 007 zůstávají neověřené a nejsou propojeny jako potvrzený line-up.
+- Každá akce a oba profily mají source dossier. Aktualizovány indexy CZ/AT 1992, kapelní indexy, profil a source dossier Našrotu, counters a status. Přesné dny ani neznámá venue nebyly odhadovány.
+- Counters: band **873**, venue **195**, event **858**, tour **7**. Produkční import neproveden.
+
+### Další krok – Našrot 1992
+Dokončit kontrolu června 1992 proti nezávislým rakouským zdrojům (festivalový program Eberschwang, koncertní prostor v Timelkam(u), squat v Innsbrucku), poté ověřit, zda první polovina roku obsahuje další doložené akce, a pokračovat rokem 1993 pouze v místech, kde ještě existují nové vazby. Neopakovat eventy 000729–000738 z druhé poloviny roku 1992.
