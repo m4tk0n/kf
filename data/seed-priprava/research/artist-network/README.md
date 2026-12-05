@@ -2616,3 +2616,10 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Punk.cz diskuse z 14. 1. 2008 obsahuje fotografii živého vystoupení označenou uživatelem Kilčo „Modrý Tanky Rock fest Praha 1987“.
 - Popisek je v rozporu s ČT Bigbít, Fobiazine a Pork Pie, které kladou koncertní premiéru Modrých tanků do Noutonic v březnu 1988. Původ fotografie ani její datace nebyly nezávisle ověřeny.
 - Fotografie byla přidána jako neověřená archivní stopa do profilu band 000024 a do `rockfest-1988-tvrde-jadro.md`. Nebyl založen event 1987 ani změněn začátek koncertní chronologie.
+
+## Koncertní premiéra Modrých tanků – Noutonice, březen 1988 (2026-12-05)
+
+- Dobový samizdat Voknoviny č. 5, s. 3, potvrzuje sobotní vystoupení v malé vesnici nedaleko Prahy v pořadí Modrý tanky → Tři sestry → Demoliční četa; autor označuje set Modrých tanků za jejich „křest“.
+- ČT Bigbít identifikuje koncertní premiéru jako březen 1988 v Noutonicích. Založen event 000015 s přesností `1988-03-xx`, city Noutonice, venue_id=null a popisným názvem neidentifikované hospody.
+- Modrý tanky 000024 a Tři sestry 000025 jsou propojeny jako performed; Demoliční četa zůstává v lineup_note bez band_id, protože není ověřeno, zda jde o SGT – Demoliční četa z dochované nahrávky z Edenu 1987.
+- Event index CZ 1988 a counters/status aktualizovány na 15 akcí. Žádné nové band ani venue ID. Podrobnosti a zdroje v `rockfest-1988-tvrde-jadro.md`.
