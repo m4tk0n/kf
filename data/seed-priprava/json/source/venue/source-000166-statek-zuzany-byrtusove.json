@@ -1,0 +1,39 @@
+{
+  "type": "venue",
+  "title": "Statek Zuzany a Josefa Byrtusových – Třanovice",
+  "url": "https://www.pametnaroda.cz/cs/kiss-radomir-20250920-0",
+  "domain": "pamетnaroda.cz",
+  "reliability": "high",
+  "note": "Rodinný statek prarodičů Radomíra Kisse, kde se v letech 1982 a 1983 konaly první dva ročníky undergroundového festivalu v Třanovicích. Přesná adresa není doložena.",
+  "sources": [
+    {
+      "url": "https://www.moderni-dejiny.cz/clanek/seminar-pantu-o-disentu-a-samizdatu-v-severomoravskem-kraji/",
+      "note": "Dva festivaly v letech 1982 a 1983 na pozemku prarodičů Radka Kisse."
+    },
+    {
+      "url": "https://theses.cz/id/pk6zk0/Dolezal_Jakub_Hudebni_scena_na_Karvinsku.txt#page=32",
+      "note": "Historie festivalů v Třanovicích."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000166",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000561",
+      "fields": [
+        "title",
+        "date",
+        "lineup"
+      ]
+    }
+  ]
+}
