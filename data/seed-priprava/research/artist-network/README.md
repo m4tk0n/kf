@@ -552,3 +552,35 @@ Prověřit Igelit/Contingent a následně rozšířit koncertní vazby Visacího
 
 
 - Doplňující kontrola eBadatelny: centrální strom sbírky KR skutečně obsahuje rozsah **KR-760000 MV až KR-769999 MV**, do kterého spadá citované KR-766264. Stránka rozsahu však sama neidentifikuje Iva Pospíšila ani konkrétní inventární jednotku; nejde tedy o potvrzení, že jeho konkrétní svazek je v eBadatelně katalogizován či digitalizován. ABS popisuje sbírku KR jako operativní svazky ke sledování osob nebo skupin a výslovně upozorňuje, že některé regionální svazky a materiály trvalé hodnoty nejsou v eBadatelně vloženy.
+
+
+## Nová průřezová větev – systematická rešerše StB / ABS pro všechny historické kapely (2026-12-05)
+
+Uživatelský pokyn rozšiřuje archivní výzkum z jednotlivých případů na **všechny československé kapely a projekty působící do 31. 12. 1990**, bez žánrového omezení. Nejde pouze o punk: později budou stejným postupem zahrnuty HC, rock, nová vlna, underground, alternativa a další scény.
+
+### Povinný rozsah hledání
+- Názvy kapel a všechny doložené aliasy, zkratky, dobové varianty a OCR varianty.
+- Jména členů, bývalých členů, pořadatelů, organizátorů, fotografů, vydavatelů a dalších doložených aktérů.
+- Kluby, kulturní domy, hospody, sály, festivaly, obce a města.
+- Fanziny, samizdaty, časopisy, vydavatelství, nahrávky a názvy kulturních akcí.
+- Osobní, objektové, agenturní a kontrarozvědné svazky, registrační protokoly, rejstříky, operativní hlášení a svodky, zprávy o akcích, zásahy SNB, zákazy, soudní spisy a související fondy bezpečnostních složek.
+
+### Pravidla vyhodnocení
+- eBadatelna umožňuje fulltextové hledání v dostupných metadatech, rejstřících a OCR; vyhledávání podporuje kořeny slov a varianty bez diakritiky. OCR může chybovat a digitalizované fondy nejsou úplné. ABS doporučuje při nenalezení svazku obrátit se přímo na archiv.
+- Každý výsledek bude označen jako přímý sken, katalogový záznam, citace v odborné práci, pamětnické svědectví nebo sekundární zmínka. Signatury, data, útvary, inventární jednotky a archivní uložení se zapíší jen při přímém doložení.
+- Evidence osoby není důkazem spolupráce ani viny. Zmínka o kapele v hlášení není sama o sobě důkazem vystoupení.
+- Z archivních dokumentů budeme vytěžovat další názvy, osoby, data, místa, akce, kapely a periodika a následně je ověřovat v dobových plakátech, časopisech, fanzinech, fotografiích, nahrávkách, regionálním tisku a svědectvích.
+- Každá kapela dostane do svého source dossier záznam dotazovaných variant, jmen, fondů/databází, výsledků i negativních nálezů. Společné dokumenty budou připojeny k existujícím eventům/místům, nebudou zakládat duplicity.
+- Oficiální vstupy: eBadatelna https://www.ebadatelna.cz/ ; ABS https://www.abscr.cz/archivni-pomucky/ a https://www.abscr.cz/jmenne-evidence/ ; tematické dotazy na info@abscr.cz.
+
+### První pracovní pořadí
+1. Projít všechny existující československé historické profily kapel do roku 1990; u každé provést jmenné a názvové hledání a zapsat výsledek do existujícího source dossier.
+2. Prioritně vytěžit společné archivní dokumenty a fondy, které mohou identifikovat více kapel, míst, koncertů a osob najednou.
+3. Po dokončení první inventury rozšířit stejný postup na nově nalezené kapely z archivních dokumentů a dobových periodik.
+4. Větev Garáž / Ivo Pospíšil / KR-766264 zůstává konkrétním otevřeným případem, nikoli jediným cílem celé archivní rešerše.
+
+### Ověřené možnosti eBadatelny
+- Oficiální popis potvrzuje fulltextové vyhledávání v dostupných polích včetně rejstříků; vyhledávání může zahrnout i krycí jména svazků.
+- ABS zveřejňuje, že od listopadu 2022 umožňuje OCR fulltextové hledání také přímo ve stránkách části digitalizovaných archiválií. OCR není dokonalé a online fondy tvoří jen část celého archivu.
+- Pokud se záznam nenajde online, ABS výslovně doporučuje podat dotaz archivu; negativní výsledek eBadatelny proto nesmí být uzavřen jako „svazek neexistuje“.
+
