@@ -51,7 +51,7 @@ Zdroj: https://plzenskahudba.cz/kapely.php?detail=1344
 
 ## Festivaly Adult Misery (AM) – rozšíření
 
-Zdrojový archiv: https://plzenskahudba.cz/kapely.php?detail=324. Festivalové účasti AM jsou zde samostatné ročníky. Tři ročníky už mají společný uzel s Taras Bullba; znovu se nezakládají.
+Zdrojový archiv: https://plzenskahudba.cz/kapely.php?detail=324. Festivalové účasti AM jsou zde samostatné ročníky. Tři ročníky mají společný uzel s Taras Bullba (Dřemfest 5, Festival na ulici 2021, Dřemfest 10); jejich záznamy jsou pouze v předchozí tabulce Taras Bullba.
 
 | Klíč | Termín | Festival | Město | Místo | Stav |
 |---|---|---|---|---|---|
@@ -89,7 +89,6 @@ Zdrojový archiv: https://plzenskahudba.cz/kapely.php?detail=324. Festivalové �
 | F-AM-PUNKDIVYCHSVIN-2017 | 2017-03-24/25 | Punk fest Divých sviní | Žebnice | U Hasiče | archivní účast AM |
 | F-AM-MAJALES-PLASY-2017 | 2017-05-20/21 | Majáles Plasy 2017 | Plasy | Velká louka | archivní účast AM |
 | F-AM-DOBRICFEST-2017 | 2017-08-11/12 | Dobříč Fest 2017 | Dobříč | sportovní areál | archivní účast AM |
-| F-TB-DREMFEST-2017 | 2017-08-19/20 | Dřemfest 5 | Třemošná | Dům Exodus | společný uzel AM/Taras Bullba |
 | F-AM-MAJALES-PLASY-2018 | 2018-05-19/20 | Majáles Plasy 2018 | Plasy | Velká louka | archivní účast AM |
 | F-AM-PUNKFEST-2018 | 2018-06-16/17 | Punk fest | Plasy | Knížecí pivovar | archivní účast AM |
 | F-AM-DOBRICFEST-2018 | 2018-07-21/22 | Dobříč fest 2018 | Dobříč | sportovní areál | archivní účast AM |
@@ -99,9 +98,7 @@ Zdrojový archiv: https://plzenskahudba.cz/kapely.php?detail=324. Festivalové �
 | F-AM-MAJALES-PLASY-2020 | 2020-05-23 | Majáles Plasy 2020 | Plasy | Velká louka | archivní účast AM |
 | F-AM-RYZMBERK-2021 | 2021-07-31/08-01 | Rýzmberk Riot 2 | Kdyně | hrad Rýzmberk | archivní účast AM |
 | F-AM-VAVRINEC-2021 | 2021-08-07/08 | Vavřinecké slavnosti | Kožlany | park u radnice | archivní účast AM |
-| F-TB-NA-ULICI-2021 | 2021-08-20/28 | Festival na ulici | Plzeň | Šafaříkovy sady | společný uzel AM/Taras Bullba |
 | F-AM-MAJALES-PLASY-2022 | 2022-05-07/08 | Majáles Plasy 2022 | Plasy | Velká louka | archivní účast AM |
-| F-TB-DREMFEST-2022 | 2022-08-20/21 | Dřemfest 10 | Třemošná | Dům Exodus | společný uzel AM/Taras Bullba |
 | F-AM-MAJALES-PLASY-2023 | 2023-05-06/07 | Majáles Plasy | Plasy | Velká louka | archivní účast AM |
 | F-AM-FESTIVAL-ULICI-2023 | 2023-08-18/25 | Festival na ulici | Plzeň | Zach's Pub | archivní účast AM |
 | F-AM-VILAGOS-2023 | 2023-08-19 | Világoš minifest | Bystřice nad Úhlavou | areál traktoriády | archivní účast AM |
