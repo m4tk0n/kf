@@ -314,3 +314,10 @@ Produkční import neproveden.
 - Paměť národa a práce Lukáše Haberlanda jmenují mezi účinkujícími Psí vojáky 000185, Starou dobrou ruční práci 000229, Klikoroh 000916, Absolutní bezedno 000915 a Moderní dobu 000562. Jde o příklady, nikoli úplný line-up.
 - Klikoroh dostal profil 000916; jeho sestava a další historie nejsou doloženy.
 - Counters: band 916, venue 199, event 880, tour 7. Produkční import neproveden.
+
+
+## Podzemní koncert Jaroslava Chromka na parníku (1987)
+
+Event **000881** zachycuje koncert na parníku plujícím po Vltavě v Praze v roce 1987. Paměť národa ve videozáznamu potvrzuje Tři sestry 000223; Musicbase uvádí také Starou dobrou ruční práci 000229. Přesný den a konkrétní plavidlo nejsou doloženy, proto event nemá venue_id a není spojován s Parníkem Vltava 000148, který je doložen pro jinou akci 6. 7. 1985 (event 000878). Fotografie na profilu Jaroslava Chromka mají popisky koncertu na parníku v Praze v roce 1988; není jisté, zda jde o stejnou akci, nebo o další plavbu.
+  
+Counters: band 916, venue 199, event 881, tour 7. Produkční import neproveden.
