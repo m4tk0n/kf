@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "hnf-concert-network-20261205-01",
-    "prepared_at": "2026-12-05T12:15:00+01:00",
-    "operation": "create_hnf_concert_network",
+    "transaction_id": "hnf-bratislava-rockovy-kolotac-20261205-02",
+    "prepared_at": "2026-12-05T19:10:00+01:00",
+    "operation": "add_hnf_1987_bratislava_rockovy_kolotac",
     "entity_types": [
       "band",
       "venue",
@@ -12,100 +12,45 @@
     ],
     "reserved_ids": {
       "band": [
-        "000002",
-        "000003"
-      ],
-      "venue": [
-        "000002",
-        "000003",
         "000004"
       ],
+      "venue": [
+        "000005"
+      ],
       "event": [
-        "000003",
-        "000004",
-        "000005",
-        "000006",
-        "000007",
-        "000008",
-        "000009"
+        "000010"
       ]
     },
     "entity_files": [
-      "json/band/cz/m/000002_masomlejn.json",
-      "json/band/cz/b/000003_burinky-ii.json",
-      "json/venue/cz/000002_palac-kultury.json",
-      "json/venue/cz/000003_palac-lucerna-velky-sal.json",
-      "json/venue/cz/000004_klub-zalak.json",
-      "json/event/cz/1985/xx/1985-xx-xx_000003_zborna-1985.json",
-      "json/event/cz/1986/10/1986-10-04_000004_10-let-punku.json",
-      "json/event/cz/1987/xx/1987-xx-xx_000005_rockfest-1987.json",
-      "json/event/cz/1988/xx/1988-xx-xx_000006_rockfest-1988-tvrde-jadro.json",
-      "json/event/cz/1988/12/1988-12-03_000007_rock-bilance-88.json",
-      "json/event/cz/1988/12/1988-12-11_000008_posledni-koncert-hnf.json",
-      "json/event/cz/1988/xx/1988-xx-xx_000009_live-brno-musilka.json"
+      "json/band/sk/z/000004_zona-a.json",
+      "json/venue/sk/000005_internat-mlada-garda.json",
+      "json/event/sk/1987/04/1987-04-11_000010_rockovy-kolotac.json"
     ],
     "index_files": [
-      "json/index/indexb_cz_b.json",
-      "json/index/indexb_cz_m.json",
-      "json/index/indexv_cz.json",
-      "json/index/indexe_cz_1985.json",
-      "json/index/indexe_cz_1986.json",
-      "json/index/indexe_cz_1987.json",
-      "json/index/indexe_cz_1988.json"
+      "json/index/indexb_sk_z.json",
+      "json/index/indexv_sk.json",
+      "json/index/indexe_sk_1987.json"
     ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Events 000003–000009 each link HNF band 000001.",
-      "Event 000008 additionally links Masomlejn 000002 and Buřinky II 000003.",
-      "Events 000005 and 000006 link to Palác kultury venue 000002.",
-      "Event 000007 links to Palác Lucerna – Velký sál venue 000003.",
-      "Event 000008 links to Klub Žalák venue 000004.",
-      "Event 000009 records Brno / Musilka as a venue-name lead only; venue_id remains null pending exact venue identity."
+      "Event 000010 links HNF band 000001, Masomlejn band 000002 and Zóna A band 000004.",
+      "Event 000010 links Internát Mladá Garda venue 000005.",
+      "Venue 000005 identifies the Mladá Garda student-dormitory site at Račianska 103, Bratislava; exact hall remains unknown."
     ],
     "checklist": {
-      "reserve_counters": true,
-      "create_band_profiles": true,
-      "create_venue_profiles": true,
-      "create_event_records": true,
-      "update_indexes": true,
-      "read_back_entities": true,
-      "validate_links_and_sources": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_status": true,
-      "final_commit": true
+      "reserve_counters": false,
+      "create_band_profiles": false,
+      "create_venue_profiles": false,
+      "create_event_records": false,
+      "update_indexes": false,
+      "read_back_entities": false,
+      "validate_links_and_sources": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_status": false,
+      "final_commit": false
     },
-    "notes": "All IDs are from the rebuilt staging sequences, checked against current active catalogue files and indexes. Legacy IDs in json/source are archival and are not active links. Date precision remains year-only or unknown wherever sources do not support a day. No production import.",
-    "validation": {
-      "entity_counts": {
-        "bands": 2,
-        "venues": 3,
-        "events": 7
-      },
-      "event_ids": [
-        "000003",
-        "000004",
-        "000005",
-        "000006",
-        "000007",
-        "000008",
-        "000009"
-      ],
-      "lineup_links": "All seven events link to HNF 000001; final Žalák event additionally links to Masomlejn 000002 and Buřinky II 000003.",
-      "venue_links": "Rockfest 1987 and 1988 -> Palác kultury 000002; Rock Bilance 88 -> Palác Lucerna – Velký sál 000003; final Žalák concert -> Klub Žalák 000004. Brno-Musilka remains venue_id null pending exact identity.",
-      "indexes": "Band b/m indexes created; Czech venue index now contains four venues; event indexes 1985, 1986, 1987 created; 1988 index contains six events including the two pre-existing Chromek events.",
-      "counters": {
-        "band": 3,
-        "venue": 4,
-        "event": 9,
-        "tour": 0
-      },
-      "source_checks": "All new band, venue and event JSON files contain inline sources with URL and claim-specific note. All JSON files parsed on fresh GitHub read-back; index references match created file paths.",
-      "checkpoint_sha": "5c1804d221700c9c9565489b19f98364d07be0df",
-      "work_log_sha": "3cd996bdbf9043ea9ca7f669efcdb57fac005fe7",
-      "status_sha": "59a61d82fcd0c3fa8c421704e13175575a24c34f"
-    },
-    "committed_at": "2026-12-05T12:45:00+01:00"
+    "notes": "Legacy source dossiers for Zóna A, Rockový kolotoč and Mladá Garda are research leads only. Active identities and links are rebuilt with new IDs. Exact venue room and any additional performers remain unknown. No production import."
   },
   "last_completed": {
     "transaction_id": "hnf-concert-network-20261205-01",
