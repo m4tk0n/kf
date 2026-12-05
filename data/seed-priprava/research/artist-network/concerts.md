@@ -58,24 +58,20 @@ Primární přepis koncertního seznamu: https://www.plzenskahudba.cz/kapely.php
 ## B. Rozšíření přes Taras Bullba – koncerty
 
 Zdroj: https://plzenskahudba.cz/kapely.php?detail=1344  
-Přepis koncertního archivu Taras Bullba. Záznamy jsou samostatné události; dva koncerty 26. 3. 2011 mají různé obce a místa, proto se neslučují.
+Přepis koncertního archivu Taras Bullba. Záznamy jsou samostatné události; dva koncerty 26. 3. 2011 mají různé obce a místa, proto se neslučují. Společné koncerty s P.V.A. dne 11. 9. 2010, 29. 1. 2011, 27. 9. 2011, 26. 10. 2013 a 25. 6. 2021 jsou už vedeny v oddílu A pod jedním kanonickým klíčem; zde se znovu nevytvářejí.
 
 | Výzkumný klíč | Datum | Město | Místo | Další uvedené kapely |
 |---|---|---|---|---|
 | C-TB-2010-08-20 | 2010-08-20 | Stříbro | Matrix-open air | Keep Panic; SPZ 06-05; Without Happy Yesterday |
-| C-TB-2010-09-11 | 2010-09-11 | Plzeň | areál ZŠ Podmostní | Adult Misery (AM); P.V.A. |
 | C-TB-2010-12-28 | 2010-12-28 | Plzeň | Divadlo pod lampou | Canaima; The Critters; V.T. Marvin |
-| C-TB-2011-01-29 | 2011-01-29 | Plzeň | Watt Music Club | Adolpho; Infuzze; P.V.A. |
 | C-TB-2011-03-18 | 2011-03-18 | Plzeň | Utopie | Noisy Whores; Žblept |
 | C-TB-2011-03-26-CHUDENICE | 2011-03-26 | Chudenice | Stará škola | Vipýchaná fčela |
 | C-TB-2011-03-26-DOMAZLICE | 2011-03-26 | Domažlice | Moskyto | Demolition workers; Mother; Owls Are Not What They Seem |
 | C-TB-2011-05-14 | 2011-05-14 | Plzeň | Divadlo pod lampou | Big Kids |
 | C-TB-2011-09-09 | 2011-09-09 | Plzeň | Divadlo pod lampou | Noisy Whores; Time Of My Life; 10 let Taras Bullba |
-| C-TB-2011-09-27 | 2011-09-27 | Plzeň | U Mrože | P.V.A. |
 | C-TB-2013-04-30 | 2013-04-30 | Plzeň | Divadlo pod lampou | Fang Island; No Spill Blood; Nuly |
 | C-TB-2013-06-14 | 2013-06-14 | Plzeň | Jabloň | — |
 | C-TB-2013-10-15 | 2013-10-15 | Plzeň | Divadlo pod lampou | Noviot Pochetok |
-| C-TB-2013-10-26 | 2013-10-26 | Horažďovice | Vinárna pod věží | Děti chaosu; Kohout plaší smrt; P.V.A. |
 | C-TB-2014-10-03 | 2014-10-03 | Plzeň | Jam | Autonoé; Big Boy Band; Palahniuk |
 | C-TB-2015-01-16 | 2015-01-16 | Plzeň | Divadlo pod lampou | Prague Conspiracy; What's Your Favourite Number?; Worldhood |
 | C-TB-2015-03-14 | 2015-03-14 | Železná Ruda | iNet pizza music bar | Harry Gump |
@@ -92,7 +88,6 @@ Přepis koncertního archivu Taras Bullba. Záznamy jsou samostatné události; 
 | C-TB-2019-01-30 | 2019-01-30 | Plzeň | Papírna | The Baboon Show |
 | C-TB-2019-10-10 | 2019-10-10 | Plzeň | Divadlo pod lampou | Just For Being; Worldhood |
 | C-TB-2020-07-11 | 2020-07-11 | Plzeň | Kafe? Panoptikum | — |
-| C-TB-2021-06-25 | 2021-06-25 | Plzeň-Božkov | Pod kopcem | P.V.A. |
 | C-TB-2022-05-14 | 2022-05-14 | Plzeň | Divadlo pod lampou | Bohužel; Drunken Rabbits |
 | C-TB-2023-04-22 | 2023-04-22 | Plzeň | garáž na Borech | Blank Out; Bohužel; Indiánská rezervace; LilixElbe |
 | C-TB-2023-12-15 | 2023-12-15 | Tachov | U Námořníka | Pivo zdarma!; Skavare; Zvýšený riziko |
