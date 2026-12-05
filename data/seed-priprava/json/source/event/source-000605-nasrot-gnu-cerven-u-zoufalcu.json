@@ -1,0 +1,48 @@
+{
+  "type": "event",
+  "title": "Našrot + Gnu – poslední koncert U Zoufalců, červen 1993",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive_and_archival_photo_caption",
+  "note": "Oficiální historie Našrotu uvádí poslední koncert kapely v U Zoufalců v červnu 1993 společně s Gnu. Paměť národa publikuje archivní fotografii Petra Hrabalika s popiskem „Našrot live v Praze v klubu U Zoufalců, červen 1993“, foto Richard O’Rourke. Přesný den není doložen.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000605",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000796",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000116",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den koncertu není znám.",
+    "Archivní fotografie dokládá Našrot v klubu v červnu 1993, ale sama o sobě neidentifikuje Gnu; společnou účast potvrzuje oficiální historie kapely."
+  ]
+}
