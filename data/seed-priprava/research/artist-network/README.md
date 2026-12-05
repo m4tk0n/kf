@@ -2064,3 +2064,17 @@ Prověřit koncert Křečových žil na zábavě poblíž Ústí nad Orlicí (b�
 
 ### Další pokračování
 Rozpracovat Brix Bar Band do hloubky tří hran: ověřit jeho starší a pozdější personální projekty (Obelisk, HK Botulin Band, Josef Novák, Pokojíček, Bílkovy myši) a koncertní síť Libina–Obědná–Mostkov–Třemešek–Uničov. Samostatně dohledat houslistku Šuru a případnou nahrávku koncertu Křečových žil v Ostrově nad Oslavou. Nezakládat duplicitní profily a eventy; produkční import neprovádět.
+
+
+## Brix Bar Band – personální a koncertní síť (2026-12-05)
+
+- Opraven event **000866 – Třemešek**: správné datum je **18. 5. 1985**, nikoli 2. 5. Datum potvrzuje profil Antonína Mikšíka v Paměti národa a práce Lukáše Haberlanda. Akce se konala na louce u domu Antonína Ďuriše; po policejním zásahu se účastníci přesunuli na zahradu. Účast přibližně 200 lidí.
+- Doplněný line-up 000866: **Výtah pro 4 osoby**, **Brix Bar Band (jako Invalid)**, **Divize MV**, **Křečový žíly** a folkař **Roman Morocz**. Nahrávka „Uničov 85“ potvrzuje minimálně trojici Divize MV / Invalid / Křečový žíly.
+- Event **000872 – Ostrov nad Oslavou**: hostující houslistka Šura byla identifikována jako **Šárka „Šura“ Mejstříková**. ČT Bigbít ji jmenuje v sestavě hostů Křečových žil; fotografie z února 1985 zachycuje Šuru na zkoušce u Kletečků.
+- Přidán event **000873 – tajný rockový festival v Oskavě, 1987**. Fotografie v profilu Jaroslava Klíče má popisek „Kilashica Band na tajném rockovém festivalu v Oskavě v roce 1987“. ČT Bigbít uvádí Kilashica Band jako alias Brix Bar Bandu 000900. Den, venue a další účinkující zůstávají neznámí.
+- Personální síť Brix Bar Bandu rozšířena: Zdeněk Dudka před Brixem působil v Obelisku (Hořice), HK Botulin Bandu a projektu Josef Novák; po odchodu do Jičína vytvořil Pokojíček. Po jeho odchodu se sestava zúžila; kolem roku 1987 se připojil Janek Soldán, který následně založil Bílkovy myši s Jurou „Čunínem“ Žákem, Alešem Velčovským a trumpetistou Česťou ze Zábřehu.
+- Obelisk, HK Botulin Band, Josef Novák, Pokojíček, Bílkovy myši a Výtah pro 4 osoby zatím nedostaly samostatné kapelní profily: jejich punková žánrová relevance není dostatečně doložena nebo jsou mimo cílový žánrový rozsah. Jména a vazby jsou zachovány v rešerši a profilu Brix Bar Bandu.
+- Counters: **band 900, venue 197, event 873, tour 7**. Produkční import neproveden.
+
+### Další pokračování
+Prověřit tři tajné festivaly na zahradě bývalého mlýna v Oskavě v roce 1985 a jejich line-upy; identifikovat Bílkovy myši a ověřit, zda mají doložitelnou punkovou složku. Dále rozpracovat Kilashica Band / Brix Bar Band kolem roku 1987, včetně možné souvislosti s Oskavou a Rohle, ale nezaměňovat odlišné akce. U Křečových žil hledat nahrávku z Ostrova nad Oslavou a další vystoupení Šárky Mejstříkové.
