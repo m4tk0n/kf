@@ -1,209 +1,51 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "certovo-kolo-1987-full-lineup-20261205-03",
-    "prepared_at": "2026-12-05T19:35:00+01:00",
-    "operation": "create_certovo_kolo_1987_full_lineup",
+    "transaction_id": "hnf-drahovce-1987-20261205-04",
+    "prepared_at": "2026-12-05T20:10:00+01:00",
+    "operation": "add_zona_a_hnf_drahovce_1987",
     "entity_types": [
-      "band",
       "venue",
       "event"
     ],
     "reserved_ids": {
-      "band": [
-        "000005",
-        "000006",
-        "000007",
-        "000008",
-        "000009",
-        "000010",
-        "000011",
-        "000012",
-        "000013"
-      ],
+      "band": [],
       "venue": [
-        "000006"
+        "000007"
       ],
       "event": [
-        "000011"
+        "000012"
       ]
     },
     "entity_files": [
-      "json/band/sk/k/000005_krokoband.json",
-      "json/band/sk/b/000006_bez-ladu-a-skladu.json",
-      "json/band/cz/k/000007_krasne-nove-stroje.json",
-      "json/band/cz/c/000008_ciment.json",
-      "json/band/sk/t/000009_tublatanka.json",
-      "json/band/cz/p/000010_psi-vojaci.json",
-      "json/band/cz/z/000011_z-kopce.json",
-      "json/band/cz/d/000012_dunaj.json",
-      "json/band/cz/l/000013_laura-a-jeji-tygri.json",
-      "json/venue/sk/000006_sportova-hala-pasienky.json",
-      "json/event/sk/1987/10/1987-10-26_000011_certovo-kolo.json"
+      "json/venue/sk/000007_dom-kultury-drahovce.json",
+      "json/event/sk/1987/11/1987-11-xx_000012_zona-a-hnf-drahovce.json"
     ],
     "index_files": [
-      "json/index/indexb_sk_k.json",
-      "json/index/indexb_sk_b.json",
-      "json/index/indexb_cz_k.json",
-      "json/index/indexb_cz_c.json",
-      "json/index/indexb_sk_t.json",
-      "json/index/indexb_cz_p.json",
-      "json/index/indexb_cz_z.json",
-      "json/index/indexb_cz_d.json",
-      "json/index/indexb_cz_l.json",
       "json/index/indexv_sk.json",
       "json/index/indexe_sk_1987.json"
     ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Event 000011 links 11 acts in documented running order: Krokoband 000005, HNF 000001, Zóna A 000004, Bez ladu a skladu 000006, Krásné nové stroje 000007, Ciment 000008, Tublatanka 000009, Psí vojáci/P.V.O. 000010, Z kopce 000011, Dunaj 000012 and Laura a její tygři 000013.",
-      "Event 000011 links to Športová hala Pasienky venue 000006.",
-      "The contemporary Západočeskej průser report and official Zóna A archive independently identify the event on 26 October 1987; Ladislav Snopko's testimony corroborates the October 1987 event at Pasienky."
+      "Event 000012 links Zóna A band 000004 and HNF band 000001.",
+      "Event 000012 links Dom kultúry Drahovce venue 000007.",
+      "Official Zóna A archive only gives month precision (??.11.1987); the event date remains 1987-11-xx."
     ],
     "checklist": {
-      "reserve_counters": true,
+      "reserve_counters": false,
       "create_band_profiles": true,
-      "create_venue_profiles": true,
-      "create_event_records": true,
-      "update_indexes": true,
-      "read_back_entities": true,
-      "validate_links_and_sources": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_status": true,
-      "final_commit": true
+      "create_venue_profiles": false,
+      "create_event_records": false,
+      "update_indexes": false,
+      "read_back_entities": false,
+      "validate_links_and_sources": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_status": false,
+      "final_commit": false
     },
-    "notes": "The contemporary fanzine report is the primary running-order source. Krokoband is retained as a minimally documented band profile: only its name, Slovak rock description and performance on this date are currently established. The later retrospective list mentions Vidiek, but the contemporary report does not; Vidiek is not added to this event. No production import.",
-    "validation": {
-      "entity_counts": {
-        "bands": 9,
-        "venues": 1,
-        "events": 1
-      },
-      "ids": {
-        "bands": [
-          "000005",
-          "000006",
-          "000007",
-          "000008",
-          "000009",
-          "000010",
-          "000011",
-          "000012",
-          "000013"
-        ],
-        "venue": "000006",
-        "event": "000011"
-      },
-      "event_date": "1987-10-26",
-      "lineup": "11 distinct performed bands in documented order: Krokoband 000005, HNF 000001, Zóna A 000004, Bez ladu a skladu 000006, Krásné nové stroje 000007, Ciment 000008, Tublatanka 000009, Psí vojáci 000010, Z kopce 000011, Dunaj 000012, Laura a její tygři 000013.",
-      "venue_link": "Event 000011 links venue 000006 Športová hala Pasienky.",
-      "indexes": "Nine band indexes, indexv_sk.json and indexe_sk_1987.json read back and parsed; all new IDs are indexed.",
-      "counters": {
-        "band": 13,
-        "venue": 6,
-        "event": 11,
-        "tour": 0
-      },
-      "sources": "Every band, venue and event has inline sources. Krokoband intentionally remains minimally profiled because the contemporary source provides no further biography.",
-      "production_import": false,
-      "final_readback": "Fresh GitHub read-back of all 9 profiles, venue, event, 11 indexes, counters, checkpoint and work log. All types, IDs, dates, source arrays, event lineup order, uniqueness, venue links, indexes and counters passed.",
-      "checkpoint_sha": "08127a1fe935aac63e0a88c96435e2b1796d1e8f",
-      "work_log_sha": "c87979de95420527f491f69a2fcd91c6099966ec",
-      "status_sha": "8d4c0f12bae2a78f92855ad5c590f9c8821ce9d2"
-    },
-    "files": [
-      {
-        "path": "json/band/sk/k/000005_krokoband.json",
-        "blob_sha": "3773041e86342005ebf775bb8f2e62b70be031a3"
-      },
-      {
-        "path": "json/band/sk/b/000006_bez-ladu-a-skladu.json",
-        "blob_sha": "b8aa19f65283f649d0db60467c889264efe27f9b"
-      },
-      {
-        "path": "json/band/cz/k/000007_krasne-nove-stroje.json",
-        "blob_sha": "fee3ebd21eeb3b9378c2222b066ea0a0475dcb1e"
-      },
-      {
-        "path": "json/band/cz/c/000008_ciment.json",
-        "blob_sha": "ba0321ad72b972dc4c619f2d2807947e3ecdaa4a"
-      },
-      {
-        "path": "json/band/sk/t/000009_tublatanka.json",
-        "blob_sha": "31271236ca3e9f82245500aa71c422d0bee507b8"
-      },
-      {
-        "path": "json/band/cz/p/000010_psi-vojaci.json",
-        "blob_sha": "104e6f5628d6981638c27b25f2e5b0a0372247dc"
-      },
-      {
-        "path": "json/band/cz/z/000011_z-kopce.json",
-        "blob_sha": "f720da6b95f6e70ba3ad83536145c61cb8695780"
-      },
-      {
-        "path": "json/band/cz/d/000012_dunaj.json",
-        "blob_sha": "37302525a74fc55dd899925c3655ed797e4acfe7"
-      },
-      {
-        "path": "json/band/cz/l/000013_laura-a-jeji-tygri.json",
-        "blob_sha": "6a3cb38625b879d43a4fb5c56faf815e2b151898"
-      },
-      {
-        "path": "json/venue/sk/000006_sportova-hala-pasienky.json",
-        "blob_sha": "624ae4be89f29bed56c7476040bff5285d684671"
-      },
-      {
-        "path": "json/event/sk/1987/10/1987-10-26_000011_certovo-kolo.json",
-        "blob_sha": "70217d775e49c95ea227d6071e5a81fe00c32595"
-      },
-      {
-        "path": "json/index/indexb_sk_k.json",
-        "blob_sha": "45f7808714ee0304d1c13cefda86f168d00966b7"
-      },
-      {
-        "path": "json/index/indexb_sk_b.json",
-        "blob_sha": "d837d0ddee0f209c338296d85b72b7cf1a691e5a"
-      },
-      {
-        "path": "json/index/indexb_cz_k.json",
-        "blob_sha": "4c9211f39fcdd94596997439008c9af4f59fdc93"
-      },
-      {
-        "path": "json/index/indexb_cz_c.json",
-        "blob_sha": "0df7e49a4350c687116843b9d3028c8bbabd8142"
-      },
-      {
-        "path": "json/index/indexb_sk_t.json",
-        "blob_sha": "4deccfa2c0e1e7636ab74bc2c8a0bd686b2c5582"
-      },
-      {
-        "path": "json/index/indexb_cz_p.json",
-        "blob_sha": "ffd834f6d1fd64b47609fcca4d44f6a8b6dc802e"
-      },
-      {
-        "path": "json/index/indexb_cz_z.json",
-        "blob_sha": "fc3410ba5e9abe771eea6453499b01fffffb896d"
-      },
-      {
-        "path": "json/index/indexb_cz_d.json",
-        "blob_sha": "711cefcede0d04f6685e7c874b9aedc66f5c05f7"
-      },
-      {
-        "path": "json/index/indexb_cz_l.json",
-        "blob_sha": "8ac2d94ee761d6f0e3a7e06971b013abdedb35bc"
-      },
-      {
-        "path": "json/index/indexv_sk.json",
-        "blob_sha": "3fca08c2c9e52125ef36006df73616bbbd03df47"
-      },
-      {
-        "path": "json/index/indexe_sk_1987.json",
-        "blob_sha": "e0ab93cd2b8114273fdc9fede3c96611c441cfe7"
-      }
-    ],
-    "committed_at": "2026-12-05T20:00:00+01:00"
+    "notes": "No exact day, address or further performers are known. Venue profile will explicitly leave street address and historic building continuity unresolved. Production import not performed."
   },
   "last_completed": {
     "transaction_id": "certovo-kolo-1987-full-lineup-20261205-03",
