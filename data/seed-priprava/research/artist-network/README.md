@@ -1096,3 +1096,20 @@ Counters po této dávce: band **755**, venue **171**, event **579**, tour **3**
 
 ### Další konkrétní krok
 Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident vedoucí k ukončení Gummy Pig; nezávisle dohledat první smíchovský koncert, jeho datum a sál. Poté pokračovat přes koncertní archiv Slut 1991–2000 a archivní rešerši ABS pro A.M.B., Gummy Pig, Slut a Sociální depresi.
+
+
+## Satanovo Březí 1991 – propojení Gummy Pig, P.S., Akutní otravy a Mdloby (2026-12-05)
+
+- Punk.cz zůstává rozcestníkem pro hledání kapel a retrospektivních stop; účast na akci a personální vazby se ověřují nezávisle. Pro Satanovo Březí je zásadní svědectví v A2 (2019), které potvrzuje festival v Březí u Říčan v roce 1991, účast Gummy Pig, P.S., Akutní otravy a Mdloby pod dobovými alter-egy Gumor Prasor, Péesor, Akutor a Mdobalika a násilný incident na konci akce.
+- Archivní chronologie Tří čutor na Oblíbený.cz uvádí přesné datum **17. 5. 1991** a navíc jmenuje To je jedno a Riziko plechového ráje. Protože druhý pramen tyto dva další názvy nepotvrzuje, nejsou zatím zapsány jako potvrzené položky line-upu. Přesný den má zatím jediný pramen; A2 nezávisle potvrzuje rok, festival a lokalitu.
+- Založen event **000589 – Satanovo Březí**, Březí u Říčan, 17. 5. 1991. Line-up obsahuje pouze čtyři nezávisle potvrzené kapely: Gummy Pig **000765**, P.S. **000210**, Akutní otrava **000515** a Mdloba **000773**. Konkrétní sál/pozemek není znám, venue zůstává null.
+- Založen částečný profil **Mdloba 000773**. Rock Report 92/03 ji uvádí mezi spřízněnými kapelami Gummy Pig, Punk.cz ji zmiňuje mezi kapelami počátku 90. let kolem klubu 007 a A2 potvrzuje její účast na Satanově Březí. Sestava, město původu, přesné roky činnosti a diskografie zůstávají neznámé.
+- Pozor na časovou nesrovnalost: Punk.cz spojuje ukončení Gummy Pig s útokem na hardcoreové akci v Březí, zatímco A2 popisuje útok na Satanově Březí v roce 1991 a dobový Rock Report 92/03 ještě v roce 1992 uvádí koncertní aktivitu Gummy Pig. Bez dalšího důkazu tyto události neslučovat; může jít o jiný incident nebo nepřesnou retrospektivní chronologii.
+- ID audit odhalil souběžně vytvořený event **000587** (Z ničeho nic / The Rest / Znouzectnost, 15. 5. 1993). Slut debut byl proto opraven na **000588**; kolidující soubor a source dossier 000587 byly odstraněny a všechny odkazy přesměrovány. Satanovo Březí má event **000589**. Aktuální auditní maxima podle Git tree: band **773**, venue **177**, event **589**, tour **3**. Counters a status jsou sjednoceny. Produkční import neproveden.
+
+### Další konkrétní kroky
+1. Ověřit první koncert Gummy Pig na Smíchově a přesnou identitu kulturního domu; datum a skutečný line-up amerických kapel Samiam / Hells Kitchen zatím nejsou potvrzeny.
+2. Vyřešit, zda pozdější útok v Březí, po němž Gummy Pig ukončili činnost, byl Satanovo Březí 17. 5. 1991, nebo jiná akce. Zvlášť prověřit koncertní aktivitu Gummy Pig doloženou v Rock Report 92/03.
+3. Doložit další koncerty Slut 1991–2000, zejména rané koncerty v klubu U Zoufalců a personální návaznosti na Gummy Pig a Akutní otravu.
+4. Dohledat původní prameny ke kapelám To je jedno a Riziko plechového ráje a potvrdit jejich případnou účast na Satanově Březí; teprve poté zakládat jejich profily a performer vazby.
+5. U Mdloby hledat dobové koncertní reportáže, fanziny a členy; nepřisuzovat jí pražské sídlo jen z účasti na koncertech v klubu 007.
