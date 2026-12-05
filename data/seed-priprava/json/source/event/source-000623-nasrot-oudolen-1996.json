@@ -1,0 +1,55 @@
+{
+  "type": "event",
+  "title": "Našrot + VTJ Marvin + E!E + S.P.S. – Oudoleň, 1996-09-xx",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Našrotova chronologie uvádí festival v Oudoleni dva dny po brněnském koncertě; Našrot zde vystoupil a mezi dalšími kapelami jmenuje P.S., VTJ Marvin, E!E a SPS. Identita P.S. není bezpečně přiřazena k existujícímu profilu 000072, proto zůstává pouze v poznámce. Přesný den a konkrétní venue nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000623",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000045",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000032",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000001",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "P.S. není bezpečně přiřazeno k existujícímu profilu; přesný den a venue chybí."
+  ]
+}
