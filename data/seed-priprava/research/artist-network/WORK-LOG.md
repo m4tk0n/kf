@@ -2,15 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 2 – kontrola záznamů akcí z roku 1988
-- Datum: 2026-12-05
-- Záměr: zjistit, jaké údaje byly uloženy u festivalu v Černovíru a koncertu na pražském parníku.
-- Provedeno: načteny event JSON soubory `1988-xx-xx_000001_podzemni-hudebni-festival-chromek.json` a `1988-xx-xx_000002-chromekuv-koncert-na-parniku.json`.
-- Zjištění: oba záznamy mají prázdný `lineup`; zdroje zatím identifikují akce, nikoli kapely.
-- Změny katalogu: žádné.
-- Ověření: obsah obou souborů přečten; nebyly upraveny.
-- Stav: dokončeno.
-
 ## Krok 3 – dohledání fotografických stop Černovíra 1988
 - Datum: 2026-12-05
 - Záměr: ověřit, zda existují další fotografie nebo popisky umožňující určit účinkující.
@@ -50,3 +41,13 @@ Než se vytvoří nebo upraví jakákoli akce, pokračovat v identifikaci účin
 - Změněné soubory: `README.md`, `RESEARCH.md`, `WRITE-STATE.json`, `REPAIR-LOG.md`, `WORK-LOG.md`.
 - Ověření: README commit `c1f1626`, WRITE-STATE commit `2a98b46`, RESEARCH commit `9c2c1fa`, REPAIR-LOG commit `869d6a4`. Následuje zpětné načtení všech pěti souborů.
 - Stav: pravidla a journal zapsány; závěrečná read-back kontrola právě probíhá.
+
+## Krok 7 – doplnění chybějící složky kapel
+- Datum: 2026-12-05
+- Záměr: sjednotit fyzickou strukturu katalogu; json/band/ chyběla, přestože ji README a příklady předpokládají.
+- Provedeno: ověřen obsah json/, json/index/ a _examples; vytvořeny json/band/README.md a json/band/cz/README.md.
+- Zjištění: _examples/band/ obsahuje pouze vzorový profil, nikoli skutečnou složku katalogu ani kapelní záznamy. indexf.json je rejstřík fanzinů, nikoli kapel. Příklad kapelního indexu stanoví tvar indexb_cz_{letter}.json.
+- Rozhodnutí: nevytvářet prázdné ani smyšlené kapelní profily a nepřidělovat ID. Písmenovou podsložku a odpovídající index vytvořit společně až s prvním ověřeným profilem daného písmene.
+- Změněné soubory: data/seed-priprava/json/band/README.md, data/seed-priprava/json/band/cz/README.md, WORK-LOG.md.
+- Ověření: čeká se na zpětné načtení obou nových souborů a tohoto deníku.
+- Stav: strukturální oprava provedena; žádná entita ani čítač nebyly změněny.
