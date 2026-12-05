@@ -301,3 +301,12 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Read-back nových záznamů, eventů, profilů a indexů prošel. Aktivní tree 55 band / 11 venue / 24 event / 0 tour; žádné duplicitní ID v rámci typů. Counters 55/11/24/0; status čeká na poslední zápis.
 - Datum Antirockfestu ponecháno jako rok-only kvůli rozporu 21. 6. / 24. 6. / červenec. Gorleben a Extempore nejsou samostatné kapely; Otakar/Ota Veverka je osoba.
 - Produkční import neproveden.
+
+
+## Závěrečné uzavření – Kamenec / Antirockfest 86 – 2026-12-05 14:26 CET
+- Status.json byl zapsán jako poslední datový soubor: completed 55/11/24/0. Counters.json odpovídá 55/11/24/0.
+- Finální aktivní Git tree: 55 kapel, 11 míst, 24 akcí, 0 turné; žádné duplicitní ID v rámci typů.
+- Nové záznamy 000054, 000055, venue 000011 a event 000024 prošly read-backem; event 000021 a pět souvisejících profilů byly znovu načteny a ověřeny.
+- Indexy M/O, CZ venues a CZ 1986 events obsahují nové položky právě jednou. Line-upy eventů 000021 a 000024 mají unikátní band_id a osobní účinkující bez band_id.
+- Datum Antirockfestu zůstává 1986-xx-xx kvůli rozporu 21. 6. / 24. 6. / červenec. Produkční import neproveden.
+- Transakce antirockfest-86-kamenec-1986-20261205-27 je připravena k finálnímu označení committed v WRITE-STATE.json.
