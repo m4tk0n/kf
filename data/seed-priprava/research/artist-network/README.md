@@ -2517,7 +2517,7 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 
 - ČT Bigbít výslovně uvádí, že **Tři sestry 000025** v dubnu 1988 vystoupily na Rockfestu v rámci scény **Tvrdé jádro**; dramaturg Aleš Opekar vysvětluje jejich zařazení hudebními prvky na pomezí punku a pub-rocku.
 - Založen profil **Tři sestry 000025**: vznik v Praze 1985, původní sestava, personální vývoj 1985–1988, diskografie a zdroje. Aktualizován indexb_cz_t.json.
-- Přesný den účasti není v profilu ČT uveden. Plakát ÚSTR vypisuje program Tvrdého jádra pro 1. 4. 1988, ale Tři sestry v tomto seznamu chybí. Kapela proto zatím není připojena k jednodennímu eventu **000006**; nebudeme předpokládat, že šlo o 1. duben, dokud nebude nalezen další dobový doklad.
+- Přesný den účasti původně nebyl znám z profilu ČT a Tři sestry chyběly na reprodukovaném plakátu. Oficiální koncertní archiv Zóny A však uvádí Tři sestry jako spoluúčinkující na Rockfestu v Paláci kultury v Praze 1. 4. 1988 vedle Visacího zámku a HNF. Tím je přesný den potvrzen a Tři sestry 000025 jsou připojeny k eventu 000006 jako performed; pořadí vystoupení zůstává neznámé.
 - Aktivní čítače: **band 000025, venue 000007, event 000012, tour 000000**. Produkční import neproveden.
 
 ### Další přesné pokračování
