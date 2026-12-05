@@ -1,10 +1,10 @@
 {
   "type": "event",
-  "title": "Anti Rockfest 86 – Libina",
-  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2776-orchestr-bissext/",
-  "domain": "ceskatelevize.cz",
-  "reliability": "secondary",
-  "note": "Profil Orchestru Bissext uvádí premiéru v červenci 1986 na statku Janka Soldána v Libině v rámci Anti Rockfestu 86.",
+  "title": "Antirockfest 86 – 21. 6. 1986, Statek Janka Soldána",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Datum a místo potvrzuje oficiální archiv MCH Bandu. Svědectví Jana Soldána v Paměti národa identifikuje akci jako Antirockfest 1986 a dokládá MCH Band/Extempore, Posádkovou hudbu Marného slávy, Orchestr Bissext a Hally Belly. Oficiální chronologie Našrotu a fotografie Petra Hrabalíka potvrzují také vystoupení jednorázové sestavy Křečových žil. „Gorleben“ je program MCH Bandu, nikoli samostatná kapela.",
   "links": [
     {
       "entity_type": "event",
@@ -14,8 +14,8 @@
         "date",
         "city",
         "venue_id",
-        "venue_name",
-        "lineup"
+        "lineup",
+        "lineup_note"
       ]
     },
     {
@@ -24,7 +24,23 @@
       "fields": [
         "name",
         "city",
-        "address"
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000567",
+      "fields": [
+        "name",
+        "description"
       ]
     },
     {
@@ -32,8 +48,27 @@
       "id": "000197",
       "fields": [
         "name",
-        "concert_history"
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000892",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000884",
+      "fields": [
+        "name",
+        "description"
       ]
     }
+  ],
+  "conflicts": [
+    "ČT profil Orchestru Bissext uvádí premiéru na statku v červenci 1986; přesnější datum 21. 6. 1986 je doloženo primárním koncertním archivem MCH Bandu a pamětnickým kontextem Antirockfestu. Rozpor je zachován v poznámce, ale datum eventu vychází z přesnějšího dobového koncertního archivu."
   ]
 }
