@@ -296,3 +296,12 @@ Zdroje:
 - Paměť národa – Jan Soldán: https://www.pametnaroda.cz/cs/soldan-jan-20170703-0
 
 Produkční import neproveden.
+
+
+## Elektrická svině – koncertní síť 1983–1989 (2026-12-05)
+
+- **Event 000879 – Vlnobytí ’83, Olomouc-Černovír**: rok a místo potvrzuje ČT Bigbít; účinkovali Elektrická svině 000913, MCH Band 000183 a Precedens 000238. Přesný den a konkrétní sál nejsou doloženy. ČT uvádí také další koncert Elektrické svině v Černovíru roku 1983 s Marno Union; není jisté, zda jde o samostatnou akci.
+- **Event 000155 – Vlnobytí ’88**: doplněna Elektrická svině podle ČT Bigbít.
+- **Event 000713 – Chotěnice, květen 1989**: doplněna Elektrická svině; oficiální chronologie Našrotu ji jmenuje mezi účinkujícími, ČT Bigbít potvrzuje identitu a vystoupení v Chotěnicích.
+- Dělnický dům v Černovíru zůstává samostatnou doloženou venue kandidaturou; není přiřazen k eventu 000879, protože konkrétní sál Vlnobytí ’83 nebyl nalezen.
+- Counters: band 915, venue 198, event 879, tour 7. Produkční import neproveden.
