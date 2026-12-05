@@ -4,7 +4,7 @@
   "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
   "domain": "nasrot.cz",
   "reliability": "primary_artist_archive",
-  "note": "Našrot vystoupil na Woodstocku ve Svojšicích v červnu 1993. Oficiální chronologie jmenuje mezi dalšími účinkujícími Jolly Joker & P.B.U. a Money Factor; Money Factor zatím nemá ověřený profil v katalogu.",
+  "note": "Našrot vystoupil na Woodstocku ve Svojšicích v červnu 1993. Oficiální chronologie jmenuje Jolly Joker & P.B.U. a Money Factor; identitu Money Factor potvrzuje československá hudební databáze a profil je veden jako 000876.",
   "links": [
     {
       "entity_type": "event",
@@ -28,6 +28,16 @@
       "id": "000816",
       "fields": [
         "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000876",
+      "fields": [
+        "name",
+        "country",
+        "genres",
+        "description"
       ]
     }
   ]
