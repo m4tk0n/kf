@@ -1,0 +1,40 @@
+{
+  "type": "venue",
+  "title": "RC Vagon – Havlíčkův Brod",
+  "url": "https://techno.cz/party/13872/highland-beats/openinfo%3A2620/show%3Areport",
+  "domain": "techno.cz",
+  "reliability": "venue_listing_and_promoter_archive",
+  "note": "Techno.cz uvádí adresu Vagon 5. května 817, 580 01 Havlíčkův Brod. Archiv Cecek Records potvrzuje koncerty ve Vagonu v roce 1999, včetně 3. 6. 1999; lokální archiv z roku 2002 uvádí program klubu.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000186",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000681",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000684",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
