@@ -72,3 +72,11 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Omezení: žádný z těchto tří pramenů v dostupném popisu neurčuje konkrétní den. Proto Majklův strýček 000020 a Už jsme doma 000022 zůstávají v eventu 000006 (1. 4.) jako scheduled; Modrý tanky 000024 nejsou k jednodennímu eventu připojeny. F.P.B. 000019 zůstává scheduled; jeho skutečné vystoupení 1988 nebylo doloženo.
 - Změněné soubory: profily band 000020 a 000022 (doplněn přesný rozsah nových důkazů a zdroje); vytvořen `rockfest-1988-tvrde-jadro.md`; aktualizován checkpoint, WORK-LOG, REPAIR-LOG a status. Žádné nové ID, žádná změna event lineup/index/counter.
 - Další krok: přímé získání a čtení Melodie 6/1988, s. 10–11, a Profilů Rockfestu 88; pak rekonstrukce programu 2.–3. 4. 1988.
+
+## Krok 24 – Přepis sobotního programu Rockfestu 1988 a dohledání zpravodaje
+- Datum: 2026-12-05
+- Záměr: pokračovat rekonstrukcí programu Rockfestu 1988 a ověřit dobové tiskoviny.
+- Provedeno: zobrazen plakát na s. 175 publikace ÚSTR (PDF s. 176). Přepsán celý program soboty 2. 4. 1988 ve čtyřech sálech; festival začínal v 17:00. Plakát uvádí i pátek 1. 4., ale na zobrazené straně neobsahuje nedělní program 3. 4.
+- Zjištění: nalezena fotografie titulní strany Zpravodaje Rockfestu ’88; záhlaví potvrzuje termín 1.–3. 4. 1988 a prostory Palác kultury a Lucerna. Studie Lucie Markové (MEMO 2019/2) cituje konkrétní strany dobového zpravodaje: s. 1 Milan Teplý, s. 2 Krásné nové stroje, s. 4 VZ, s. 6 Tři sestry a Garuda, s. 10 Petr Dvořák.
+- Změněné soubory: `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Žádné entity, ID, event lineupy, indexy ani counters se neměnily.
+- Další krok: získat celý Zpravodaj a ověřit nedělní program 3. 4.; poté vytřídit sobotní kapely relevantní pro punkovou/alternativní síť.
