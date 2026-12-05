@@ -1,70 +1,52 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "ps-naterova-hmota-domecek-1986-jaromer-1985-20261205-22",
+    "transaction_id": "hradek-u-horic-naterova-hmota-may-1988-event-20261205-23",
     "prepared_at": "2026-12-05",
-    "operation": "create_naterova_hmota_profile_domecek_1986_and_jaromer_1985_events",
+    "operation": "record_naterova_hmota_performance_at_hradek_u_horic_may_1988",
     "entity_types": [
-      "band",
-      "venue",
-      "event"
+      "event",
+      "band"
     ],
     "reserved_ids": {
-      "band": [
-        "000029"
-      ],
-      "venue": [
-        "000009"
-      ],
+      "band": [],
+      "venue": [],
       "event": [
-        "000018",
-        "000019"
+        "000020"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/band/cz/n/000029_naterova-hmota.json",
-      "json/venue/cz/000009_domecek-horni-pocernice.json",
-      "json/event/cz/1985/12/1985-12-xx_000018_naterova-hmota-jaromer.json",
-      "json/event/cz/1986/09/1986-09-xx_000019_ps-fpb-naterova-hmota-domecek.json"
+      "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce-hradek-u-horic.json",
+      "json/band/cz/n/000029_naterova-hmota.json"
     ],
     "index_files": [
-      "json/index/indexb_cz_n.json",
-      "json/index/indexv_cz.json",
-      "json/index/indexe_cz_1985.json",
-      "json/index/indexe_cz_1986.json"
+      "json/index/indexe_cz_1988.json"
     ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Event 000019 -> F.P.B. 000019 (performed; billing order unknown).",
-      "Event 000019 -> P.S. 000028 (performed; two-song guest appearance between the two main bands).",
-      "Event 000019 -> Nátěrová hmota 000029 (performed; billing order unknown).",
-      "Event 000019 -> Domeček 000009 (historical Domeček, Votuzská 322/12, Praha-Horní Počernice).",
-      "Event 000018 -> Nátěrová hmota 000029 (performed; Jaroměř, late December 1985; venue unknown)."
+      "Official Našrot history states an underground event in Hrádek u Hořic in May 1988 and explicitly lists Nátěrová hmota among bands that appeared.",
+      "Create event 000020 with month precision 1988-05-xx, city Hrádek u Hořic, venue_id=null because exact venue is unknown.",
+      "Link Nátěrová hmota 000029 as performed.",
+      "Record other source-listed acts in lineup_note only until their identities/profiles are verified: Našrot, Kmitací Adaptér, Záře, Hudební Hluch, Naše Žití Visí na Vlásku, Gumovej Knedlík. Křečové žíly were expected but did not appear; do not mark performed."
     ],
     "checklist": {
-      "verify_legacy_dossiers_and_identity": true,
-      "verify_source_conflict": true,
-      "create_naterova_hmota_profile": true,
-      "create_domecek_venue": true,
-      "create_jaromer_1985_event": true,
-      "create_domecek_1986_event": true,
-      "update_band_index": true,
-      "update_venue_index": true,
-      "update_event_indexes": true,
-      "reserve_counters": true,
-      "read_back_and_validate": true,
-      "update_status": true,
-      "update_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_repair_log": true,
-      "final_commit": true
+      "verify_source": false,
+      "verify_event_not_existing": false,
+      "create_event": false,
+      "update_naterova_profile": false,
+      "update_event_index": false,
+      "update_counters": false,
+      "update_status": false,
+      "update_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_repair_log": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "Five verified graph edges. Reconcile legacy dossier IDs 000213/000259/000088 as retired identifiers only; do not reuse or rewrite json/source archives. PNBO records a late-Dec 1985 premiere in Jaroměř; pisnicky-akordy.cz claims first gig in Dec 1984 in Dobruška. Record only the source-backed 1985 performance, leave the first-concert dispute unresolved, and do not create an unverified 1984 event. P.S. played two songs between the two main acts at Domeček; main-act order is unknown. The exact Jaroměř venue is unknown.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back verified band 000029, venue 000009, events 000018 and 000019, and indexes indexb_cz_n, indexv_cz, indexe_cz_1985 and indexe_cz_1986. Five graph edges resolve: event 000018→band 000029; event 000019→F.P.B. 000019, P.S. 000028, Nátěrová hmota 000029 and Domeček 000009. Counters and status both 29 bands, 9 venues, 19 events, 0 tours. Legacy source dossiers retain retired IDs 000213, 000259 and 000088; no active record reuses them and source archives were not modified. The first-concert dispute (Dobruška 12/1984 vs Jaroměř 12/1985) remains unresolved; event 000018 is not marked as definitive debut. P.S. two-song guest appearance and unknown main-act billing order preserved. Production import=false."
+    "notes": "Only Nátěrová hmota is linked as an existing profile. Other performer names are recorded as unresolved participants in lineup_note, not assigned fabricated band IDs. No venue ID; exact location unknown."
   },
   "last_completed": {
     "transaction_id": "ps-naterova-hmota-domecek-1986-jaromer-1985-20261205-22",
