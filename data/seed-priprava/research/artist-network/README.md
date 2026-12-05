@@ -1601,7 +1601,10 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.nas
 ### Další přesné pokračování
 1. Leden 1999: Našrot podle primární chronologie nemá doložené koncerty; pracuje na novém materiálu. Nezakládat event bez dalšího pramene.
 2. Únor–březen 1999: ověřit, zda se konaly koncerty; kapela měla personální a zkušební pauzu.
-3. Duben 1999: koncert v Roztěži u Kutné Hory s X-Raid, P.S.P. a The Happy Pischcots; dohledat datum, venue a profily nových kapel.
+3. Srpen 1999: koncert v Roztěži u Kutné Hory s X-Raid, P.S.P. a The Happy Pischcots; dohledat datum, venue a profily nových kapel.
 4. Pokračovat chronologicky do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
+
+
+**Oprava checkpointu 1999:** Roztěžský festival (event 000675) patří podle pořadí odstavců v primární chronologii do **srpna 1999**, nikoli do dubna. Datum a areál zůstávají neznámé. Opraven event, cesta souboru, index 1999, source dossier a profily účinkujících. Předchozí dubnové zařazení bylo chybné.
