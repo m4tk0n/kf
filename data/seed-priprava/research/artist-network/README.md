@@ -2785,3 +2785,21 @@ Aktivní event po resetu katalogu je **000023**, nikoli historické ID 000876 uv
 ### Další přesné pokračování
 
 Pokračovat přes **Orchestr Bissext 000054 / É Ucho Debil Accord Band**: ověřit předchozí programy a kazetové záznamy, vystoupení v Žatci a další doložená místa; následně propojit Hally Belly **000053** a Starou dobrou ruční práci **000048** přes Kamenec, Oskavu a Služetín 1987. Poté pokračovat Posádkovou hudbou Marného Slávy **000043** přes Věrovany a Křečovými žilami **000036** přes sérii Pod tou strážní věží.
+
+
+## Dokončená větev – Mrtvý miminka / Plexis / Zastávka Mileč / A 64 (1984–1985)
+
+- **Mrtvý miminka 000057**, **Plexis 000058**, **Zastávka Mileč 000059** a **A 64 000060** mají samostatné aktivní profily; aliasy raných názvů jsou vedeny u jedné identity, nikoli jako duplicitní kapely.
+- Event **000032**: Punková svatba ve Slunečné, září 1984; Mrtvý miminka, Plexis a Zastávka Mileč. Přesná budova není identifikována.
+- Event **000033**: Kladno, říjen 1984; A 64, Plexis a Mrtvý miminka. Dobový název prostoru „Divadelní klub“ není dostatečný pro vytvoření venue profilu.
+- Event **000034**: punková akce ve Staré Lysé, rok 1985; Mrtvý miminka, Plexis a Radegast. F.P.B. zůstává mimo potvrzený line-up kvůli rozporu pramenů.
+- Při souběžném zápisu došlo ke kolizi původně rezervovaných event ID 000029–000031. Tato ID byla vyřazena a pro tři nové akce použita ID **000032–000034**. Indexy 1984 a 1985 obsahují pouze nové cesty; staré duplicitní soubory byly odstraněny.
+- Aktivní katalog po opravě: **60 kapel, 15 míst, 31 akcí, 0 turné**. Counters používá nejvyšší přidělená ID **60/15/34/0**; event ID 29–31 se již nesmí znovu použít.
+
+## Rozšířená rešerše – Orchestr Bissext 000054
+
+- Profil 000054 doplněn podle ČT Bigbít, ÚSTR a Paměti národa: první vystoupení É Ucho Debil Accord Band ve Velichově před Vánocemi 1980, koncert v Javornici v lednu 1984, sedm koncertů od roku 1983 pod původním názvem, šestnáct koncertů Orchestru Bissext do listopadu 1989 a ukončení původní činnosti v létě 1990.
+- Záznam Musicbase identifikuje poslední koncert 13. 6. 1990 v Baráčnické rychtě v Lounech; nové místo je **000015**. Adresa nebyla domýšlena.
+- USTR popisek fotografie potvrzuje Orchestr Bissext na parníku Vokna v Praze v roce 1988. Možná souvislost s Chromkovým koncertem na parníku (event 000002) zůstává neprokázaná; kapela proto není přidána do line-upu.
+- Pokus o založení tří eventů Orchestru Bissext narazil na rezervovaná ID 000029–000031; tyto soubory byly odstraněny. Události se založí znovu až po uzavření transakce Mrtvý miminka, s novými ID **000035–000037**. Venue 000015 a aktualizace profilu 000054 zůstávají zachovány.
+- Další přesné pokračování: založit eventy Velichov 1980, Javornice 1984 a Baráčnická rychta 1990; poté prověřit Fecal Tank Studio, Guten Tag, Požár mlýna a propojení přes Hally Belly, Starou dobrou ruční práci a Posádkovou hudbu Marného Slávy.
