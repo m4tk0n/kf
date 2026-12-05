@@ -1,0 +1,63 @@
+{
+  "type": "band",
+  "title": "Eternal Fire – Sokolov 1994, původ ve Svobodném Slovu a koncert s 108",
+  "url": "https://bandzone.cz/eternalfire?at=info&mainTabs-postList-pg=1",
+  "domain": "bandzone.cz",
+  "reliability": "primary_retrospective",
+  "note": "Vlastní historie kapely uvádí založení Radkem Laurinem v Sokolově roku 1994 po rozpadu Svobodného Slova 000216, původní sestavu a desítky koncertů v ČR, Německu a Polsku. Zmiňuje také společný koncert s americkou HC kapelou 108 000786 v pražském klubu 007 Strahov 000101. Přesné datum koncertu není uvedeno. Kapela byla na konci roku 1995 odložena k ledu a obnovena roku 2002.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000785",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000216",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000786",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000101",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000776",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesné datum společného koncertu s 108 není v dostupných pramenech uvedeno; event se nezakládá."
+  ]
+}
