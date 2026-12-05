@@ -1,13 +1,3 @@
-## Krok 38 – Finální read-back, zdrojové URL a opravy profilu
-- Datum: 2026-12-05
-- Provedeno: znovu načteno všech osm nových band profilů, event 000020 a 000021, indexy G/H/K/M/N/Z a event indexy 1986/1988, counters, status a dokumentace. Všechny entity parsují jako JSON, identity_id odpovídá ID, line-up eventu 000020 odkazuje na existující profily a event 000021 na Hudební hluch 000031.
-- Opraveny URL ČT Bigbít pro Hudební hluch, Naše žití a Maamu na kanonické cesty s /ceskoslovensko/. Profil Maamy doplněn o skutečnost, že nikdy veřejně nekoncertovala a její „koncerty“ byly zvukové happeningy. Profil Našrotu zpřesněn: kapelu založili Hraboš a Martha v březnu 1988, Jouza se připojil zhruba o měsíc později; doplněna diskografie do roku 2000. Profil Záře doplněn o Hrádek č. 1 (1985) a č. 2 (1986).
-- Kontrola katalogu: aktivní strom 37 band / 9 venue / 21 event; žádné duplicitní aktivní ID. Event 000020 má sedm potvrzených účinkujících, Hrádek u Nechanic; stará cesta s variantou Hrádek u Hořic odstraněna. Event 000021 je pouze roční záznam z Rožnova, bez vymyšleného dne či venue.
-- Counters a status se shodují: band=37, venue=9, event=21, tour=0. Status.json byl zapsán až po validaci ostatních souborů. WRITE-STATE byl po závěrečném read-backu uzavřen jako committed. Produkční import neproveden.
-
-
-
-
 ## Krok 39 – Jankova svatba v aktivním staging katalogu
 - Datum: 2026-12-05
 - Audit před zápisem: poslední commit před novou transakcí byl 81f7dc14ce42097f4687ec20f0ec79f0b4d0ca0e; předchozí WRITE-STATE byl committed; counters/status 37/9/21/0; cílová ID 000038–000047, venue 000010 a event 000022 nebyla obsazena. Legacy zdrojové ID 000859 a 000901–000906 nebyla použita.
@@ -18,6 +8,7 @@
 - Změněné soubory: 10 band JSON, 1 venue JSON, 1 event JSON, 8 band indexů (včetně nového A), venue index CZ, event index CZ 1986, counters, profil Hudebního hluchu, výzkumný dossier, checkpoint, WORK-LOG a REPAIR-LOG. Status.json bude zapsán jako poslední datový soubor po read-backu.
 - Nový stav po zápisu: counters 47/10/22/0. Produkční import neproveden.
 - Další větev: samostatná svatba Romana Moravce v Obědném 8. 11. 1986 a možné další koncerty v Obědném; porovnat s ABS jednotkou 1539 bez předčasného sloučení.
+
 
 
 
@@ -32,6 +23,7 @@
 - Aktivní katalog se nemění: 47 kapel, 10 míst, 22 akcí, 0 turné. Žádné nové ID. Produkční import neproveden.
 
 
+
 ## Krok 41 – Ověření line-upu svatby Romana Moravce a oprava předběžného závěru
 - Datum a čas: 2026-12-05 14:11 CET
 - Povinný audit před pokračováním: poslední Git commit 82936731d3be9a07a62f544684ee9324b647c92e; WRITE-STATE committed; counters/status 47/10/22/0. Aktivní Git tree: 47 band, 10 venue, 22 event; ID v aktivních názvech souborů jedinečná. Band indexy obsahují 47 položek bez duplicit uvnitř typu; roční event indexy 22 položek; venue indexy 10. Kontrola všech 22 event souborů potvrdila unikátní event ID. Žádné nové katalogové ID zatím rezervováno.
@@ -42,6 +34,7 @@
 - Individuální veřejné dotazy na eBadatelna/ABS pro šest kapel (Stará dobrá, Absolutní bezedno, Elektrická svině, Zlínská dlažba, Otřes, Hally Belly) nevrátily další jednoznačné jmenné záznamy. ABS AKR 36, inv. jednotka 1539, obsahuje „Hali Beli“, Starou dobrou ruční práci a Otřes z Rožnova, ale bez data/názvu akce; nepoužívá se jako samostatný důkaz účasti na svatbě. Přímý fulltext eBadatelny a studium kartonu 208 zůstávají otevřené.
 - Legacy source dossier ID 000876 a band IDs 000229, 000892, 000912–000915 jsou z předchozího katalogu; zůstávají jen archivními odkazy, nikoli aktivními ID. Aktivní katalog se zatím nemění. Produkční import neproveden.
 
+
 ## Krok 42 – Aktivní staging zápis svatby Romana Moravce
 - Datum a čas: 2026-12-05 14:11 CET
 - Založeny aktivní profily: Stará dobrá ruční práce 000048, Absolutní bezedno 000049, Elektrická svině 000050, Zlínská dlažba 000051, Otřes (Rožnov pod Radhoštěm) 000052 a Hally Belly 000053. U Zlínské dlažby a Otřesu zůstávají neznámé údaje null; žádné město ani sestava nebyly odvozeny z názvu. Roman Řeřicha nemá profil kapely, protože jde o osobu.
@@ -50,3 +43,10 @@
 - Aktualizován profil Brix Bar Band 000039; vytvořeny/aktualizovány band indexy A/E/H/O/S/Z a event index CZ 1986. Venue 000010 zůstává beze změny.
 - Counters rezervovány na 53/10/23/0; status.json zůstává 47/10/22/0 a čeká na poslední zápis po dokumentaci.
 - Read-back všech šesti profilů, eventu, Brix profilu a sedmi dotčených indexů prošel. Aktivní Git tree 53 band / 10 venue / 23 event / 0 tour; žádné duplicitní ID v rámci typů. Všechny nové entity mají zdroje, bez pole members; event má osm položek line-upu a sedm unikátních band_id. Produkční import neproveden.
+
+## Krok 43 – Závěrečný read-back a uzavření transakce
+- Datum a čas: 2026-12-05 14:11 CET
+- Po dokončení dokumentace byl jako poslední datový soubor zapsán status.json. Zpětné načtení potvrzuje completed 53/10/23/0 a shodu s counters.json 53/10/23/0.
+- Závěrečný aktivní Git tree: 53 band, 10 venue, 23 event, 0 tour; žádné duplicitní ID v rámci typů. Indexy pokrývají 53 kapel, 23 akcí a 10 míst; nové indexové položky A/E/H/O/S/Z a CZ 1986 jsou právě jednou.
+- Znovu ověřeny profily 000048–000053, event 000023, Brix Bar Band 000039, venue 000010, dotčené indexy, counters a status. Event má 8 účinkujících: 7 band_id a Roman Řeřicha bez band_id; žádné duplicitní vazby. Všechny nové entity mají zdroje, žádný profil nemá pole members.
+- WRITE-STATE bude uzavřen jako committed po zápisu tohoto kroku a závěrečném ověření journalu. Produkční import neproveden.
