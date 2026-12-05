@@ -1,46 +1,81 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "hnf-band-000001-20261205-01",
-    "prepared_at": "2026-12-05T11:32:00+01:00",
-    "operation": "create_band_profile",
-    "entity_type": "band",
-    "reserved_ids": [
-      "000001"
+    "transaction_id": "hnf-concert-network-20261205-01",
+    "prepared_at": "2026-12-05T12:15:00+01:00",
+    "operation": "create_hnf_concert_network",
+    "entity_types": [
+      "band",
+      "venue",
+      "event"
     ],
+    "reserved_ids": {
+      "band": [
+        "000002",
+        "000003"
+      ],
+      "venue": [
+        "000002",
+        "000003",
+        "000004"
+      ],
+      "event": [
+        "000003",
+        "000004",
+        "000005",
+        "000006",
+        "000007",
+        "000008",
+        "000009"
+      ]
+    },
     "entity_files": [
-      "json/band/cz/h/000001_hnf.json"
+      "json/band/cz/m/000002_masomlejn.json",
+      "json/band/cz/b/000003_burinky-ii.json",
+      "json/venue/cz/000002_palac-kultury.json",
+      "json/venue/cz/000003_palac-lucerna-velky-sal.json",
+      "json/venue/cz/000004_klub-zalak.json",
+      "json/event/cz/1985/xx/1985-xx-xx_000003_zborna-1985.json",
+      "json/event/cz/1986/10/1986-10-04_000004_10-let-punku.json",
+      "json/event/cz/1987/xx/1987-xx-xx_000005_rockfest-1987.json",
+      "json/event/cz/1988/xx/1988-xx-xx_000006_rockfest-1988-tvrde-jadro.json",
+      "json/event/cz/1988/12/1988-12-03_000007_rock-bilance-88.json",
+      "json/event/cz/1988/12/1988-12-11_000008_posledni-koncert-hnf.json",
+      "json/event/cz/1988/xx/1988-xx-xx_000009_live-brno-musilka.json"
     ],
     "index_files": [
-      "json/index/indexb_cz_h.json"
+      "json/index/indexb_cz_b.json",
+      "json/index/indexb_cz_m.json",
+      "json/index/indexv_cz.json",
+      "json/index/indexe_cz_1985.json",
+      "json/index/indexe_cz_1986.json",
+      "json/index/indexe_cz_1987.json",
+      "json/index/indexe_cz_1988.json"
     ],
     "counter_file": "counters.json",
-    "expected_links": [],
+    "expected_links": [
+      "Events 000003–000009 each link HNF band 000001.",
+      "Event 000008 additionally links Masomlejn 000002 and Buřinky II 000003.",
+      "Events 000005 and 000006 link to Palác kultury venue 000002.",
+      "Event 000007 links to Palác Lucerna – Velký sál venue 000003.",
+      "Event 000008 links to Klub Žalák venue 000004.",
+      "Event 000009 records Brno / Musilka as a venue-name lead only; venue_id remains null pending exact venue identity."
+    ],
     "checklist": {
-      "reserve_counter": true,
-      "create_entity": true,
-      "update_index": true,
-      "read_back_entity": true,
-      "read_back_index": true,
-      "validate_sources": true,
-      "update_status": true,
-      "update_checkpoint": true,
-      "final_commit": true
+      "reserve_counters": false,
+      "create_band_profiles": false,
+      "create_venue_profiles": false,
+      "create_event_records": false,
+      "update_indexes": false,
+      "read_back_entities": false,
+      "validate_links_and_sources": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_status": false,
+      "final_commit": false
     },
-    "notes": "Rebuilt staging catalogue: historical ID 000175 remains only in preserved legacy source dossiers; current band sequence was reset to 0 and no current band profile/index exists. New active catalogue ID is 000001.",
-    "validation": {
-      "entity_id": "000001",
-      "entity_path": "json/band/cz/h/000001_hnf.json",
-      "entity_blob": "8446b65a88f5498360d53dfaa66da3185b84fe70",
-      "index_path": "json/index/indexb_cz_h.json",
-      "index_blob": "47555e4147dd77a91856b417c5468799b7bed01e",
-      "counter_band": 1,
-      "sources": 7,
-      "discography_items": 14,
-      "checks": "JSON parse; type/id/identity_id match; no members field; index contains exactly one matching entry; counter includes reserved ID; all source entries embedded."
-    },
-    "committed_at": "2026-12-05T11:38:00+01:00"
+    "notes": "All IDs are from the rebuilt staging sequences, checked against current active catalogue files and indexes. Legacy IDs in json/source are archival and are not active links. Date precision remains year-only or unknown wherever sources do not support a day. No production import."
   },
   "last_completed": {
     "transaction_id": "hnf-band-000001-20261205-01",
