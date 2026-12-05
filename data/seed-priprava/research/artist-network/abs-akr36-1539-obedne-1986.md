@@ -44,3 +44,13 @@ Kniha *Komunistická strana versus mládež, léta osmdesátá*, s. 364–365 (P
 - Klikotoč a VONS/Paměť národa datují svatbu na 8. 11. 1986; kniha uvádí 9. 11. 1986. Mikšík popisuje zásah kolem půlnoci. Rozpor zůstává zachován.
 - Legacy event ID 000876 a legacy band IDs 000229, 000892, 000912–000915 jsou archivní identifikátory předchozího katalogu. V aktivním staging katalogu budou použita ID podle aktuálních counters; staré ID se nepřenášejí jako aktivní vazby.
 - ABS AKR 36, jednotka 1539, zůstává samostatným inventárním regestem; jeho datum a přesná identita akce nejsou potvrzeny. Přímé studium kartonu 208 a fulltext eBadatelny zůstávají otevřené.
+
+
+## Aktivní staging – převod potvrzené svatby Romana Moravce
+
+- Aktivní event **000023**: Svatba Romana Moravce, Obědné, 8. 11. 1986, venue 000010. Line-up sedm kapel + Roman Řeřicha jako osoba.
+- Aktivní profily: Stará dobrá ruční práce 000048, Absolutní bezedno 000049, Elektrická svině 000050, Zlínská dlažba 000051, Otřes z Rožnova 000052 a Hally Belly 000053; Kilashica Band je Brix Bar Band 000039.
+- Hally Belly jsou potvrzeni přípisem Antonína Mikšíka z 21. 5. 2020, citovaným v knize *Komunistická strana versus mládež, léta osmdesátá*, s. 365; při zásahu právě hráli.
+- Klikotoč/VONS/Paměť národa uvádějí 8. 11.; kniha uvádí 9. 11. Mikšík popisuje zásah kolem půlnoci. Aktivní event zachovává 8. 11. a rozpor.
+- Legacy event 000876 a legacy band IDs 000229/000892/000912–000915 jsou archivní identifikátory předchozího katalogu; aktivní záznamy používají současná staging ID 000023 a 000048–000053.
+- Inventární jednotka ABS 1539 zůstává oddělená od konkrétní svatby; její regest neuvádí den ani název akce. Přímé studium kartonu 208 a fulltext eBadatelny zůstávají otevřené.
