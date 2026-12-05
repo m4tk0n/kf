@@ -1696,3 +1696,17 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.mem
 3. Pokračovat chronologicky do 31. 12. 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.zonaa.sk/koncerty.html ; https://www.zonaa.sk/kapela.html ; https://www.zlutak.cz/ .
+
+
+### Našrot 1999 – prosinec (event 000690)
+- **Praha–Vinárna U Sudu, prosinec 1999 – event 000690:** velmi hlasitý koncert Našrot + Plexis **000037**. Primární chronologie Našrotu, fotografický archiv Petra Hrabalika a koncertní archiv Plexis potvrzují koncert v prosinci 1999; přesný den není doložen.
+- Založeno venue **Vinárna U Sudu 000189**, adresa Vodičkova 677/10, Praha 1. Aktualizovány profil a source dossier Našrot **000207**, event a venue source dossiers a indexy venue CZ a event CZ/1999. Counters: band **851**, venue **189**, event **690**, tour **5**. Produkční import neproveden.
+
+### Další pokračování – rok 2000
+1. Duben: Znojmo, Pardubice a festival Nové Veselí u Žďáru nad Sázavou (Zabloudil, N.O.A., Mashy Muxx, Klafárek). Ověřit data, venues a kapely.
+2. Červen: „15 let souboru kreténů“ (Tři sestry, Divokej Bill, Plexis, Visací zámek, Hagen Baden), festival Branišovice (-123min, Kashmir 9:41, Kurtizány z 25. Avenue, Arakain, Psí vojáci, Dust, M. Pavlíček & Big Heads) a domácí koncert v Havlíčkově Brodě s Post It, Kurtizánami a Oxidem.
+3. Červenec: Chodov s EsQmeq a Short Time; Našrot nahrává album The Mirror & The Mask.
+4. Listopad: minifestiválek Chotusice (T.H.C., Nenie, Navzdory) a křest alba 25. 11. v Rock Café.
+5. Prosinec: Hradec Králové, domácí křest ve Vagonu a Chrudim s Chocolate Jesus.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.memoryofnations.eu/cs/hrabalik-petr-1962 ; https://plexis.ic.cz/koncerty.htm ; https://prague.eu/cs/objevujte/vinarna-u-sudu/ .
