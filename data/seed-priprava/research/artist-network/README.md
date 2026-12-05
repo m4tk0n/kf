@@ -2172,3 +2172,11 @@ Dohledat úplnější line-up svatby Romana Moravce z dobových záznamů a foto
 
 ### Další pokračování
 Prověřit koncertní historii Elektrické svině a Absolutního bezedna mimo Obědné; dohledat sestavy Zlínské dlažby a Otřesu; oddělit „Duševní deprese – Otřes“ od rožnovského Otřesu, pokud se najde další pramen. Poté pokračovat přes Povinnou slepotu a Hally Belly k dalším akcím v Obědném, Oskavě a Libině v letech 1986–1987.
+
+
+## Doplnění line-upu svatby Romana Moravce (2026-12-05)
+
+- Event **000876** má nyní line-up rekonstruovaný podle katalogu Klikotoč Records k nahrávce **„Dnes v Obědném je svatba“** a poznámky 525 v práci Lukáše Haberlanda: **Roman Řeřicha** (sólový výstup, nikoli profil kapely), **Krokodýl / Brix Bar Band 000900**, **Zlínská dlažba 000912**, **Stará dobrá ruční práce 000229**, **Absolutní bezedno 000915**, **Elektrická svině 000913**, **Duševní otřes / Otřes z Rožnova 000914**. Hally Belly 000892 zůstávají potvrzeny nezávislým svědectvím Antonína Mikšíka.
+- Nové profily **000912 Zlínská dlažba**, **000913 Elektrická svině**, **000914 Otřes (Rožnov pod Radhoštěm)** a **000915 Absolutní bezedno** mají source dossiers a jsou zahrnuty v písmenných indexech. Původ Zlínské dlažby není odvozen z názvu; profil zůstává bez města. Roman Řeřicha není zakládán jako kapela.
+- Rozpor v datu svatby (8. 11. proti 9. 11. v práci Haberlanda) zůstává otevřený; 8. 11. potvrzuje VONS, Klikotoč i Paměť národa.
+- Po auditu stromu jsou nejvyšší ID **band 915, venue 198, event 878, tour 7**. Produkční import neproveden.
