@@ -631,3 +631,23 @@ Uživatelský pokyn: pokračovat v tvorbě databáze kapel napříč historický
 3. Procházet historické kapely i mimo punk: nová vlna, underground, rock, hardcore a další žánry do roku 2000. Nezakládat akce jen kvůli doplnění profilu; koncertní vazby vytvářet až při dostatečném doložení.
 
 Counters po této dávce: band **678**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
+
+
+
+## Rozšíření jihočeské sítě – underground, punk a folk-rock (2026-12-05)
+
+Druhá dávka pokračuje v databázi kapel napříč žánry; nejde o výzkum jednoho data ani o vytváření akcí za každou cenu.
+
+- **000679 – Troglodyt (České Budějovice):** založen kolem roku 1979, progresivní/underground rock, rocková opera *Ab Incunabulis*, proměny sestav, vítězství Rockové ligy v lednu 1987 a konec původní etapy v roce 1994. Založen samostatný profil a source dossier. Personální/regionální návaznost na Holomráz 000103 je zaznamenána bez záměny identit.
+- **000680 – Třetí doba (České Budějovice):** punková kapela od roku 1988, doložené demo a živé nahrávky z roku 1991. Profil zachycuje předchůdce Juniperus Pungens / Za ostnatým drátem a přechod části sestavy po roce 1992 do projektu Holá doba; Holá doba zatím není samostatně založena, dokud nebude ověřena hranice identity. Personální vazba na Holomráz 000103 doplněna.
+- **000681 – Odstup (Tábor):** částečný profil táborské „depresivní“ undergroundové skupiny z komunity Jiřiny Zemanové. ČT Bigbít zatím poskytuje pouze stručnou zmínku; sestava, přesná léta, nahrávky a koncerty zůstávají neznámé.
+- **000682 – Spolektiv (České Budějovice):** folk-rocková skupina založená v dubnu 1988 studenty Pedagogické fakulty; doložena raná sestava, rozšíření kapely, Porta 1993, album z roku 1994 a rozpad v roce 1995.
+- Doplňující průřezový seznam: Zelení kanibalové 000215 a Holomráz 000103 již existují; nebyly duplikovány. Troglodyt, Třetí doba, Odstup a Spolektiv mají samostatné source dossiers. U Odstupu je negativní nález omezen na rozsah veřejně dohledaných zdrojů, nikoli na ABS/eBadatelnu.
+
+### Další pokračování
+
+1. Rozšířit českobudějovickou a jihočeskou síť přes Troglodyt, Holomráz, Grapefruit Dead, Rang'n'roll, Třetí dobu, Juniperus Pungens/Za ostnatým drátem, Holou dobu a související skupiny; ověřovat, které názvy označují samostatné identity a které personální fáze.
+2. Dohledat další prameny k Odstupu a táborské komunitě kolem Jiřiny Zemanové; teprve poté doplnit sestavu, nahrávky a případné akce.
+3. Pokračovat i mimo punk a underground – folk, folk-rock, nová vlna, rock a hardcore – vždy s kontrolou existujících indexů a profilů.
+
+Counters po této dávce: band **682**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
