@@ -1547,3 +1547,17 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.ces
 4. Pokračovat chronologicky do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.ireport.cz/clanky/interpreti/minus123minut ; https://www.hudebniskupiny.cz/hc3 ; https://www.radiobeat.cz/cs/178/18690/hc3/ ; https://satisfucktion.cz/ ; https://www.czechmusic.net/band.php?id=1813-Satisfvcktion&lang=CZ .
+
+
+### Našrot 1998 – září (eventy 000663–000664)
+- **Havlíčkův Brod, září 1998 – event 000663:** vystoupení v rámci akce „Týden duševního zdraví“ s Našrot, Perpetuum Debile **000821** a skupinou „Na pitevním poli“. Poslední název je v primárním prameni bez dalšího popisu; zatím nemá band ID a není spojován s žádným jiným projektem. Přesný den a venue nejsou doloženy.
+- **Velké Meziříčí, září 1998 – event 000664:** samostatný koncert Našrotu. Přesný den, venue a další účinkující nejsou doloženi.
+- Aktualizovány profily Našrot **000207** a Perpetuum Debile **000821**, source dossier Našrot a index CZ/1998. Žádné nové band ID ani venue nebylo přiděleno. Counters: band **835**, venue **185**, event **664**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Říjen 1998: Pardubice s předkapelou Psychic Attack a Čelákovice, kde poprvé zazněla „I'm Free“. Dohledat přesná data a kluby.
+2. Listopad 1998: Plzeň (Zima, Gauneři), Znojmo a oslava „10 let Našrot“ v pražském Roxy 26. 11. s GNU, Plexis, Slut a DJ Tráva. Ověřit přesný line-up a nezávislé doklady.
+3. Prosinec 1998: Liberec, Žďár nad Sázavou s Kalisto, Jihlava, Uherské Hradiště a Havlíčkův Brod–Garáž. Rozlišit samostatné koncerty.
+4. Pokračovat chronologicky do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
