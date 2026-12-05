@@ -4,7 +4,7 @@
   "url": "https://www.punk.cz/index.asp?menu=602&record=10894",
   "domain": "punk.cz",
   "reliability": "secondary",
-  "note": "Jediný dosud nalezený konkrétní pramen k identitě Parazitu. Uvádí zakladatele Martina Pazderu a Radka Šimůnka, zánik po odchodu ze základní školy a následnou cestu k Igelitu. Přesná datace, sestava, repertoár, žánr a koncerty nejsou doloženy; profil je proto částečný.",
+  "note": "Jediný dosud nalezený konkrétní pramen k identitě Parazitu. Uvádí zakladatele Martina Pazderu a Radka Šimůnka, zánik po odchodu ze základní školy a následnou cestu k Igelitu. Přesná datace, sestava, repertoár, žánr a koncerty nejsou doloženy; profil je proto částečný. Tentýž profil uvádí další hudební dráhu Radka Šimůnka v Red Devils (nový profil 000670), A 64, Marlene a Garáži.",
   "links": [
     {
       "entity_type": "band",
@@ -17,6 +17,14 @@
     {
       "entity_type": "band",
       "id": "000662",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000670",
       "fields": [
         "name",
         "description"
