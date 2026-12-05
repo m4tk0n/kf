@@ -1,0 +1,32 @@
+{
+  "type": "band",
+  "title": "Ambivalency – profil a koncertní vazba 1996",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Identita je doložena pouze primární koncertní chronologií Našrotu, která kapelu uvádí mezi účinkujícími festivalu v Náměšti nad Oslavou v říjnu 1996. Ostatní biografické údaje zůstávají neověřené.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000815",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000625",
+      "fields": [
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Nezávislé biografické údaje nebyly dohledány; profil je částečný."
+  ]
+}
