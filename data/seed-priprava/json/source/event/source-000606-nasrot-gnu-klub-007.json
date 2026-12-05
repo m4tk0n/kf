@@ -1,0 +1,49 @@
+{
+  "type": "event",
+  "title": "Našrot + Gnu – Klub 007 Strahov, duben 1993",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive_and_contemporary_press_retrospective",
+  "note": "Oficiální chronologie Našrotu uvádí v dubnu 1993 koncert v Praze na 007 společně s Gnu a existenci záznamu „Live Alcoholic Bootleg“. Článek v Rock & Popu z ledna 1994 nezávisle datuje koncert Našrotu v klubu 007 do dubna 1993 a popisuje tehdejší změnu koncertní sestavy. Přesný den není znám.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000606",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000796",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000101",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den koncertu není uveden.",
+    "Článek Rock & Pop potvrzuje dubnový koncert Našrotu v 007, ale společnou účast Gnu dokládá pouze oficiální historie Našrotu."
+  ]
+}
