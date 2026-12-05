@@ -1,0 +1,52 @@
+{
+  "type": "event",
+  "title": "Podzemní koncert na parníku po Vltavě – Jaroslav Chromek",
+  "url": "https://www.pametnaroda.cz/cs/chromek-jaroslav-20170505-0?clipId=57386",
+  "domain": "pametnaroda.cz",
+  "reliability": "primary_oral_history",
+  "note": "Jaroslav Chromek v rozhovoru pro Paměť národa popisuje koncert na parníku plujícím po Vltavě v roce 1987 a výslovně vzpomíná na vystoupení Tří sester. Profil Jaroslava Chromka na Musicbase uvádí na parníku také Starou dobrou ruční práci a Tři sestry. Přesný den a jméno plavidla nejsou doloženy; proto není akce automaticky spojena s Parníkem Vltava 000148, který je potvrzen pro jiný koncert v roce 1985. Na stránce Paměti národa jsou navíc fotografie s popiskem parníku z roku 1988; není jisté, zda jde o tutéž plavbu, nebo další akci, a tato fotografická stopa není slučována s eventem 000881.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000881",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000229",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000223",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pametnaroda.cz/cs/chromek-jaroslav-20170505-0?clipId=57386",
+      "note": "Paměť národa: video a svědectví Jaroslava Chromka o koncertu na parníku po Vltavě v roce 1987; výslovně zmiňuje Tři sestry."
+    },
+    {
+      "url": "https://musicbase.net/chromek",
+      "note": "Musicbase – Jaroslav Chromek: koncert na parníku v Praze v roce 1987, kapely Stará dobrá ruční práce a Tři sestry."
+    },
+    {
+      "url": "https://www.pametnaroda.cz/cs/chromek-jaroslav-1956?clipId=57421",
+      "note": "Fotografické popisky na profilu Jaroslava Chromka uvádějí koncerty na parníku v Praze také v roce 1988; vztah k akci 1987 zůstává nejasný."
+    }
+  ]
+}
