@@ -1,0 +1,33 @@
+{
+  "type": "event",
+  "title": "První vystoupení Troglodytu – zdroj",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2931-troglodyt/",
+  "domain": "ceskatelevize.cz",
+  "reliability": "institutional_secondary",
+  "note": "ČT Bigbít uvádí, že první vystoupení Troglodytu se konalo v červnu 1980 v Srníně na setkání abiturientů. Zdroj neuvádí přesný den ani konkrétní sál; venue proto zůstává null.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000575",
+      "fields": [
+        "title",
+        "date",
+        "country",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000679",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    }
+  ]
+}
