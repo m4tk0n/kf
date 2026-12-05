@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "hnf-drahovce-1987-20261205-04",
     "prepared_at": "2026-12-05T20:10:00+01:00",
@@ -42,8 +42,8 @@
       "validate_links_and_sources": true,
       "update_checkpoint": true,
       "update_work_log": true,
-      "update_status": false,
-      "final_commit": false
+      "update_status": true,
+      "final_commit": true
     },
     "notes": "No exact day, address or further performers are known. Venue profile will explicitly leave street address and historic building continuity unresolved. Production import not performed.",
     "validation": {
@@ -69,7 +69,8 @@
       "production_import": false,
       "final_readback": "Fresh GitHub read-back passed for venue, event, both indexes, counters, checkpoint and work log.",
       "checkpoint_sha": "28eb65209a2e0b40430b0bb5f4d1d8573d2bd910",
-      "work_log_sha": "c6dd51ca98947a34375141db04318284f55b5cb3"
+      "work_log_sha": "c6dd51ca98947a34375141db04318284f55b5cb3",
+      "status_sha": "2ecc233489df655c966c87f4354e94585acdea30"
     },
     "files": [
       {
@@ -88,25 +89,17 @@
         "path": "json/index/indexe_sk_1987.json",
         "blob_sha": "17786788547b7da722fe78de7377b37e4732bde8"
       }
-    ]
+    ],
+    "committed_at": "2026-12-05T20:25:00+01:00"
   },
   "last_completed": {
-    "transaction_id": "certovo-kolo-1987-full-lineup-20261205-03",
-    "completed_at": "2026-12-05T20:00:00+01:00",
+    "transaction_id": "hnf-drahovce-1987-20261205-04",
+    "completed_at": "2026-12-05T20:25:00+01:00",
     "entity_ids": [
-      "000005",
-      "000006",
       "000007",
-      "000008",
-      "000009",
-      "000010",
-      "000011",
-      "000012",
-      "000013",
-      "000006",
-      "000011"
+      "000012"
     ],
-    "validation": "All nine band profiles, venue 000006, event 000011, nine band indexes, Slovak venue/event indexes, counters, status, checkpoint and work log freshly read back. Event date, 11 unique lineup IDs in contemporary running order, venue link and inline sources passed. Production import=false."
+    "validation": "Venue 000007, month-precision event 000012, Slovak venue/event indexes, counters, status, checkpoint and work log freshly read back. Event links Zóna A 000004, HNF 000001 and venue 000007. Address and exact day remain unknown. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
