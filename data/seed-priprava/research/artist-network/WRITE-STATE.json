@@ -1,45 +1,52 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "rockfest-1988-official-archive-lineup-20261205-08",
-    "prepared_at": "2026-12-05T12:19:00+01:00",
-    "operation": "update_rockfest_1988_confirmed_performers",
+    "transaction_id": "zona-a-mlada-garda-1988-04-23-20261205-09",
+    "prepared_at": "2026-12-05T12:20:00+01:00",
+    "operation": "create_mlada_garda_concert_and_link_existing_bands",
     "entity_types": [
-      "band",
-      "event"
+      "event",
+      "band"
     ],
     "reserved_ids": {
       "band": [],
       "venue": [],
-      "event": [],
+      "event": [
+        "000013"
+      ],
       "tour": []
     },
     "entity_files": [
-      "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
+      "json/event/sk/1988/04/1988-04-23_000013_zona-a-mlada-garda.json",
       "json/band/sk/z/000004_zona-a.json",
+      "json/band/cz/t/000025_tri-sestry.json",
       "json/band/cz/v/000023_visaci-zamek.json",
-      "json/band/cz/t/000025_tri-sestry.json"
+      "json/band/cz/m/000002_masomlejn.json"
     ],
-    "index_files": [],
+    "index_files": [
+      "json/index/indexe_sk_1988.json"
+    ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Event 000006 confirms performed: Radegast 000021, HNF 000001, Zóna A 000004, Visací zámek 000023 and Tři sestry 000025.",
-      "The official Zóna A concert archive lists the 1 April 1988 Rockfest in Prague and names Visací zámek, Tři sestry and HNF as co-performers; as this is Zóna A's own concert archive, Zóna A is also confirmed.",
-      "No new IDs are allocated; F.P.B. 000019, Majklův strýček 000020 and Už jsme doma 000022 remain scheduled until separately confirmed."
+      "Event 000013, 1988-04-23, Internát Mladá Garda venue 000005.",
+      "Official Zóna A concert archive lists Tři sestry, Visací zámek and Masomlejn as co-billed; Zóna A's own archive confirms its performance.",
+      "All four performers have existing band profiles; no band IDs or venue IDs are allocated."
     ],
     "checklist": {
-      "reserve_counters": true,
-      "update_event": true,
-      "update_band_profiles": true,
-      "read_back_entities": true,
-      "validate_links_and_sources": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_status": true,
-      "final_commit": true
+      "reserve_counters": false,
+      "create_event": false,
+      "update_band_profiles": false,
+      "create_event_index": false,
+      "update_counters": false,
+      "update_status": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "read_back_entities": false,
+      "validate_links_and_sources": false,
+      "final_commit": false
     },
-    "notes": "Edit-only recovery transaction; no IDs reserved or counters changed. Keep billing null for Tři sestry because the official archive confirms co-billing but not its order. Production import=false."
+    "notes": "Single exact-date concert from primary artist archive. Billing order is not supplied; set billing=null for all four acts. Production import=false."
   },
   "last_completed": {
     "transaction_id": "rockfest-1988-official-archive-lineup-20261205-08",
