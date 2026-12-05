@@ -1796,3 +1796,18 @@ Zdroje: https://www.nasrot.cz/page/historie-1988-1992/s43.aspx ; https://www.nas
 - **Event 000715 – Hotel Tichý, Praha, říjen 1989:** založen druhý koncert Našrotu na stejném místě. Možný line-up z oficiálního zdroje není potvrzen, proto zůstává připojen pouze Našrot.
 - Punkeden 6. 10. 1989 je již v eventu 000411 a nebyl opakován. Mokrovousy u Dohalic zůstávají pouze přibližnou lokalizační stopou, nikoli novým eventem.
 - Counters: band **864**, venue **193**, event **715**, tour **5**. Produkční import neproveden.
+
+
+### Našrot 1990 – první část
+
+- **Event 000716 – Monster HC-punk koncert, Plzeň, 21. 1. 1990:** potvrzen dobovou recenzí Melodie 3/90. Konal se v Domě kultury ROH („Dům hrůzy“), výtěžek byl určen na fond dětské onkologie. Recenze uvádí 12 kapel; propojeny Našrot, Znouzectnost, Orlík, Tři sestry, E!E a Plexis. Další identifikace čekají na ověření.
+- **Event 000717 – Klub mládeže, Havlíčkův Brod, 24. 2. 1990:** archiv Plexis potvrzuje Našrot + Tři sestry + Plexis. Založeno venue 000195; Plzeňský Dům kultury ROH je venue 000194.
+- **Event 000718 – Hořice, leden 1990:** primární chronologie uvádí koncert, ale vzpomínky označuje za mlhavé.
+- **Event 000719 – Kočí–Topol, únor 1990:** primární chronologie uvádí undergroundovou akci, vzpomínky jsou velmi nejasné.
+- **Event 000720 – 1. československý Woodstock, Rozkoš, červen 1990:** účast Našrotu potvrzena. Komunitní Last.fm uvádí 29. 6.–1. 7., ale datum není potvrzeno primárním pramenem.
+- **Event 000721 – Lipnice 90:** Našrot a Šílený Max jako páteční předkrm; přesný den a areál zůstávají neznámé.
+- Counters: band **864**, venue **195**, event **721**, tour **5**. Produkční import neproveden.
+
+### Další pokračování
+- Doplnit zbytek roku 1990: Petynka, Nová Ves u Havlíčkova Brodu, pardubická Zilvarova akce a další koncerty; rozlišit nejisté zmínky z přelomu 1990/1991.
+- Poté 1991–1995; roky 1996–2000 již neopakovat.
