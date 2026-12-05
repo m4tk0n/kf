@@ -1,0 +1,49 @@
+{
+  "type": "event",
+  "title": "Našrot + Zóna A – Žlutý pes, Pardubice, 12. 11. 1999",
+  "url": "https://www.zonaa.sk/koncerty.html",
+  "domain": "zonaa.sk",
+  "reliability": "official_band_concert_archive_and_primary_artist_chronology",
+  "note": "Oficiální koncertní archiv Zóny A potvrzuje 12. 11. 1999, Pardubice, Žlutý pes. Primární chronologie Našrotu uvádí listopadový koncert v Pardubicích se Zónou A. Zóna A je slovenská punková kapela z Bratislavy, založená 1984.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000688",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000851",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000188",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": []
+}
