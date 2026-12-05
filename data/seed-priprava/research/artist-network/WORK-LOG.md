@@ -145,3 +145,10 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Legacy ID 000213 (Nátěrová hmota), 000259 (starý event) a 000088 (Domeček) zůstávají pouze v historických source dossiers; aktivní záznamy používají 000029, 000018/000019 a 000009. Archivy nebyly přepsány.
 - Rozpor prvního koncertu Nátěrové hmoty zůstává otevřený: PNBO uvádí konec prosince 1985 v Jaroměři, pisnicky-akordy.cz prosinec 1984 v Dobrušce. Event 000018 zachycuje doložené vystoupení, nikoli definitivní debut.
 - Counters/status po read-backu: 29 kapel, 9 míst, 19 akcí, 0 turné. Produkční import neproveden.
+
+## Krok 34 – Nátěrová hmota na undergroundové akci v Hrádku u Hořic (05/1988)
+- Datum zápisu: 2026-12-05
+- Oficiální historie Našrotu uvádí undergroundovou akci v Hrádku u Hořic v květnu 1988 a výslovně jmenuje Nátěrovou hmotu mezi kapelami, které se představily.
+- Založen event 000020 s datem 1988-05-xx, city Hrádek u Hořic, venue_id=null. Nátěrová hmota 000029 propojena jako performed.
+- Další uvedené kapely: Našrot, Kmitací Adaptér, Záře, Hudební Hluch, Naše Žití Visí na Vlásku a zkušebně Gumovej Knedlík; Křečové žíly se měly objevit, ale nepřijely. Protože jejich aktivní profily nejsou zatím ověřeny, jsou zaznamenány v lineup_note bez band_id.
+- Aktualizovány profil Nátěrové hmoty, event 000020, index CZ 1988, counters.event 19→20, status.completed.events 19→20 a výzkumný dokument, checkpoint a WORK-LOG. Přesný den a venue zůstávají neznámé.
