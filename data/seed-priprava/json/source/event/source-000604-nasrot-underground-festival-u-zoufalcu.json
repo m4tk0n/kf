@@ -1,0 +1,40 @@
+{
+  "type": "event",
+  "title": "Našrot – undergroundový festival v U Zoufalců, únor 1993",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální chronologie Našrotu uvádí návrat kapely do U Zoufalců v únoru 1993 na undergroundový festival. Hyena Family a Tom Is My Sugar jsou v prameni uvedeni s výhradou „snad“ a nejsou potvrzenými účinkujícími.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000604",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000116",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a název festivalu nejsou uvedeny.",
+    "Hyena Family a Tom Is My Sugar jsou pouze možné další kapely; nebyly přidány do line-upu."
+  ]
+}
