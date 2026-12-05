@@ -152,3 +152,5 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - `indexe_sk_1987.json` obsahuje přesnou cestu k eventu 000010. Counters a status souhlasí: 25 kapel / 8 míst / 14 akcí / 0 turné.
 - Doplněny historické zmínky a zdroje ve všech třech profilech. Opravena nepřesná formulace v profilu Zóny A („pořádala/odehrála“) na doložené „vystoupila“.
 - Bez nových ID a bez změny indexů/čítačů. Produkční import neproveden.
+
+- Dodatečný audit stromu: u existujícího eventu 000002 byl chybný název souboru bez `_` mezi ID a slugem. Soubor přejmenován na `1988-xx-xx_000002_chromekuv-koncert-na-parniku.json`, indexe_cz_1988.json přesměrován na novou cestu, původní soubor odstraněn. ID ani obsah entity se nezměnily; po opravě zůstává jediný soubor pro event 000002.
