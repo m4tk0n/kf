@@ -305,3 +305,12 @@ Produkční import neproveden.
 - **Event 000713 – Chotěnice, květen 1989**: doplněna Elektrická svině; oficiální chronologie Našrotu ji jmenuje mezi účinkujícími, ČT Bigbít potvrzuje identitu a vystoupení v Chotěnicích.
 - Dělnický dům v Černovíru zůstává samostatnou doloženou venue kandidaturou; není přiřazen k eventu 000879, protože konkrétní sál Vlnobytí ’83 nebyl nalezen.
 - Counters: band 915, venue 198, event 879, tour 7. Produkční import neproveden.
+
+
+## První undergroundový festival Jaroslava Chromka – Černovír, prosinec 1986
+
+- Založeno venue **000199 Dělnický dům Černovír**, Heydukova 240/20, Olomouc. V roce 1986 zde fungovala hospoda Peklo; nejde o Dělnický dům v Prostějově 000140.
+- Event **000880**: první undergroundový festival Jaroslava Chromka v prosinci 1986. Přesný den není doložen. Akce byla registrována jako svatba/oslava, očekávaných přibližně 50 hostů se změnilo na více než 300 návštěvníků; festival ukončil policejní zásah.
+- Paměť národa a práce Lukáše Haberlanda jmenují mezi účinkujícími Psí vojáky 000185, Starou dobrou ruční práci 000229, Klikoroh 000916, Absolutní bezedno 000915 a Moderní dobu 000562. Jde o příklady, nikoli úplný line-up.
+- Klikoroh dostal profil 000916; jeho sestava a další historie nejsou doloženy.
+- Counters: band 916, venue 199, event 880, tour 7. Produkční import neproveden.
