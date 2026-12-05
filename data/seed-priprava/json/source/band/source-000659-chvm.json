@@ -2,16 +2,116 @@
   "type": "band",
   "title": "Chór vážskych muzikantov (CHVM) – Trenčín",
   "reliability": "high",
-  "note": "Profil založen na oficiální chronologii kapely a rozhovorech s Ľubošem Dzúrikem. Historické názvy The We, Yellow Dodo and Company a WECO jsou doloženy jako předchozí označení stejné skupiny; název CHVM se ustálil na začátku roku 1983.",
+  "note": "Profil založen na oficiální chronologii kapely a rozhovorech s Ľubošem Dzúrikem. Historické názvy The We, Yellow Dodo and Company a WECO jsou doloženy jako předchozí označení stejné skupiny; název CHVM se ustálil na začátku roku 1983. Doplněna přímá retrospektiva Ľuboše Dzúrika o THFM 1983–1985 a přesný koncert s MCH Bandem v Primafu 8. 12. 1984.",
   "sources": [
-    {"url": "https://www.chvm.sk/chvm-2/historia/", "note": "Oficiální historie kapely, vznik v září 1980, první sestavy a koncerty až do roku 2000."},
-    {"url": "https://www.popular.sk/chor-vazskych-muzikantov-40-rokov-nezavislej-tvorby", "note": "Rozhovor s Ľubošem Dzúrikem o začátcích, Primafu, MCH Bandu, Rockletu a Rockfestu."},
-    {"url": "https://www.pohodafestival.sk/sk/novinky/pohoda-97-chor-vazskych-muzikantov", "note": "Pohoda: historie kapely, její význam pro trenčínskou alternativní scénu a vazba na Bez ladu a skladu."},
-    {"url": "https://www.gregi.net/clanky/profil-tyzdna-chor-vazskych-muzikantov/", "note": "Retrospektivní chronologie a line-up akce 20 rokov CHVM."}
+    {
+      "url": "https://www.chvm.sk/chvm-2/historia/",
+      "note": "Oficiální historie kapely, vznik v září 1980, první sestavy a koncerty až do roku 2000."
+    },
+    {
+      "url": "https://www.popular.sk/chor-vazskych-muzikantov-40-rokov-nezavislej-tvorby",
+      "note": "Rozhovor s Ľubošem Dzúrikem o začátcích, Primafu, MCH Bandu, Rockletu a Rockfestu."
+    },
+    {
+      "url": "https://www.pohodafestival.sk/sk/novinky/pohoda-97-chor-vazskych-muzikantov",
+      "note": "Pohoda: historie kapely, její význam pro trenčínskou alternativní scénu a vazba na Bez ladu a skladu."
+    },
+    {
+      "url": "https://www.gregi.net/clanky/profil-tyzdna-chor-vazskych-muzikantov/",
+      "note": "Retrospektivní chronologie a line-up akce 20 rokov CHVM."
+    },
+    {
+      "url": "https://www.popular.sk/vazsky-chorus-lubosa-dzurika-trenciansky-hudobny-festival-mladych-thfm",
+      "note": "Primární svědectví o THFM 1983–1985."
+    },
+    {
+      "url": "https://www.chvm.sk/mch-band/comment-page-1/",
+      "note": "Přímá vzpomínka na společný koncert CHVM a MCH Bandu 8. 12. 1984."
+    }
   ],
   "links": [
-    {"entity_type": "band", "id": "000659", "fields": ["name", "aliases", "city", "formed_year", "genres", "description"]},
-    {"entity_type": "event", "id": "000546", "fields": ["title", "date", "city", "lineup"]},
-    {"entity_type": "event", "id": "000547", "fields": ["title", "date", "city", "venue_id", "lineup"]}
+    {
+      "entity_type": "band",
+      "id": "000659",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000546",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000547",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000548",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000549",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000550",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000551",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000163",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
+    }
   ]
 }
