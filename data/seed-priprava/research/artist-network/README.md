@@ -1561,3 +1561,16 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.ire
 4. Pokračovat chronologicky do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
+
+
+### Našrot 1998 – říjen (eventy 000665–000666)
+- **Pardubice, říjen 1998 – event 000665:** Našrot + předkapela Psychic Attack. Název je potvrzen primární chronologií, ale identita skupiny není dále doložena; stejnojmenné pozdější projekty nejsou bez důkazu slučovány. Přesný den a venue nejsou doloženy.
+- **Čelákovice, říjen 1998 – event 000666:** koncert Našrotu; při vystoupení zde poprvé zazněla skladba „I'm Free“. Další účinkující, přesný den a venue nejsou doloženi.
+- Aktualizovány profil a source dossier Našrot **000207**, založeny dva event source dossiers a rozšířen index CZ/1998. Žádné nové band ID ani venue nebylo přiděleno. Counters: band **835**, venue **185**, event **666**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Listopad 1998: Plzeň (Zima, Gauneři), Znojmo a oslava „10 let Našrot“ v pražském Roxy 26. 11. s GNU **000796**, Plexis **000037**, Slut **000766** a DJ Tráva. Ověřit přesný den, line-up a nezávislé doklady.
+2. Prosinec 1998: Liberec, Žďár nad Sázavou s Kalisto, Jihlava, Uherské Hradiště a Havlíčkův Brod–Garáž. Rozlišit samostatné koncerty.
+3. Pokračovat chronologicky do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
