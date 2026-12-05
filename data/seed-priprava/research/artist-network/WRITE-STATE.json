@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "orchestr-bissext-1980-1990-network-20261205-37",
     "prepared_at": "2026-12-05T14:55:00+01:00",
@@ -48,112 +48,96 @@
       "research_sources_checked": true,
       "update_orchestr_profile": true,
       "create_baracnicka_venue": true,
-      "create_velichov_event": false,
-      "create_javornice_event": false,
-      "create_louny_final_event": false,
+      "create_velichov_event": true,
+      "create_javornice_event": true,
+      "create_louny_final_event": true,
       "annotate_possible_parnik_match": true,
-      "update_indexes": false,
+      "update_indexes": true,
       "reserve_counters": true,
-      "validate_json_and_links": false,
-      "update_checkpoint_and_work_log": false,
-      "update_status_last": false,
-      "final_read_back": false,
-      "final_commit": false
+      "validate_json_and_links": true,
+      "update_checkpoint_and_work_log": true,
+      "update_status_last": true,
+      "final_read_back": true,
+      "final_commit": true
     },
-    "notes": "Venue 000015 Baráčnická rychta, Orchestr Bissext profile 000054 and event 000002 note were created in the immediately preceding concurrent write and are preserved; this transaction creates the three related event records with fresh IDs 000035–000037. Retired IDs 000029–000031 are not reused. Production import=false.",
-    "production_import": false
+    "notes": "Completed after recovering the prior Mrtvý miminka collision transaction. Orchestr Bissext profile 000054 expanded; Baráčnická rychta 000015 and event 000002's unresolved Parník Vokna source note preserved. New events: 000035 Velichov 1980, 000036 Javornice 1984, 000037 last concert in Louny 1990. Retired IDs 000029–000031 remain unused. Production import=false.",
+    "production_import": false,
+    "completed_at": "2026-12-05T14:57:00+01:00",
+    "validation": "Final read-back passed. Events 000035–000037 parse and link to Orchestr Bissext identity 000054; event 000037 links venue 000015. Indexes CZ 1980, 1984 and 1990 contain each new event path exactly once and no duplicate IDs. Active Git tree: 60 bands, 15 venues, 34 events, 0 tours; counters high-water 60/15/37/0 and status counts 60/15/34/0. Work log contains last five steps 47–51. No duplicate active IDs. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "mrtvy-miminka-1984-1985-20261205-29",
-    "completed_at": "2026-12-05T14:55:00+01:00",
+    "transaction_id": "orchestr-bissext-1980-1990-network-20261205-37",
+    "completed_at": "2026-12-05T14:57:00+01:00",
     "entity_ids": [
-      "000057",
-      "000058",
-      "000059",
-      "000060",
-      "000032",
-      "000033",
-      "000034"
+      "000035",
+      "000036",
+      "000037",
+      "000015",
+      "000054"
     ],
     "files": [
       {
-        "path": "json/band/cz/m/000057_mrtvy-miminka.json",
-        "blob_sha": "fc4bd389468d9fa76cdf726a4b457e13c98110f1"
+        "path": "json/band/cz/o/000054_orchestr-bissext.json",
+        "blob_sha": "9c325d7b883621d6c933daf6a57dadeacd1718f5"
       },
       {
-        "path": "json/band/cz/p/000058_plexis.json",
-        "blob_sha": "a1a80e377587daf1587fca2d9f2ea8fd1bfc469a"
+        "path": "json/venue/cz/000015_baracnicka-rychta.json",
+        "blob_sha": "e2041b724efe36cca037d35dc7721214a4b4de23"
       },
       {
-        "path": "json/band/cz/z/000059_zastavka-milec.json",
-        "blob_sha": "e7de75927c6637b9020a1294a470691282c75c5a"
+        "path": "json/event/cz/1988/xx/1988-xx-xx_000002_chromekuv-koncert-na-parniku.json",
+        "blob_sha": "39a95efe01cfed2c100e802a99b584ceadc615aa"
       },
       {
-        "path": "json/band/cz/a/000060_a-64.json",
-        "blob_sha": "fb4193ba319902387a1ff56d6714d2c379ea51b3"
+        "path": "json/event/cz/1980/12/1980-12-xx_000035_prvni-vystoupeni-e-ucho.json",
+        "blob_sha": "9d3c3ea1aac4bb2ee6a7c3289b07a9a174de9f9c"
       },
       {
-        "path": "json/event/cz/1984/09/1984-09-xx_000032_punkova-svatba-slunecna.json",
-        "blob_sha": "163b473a86287e9a169b821a611cfb343bf90550"
+        "path": "json/event/cz/1984/01/1984-01-xx_000036_javornice-undergroundova-akce.json",
+        "blob_sha": "3d3af44a9108673b1527c61b84b759aba7444744"
       },
       {
-        "path": "json/event/cz/1984/10/1984-10-xx_000033_kladno-a64-plexis-mrtvy-miminka.json",
-        "blob_sha": "ef31c470dd6bd865795706c520c5552d2a063ffa"
+        "path": "json/event/cz/1990/06/1990-06-13_000037_posledni-koncert-orchestru-bissext.json",
+        "blob_sha": "0a5b9762b4a806ebbec488aa6782292a3b461589"
       },
       {
-        "path": "json/event/cz/1985/xx/1985-xx-xx_000034_stara-lysa-punkova-akce.json",
-        "blob_sha": "90dbca49cc7603c8eb72edd4288da2f9fe11369e"
+        "path": "json/index/indexe_cz_1980.json",
+        "blob_sha": "3caed9eb6bc48f2a8339eaec39422cabd753fdde"
       },
       {
         "path": "json/index/indexe_cz_1984.json",
-        "blob_sha": "51372a2340c85257e5c6fae949cc1aeb6d5bd03b"
+        "blob_sha": "ad752933075d94be396316c19ab11ec2bc0b04d5"
       },
       {
-        "path": "json/index/indexe_cz_1985.json",
-        "blob_sha": "3150e6cc342e0aad698836d81a5b2fea1bd6af3b"
-      },
-      {
-        "path": "json/index/indexb_cz_a.json",
-        "blob_sha": "14bf4a23cde72fc4613e773bff9742cf26942019"
-      },
-      {
-        "path": "json/index/indexb_cz_m.json",
-        "blob_sha": "1c986f0ff0668911dc3a7e9f7b319be8619b8bda"
-      },
-      {
-        "path": "json/index/indexb_cz_p.json",
-        "blob_sha": "4746a4ee129903b22337b55a0d0e8dbdcc3ae6d1"
-      },
-      {
-        "path": "json/index/indexb_cz_z.json",
-        "blob_sha": "67e6e361e9d64e95062125006cb845ea85f5b53"
+        "path": "json/index/indexe_cz_1990.json",
+        "blob_sha": "304a54a077b1df48946f14c7f0b9638bc7e256cc"
       },
       {
         "path": "counters.json",
-        "blob_sha": "474101f28dffbb35bd853806e1ce86c8151bcf7b"
+        "blob_sha": "c1a5747b67b7e2c5d21bd28ada4d02b1d301105d"
       },
       {
         "path": "status.json",
-        "blob_sha": "ca533dfd8b07cb49a1867dc3f5c6739c9d5f5ea1"
+        "blob_sha": "23fe1519f1282b643100e3ca2a609369a8b20951"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "49bd583a4618e501d0ed4b6191217beab73d69c6"
+        "blob_sha": "64d9935070124fd74ebab574be35b088752bdb19"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "4b6e34cfbf165b38575a9d586e82010220db55c6"
+        "blob_sha": "bd9139eb3925d58e5365f204526b2b498be79be5"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "2b4ecd8ea436ca967cdc1d87137bdd8b8a032c25"
+        "blob_sha": "71fb9aa36cb2d1138dd157e3f8966b9f0e052dd3"
       },
       {
         "path": "research/artist-network/orchestr-bissext-network.md",
-        "blob_sha": "7a548502f5e0616d5252fdc8931406b768a37a36"
+        "blob_sha": "db2f9b8ecd583a77a29c2ce6732aa12ec842c34c"
       }
     ],
-    "validation": "60/15/31/0 active; counters high-water 60/15/34/0; no duplicate IDs; production import=false."
+    "validation": "60/15/34/0 active; counters high-water 60/15/37/0; no duplicate IDs; production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
   "previous_last_completed": {
