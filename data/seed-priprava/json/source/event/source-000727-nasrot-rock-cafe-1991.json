@@ -1,0 +1,35 @@
+{
+  "type": "event",
+  "title": "Našrot – Rock Café Praha, červen 1991",
+  "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální historie Našrotu potvrzuje koncert v Rock Café v červnu 1991 a uvádí, že v publiku byli členové The Exploited. The Exploited nejsou účinkujícími této akce. Záznam se později šířil jako kazeta Live in Prague.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000727",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000004",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
