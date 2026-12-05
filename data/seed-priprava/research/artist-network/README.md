@@ -2352,3 +2352,13 @@ Pokračovat v Chromkově síti podle předchozího checkpointu: ověřit Dubčan
 - Eventy **000882 Dubčany 1986**, **000883 U Potoka/U Potkana 1987** a **000884 Na Pile 1988** normalizovány do standardní event struktury. U venue 000203 je zachován rozpor názvů U Potoka vs. U Potkana. U eventu 000884 je line-up opraven podle Musicbase na **Moderní doba 000562, Játro U 000918 a Alexej Pancerfaust 000919**; přesný den není doložen. Venue **000204 U Kaple** zůstává samostatným historickým místem pro Chromkovy akce 1988–1989, bez vymyšleného koncertního data.
 - Propojení F.P.B. – V3S – Strahov: archiv Junior klubu potvrzuje dva koncerty F.P.B. + V3S 26. 9. 1985 v 16:00 a 19:00 (eventy 000891/000892) v Junior klubu Na Chmelnici. ČT Bigbít potvrzuje první koncert V3S v první polovině 1984 ve VŠ klubu 011 na Strahově. Založeny venue **000209 VŠ klub 011 Strahov** a event **000897 V3S – první koncert** (1984-xx-xx). Přímý koncert F.P.B. na Strahově zatím doložen není; nevytvářet jej pouze z fotografických či hospodských vazeb.
 - Counters po této dávce: band **000919**, venue **000209**, event **000897**, tour **000007**. Produkční import neproveden.
+
+
+## Kontrolní bod integrity a návratu (2026-12-05)
+
+- Zřízen trvalý registr oprav `research/artist-network/REPAIR-LOG.md`; obsahuje potvrzené opravy, otevřené audity a přesný bod pokračování.
+- Opraven `counters.json`: event maximum **000901** (předtím chybně 000897). Ověřeny event soubory a indexy pro Elektrobus 000895, 000897–000899, 1. československý beat festival 000900 a Elektrobus 000901. Další event ID je **000902**. Venue maximum **000209**, band **000919**, tour **000007**.
+- Stejné číselné ID u různých typů entit není kolize; například band 000901 a event 000901 jsou oddělené typy.
+- Kompletní průchod všech historických event ID a všech index/source vazeb ještě není znovu proveden. Starší kolize 000452–000454, 000458–000459, 000579 a souborové varianty 000548–000550 jsou v dřívějším auditu označeny jako opravené, ale zůstávají na seznamu k opětovnému ověření proti celému Git tree.
+- Pokračovat od otevřených úkolů Chromek/V3S: line-upy a přesnější data Dubčany 1986, U Potoka 1987, Na Pile a U Kaple 1988–1989; rozlišit parníkové stopy 1987/1988/1989 a event 000710 z 1988; poté V3S/F.P.B. a datované programy ze Strahova.
+- Produkční import ani synchronizace neprovedeny.
