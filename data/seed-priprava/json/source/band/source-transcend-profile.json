@@ -1,10 +1,10 @@
 {
   "type": "band",
   "title": "Transcend – profil a historické vazby",
-  "url": "https://www.concertarchives.org/venues/klub-u-zoufalcu",
-  "domain": "www.concertarchives.org",
-  "reliability": "secondary",
-  "note": "Concert Archives, setlist.fm a DIY archiv potvrzují pražský koncert 30. 6. 1993; identita kapely zůstává otevřená.",
+  "url": "https://90svortnvis.wordpress.com/tag/vort-n-vis/page/11/",
+  "domain": "90svortnvis.wordpress.com",
+  "reliability": "historical_archive_and_scene_testimony",
+  "note": "Archiv Vort’n Vis identifikuje Transcend jako pozitivní hardcoreovou skupinu z Toleda v Ohiu, popisuje členy, diskografii a společné evropské turné s Bloodline v roce 1993. Hudební a diskografické údaje doplňuje Music-Sammler a katalog Doghouse Records. Pražský koncert s Bloodline a Outface 30. 6. 1993 je doložen archivem koncertů a DIY archivem.",
   "links": [
     {
       "entity_type": "band",
@@ -15,8 +15,21 @@
         "city",
         "formed_year",
         "genres",
-        "description"
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000405",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
       ]
     }
+  ],
+  "negative_findings": [
+    "Sestava Transcend na evropském turné 1993 není zcela rekonstruována; Andy Leitner výslovně uvádí, že na tomto turné nehrál, a poslední člen zůstává neurčen jako Steve z okolí Ann Arbor."
   ]
 }
