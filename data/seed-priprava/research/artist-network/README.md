@@ -342,3 +342,20 @@ Dohledat jednotlivá data dvou koncertů FJT v Redutě (1981), ověřit dvě pol
 
 ### Další krok
 Pokračovat v otevřené větvi CHVM: dohledat samostatné Večery Jazzovej sekcie v Primafu 1983–1985 mimo již zapsaný koncert 8. 12. 1984, a hledat původní programy THFM. Pokud se objeví dobový doklad stejnojmenné trenčínské kapely Primaf, znovu posoudit identitu odděleně od bratislavského klubu.
+
+
+## CHVM – další doložené koncerty v Primafu (2026-12-05)
+
+- Nové primární vodítko: Ladislav Ašenbrener, *Encyklopedie československé alternativní scény 1968–1993* (2021), oddíl CH.V.M., str. 53–54. Kniha uvádí konkrétní živé nahrávky a data/místa jejich pořízení; jde o silnější datovací podklad než obecné vzpomínky na období 1983–1985.
+- Založen event **000552 – CHVM – koncert v Primafu**, listopad 1984 (přesný den neznámý). Doklad: živá nahrávka *Dedina spieva*, pořízená v listopadu 1984 v klubu Primaf. Uvedená sestava: Miroslav Puna, Ivan Drgoň, Julius Berith, Roman Olžbut, Ľuboš Dzúrik a Rastislav Dobranský.
+- Založen event **000553 – CHVM – koncert v Primafu**, **4. 5. 1985**. Doklad: archivní živý záznam *Live Bratislava*, sedm skladeb, klub Primaf.
+- Založen event **000554 – CHVM – koncert v Primafu**, **5. 11. 1985**. Doklad: živá nahrávka *Sny v pŕhľave*, 23 skladeb, klub Primaf. Encyklopedie uvádí devítičlennou sestavu: Julius Berith, Roman Olžbut, Ivan Drgoň, Ľuboš Dzúrik, Rastislav Dobranský, Roman Dzúrik, Daniel Pašteka, Ján Julény a Marián Kulich.
+- Již existující event **000551 – CHVM + MCH Band, 8. 12. 1984** zůstává samostatný; listopadový koncert *Dedina spieva* se s ním neslučuje. Tím jsou nyní doloženy čtyři samostatné primafské koncerty/nahrávky CHVM v rozmezí listopad 1984 až listopad 1985.
+- Ašenbrener dále u alba *Úteky od živých* uvádí další skladby jako live 1985 v Primafu, bez přesného dne. Není prokázáno, zda jde o další koncert, nebo o další části již evidovaného vystoupení; **nový event proto nevznikl**. Oficiální stránka CHVM označuje *Skúška Primaf 1985* za pokus o studiovou nahrávku, nikoli za koncert; záznam nebyl chybně zařazen jako akce.
+- Aktualizovány profily CHVM **000659** a Primaf **000163**, jejich source dossiers a event indexy SK 1984/1985. Counters: band **661**, venue **163**, event **554**, tour **3**. Produkční import neproveden.
+- Zdroje: https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=53 ; https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=54 ; https://www.chvm.sk/chvm-rarity/comment-page-1/ ; https://www.chvm.sk/bio/clanky/ .
+
+### Další přesné pokračování
+1. Ověřit, zda neurčený záznam *Live Bratislava* z roku 1985 v Mlynskej doline a živé části alba *Úteky od živých* představují další samostatné koncerty; bez přesného dne zatím neduplikovat.
+2. Projít CHVM mimo Primaf: koncert Kino Hviezda 14. 6. 1984, vystoupení v Unic Clube v Mlynskej doline (1985) a koncert na Mladé Gardě (1988), včetně rozlišení skutečně vystupujících od avizovaných hostů.
+3. Poté otevřít uživatelem určenou další větev kapel: **Mrtvá miminka, IQ:60, Igelit & Contingent, Visací zámek a Bon Pari**. Před založením každé identity prověřit existující profily, aliasy, koncerty a propojení.
