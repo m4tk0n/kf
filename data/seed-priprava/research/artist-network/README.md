@@ -823,3 +823,19 @@ Counters: band **697**, venue **170**, event **575**, tour **3**. Produkční im
 - Při následné úplné kontrole stromu `json/band/` bylo zjištěno, že ID **000701** již patří kapele ATD a ID **000702** kapele Parkan (obě existovaly před touto dávkou, ale předchozí `counters.json` je nezachytil). Nově vytvořené profily Střela a The Sinners proto kolidovaly s již existujícími identitami.
 - Kolize byla opravena bez zásahu do původních ATD 000701 a Parkan 000702: Střela byla převedena na **000706**, The Sinners na **000707**; jejich source dossiers, indexy a navazující vazby v Sharpers/Helios byly aktualizovány. Původní chybné soubory 000701 Střela a 000702 The Sinners byly odstraněny až po ověření nových záznamů a odkazů.
 - Skutečné současné identity: ATD 000701, Parkan 000702, Sharpers 000703, Helios 000704, Lillys 000705, Střela 000706, The Sinners 000707. Counters band **707**. Tato oprava nahrazuje jakékoli starší poznámky, které uváděly Střela 000701 nebo The Sinners 000702.
+
+
+## Parkán, Park „X“ a zásah v Čepřovicích (2026-12-05)
+
+- Doplněn profil **Parkán 000702** s historickými názvy Efraim (od 1973), Bonton (1977), Park „X“ (1980–1982) a Parkán (od 1984). Jde o jednu historickou skupinu, ne o čtyři samostatné identity.
+- Vlastní historie Parkánu potvrzuje přímou personální vazbu: Tomáš Maxa (Máša) přišel do Park X z bývalých **The Fellows 000691** a v roce 1989 se vrátil do Parkánu z **Prospektu 000690**, odkud přivedl bubeníka Libora Špatného. Profily Fellows a Prospekt i jejich source dossiers byly aktualizovány; tato personální návaznost už není jen hypotézou.
+- Založeno místo **Kulturní dům Čepřovice 000171**. Obecní historie potvrzuje stavbu od února 1974, kolaudaci 7. 2. 1975, sál 450 m² a pravidelné taneční zábavy. Přesná uliční adresa sálu není uvedena, proto zůstává pouze název objektu a obec.
+- Založen event **000579 – Taneční zábava Parkánu**, 29. 9. 1984, Kulturní dům Čepřovice. ČT Bigbít výslovně upozorňuje, že šlo o zábavu, nikoli koncert; při akci došlo k zásahu VB a zraněním. Přesný čas ani úplný lineup nejsou doplněny. Pozdější označení „Masakr v Čepřovicích“ je zachováno jako historická přezdívka, nikoli název eventu.
+- Vytvořena poznámka parkan-park-x-ceprovice-1984.md; aktualizovány poznámky k Prospektu a českobudějovické síti.
+- Aktualizovány indexy kapel P, venues CZ a eventů 1984. Counters: band **702**, venue **171**, event **579**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Dohledat původní zprávy Rudého práva a Mladé fronty k zásahu v Čepřovicích a porovnat je s výpověďmi účastníků a vysíláním Hlasu Ameriky a Svobodné Evropy.
+2. Prověřit archivní spisy StB/VB a správní spisy ONV Strakonice a Prachatice k zákazu Park X a zásahu v Čepřovicích.
+3. Dohledat přesný program taneční zábavy, pořadatele a další účinkující.
+4. Pokračovat po ověřených personálních stopách Tomáše Maxy, Romana Doležala, Jana Krále a Romana Křenka; u neuzavřených osobních identit ponechat poznámky bez potvrzené hrany.
