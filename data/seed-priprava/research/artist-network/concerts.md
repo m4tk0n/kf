@@ -113,7 +113,57 @@ Přepis koncertního archivu Taras Bullba. Záznamy jsou samostatné události; 
 | 2009-06/07 (léto) | První vzpomínkový koncert po obnovení profilu | koncert | zdroje uvádějí léto 2009; přesné datum a místo ověřit |
 | 2010-xx | Vystoupení ve Znojmě se skladbami z Poruch a starším repertoárem | koncert | recenze Fobia zmiňuje živý záznam z roku 2010, přesné datum/místo akce ověřit |
 
-## D. Kontrola duplicit a oprav
+## D. Adult Misery (AM) – první rekurzivní větev
+
+Zdrojový archiv Adult Misery: https://plzenskahudba.cz/kapely.php?detail=324  
+Archiv uvádí rozsáhlejší koncertní historii 2010–2025 a festivaly 2010–2025. Níže jsou zapsány první dohledané uzly, které rozvíjejí přímou vazbu P.V.A. → koncert 11. 9. 2010 → Adult Misery. Sdílené akce se záznamy P.V.A. nebo Taras Bullba se znovu nezakládají.
+
+| Výzkumný klíč | Datum | Město | Místo | Další uvedené kapely / poznámka | Stav |
+|---|---|---|---|---|---|
+| C-AM-2010-09-18 | 2010-09-18 | Záluží | kulturní dům | Minute of Fame, SPZ 06-05, Unnamed punk project, Vipýchaná fčela | archivní záznam; společný line-up je potvrzen také profily Minute of Fame, SPZ a Vipýchaná fčela |
+| C-AM-2010-10-30 | 2010-10-30 | Plzeň | Divadlo pod lampou | Dirty Way, Jak Jako?, Koblížc!, Last Time | archivní záznam |
+| C-AM-2010-11-27 | 2010-11-27 | Záluží | kulturní dům | Bunch Up, Minute of Fame, Retro, Unnamed punk project; Retro Unplugged | archivní záznam |
+| C-AM-2010-12-29 | 2010-12-29 | Plzeň | Divadlo pod lampou | MadFalls, Rights of Idiots, The Undercovers | archivní záznam |
+| C-AM-2011-01-21 | 2011-01-21 | Plzeň | Utopie | Los Pedofilos, The Verbal | archivní záznam |
+| C-AM-2011-02-03 | 2011-02-03 | Plzeň | Divadlo pod lampou | Drsná stěna, Hmota, Optical Pathways, The Critters, Žblept; Múza 2010 (3. kolo) | archivní záznam |
+| C-AM-2011-02-04 | 2011-02-04 | Rokycany | Kasíno | Hot Pants, Los Pedofilos | archivní záznam |
+| C-AM-2011-02-19 | 2011-02-19 | Klatovy | Rock pub Pohoda | Optical Pathways | archivní záznam |
+| C-AM-2011-04-15 | 2011-04-15 | Kralovice | lidový dům | Jaksi Taksi | archivní záznam |
+| C-AM-2011-04-16 | 2011-04-16 | Klatovy | Rock pub Pohoda | Optical Pathways | archivní záznam |
+| C-AM-2011-04-29 | 2011-04-29 | Plzeň | Divadlo pod lampou | Los Pedofilos, Retro, SPZ 06-05; Agresivní moč – křest EP | archivní záznam |
+| C-AM-2011-05-20 | 2011-05-20 | Stříbro | Rock Star | Epik Fajl, Keep Panic | archivní záznam |
+| C-AM-2011-06-11 | 2011-06-11 | Plzeň | Divadlo pod lampou | Creyden, Dwein Dybli, HroBeSo, Cheeseboutique, Migraine, Moodshake, Screaming Silent, Starfire, TraiTor, Treska, Y?; Múza 2010 – divácké finále | archivní záznam; nejasný název Y? zachován jako neověřený |
+| C-AM-2011-06-25 | 2011-06-25 | Plzeň | Divadlo pod lampou | Aneurysm, Bunch Up, Long Stroke | archivní záznam |
+| C-AM-2011-07-15 | 2011-07-15 | Dobříč | sportovní areál | Avidity for..., Greymon | archivní záznam |
+| C-AM-2011-07-23 | 2011-07-23 | Stříbro | Matrix-open air | SPZ 06-05, Sticx; 6 let SPZ 06-05 | archivní záznam |
+| C-AM-2011-09-10 | 2011-09-10 | Kozojedy | pivovar | Medvěd 009 | archivní záznam |
+| C-AM-2011-09-17 | 2011-09-17 | Plzeň | Divadlo pod lampou | Epik Fajl, The Other Side | archivní záznam |
+| C-AM-2011-10-15 | 2011-10-15 | Plzeň | Divadlo pod lampou | Last Crackers, Retro, Treska | archivní záznam |
+| C-AM-2011-11-12 | 2011-11-12 | Holýšov | Club U Nováků | Concrete, Interloud | archivní záznam |
+| C-AM-2011-12-03 | 2011-12-03 | Třemošná | Restaurace Lesanka | Ape Town | archivní záznam |
+| C-AM-2011-12-09 | 2011-12-09 | Plzeň | Divadlo pod lampou | Jaksi Taksi | archivní záznam |
+| C-MOF-2010-09-11 | 2010-09-11 | Plzeň | Divadlo pod lampou | Evelynne, Marina, Sphere | archivní záznam Minute of Fame |
+| C-MOF-2010-10-06 | 2010-10-06 | Plzeň | Divadlo pod lampou | Behind the Barricade, Paraschutist | archivní záznam Minute of Fame |
+| C-MOF-2010-10-08 | 2010-10-08 | Domažlice | Sport bar Patriot | 4Spirits, Aneurysm, TraiTor | archivní záznam Minute of Fame |
+| C-MOF-2010-11-06 | 2010-11-06 | Plzeň | Divadlo pod lampou | Illectronic Rock, Rattle Bucket | archivní záznam Minute of Fame |
+| C-MOF-2011-03-05 | 2011-03-05 | Tachov | Sport bar Club | Keep Panic, SEM-pón, SPZ 06-05, Střet, The New Morning | archivní záznam Minute of Fame |
+| C-SPZ-2010-07-24 | 2010-07-24 | Stříbro | Rock Star | Pornografic girl, Ragulin gang, Revolever, Rocka Rolla | archivní záznam SPZ 06-05 |
+| C-SPZ-2010-08-20 | 2010-08-20 | Stříbro | Matrix-open air | Keep Panic, Taras Bullba, Without Happy Yesterday | archivní záznam SPZ 06-05; společný uzel s Taras Bullba |
+| C-SPZ-2010-08-21 | 2010-08-21 | Zdemyslice | U Komorousů | ATD, Jak Jako?, Koblížc!, Radikální Výraz, Sticx | archivní záznam SPZ 06-05 |
+| C-SPZ-2010-10-14 | 2010-10-14 | Plzeň | Divadlo pod lampou | Burning Streets | archivní záznam SPZ 06-05 |
+| C-SPZ-2010-12-11 | 2010-12-11 | Plzeň | Neutral | ATD, Genetická chyba, Kohout plaší smrt, Sex Deviants | archivní záznam SPZ 06-05 |
+| C-SPZ-2011-01-21 | 2011-01-21 | Stříbro | Matrix | Bit-A-Nail, Speichelbroiss, Vipýchaná fčela | archivní záznam SPZ 06-05 |
+| C-VF-2010-07-30 | 2010-07-30 | Stráž u Tachova | park u rybníčku Drůbežáku | Ethos of Nemesis, Positive Mind | archivní záznam Vipýchaná fčela |
+| C-VF-2010-08-27 | 2010-08-27 | Stříbro | Absolut bar | Delusion, Mara Jade, Positive Mind | archivní záznam Vipýchaná fčela |
+| C-VF-2010-10-16 | 2010-10-16 | Tachov | Sport bar Club | Keep Panic, Mara Jade, Neserm!tu, Positive Mind | archivní záznam Vipýchaná fčela |
+| C-VF-2010-10-30 | 2010-10-30 | Chodová Planá | Disco club restaurant SEN | Keep Panic | archivní záznam Vipýchaná fčela |
+| C-VF-2010-12-11 | 2010-12-11 | Tachov | U Morgiho | Neserm!tu, Project'76 | archivní záznam Vipýchaná fčela |
+| C-VF-2010-12-25 | 2010-12-25 | Bor u Tachova | Kouzelná krajina | Neserm!tu, Securitate, SEM-pón | archivní záznam Vipýchaná fčela |
+| C-VF-2011-01-15 | 2011-01-15 | Tachov | U Morgiho | Ethos of Nemesis, Silenced Moonshine, Something Like | archivní záznam Vipýchaná fčela |
+| C-VF-2011-03-11 | 2011-03-11 | Stříbro | Rock Star | Neserm!tu, Pornografic girl, Positive Mind, Project'76, The Critters | archivní záznam Vipýchaná fčela |
+| C-VF-2011-03-26 | 2011-03-26 | Chudenice | Stará škola | Taras Bullba | archivní záznam Vipýchaná fčela; sdílený uzel s Taras Bullba |
+
+## E. Kontrola duplicit a oprav
 
 - **Odstraněno z potvrzené evidence:** druhý domnělý koncert P.V.A. v Coffee shopu v Nepomuku dne 27. 10. 2011. Archiv Plzeňské hudby uvádí pouze 27. 10. 2010. Datum 27. 10. 2011 se nesmí znovu zavést bez nového nezávislého pramene.
 - Dva koncerty Taras Bullba 26. 3. 2011 jsou odlišné události: Chudenice / Stará škola a Domažlice / Moskyto.
