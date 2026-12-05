@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "title": "Visací zámek – Julda Fulda, PKOJF 30. 4. 1988",
+  "url": "https://old.visaci.cz/cs/album/atentat-na-kulturu",
+  "domain": "visaci.cz",
+  "reliability": "primary",
+  "note": "Oficiální web kapely uvádí nahrání živého záznamu 30. 4. 1988 na letní scéně PKOJF. Záznam je vydán pod názvem Julda Fulda.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000571",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000169",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000178",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
