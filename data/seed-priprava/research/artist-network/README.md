@@ -887,3 +887,16 @@ Counters po této dávce: band **710**, venue **170**, event **578**, tour **3**
 - Bez konkrétních dat a míst nebyly vytvořeny koncertní eventy.
 
 Counters po této dávce: band **714**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
+
+
+## Českobudějovická scéna – další kapely 1968–1970 (2026-12-05)
+
+- **000715 The Stars** (1968): Oldřich Říha, Zdeněk Charvát, Bohuslav Vávra a Jiří Schneider. Personální překryv s Flamings 000709 a Sinners/Hříšníky 000707 je doložen stejnými jmény v pamětnickém přehledu; source dossiers propojeny.
+- **000716 Ladies** (1968): Zdena Wolfová-Nejedlá, Píšová, Helena Geschmeidová, Zdenka Korečková a Věra Borkovcová-Bezděková.
+- **000717 Nores**: částečná identita, nejistá datace „6?–??“, uvedena Korečková; název ponechán přesně podle přehledu.
+- **000718 Celestion** (1970): uveden Josef Kaňka.
+- **000719 Fluidum** (1970): Jiří Klimeš, Jiří Malšovský, Antonín Hermann, Miloslav Šimánek, Josef Krejčí, Miloslav Steinbauer, Vladimír Hakl a Lubomír Klimeš.
+- **000720 Harlekýn**: nedatovaná identita, uvedeni Miroslav Borovanský a Jaroslav Kubát.
+- Profily, source dossiers a indexy doplněny. Všechny jsou částečné tam, kde přehled neposkytuje další údaje. Žádné koncertní eventy nebyly vytvořeny bez dat a míst.
+
+Counters po této dávce: band **720**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
