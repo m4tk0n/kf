@@ -4,7 +4,7 @@
   "url": "https://www.punk.cz/index.asp?menu=623&record=8880",
   "domain": "punk.cz",
   "reliability": "secondary",
-  "note": "Doložené definitivní poslední vystoupení A 64 v Kladně 2. 11. 1984; samostatný koncert 18. 9. je v textu uveden jako původně poslední, následovalo však ještě kladenské vystoupení.",
+  "note": "Doložené definitivní poslední vystoupení A 64 v Kladně 2. 11. 1984; samostatný koncert 18. 9. je v textu uveden jako původně poslední, následovalo však ještě kladenské vystoupení. ČT Bigbít v profilu Mrtvých miminek uvádí, že MM vystoupily na posledním koncertě A 64 v Kladně v říjnu 1984; Punk.cz a existující event 000272 však uvádějí 2. 11. 1984. Účast MM je doplněna s poznámkou o rozporu v dataci.",
   "links": [
     {
       "entity_type": "event",
@@ -22,6 +22,15 @@
       "fields": [
         "name",
         "end_year",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000668",
+      "fields": [
+        "name",
+        "aliases",
         "description"
       ]
     }
