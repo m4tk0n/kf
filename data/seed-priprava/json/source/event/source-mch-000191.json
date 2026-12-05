@@ -4,7 +4,7 @@
   "url": "https://www.mchband.cz/archiv_koncerty.html",
   "domain": "mchband.cz",
   "reliability": "primary",
-  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1989-08-22 – MCH Band – Letní scéna Výstaviště; místo: Letní scéna Výstaviště v Holešovicích.",
+  "note": "Oficiální koncertní archiv MCH Bandu uvádí 1989-08-22 – MCH Band – Letní scéna Výstaviště; místo: Letní scéna Výstaviště v Holešovicích. Místo je nyní propojeno s venue 000169 – Letní scéna Výstaviště/PKOJF.",
   "links": [
     {
       "entity_type": "event",
@@ -25,6 +25,15 @@
       "fields": [
         "name",
         "concert_history"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000169",
+      "fields": [
+        "name",
+        "city",
+        "description"
       ]
     }
   ]
