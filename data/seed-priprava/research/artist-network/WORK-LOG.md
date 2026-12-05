@@ -64,3 +64,11 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Nález: `WRITE-STATE.json` zůstával `prepared` a checklist byl celý false, ačkoli entity, profily, index a dokumentace již byly uloženy. Counters a status odpovídají 25/8/14/0.
 - Oprava: auditní dokumentace doplněna; WRITE-STATE uzavřen na `committed` až po následném read-backu. Produkční import neproveden.
 - Omezení: kontrola potvrzuje integritu aktivních ID a indexů a vazby poslední transakce; neprohlašuje úplnou věcnou revizi všech historických zdrojů a všech 14 event lineupů.
+
+## Krok 23 – Rockfest 1988: festivalová účast bez přesného dne
+- Datum: 2026-12-05
+- Záměr: ověřit, které dosud plánované kapely se skutečně objevily na Rockfestu 1988, a nezaměňovat festivalovou účast s konkrétním dnem/scénou.
+- Zjištění: iDNES/Pop Museum publikuje fotografii Majklova strýčka na Rockfestu 1988; ČT Bigbít u Už jsme doma uvádí dochované videozáběry z Rockfestu 1988; ČT Bigbít u Modrých tanků popisuje dvě vystoupení v dubnu 1988 na scéně Tvrdé jádro, první zkrácené poruchou aparatury a druhé úspěšnější.
+- Omezení: žádný z těchto tří pramenů v dostupném popisu neurčuje konkrétní den. Proto Majklův strýček 000020 a Už jsme doma 000022 zůstávají v eventu 000006 (1. 4.) jako scheduled; Modrý tanky 000024 nejsou k jednodennímu eventu připojeny. F.P.B. 000019 zůstává scheduled; jeho skutečné vystoupení 1988 nebylo doloženo.
+- Změněné soubory: profily band 000020 a 000022 (doplněn přesný rozsah nových důkazů a zdroje); vytvořen `rockfest-1988-tvrde-jadro.md`; aktualizován checkpoint, WORK-LOG, REPAIR-LOG a status. Žádné nové ID, žádná změna event lineup/index/counter.
+- Další krok: přímé získání a čtení Melodie 6/1988, s. 10–11, a Profilů Rockfestu 88; pak rekonstrukce programu 2.–3. 4. 1988.
