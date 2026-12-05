@@ -73,7 +73,7 @@ The `json/source/` directory must mirror the catalogue directory tree exactly. S
 - Bands: `json/source/band/{iso2}/{initial}/`, mirroring `json/band/{iso2}/{initial}/`.
 - Venues: `json/source/venue/{iso2}/`, mirroring `json/venue/{iso2}/`.
 - Events: `json/source/event/{iso2}/{year}/{month}/`, mirroring `json/event/{iso2}/{year}/{month}/`.
-- Tours: `json/source/tour/`, mirroring `json/tour/`.
+- Tours: `json/tour/{year}/` and `json/source/tour/{year}/`, where `{year}` is the calendar year of the tour's first concert (its starting date). The source tree mirrors the tour catalogue tree.
 - Use the same country code, initial, year and month partition values as the corresponding catalogue entity. Example: `json/source/band/cz/n/`.
 - Source filenames are numbered by the entity they document; there is no independent global source-ID sequence. Include the entity type and current entity ID in each filename, for example `band_000001_01.json` or `event_000001_01.json`. The final suffix distinguishes multiple source files for the same entity.
 - The entity ID in a source filename and its content must match the new record it supports. Never carry an old catalogue ID into a newly created source filename or use an old ID as a current entity link.
