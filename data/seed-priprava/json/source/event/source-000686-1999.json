@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Našrot + EB Squad + Bossworth – Rock Café, Praha, říjen 1999",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí grandiózní a velmi divoký koncert v pražském Rock Café v říjnu 1999, s EB Squad a Bossworth. Přesný den není doložen a obě předkapely zůstávají bez bezpečné identifikace.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000686",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000004",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": []
+}
