@@ -4,7 +4,7 @@
   "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
   "domain": "nasrot.cz",
   "reliability": "primary_artist_archive",
-  "note": "Oficiální historie Našrotu potvrzuje vystoupení na festivalu JAM ’96 v Praze v červnu 1996 společně s Ministry, Bad Religion, Frankem Blackem, The Jesus Lizard, Godflesh a Slut. Retrospektiva pořadatelů JAM’26 doplňuje termín 20.–21. 6. 1996 a účast Rán těla. Oficiální chronologie dále dokládá tři koncertní uzly v U Zoufalců: leden 1993 (premiéra skladby „Let's Go To The Show“, event 000603), únor 1993 (undergroundový festival, event 000604; další kapely pouze nejisté) a červen 1993 (poslední koncert Našrotu v klubu s Gnu, event 000605). Červnovou akci nezávisle podpírá popisek archivní fotografie Petra Hrabalika na Paměti národa. Doplněn také dubnový koncert Našrotu s Gnu na pražském Klubu 007 (event 000606); oficiální historie kapely uvádí existenci záznamu „Live Alcoholic Bootleg“. Článek v Rock & Popu z ledna 1994 nezávisle potvrzuje dubnový koncert Našrotu v 007, nikoli však Gnu.",
+  "note": "Oficiální historie Našrotu potvrzuje vystoupení na festivalu JAM ’96 v Praze v červnu 1996 společně s Ministry, Bad Religion, Frankem Blackem, The Jesus Lizard, Godflesh a Slut. Retrospektiva pořadatelů JAM’26 doplňuje termín 20.–21. 6. 1996 a účast Rán těla. Oficiální chronologie dále dokládá tři koncertní uzly v U Zoufalců: leden 1993 (premiéra skladby „Let's Go To The Show“, event 000603), únor 1993 (undergroundový festival, event 000604; další kapely pouze nejisté) a červen 1993 (poslední koncert Našrotu v klubu s Gnu, event 000605). Červnovou akci nezávisle podpírá popisek archivní fotografie Petra Hrabalika na Paměti národa. Doplněn také dubnový koncert Našrotu s Gnu na pražském Klubu 007 (event 000606); oficiální historie kapely uvádí existenci záznamu „Live Alcoholic Bootleg“. Článek v Rock & Popu z ledna 1994 nezávisle potvrzuje dubnový koncert Našrotu v 007, nikoli však Gnu. Doplněna pražská zastávka 4 Maniacs Tour: Našrot + M.A.C. OF MAD + Gnu, Belmondo, 17. 11. 1995 (event 000608). Oficiální historie kapely uvádí lineup a turné; Reflex 46/95 potvrzuje přesné datum.",
   "links": [
     {
       "entity_type": "band",
@@ -64,6 +64,25 @@
         "venue_id",
         "lineup",
         "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000608",
+      "fields": [
+        "date",
+        "venue_id",
+        "tour_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "tour",
+      "id": "000005",
+      "fields": [
+        "name",
+        "start_date",
+        "stops"
       ]
     }
   ],
