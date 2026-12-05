@@ -1,0 +1,45 @@
+{
+  "type": "event",
+  "title": "CHVM – Unic Club, 1985",
+  "url": "https://www.chvm.sk/chvm-rarity/",
+  "domain": "chvm.sk",
+  "reliability": "high",
+  "note": "Oficiální archiv CHVM potvrzuje koncert v Unic Clubu v Mlynskej doline v roce 1985, bez přesného dne.",
+  "sources": [
+    {
+      "url": "https://www.chvm.sk/chvm-rarity/",
+      "note": "Přímé svědectví o koncertu, prvním použití saxofonu v CHVM a 27 skladbách."
+    },
+    {
+      "url": "https://fns.uniba.sk/en/study/bachelor-studies/bachelor-study-programmes/study-programmes-in-english/practical-information/entertainment/",
+      "note": "Historická identita Unic Clubu a návaznost na dnešní Unique Club v internátu Ľ. Štúra."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000556",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000659",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000164",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
