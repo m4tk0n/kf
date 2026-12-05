@@ -1185,3 +1185,18 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 1. Ověřit, zda The God Machine 20. 9. 1993 a Tindersticks 21. 9. 1993 mají dochované plakáty, recenze či setlisty v českém tisku a archivech.
 2. Vrátit se k otevřeným stopám U Zoufalců: Waltari (leden/28. 2./5. 7. 1993), druhý záznam Chumbawamby 2. 5. 1993 a koncerty Pearl Harbor / Los Bohemos 22. 6. 1993; nejasné identity nezakládat bez ověření.
 3. Prověřit další české koncerty The God Machine a Tindersticks pouze tehdy, pokud jsou přímo doloženy českým zdrojem; nerozvíjet jejich zahraniční koncertní historii.
+
+
+## Klub U Zoufalců – Agnostic Front, Madball a Slapshot (2026-12-05)
+
+- Založen event **000596 – Agnostic Front + Madball**, 8. 2. 1993, Klub U Zoufalců **000116**. Dochovaný flyer evidovaný ShowSpace potvrzuje obě kapely a místo; datum a pražskou zastávku evropského turné potvrzuje také chronologie Agnostic Front na Metallipromo, setlist.fm a Concert Archives.
+- Založeny profily **Agnostic Front 000787** a **Madball 000788**, včetně diskografie, source dossiers a indexů US/A a US/M. Je zachována personální návaznost: Madball vznikli jako vedlejší projekt Agnostic Front; jejich rané sestavy sdílely členy.
+- Založen event **000597 – Slapshot**, 25. 4. 1993, Klub U Zoufalců 000116. Datum a místo shodně uvádějí Concert Archives a setlist.fm; archivní trasa Slapshot potvrzuje návazné evropské koncerty v Německu a Francii.
+- Založen profil **Slapshot 000789**, source dossier a index US/S. Aktualizovány profil a source dossier U Zoufalců o oba nové koncerty. Stávající event **000405** z 30. 6. 1993 (Bloodline/Transcend/Outface) zůstává jediným záznamem dané akce; nebyl duplikován.
+- Counters sjednoceny: band **789**, venue **178**, event **597**, tour **3**. Produkční import neproveden.
+
+### Další konkrétní kroky
+1. Ověřit identity Bloodline **000434** a Transcend **000435** z eventu 000405; nepřiřazovat jim národnost ani jiné profily jen podle shodného názvu.
+2. Prověřit eventní stopu Pearl Harbor / Los Bohemos 22. 6. 1993 v U Zoufalců a případné druhé vystoupení Chumbawamby 2. 5. 1993.
+3. Prověřit koncert NOFX / The Offspring / Econochrist 19. 7. 1993: setlist.fm uvádí U Zoufalců, dochovaný flyer ShowSpace však uvádí Basement; bez rozřešení venue nevytvářet event.
+4. Prověřit Waltari v U Zoufalců: svědectví Support Lesbiens a člena Waltari ukazuje na leden 1993, setlist.fm uvádí 28. 2. a Concert Archives 5. 7. 1993. Zjistit, zda šlo o více koncertů.
