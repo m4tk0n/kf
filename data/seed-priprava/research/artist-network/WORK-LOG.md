@@ -136,3 +136,12 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Historie na Disorderbrain cituje dobový fanzin Attack č. 2 a uvádí první koncert Suicidal Commando 31. 7. 1987 v Jahodnici; před vystoupením kapela zkoušela pouze dvakrát.
 - Založen event 000017 (1987-07-31), city Praha, venue_id=null, venue_name „Jahodnice (konkrétní prostor nezjištěn)“. Propojeno pouze Suicidal Commando 000027; další lineup není doložen.
 - Aktualizovány index CZ 1987, counters.event 16→17, status.completed.events 16→17, výzkumný dokument, checkpoint a WORK-LOG. Scan Attack č. 2 zůstává k dohledání.
+
+## Krok 33 – Nátěrová hmota, Domeček 1986 a Jaroměř 1985: audit a uzavření
+- Datum zápisu: 2026-12-05
+- Proveden read-back profilu Nátěrová hmota 000029, venue Domeček 000009, eventů 000018 a 000019 a indexů N, CZ venue, CZ 1985 a CZ 1986.
+- Ověřeno pět vazeb: event 000018→Nátěrová hmota 000029; event 000019→F.P.B. 000019, P.S. 000028, Nátěrová hmota 000029 a Domeček 000009. P.S. odehráli dva songy mezi hlavními kapelami; billing hlavních kapel zůstává null.
+- Audit zjistil, že po prvním zápisu byly některé indexy ještě neúplné; následné indexační commity doplnily Domeček 000009 a eventy 000018/000019. Fresh read-back na HEAD c42b15d7 potvrdil správné položky ve všech čtyřech indexech.
+- Legacy ID 000213 (Nátěrová hmota), 000259 (starý event) a 000088 (Domeček) zůstávají pouze v historických source dossiers; aktivní záznamy používají 000029, 000018/000019 a 000009. Archivy nebyly přepsány.
+- Rozpor prvního koncertu Nátěrové hmoty zůstává otevřený: PNBO uvádí konec prosince 1985 v Jaroměři, pisnicky-akordy.cz prosinec 1984 v Dobrušce. Event 000018 zachycuje doložené vystoupení, nikoli definitivní debut.
+- Counters/status po read-backu: 29 kapel, 9 míst, 19 akcí, 0 turné. Produkční import neproveden.
