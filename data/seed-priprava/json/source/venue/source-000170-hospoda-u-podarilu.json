@@ -1,0 +1,39 @@
+{
+  "type": "venue",
+  "title": "Hospoda U Podařilů – historická identita a adresa",
+  "url": "https://www.pribram.cz/clanek/rekonstrukce-casti-domu-u-podarilu-je-temer-u-konce/18486/",
+  "domain": "pribram.cz",
+  "reliability": "secondary",
+  "note": "Historická hospoda U Podařilů sídlila v objektu na náměstí T. G. Masaryka, v domech č. p. 152 a 153. Databáze domů propojuje objekt s názvy Hotel Buchar, Grandhotel Brožek a Grandhotel Podařil. Přesný sál koncertu E!E není určen.",
+  "sources": [
+    {
+      "url": "https://prazdnedomy.cz/domy/objekty/detail/1007-hotel-buchar",
+      "note": "Adresa náměstí T. G. Masaryka 153; historické názvy Hotel Buchar, Grandhotel Brožek a Grandhotel Podařil."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2677-e-e-hudebni-krouzek-e-e-e-ecka",
+      "note": "ČT Bigbít váže koncertní premiéru E!E na hospodu U Podařilů v lednu 1988."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000170",
+      "fields": [
+        "name",
+        "address",
+        "aliases",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000572",
+      "fields": [
+        "title",
+        "date",
+        "lineup"
+      ]
+    }
+  ]
+}
