@@ -54,4 +54,4 @@ Než se vytvoří nebo upraví jakákoli akce, pokračovat v identifikaci účin
 - Vazby: všech sedm eventů propojeno s HNF 000001; poslední koncert navíc s Masomlejnem 000002 a Buřinkami II 000003. Rockfesty propojeny s Palácem kultury, Rock Bilance s Lucernou a poslední koncert se Žalákem. Musilka zůstává bez venue_id, dokud nebude prostor přesně identifikován.
 - Zdroje: ČT Bigbít, Paměť národa, dobový fanzin Za 2 piva, Punk.cz, Fobiazine, Patriot magazín a oficiální informace o místech. Každý zdroj je uložen přímo u příslušné entity.
 - Ověření: profily, místa, eventy a indexy byly znovu načteny z GitHubu; ID, typy, source pole, line-up vazby a čítače odpovídají. Čítače: band 3, venue 4, event 9, tour 0.
-- Stav: katalogové soubory a indexy hotové; čeká se na aktualizaci checkpointu, statusu a uzavření transakce.
+- Stav: katalogové soubory, indexy, checkpoint a pracovní deník hotové a zpětně ověřené; status.json je poslední zbývající katalogový soubor před uzavřením journalu.
