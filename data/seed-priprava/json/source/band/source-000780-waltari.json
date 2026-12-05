@@ -4,7 +4,7 @@
   "url": "https://waltarimusic.com/history/history.php?vuosi=2009",
   "domain": "waltarimusic.com",
   "reliability": "official_artist_source",
-  "note": "Finská crossoverová skupina založená v Helsinkách roku 1986 Jariem Lehtinenem, Kärtsym Hatakkou a Sauli Suomalainenem. Propojuje metal, punk, hardcore, rap, funk a progresivní vlivy. V první polovině 90. let vydala mimo jiné Torcha! (1992), Pala Leipää (1993) a So Fine! (1994). Na festivalu JAM ’96 v Praze vystoupila 20. 6. 1996 společně s Ministry, Bad Religion, Godflesh, The Jesus Lizard, Slut a Našrot (event 000591).",
+  "note": "Finská crossoverová skupina založená v Helsinkách roku 1986 Jariem Lehtinenem, Kärtsym Hatakkou a Sauli Suomalainenem. Propojuje metal, punk, hardcore, rap, funk a progresivní vlivy. V první polovině 90. let vydala mimo jiné Torcha! (1992), Pala Leipää (1993) a So Fine! (1994). Na festivalu JAM ’96 v Praze vystoupila 20. 6. 1996 společně s Ministry, Bad Religion, Godflesh, The Jesus Lizard, Slut a Našrot (event 000591). Přímá vzpomínka Hynka Tomana v rozhovoru z roku 2005 posouvá první vystoupení Waltari v U Zoufalců na dobu po Vánocích 1992, dva dny před koncertem Support Lesbiens; event 000601 je proto datován 1992-12-xx. Rozhovor z roku 2014 uvádí leden 1993 a setlist.fm/Concert Archives další možné termíny v únoru a červenci 1993.",
   "links": [
     {
       "entity_type": "band",
@@ -30,9 +30,20 @@
         "venue_id",
         "lineup"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000601",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
     }
   ],
   "negative_findings": [
-    "Přesný čas vystoupení na festivalu JAM ’96 není v použitých pramenech doložen."
+    "Přesný čas vystoupení na festivalu JAM ’96 není v použitých pramenech doložen.",
+    "Rozpor mezi retrospektivním lednem 1993 a přímou vzpomínkou na koncert dva dny před Support Lesbiens po Vánocích 1992; možné další návštěvy 28. 2. a 5. 7. 1993 zatím nejsou rozlišené."
   ]
 }
