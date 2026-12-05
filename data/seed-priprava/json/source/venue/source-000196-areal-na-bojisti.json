@@ -1,0 +1,26 @@
+{
+  "type": "venue",
+  "title": "Areál Na Bojišti – Trutnov",
+  "url": "https://www.festivaltrutnoff.cz/cs/history",
+  "domain": "festivaltrutnoff.cz",
+  "reliability": "official_festival_archive",
+  "note": "Festivalový areál Na Bojišti v Trutnově, dějiště ročníku Trutnov 87–95 ve dnech 18.–20. 8. 1995. Přesná uliční adresa a GPS nejsou v použitých historických pramenech ověřeny.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000196",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000826",
+      "fields": [
+        "date",
+        "venue_id"
+      ]
+    }
+  ]
+}
