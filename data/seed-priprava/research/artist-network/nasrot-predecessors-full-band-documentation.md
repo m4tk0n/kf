@@ -348,3 +348,12 @@ Zdroje:
 - Mašurkovské podzemné 9/1990: https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1990_09_ocr.pdf#page=31
 
 Produkční import neproveden.
+
+
+## Další Chromkovy akce – Dubčany, U Potoka a Na Pile (1986–1988)
+
+- **000882 Dubčany 1986**: Paměť národa a Musicbase potvrzují tajnou akci pořádanou Jaroslavem Chromkem; datum, konkrétní místo a line-up nejsou známy.
+- **Venue 000203 Hospoda U Potoka**, Mariánské údolí u Hluboček; event **000883** zachycuje Chromkovu akci v roce 1987. Musicbase používá variantu „U Potkana“, Paměť národa „U Potoka“. Přesná adresa a účinkující nejsou doloženi.
+- **Venue 000202 Hospoda Na Pile**, Olomouc; event **000884** v roce 1988. Musicbase uvádí Moderní dobu 000562, Játro U 000918 a Alexej Pancerfaust 000919; fotografický popisek Paměti národa potvrzuje Alexeje Pancerfausta na Na Pile. Adresa historické hospody není známa a není automaticky ztotožněna se současnou restaurací Na Pile na Pavlovické ulici.
+- Akce v hospodě U Kaple (Olomouc, 1988/1989) zůstává bez samostatného eventu, protože není jasné přiřazení konkrétního roku k místu a nejsou známy line-upy. Nezaměňovat s U Kapličky v Řepčíně.
+- Counters: band 919, venue 203, event 892, tour 7. Produkční import neproveden.
