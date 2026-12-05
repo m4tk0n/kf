@@ -1,10 +1,3 @@
-## Krok 34 – Nátěrová hmota na undergroundové akci v Hrádku u Hořic (05/1988)
-- Datum zápisu: 2026-12-05
-- Oficiální historie Našrotu uvádí undergroundovou akci v Hrádku u Hořic v květnu 1988 a výslovně jmenuje Nátěrovou hmotu mezi kapelami, které se představily.
-- Založen event 000020 s datem 1988-05-xx, city Hrádek u Hořic, venue_id=null. Nátěrová hmota 000029 propojena jako performed.
-- Další uvedené kapely: Našrot, Kmitací Adaptér, Záře, Hudební Hluch, Naše Žití Visí na Vlásku a zkušebně Gumovej Knedlík; Křečové žíly se měly objevit, ale nepřijely. Protože jejich aktivní profily nejsou zatím ověřeny, jsou zaznamenány v lineup_note bez band_id.
-- Aktualizovány profil Nátěrové hmoty, event 000020, index CZ 1988, counters.event 19→20, status.completed.events 19→20 a výzkumný dokument, checkpoint a WORK-LOG. Přesný den a venue zůstávají neznámé.
-
 ## Krok 35 – Pětihopová rešerše sítě Hrádek 05/1988
 - Datum: 2026-12-05
 - Záměr: rozšířit event 000020 přes pět a více ověřených vazeb a připravit úplné profily všech identifikovaných účinkujících.
@@ -16,6 +9,7 @@
 - Změněné soubory: nový `naterova-hmota-hradek-1988-network.md`, checkpoint README a WORK-LOG. Žádné nové entity, ID, indexy, čítače ani produkční změny.
 - Ověření: WRITE-STATE zůstává `committed` pro event 000020; active counters/status 29/9/20/0. Šest dalších kapel zůstává v lineup_note bez band_id do dokončení ABS a identity kontroly.
 
+
 ## Krok 36 – ABS: rozlišení možného homonyma Pavla Doležala
 - Datum: 2026-12-05
 - Záměr: prověřit osoby spojené s novými kapelami v oficiálních evidencích ABS a nepřipsat archivní záznam nesprávnému člověku.
@@ -24,6 +18,7 @@
 - Neúspěšné/otevřené hledání: dotazy na Petra Hrabalika, Jiřího Dvořáka, Josefa Bártu, Štěpána Málka a Pavla Bivoje Leiera nepřinesly jednoznačnou identifikaci. Přímý fulltext eBadatelny, rejstříky a sousední inventární jednotky nebyly prohledány; nejde o negativní výsledek ABS.
 - Změněné soubory: `naterova-hmota-hradek-1988-network.md`, checkpoint README a WORK-LOG. Žádné entity, ID, indexy, counters ani produkční data nebyly změněny.
 - Ověření: nález je popsán s přesným typem pramene a URL; identita hudebníka zůstává otevřená, žádná archivní vazba nebyla přidána do profilu kapely.
+
 
 ## Krok 37 – Strukturovaný line-up Hrádku a síť Hudebního hluchu
 - Datum: 2026-12-05
@@ -36,6 +31,7 @@
 - Ověření: aktivní strom má 37 band, 9 venue a 21 event; žádné duplicitní ID. Nové indexy G/H/K/M/N/Z a event indexy 1986/1988 obsahují příslušné záznamy; stará cesta eventu 000020 neexistuje a nová existuje. Counters/status 37/9/21/0; status.json byl aktualizován jako poslední datový soubor po read-backu.
 - Změněné soubory: osm band JSON, dva event JSON (jeden nový, jeden přejmenovaný/rozšířený), šest band indexů, dva event indexy, counters, checkpoint, WORK-LOG a REPAIR-LOG. Žádné nové venue ID. Produkční import neproveden.
 
+
 ## Krok 38 – Finální read-back, zdrojové URL a opravy profilu
 - Datum: 2026-12-05
 - Provedeno: znovu načteno všech osm nových band profilů, event 000020 a 000021, indexy G/H/K/M/N/Z a event indexy 1986/1988, counters, status a dokumentace. Všechny entity parsují jako JSON, identity_id odpovídá ID, line-up eventu 000020 odkazuje na existující profily a event 000021 na Hudební hluch 000031.
@@ -43,3 +39,13 @@
 - Kontrola katalogu: aktivní strom 37 band / 9 venue / 21 event; žádné duplicitní aktivní ID. Event 000020 má sedm potvrzených účinkujících, Hrádek u Nechanic; stará cesta s variantou Hrádek u Hořic odstraněna. Event 000021 je pouze roční záznam z Rožnova, bez vymyšleného dne či venue.
 - Counters a status se shodují: band=37, venue=9, event=21, tour=0. Status.json byl zapsán až po validaci ostatních souborů. WRITE-STATE byl po závěrečném read-backu uzavřen jako committed. Produkční import neproveden.
 
+## Krok 39 – Jankova svatba v aktivním staging katalogu
+- Datum: 2026-12-05
+- Audit před zápisem: poslední commit před novou transakcí byl 81f7dc14ce42097f4687ec20f0ec79f0b4d0ca0e; předchozí WRITE-STATE byl committed; counters/status 37/9/21/0; cílová ID 000038–000047, venue 000010 a event 000022 nebyla obsazena. Legacy zdrojové ID 000859 a 000901–000906 nebyla použita.
+- Založeno deset profilů 000038–000047, místo 000010 Kulturní dům Obědná a event 000022 Jankova svatba, 25. 1. 1986. Devět potvrzených účinkujících podle Paměti národa; pořadí není billing. Krokodýlova skupina je alias Brix Bar Bandu. Adolf Morgenstern zůstává v line-upu bez band_id kvůli neověřené identitě s dolnokounickou skupinou.
+- Františkův odpočinek 000040 a Hudba pod psa 000041 jsou částečné profily z katalogu INFOCH 4/1987; nejsou přidány do potvrzeného line-upu. Varianty Hudební sluch a Přísidents nejsou zakládány jako duplicitní kapely.
+- ABS AKR 36, jednotka 1539, přímo ověřena v PDF: regest uvádí jiný seznam kapel z Obědného v roce 1986 bez data a názvu akce. Není sloučena s Jankovou svatbou. Individuální veřejné dotazy na ABS provedeny; přímé fulltextové prohledání eBadatelny zůstává otevřené. Z inventáře se nevyvozuje spolupráce s StB.
+- Zdroje: Paměť národa, Spodní proudy SPL 038-2, INFOCH 4/1987, ČT Bigbít, Našrot a ABS AKR 36. Aktualizován také profil Hudebního hluchu o dobový přepis „Hudební sluch“.
+- Změněné soubory: 10 band JSON, 1 venue JSON, 1 event JSON, 8 band indexů (včetně nového A), venue index CZ, event index CZ 1986, counters, profil Hudebního hluchu, výzkumný dossier, checkpoint, WORK-LOG a REPAIR-LOG. Status.json bude zapsán jako poslední datový soubor po read-backu.
+- Nový stav po zápisu: counters 47/10/22/0. Produkční import neproveden.
+- Další větev: samostatná svatba Romana Moravce v Obědném 8. 11. 1986 a možné další koncerty v Obědném; porovnat s ABS jednotkou 1539 bez předčasného sloučení.
