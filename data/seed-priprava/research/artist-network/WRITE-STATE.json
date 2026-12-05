@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "fpb-rockfest-1988-scheduled-status-crosscheck-20261205-15",
     "prepared_at": "2026-12-05",
@@ -25,36 +25,45 @@
       "Do not upgrade the poster's 1 April 1988 listing to performed without a 1988 performance source."
     ],
     "checklist": {
-      "read_profile": false,
-      "verify_sources": false,
-      "update_fpb_profile": false,
-      "update_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "read_back": false,
-      "final_commit": false
+      "read_profile": true,
+      "verify_sources": true,
+      "update_fpb_profile": true,
+      "update_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "No new IDs or event lineup changes; F.P.B. remains scheduled in event 000006."
+    "notes": "No new IDs or event lineup changes; F.P.B. remains scheduled in event 000006.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified F.P.B. profile 000019, research note, checkpoint and WORK-LOG. Musicbase documents Rockfest 1986 (original lineup), Rockfest 1987 (New F.P.B.) and an unsuccessful later revival attempt. Event 000006 remains unchanged with F.P.B. scheduled only; no new IDs, event/index/counter changes. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "rockfest-1988-archive-locator-check-20261205-14",
+    "transaction_id": "fpb-rockfest-1988-scheduled-status-crosscheck-20261205-15",
     "completed_at": "2026-12-05",
-    "entity_ids": [],
+    "entity_ids": [
+      "000019",
+      "000006"
+    ],
     "files": [
       {
+        "path": "json/band/cz/f/000019_fpb.json",
+        "blob_sha": "5b7ca83b4543b08477e61d71ec95b66b5c0d44b7"
+      },
+      {
         "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
-        "blob_sha": "abd30e9ad495a15ba2ae794b9ff7e2318180d205"
+        "blob_sha": "e0fd6a9b8727c89c43ca82f7e3fba981f817c422"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "70e2a39f2a016e316de7194f1f793919ec46a538"
+        "blob_sha": "fd4028b1ad06dd3f431e763211de6215fdb52665"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "463da3f4430357a842d6e960ecbb44690d6904ce"
+        "blob_sha": "02d9961bf56e882ba0b58db9314ef11feed95f67"
       }
     ],
-    "validation": "Read-back passed; research-only update. No event or band records changed. Production import=false."
+    "validation": "Read-back passed; F.P.B. remains scheduled in event 000006 due unresolved 1988 date-level evidence. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
