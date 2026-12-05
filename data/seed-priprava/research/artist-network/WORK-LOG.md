@@ -87,3 +87,10 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Zjištění: Punk.cz publikuje stránku s 12 obrazovými položkami označenými Rockfest 88, poskytnutými uživatelem Benym; textové načtení však nezpřístupnilo obsah jednotlivých snímků. Popmuseum u Melodie výslovně uvádí, že nemá online kompletní skeny čísel, pouze obálky a obsahy ročníků; fyzické výtisky jsou v badatelně.
 - Závěr: máme konkrétní archivní stopu k dalším stránkám Zpravodaje, ale nelze tvrdit, že byly přečteny. Melodie 6/1988, s. 10–11, vyžaduje fyzické studium nebo jiný dostupný scan.
 - Změněné soubory: `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Žádné entity, ID, event lineupy, indexy ani counters se neměnily.
+
+## Krok 26 – F.P.B. a plakát Rockfestu 1988
+- Datum: 2026-12-05
+- Záměr: prověřit, zda F.P.B. mohli skutečně vystoupit na Rockfestu 1988, přestože plakát uvádí kapelu v programu 1. 4.
+- Zjištění: ČT Bigbít vymezuje činnost kapely do roku 1987. Musicbase uvádí Rockfest 1986 pro původní sestavu, Rockfest 1987 pro nové F.P.B. a následný neúspěšný pokus Milana Nového kapelu obnovit.
+- Závěr: rozpor s plakátem je silný, ale jednorázové vystoupení v roce 1988 nelze bez přímého pramene definitivně vyloučit. Event 000006 ponechán beze změny, F.P.B. zůstává scheduled.
+- Změněné soubory: profil band 000019, `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Žádné nové ID, event lineup, index nebo counter se neměnil.
