@@ -2071,7 +2071,7 @@ Rozpracovat Brix Bar Band do hloubky tří hran: ověřit jeho starší a pozdě
 - Opraven event **000866 – Třemešek**: správné datum je **18. 5. 1985**, nikoli 2. 5. Datum potvrzuje profil Antonína Mikšíka v Paměti národa a práce Lukáše Haberlanda. Akce se konala na louce u domu Antonína Ďuriše; po policejním zásahu se účastníci přesunuli na zahradu. Účast přibližně 200 lidí.
 - Doplněný line-up 000866: **Výtah pro 4 osoby**, **Brix Bar Band (jako Invalid)**, **Divize MV**, **Křečový žíly** a folkař **Roman Morocz**. Nahrávka „Uničov 85“ potvrzuje minimálně trojici Divize MV / Invalid / Křečový žíly.
 - Event **000872 – Ostrov nad Oslavou**: hostující houslistka Šura byla identifikována jako **Šárka „Šura“ Mejstříková**. ČT Bigbít ji jmenuje v sestavě hostů Křečových žil; fotografie z února 1985 zachycuje Šuru na zkoušce u Kletečků.
-- Přidán event **000873 – tajný rockový festival v Oskavě, 1987**. Fotografie v profilu Jaroslava Klíče má popisek „Kilashica Band na tajném rockovém festivalu v Oskavě v roce 1987“. ČT Bigbít uvádí Kilashica Band jako alias Brix Bar Bandu 000900. Den, venue a další účinkující zůstávají neznámí.
+- Fotografie v profilu Jaroslava Klíče dokládá Kilashica Band na tajném rockovém festivalu v Oskavě v roce 1987. ČT Bigbít uvádí Kilashica Band jako alias Brix Bar Bandu 000900. Samostatný event zatím není založen: ID 000873 již náleží Festivalu Jana Soldána v Libině (1985) a pro nový záznam musí být přiděleno další volné ID.
 - Personální síť Brix Bar Bandu rozšířena: Zdeněk Dudka před Brixem působil v Obelisku (Hořice), HK Botulin Bandu a projektu Josef Novák; po odchodu do Jičína vytvořil Pokojíček. Po jeho odchodu se sestava zúžila; kolem roku 1987 se připojil Janek Soldán, který následně založil Bílkovy myši s Jurou „Čunínem“ Žákem, Alešem Velčovským a trumpetistou Česťou ze Zábřehu.
 - Obelisk, HK Botulin Band, Josef Novák, Pokojíček, Bílkovy myši a Výtah pro 4 osoby zatím nedostaly samostatné kapelní profily: jejich punková žánrová relevance není dostatečně doložena nebo jsou mimo cílový žánrový rozsah. Jména a vazby jsou zachovány v rešerši a profilu Brix Bar Bandu.
 - Counters: **band 900, venue 197, event 873, tour 7**. Produkční import neproveden.
@@ -2092,3 +2092,7 @@ Prověřit tři tajné festivaly na zahradě bývalého mlýna v Oskavě v roce 
 
 ### Další pokračování
 Ověřit vztah mezi statkem Jaroslava Bílka a statkem Janka Soldána; rozdělit tři menší festivaly v Oskavě 1985, pokud budou nalezeny samostatné datumové/line-up stopy; dohledat sestavy a původ Střeštidla, Žaludečních vředů a Prasidets/Präsidents; pokračovat přes členy Brix Bar Bandu a Povinné slepoty. Neimportovat do produkce.
+
+
+### Kontrola duplicitního ID – Oskava 1987
+Fotografický doklad Kilashica Bandu v Oskavě 1987 zůstává u profilu Brix Bar Band 000900 a v rešeršních zdrojích. Samostatný eventový JSON byl odstraněn, protože ID 000873 již patří Festivalu Jana Soldána v Libině 1985; nový event bude vytvořen až s dalším volným ID. Counters zůstávají band 906, venue 198, event 873, tour 7. Produkční import neproveden.
