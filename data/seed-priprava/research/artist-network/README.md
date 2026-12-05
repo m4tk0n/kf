@@ -598,3 +598,36 @@ Oficiální stránka eBadatelny uvádí nové přírůstky, které je nutné zah
 U každé kapely a doložené osoby proto kontrolovat nejen jmennou evidenci a fond KR, ale také H, AKR 36/X. správu SNB, relevantní krajské B fondy, denní hlášení a okresní fondy podle místa koncertu. Vyhledání v jedné evidenci není úplná archivní rešerše.
 
 Přímé dotazy na jednotlivá jména přes obecný webový vyhledávač nepřinesly spolehlivě indexované výsledky; to není negativní výsledek eBadatelny. Je nutné používat vlastní formulář Hledání/Hledání ve skenech a při neúspěchu tematický dotaz ABS. V této dávce nebyly jednotlivé kapely označeny jako prověřené.
+
+
+
+## Rozšíření databáze kapel – jihočeská a havířovská personální síť (2026-12-05)
+
+Uživatelský pokyn: pokračovat v tvorbě databáze kapel napříč historickými obdobími a scénami; nezužovat další práci na jediný koncertní den. V této dávce byly zpracovány dvě nezávislé větve a jejich propojení na existující profily.
+
+### Nové profily
+
+- **000671 – Dural (České Budějovice):** raná punková kapela Petra Muka a okruhu budoucího Oceánu. Zdroje uvádějí také variantní předchozí názvy Jolly Jokers / Žolíci. Dochovaný koncertní záznam je datován pouze přibližně do let 1982–1983; datum se nepřevádí na nový event. Úplná sestava zůstává otevřená.
+- **000672 – Varix (Havířov/Šenov):** první projekt Vlastimila Dlabaji, založený 1979, psychedelické zaměření; ČT Bigbít uvádí premiéru na místní akci v Horakůvce v Šenově. Přesné datum a další sestava nejsou doloženy.
+- **000673 – P.O.K. / Parta ohryzaných kostí (Havířov):** punková skupina kolem roku 1981–1982; doložena sestava Vlastimil Dlabaja, Miroslav Staněk, Horymír Kuchta a Pavel Hrnčíř. Tři posledně jmenovaní následně přešli do IQ:60. P.O.K. není sloučena s pozdější kapelou Klec.
+- **000674 – Krach (Havířov):** samostatná krátkodobá punková kapela kolem roku 1982, sestavená kolem Dlabaji, Pavla Kanioka a Milana Jonšty; doloženo několik vystoupení v Brně, Žilině, Havířově a u Valašského Meziříčí. Nezaměňovat s již existujícím plzeňským Krach 000615.
+- **000675 – Klec (Havířov):** samostatný pozdější projekt Vlastimila Dlabaji, personálně navazující na P.O.K. a Krach. Doložena sestava Dlabaja/Pavlica/Juran, demo z roku 1985, posun od punku k temnému psychedelickému post-punku a další personální vazby na Radegast a Brachyblast.
+- **000676 – Gas (České Budějovice):** undergroundová skupina kolem let 1984–1985, sestava Dušan Vozáry, Petr Hons, Petr Kučera, Petr Hulan a Martin Třešňák; později se připojil Petr Muk. Varianta zápisu Gaz je zachována jako nejistá pravopisná odchylka.
+- **000677 – Oceán (České Budějovice):** novoromantická/synthpopová kapela založená 1985; doplněna základní chronologie, dvě hlavní sestavy, diskografie a vazby na předchozí Dural a Gas.
+- **000678 – Shalom:** projekt navazující na Oceán, vznik 1992; profilu doplněna sestava, vokalistky, diskografie a rozpor v dataci konce činnosti (1994 vs. 1996).
+
+### Propojení a deduplikace
+
+- Dural → Gas → Oceán → Shalom je zapsáno jako historická a personální kontinuita, nikoli jako totožnost kapel.
+- Varix → Dlabajovy pozdější projekty P.O.K./Klec; P.O.K. → IQ:60; Krach → Radegast/Hlavy 2000; Klec → Radegast/IQ:60/Brachyblast. Vazby jsou uloženy ve source dossiers.
+- Telex **000124** nebyl duplikován jako Novodur. Profil Telex byl rozšířen o historické názvy **Novodur** a **Armavir** a zachovává rozpor mezi zdroji o přesné chronologii zákazů a přejmenování.
+- Před založením každé identity proběhla kontrola stávajících profilů a indexů. U Duralu, Gasu, Varixu, P.O.K., havířovského Krachu, Klece, Oceánu a Shalomu byly vytvořeny samostatné source dossiers. U žádné z těchto kapel nebyl bez dostatečného pramene vytvořen nový event nebo venue.
+- ČT Bigbít, odborný Český hudební slovník, Encyklopedie Českých Budějovic, kniha Karla Deniše, rozhovory a hudební databáze byly použity k profilu a křížové kontrole. Archivní rešerše ABS/eBadatelna pro nově přidaná jména nebyla v této dávce přímo provedena; nesmí se vykazovat jako negativní nález.
+
+### Další pokračování
+
+1. Rozšířit jihočeskou síť o další samostatné předchůdce a souběžné projekty z okruhu Dural/Gas/Oceán; ověřit, zda existují další identity před vznikem Oceánu.
+2. V havířovské větvi pokračovat přes IQ:60, ČBT, Radegast, Brachyblast a další skupiny z okruhu Rytmické mládeže; nejprve doplnit existující profily a zamezit duplicitám.
+3. Procházet historické kapely i mimo punk: nová vlna, underground, rock, hardcore a další žánry do roku 2000. Nezakládat akce jen kvůli doplnění profilu; koncertní vazby vytvářet až při dostatečném doložení.
+
+Counters po této dávce: band **678**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
