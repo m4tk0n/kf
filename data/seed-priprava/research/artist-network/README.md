@@ -2376,3 +2376,18 @@ Pokračovat v Chromkově síti podle předchozího checkpointu: ověřit Dubčan
 - Kontrolní průchod nyní potvrzuje **940 band / 896 event / 207 venue / 7 tour souborů** a žádné duplicitní ID podle názvů souborů v rámci stejného typu. Aktuální maxima: **band 000945, venue 000209, event 000901, tour 000007**.
 - Zbývá globální obousměrný audit všech historických band indexů a úplný audit source dossier po starších event/venue opravách. Produkční import neproveden.
 - Navázat lze na poslední výzkumný checkpoint **Chromek 1986–1988 / V3S a Strahov**, event 000897.
+
+## Chromekova větev – doložené akce z roku 1988 (2026-12-05)
+
+- Založeno venue **000001 – Dělnický dům Černovír**, Olomouc. Historická adresa zůstává neznámá. Zdroje jsou uloženy přímo v profilu místa.
+- Přidán event **000001 – Podzemní hudební festival Jaroslava Chromka**, Dělnický dům Černovír, rok **1988** (datum `1988-xx-xx`). Popisek fotografie v archivu Paměti národa výslovně uvádí festival pořádaný Jaroslavem Chromkem v tomto místě. Line-up není uveden a zůstává prázdný. Nezaměňovat s prvním festivalem v Černovíru v prosinci 1986.
+- Přidán samostatný event **000002 – Chromekův koncert na pražském parníku**, rok **1988** (datum `1988-xx-xx`). Dvě fotografie v archivu Paměti národa mají samostatný popisek „Koncert uspořádaný Jaroslavem Chromkem na parníku v Praze v roce 1988“. Název lodi, přesný den a účinkující nejsou doloženi; venue_id a lineup zůstávají prázdné.
+- Parník 1988 je veden odděleně od Chromkova parníku 1987 (**historický event 000881**) i od punkového parníku Děvín z 1. 10. 1988 (**historický event 000710**). Z dostupných popisků nelze určit, zda jde o stejnou loď nebo související akce.
+- U obou nových eventů a místa jsou zdroje přímo v polích `sources`; nebyly vytvořeny nové samostatné source soubory. Staré archivační dossiers v `json/source/` zůstávají nedotčené a jejich původní ID nejsou aktivními vazbami.
+- Aktuální katalog po restartu: **band 000000, venue 000001, event 000002, tour 000000**. Produkční import neproveden.
+
+### Další pokračování
+1. Ověřit, zda lze podle dobových fotografií, fanzinů, svědectví nebo StB/ABS identifikovat účinkující a přesnější datum pražského parníku 1988; nepřiřazovat automaticky loď Děvín.
+2. Dohledat samostatné line-upy a přesnější data pro Chromkovy akce Na Pile a U Kaple (1988–1989), U Potoka/U Potkana (1987) a Dubčany (1986).
+3. Prověřit svědectví o koncertu Oty Veverky ve Slavoníně a represivní dokumentaci; nejprve určit datum a konkrétní prostor, teprve poté případně založit event.
+4. U každé nově identifikované kapely pokračovat od jejího vzniku a propojit undergroundové, bigbítové, alternativní a punkové vazby jen tam, kde je doložená konkrétní hrana.
