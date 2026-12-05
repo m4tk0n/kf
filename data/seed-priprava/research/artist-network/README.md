@@ -967,4 +967,4 @@ Counters po této dávce: band **730**, venue **170**, event **578**, tour **3**
 - iREPORT uvádí třídenní festival v Lucerně v prosinci 1967, ale bez přesných dnů. Muzikus naopak uvádí **20.–22. 11. 1967**. Proto je event v seed datech záměrně veden pouze s rokem 1967 (`1967-xx-xx`), dokud nebude rozpor ověřen z dobového čísla Melodie/plakátu.
 - Line-up je částečný: Sinners jsou doloženi, úplný program nebyl převzat ani domýšlen. Venue 000068 je existující záznam Lucerny; nevzniká duplicita místa.
 
-Counters po této dávce: band **730**, venue **170**, event **579**, tour **3**. Produkční import neproveden.
+Counters po této dávce: band **730**, venue **171**, event **579**, tour **3**. Produkční import neproveden.
