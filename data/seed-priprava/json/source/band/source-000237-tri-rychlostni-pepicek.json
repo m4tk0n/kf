@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2654-trirychlostni-pepicek/",
   "domain": "ceskatelevize.cz",
   "reliability": "institutional",
-  "note": "ČT Bigbít dokumentuje vznik, sestavu, nástroje a historii; UNI potvrzuje účast na Valné hromadě 17. 12. 1982. UNI dále uvádí tři pražská vystoupení v únoru 1983: Valnou hromadu 25. 2. v Čáslavské a dvojkoncert 26. 2. v Žižkovském divadle. Účast kapely v line-upu 25. 2. není v popisu jednotlivých účinkujících výslovně rozvedena; 26. 2. je doložena.",
+  "note": "ČT Bigbít dokumentuje vznik, sestavu, nástroje a historii; UNI potvrzuje účast na Valné hromadě 17. 12. 1982. Archivní fotografie Paměti národa navíc popisuje Třírychlostní Pepíčky jako účinkující na festivalu v Třanovicích 1982. UNI dále uvádí tři pražská vystoupení v únoru 1983.",
   "links": [
     {
       "entity_type": "band",
@@ -29,6 +29,17 @@
       "fields": [
         "title",
         "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000561",
+      "fields": [
+        "title",
+        "date",
+        "city",
         "venue_id",
         "lineup"
       ]
