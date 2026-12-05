@@ -1,0 +1,48 @@
+{
+  "type": "venue",
+  "title": "Letní scéna Výstaviště / PKOJF",
+  "url": "https://old.visaci.cz/cs/album/atentat-na-kulturu",
+  "domain": "visaci.cz",
+  "reliability": "primary",
+  "note": "Historická venkovní scéna v areálu PKOJF, dnes Výstaviště Praha. Přesná poloha v areálu není zjištěna; odlišit od sportovní haly Výstaviště.",
+  "sources": [
+    {
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "note": "Koncert MCH Bandu na Letní scéně Výstaviště 22. 8. 1989."
+    },
+    {
+      "url": "https://www.respekt.cz/tydenik/1990/13/metropolitni-letni-scena?page=2",
+      "note": "Výstaviště Praha je v roce 1990 označeno jako někdejší PKOJF."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000169",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000571",
+      "fields": [
+        "title",
+        "date",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000191",
+      "fields": [
+        "title",
+        "date",
+        "lineup"
+      ]
+    }
+  ]
+}
