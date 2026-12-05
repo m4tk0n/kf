@@ -1299,3 +1299,16 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 1. Ověřit přesný den Scrape 'n' Bastards a identitu La Garrapata; nehledat nový event bez dalšího pramene.
 2. Pokračovat personálními a koncertními vazbami Mud Pies, Slut a OTK do konce roku 2000; oddělit personální propojení od společných koncertů.
 3. Projít Našrot 1995–1996: Scrape 'n' Bastards už je event 000607; navazovat na 4 Maniacs Tour a další doložené akce bez duplicit.
+
+
+### 4 Maniacs Tour 1995 – Belmondo, 17. 11. 1995 (event 000608)
+- Založeno turné 000005 – 4 Maniacs Tour 1995. Oficiální historie Našrotu uvádí listopadové turné a pražský koncert v Belmondu společně s M.A.C. OF MAD a Gnu při vydání alba Cornered Animal.
+- Přesné datum pražské zastávky potvrzuje dobový článek Reflex 46/95: **17. 11. 1995**. Založen event 000608, propojen s Našrot 000207, M.A.C. OF MAD 000799, Gnu 000796, venue Belmondo 000179 a tour 000005.
+- Další zastávky turné uvedené v oficiální historii: Ostrava (Cihelna), Teplice (s Loaded a Bottom 12) a Plzeň (s Požárem mlýna). Nejsou zatím založeny jako samostatné eventy, protože přesné dny a u části zastávek jednoznačné místo nejsou doloženy.
+- Aktualizovány profily a source dossiers Našrot, Gnu, M.A.C. OF MAD a Belmondo, event index CZ/1995, counters a status. Aktuální maxima: band 799, venue 179, event 608, tour 5. Produkční import neproveden.
+- Zdroje: https://www.nasrot.cz/page/historie-1992-1996/s44.aspx ; https://www.nasrot.cz/tisk/clanek-o-nasrot-v-magazinu-reflex-46-95/s31n62.aspx .
+
+### Další přesné pokračování
+1. Prověřit přesné dny a místa dalších zastávek 4 Maniacs Tour (Ostrava, Teplice, Plzeň); neodhadovat data.
+2. Pokračovat Našrot 1995–1996 podle dobových recenzí a videí; event 000608 už existuje a nesmí být duplikován.
+3. Vrátit se k personální větvi Slut → Mud Pies → OTK a ověřit, zda existují další doložené společné koncerty do konce roku 2000.
