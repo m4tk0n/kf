@@ -1,0 +1,42 @@
+{
+  "type": "band",
+  "title": "Čím hůř, tím líp – profil",
+  "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/196805/120498490.pdf?sequence=1#page=73",
+  "domain": "dspace.cuni.cz",
+  "reliability": "secondary",
+  "note": "Severomoravská undergroundová skupina vedená Miroslavem Zvárou, který byl jejím zakladatelem a zpěvákem. Akademická práce uvádí činnost do roku 1984; Paměť národa potvrzuje účast na festivalu v Třanovicích 1982.",
+  "sources": [
+    {
+      "url": "https://www.pametnaroda.cz/cs/kiss-radomir-20250920-0",
+      "note": "Účast na prvním festivalu v Třanovicích v roce 1982."
+    },
+    {
+      "url": "https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf#page=105",
+      "note": "Historie skupiny, její undergroundový charakter a konec činnosti do roku 1984."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000665",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000561",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
