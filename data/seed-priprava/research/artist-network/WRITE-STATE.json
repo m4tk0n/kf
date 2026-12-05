@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "modry-tanky-rockfest-friday-appearance-link-20261205-17",
     "prepared_at": "2026-12-05",
@@ -28,55 +28,60 @@
       "Fobiazine states a second Sunday appearance in the block Jen pro ten dnešní den, while the poster assigns a same-named block to Saturday 2 April; preserve the discrepancy and do not create a Sunday event yet."
     ],
     "checklist": {
-      "read_event_and_profile": false,
-      "verify_poster_and_secondary_source": false,
-      "update_event_lineup": false,
-      "update_band_profile": false,
-      "update_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_repair_log": false,
-      "update_status": false,
-      "read_back": false,
-      "final_commit": false
+      "read_event_and_profile": true,
+      "verify_poster_and_secondary_source": true,
+      "update_event_lineup": true,
+      "update_band_profile": true,
+      "update_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_repair_log": true,
+      "update_status": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "Only one existing event and band profile are to be updated. No new IDs, event records, venue records or index changes."
+    "notes": "Only one existing event and band profile are to be updated. No new IDs, event records, venue records or index changes.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified event 000006 contains Modry Tanky 000024 as performed with billing=null and source Fobiazine; band profile 000024 records first Friday set and unresolved second Sunday set. Research note, checkpoint, WORK-LOG, REPAIR-LOG and status all document the evidence and poster discrepancy. No new IDs, no new event, no index or counter change; counters remain 25/8/14/0. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "post-reset-counter-notes-reconciliation-20261205-16",
+    "transaction_id": "modry-tanky-rockfest-friday-appearance-link-20261205-17",
     "completed_at": "2026-12-05",
-    "entity_ids": [],
+    "entity_ids": [
+      "000006",
+      "000024"
+    ],
     "files": [
       {
-        "path": "counters.json",
-        "blob_sha": "0b42a95f423761c3fce206f975153641a33d91ca"
+        "path": "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
+        "blob_sha": "44249e3437d0eb7811745e9d22d51b5a4a641f52"
       },
       {
-        "path": "status.json",
-        "blob_sha": "cda2fb6a4dc981925c468f3fec341021b21e9dbd"
-      },
-      {
-        "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "3ba5e1e855b473dc723330a7d280ce1242267741"
-      },
-      {
-        "path": "research/artist-network/README.md",
-        "blob_sha": "dd5b6a614c036674ff5ae693f37e2bd03984a50b"
-      },
-      {
-        "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "e02f8d21a5f1fb5fd3e4f66f982a4c20c14c0a73"
+        "path": "json/band/cz/m/000024_modry-tanky.json",
+        "blob_sha": "7425e7d6b60ea0ec9aa98dc6e013724dd2cace27"
       },
       {
         "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
-        "blob_sha": "ffeb570bb9eb958153fbafa4c7d3fc113cd80a3c"
+        "blob_sha": "0e6ef2193ebd9d457c65d15536f82adf65071915"
       },
       {
-        "path": "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
-        "blob_sha": "de607f2c821e7d11abb35db6de6b046e4f6e8c08"
+        "path": "research/artist-network/README.md",
+        "blob_sha": "7546d925c1aebf5ed091fac4f4e93ccd7350da29"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "8ae906814840838f8fd86abc628cc46f1ee3fb42"
+      },
+      {
+        "path": "research/artist-network/REPAIR-LOG.md",
+        "blob_sha": "96784587bfc895ab78f87b585597812817faf99c"
+      },
+      {
+        "path": "status.json",
+        "blob_sha": "4c51b7211d9a5dbc6c66c2a06bddc304b4b02e3d"
       }
     ],
-    "validation": "Read-back passed; legacy notes preserved in archive field; active counters and index coverage verified. No entity or event changes. Production import=false."
+    "validation": "Read-back passed; first Modry Tanky Rockfest set linked to 1 April; second set not linked because of Sunday/Saturday block-date discrepancy. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
