@@ -1,0 +1,68 @@
+{
+  "type": "event",
+  "id": "000573",
+  "title": "Taneční zábava",
+  "date": "1985-xx-xx",
+  "start_date": "1985-xx-xx",
+  "end_date": "1985-xx-xx",
+  "country": "CZ",
+  "city": "Stará Lysá (Lysá nad Labem)",
+  "venue_id": null,
+  "venue_name": null,
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000037",
+      "name": "Plexis",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000156",
+      "name": "F.P.B.",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000668",
+      "name": "Mrtvý miminka",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000176",
+      "name": "Radegast",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "lineup_note": "Podzimní taneční zábava ve Staré Lysé / Lysé nad Labem, poslední krátké vystoupení Mrtvých miminek podle ČT Bigbít. Punk.cz uvádí akci na začátku podzimu 1985, hostování Plexis a MM a FPB jako avizovanou kapelu; Test Department dorazili, ale kvůli zásahu SNB si nezahráli. Fobiazine retrospektiva uvádí skutečně vystupující Plexis P.M., FPB, Mrtvý miminka a Radegast a datuje akci na 4. 10. 1985. Stručný koncertní archiv Plexis uvádí Starou Lysou 7. 9. 1985 s FPB a Radegast. Proto je datum ponecháno pouze na úrovni roku; konkrétní sál není identifikován a venue_id zůstává null. FPB je vedeno jako vystupující podle Fobiazine, ačkoli starší retrospektiva Punk.cz používá formulaci, že měla vystoupit.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2666-mrtvy-miminka",
+      "note": "ČT Bigbít označuje koncert ve Staré Lysé v létě 1985 za poslední krátké vystoupení Mrtvých miminek."
+    },
+    {
+      "url": "https://www.punk.cz/index.asp?menu=623&record=9696",
+      "note": "Punk.cz: na začátku podzimu 1985 taneční zábava v Lysé nad Labem; hostovali Plexis a MM, FPB měla vystoupit; Test Department odjeli bez vystoupení po zásahu SNB."
+    },
+    {
+      "url": "https://www.fobiazine.net/article/13368/plexis-p-m-live-1985",
+      "note": "Fobiazine datuje akci na 4. 10. 1985 a uvádí skutečné vystoupení Plexis P.M., FPB, Mrtvých miminek a Radegastu."
+    },
+    {
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "note": "Koncertní archiv Plexis uvádí Starou Lysou 7. 9. 1985 s FPB a Radegast; Mrtvá miminka v seznamu nejmenuje."
+    }
+  ]
+}
