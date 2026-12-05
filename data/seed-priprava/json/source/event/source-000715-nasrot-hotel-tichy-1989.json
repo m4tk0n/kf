@@ -1,0 +1,35 @@
+{
+  "type": "event",
+  "title": "Našrot – druhý koncert v hotelu Tichý, 1989",
+  "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální chronologie uvádí druhý koncert Našrotu v hotelu Tichý v říjnu 1989. Další možné účinkující jsou v prameni označeni jako nejistí; proto nejsou součástí potvrzeného line-upu.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000715",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000193",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
