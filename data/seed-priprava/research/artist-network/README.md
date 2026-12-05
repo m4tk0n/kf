@@ -1128,3 +1128,20 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 2. Pro Slut vytěžit UMD odkazy na Bang! 12/1993 (live recenze), 3/1994 a 31/1994 a Rock & Pop 18/1994; datum článku neplést s datem koncertu.
 3. Doložit přesný koncert Slut s Tar v Bunkru v roce 1993, jejich vystoupení v klubu U Zoufalců a případné další akce do 31. 12. 2000.
 4. Dokončit samostatnou archivní rešerši ABS/eBadatelna pro A.M.B., Gummy Pig, Akutní otravu a P.S.; zaznamenat varianty jmen a negativní výsledky.
+
+
+## Slut – JAM ’96 a rozšíření festivalové sítě (2026-12-05)
+
+- Založen event **000591 – JAM ’96**, 20.–21. 6. 1996, Praha, areál Džbán (venue **000178**). Termín a lokalitu potvrzují setlist.fm a retrospektiva pořadatelů koncertu JAM’26; ČT Bigbít potvrzuje dvoudenní festival a jeho mezinárodní charakter.
+- Česká účast: Slut **000766**, Našrot **000207** a Rány těla **000586**. Účast všech tří českých kapel výslovně uvádí retrospektiva pořadatelů JAM’26. U Rán těla zůstává nejasné, zda šlo o jednorázové obnovení po původní etapě vymezené ČT Bigbít do roku 1989.
+- Zahraniční kapely doplněny jako samostatné profily a vazby: Ministry **000776**, Bad Religion **000777**, The Jesus Lizard **000778**, Godflesh **000779**, Waltari **000780**, Chumbawamba **000781**, Dog Eat Dog **000782** a Echobelly **000783**. Všechny mají profily, zdrojové dossiers a indexy podle země a počátečního písmene. Sóloví interpreti Frank Black, Iggy Pop a Shane MacGowan zůstávají uvedeni v poznámce line-upu, nikoli jako kapelní entity.
+- Line-up je částečný a rozlišený podle dnů tam, kde to dovoluje setlist.fm. Pulp nejsou uvedeni jako účinkující: retrospektivní zdroj uvádí, že na festival nedorazili kvůli zadržení na hranicích. Přesné časy a pořadí vystoupení nejsou doloženy.
+- Založen venue **000178 – Areál Džbán** s aliasy Kemp Džbán, Koupaliště Džbán a Camp Džbán. Přesná plocha/pódium není identifikována, proto je veden celý areál a ne konkrétní scéna.
+- Doplněny profily a source dossiers Slut, Našrot a Rány těla o účast na JAM ’96; Slut profil navíc uvádí vystoupení v klubu U Zoufalců a předskakování Tar v Bunkru v roce 1993 (bez přesného data, event proto nevytvořen).
+- Counters sjednoceny: band **783**, venue **178**, event **591**, tour **3**. Produkční import neproveden.
+
+### Další konkrétní kroky
+1. Získat úplný dobový program JAM ’96 a rozlišit denní účinkující, zejména Rány těla a další české hosty; neúplný setlist.fm roster nepovažovat za úplný.
+2. Vytěžit dobové recenze Slut v Bang! 12/1993, 3/1994 a 31/1994 a Rock & Pop 18/1994; podle recenzí identifikovat konkrétní koncerty a místa, nikoli datum vydání časopisu.
+3. Prověřit koncert Slut s Tar v Bunkru a rané koncerty U Zoufalců v dobových fanzinech a programu promotéra Roberta Vlčka; bez přesného dne ponechat v profilu bez eventu.
+4. Pokračovat koncertní historií Slut 1997–2000 a návazností Hladík → Mud Pies, Žalud → OTK; pro zahraniční festivalové kapely rozšiřovat síť pouze přes doložené české/slovenské koncerty do konce roku 1999.
