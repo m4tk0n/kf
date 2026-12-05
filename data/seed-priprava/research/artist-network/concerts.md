@@ -164,7 +164,18 @@ Archiv uvádí rozsáhlejší koncertní historii 2010–2025 a festivaly 2010�
 | C-VF-2011-01-15 | 2011-01-15 | Tachov | U Morgiho | Ethos of Nemesis, Silenced Moonshine, Something Like | archivní záznam Vipýchaná fčela |
 | C-VF-2011-03-11 | 2011-03-11 | Stříbro | Rock Star | Neserm!tu, Pornografic girl, Positive Mind, Project'76, The Critters | archivní záznam Vipýchaná fčela |
 
-## E. Kontrola duplicit a oprav
+## E. Rekurzivní větev Zputnik → Plexis → Genetická chyba
+
+Všechny níže uvedené akce jsou samostatné koncertní uzly. Společný koncert 22. 10. 2011 v Žihli je veden pouze jednou, ačkoli se objevuje v archivech Zputniku, Do řady!, Plexis a Šanov 1.
+
+| Výzkumný klíč | Datum | Město | Místo | Další uvedené kapely / poznámka | Stav |
+|---|---|---|---|---|---|
+| C-2011-10-22-ZHILE-NARODNI-DUM | 2011-10-22 | Žihle | Národní dům | Do řady!, Plexis, Ram-on-ass (Ramones revival), Šanov 1, Zputnik | archivní záznam; shodný line-up v profilech Zputniku, Do řady!, Plexis a Šanov 1 |
+| C-PLEXIS-2011-11-11 | 2011-11-11 | Plzeň | Divadlo pod lampou | Apple Juice, Genetická chyba, Plexis | archivní záznam Plexis a Genetická chyba |
+| C-GCH-2010-10-23 | 2010-10-23 | Plzeň | Divadlo pod lampou | Genetická chyba, Wayward Caines; křest EP Genetická chyba | archivní záznam |
+| C-WC-2014-02-22 | 2014-02-22 | Plzeň | Divadlo pod lampou | The Peacocks, Wayward Caines | archivní záznam obou kapel |
+
+## F. Kontrola duplicit a oprav
 
 - **Odstraněno z potvrzené evidence:** druhý domnělý koncert P.V.A. v Coffee shopu v Nepomuku dne 27. 10. 2011. Archiv Plzeňské hudby uvádí pouze 27. 10. 2010. Datum 27. 10. 2011 se nesmí znovu zavést bez nového nezávislého pramene.
 - Dva koncerty Taras Bullba 26. 3. 2011 jsou odlišné události: Chudenice / Stará škola a Domažlice / Moskyto.
