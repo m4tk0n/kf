@@ -46,4 +46,4 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Záměr: doplnit profily kapel, zpřesnit event 000006 a opravit auditní stav kroku 13.
 - Provedeno: vytvořeny profily F.P.B. 000019, Majklův strýček 000020, Radegast 000021, Už jsme doma 000022, Visací zámek 000023 a Modrý tanky 000024. Event 000006 přejmenován a zpřesněn na 1. 4. 1988; rozlišeny potvrzené a pouze plánované účasti. Aktualizovány indexy f/m/r/u/v a indexe_cz_1988; starý soubor s datem pouze rok odstraněn. V checkpointu doplněna nová větev a další přesné kroky. V kroku 13 opraven zastaralý stav čekající na status.
 - Ověření: čerstvé načtení všech šesti profilů, eventu, šesti indexů a counters.json. Všechny entity mají typ, ID a inline sources; pořadí sedmi položek odpovídá plakátu; performed jsou pouze HNF a Radegast; venue_id 000002; nový index ukazuje na nový soubor; stará cesta vrací 404; čítače band 24 / venue 7 / event 12 / tour 0.
-- Stav: katalogové zápisy a indexy ověřeny; čeká se na aktualizaci statusu a závěrečné uzavření journalu.
+- Stav: status.json aktualizován, všechny entity, indexy a dokumentace znovu načteny a validovány; journal uzavřen jako committed.
