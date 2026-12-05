@@ -1,0 +1,40 @@
+{
+  "type": "event",
+  "title": "Našrot – U Zoufalců, leden 1993",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální chronologie Našrotu uvádí, že v lednu 1993 na koncertě v pražském klubu U Zoufalců poprvé zazněla skladba „Let's Go To The Show“. Další možný účinkující GNU je výslovně označen jako nejistý a není potvrzen v line-upu.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000603",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000116",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den není znám.",
+    "Gnu je uvedeno pouze jako možný další účinkující."
+  ]
+}
