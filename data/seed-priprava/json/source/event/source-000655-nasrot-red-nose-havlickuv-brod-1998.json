@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Našrot + Red Nose – Havlíčkův Brod, duben 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu potvrzuje dubnový koncert v Havlíčkově Brodě u příležitosti narozenin tří příznivců a výslovně jmenuje Kejváče a Red Nose. Red Nose je propojeno s profilem 000810; identita označení Kejváči zůstává otevřená.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000655",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000810",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy."
+  ]
+}
