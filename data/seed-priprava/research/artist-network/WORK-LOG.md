@@ -45,3 +45,16 @@
 - Zapsány band profily 000061–000067, eventy 000038–000039 a indexy B/D/I/K/P/T, CZ 1987 a SK 1982. Přidán výzkumný dossier `iq60-tranovice-1982-1987-network.md`.
 - Třanovice 1987 obsahují sedm doložených účinkujících; Létorocky 1982 tři. Přesná data zůstala v měsíční přesnosti, místa bez potvrzené identity mají venue_id null.
 - Finální read-back: všech 9 nových JSON entit parsuje; profily mají zdroje; eventy 000038/000039 mají všech 10 účastnických vazeb na aktivní band profily. Dotčené indexy B/D/I/K/P/T, CZ 1987 a SK 1982 obsahují každou novou položku právě jednou a bez duplicit. Git tree: 67 band / 15 venue / 36 event / 0 tour; filename ID kolize žádné. Counters 67/15/39/0; status bude aktualizován jako poslední datový soubor. Produkční import neproveden.
+
+
+## Krok 54 – Audit a rešerše Igelit / Igelit & Contingent
+- Datum: 2026-12-05
+- Před zahájením ověřena uzavřená transakce IQ:60, globální ID, indexy, counters a status. Staging před novou větví: 67 band / 15 venue / 36 event / 0 tour; high-water 67/15/39/0. Žádné duplicitní ID v rámci typů.
+- Punk.cz a vlastní Bandzone historie Igelitu doložily vznik na přelomu 1982/1983, sestavy, demo nahrávky, neúspěšné pokusy o veřejné hraní a rozpad po výslechu na StB v roce 1985. Vytvořen žádný event z let 1983–1985, protože veřejné koncerty nejsou doloženy.
+- ČT Bigbít doložil personální most Marek Vít (ex-Igelit) → Marlene a premiéru Marlene v Ostrově v říjnu 1985. Vlastní historie Igelitu doložila Parazit jako školní předchůdčí skupinu Martina Pazdery a Radka Šimůnka.
+- Vlastní archiv České Disharmonie a Fobiazine doložily koncert 26. 10. 2013 v Klubu 007 s Igelit & Contingent; oficiální web 007 ověřil adresu.
+
+## Krok 55 – Zápis desetihopové sítě Igelit
+- Připravena transakce igelit-contingent-network-10-edges-20261205-71-42; ID 000068–000071, venue 000016 a eventy 000040–000042 byla rezervována v counters.
+- Zapsány čtyři profily, jedno místo, tři eventy, osm indexových souborů a dossier igelit-contingent-1983-2014-network.md. Zapsány pouze doložené vazby; neznámá místa zůstala bez venue_id.
+- Před uzavřením je nutné znovu načíst všechny entity, indexy, counters a status; potvrdit JSON, unikátnost ID, existenci každého line-up ID a přesnou shodu indexů.

@@ -2839,3 +2839,13 @@ Aktuální staging: **60 kapel, 15 míst, 34 akcí, 0 turné**; counters high-wa
 - Deset hran je vypsáno v `iq60-tranovice-1982-1987-network.md`. Produkční import neproveden.
 
 - Finální read-back: **67 kapel, 15 míst, 36 akcí, 0 turné**; čítače high-water **67/15/39/0**. Aktivní ID jsou unikátní ve všech typech; dotčené indexy B/D/I/K/P/T, CZ 1987 a SK 1982 neobsahují duplicitní položky. Všechny nové JSON profily a eventy parsují, mají zdroje a všechny event→band vazby vedou na aktivní profily. Produkční import neproveden.
+
+
+## Dokončená větev – Igelit / Igelit & Contingent (2026-12-05)
+
+- Nové profily: Igelit 000068, Parazit 000069, Marlene 000070, Česká Disharmonie 000071; nové místo 000016 – Klub 007 Strahov.
+- Event 000040: premiéra Marlene v Ostrově nad Ohří, říjen 1985 (den a sál neznámé).
+- Event 000041: obnovení Igelitu pod názvem Igelit & Contingent, 16. 5. 2009, U Žbánků v Řeporyjích; místo není přesně identifikováno, venue_id=null.
+- Event 000042: Igelit & Contingent + Česká Disharmonie, 26. 10. 2013, Klub 007 Strahov 000016.
+- Důležitá korekce: Igelit se v letech 1983–1985 bezvýsledně snažil získat veřejné koncerty; žádný koncert z tohoto období nebyl vytvořen. Marek Vít propojuje Igelit s postpunkovou Marlene. Parazit je samostatný školní předchůdce Martina Pazdery a Radka Šimůnka.
+- Deset a více hran a otevřené otázky jsou v igelit-contingent-1983-2014-network.md. Další větev: Visací zámek, poté Bon Pari. Produkční import neproveden.
