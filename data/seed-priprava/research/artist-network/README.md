@@ -2803,3 +2803,18 @@ Pokračovat přes **Orchestr Bissext 000054 / É Ucho Debil Accord Band**: ově�
 - USTR popisek fotografie potvrzuje Orchestr Bissext na parníku Vokna v Praze v roce 1988. Možná souvislost s Chromkovým koncertem na parníku (event 000002) zůstává neprokázaná; kapela proto není přidána do line-upu.
 - Pokus o založení tří eventů Orchestru Bissext narazil na rezervovaná ID 000029–000031; tyto soubory byly odstraněny. Události se založí znovu až po uzavření transakce Mrtvý miminka, s novými ID **000035–000037**. Venue 000015 a aktualizace profilu 000054 zůstávají zachovány.
 - Další přesné pokračování: založit eventy Velichov 1980, Javornice 1984 a Baráčnická rychta 1990; poté prověřit Fecal Tank Studio, Guten Tag, Požár mlýna a propojení přes Hally Belly, Starou dobrou ruční práci a Posádkovou hudbu Marného Slávy.
+
+
+### Dokončená větev – Mrtvý miminka 1984–1985 (2026-12-05)
+
+- Kořen větve: **Mrtvý miminka 000057** (Praha, 1984–1985). Varianty MM, M M a Mrtvá miminka jsou aliasy jedné kapely.
+- Nové profily: Plexis **000058**, Zastávka Mileč **000059**, A 64 **000060**. Plexis P.M., M.P. provoz a Plastelína jsou aliasy, nikoli samostatné kapely.
+- Koncerty: punková svatba Slunečná, září 1984 – event **000032** (Mrtvý miminka, Plexis, Zastávka Mileč); Kladno, říjen 1984 – event **000033** (A 64, Plexis, Mrtvý miminka); Stará Lysá, rok 1985 – event **000034** (Mrtvý miminka, Plexis, Radegast).
+- Přesný den ve Slunečné a Kladně není doložen. Stará Lysá zůstává pouze na úrovni roku 1985 kvůli rozporu 6. 9. / 7. 9. / 4. 10. 1985. F.P.B. je z line-upu Staré Lysé vynecháno kvůli rozporu, zda skutečně vystoupilo; Test Department byl pouze plánován. Žádné neidentifikované místo nebylo vytvořeno jako venue profil.
+- Při souběžné práci Orchestr Bissext byla odhalena kolize dočasných event ID **000029–000031**. Tato ID jsou v journalu označena jako retired; aktivní eventy Mrtvých miminek jsou **000032–000034**. Souběžně existující venue **000015 Baráčnická rychta** je zahrnuto v čítači.
+- Kontrolní stav: **60 kapel, 15 míst, 31 akcí, 0 turné**; čítače posledních ID **60/15/34/0**. Aktivní ID jsou unikátní v rámci typů; indexy A/M/P/Z a CZ 1984/1985 byly zpětně načteny a ověřeny.
+- Produkční import neproveden. Podrobná evidence: mrtvy-miminka-1984-1985.md.
+
+### Další přesné pokračování po Mrtvých miminkách
+
+Pokračovat kapelou **IQ:60**. Starý archivní identifikátor nepřenášet do aktivního katalogu; před alokací znovu načíst journal, strom, indexy a čítače. Poté pokračovat podle pořadí uživatele: **Igelit & Contingent → Visací zámek → Bon Pari**.
