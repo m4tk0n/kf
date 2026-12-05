@@ -485,3 +485,19 @@ Zdroje:
 - ČT Bigbít – Hally Belly: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/4686-hally-belly/
 - ČT Bigbít – Stará dobrá ruční práce: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2648-stara-dobra-rucni-prace/
 - ČT Bigbít – Elektrická svině: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2871-elektricka-svine/
+
+
+## Aktivní staging – svatba Romana Moravce
+
+Aktivní převod je dokončen:
+- Event **000023** – Svatba Romana Moravce, Obědné, 8. 11. 1986, Kulturní dům Obědná 000010.
+- Band **000048** – Stará dobrá ruční práce.
+- Band **000049** – Absolutní bezedno.
+- Band **000050** – Elektrická svině.
+- Band **000051** – Zlínská dlažba.
+- Band **000052** – Otřes (Rožnov pod Radhoštěm).
+- Band **000053** – Hally Belly.
+- Brix Bar Band 000039 je účastníkem pod variantním názvem Kilashica Band. Roman Řeřicha je uveden v line-upu jako osoba bez band_id.
+
+Původní event ID 000876 a band IDs 000229, 000892, 000912–000915 zůstávají v json/source a v historických poznámkách jako legacy reference; nejsou aktivními vazbami. Line-up, datum a rozdíl mezi Klikotočem/VONS (8. 11.) a knihou (9. 11.) jsou uloženy přímo v eventu 000023.
+
