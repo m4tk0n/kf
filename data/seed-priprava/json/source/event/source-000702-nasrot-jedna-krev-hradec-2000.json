@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "Našrot + Jedna Krev – Hradec Králové, prosinec 2000",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive_and_secondary_band_directory",
+  "note": "Primární chronologie Našrotu potvrzuje kvalitní koncert v Hradci Králové v prosinci 2000 a uvádí, že dále hrála také Jedna Krev. Přehled českých kapel identifikuje Jedna Krev jako Oi!/hardcore z Hradce Králové. Přesný den a venue nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000702",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000861",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy."
+  ]
+}
