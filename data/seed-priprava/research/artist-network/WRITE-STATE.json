@@ -45,19 +45,104 @@
       "The 1987 Rockfest ran 24–26 April 1987 at Palác kultury; update date range and rename event file to start-date convention."
     ],
     "checklist": {
-      "reserve_counters": false,
-      "create_band_profiles": false,
-      "update_event": false,
-      "update_indexes": false,
-      "rename_event_file": false,
-      "read_back_entities": false,
-      "validate_links_and_sources": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
+      "reserve_counters": true,
+      "create_band_profiles": true,
+      "update_event": true,
+      "update_indexes": true,
+      "rename_event_file": true,
+      "read_back_entities": true,
+      "validate_links_and_sources": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
       "update_status": false,
       "final_commit": false
     },
-    "notes": "Only festival laureates explicitly listed by ČT and HNF directly confirmed by participant testimony are added to the active line-up. Additional bands in the Punk.cz photo gallery are not automatically treated as performers because captions alone do not prove their stage participation. No production import."
+    "notes": "Only festival laureates explicitly listed by ČT and HNF directly confirmed by participant testimony are added to the active line-up. Additional bands in the Punk.cz photo gallery are not automatically treated as performers because captions alone do not prove their stage participation. No production import.",
+    "validation": {
+      "entity_counts": {
+        "bands": 5,
+        "venues": 0,
+        "events": 1
+      },
+      "ids": {
+        "bands": [
+          "000014",
+          "000015",
+          "000016",
+          "000017",
+          "000018"
+        ],
+        "event": "000005"
+      },
+      "date_range": {
+        "start": "1987-04-24",
+        "end": "1987-04-26"
+      },
+      "lineup": "Eight confirmed participants: HNF 000001, Z kopce 000011, Buty 000014, Laura a její tygři 000013, Titanic 000015, Betula Pendula 000016, Hudba Praha 000017 and Precedens 000018.",
+      "venue_link": "Event 000005 retains Palác kultury venue 000002.",
+      "indexes": "Updated indexb_cz_b/h/p, created indexb_cz_t, updated indexe_cz_1987 to date-precision path.",
+      "counters": {
+        "band": 18,
+        "venue": 7,
+        "event": 12,
+        "tour": 0
+      },
+      "sources": "All five new band profiles and the event have inline sources. Additional photo-gallery captions were not converted to performer links without stronger evidence.",
+      "production_import": false,
+      "final_readback": "Fresh GitHub read-back passed for five band profiles, updated event, four band indexes, event index and counters. Old year-only event path was deleted.",
+      "checkpoint_sha": "a81a7e4c96be52c89d2beb2a9532848d40467040",
+      "work_log_sha": "f3198951deefbbd3fb94155b998541e16d996433"
+    },
+    "files": [
+      {
+        "path": "json/band/cz/b/000014_buty.json",
+        "blob_sha": "dc06a93e8c6cd8aa08f437bc9793041269d7c650"
+      },
+      {
+        "path": "json/band/cz/t/000015_titanic.json",
+        "blob_sha": "0942e184f49927fb2c83766e53ec4232ecc21d1a"
+      },
+      {
+        "path": "json/band/cz/b/000016_betula-pendula.json",
+        "blob_sha": "ee8a0298933a39fadf10741eada5dc3d2407942d"
+      },
+      {
+        "path": "json/band/cz/h/000017_hudba-praha.json",
+        "blob_sha": "cf8cd542ec88d82ad9150ec4db110631015bfb7f"
+      },
+      {
+        "path": "json/band/cz/p/000018_precedens.json",
+        "blob_sha": "e224fe3771cdce742c1bde23b3c393707cf032d8"
+      },
+      {
+        "path": "json/event/cz/1987/04/1987-04-24_000005_rockfest-1987.json",
+        "blob_sha": "56782e418ca2290c0531ab5077a72cd0ddd9baa7"
+      },
+      {
+        "path": "json/index/indexb_cz_b.json",
+        "blob_sha": "69ad35799bbbf0959bcadb02f2c942950ee72496"
+      },
+      {
+        "path": "json/index/indexb_cz_t.json",
+        "blob_sha": "4b8c2286d1bfbcc776cf38dc52b310d866eee1fa"
+      },
+      {
+        "path": "json/index/indexb_cz_h.json",
+        "blob_sha": "183d385aff0b1fc9e4a7930741a7481e2a35f118"
+      },
+      {
+        "path": "json/index/indexb_cz_p.json",
+        "blob_sha": "9598edfaddea26db465dd29a233cf2e277b611b9"
+      },
+      {
+        "path": "json/index/indexe_cz_1987.json",
+        "blob_sha": "66409cb1fa54589662034c718a2522686a6c3dfb"
+      },
+      {
+        "path": "json/event/cz/1987/xx/1987-xx-xx_000005_rockfest-1987.json",
+        "deleted": true
+      }
+    ]
   },
   "last_completed": {
     "transaction_id": "hnf-drahovce-1987-20261205-04",
