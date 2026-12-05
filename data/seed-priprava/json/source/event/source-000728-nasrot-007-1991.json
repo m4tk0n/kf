@@ -1,0 +1,42 @@
+{
+  "type": "event",
+  "title": "Našrot + S.P.S. – Klub 007, červenec 1991",
+  "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Oficiální historie Našrotu uvádí druhý pražský koncert o měsíc po Rock Café, v červenci 1991 ve strahovském klubu 007 společně se S.P.S. Přesný den není doložen.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000728",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000001",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000101",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
