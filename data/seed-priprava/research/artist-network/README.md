@@ -1636,3 +1636,20 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.cze
 5. Pokračovat do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
+
+
+### Našrot 1999 – srpen (eventy 000675, 000678–000680)
+- **Roztěž u Kutné Hory – event 000675:** festival v srpnu 1999 s Našrot, Půlnočním Svozem Popela **000836**, The Happy Pischcots **000837** a neidentifikovaným X-Raid. Přesný den a areál nejsou doloženy. Oprava předchozího checkpointu: nejde o duben, ale o srpen 1999.
+- **Lipnice nad Sázavou, 7. 8. 1999 – event 000678:** festival Lipnice '99. Našrot, Už jsme doma **000179**, Walk Choc Ice **000840**, Divoký srdce **000841**, Red Nose **000810**, Divokej Bill **000842**, Wohnout **000843**, Ready Kirken **000844** a Insolence (USA) **000839**. Primární archiv navíc uvádí Ants Farm (USA) a Ucho; iDNES místo Ants Farm uvádí Insolence. Zahraniční název je rozporný, kapely nejsou sloučeny; Ants Farm a Ucho zůstávají bez profilů, dokud nebude ověřena identita.
+- **Praha–Roxy, 11. 8. 1999 – event 000679:** koncert „15 let Plexis“ s Plexis **000037** a Našrot; použito venue Roxy **000182**. Datum potvrzuje dobová recenze i kalendárium ČT.
+- **Trutnov–Na Bojišti, 20.–22. 8. 1999 – event 000680:** Trutnov Open Air Festival s Našrot, Reef **000845** a Moonspell **000846**. Venue **000184**. Dobový program uvádí také další festivalové účinkující; jejich konkrétní sloty nejsou doloženy, proto nejsou připojeni jako přímý lineup Našrotu.
+- Založeny profily Insolence **000839**, Walk Choc Ice **000840**, Divoký srdce **000841**, Divokej Bill **000842**, Wohnout **000843**, Ready Kirken **000844**, Reef **000845** a Moonspell **000846**, včetně source dossiers a indexů CZ/DE/W/R, US/I, UK/R a PT/M. Aktualizován Našrot **000207** a jeho source dossier; vytvořeny tři event source dossiers a doplněn index CZ/1999. Žádné nové venue nebylo založeno. Counters: band **846**, venue **185**, event **680**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Září 1999: koncerty Jihlava a Ostrava; domácí koncert v Havlíčkově Brodě–RC Vagon s Nonsense, Funny Hippos (PL) a Dechová cvičení. Prověřit přesná data a identity.
+2. Říjen 1999: Rock Café Praha s EB Squad a Bossworth; undergroundová zábava v Chotusicích u Kutné Hory.
+3. Listopad 1999: Pardubice se Zónou A a Žďár nad Sázavou.
+4. Prosinec 1999: Vinárna U Sudu Praha s Plexis.
+5. Pokračovat chronologicky do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.idnes.cz/kultura/hudba/letni-hudebni-festivaly-leti.A_990715_171218_hudba_and ; https://plexis.ic.cz/clanky.htm ; https://www.ceskatelevize.cz/specialy/bigbit/kalendarium/kapely/2665-plexis/ .
