@@ -2541,3 +2541,12 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Oficiální koncertní archiv Zóny A uvádí spoluúčinkující Mandragoru. Totožnost této kapely není bezpečně ověřena; nezakládat profil ani ji nespojovat s novější Mandragorou založenou roku 1992.
 - Založeno místo **000008**, adresa Vajnorská 21, 831 03 Bratislava. Majetková evidence města uvádí přímo „DK Vajnorská 21“; na stejné adrese dnes sídlí Stredisko kultúry Bratislava-Nové Mesto. Konkrétní sál není znám.
 - Aktualizován profil Zóny A a indexy indexv_sk.json a indexe_sk_1988.json. Čítače: band 000025, venue 000008, event 000014, tour 000000. Produkční import neproveden.
+
+
+## Kontrola existující akce – Rockový kolotoč (11. 4. 1987)
+
+- Nebyla založena nová akce. Existující event **000010** zůstává jediným záznamem této události.
+- Ověřeno: Bratislava, Internát Mladá Garda **000005**, lineup Zóna A **000004**, HNF **000001**, Masomlejn **000002**; všechny tři účasti mají stav performed.
+- Event je správně uveden v `indexe_sk_1987.json`; datum, místo, ID účinkujících a index souhlasí. Čítače beze změny: band 25, venue 8, event 14, tour 0.
+- Doplněny historie všech tří kapel. HNF má navíc nezávislý dochovaný videozáznam; u Zóny A byla opravena nepodložená formulace o pořádání akce na neutrální „vystoupila“.
+- Žádná nová ID, žádná duplicita eventu, produkční import neproveden.
