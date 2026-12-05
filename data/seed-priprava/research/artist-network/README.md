@@ -2045,3 +2045,10 @@ Rozpracovat jednotlivé akce Pod tou strážní věží, Knyk 1983 a doložené 
 
 ### Další přesné pokračování
 Prověřit koncert Křečových žil na zábavě poblíž Ústí nad Orlicí (březen 1984), výjezd do Ostrova nad Oslavou (začátek 1985), další záznamy z Třemešku a identitu všech účinkujících z festivalu v září 1985. Poté pokračovat ve třech hranách od nově doplněných kapel a míst, bez opakování existujících eventů.
+
+
+### Doplnění výjezdu Křečových žil – březen 1984
+
+- Přidán event **000870**: Křečový žíly jako hosté na zábavě poblíž Ústí nad Orlicí. ČT Bigbít potvrzuje měsíc a oblast, ale ne obec, sál ani pořadatele; místo proto zůstává bez venue a city.
+- Zpřesněna sestava Divize MV: Pavel „Krýzl“ Krysl (zpěv/kytara), Andulka Tesárková (bicí), doprovodné vokály Maruška Tesárková a Kateřina „Káča“ Dvořáková. Na Třemešku hostoval na baskytaru Martin Zápalka, v červnovém lomu Josef „Pepino“ Frič z Maamy.
+- Counters: band 899, venue 197, event 870, tour 7. Produkční import neproveden.
