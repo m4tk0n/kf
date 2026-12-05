@@ -1,0 +1,41 @@
+{
+  "type": "event",
+  "title": "Našrot – křest The Mirror & The Mask, Rock Café, 25. 11. 2000",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive_and_photographic_archive",
+  "note": "Primární chronologie Našrotu datuje křest alba The Mirror & The Mask v pražském Rock Café na 25. 11. 2000. Fotografický archiv Petra Hrabalika nezávisle popisuje Našrot live v Rock Café při polévání alba v listopadu 2000. Petr Zelenka a Martina Antonínová jsou uvedeni jako osoby, které album polévaly šampaňským; nejsou účinkujícími kapelami. Plexis dorazili později do Vinárny U Sudu z jiného koncertu, a nejsou proto bez důkazu připojeni k line-upu Rock Café.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000701",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000004",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Plexis jsou zmíněni jako pozdější příchozí do Vinárny U Sudu z jiného koncertu; jejich účast na programu Rock Café není doložena."
+  ]
+}
