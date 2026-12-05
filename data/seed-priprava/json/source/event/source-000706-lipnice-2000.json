@@ -1,0 +1,62 @@
+{
+  "type": "event",
+  "title": "Festival v Lipnici nad Sázavou, srpen 2000",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu popisuje nepodařený koncert v Lipnici nad Sázavou v srpnu 2000 kvůli neúnosným technickým problémům a uvádí další účinkující -123min, Sluneční orchestr, Red Nose, Psí vojáci, Tibet a Swordfishtrombones. Přesný den a areál nejsou uvedeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000706",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000835",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000810",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000185",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy.",
+    "Sluneční orchestr, Tibet a Swordfishtrombones nejsou bezpečně identifikovány."
+  ]
+}
