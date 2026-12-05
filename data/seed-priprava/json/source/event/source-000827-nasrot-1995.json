@@ -1,0 +1,35 @@
+{
+  "type": "event",
+  "title": "Našrot – Praha, 1995-10-xx",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Koncert Našrotu v pražském klubu 007 v říjnu 1995. Oficiální historie hodnotí vystoupení jako dobré; další účinkující ani přesný den neuvádí.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000827",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000101",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
