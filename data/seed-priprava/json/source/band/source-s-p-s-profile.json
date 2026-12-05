@@ -1,20 +1,31 @@
 {
   "type": "band",
   "title": "S.P.S. – profil a historické vazby",
-  "url": "https://www.czechmusic.net/band.php?id=??",
+  "url": "https://www.czechmusic.net/band.php?id=1460-SPS",
   "domain": "www.czechmusic.net",
   "reliability": "secondary",
-  "note": "Archiv DIY fanzinů dokládá koncert S.P.S. v Bratislavě 23. 7. 1992; vznik, původ a diskografii je nutné doplnit z dalších nezávislých zdrojů.",
+  "note": "Kanonický profil S.P.S. je 000001. Historii a diskografii podporují Český hudební slovník MU, ČT Bigbít, CzechMusic, Hudební knihovna a dobový článek Voknoviny 15/1990. DIY archiv dokládá koncert v Bratislavě 23. 7. 1992 (event 000386); oficiální archiv kapely dokládá turné 2022. Dřívější profil 000389 byl duplicitní a jeho údaje byly sloučeny do 000001.",
   "links": [
     {
       "entity_type": "band",
-      "id": "000389",
+      "id": "000001",
       "fields": [
         "name",
+        "full_name",
         "country",
         "city",
         "formed_year",
         "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000032",
+      "fields": [
+        "name",
+        "city",
         "description"
       ]
     }
