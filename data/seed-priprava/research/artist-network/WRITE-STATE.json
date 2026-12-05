@@ -1,70 +1,40 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "igelit-contingent-network-10-edges-20261205-71-42",
-    "prepared_at": "2026-12-05T14:44:04.457Z",
-    "operation": "create_igelit_contingent_network_10_edges",
+    "transaction_id": "vsetin-prerunners-wso-berr-20261205-72-74",
+    "prepared_at": "2026-12-05T15:05:22.472Z",
+    "operation": "create_three_historical_predecessor_band_profiles",
     "entity_types": [
-      "band",
-      "venue",
-      "event"
+      "band"
     ],
     "reserved_ids": {
       "band": [
-        "000068",
-        "000069",
-        "000070",
-        "000071"
+        "000072",
+        "000073",
+        "000074"
       ],
-      "venue": [
-        "000016"
-      ],
-      "event": [
-        "000040",
-        "000041",
-        "000042"
-      ],
+      "venue": [],
+      "event": [],
       "tour": []
     },
     "entity_files": [
-      "json/band/cz/i/000068_igelit.json",
-      "json/band/cz/p/000069_parazit.json",
-      "json/band/cz/m/000070_marlene.json",
-      "json/band/cz/c/000071_ceska-disharmonie.json",
-      "json/venue/cz/000016_klub-007-strahov.json",
-      "json/event/cz/1985/10/1985-10-xx_000040_marlene-premiere-ostrov.json",
-      "json/event/cz/2009/05/2009-05-16_000041_igelit-contingent-reporyje.json",
-      "json/event/cz/2013/10/2013-10-26_000042_igelit-contingent-klub-007.json"
-    ],
-    "modified_files": [
-      "research/artist-network/igelit-contingent-1983-2014-network.md",
-      "research/artist-network/README.md",
-      "research/artist-network/WORK-LOG.md"
+      "json/band/cz/b/000072_beryoza-underschmidt-band.json",
+      "json/band/cz/h/000073_horolezecky-oddil-tj-vsetin.json",
+      "json/band/cz/w/000074_wso.json"
     ],
     "index_files": [
-      "json/index/indexb_cz_i.json",
-      "json/index/indexb_cz_p.json",
-      "json/index/indexb_cz_m.json",
-      "json/index/indexb_cz_c.json",
-      "json/index/indexv_cz.json",
-      "json/index/indexe_cz_1985.json",
-      "json/index/indexe_cz_2009.json",
-      "json/index/indexe_cz_2013.json"
+      "json/index/indexb_cz_b.json",
+      "json/index/indexb_cz_h.json",
+      "json/index/indexb_cz_w.json"
     ],
     "counter_file": "counters.json",
     "status_file": "status.json",
     "expected_links": [
-      "Igelit 000068 -> Parazit 000069 through shared founder Martin Pazdera",
-      "Igelit 000068 -> Martin Pazdera (vocals)",
-      "Igelit 000068 -> Jiří Fiala (guitar)",
-      "Igelit 000068 -> Marek Hořínek (bass, early lineup)",
-      "Igelit 000068 -> Zdeněk Horký (bass, 1984 lineup)",
-      "Igelit 000068 -> Marek Vít (drums)",
-      "Igelit 000068 -> Marlene 000070 through ex-Igelit drummer Marek Vít",
-      "Marlene debut event 000040 -> Marlene 000070",
-      "Igelit & Contingent revival event 000041 -> Igelit 000068",
-      "Igelit & Contingent event 000042 -> Igelit 000068 and Česká Disharmonie 000071; event -> Klub 007 000016"
+      "Berryoza Underschmidt Band 000072 -> Posádková hudba Marného Slávy 000043 through Ivan Ryl and Vlastislav Filgas",
+      "Horolezecký oddíl TJ Vsetín 000073 -> Posádková hudba Marného Slávy 000043 through Pavel Olšák and Petr Žídek",
+      "WSO 000074 -> Stará dobrá ruční práce 000048 through frontman Libor Stržínek",
+      "WSO 000074 -> Parazit 000069 remains a distinct documented personnel connection through Ladislav Topič/Jaroslav Matušenko only where source supports it"
     ],
     "checklist": {
       "audit_previous_transaction": true,
@@ -72,110 +42,118 @@
       "audit_relevant_indexes": true,
       "verify_sources": true,
       "reserve_band_ids": true,
-      "reserve_venue_ids": true,
-      "reserve_event_ids": true,
-      "create_band_profiles": true,
-      "create_venue_profile": true,
-      "create_events": true,
-      "update_band_indexes": true,
-      "update_venue_index": true,
-      "update_event_indexes": true,
-      "validate_all_links": true,
-      "validate_json_and_paths": true,
-      "update_checkpoint_and_worklog": true,
-      "update_status_last": true,
-      "final_read_back": true,
-      "final_commit": true
+      "create_band_profiles": false,
+      "update_band_indexes": false,
+      "validate_all_links": false,
+      "validate_json_and_paths": false,
+      "update_checkpoint_and_worklog": false,
+      "update_status_last": false,
+      "final_read_back": false,
+      "final_commit": false
     },
-    "notes": "10+ source-backed edges across Igelit 1983–1985, its precursor Parazit, the Marek Vít → Marlene personnel bridge, Marlene's October 1985 debut, Igelit & Contingent's 16 May 2009 revival performance, and its documented 26 October 2013 Klub 007 show. The original Igelit did not perform public concerts in 1983–1985; do not invent any. 1985 Ostrov venue and 2009 U Žbánků venue remain unverified, venue_id=null. Production import=false.",
-    "completed_at": "2026-12-05T14:46:29.558Z",
-    "validation": "Final GitHub read-back passed. Four new band profiles, one venue, and three event records parse and contain inline sources. All four event→band references resolve to active profiles; venue 000016 exists. All eight changed/new indexes point to existing files and contain each new ID exactly once. Git tree: 71 bands, 16 venues, 39 events, 0 tours; no duplicate filename IDs within any entity type. Counters high-water 71/16/42/0; status 71/16/39/0. Original Igelit 1983–1985 has no fabricated concert records. Production import=false.",
-    "files": [
-      {
-        "path": "json/band/cz/i/000068_igelit.json",
-        "blob_sha": "762ff6112ce05842afe77f801846e9862de57bd8"
-      },
-      {
-        "path": "json/band/cz/p/000069_parazit.json",
-        "blob_sha": "34a8d4ee262587342c0a7b2fb65a15f75a8cf6d3"
-      },
-      {
-        "path": "json/band/cz/m/000070_marlene.json",
-        "blob_sha": "41c905e74e01dc0683ee818b0731da66c0aced7d"
-      },
-      {
-        "path": "json/band/cz/c/000071_ceska-disharmonie.json",
-        "blob_sha": "927579540833b58f026ac1b9bf82fa2e1936389c"
-      },
-      {
-        "path": "json/venue/cz/000016_klub-007-strahov.json",
-        "blob_sha": "1799df65e0857050c34b895c62d514eb6f53d826"
-      },
-      {
-        "path": "json/event/cz/1985/10/1985-10-xx_000040_marlene-premiere-ostrov.json",
-        "blob_sha": "5eeecd2830596ffde5e928fb9a3a10474a08c85a"
-      },
-      {
-        "path": "json/event/cz/2009/05/2009-05-16_000041_igelit-contingent-reporyje.json",
-        "blob_sha": "666e64033d57b9de098e0506377ceecabc968bd7"
-      },
-      {
-        "path": "json/event/cz/2013/10/2013-10-26_000042_igelit-contingent-klub-007.json",
-        "blob_sha": "64a0763fdac813b6d47bc98154bee50623d6f423"
-      },
-      {
-        "path": "json/index/indexb_cz_c.json",
-        "blob_sha": "4c9ce1e8b1fa8a41eb398a8e0f546dd673e19684"
-      },
-      {
-        "path": "json/index/indexb_cz_i.json",
-        "blob_sha": "1d0c7e6f07e9a7e8561abf2e259171ac6fb44197"
-      },
-      {
-        "path": "json/index/indexb_cz_m.json",
-        "blob_sha": "427c3fa60cbb6d0f92c5aba9fdfe3eb33151822e"
-      },
-      {
-        "path": "json/index/indexb_cz_p.json",
-        "blob_sha": "15f983676ebd827a87b31acf0f86b5dcad4538ac"
-      },
-      {
-        "path": "json/index/indexv_cz.json",
-        "blob_sha": "e73356006d2cc7c5b41df7eea506a789cd9b5e58"
-      },
-      {
-        "path": "json/index/indexe_cz_1985.json",
-        "blob_sha": "eee73d756340d8f9b8c2ecdc8503b8b73b537ee7"
-      },
-      {
-        "path": "json/index/indexe_cz_2009.json",
-        "blob_sha": "87d42e3b5ffbcc27c5beb46e546f8c170a32dca1"
-      },
-      {
-        "path": "json/index/indexe_cz_2013.json",
-        "blob_sha": "ac729e4c40e6e3aac15317668eeae532dbf84287"
-      },
-      {
-        "path": "research/artist-network/igelit-contingent-1983-2014-network.md",
-        "blob_sha": "2c72c18094d28b0a5a2f65344214bb19aa7c0cf5"
-      },
-      {
-        "path": "research/artist-network/README.md",
-        "blob_sha": "e4b0514b6a2972a276bd59fabe1eef00002835bb"
-      },
-      {
-        "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "04d1cd6e45a3bdc341ceb6e51a428d45c6345a8d"
-      },
-      {
-        "path": "counters.json",
-        "blob_sha": "e5921fb0d48504b16dc5a2ebfdd2a08c4681b570"
-      },
-      {
-        "path": "status.json",
-        "blob_sha": "5ff9aff608dfb4a64f32d4f935c982259071a2b5"
-      }
-    ]
+    "notes": "Three historical predecessor profiles identified in current research. No event or venue records created because no sufficiently precise, source-backed event/venue links were established for these three acts. Do not infer the current sports club is the historical band.",
+    "previous_last_completed": {
+      "transaction_id": "igelit-contingent-network-10-edges-20261205-71-42",
+      "completed_at": "2026-12-05T14:46:29.558Z",
+      "entity_ids": [
+        "000068",
+        "000069",
+        "000070",
+        "000071",
+        "000016",
+        "000040",
+        "000041",
+        "000042"
+      ],
+      "files": [
+        {
+          "path": "json/band/cz/i/000068_igelit.json",
+          "blob_sha": "762ff6112ce05842afe77f801846e9862de57bd8"
+        },
+        {
+          "path": "json/band/cz/p/000069_parazit.json",
+          "blob_sha": "34a8d4ee262587342c0a7b2fb65a15f75a8cf6d3"
+        },
+        {
+          "path": "json/band/cz/m/000070_marlene.json",
+          "blob_sha": "41c905e74e01dc0683ee818b0731da66c0aced7d"
+        },
+        {
+          "path": "json/band/cz/c/000071_ceska-disharmonie.json",
+          "blob_sha": "927579540833b58f026ac1b9bf82fa2e1936389c"
+        },
+        {
+          "path": "json/venue/cz/000016_klub-007-strahov.json",
+          "blob_sha": "1799df65e0857050c34b895c62d514eb6f53d826"
+        },
+        {
+          "path": "json/event/cz/1985/10/1985-10-xx_000040_marlene-premiere-ostrov.json",
+          "blob_sha": "5eeecd2830596ffde5e928fb9a3a10474a08c85a"
+        },
+        {
+          "path": "json/event/cz/2009/05/2009-05-16_000041_igelit-contingent-reporyje.json",
+          "blob_sha": "666e64033d57b9de098e0506377ceecabc968bd7"
+        },
+        {
+          "path": "json/event/cz/2013/10/2013-10-26_000042_igelit-contingent-klub-007.json",
+          "blob_sha": "64a0763fdac813b6d47bc98154bee50623d6f423"
+        },
+        {
+          "path": "json/index/indexb_cz_c.json",
+          "blob_sha": "4c9ce1e8b1fa8a41eb398a8e0f546dd673e19684"
+        },
+        {
+          "path": "json/index/indexb_cz_i.json",
+          "blob_sha": "1d0c7e6f07e9a7e8561abf2e259171ac6fb44197"
+        },
+        {
+          "path": "json/index/indexb_cz_m.json",
+          "blob_sha": "427c3fa60cbb6d0f92c5aba9fdfe3eb33151822e"
+        },
+        {
+          "path": "json/index/indexb_cz_p.json",
+          "blob_sha": "15f983676ebd827a87b31acf0f86b5dcad4538ac"
+        },
+        {
+          "path": "json/index/indexv_cz.json",
+          "blob_sha": "e73356006d2cc7c5b41df7eea506a789cd9b5e58"
+        },
+        {
+          "path": "json/index/indexe_cz_1985.json",
+          "blob_sha": "eee73d756340d8f9b8c2ecdc8503b8b73b537ee7"
+        },
+        {
+          "path": "json/index/indexe_cz_2009.json",
+          "blob_sha": "87d42e3b5ffbcc27c5beb46e546f8c170a32dca1"
+        },
+        {
+          "path": "json/index/indexe_cz_2013.json",
+          "blob_sha": "ac729e4c40e6e3aac15317668eeae532dbf84287"
+        },
+        {
+          "path": "research/artist-network/igelit-contingent-1983-2014-network.md",
+          "blob_sha": "2c72c18094d28b0a5a2f65344214bb19aa7c0cf5"
+        },
+        {
+          "path": "research/artist-network/README.md",
+          "blob_sha": "e4b0514b6a2972a276bd59fabe1eef00002835bb"
+        },
+        {
+          "path": "research/artist-network/WORK-LOG.md",
+          "blob_sha": "04d1cd6e45a3bdc341ceb6e51a428d45c6345a8d"
+        },
+        {
+          "path": "counters.json",
+          "blob_sha": "e5921fb0d48504b16dc5a2ebfdd2a08c4681b570"
+        },
+        {
+          "path": "status.json",
+          "blob_sha": "5ff9aff608dfb4a64f32d4f935c982259071a2b5"
+        }
+      ],
+      "validation": "Final GitHub read-back passed. Four new band profiles, one venue, and three event records parse and contain inline sources. All four event→band references resolve to active profiles; venue 000016 exists. All eight changed/new indexes point to existing files and contain each new ID exactly once. Git tree: 71 bands, 16 venues, 39 events, 0 tours; no duplicate filename IDs within any entity type. Counters high-water 71/16/42/0; status 71/16/39/0. Original Igelit 1983–1985 has no fabricated concert records. Production import=false."
+    },
+    "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
   },
   "last_completed": {
     "transaction_id": "igelit-contingent-network-10-edges-20261205-71-42",
