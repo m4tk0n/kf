@@ -383,10 +383,15 @@ Produkční import neproveden.
 
 ## Parník k Dinovým narozeninám – polovina září 1989
 
-Rozhovor účastníka zveřejněný na Guerilla Records popisuje jednorázový koncert na parníku, který Dino uspořádal k narozeninám v polovině září 1989. Připraveno bylo šest skladeb; účinkovali **Orchestr Bissext 000197, Aku Aku 000868, Litinovej Pepa + Průmyslovej Plyn 000456 a Hally Belly 000892**. Po této akci se seskupení odmlčelo až do dalších aktivit po listopadu 1989. Přesný den, město, řeka ani loď nejsou v rozhovoru uvedeny, proto event **000893** zůstává bez lokality a venue.
+Rozhovor účastníka zveřejněný na Guerilla Records popisuje jednorázový koncert na parníku, který Dino uspořádal k narozeninám v polovině září 1989. Připraveno bylo šest skladeb; účinkovali **Orchestr Bissext 000197, Aku Aku 000868, Litinovej Pepa + Průmyslovej Plyn 000456 a Hally Belly 000892**. Po této akci se seskupení odmlčelo až do dalších aktivit po listopadu 1989. Přesný den, město, řeka ani loď nejsou v rozhovoru uvedeny, proto event **000896** zůstává bez lokality a venue.
 
 Tento parník je samostatný od Chromkovy plavby z roku 1987 (event 000881), od fotografie parníku označené rokem 1988 a od punkového parníku Petra Růžičky z roku 1985 (event 000878).
 
 Zdroj: https://www.guerilla.cz/?id=24&s=rozhovory
 
 Produkční import neproveden.
+
+
+### Oprava ID parníku z roku 1989
+
+Event 000893 je již používán pro Extempore v Klubu Eden dne 15. 3. 1978 a event 000894 pro premiéru nové sestavy Extempore v KaSS Dubí dne 24. 3. 1978. Dinoův parník z poloviny září 1989 má proto unikátní ID **000896**; index, source dossier a všechny kapelní vazby byly opraveny.
