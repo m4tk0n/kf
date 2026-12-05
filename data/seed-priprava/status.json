@@ -3,9 +3,9 @@
   "root": "Počátky československého punku (1977–1981) a navazující síť do roku 2000",
   "state": "in_progress",
   "completed": {
-    "bands": 67,
-    "venues": 15,
-    "events": 36,
+    "bands": 71,
+    "venues": 16,
+    "events": 39,
     "tours": 0
   },
   "open": true,
@@ -486,7 +486,8 @@
     "Uzavřena recovery transakce Mrtvý miminka 1984–1985: profily 000057–000060, eventy 000032–000034. ID 000029–000031 byla vyřazena po souběžné kolizi a nebudou znovu použita. Současný staging 60 kapel, 15 míst, 31 aktivních akcí, 0 turné; counters high-water 60/15/34/0. Venue 000015 Baráčnická rychta vzniklo v navazující větvi Orchestr Bissext. Produkční import neproveden.",
     "Dokončena větev Orchestr Bissext: event 000035 (Velichov, první vystoupení É Ucho před Vánocemi 1980), 000036 (Javornice, leden 1984) a 000037 (poslední koncert 13. 6. 1990, Baráčnická rychta 000015, Louny). Všechny propojeny s band 000054; indexy 1980/1984/1990 ověřeny. Aktivní staging 60 kapel, 15 míst, 34 akcí, 0 turné; counters high-water 60/15/37/0. ID 000029–000031 retired. Produkční import neproveden.",
     "Finální read-back Orchestr Bissext: eventy 000035–000037 propojené s band 000054, venue 000015 na posledním koncertu; indexy 1980/1984/1990 bez duplicit. WORK-LOG opraven na posledních pět kroků 47–51. Aktivní staging 60 kapel, 15 míst, 34 akcí, 0 turné; counters high-water 60/15/37/0. Produkční import neproveden.",
-    "Uzavřena desetihopová větev IQ:60 / Létorocky / Třanovice. Přidány profily 000061–000067 a eventy 000038 (Třanovice, začátek října 1987 – rok odvozen z kontextu, sedm doložených kapel) a 000039 (Létorocky, Žilina/VŠD, prosinec 1982, tři kapely). Indexy B/D/I/K/P/T, CZ 1987 a SK 1982 aktualizovány. Read-back: 67 band, 15 venue, 36 event, 0 tour; counters high-water 67/15/39/0; žádné duplicitní filename ID, všechny event→band vazby a dotčené indexy ověřeny. Produkční import neproveden."
+    "Uzavřena desetihopová větev IQ:60 / Létorocky / Třanovice. Přidány profily 000061–000067 a eventy 000038 (Třanovice, začátek října 1987 – rok odvozen z kontextu, sedm doložených kapel) a 000039 (Létorocky, Žilina/VŠD, prosinec 1982, tři kapely). Indexy B/D/I/K/P/T, CZ 1987 a SK 1982 aktualizovány. Read-back: 67 band, 15 venue, 36 event, 0 tour; counters high-water 67/15/39/0; žádné duplicitní filename ID, všechny event→band vazby a dotčené indexy ověřeny. Produkční import neproveden.",
+    "Uzavřena větev Igelit / Igelit & Contingent: profily 000068–000071, venue 000016, eventy 000040–000042. Ověřeno 10+ vazeb, všechny nové line-up odkazy, indexy C/I/M/P, venue CZ a eventy 1985/2009/2013. Aktivní staging 71 kapel, 16 míst, 39 akcí, 0 turné; counters high-water 71/16/42/0. Produkční import neproveden."
   ],
   "history": [
     "2026-12-04: Egypt 000518 – zpřístupněn a vytěžen plný OCR report „Zpráva dobrá“ v Za 2 piva č. 63 ke Koncertu pro Arménii 14. 1. 1989. Dobová recenze potvrzuje skutečné vystoupení Egypta po Psích vojácích a před Echt!, popisuje jeho kytarový bigbít a rockovější vokál Petra Kumandžase; zároveň identifikuje další skutečně vystupující kapely a výslovně uvádí, že Laura a její tygři nevystoupili. Aktualizován event 000179 (kanonický titul, částečný lineup doplněn o již existující profily) a profily/source Egypta. Další krok: prověřit identity a vytvořit profily dosud nezakatalogizovaných kapel z reportu. Counters beze změny, produkce nedotčena.",
@@ -686,6 +687,10 @@
     {
       "date": "2026-12-05",
       "summary": "Deset ověřených hran: Létorocky 1982 → IQ:60/Krach/Třírychlostní Pepíček a Třanovice 1987 → PbK I/Adolf Morgenstern/Radegast/PBK Blues/IQ:60/Brachyblast/Druhá směna kovošrotu. Přidány band profily 000061–000067, eventy 000038–000039, aktualizovány indexy B/D/I/K/P/T a CZ 1987, SK 1982. Finální read-back potvrdil 67/15/36/0, counters 67/15/39/0 a žádné duplicitní ID. Produkční import neproveden."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Igelit network: added Igelit 000068, Parazit 000069, Marlene 000070, Česká Disharmonie 000071, Klub 007 Strahov 000016 and events 000040–000042. Documented 10+ personnel, precursor, band, venue and concert edges; confirmed no original Igelit public concerts in 1983–1985. Staging 71/16/39/0; counters high-water 71/16/42/0. Production import not performed."
     }
   ]
 }
