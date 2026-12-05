@@ -1,0 +1,49 @@
+{
+  "type": "event",
+  "title": "Našrot – Klub Cihelna, Ostrava, listopad 1995",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu potvrzuje koncert v Ostravě v klubu Cihelna v listopadu 1995 během 4 Maniacs Tour. Identitu místa jako Rockový klub Cihelna na Mariánskohorské 29 v Ostravě-Přívoze podporuje městský zpravodaj a oficiální archiv MCH Bandu. Přesný den a další účinkující nejsou doloženi.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000610",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup",
+        "tour_id"
+      ]
+    },
+    {
+      "entity_type": "tour",
+      "id": "000005",
+      "fields": [
+        "name",
+        "stops"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000180",
+      "fields": [
+        "name",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den koncertu není znám.",
+    "Další kapely na koncertu nejsou v použitém prameni jmenovány."
+  ]
+}
