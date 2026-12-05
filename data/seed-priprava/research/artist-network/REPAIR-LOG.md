@@ -243,5 +243,7 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Do line-upu 000020 bylo přidáno šest profilovaných kapel: 000030, 000031, 000032, 000033, 000034 a 000035. Křečový žíly 000036 zůstávají mimo line-up, protože na akci nedorazily. Maama 000037 je historická personální vazba, nikoli účinkující.
 - Vytvořen event 000021 pro produkci Hudebního hluchu v Rožnově pod Radhoštěm v roce 1986 podle InfoCh 17/1987, s přesností pouze na rok a venue_id=null.
 - Při aktualizaci indexu M bylo zjištěno, že soubor `indexb_cz_m.json` již existuje (obsahoval Masomlejn, Majklův strýček a Modré tanky); místo vytvoření duplicitního indexu byl načten a aktualizován. Žádná položka nebyla přepsána.
-- Fresh read-back: 37 band, 9 venue, 21 event; žádné duplicitní aktivní ID. Nové band/event indexy obsahují všechny přidané položky. Counters odpovídají 37/9/21/0. Status se aktualizuje až po dokončení dokumentace; produkční import neproveden.
+- Fresh read-back: 37 band, 9 venue, 21 event; žádné duplicitní aktivní ID. Nové band/event indexy obsahují všechny přidané položky. Counters i status odpovídají 37/9/21/0; status.json byl zapsán jako poslední datový soubor po read-backu a aktualizaci dokumentace. Produkční import neproveden.
 - ABS kandidáti Jiří Rakaš a Pavel Doležal zůstávají nepropojeni s hudebníky; identita ani spolupráce s StB se nevyvozují z homonymního záznamu.
+
+- Finální korekce: opraveny kanonické URL ČT Bigbít pro Hudební hluch, Naše žití a Maamu; Maama označena jako neveřejně vystupující happeningový projekt; Našrot a Záře mají zpřesněnou chronologii. Read-back všech osmi profilů a dvou eventů prošel.
