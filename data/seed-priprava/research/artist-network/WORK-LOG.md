@@ -2,16 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 11 – Čertovo kolo, Pasienky 1987
-- Datum/čas: 2026-12-05 19:35–20:00 Europe/Prague
-- Záměr: ověřit úplný line-up festivalu Čertovo kolo a propojit všechny doložené kapely, akci a místo.
-- Provedeno: dobová reportáž Západočeskej průser (Scriptum OCR, str. 23) porovnána s oficiálním archivem Zóny A, svědectvím organizátora Ladislava Snopka v Paměti národa a městským seznamem pamětihodností.
-- Zjištění: přesné datum 26. 10. 1987, sportovní hala Na Pasienkoch; dobová reportáž uvádí 11 kapel v pořadí Krokoband, HNF, Zóna A, Bez ladu a skladu, Krásné nové stroje, Ciment, Tublatanka, PVO/Psí vojáci, Z kopce, Dunaj a Laura a její tygři. Pozdější zmínka o Vidieku není dobovým pramenem potvrzena a do line-upu nebyla převzata.
-- Změněné soubory/ID: band 000005–000013 (devět nových profilů), venue 000006, event 000011; devět nových band indexů; aktualizovány indexv_sk.json a indexe_sk_1987.json; counters.json a checkpoint README.
-- Ověření: čerstvé načtení všech devíti profilů, místa, eventu, 11 indexů a čítačů. Všechna ID, typy, source pole, pořadí line-upu, unikátnost kapel a venue vazba prošly. Krokoband zůstává záměrně částečně zdokumentován, protože dobový pramen další údaje neobsahuje.
-- Stav: status.json aktualizován, všechny entity, indexy a dokumentace znovu načteny a validovány; journal uzavřen jako committed.
-
-
 ## Krok 12 – Drahovce, Zóna A + HNF 1987
 - Datum/čas: 2026-12-05 20:10–20:25 Europe/Prague
 - Záměr: prověřit další HNF koncertní stopu v oficiálním archivu Zóny A a zachovat přesnost neúplného data.
@@ -47,3 +37,13 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Provedeno: vytvořeny profily F.P.B. 000019, Majklův strýček 000020, Radegast 000021, Už jsme doma 000022, Visací zámek 000023 a Modrý tanky 000024. Event 000006 přejmenován a zpřesněn na 1. 4. 1988; rozlišeny potvrzené a pouze plánované účasti. Aktualizovány indexy f/m/r/u/v a indexe_cz_1988; starý soubor s datem pouze rok odstraněn. V checkpointu doplněna nová větev a další přesné kroky. V kroku 13 opraven zastaralý stav čekající na status.
 - Ověření: čerstvé načtení všech šesti profilů, eventu, šesti indexů a counters.json. Všechny entity mají typ, ID a inline sources; pořadí sedmi položek odpovídá plakátu; performed jsou pouze HNF a Radegast; venue_id 000002; nový index ukazuje na nový soubor; stará cesta vrací 404; čítače band 24 / venue 7 / event 12 / tour 0.
 - Stav: status.json aktualizován, všechny entity, indexy a dokumentace znovu načteny a validovány; journal uzavřen jako committed.
+
+
+## Krok 16 – profil Tři sestry a otevřená vazba na Rockfest 1988
+- Datum/čas: 2026-12-05 21:40 Europe/Prague (čas přípravy journalu)
+- Záměr: prověřit další účastníky scény Tvrdé jádro, kteří nejsou uvedeni na reprodukovaném plakátu.
+- Provedeno: ČT Bigbít, oficiální web Tří sester, oficiální diskografie a další historické profily porovnány s programovým plakátem ÚSTR.
+- Zjištění: ČT Bigbít výslovně potvrzuje vystoupení Tří sester na Rockfestu 1988 v rámci scény Tvrdé jádro v dubnu; přesný den však neuvádí. Plakát pro 1. 4. Tři sestry neobsahuje. Přímá vazba na jednodenní event 000006 proto zůstává otevřená.
+- Změněné soubory/ID: nový profil Tři sestry 000025; rozšířen indexb_cz_t.json; aktualizován checkpoint a counters/status.
+- Ověření: profil obsahuje historii od roku 1985, doložené rané sestavy, diskografii a šest zdrojů. Tři sestry zatím nejsou připojeny k eventu, aby nedošlo k nepodloženému zpřesnění data.
+- Stav: status.json aktualizován, profil a index zpětně ověřeny; journal čeká na závěrečné uzavření.
