@@ -144,3 +144,11 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Z primárního koncertního archivu Zóny A vytvořen event 000014; Zóna A 000004 je confirmed performed. Mandragora je uvedena pouze v poznámce jako neidentifikovaný spoluúčinkující, bez band_id.
 - Založeno venue 000008 Dom kultúry Vajnorská, adresa Vajnorská 21, Bratislava. Adresa potvrzena majetkovou evidencí hlavního města; současné Stredisko kultúry sídlí na stejné adrese. Sál a historická institucionální kontinuita nejsou doloženy nad rámec shody místa.
 - Aktualizovány indexv_sk, indexe_sk_1988, profil Zóny A, counters a status. Čítače 25/8/14/0. Produkční import neproveden.
+
+
+## Audit Rockový kolotoč – Bratislava, 11. 4. 1987 (2026-12-05)
+
+- Zkontrolován existující event 000010; nevznikl duplicitní event. Venue 000005 existuje a všechny tři band ID v lineupu existují: Zóna A 000004, HNF 000001, Masomlejn 000002; všechny jsou performed.
+- `indexe_sk_1987.json` obsahuje přesnou cestu k eventu 000010. Counters a status souhlasí: 25 kapel / 8 míst / 14 akcí / 0 turné.
+- Doplněny historické zmínky a zdroje ve všech třech profilech. Opravena nepřesná formulace v profilu Zóny A („pořádala/odehrála“) na doložené „vystoupila“.
+- Bez nových ID a bez změny indexů/čítačů. Produkční import neproveden.
