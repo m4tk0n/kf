@@ -983,3 +983,26 @@ Counters po této dávce: band **730**, venue **171**, event **579**, tour **3**
 - Založena místa **Zlatá Studánka 000172** (punkový azyl 1987–1990), **Restaurace Družba 000173** (společenský a punkový uzel) a **Hospoda U Čepřů / U Lva 000174** (fotograficky doložené hudební místo). U restaurace Studánka z roku 1983 zůstává otevřeno, zda jde o stejný podnik jako Zlatá Studánka.
 - Zapsány vazby návštěvníků na dvě zábavy Extraktu ve druhé polovině 1982; přesná data a venue nejsou doloženy, proto nevznikly konkrétní eventy. Domácí koncerty Zastávky Mileč zůstávají bez přesných dat a adres.
 - Aktuální auditní counters po souběžném rozšíření sítě: band **755**, venue **174**, event **581**, tour **3**. Produkční import neproveden.
+
+
+## Úplný program 1. československého beat festivalu 1967 – rozšíření sítě (2026-12-05)
+
+### Účastníci doplnění z programu ČT Bigbít
+- **000737 Bluesmen** (Olomoucko, 1966–1971): R&B skupina, vystoupila 21. 12. s Hanou Ulrychovou; rozpor v dataci jejího členství (CzechMusic uvádí 1968, program festivalu 1967).
+- **000738 Vulkán** (Brno, 1963–1970; alias Skupina Aleše Sigmunda): detailní profil a sestavy z Českého hudebního slovníku a iBrno.
+- **000739 The Meteors** (Fiľakovo), **000740 The Devils** (Košice), **000741 The Buttons** (Bratislava), **000742 The Spies** (Ostrava), **000743 Veteráni** (Hradec Králové), **000744 Rogers Band** (Praha), **000745 Crystal** (Praha), **000746 B-B Škamna** (Ostrov nad Ohří), **000747 Johnny & They** (Sokolov), **000748 Jolana** (Teplice).
+- **000749 Lovin' Hurican Or Nothing** (Praha; zachován pravopis programu), **000750 Sigi Dan Dick & Honeygirls** (Bratislava; není zatím jasné, zda stabilní skupina nebo společný act), **000751 Juventus** (Praha), **000752 George & Beatovens** (Praha; profil s ranou historií Petra Nováka), **000753 Komety** (Praha), **000754 The Primitives Group** (Praha; původně Primitivové, 1965–1969), **000755 Mickey & Rock'n'roll Stars** (Praha).
+- Všech 19 profilů má vlastní source dossier a index. U skupin, kde je zatím doložen jen festivalový program, je to výslovně uvedeno a chronologie/sestava se nedoplňuje odhadem.
+
+### Kompletní event 000579
+- Event 000579 nyní obsahuje **27 pojmenovaných kapel/souborů** a zvláštní vystoupení **Junior Halgaton bří Gondolánů** (bez samostatného band ID, protože není ověřeno, zda šlo o stabilní skupinu). The Meteors jsou uvedeni jednou s oběma bloky.
+- Rozpis podle oficiálního programu ČT Bigbít:
+  - **20. 12. 1967, 16:30:** Lovin' Hurican Or Nothing, Sigi Dan Dick & Honeygirls, The Meteors, Framus Five, Veteráni, Rogers Band.
+  - **20. 12. 1967, 20:00:** The Meteors, Synkopy 61, Soulmen, Crystal, The Spies, Prúdy, B-B Škamna, Olympic.
+  - **21. 12. 1967, 16:30:** The Devils, The Buttons, Rebels, Johnny & They, Jolana, Vulkán, Flamengo.
+  - **21. 12. 1967, 20:00:** Juventus, George & Beatovens, Komety, Bluesmen s Hanou Ulrychovou, The Primitives Group, The Sinners, Mickey & Rock'n'roll Stars.
+  - **22. 12. 1967, finále:** Flamengo, Framus Five, Olympic, Rebels, Prúdy, Soulmen, Synkopy 61; zvláštní vystoupení Junior Halgaton bří Gondolánů.
+- Do source dossier eventu doplněny vazby na všech 27 profilů a venue Lucerna 000068. Do source dossier Framus Five 000551 doplněna vazba na event. Event zůstává na cestě `1967-12-20_000579_1-ceskoslovensky-beat-festival.json`; název souboru neobsahuje město.
+- Základní pramen: ČT Bigbít, „1. Československý Beat Festival (1967)“, úplný program po dnech a blocích: https://www.ceskatelevize.cz/specialy/bigbit/clanky/245-1-ceskoslovensky-beat-festival-1967/ .
+
+Counters po této dávce: band **755**, venue **171**, event **579**, tour **3**. Produkční import neproveden.
