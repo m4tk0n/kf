@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Našrot – Velké Meziříčí, září 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí koncert ve Velkém Meziříčí v září 1998; přesný den, venue a další účinkující nejsou uvedeni.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000664",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy."
+  ]
+}
