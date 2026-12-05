@@ -170,6 +170,21 @@ Hloubka se počítá od kořenové kapely P.V.A. po jednotlivých hranách. Cíl
 | E-VF-007 | 5 | Vipýchaná fčela | účinkovala na | C-TB-2011-03-26-CHUDENICE | Plzeňská hudba – Vipýchaná fčela | sdílený kanonický uzel Taras Bullba/Vipýchaná fčela |
 | E-VF-008 | 6 | C-TB-2011-03-26-CHUDENICE | spoluúčinkovala | Taras Bullba | Plzeňská hudba | archivní záznam |
 
+## Festivalové hrany Adult Misery
+
+| Klíč | Hloubka | Z | Vztah | Do | Zdroj | Stav |
+|---|---:|---|---|---|---|---|
+| E-AM-F001 | 3 | Adult Misery (AM) | účinkovala na | F-AM-SUNSET-2010 | Plzeňská hudba – AM | archivní účast |
+| E-AM-F002 | 4 | F-AM-SUNSET-2010 | konal se v | Nálevna U Vodníka, Stod | Plzeňská hudba | archivní záznam |
+| E-AM-F003 | 3 | Adult Misery (AM) | účinkovala na | F-TB-DREMFEST-2017 | Plzeňská hudba – AM | sdílený festivalový uzel s Taras Bullba |
+| E-AM-F004 | 4 | F-TB-DREMFEST-2017 | konal se v | Dům Exodus, Třemošná | Plzeňská hudba | archivní záznam |
+| E-AM-F005 | 3 | Adult Misery (AM) | účinkovala na | F-TB-NA-ULICI-2021 | Plzeňská hudba – AM | sdílený festivalový uzel s Taras Bullba |
+| E-AM-F006 | 4 | F-TB-NA-ULICI-2021 | konal se v | Šafaříkovy sady, Plzeň | Plzeňská hudba | archivní záznam |
+| E-AM-F007 | 3 | Adult Misery (AM) | účinkovala na | F-TB-DREMFEST-2022 | Plzeňská hudba – AM | sdílený festivalový uzel s Taras Bullba |
+| E-AM-F008 | 4 | F-TB-DREMFEST-2022 | konal se v | Dům Exodus, Třemošná | Plzeňská hudba | archivní záznam |
+| E-AM-F009 | 3 | Adult Misery (AM) | účinkovala na | F-AM-TREMOSNACUP-2025 | Plzeňská hudba – AM | archivní účast |
+| E-AM-F010 | 4 | F-AM-TREMOSNACUP-2025 | konal se v | Stadion TJ Tatran, Třemošná | Plzeňská hudba | archivní záznam |
+
 ## Další potvrzené cesty k rozvinutí
 
 - P.V.A. → C-PVA-2012-10-12 → Kohout plaší smrt → vlastní koncertní síť KPS (od 1997; oficiální historie) → další účinkující a místa.
