@@ -59,6 +59,6 @@
 
 ## Přesný další krok
 
-Pokračovat větví **Taras Bullba → Adult Misery (AM)**: využít koncert 11. 9. 2010 jako vstupní hranu, projít vlastní archiv Adult Misery, doplnit jeho samostatné koncerty, spoluúčinkující a místa, následně otevřít další nové kapely až do hloubky 10. Paralelně ponechat nedokončenou větev P.V.A. 1994–2003 v seznamu otevřených úkolů.
+Pokračovat od větve **Adult Misery → Minute of Fame / SPZ 06-05 / Vipýchaná fčela**: projít jejich další koncertní archivy, deduplikovat společné akce, doplnit line-upy, místa a festivalové ročníky. Nejhlubší aktuálně zapsané cesty dosahují 6 hran; cílová hloubka zůstává 10. Paralelně ponechat nedokončenou větev P.V.A. 1994–2003 v seznamu otevřených úkolů.
 
 ---
