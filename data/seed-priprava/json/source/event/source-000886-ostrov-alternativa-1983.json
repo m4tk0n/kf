@@ -1,0 +1,56 @@
+{
+  "type": "event",
+  "title": "První přehlídka alternativy – Ostrov nad Ohří",
+  "url": "https://www.academia.edu/97743128/V%C3%9DBAR_Z_CLANKU_OSTROV",
+  "domain": "academia.edu",
+  "reliability": "historical_reconstruction_based_on_organizer_interview",
+  "note": "Lukáš Hanzl v textu Mladá rocková scéna v Ostrově nad Ohří vychází z rozhovoru s pořadatelem Františkem Volfem z 24. 8. 2001. Volf datuje první přehlídku alternativy do června 1983 a jmenuje F.P.B., Visací zámek a Abraxas. Přesný den a místo konání nejsou uvedeny. ČT Bigbít zachycuje vzpomínku členů Oi Oi Hubert Macháně, že podobný festival v Ostrově v roce 1982 nebo 1983 inspiroval jejich vznik; kapela na něm ale podle ČT vystoupila až o rok později.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000886",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000156",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000178",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000549",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.academia.edu/97743128/V%C3%9DBAR_Z_CLANKU_OSTROV",
+      "note": "Lukáš Hanzl / František Volf: první přehlídka alternativy v červnu 1983, line-up F.P.B., Visací zámek a Abraxas."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2615-oi-oi-hubert-machane",
+      "note": "ČT Bigbít: festival v Ostrově 1982/83 jako inspirační impuls pro vznik Oi Oi Hubert Macháně."
+    }
+  ]
+}
