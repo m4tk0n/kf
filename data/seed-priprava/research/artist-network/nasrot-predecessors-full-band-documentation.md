@@ -236,3 +236,19 @@ Produkční import neproveden.
 - INFOCH 4/1987, s. 29, katalogizuje nahrávky Jankovy svatby a uvádí názvy Františkův odpočinek a Hudba pod psa. U Hudebního hluchu je varianta „Hudební sluch“, poslední kapela je uvedena jako „Přísidents“. Tyto záznamy se liší od devíti kapel vyjmenovaných Janem Soldánem v Paměti národa; bez dalšího dokladu nejsou považovány za potvrzené další samostatné kapely.
 - Oskava 1987: fotografický popisek Kilashica Bandu zůstává u profilu Brix Bar Bandu. Eventový záznam byl odstraněn, protože ID 000873 patří Festivalu Jana Soldána v Libině 1985.
 - Counters: band 906, venue 198, event 873, tour 7. Produkční import neproveden.
+
+
+## Svatba Romana Moravce – Obědné, listopad 1986
+
+Dne **8. 11. 1986** se v kulturním domě v Obědném konala svatba Romana Moravce a Lenky Hudáčkové, spojená s undergroundovým hudebním setkáním. Dobový bulletin VONS *Infoch* 3/1987 uvádí datum 8. listopadu a zásah SNB; Paměť národa rovněž uvádí 8. 11. 1986. Diplomová práce Lukáše Haberlanda uvádí 9. 11. 1986 a 33 zadržených. VONS bulletin hovoří o přibližně třinácti zadržených. Obě varianty zůstávají zaznamenány; event **000876** používá datum 8. 11. podle dobového bulletinu a svědectví.
+
+Antonín Mikšík ve svědectví citovaném Haberlandem výslovně potvrzuje, že na svatbě hrála **Halí Belí**, identifikovaná jako **Hally Belly 000892**. Jan Soldán se měl zúčastnit jako člen **Bílkových myší 000905**, ale podle jeho svědectví mu nebylo dobře a odjel vlakem před policejním zásahem. Účast Bílkových myší na samotném koncertě proto není potvrzena a kapela není v line-upu eventu.
+
+Místem byl již evidovaný **Kulturní dům Obědná 000198**, kde se konala také Jankova svatba 25. 1. 1986 (event 000859). Přesná adresa není doložena.
+
+Zdroje:
+- VONS, *Infoch* 3/1987, s. 28: https://www.vons.cz/data/pdf/infoch/1987/INFOCH_03_1987.pdf#page=28
+- Paměť národa – Jan Soldán: https://www.pametnaroda.cz/cs/soldan-jan-20170703-0
+- Lukáš Haberland, *Kapitoly z undergroundu na severní Moravě v letech 1970–1989*, s. 88: https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf
+
+Produkční import neproveden.
