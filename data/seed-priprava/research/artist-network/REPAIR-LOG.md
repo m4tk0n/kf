@@ -247,3 +247,11 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - ABS kandidáti Jiří Rakaš a Pavel Doležal zůstávají nepropojeni s hudebníky; identita ani spolupráce s StB se nevyvozují z homonymního záznamu.
 
 - Finální korekce: opraveny kanonické URL ČT Bigbít pro Hudební hluch, Naše žití a Maamu; Maama označena jako neveřejně vystupující happeningový projekt; Našrot a Záře mají zpřesněnou chronologii. Read-back všech osmi profilů a dvou eventů prošel.
+
+
+## Audit a oddělení archivní stopy Obědné – 2026-12-05
+- Před zahájením transakce ověřeno: poslední zápis Hrádek/Hudební hluch byl committed; counters/status 37/9/21/0; žádné cílové aktivní ID 000038–000047, venue 000010 ani event 000022 neexistovalo.
+- Staré identifikátory 000859 a 000901–000906 se objevují pouze v zachovaných výzkumných/source dokumentech. Nebyly importovány ani znovu použity.
+- ABS AKR 36, jednotka 1539, byla otevřena přímo v inventáři. Regest uvádí koncerty v Obědném v roce 1986 a šest názvů, které se nekryjí s line-upem Jankovy svatby. Proto nebyl připojen k eventu 000022. Přesný den a název akce v regestu chybí.
+- Katalog INFOCH 4/1987 uvádí Františkův odpočinek a Hudbu pod psa; oba názvy dostaly pouze částečné profily bez potvrzené vazby na line-up. Adolf Morgenstern zůstává v line-upu bez band_id kvůli neprokázané identitě s dolnokounickou skupinou.
+- Zatím žádná oprava dat či kolize ID nebyla nutná. Counters byly po rezervaci ID aktualizovány na 47/10/22/0; produkční import neproveden.
