@@ -1,0 +1,48 @@
+{
+  "type": "event",
+  "title": "Priessnitz + Našrot – Belmondo, duben 1996 (neuskutečněno)",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie uvádí plánovaný koncert Priessnitz v Belmondu, kde se měli Našrot objevit jako hosté. Ani hlavní kapela, ani publikum však nedorazili. Záznam zachycuje neuskutečněnou akci; obě kapely mají participation_status planned, nikoli performed.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000617",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "status"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000514",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000179",
+      "fields": [
+        "name",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den není uveden.",
+    "Ani Priessnitz, ani Našrot na místě nevystoupili; záznam nesmí být počítán jako odehraný koncert."
+  ]
+}
