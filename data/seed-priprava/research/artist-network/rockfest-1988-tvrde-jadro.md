@@ -102,3 +102,12 @@ Na reprodukované straně plakátu je uveden program 1. 4. a 2. 4.; samostatný 
 
 - Punk.cz, dvanáct obrazových položek označených Rockfest 88: https://www.punk.cz/index.asp?menu=1852&record=9388
 - Popmuseum, Melodie – vysvětlení rozsahu digitalizace a badatelny: https://www.popmuseum.cz/knihovna/hudebni-casopisy/melodie
+
+## F.P.B. – dodatečné ověření rozporu plakátu a historie kapely
+
+- ČT Bigbít vymezuje působení F.P.B. lety 1980–1987 a popisuje neúspěšný pokus o resuscitaci po odchodu Kamila Krůty.
+- Musicbase doplňuje posloupnost: původní sestava hrála Rockfest 1986, nová sestava „Nových F.P.B.“ vystoupila na Rockfestu 1987 a následný pokus Milana Nového obnovit kapelu nebyl úspěšný.
+- Tím je rozpor s plakátem 1. 4. 1988 výraznější, ale stále nejde o absolutní důkaz, že se žádné jednorázové vystoupení nekonalo. Bez nezávislého dokladu z roku 1988 zůstává F.P.B. v eventu 000006 jako **scheduled**.
+- Zdroj doplněn také přímo do profilu F.P.B. 000019. Žádné ID ani event lineup se neměnily.
+
+Zdroj: https://musicbase.net/f-p-b
