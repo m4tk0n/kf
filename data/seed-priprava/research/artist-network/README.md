@@ -2143,3 +2143,20 @@ Dohledat úplnější line-up svatby Romana Moravce z dobových záznamů a foto
 - „Duševní deprese – Otřes“ se bez dalšího pramene nerozděluje na dvě kapely. Hurvínkova koloběžka je divadelní soubor; „Otřes“ zatím není identifikován. Nové profily ani eventy nebyly vytvořeny bez ověření.
 - Založen výzkumný soubor [abs-akr36-1539-obedne-1986.md](abs-akr36-1539-obedne-1986.md). Veřejný inventář je pouze archivní pomůcka; vlastní archivní jednotka nebyla přímo prostudována. Další krok je vyžádat nebo studovat **AKR 36, inv. 1539, karton 208**.
 - Counters: **band 910, venue 198, event 876, tour 7**. Produkční import neproveden.
+
+
+## F.P.B. – Setuza, punkový parník a Rockfest 1986 (2026-12-05)
+
+- Založen event **000877 – První vystoupení F.P.B. v Setuze**, Ústí nad Labem, únor 1981 podle ČT Bigbít. Line-up zachycuje pořadí **Mikron 000763 → F.P.B. 000156**: Mikron odehrál přibližně sedm skladeb, poté Wanek a Růžička (tehdy krátká pódiová podoba F.P.B.) zahráli dvě skladby. Přesný den a konkrétní sál nejsou známy; venue_id zůstává null.
+- Rozpor v dataci prvního vystoupení zůstává výslovný: ČT Bigbít uvádí únor 1981, zatímco Wanekova pozdější vzpomínka v Headlineru datuje první set v Setuze na podzim 1980. Event je veden podle přesnější datace ČT, ale není považován za definitivně vyřešenou chronologii. Akademická práce potvrzuje rok 1981 a sál podniku Setuza.
+- Založen event **000878 – Hudební parník Vltava**, **6. 7. 1985**, Praha, venue **000148 Parník Vltava**. Potvrzený line-up: **F.P.B. 000156, Už jsme doma 000179, Plexis 000037 a Jogurt BB 000911**. Jogurt BB zahráli tři skladby. **Hluchý telefon** byl pouze na oficiální pozvánce a kvůli zásahu StB nedorazil; není evidován jako odehraný účinkující.
+- Založen částečný profil **Jogurt BB 000911** a source dossier. Žánr, členové, místo vzniku a další koncertní historie zůstávají neověřené.
+- Již existující event **000493 – Rockfest 1986** doplněn o potvrzenou účast F.P.B. ČT Bigbít potvrzuje jejich koncert na prvním Rockfestu; Supraphonline/PHR dokládá živou nahrávku dokončenou **29. 6. 1986 v Paláci kultury**. Přesný den setu není samostatně potvrzen, proto se nepřenáší na celý festivalový event.
+- Aktualizovány profily F.P.B. 000156, Mikron 000763, Už jsme doma 000179, Plexis 000037 a venue Parník Vltava 000148; doplněny source dossiers a indexy CZ/1981, CZ/1985 a kapelní index CZ/J.
+- ID audit před zápisem: band maximum **000910**, event maximum **000876**, venue maximum **000198**, tour maximum **000007**. Nově přiděleno band **000911** a eventy **000877–000878**. Counters a status budou srovnány po ověření celé dávky. Produkční import neproveden.
+
+### Další přesné pokračování – koncertní síť F.P.B. 1980–1987
+
+1. Prověřit fotografický a filmový doklad koncertu F.P.B. v Ostrově nad Ohří (1983?) a zjistit, zda lze identifikovat datum a sál; neodvozovat přesný den jen z označení nahrávky.
+2. Vytěžit chronologii koncertů F.P.B. v Praze 1982–1985: Gong, Opatov, Chmelnice a Strahov. Rozlišit skutečně doložené akce od obecných vzpomínek na deset pražských koncertů.
+3. Prověřit přesné datum a line-up prvního Rockfestu 1986, východoberlínskou stopu a pozdější etapu „Nové F.P.B.“ po odchodu Wanka a Hanzlíka. Navazovat přes personální přechody do Už jsme doma a Šanovu 1 bez slučování samostatných identit.
