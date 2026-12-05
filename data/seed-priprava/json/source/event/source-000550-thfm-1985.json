@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Trenčiansky hudobný festival mladých 1985",
+  "url": "https://www.popular.sk/vazsky-chorus-lubosa-dzurika-trenciansky-hudobny-festival-mladych-thfm",
+  "domain": "popular.sk",
+  "reliability": "high",
+  "note": "CHVM potvrzuje účast v ročníku 1985 a finálový postup. V roce 1985 došlo v kině Hviezda k zásahu policie proti tančícím divákům; Ľuboš Dzúrik uvádí, že po tomto incidentu CHVM na THFM již nevystoupilo. Zdroje nedávají přesný den ani neidentifikují konkrétní kolo, na kterém k incidentu došlo.",
+  "sources": [
+    {
+      "url": "https://www.popular.sk/vazsky-chorus-lubosa-dzurika-trenciansky-hudobny-festival-mladych-thfm",
+      "note": "Přímé svědectví Ľuboše Dzúrika o ročníku THFM a účasti CHVM."
+    },
+    {
+      "url": "https://www.chvm.sk/chvm-2/historia/",
+      "note": "Oficiální chronologie potvrzuje koncertní aktivitu CHVM v období 1983–1985."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000550",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000659",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    }
+  ]
+}
