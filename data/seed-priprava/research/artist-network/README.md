@@ -1608,3 +1608,16 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
 
 
 **Oprava checkpointu 1999:** Roztěžský festival (event 000675) patří podle pořadí odstavců v primární chronologii do **srpna 1999**, nikoli do dubna. Datum a areál zůstávají neznámé. Opraven event, cesta souboru, index 1999, source dossier a profily účinkujících. Předchozí dubnové zařazení bylo chybné.
+
+
+### Našrot 1999 – květen (event 000676)
+- **Chrudim, květen 1999 – event 000676:** androšská akce s Našrot, **Nšo-či 000838**, F-Band a Dead Camel. Nšo-či je nezávisle potvrzena jako původně dívčí punková skupina z Uherského Hradiště/Kroměříže, aktivní od roku 1990; po rozpadu v roce 1996 obnovila činnost koncem 90. let. F-Band a Dead Camel zůstávají neidentifikované; možné propojení Dead Camel s pozdějším Dead Camel Blues Band nebylo potvrzeno.
+- Přesný den a venue nejsou doloženy. Aktualizovány profily Našrot **000207**, založen profil Nšo-či **000838**, dva source dossiers a indexy CZ/N a CZ/1999. Counters: band **838**, venue **185**, event **676**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Červen 1999: koncert v Teplicích nad Metují na venkovním parketu; další akce v Ledči nad Sázavou byla plánovaná, ale Našrot ji neodehrál. Zjistit, zda zaznamenat pouze uskutečněné vystoupení, a prověřit areál.
+2. Srpen 1999: doplnit tři další akce – Lipnice nad Sázavou (Už jsme doma, Walk Choc Ice, Divoký srdce, Ants Farm, Red Nose, Ucho, Divokej Bill, Wohnout), Roxy Praha („15 let Plexis“) a Trutnov Open Air. Roztěž event 000675 již správně patří do srpna.
+3. Září–prosinec 1999: Jihlava, Ostrava, Havlíčkův Brod–RC Vagon; Rock Café Praha a Chotusice; Pardubice, Žďár nad Sázavou; Vinárna U Sudu Praha.
+4. Pokračovat do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.czechmusic.net/band.php?id=379-Nso-ci .
