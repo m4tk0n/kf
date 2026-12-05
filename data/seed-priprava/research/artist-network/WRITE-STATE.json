@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "igelit-contingent-network-10-edges-20261205-71-42",
     "prepared_at": "2026-12-05T14:44:04.457Z",
@@ -80,120 +80,203 @@
       "update_band_indexes": true,
       "update_venue_index": true,
       "update_event_indexes": true,
-      "validate_all_links": false,
-      "validate_json_and_paths": false,
+      "validate_all_links": true,
+      "validate_json_and_paths": true,
       "update_checkpoint_and_worklog": true,
-      "update_status_last": false,
-      "final_read_back": false,
-      "final_commit": false
+      "update_status_last": true,
+      "final_read_back": true,
+      "final_commit": true
     },
-    "notes": "10+ source-backed edges across Igelit 1983–1985, its precursor Parazit, the Marek Vít → Marlene personnel bridge, Marlene's October 1985 debut, Igelit & Contingent's 16 May 2009 revival performance, and its documented 26 October 2013 Klub 007 show. The original Igelit did not perform public concerts in 1983–1985; do not invent any. 1985 Ostrov venue and 2009 U Žbánků venue remain unverified, venue_id=null. Production import=false."
-  },
-  "last_completed": {
-    "transaction_id": "iq60-tranovice-letorocky-10-edges-20261205-67-39",
-    "completed_at": "2026-12-05T19:18:00+01:00",
-    "entity_ids": [
-      "000061",
-      "000062",
-      "000063",
-      "000064",
-      "000065",
-      "000066",
-      "000067",
-      "000038",
-      "000039"
-    ],
+    "notes": "10+ source-backed edges across Igelit 1983–1985, its precursor Parazit, the Marek Vít → Marlene personnel bridge, Marlene's October 1985 debut, Igelit & Contingent's 16 May 2009 revival performance, and its documented 26 October 2013 Klub 007 show. The original Igelit did not perform public concerts in 1983–1985; do not invent any. 1985 Ostrov venue and 2009 U Žbánků venue remain unverified, venue_id=null. Production import=false.",
+    "completed_at": "2026-12-05T14:46:29.558Z",
+    "validation": "Final GitHub read-back passed. Four new band profiles, one venue, and three event records parse and contain inline sources. All four event→band references resolve to active profiles; venue 000016 exists. All eight changed/new indexes point to existing files and contain each new ID exactly once. Git tree: 71 bands, 16 venues, 39 events, 0 tours; no duplicate filename IDs within any entity type. Counters high-water 71/16/42/0; status 71/16/39/0. Original Igelit 1983–1985 has no fabricated concert records. Production import=false.",
     "files": [
       {
-        "path": "json/band/cz/i/000061_iq-60.json",
-        "blob_sha": "9758cbdf687c68d2a5b6e7ceb0ba0e0104859d2e"
+        "path": "json/band/cz/i/000068_igelit.json",
+        "blob_sha": "762ff6112ce05842afe77f801846e9862de57bd8"
       },
       {
-        "path": "json/band/cz/b/000062_brachyblast.json",
-        "blob_sha": "1efa49fd81ef6e3a8a5ad09f9104103ad6764624"
+        "path": "json/band/cz/p/000069_parazit.json",
+        "blob_sha": "34a8d4ee262587342c0a7b2fb65a15f75a8cf6d3"
       },
       {
-        "path": "json/band/cz/p/000063_pbk-blues.json",
-        "blob_sha": "ac497118be438a6fe4458377570079937d86e3e3"
+        "path": "json/band/cz/m/000070_marlene.json",
+        "blob_sha": "41c905e74e01dc0683ee818b0731da66c0aced7d"
       },
       {
-        "path": "json/band/cz/p/000064_pbk-i.json",
-        "blob_sha": "f8d37dbb1e02bb576e875cbfdc9683ae370acf2a"
+        "path": "json/band/cz/c/000071_ceska-disharmonie.json",
+        "blob_sha": "927579540833b58f026ac1b9bf82fa2e1936389c"
       },
       {
-        "path": "json/band/cz/d/000065_druha-smena-kovosrotu.json",
-        "blob_sha": "e5dd389b2f8bd9c30d80e1579169fa32fdc538f9"
+        "path": "json/venue/cz/000016_klub-007-strahov.json",
+        "blob_sha": "1799df65e0857050c34b895c62d514eb6f53d826"
       },
       {
-        "path": "json/band/cz/k/000066_krach.json",
-        "blob_sha": "45f2ea870885d7fecbbe6aba41a3f0ddf3760f95"
+        "path": "json/event/cz/1985/10/1985-10-xx_000040_marlene-premiere-ostrov.json",
+        "blob_sha": "5eeecd2830596ffde5e928fb9a3a10474a08c85a"
       },
       {
-        "path": "json/band/cz/t/000067_trirychlostni-pepicek.json",
-        "blob_sha": "c1771e251a1bdc68c11519908d2f789429957ea9"
+        "path": "json/event/cz/2009/05/2009-05-16_000041_igelit-contingent-reporyje.json",
+        "blob_sha": "666e64033d57b9de098e0506377ceecabc968bd7"
       },
       {
-        "path": "json/event/cz/1987/10/1987-10-xx_000038_hudebni-prehlidka.json",
-        "blob_sha": "f0d308dc13c0f58e86a07c6d04bf5aea2399a411"
+        "path": "json/event/cz/2013/10/2013-10-26_000042_igelit-contingent-klub-007.json",
+        "blob_sha": "64a0763fdac813b6d47bc98154bee50623d6f423"
       },
       {
-        "path": "json/event/sk/1982/12/1982-12-xx_000039_letorocky.json",
-        "blob_sha": "7237bc6a10a3aee94d83e7b7d1ea3d015f320f1f"
-      },
-      {
-        "path": "json/index/indexb_cz_b.json",
-        "blob_sha": "3d2e8536c5e211ebd94391b939ad98326e6fda1f"
-      },
-      {
-        "path": "json/index/indexb_cz_d.json",
-        "blob_sha": "717fb4d903799c9417a2cb36fb85574b08601e0a"
+        "path": "json/index/indexb_cz_c.json",
+        "blob_sha": "4c9ce1e8b1fa8a41eb398a8e0f546dd673e19684"
       },
       {
         "path": "json/index/indexb_cz_i.json",
-        "blob_sha": "4935ecd122a2e7062308139989537b541e9105e7"
+        "blob_sha": "1d0c7e6f07e9a7e8561abf2e259171ac6fb44197"
       },
       {
-        "path": "json/index/indexb_cz_k.json",
-        "blob_sha": "ad4db735aba2eaef7a9d44c32c6b4dbecc667183"
+        "path": "json/index/indexb_cz_m.json",
+        "blob_sha": "427c3fa60cbb6d0f92c5aba9fdfe3eb33151822e"
       },
       {
         "path": "json/index/indexb_cz_p.json",
-        "blob_sha": "3050c8b7fd0e7db1ec6df3301c0b36fedd0b3add"
+        "blob_sha": "15f983676ebd827a87b31acf0f86b5dcad4538ac"
       },
       {
-        "path": "json/index/indexb_cz_t.json",
-        "blob_sha": "403a47d92152b38eefc94abf42888c02807831e4"
+        "path": "json/index/indexv_cz.json",
+        "blob_sha": "e73356006d2cc7c5b41df7eea506a789cd9b5e58"
       },
       {
-        "path": "json/index/indexe_cz_1987.json",
-        "blob_sha": "09a84d6876248784d143b45ad9a44ec83e977b89"
+        "path": "json/index/indexe_cz_1985.json",
+        "blob_sha": "eee73d756340d8f9b8c2ecdc8503b8b73b537ee7"
       },
       {
-        "path": "json/index/indexe_sk_1982.json",
-        "blob_sha": "0d816801943a34d633513f8e20aec6e4b3c94ca2"
+        "path": "json/index/indexe_cz_2009.json",
+        "blob_sha": "87d42e3b5ffbcc27c5beb46e546f8c170a32dca1"
       },
       {
-        "path": "research/artist-network/iq60-tranovice-1982-1987-network.md",
-        "blob_sha": "ab44ee7bc15eea081154a2341dd72b4119687510"
+        "path": "json/index/indexe_cz_2013.json",
+        "blob_sha": "ac729e4c40e6e3aac15317668eeae532dbf84287"
+      },
+      {
+        "path": "research/artist-network/igelit-contingent-1983-2014-network.md",
+        "blob_sha": "2c72c18094d28b0a5a2f65344214bb19aa7c0cf5"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "9474ae2826bc153b936be87d6365338a43a7c116"
+        "blob_sha": "e4b0514b6a2972a276bd59fabe1eef00002835bb"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "f10387e9eeef69a9df2a5b2fc8c6a3ae495042bb"
+        "blob_sha": "04d1cd6e45a3bdc341ceb6e51a428d45c6345a8d"
       },
       {
         "path": "counters.json",
-        "blob_sha": "1572e3013820b6d8f67d5a79869684fa3e5dacc5"
+        "blob_sha": "e5921fb0d48504b16dc5a2ebfdd2a08c4681b570"
       },
       {
         "path": "status.json",
-        "blob_sha": "47c0be65993c359f46f79cfa67582a86c7f77816"
+        "blob_sha": "5ff9aff608dfb4a64f32d4f935c982259071a2b5"
+      }
+    ]
+  },
+  "last_completed": {
+    "transaction_id": "igelit-contingent-network-10-edges-20261205-71-42",
+    "completed_at": "2026-12-05T14:46:29.558Z",
+    "entity_ids": [
+      "000068",
+      "000069",
+      "000070",
+      "000071",
+      "000016",
+      "000040",
+      "000041",
+      "000042"
+    ],
+    "files": [
+      {
+        "path": "json/band/cz/i/000068_igelit.json",
+        "blob_sha": "762ff6112ce05842afe77f801846e9862de57bd8"
+      },
+      {
+        "path": "json/band/cz/p/000069_parazit.json",
+        "blob_sha": "34a8d4ee262587342c0a7b2fb65a15f75a8cf6d3"
+      },
+      {
+        "path": "json/band/cz/m/000070_marlene.json",
+        "blob_sha": "41c905e74e01dc0683ee818b0731da66c0aced7d"
+      },
+      {
+        "path": "json/band/cz/c/000071_ceska-disharmonie.json",
+        "blob_sha": "927579540833b58f026ac1b9bf82fa2e1936389c"
+      },
+      {
+        "path": "json/venue/cz/000016_klub-007-strahov.json",
+        "blob_sha": "1799df65e0857050c34b895c62d514eb6f53d826"
+      },
+      {
+        "path": "json/event/cz/1985/10/1985-10-xx_000040_marlene-premiere-ostrov.json",
+        "blob_sha": "5eeecd2830596ffde5e928fb9a3a10474a08c85a"
+      },
+      {
+        "path": "json/event/cz/2009/05/2009-05-16_000041_igelit-contingent-reporyje.json",
+        "blob_sha": "666e64033d57b9de098e0506377ceecabc968bd7"
+      },
+      {
+        "path": "json/event/cz/2013/10/2013-10-26_000042_igelit-contingent-klub-007.json",
+        "blob_sha": "64a0763fdac813b6d47bc98154bee50623d6f423"
+      },
+      {
+        "path": "json/index/indexb_cz_c.json",
+        "blob_sha": "4c9ce1e8b1fa8a41eb398a8e0f546dd673e19684"
+      },
+      {
+        "path": "json/index/indexb_cz_i.json",
+        "blob_sha": "1d0c7e6f07e9a7e8561abf2e259171ac6fb44197"
+      },
+      {
+        "path": "json/index/indexb_cz_m.json",
+        "blob_sha": "427c3fa60cbb6d0f92c5aba9fdfe3eb33151822e"
+      },
+      {
+        "path": "json/index/indexb_cz_p.json",
+        "blob_sha": "15f983676ebd827a87b31acf0f86b5dcad4538ac"
+      },
+      {
+        "path": "json/index/indexv_cz.json",
+        "blob_sha": "e73356006d2cc7c5b41df7eea506a789cd9b5e58"
+      },
+      {
+        "path": "json/index/indexe_cz_1985.json",
+        "blob_sha": "eee73d756340d8f9b8c2ecdc8503b8b73b537ee7"
+      },
+      {
+        "path": "json/index/indexe_cz_2009.json",
+        "blob_sha": "87d42e3b5ffbcc27c5beb46e546f8c170a32dca1"
+      },
+      {
+        "path": "json/index/indexe_cz_2013.json",
+        "blob_sha": "ac729e4c40e6e3aac15317668eeae532dbf84287"
+      },
+      {
+        "path": "research/artist-network/igelit-contingent-1983-2014-network.md",
+        "blob_sha": "2c72c18094d28b0a5a2f65344214bb19aa7c0cf5"
+      },
+      {
+        "path": "research/artist-network/README.md",
+        "blob_sha": "e4b0514b6a2972a276bd59fabe1eef00002835bb"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "04d1cd6e45a3bdc341ceb6e51a428d45c6345a8d"
+      },
+      {
+        "path": "counters.json",
+        "blob_sha": "e5921fb0d48504b16dc5a2ebfdd2a08c4681b570"
+      },
+      {
+        "path": "status.json",
+        "blob_sha": "5ff9aff608dfb4a64f32d4f935c982259071a2b5"
       }
     ],
-    "validation": "Final read-back passed. 7 new band JSONs and 2 event JSONs parse and carry inline sources. Both events have all 10 expected event→band links to active profiles; 7 affected indexes contain each new item exactly once. Git tree: 67 bands, 15 venues, 36 events, 0 tours; no duplicate filename IDs by entity type. Counters high-water 67/15/39/0; status counts 67/15/36/0. Production import=false."
+    "validation": "Final GitHub read-back passed. Four new band profiles, one venue, and three event records parse and contain inline sources. All four event→band references resolve to active profiles; venue 000016 exists. All eight changed/new indexes point to existing files and contain each new ID exactly once. Git tree: 71 bands, 16 venues, 39 events, 0 tours; no duplicate filename IDs within any entity type. Counters high-water 71/16/42/0; status 71/16/39/0. Original Igelit 1983–1985 has no fabricated concert records. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
   "previous_last_completed": {
