@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "title": "Koncert Bon Pari – 1984-09-27 20:00",
+  "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=33",
+  "domain": "dspace.cuni.cz",
+  "reliability": "institutional",
+  "note": "Program Junior klubu uvádí druhé vystoupení Bon Pari dne 27. 9. 1984 ve 20:00; evidovaný počet návštěvníků 170. Jde o samostatný časový slot, nikoli duplicitu koncertu v 18:00. Programová tabulka Junior klubu uvádí účinkující a návštěvnost.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000568",
+      "fields": [
+        "title",
+        "date",
+        "start_time",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000071",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000612",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
