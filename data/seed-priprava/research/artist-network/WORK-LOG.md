@@ -46,4 +46,4 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Zjištění: ČT Bigbít výslovně potvrzuje vystoupení Tří sester na Rockfestu 1988 v rámci scény Tvrdé jádro v dubnu; přesný den však neuvádí. Plakát pro 1. 4. Tři sestry neobsahuje. Přímá vazba na jednodenní event 000006 proto zůstává otevřená.
 - Změněné soubory/ID: nový profil Tři sestry 000025; rozšířen indexb_cz_t.json; aktualizován checkpoint a counters/status.
 - Ověření: profil obsahuje historii od roku 1985, doložené rané sestavy, diskografii a šest zdrojů. Tři sestry zatím nejsou připojeny k eventu, aby nedošlo k nepodloženému zpřesnění data.
-- Stav: status.json aktualizován, profil a index zpětně ověřeny; journal čeká na závěrečné uzavření.
+- Stav: status.json aktualizován, profil, index a dokumentace znovu načteny a validovány; journal uzavřen jako committed.
