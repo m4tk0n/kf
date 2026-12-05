@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2867-brix-bar-band/",
   "domain": "ceskatelevize.cz",
   "reliability": "primary_reference",
-  "note": "ČT Bigbít uvádí Brix Bar Band jako hlavní identitu a názvy Kilashica Band, Invalid a Krokodýlova skupina jako varianty. Uvádí působiště Uničov–Libina, období od konce 70. let, sestavu stabilizovanou kolem roku 1982, Zdeňka Dudku/Krokodýla, hudební charakter a nahrávku Uničov 85, na níž je kapela označena Invalid. Doplněna personální větev Zdeňka Dudky (Obelisk, HK Botulin Band, Josef Novák, Pokojíček) a Janka Soldána (Bílkovy myši); doložena fotografie Kilashica Bandu na tajném festivalu v Oskavě 1987. Vedlejší projekty nejsou automaticky zakládány jako samostatné punkové profily bez žánrového ověření. Musicbase potvrzuje další hudební vazbu Zdeňka Dudky na kapelu Dvě hodiny pohromadě.",
+  "note": "ČT Bigbít uvádí Brix Bar Band jako hlavní identitu a názvy Kilashica Band, Invalid a Krokodýlova skupina jako varianty. Uvádí působiště Uničov–Libina, období od konce 70. let, sestavu stabilizovanou kolem roku 1982, Zdeňka Dudku/Krokodýla, hudební charakter a nahrávku Uničov 85, na níž je kapela označena Invalid. Doplněna personální větev Zdeňka Dudky (Obelisk, HK Botulin Band, Josef Novák, Pokojíček) a Janka Soldána (Bílkovy myši); doložena fotografie Kilashica Bandu na tajném festivalu v Oskavě 1987. Vedlejší projekty nejsou automaticky zakládány jako samostatné punkové profily bez žánrového ověření. Musicbase potvrzuje další hudební vazbu Zdeňka Dudky na kapelu Dvě hodiny pohromadě. Klikotoč Records a práce Lukáše Haberlanda potvrzují vystoupení Krokodýlovy skupiny/Brix Bar Bandu na svatbě Romana Moravce v Obědném 8. 11. 1986 (event 000876).",
   "links": [
     {
       "entity_type": "band",
@@ -43,6 +43,16 @@
       "fields": [
         "name",
         "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000876",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
       ]
     }
   ],
