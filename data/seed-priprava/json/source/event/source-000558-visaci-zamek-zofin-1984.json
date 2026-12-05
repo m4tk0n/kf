@@ -1,0 +1,51 @@
+{
+  "type": "event",
+  "title": "Visací zámek – Žofín, 21. 2. 1984",
+  "url": "https://visaci.cz/page/historie",
+  "domain": "visaci.cz",
+  "reliability": "high",
+  "note": "Oficiální historie kapely, retrospektiva Novinek a katalog Radioservisu shodně potvrzují samostatný koncert Visacího zámku na Žofíně 21. 2. 1984 a dochovanou živou nahrávku.",
+  "sources": [
+    {
+      "url": "https://visaci.cz/page/historie",
+      "note": "Oficiální historie kapely popisuje 32 skladeb a koncert na Žofíně 21. 2. 1984."
+    },
+    {
+      "url": "https://www.novinky.cz/clanek/kultura-visaci-zamek-vydal-zaznam-legendarniho-koncertu-40121582",
+      "note": "Retrospektiva potvrzuje nahrání koncertu 21. 2. 1984 v Praze na Žofíně."
+    },
+    {
+      "url": "https://www.radioteka.cz/detail/crohudba-768011-zofin",
+      "note": "Katalog živého alba Žofín potvrzuje datum a místo."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000558",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000119",
+      "fields": [
+        "name",
+        "address"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000178",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
