@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2671-v3s/",
   "domain": "ceskatelevize.cz",
   "reliability": "historical_reference",
-  "note": "Pražská punková kapela V3S, založená na podzim 1983, s potvrzeným koncertem na Chmelnici 26. 9. 1985 společně s F.P.B. ve dvou časech.",
+  "note": "Pražská punková kapela V3S, založená na podzim 1983, s potvrzeným koncertem na Chmelnici 26. 9. 1985 společně s F.P.B. ve dvou časech. ČT Bigbít dále datuje první koncert skupiny do první poloviny roku 1984 ve VŠ klubu 011 Strahov (event 000897).",
   "links": [
     {
       "entity_type": "band",
@@ -33,6 +33,25 @@
         "date",
         "start_time",
         "venue_id"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000897",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000209",
+      "fields": [
+        "name",
+        "city",
+        "description"
       ]
     }
   ],
