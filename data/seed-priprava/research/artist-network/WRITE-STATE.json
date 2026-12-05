@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "iq60-tranovice-letorocky-10-edges-20261205-67-39",
     "prepared_at": "2026-12-05T19:00:00+01:00",
@@ -37,7 +37,16 @@
       "json/event/cz/1987/10/1987-10-xx_000038_hudebni-prehlidka.json",
       "json/event/cz/1982/12/1982-12-xx_000039_letorocky.json"
     ],
-    "modified_files": [],
+    "modified_files": [
+      "json/band/cz/i/000061_iq-60.json",
+      "json/band/cz/b/000062_brachyblast.json",
+      "json/band/cz/p/000063_pbk-blues.json",
+      "json/band/cz/p/000064_pbk-i.json",
+      "json/band/cz/d/000065_druha-smena-kovosrotu.json",
+      "json/band/cz/k/000066_krach.json",
+      "json/band/cz/t/000067_trirychlostni-pepicek.json",
+      "research/artist-network/iq60-tranovice-1982-1987-network.md"
+    ],
     "index_files": [
       "json/index/indexb_cz_b.json",
       "json/index/indexb_cz_d.json",
@@ -80,81 +89,205 @@
       "final_read_back": true,
       "final_commit": true
     },
-    "notes": "Ten documented graph edges: seven performers at the Třanovice showcase and three performers at Létorocky 1982. Třanovice year 1987 inferred from the contemporary report context and CT Bigbít's post-1987 IQ:60 concert history; report itself says early October but does not print the year. Třanovice venue kept unlinked because only 'local cultural house' is identified. Druhá směna kovošrotu is not conflated with Hradec's separately documented Hudební hluch/Druhá směna v kovošrotu. production_import=false."
-  },
-  "last_completed": {
-    "transaction_id": "orchestr-bissext-1980-1990-network-20261205-37",
-    "completed_at": "2026-12-05T14:57:00+01:00",
-    "entity_ids": [
-      "000035",
-      "000036",
-      "000037",
-      "000015",
-      "000054"
-    ],
+    "notes": "Ten verified graph edges across two performances: Létorocky Žilina/VŠD 1982 (IQ:60, Krach, Třírychlostní Pepíček) and Třanovice early October 1987 (PbK I, Adolf Morgenstern, Radegast, PBK Blues, IQ:60, Brachyblast, Druhá směna kovošrotu). The Třanovice year is inferred, not printed in Voknoviny; exact venue is unresolved. PBK & blues normalized to PBK Blues; PbK I remains separate; Druhá směna kovošrotu not conflated with Hudební hluch. Production import=false.",
+    "completed_at": "2026-12-05T19:18:00+01:00",
+    "validation": "Final read-back passed. 7 new band JSONs and 2 event JSONs parse and carry inline sources. Both events have all 10 expected event→band links to active profiles; 7 affected indexes contain each new item exactly once. Git tree: 67 bands, 15 venues, 36 events, 0 tours; no duplicate filename IDs by entity type. Counters high-water 67/15/39/0; status counts 67/15/36/0. Production import=false.",
     "files": [
       {
-        "path": "json/band/cz/o/000054_orchestr-bissext.json",
-        "blob_sha": "9c325d7b883621d6c933daf6a57dadeacd1718f5"
+        "path": "json/band/cz/i/000061_iq-60.json",
+        "blob_sha": "9758cbdf687c68d2a5b6e7ceb0ba0e0104859d2e"
       },
       {
-        "path": "json/venue/cz/000015_baracnicka-rychta.json",
-        "blob_sha": "e2041b724efe36cca037d35dc7721214a4b4de23"
+        "path": "json/band/cz/b/000062_brachyblast.json",
+        "blob_sha": "1efa49fd81ef6e3a8a5ad09f9104103ad6764624"
       },
       {
-        "path": "json/event/cz/1988/xx/1988-xx-xx_000002_chromekuv-koncert-na-parniku.json",
-        "blob_sha": "39a95efe01cfed2c100e802a99b584ceadc615aa"
+        "path": "json/band/cz/p/000063_pbk-blues.json",
+        "blob_sha": "ac497118be438a6fe4458377570079937d86e3e3"
       },
       {
-        "path": "json/event/cz/1980/12/1980-12-xx_000035_prvni-vystoupeni-e-ucho.json",
-        "blob_sha": "9d3c3ea1aac4bb2ee6a7c3289b07a9a174de9f9c"
+        "path": "json/band/cz/p/000064_pbk-i.json",
+        "blob_sha": "f8d37dbb1e02bb576e875cbfdc9683ae370acf2a"
       },
       {
-        "path": "json/event/cz/1984/01/1984-01-xx_000036_javornice-undergroundova-akce.json",
-        "blob_sha": "3d3af44a9108673b1527c61b84b759aba7444744"
+        "path": "json/band/cz/d/000065_druha-smena-kovosrotu.json",
+        "blob_sha": "e5dd389b2f8bd9c30d80e1579169fa32fdc538f9"
       },
       {
-        "path": "json/event/cz/1990/06/1990-06-13_000037_posledni-koncert-orchestru-bissext.json",
-        "blob_sha": "0a5b9762b4a806ebbec488aa6782292a3b461589"
+        "path": "json/band/cz/k/000066_krach.json",
+        "blob_sha": "45f2ea870885d7fecbbe6aba41a3f0ddf3760f95"
       },
       {
-        "path": "json/index/indexe_cz_1980.json",
-        "blob_sha": "3caed9eb6bc48f2a8339eaec39422cabd753fdde"
+        "path": "json/band/cz/t/000067_trirychlostni-pepicek.json",
+        "blob_sha": "c1771e251a1bdc68c11519908d2f789429957ea9"
       },
       {
-        "path": "json/index/indexe_cz_1984.json",
-        "blob_sha": "ad752933075d94be396316c19ab11ec2bc0b04d5"
+        "path": "json/event/cz/1987/10/1987-10-xx_000038_hudebni-prehlidka.json",
+        "blob_sha": "f0d308dc13c0f58e86a07c6d04bf5aea2399a411"
       },
       {
-        "path": "json/index/indexe_cz_1990.json",
-        "blob_sha": "304a54a077b1df48946f14c7f0b9638bc7e256cc"
+        "path": "json/event/sk/1982/12/1982-12-xx_000039_letorocky.json",
+        "blob_sha": "7237bc6a10a3aee94d83e7b7d1ea3d015f320f1f"
       },
       {
-        "path": "counters.json",
-        "blob_sha": "c1a5747b67b7e2c5d21bd28ada4d02b1d301105d"
+        "path": "json/index/indexb_cz_b.json",
+        "blob_sha": "3d2e8536c5e211ebd94391b939ad98326e6fda1f"
       },
       {
-        "path": "status.json",
-        "blob_sha": "23fe1519f1282b643100e3ca2a609369a8b20951"
+        "path": "json/index/indexb_cz_d.json",
+        "blob_sha": "717fb4d903799c9417a2cb36fb85574b08601e0a"
+      },
+      {
+        "path": "json/index/indexb_cz_i.json",
+        "blob_sha": "4935ecd122a2e7062308139989537b541e9105e7"
+      },
+      {
+        "path": "json/index/indexb_cz_k.json",
+        "blob_sha": "ad4db735aba2eaef7a9d44c32c6b4dbecc667183"
+      },
+      {
+        "path": "json/index/indexb_cz_p.json",
+        "blob_sha": "3050c8b7fd0e7db1ec6df3301c0b36fedd0b3add"
+      },
+      {
+        "path": "json/index/indexb_cz_t.json",
+        "blob_sha": "403a47d92152b38eefc94abf42888c02807831e4"
+      },
+      {
+        "path": "json/index/indexe_cz_1987.json",
+        "blob_sha": "09a84d6876248784d143b45ad9a44ec83e977b89"
+      },
+      {
+        "path": "json/index/indexe_sk_1982.json",
+        "blob_sha": "0d816801943a34d633513f8e20aec6e4b3c94ca2"
+      },
+      {
+        "path": "research/artist-network/iq60-tranovice-1982-1987-network.md",
+        "blob_sha": "ab44ee7bc15eea081154a2341dd72b4119687510"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "64d9935070124fd74ebab574be35b088752bdb19"
+        "blob_sha": "9474ae2826bc153b936be87d6365338a43a7c116"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "bd9139eb3925d58e5365f204526b2b498be79be5"
+        "blob_sha": "f10387e9eeef69a9df2a5b2fc8c6a3ae495042bb"
       },
       {
-        "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "71fb9aa36cb2d1138dd157e3f8966b9f0e052dd3"
+        "path": "counters.json",
+        "blob_sha": "1572e3013820b6d8f67d5a79869684fa3e5dacc5"
       },
       {
-        "path": "research/artist-network/orchestr-bissext-network.md",
-        "blob_sha": "db2f9b8ecd583a77a29c2ce6732aa12ec842c34c"
+        "path": "status.json",
+        "blob_sha": "47c0be65993c359f46f79cfa67582a86c7f77816"
+      }
+    ]
+  },
+  "last_completed": {
+    "transaction_id": "iq60-tranovice-letorocky-10-edges-20261205-67-39",
+    "completed_at": "2026-12-05T19:18:00+01:00",
+    "entity_ids": [
+      "000061",
+      "000062",
+      "000063",
+      "000064",
+      "000065",
+      "000066",
+      "000067",
+      "000038",
+      "000039"
+    ],
+    "files": [
+      {
+        "path": "json/band/cz/i/000061_iq-60.json",
+        "blob_sha": "9758cbdf687c68d2a5b6e7ceb0ba0e0104859d2e"
+      },
+      {
+        "path": "json/band/cz/b/000062_brachyblast.json",
+        "blob_sha": "1efa49fd81ef6e3a8a5ad09f9104103ad6764624"
+      },
+      {
+        "path": "json/band/cz/p/000063_pbk-blues.json",
+        "blob_sha": "ac497118be438a6fe4458377570079937d86e3e3"
+      },
+      {
+        "path": "json/band/cz/p/000064_pbk-i.json",
+        "blob_sha": "f8d37dbb1e02bb576e875cbfdc9683ae370acf2a"
+      },
+      {
+        "path": "json/band/cz/d/000065_druha-smena-kovosrotu.json",
+        "blob_sha": "e5dd389b2f8bd9c30d80e1579169fa32fdc538f9"
+      },
+      {
+        "path": "json/band/cz/k/000066_krach.json",
+        "blob_sha": "45f2ea870885d7fecbbe6aba41a3f0ddf3760f95"
+      },
+      {
+        "path": "json/band/cz/t/000067_trirychlostni-pepicek.json",
+        "blob_sha": "c1771e251a1bdc68c11519908d2f789429957ea9"
+      },
+      {
+        "path": "json/event/cz/1987/10/1987-10-xx_000038_hudebni-prehlidka.json",
+        "blob_sha": "f0d308dc13c0f58e86a07c6d04bf5aea2399a411"
+      },
+      {
+        "path": "json/event/sk/1982/12/1982-12-xx_000039_letorocky.json",
+        "blob_sha": "7237bc6a10a3aee94d83e7b7d1ea3d015f320f1f"
+      },
+      {
+        "path": "json/index/indexb_cz_b.json",
+        "blob_sha": "3d2e8536c5e211ebd94391b939ad98326e6fda1f"
+      },
+      {
+        "path": "json/index/indexb_cz_d.json",
+        "blob_sha": "717fb4d903799c9417a2cb36fb85574b08601e0a"
+      },
+      {
+        "path": "json/index/indexb_cz_i.json",
+        "blob_sha": "4935ecd122a2e7062308139989537b541e9105e7"
+      },
+      {
+        "path": "json/index/indexb_cz_k.json",
+        "blob_sha": "ad4db735aba2eaef7a9d44c32c6b4dbecc667183"
+      },
+      {
+        "path": "json/index/indexb_cz_p.json",
+        "blob_sha": "3050c8b7fd0e7db1ec6df3301c0b36fedd0b3add"
+      },
+      {
+        "path": "json/index/indexb_cz_t.json",
+        "blob_sha": "403a47d92152b38eefc94abf42888c02807831e4"
+      },
+      {
+        "path": "json/index/indexe_cz_1987.json",
+        "blob_sha": "09a84d6876248784d143b45ad9a44ec83e977b89"
+      },
+      {
+        "path": "json/index/indexe_sk_1982.json",
+        "blob_sha": "0d816801943a34d633513f8e20aec6e4b3c94ca2"
+      },
+      {
+        "path": "research/artist-network/iq60-tranovice-1982-1987-network.md",
+        "blob_sha": "ab44ee7bc15eea081154a2341dd72b4119687510"
+      },
+      {
+        "path": "research/artist-network/README.md",
+        "blob_sha": "9474ae2826bc153b936be87d6365338a43a7c116"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "f10387e9eeef69a9df2a5b2fc8c6a3ae495042bb"
+      },
+      {
+        "path": "counters.json",
+        "blob_sha": "1572e3013820b6d8f67d5a79869684fa3e5dacc5"
+      },
+      {
+        "path": "status.json",
+        "blob_sha": "47c0be65993c359f46f79cfa67582a86c7f77816"
       }
     ],
-    "validation": "60/15/34/0 active; counters high-water 60/15/37/0; no duplicate IDs; production import=false."
+    "validation": "Final read-back passed. 7 new band JSONs and 2 event JSONs parse and carry inline sources. Both events have all 10 expected event→band links to active profiles; 7 affected indexes contain each new item exactly once. Git tree: 67 bands, 15 venues, 36 events, 0 tours; no duplicate filename IDs by entity type. Counters high-water 67/15/39/0; status counts 67/15/36/0. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
   "previous_last_completed": {
