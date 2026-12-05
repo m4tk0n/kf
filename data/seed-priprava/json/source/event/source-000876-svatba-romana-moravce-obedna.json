@@ -4,7 +4,7 @@
   "url": "https://www.vons.cz/data/pdf/infoch/1987/INFOCH_03_1987.pdf#page=28",
   "domain": "vons.cz",
   "reliability": "contemporary_bulletin_and_oral_history",
-  "note": "Dobový bulletin VONS Infoch 3/1987 uvádí svatbu 8. 11. 1986 v Obědném a zásah SNB. Paměť národa potvrzuje datum a uvádí, že Jan Soldán měl být členem Bílkových myší, ale odjel před zásahem. Antonín Mikšík v rozhovoru citovaném Lukášem Haberlandem výslovně jmenuje kapelu Halí Belí (Hally Belly). Haberlandova práce uvádí 9. 11. a 33 zadržených; rozdíl v datu a počtu zadržených je zachován jako rozpor pramenů.",
+  "note": "Svatba Romana Moravce a Lenky Hudáčkové v kulturním domě v Obědném byla spojena s undergroundovým hudebním setkáním. Dobový bulletin VONS Infoch 3/1987 uvádí datum 8. 11. 1986 a zásah SNB; Paměť národa rovněž uvádí 8. 11. 1986. Práce Lukáše Haberlanda uvádí 9. 11. 1986 a 33 zadržených, zatímco VONS uvádí přibližně třináct zadržených; rozdíl může souviset s přechodem akce přes půlnoc, ale není prokázán. Datum v poli date je ponecháno podle dobového VONS bulletinu. Antonín Mikšík v přípisu z 21. 5. 2020, citovaném v práci Lukáše Haberlanda, jmenuje účinkující: Roman Řeřicha, uničovský Kilashica Band (Brix Bar Band 000900), přerovská Stará dobrá ruční práce 000229, olomoucká Elektrická svině 000913, Zlínská dlažba 000912, Duševní otřes z Rožnova (profil Otřes 000914), havířovské Absolutní bezedno 000915 a pražské Hally Belly 000892. Katalog Klikotoč Records „Dnes v Obědné je svatba“ uvádí obdobný seznam, ale neobsahuje Hally Belly. Inventář ABS, AKR 36, inv. č. 1539, karton 208, samostatně zaznamenává koncerty nelegálních skupin v Obědném v roce 1986: Povinná slepota, Hali Beli, Duševní deprese – Otřes, Hurvínkova koloběžka, Stará dobrá ruční práce a Otřes z Rožnova. Není zcela jisté, zda inventární položka popisuje výhradně tuto svatbu, proto se Povinná slepota, Hurvínkova koloběžka a „Duševní deprese – Otřes“ nepřidávají jako potvrzené položky line-upu. Jan Soldán se měl zúčastnit jako člen Bílkových myší, ale kvůli nevolnosti odjel vlakem před zásahem; účast Bílkových myší na samotném koncertě proto není potvrzena.",
   "links": [
     {
       "entity_type": "event",
@@ -32,6 +32,72 @@
         "name",
         "description"
       ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000900",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000229",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000913",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000912",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000914",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000915",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000892",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.abscr.cz/wp-content/uploads/2022/06/A-36-01_INV_web.pdf#page=96",
+      "note": "ABS AKR 36, inv. 1539, karton 208: 1986 illegal concerts in Obědné; possible related source, not certainly identical to the wedding."
+    },
+    {
+      "url": "https://www.guerilla.cz/masurky/klikotoc.htm",
+      "note": "Klikotoč Records release catalogue for „Dnes v Obědné je svatba“ and its band list."
     }
   ]
 }
