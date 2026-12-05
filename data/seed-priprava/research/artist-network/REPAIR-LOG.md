@@ -170,3 +170,11 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Oprava nebyla provedena v jednodenním eventu 000006: Majklův strýček a Už jsme doma zůstávají `scheduled` pro 1. 4., Modrý tanky nejsou připojeny. Tím se zabránilo nepodloženému převodu festivalové účasti na konkrétní den.
 - F.P.B. 000019 zůstává `scheduled`; nezávislý doklad skutečného vystoupení v roce 1988 nebyl nalezen, zatímco ČT Bigbít uvádí konec činnosti v roce 1987.
 - Žádné nové ID, žádný nový event, žádná změna indexů/čítačů. Detailní zdrojový rozbor je v `rockfest-1988-tvrde-jadro.md`.
+
+## Oprava zastaralé poznámky v counters.json (2026-12-05)
+
+- Nález: číselné čítače odpovídaly aktivnímu katalogu po resetu (25 kapel, 8 míst, 14 akcí, 0 turné), ale pole `notes` obsahovalo 26 114 znaků historických poznámek z předchozího katalogu s ID až do 900+, což mohlo být mylně považováno za aktuální inventář.
+- Ověření: úplný Git tree na HEAD `587957b79536db8f6b9dbf09245de9cbe9cf4a81` obsahoval 25 band JSON, 8 venue JSON, 14 event JSON a 0 tour JSON. Read-back všech 25 profilů, 8 míst a 14 akcí potvrdil shodu interních ID s názvy souborů. Všech 14 eventů má platné band_id/venue_id odkazy (nebo null tam, kde místo není doloženo). Šest event indexů pokrývá všech 14 akcí; dva venue indexy pokrývají všech 8 míst; 18 band indexů pokrývá všech 25 kapel.
+- Oprava: původní obsah `counters.notes` byl beze ztráty přesunut do `counters.legacy_notes_archive`. Pole `notes` nyní popisuje pouze aktivní katalog 25/8/14/0 a výslovně odlišuje archivní historii od aktuálních čítačů.
+- Další kontrola: event 000006 Rockfest 1988 má platné venue 000002 a všechny lineup band_id existují; HNF 000001, Radegast 000021, Visací zámek 000023, Zóna A 000004 a Tři sestry 000025 jsou `performed`; F.P.B. 000019, Majklův strýček 000020 a Už jsme doma 000022 zůstávají `scheduled`. Modrý tanky 000024 nejsou k jednodennímu eventu přiřazeny bez přesné datace.
+- Žádné entity, ID, event lineups, indexy ani produkční data se neměnily. Produkční import neproveden.
