@@ -39,7 +39,7 @@
 - Event 000002 (Chromkův pražský parník 1988) doplněn o USTR fotografický popisek Orchestru Bissext na parníku Vokna. Totožnost akce není potvrzena a line-up zůstává prázdný.
 - Aktuální aktivní počty po dokončení recovery: 60 band / 15 venue / 31 event / 0 tour; counters high-water 60/15/34/0. Produkční import neproveden.
 
-## Krok 49 – Mrtvý miminka: Slunečná, Kladno a Stará Lysá (1984–1985)
+## Krok 50 – Mrtvý miminka: Slunečná, Kladno a Stará Lysá (1984–1985)
 - Datum a čas: 2026-12-05 14:46 CET
 - Před zahájením načteny metodika, checkpoint, status, counters a WRITE-STATE. Předchozí MCH transakce byla committed a zpětně ověřena. Následný audit odhalil souběžné změny ve větvi Orchestr Bissext a venue 000015 Baráčnická rychta; původní čítače/status proto nebyly aktuální.
 - Rešerše: ČT Bigbít (profily Mrtvý miminka, Plexis, Zastávka Mileč, A 64), Punk.cz (retrospektivy Plexis a plzeňského punku, A 64), CzechMusic (Plexis/A 64), Paměť národa (Petr Škabrada), Fobiazine (Stará Lysá 1985), Out of Step/Dokořán (s. 68, pozn. 16) a archiv koncertů Plexis.
