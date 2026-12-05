@@ -1,0 +1,40 @@
+{
+  "type": "venue",
+  "title": "Kino Hviezda – Trenčín",
+  "url": "https://www.hviezda.eu/o-nas/historia-hviezdy/",
+  "domain": "hviezda.eu",
+  "reliability": "high",
+  "note": "Historický objekt v Trenčíně, v němž se 14. 6. 1984 uskutečnil koncert CHVM.",
+  "sources": [
+    {
+      "url": "https://www.hviezda.eu/o-nas/historia-hviezdy/",
+      "note": "Oficiální historie KKC Hviezda: objekt dokončen v roce 1940, od roku 1964 Kino Hviezda, od roku 1973 v části objektu působil Klub Lúč."
+    },
+    {
+      "url": "https://www.pamiatky.sk/en/aktuality/detail?cHash=403c6c8b2e5c9efecb9bb4addd4a2fe0&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1096",
+      "note": "Pamiatkový úrad SR: původní Katolícky kultúrny dom na Pribinovej ulici, historie objektu."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000165",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000555",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
