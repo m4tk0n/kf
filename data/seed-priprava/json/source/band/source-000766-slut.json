@@ -4,7 +4,7 @@
   "url": "https://bandzone.cz/slut?at=info",
   "domain": "bandzone.cz",
   "reliability": "primary_retrospective",
-  "note": "Vlastní historie Slut a nezávislý článek Novinky uvádějí vznik na podzim 1991 z rytmické sekce Gummy Pig (Honza Hladík, Honza Žalud) a kytaristy Hrádka z Akutní otravy; připojil se zpěvák Jakub Plachý/Cecil. První demo Sex Sucks (1992), album Get Some Slut... Or Fuck Yourself (1993), Smell Me (1996), Luftganja (1999); návrat 2006. Nezávislé ověření: Rock Report 92/03 (1992), dobový článek: Slut se poprvé představili publiku 21. 6. 1991 v klubu 007 na Strahově; uvádí odlišnost od Gummy Pig a změnu baskytaristy.",
+  "note": "Vlastní historie Slut a nezávislý článek Novinky uvádějí vznik na podzim 1991 z rytmické sekce Gummy Pig (Honza Hladík, Honza Žalud) a kytaristy Hrádka z Akutní otravy; připojil se zpěvák Jakub Plachý/Cecil. První demo Sex Sucks (1992), album Get Some Slut... Or Fuck Yourself (1993), Smell Me (1996), Luftganja (1999); návrat 2006. Nezávislé ověření: Rock Report 92/03 (1992), dobový článek: Slut se poprvé představili publiku 21. 6. 1991 v klubu 007 na Strahově; uvádí odlišnost od Gummy Pig a změnu baskytaristy. Další koncertní vazby: Slut hráli v klubu U Zoufalců a v roce 1993 předskakovali Tar v pražském Bunkru (České noviny 2002; přesné datum není uvedeno). Účast na Cross Town Traffic 1994 potvrzují Novinky; účast na JAM ’96 potvrzuje retrospektiva pořadatelů.",
   "links": [
     {
       "entity_type": "band",
@@ -41,6 +41,28 @@
       "id": "000588",
       "fields": [
         "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000590",
+      "fields": [
+        "date",
+        "start_date",
+        "end_date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000591",
+      "fields": [
+        "date",
+        "start_date",
+        "end_date",
         "venue_id",
         "lineup"
       ]
