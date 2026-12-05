@@ -361,3 +361,21 @@ Produkční import neproveden.
 
 ## Oprava závěrečného ID Oskava 1987
 Event **000874** je aktivní záznam tajného festivalu v Oskavě 1987 s Kilashica Bandem (Brix Bar Band 000900). Event **000873** zůstává samostatným festivalem Jana Soldána v Libině 1985. Counters nyní evidují event maximum 892.
+
+
+## Jaroslav Chromek – Dubčany 1986, U Potoka 1987, Na Pile 1988 a U Kaple 1988–1989
+
+Další Chromkovy akce jsou doloženy v Paměti národa a v práci Lukáše Haberlanda:
+- **Dubčany, 1986** – event 000882. Přesný den, sál a účinkující nejsou doloženi; bez venue a line-upu.
+- **Hospoda U Potoka, Mariánské údolí u Hluboček, 1987** – event 000883, venue 000203. Musicbase používá variantu „U Potkana“, pravděpodobně překlep. Přesný den a účinkující nejsou doloženi.
+- **Hospoda Na Pile, Olomouc, 1988** – event 000884, venue 000202. Musicbase uvádí Moderní dobu 000562, Játro U 000918 a Alexej Pancerfaust 000919. Fotografie Paměti národa a obrazová příloha Haberlandovy práce potvrzují koncert Alexeje Pancerfausta pořádaný Chromkem. Přesný den není znám.
+- **Hospoda U Kaple, Olomouc, 1988–1989** – nové venue 000204; jednotlivé koncerty zatím nemají přesnější datum ani line-up. U Kaple není zaměňována s hospodou U Kapličky v Řepčíně (000200).
+
+Fotografické popisky koncertů na parníku v roce 1988 zůstávají samostatnou stopou; není prokázáno, zda jde o druhou akci, nebo chybné datování koncertu na parníku z roku 1987 (event 000881). Nejsou sloučeny s punkovým parníkem Vltava 000878 z roku 1985.
+
+Zdroje:
+- Paměť národa – Jaroslav Chromek: https://www.pametnaroda.cz/cs/chromek-jaroslav-20170505-0
+- Lukáš Haberland, *Kapitoly z undergroundu na severní Moravě v letech 1970–1989*, s. 99 a obrazová příloha s. 150: https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf
+- Musicbase – Jaroslav Chromek: https://musicbase.net/chromek
+
+Produkční import neproveden.
