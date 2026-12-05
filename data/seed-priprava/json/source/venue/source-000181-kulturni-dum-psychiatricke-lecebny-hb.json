@@ -1,0 +1,32 @@
+{
+  "type": "venue",
+  "title": "Kulturní dům Psychiatrické léčebny Havlíčkův Brod",
+  "url": "https://www.pnhb.cz/file.php?nid=19150&oid=10711233#page=1",
+  "domain": "pnhb.cz",
+  "reliability": "official_institutional_source",
+  "note": "Oficiální dokument nemocnice identifikuje samostatnou budovu Kulturního domu v areálu vedle ředitelství a popisuje její kulturní využití. Oficiální kontaktní stránka uvádí adresu areálu Rozkošská 2322. Našrotova historie potvrzuje, že v tomto kulturním domě proběhla v únoru 1996 koncertní akce pořádaná Sendvičem.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000181",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000612",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesné umístění sálu v rámci areálu není ve starším koncertním prameni blíže specifikováno."
+  ]
+}
