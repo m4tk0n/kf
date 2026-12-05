@@ -481,3 +481,10 @@ Prověřit Igelit/Contingent a následně rozšířit koncertní vazby Visacího
 - Event 000573 zachovává datovací rozpor: Fobiazine uvádí 4. 10. 1985, stručný archiv Plexis 7. 9. 1985 a Punk.cz pouze začátek podzimu. Datum proto zůstává na úrovni roku. Fobiazine uvádí skutečný line-up Plexis P.M., FPB, Mrtvý miminka a Radegast; Punk.cz uvádí hostování Plexis a MM, FPB jako plánovanou a Test Department jako kapelu, která kvůli zásahu SNB nevystoupila.
 - Tvrzení, že iniciály MM/M M byly používány záměrně kvůli cenzuře nebo skrývání názvu před StB, nebylo doloženo konkrétním dobovým dokumentem; aliasy jsou potvrzeny, motivace zůstává otevřená. Rozpor s retrospektivou Visacího zámku, která název označuje za fiktivní, je zachován ve zdrojové historii.
 - Aktualizovány profil a source dossier kapely, eventy 000488/000272, jejich zdroje, nový event 000573 a roční index 1985. Counters: band **668**, venue **170**, event **573**, tour **3**. Produkční import neproveden.
+
+
+### Oprava kladenské chronologie A 64 (2026-12-05)
+
+- ČT Bigbít uvádí Mrtvá miminka na koncertě A 64 v Kladně v říjnu 1984 společně s Plexis. Punk.cz nezávisle popisuje říjnový soukromý večírek Plexis v kladenském divadelním klubu. Založen samostatný event **000574 – Koncert A 64, Plexis a Mrtvý miminka**, říjen 1984, Kladno; venue je pouze popsáno jako Divadelní klub, bez vytvoření nové identity místa.
+- Existující event **000272** z 2. 11. 1984 zůstává samostatný: Punk.cz jej označuje za definitivní poslední koncert A 64. Rozpor s označením říjnové akce za poslední koncert v profilu ČT je zachován; Mrtvý miminka nebyla chybně připojena k listopadovému eventu.
+- Counters: band **668**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
