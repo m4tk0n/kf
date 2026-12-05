@@ -2123,3 +2123,14 @@ Dohledat archivní a svědecké prameny pro tři zahradní festivaly Oskava 1985
 
 ### Další přesné pokračování
 Prověřit původ a sestavy Františkova odpočinku a Hudby pod psa, ověřit, zda „Hudební sluch“ je pouze chybný přepis Hudebního hluchu, a dohledat další doklady k Bílkovým myším. U tří zahradních festivalů v Oskavě hledat samostatné datumové či fotografické stopy, ale nevytvářet eventy bez rozlišení jednotlivých termínů.
+
+
+## Svatba Romana Moravce v Obědném (2026-12-05)
+
+- Přidán event **000876 – Svatba Romana Moravce a Lenky Hudáčkové**, kulturní dům Obědná, **8. 11. 1986**. Dobový bulletin VONS Infoch 3/1987 uvádí 8. 11. 1986; práce Lukáše Haberlanda uvádí 9. 11. 1986 a 33 zadržených. Rozpor v datu a počtu zadržených je zachován, datum eventu vychází z dobového bulletinu a svědectví Paměti národa.
+- Line-up obsahuje pouze **Hally Belly 000892**, protože Antonín Mikšík ve svědectví citovaném Haberlandem výslovně potvrzuje vystoupení Halí Belí. Jan Soldán se měl zúčastnit jako člen Bílkových myší, ale kvůli nevolnosti odjel vlakem před zásahem; Bílkovy myši proto nejsou vedeny jako účinkující.
+- Event je propojen s existujícím venue **000198 Kulturní dům Obědná**, které hostilo také Jankovu svatbu 25. 1. 1986. Přesná adresa zůstává neznámá.
+- Counters: **band 910, venue 198, event 876, tour 7**. Produkční import neproveden.
+
+### Další pokračování
+Dohledat úplnější line-up svatby Romana Moravce z dobových záznamů a fotografií, prověřit kapely z okruhu Povinné slepoty a Hally Belly, a následně rekonstruovat další koncerty v Libině, Obědném a Oskavě v letech 1986–1987. Zachovat rozpor data 8./9. 11. 1986, dokud nebude nalezen další nezávislý pramen.
