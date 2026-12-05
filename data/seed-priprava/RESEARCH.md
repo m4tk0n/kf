@@ -108,3 +108,12 @@ Each branch checkpoint should state its root, verified records and relationships
 - U každé prověřené kapely eviduj v jejím profilu, zejména v `sources` a `description.text`, dotazované varianty a osoby, použité databáze/fondy, nalezené signatury, relevantní výňatky, negativní výsledky a datum rešerše. U rozsáhlých společných nálezů (např. festival, klub nebo zásah) zapiš společný archivní dokument do zdrojů události/místa a propoj všechny bezpečně identifikované kapely a osoby. Nevytvářej duplicitní eventy ani profily.
 - Výzkum rozvíjej po vrstvách: nejprve všechny existující historické kapely v katalogu, potom nově identifikované kapely z dobových archivních dokumentů a periodik. Záznamy HC, rocku a dalších žánrů nejsou mimo rozsah; jejich pozdější systematické doplňování je výslovně plánováno.
 - Oficiální vstupy: eBadatelna ABS (fulltext inventářů, rejstříků a dostupného OCR): https://www.ebadatelna.cz/ ; oficiální archivní pomůcky a jmenné evidence: https://www.abscr.cz/archivni-pomucky/ a https://www.abscr.cz/jmenne-evidence/ ; při neúspěchu podat přesně strukturovaný tematický dotaz na info@abscr.cz. Eviduj, co bylo skutečně prohledáno a co je pouze doporučený další krok.
+
+
+## Auditní stopa každého pracovního kroku
+
+- Vedle checkpointu aktivní větve veď `research/artist-network/WORK-LOG.md` jako posuvný deník posledních pěti jednotlivých kroků. Aktualizuj jej průběžně po každém kroku, ne až na konci celé dávky.
+- Záznam musí oddělit záměr, provedený úkon, konkrétní použité zdroje, zjištění, rozhodnutí, změněné soubory/ID a ověřovací výsledek. Uveď také neúspěšné hledání a co přesně nebylo potvrzeno.
+- U každé události musí být samostatně dohledatelné: (1) hledání účinkujících, (2) ověření identity každé kapely, (3) ověření, zda skutečně vystoupila, nikoli jen byla ohlášena, (4) vytvoření/aktualizace profilů kapel, (5) vytvoření akce a vazeb, (6) následná kontrola indexů a ID. Nevynechávej kroky jen proto, že výsledek je negativní.
+- Deník udržuj jako okno posledních pěti kroků; zásadní opravy, chybné postupy a trvalá metodická rozhodnutí přenes také do `research/artist-network/REPAIR-LOG.md` (tam se historie nemaže).
+- Před pokračováním načti deník a navazuj přesně na poslední ověřený krok. Neopakuj hotové hledání bez důvodu, ale nikdy nepovažuj pouhý záměr nebo neověřenou stopu za hotový výsledek.
