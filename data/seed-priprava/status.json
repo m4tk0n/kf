@@ -3,9 +3,9 @@
   "root": "Počátky československého punku (1977–1981) a navazující síť do roku 2000",
   "state": "in_progress",
   "completed": {
-    "bands": 55,
-    "venues": 11,
-    "events": 24,
+    "bands": 56,
+    "venues": 14,
+    "events": 28,
     "tours": 0
   },
   "open": true,
@@ -481,7 +481,8 @@
     "Added Jankova svatba event 000022 (25. 1. 1986, Kulturní dům Obědná 000010), ten band profiles 000038–000047 and updated indexes. Confirmed nine-act lineup; Adolf Morgenstern identity remains unlinked; Františkův odpočinek and Hudba pod psa remain partial source-only profiles. ABS AKR 36 inventory unit 1539 is kept separate from Jankova pending event identification. Active staging totals 47 bands, 10 venues, 22 events, 0 tours. Production import not performed.",
     "Preliminary research separated Roman Moravec's wedding at Kulturní dům Obědná on 8 Nov 1986 from Jankova svatba. Klikotoč lists seven acts; Antonín Mikšík confirms a police intervention. Hally Belly's police-dispersed Obědné concert and ABS AKR 36 unit 1539 remain separate/unresolved. No new active IDs or events created; active counts remain 47/10/22/0. Production import not performed.",
     "Added event 000023, Svatba Romana Moravce, Obědné, 8 Nov 1986, venue 000010, with seven confirmed bands and Roman Řeřicha as a person. Added band profiles 000048–000053: Stará dobrá ruční práce, Absolutní bezedno, Elektrická svině, Zlínská dlažba, Otřes (Rožnov), Hally Belly. Linked Kilashica Band to Brix Bar Band 000039. Mikšík's letter confirms Hally Belly played during the police raid; date discrepancy 8 Nov vs 9 Nov retained. Active totals 53 bands, 10 venues, 23 events, 0 tours; counters 53/10/23/0. Production import not performed.",
-    "Added Orchestr Bissext 000054 and MCH Band 000055, Statek Janka Soldána venue 000011, and Antirockfest 86 event 000024 (1986 year-only because sources disagree on June 21, June 24 and July). Expanded event 000021 with the Kamenec u Rožnova 1986 lineup: Hudební hluch, Hally Belly, Stará dobrá ruční práce, Posádková hudba Marného Slávy and Orchestr Bissext. Active totals 55 bands, 11 venues, 24 events, 0 tours; counters 55/11/24/0. Production import not performed."
+    "Added Orchestr Bissext 000054 and MCH Band 000055, Statek Janka Soldána venue 000011, and Antirockfest 86 event 000024 (1986 year-only because sources disagree on June 21, June 24 and July). Expanded event 000021 with the Kamenec u Rožnova 1986 lineup: Hudební hluch, Hally Belly, Stará dobrá ruční práce, Posádková hudba Marného Slávy and Orchestr Bissext. Active totals 55 bands, 11 venues, 24 events, 0 tours; counters 55/11/24/0. Production import not performed.",
+    "Uzavřena transakce MCH Band / Gorleben / zahraniční síť 1985–1989. Aktivní záznamy: Šanov 1 000056; venues 000012–000014; events 000025–000028. Indexy aktualizovány a ověřeny. Současný staging 56 kapel, 14 míst, 28 akcí, 0 turné; shoda s counters.json. Produkční import neproveden."
   ],
   "history": [
     "2026-12-04: Egypt 000518 – zpřístupněn a vytěžen plný OCR report „Zpráva dobrá“ v Za 2 piva č. 63 ke Koncertu pro Arménii 14. 1. 1989. Dobová recenze potvrzuje skutečné vystoupení Egypta po Psích vojácích a před Echt!, popisuje jeho kytarový bigbít a rockovější vokál Petra Kumandžase; zároveň identifikuje další skutečně vystupující kapely a výslovně uvádí, že Laura a její tygři nevystoupili. Aktualizován event 000179 (kanonický titul, částečný lineup doplněn o již existující profily) a profily/source Egypta. Další krok: prověřit identity a vytvořit profily dosud nezakatalogizovaných kapel z reportu. Counters beze změny, produkce nedotčena.",
@@ -661,6 +662,10 @@
     {
       "date": "2026-12-05",
       "summary": "Added Orchestr Bissext 000054 and MCH Band 000055, Statek Janka Soldána venue 000011, and Antirockfest 86 event 000024 (1986 year-only because sources disagree on June 21, June 24 and July). Expanded event 000021 with the Kamenec u Rožnova 1986 lineup: Hudební hluch, Hally Belly, Stará dobrá ruční práce, Posádková hudba Marného Slávy and Orchestr Bissext. Active totals 55 bands, 11 venues, 24 events, 0 tours; counters 55/11/24/0. Production import not performed."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Uzavřena transakce MCH Band / Gorleben / zahraniční síť 1985–1989. Aktivní záznamy: Šanov 1 000056; venues 000012–000014; events 000025–000028. Indexy aktualizovány a ověřeny. Současný staging 56 kapel, 14 míst, 28 akcí, 0 turné; shoda s counters.json. Produkční import neproveden."
     }
   ]
 }
