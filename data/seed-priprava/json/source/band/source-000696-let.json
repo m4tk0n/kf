@@ -4,7 +4,7 @@
   "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/26165/AnnaVlckova2007.pdf?isAllowed=y&sequence=1",
   "domain": "dspace.jcu.cz",
   "reliability": "secondary",
-  "note": "Českobudějovická rocková skupina s nedatovaným obdobím činnosti v pamětnickém přehledu Anny Vlčkové. Uvedená sestava: Ladislav Faktor (kytara), Roman Doležal (flétna) a Lubomír Klimeš (bicí). Roman Doležal je v témže přehledu uváděn také u Patentu a Prospektu. Bandzone u projektu Steel Town uvádí Romana Doležala jako bývalého člena Patentu, Boule a Letu; totožnost s flétnistou Prospektu je silná, ale dosud ne zcela uzavřená identifikační stopa.",
+  "note": "Českobudějovická rocková skupina s nedatovaným obdobím činnosti v pamětnickém přehledu Anny Vlčkové. Uvedená sestava: Ladislav Faktor (kytara), Roman Doležal (flétna) a Lubomír Klimeš (bicí). Roman Doležal je v témže přehledu uváděn také u Patentu a Prospektu. Bandzone u projektu Steel Town uvádí Romana Doležala jako bývalého člena Patentu, Boule a Letu; rozhovor s Romanem Doležalem a Martinem Markem přímo potvrzuje jejich společné působení v Patentu; spolu s přehledem Anny Vlčkové to podporuje kontinuitu osoby Doležala mezi Prospektem, Patentem/Boule a Letem.",
   "links": [
     {
       "entity_type": "band",
@@ -16,11 +16,36 @@
         "genres",
         "description"
       ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000690",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000697",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "description"
+      ]
     }
   ],
   "negative_findings": [
     "Zatím jde o jediný dohledaný souhrnný pramen. Přesná data, koncerty, místa vystoupení a úplné sestavy nejsou doloženy.",
     "Cílené hledání podle názvu a českobudějovického kontextu v češtině a angličtině a variantní dotazy v němčině, polštině a maďarštině nepřinesly nezávislý relevantní pramen.",
     "Přímá rešerše v eBadatelně ABS pro tuto kapelu zatím nebyla provedena. Otevřen byl pouze oficiální portál a ověřena možnost vyhledávání v metadatech bez přihlášení; nelze proto vykazovat negativní archivní nález."
+  ],
+  "sources": [
+    {
+      "url": "https://s-vami-a-o-vas0.webnode.cz/",
+      "note": "Přímý rozhovor s Romanem Doležalem a Martinem Markem potvrzuje jejich společné působení v Patentu."
+    }
   ]
 }
