@@ -358,7 +358,7 @@ Pokračovat v otevřené větvi CHVM: dohledat samostatné Večery Jazzovej sekc
 ### Další přesné pokračování
 1. Ověřit, zda neurčený záznam *Live Bratislava* z roku 1985 v Mlynskej doline a živé části alba *Úteky od živých* představují další samostatné koncerty; bez přesného dne zatím neduplikovat.
 2. Projít CHVM mimo Primaf: koncert Kino Hviezda 14. 6. 1984, vystoupení v Unic Clube v Mlynskej doline (1985) a koncert na Mladé Gardě (1988), včetně rozlišení skutečně vystupujících od avizovaných hostů.
-3. Poté otevřít uživatelem určenou další větev kapel: **Mrtvá miminka, IQ:60, Igelit & Contingent, Visací zámek a Bon Pari**. Před založením každé identity prověřit existující profily, aliasy, koncerty a propojení.
+3. Poté otevřít uživatelem určenou další větev kapel: **Mrtvý miminka, IQ:60, Igelit & Contingent, Visací zámek a Bon Pari**. Před založením každé identity prověřit existující profily, aliasy, koncerty a propojení.
 
 
 ## CHVM – koncerty mimo Primaf: Trenčín, Mlynská dolina a Mladá Garda (2026-12-05)
@@ -370,12 +370,12 @@ Pokračovat v otevřené větvi CHVM: dohledat samostatné Večery Jazzovej sekc
 - Zdroje: https://www.projektpunk.cz/book/L.%20Asenbrener%20-%20Encyklopedie%20cs.%20alternativni%20sceny%2C%202021.pdf#page=53 ; https://www.chvm.sk/chvm-rarity/ ; https://www.hviezda.eu/o-nas/historia-hviezdy/ ; https://www.pamiatky.sk/en/aktuality/detail?cHash=403c6c8b2e5c9efecb9bb4addd4a2fe0&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1096 ; https://fns.uniba.sk/en/study/bachelor-studies/bachelor-study-programmes/study-programmes-in-english/practical-information/entertainment/ ; https://www.zonaa.sk/koncerty.html .
 
 ### Další větev podle pokynu uživatele
-Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, IQ:60, Igelit & Contingent, Visací zámek a Bon Pari**. Nejdříve ověřit jejich stávající identity a indexy; poté dohledat historické koncerty, společné line-upy, festivaly a místa. Nezakládat duplicitní profily ani spojení bez dokladu.
+Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvý miminka, IQ:60, Igelit & Contingent, Visací zámek a Bon Pari**. Nejdříve ověřit jejich stávající identity a indexy; poté dohledat historické koncerty, společné line-upy, festivaly a místa. Nezakládat duplicitní profily ani spojení bez dokladu.
 
 
 ## Igelit, Marlene a koncertní síť Visacího zámku (2026-12-05)
 
-- Prověřena uživatelem zadaná identita **Mrtvá miminka**. Prameny si odporují: archivní text Visacího zámku ji označuje za fiktivní název, zatímco rozhovor s Martinem Kopeckým vzpomíná na člověka, který pod tímto názvem sháněl zřizovatele a řadí ji mezi tehdejší neformální skate/punkové skupiny. Nebyla nalezena doložená sestava, repertoár, nahrávka ani koncert; identita proto zůstává otevřená a profil/event zatím nevznikl.
+- Prověřena uživatelem zadaná identita **Mrtvý miminka**. Prameny si odporují: archivní text Visacího zámku ji označuje za fiktivní název, zatímco rozhovor s Martinem Kopeckým vzpomíná na člověka, který pod tímto názvem sháněl zřizovatele a řadí ji mezi tehdejší neformální skate/punkové skupiny. Nebyla nalezena doložená sestava, repertoár, nahrávka ani koncert; identita proto zůstává otevřená a profil/event zatím nevznikl.
 - Založen profil **Igelit 000662**, Praha, punk, aktivita 1983–1985. Kapelní životopis na Bandzone a retrospektiva Punk.cz dokládají sestavu Martin Pazdera, Jiří Fiala, Marek Hořínek, Marek Vít a od roku 1984 Zdeněk Horký; existují dema z let 1983–1984. Kapela se před rozpadem nedostala k veřejnému koncertu, pouze hrála na veřejných zkouškách pro pozvané známé. Rok vzniku 1983/1984 se v prameni liší; profil používá rok zahájení zkoušení 1983 a rozpor zaznamenává.
 - Založen profil **Marlene 000663**, Praha, post-punk, 1984–1990. ČT Bigbít dokládá Marka Víta jako bubeníka po Igelitu a koncertní premiéru Marlene v říjnu 1985 na přehlídce v Ostrově nad Ohří. Založen event **000560** s přesností pouze na měsíc; přesný den a venue zůstávají null.
 - U Visacího zámku **000178** doplněny dva samostatné doložené koncerty: **000558 – Žofín, Praha, 21. 2. 1984** (Palác Žofín 000119; doloženo oficiální historií kapely a nezávislým záznamem nahrávky) a **000559 – Mladá Garda, Bratislava, 23. 4. 1988** (venue 000128; oficiální archiv Zóny A uvádí Zónu A a hosty Tři sestry 000223, Visací zámek a Masomlejn 000180; výpustka v seznamu upozorňuje, že line-up nemusí být úplný).
@@ -388,7 +388,7 @@ Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, 
 2. U Visacího zámku prověřit koncertní záznam z letní scény PKOJF 30. 4. 1988 a identitu přesného místa; neodvozovat venue automaticky ze sportovní haly PKOJF.
 3. U Igelitu dohledat případné další nezávislé prameny k sestavě a demům; veřejné koncerty před rokem 2000 zatím doloženy nejsou.
 4. Rozvíjet Bon Pari přes konkrétní koncerty a dochované nahrávky 1984–1986, ale nezakládat event pouze podle názvu nahrávky.
-5. Mrtvá miminka ponechat jako neověřenou/fiktivní zmínku, dokud se neobjeví důkaz skutečné samostatné kapely.
+5. Mrtvý miminka ponechat jako neověřenou/fiktivní zmínku, dokud se neobjeví důkaz skutečné samostatné kapely.
 
 ## Třanovice – festival 1982 a nová propojení (2026-12-05)
 
@@ -463,11 +463,11 @@ Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, 
 - Aktualizovány event 000488, profily Zastávka Mileč 000611, Plexis 000037 a Bon Pari 000612, source dossier Zastávky a nový source dossier eventu 000488. Žádné nové ID; counters beze změny. Produkční import neproveden.
 
 
-## Mrtvá miminka – identifikace „M M“ na svatbě ve Slunečné (2026-12-05)
+## Mrtvý miminka – identifikace „M M“ na svatbě ve Slunečné (2026-12-05)
 
-- Zkratka **„M M“** z retrospektivy plzeňského punku byla identifikována jako **Mrtvá miminka**. Důkaz tvoří dva texty Punk.cz: historie plzeňského punku uvádí „M M“ na svatbě v pronajatém sále roku 1984; retrospektiva Plexis výslovně uvádí, že Plexis v září 1984 vystoupili na svatbě ve Slunečné společně s Mrtvými miminky. Tentýž text později výslovně rozepisuje zkratku „MM“ jako Mrtvá miminka.
-- Založen částečný profil **000668 – Mrtvá miminka** a doplněn potvrzený účinkující do existujícího eventu **000488 – Punková svatba – derniéra Zastávky Mileč**. Bez nového eventu a venue; přesný den i pronajatý sál zůstávají neznámé.
-- Rozpor identity zůstává zaznamenán: rozhovor Martina Kopeckého popisuje člověka shánějícího zřizovatele pro kapelu tohoto jména, zatímco oficiální retrospektiva Visacího zámku označuje Mrtvá miminka za fiktivní název. Profil proto nemá domyšlenou sestavu, diskografii ani město původu.
+- Zkratka **„M M“** z retrospektivy plzeňského punku byla identifikována jako **Mrtvý miminka**. Důkaz tvoří dva texty Punk.cz: historie plzeňského punku uvádí „M M“ na svatbě v pronajatém sále roku 1984; retrospektiva Plexis výslovně uvádí, že Plexis v září 1984 vystoupili na svatbě ve Slunečné společně s Mrtvými miminky. Tentýž text později výslovně rozepisuje zkratku „MM“ jako Mrtvý miminka.
+- Založen částečný profil **000668 – Mrtvý miminka** a doplněn potvrzený účinkující do existujícího eventu **000488 – Punková svatba – derniéra Zastávky Mileč**. Bez nového eventu a venue; přesný den i pronajatý sál zůstávají neznámé.
+- Rozpor identity zůstává zaznamenán: rozhovor Martina Kopeckého popisuje člověka shánějícího zřizovatele pro kapelu tohoto jména, zatímco oficiální retrospektiva Visacího zámku označuje Mrtvý miminka za fiktivní název. Profil proto nemá domyšlenou sestavu, diskografii ani město původu.
 - Aktualizovány event 000488, index kapel CZ/M, source dossier a counters. Counters: band **668**, venue **170**, event **572**, tour **3**. Produkční import neproveden.
 
 ### Další krok
