@@ -185,6 +185,23 @@ Hloubka se počítá od kořenové kapely P.V.A. po jednotlivých hranách. Cíl
 | E-AM-F009 | 3 | Adult Misery (AM) | účinkovala na | F-AM-TREMOSNACUP-2025 | Plzeňská hudba – AM | archivní účast |
 | E-AM-F010 | 4 | F-AM-TREMOSNACUP-2025 | konal se v | Stadion TJ Tatran, Třemošná | Plzeňská hudba | archivní záznam |
 
+## Uzavřená doložená cesta do hloubky 10
+
+Tato cesta splňuje deset hran bez opakování téhož koncertního uzlu. Koncový zahraniční uzel The Peacocks se dále nerozvíjí.
+
+| Klíč | Hloubka | Z | Vztah | Do | Zdroj | Stav |
+|---|---:|---|---|---|---|---|
+| E-ZP-001 | 3 | Zputnik | účinkoval na | C-2011-10-22-ZHILE-NARODNI-DUM | Plzeňská hudba – Zputnik | archivní záznam |
+| E-ZP-002 | 4 | C-2011-10-22-ZHILE-NARODNI-DUM | spoluúčinkovala | Plexis | profily Zputnik, Plexis, Do řady! a Šanov 1 | shodný archivní line-up |
+| E-PLEXIS-001 | 5 | Plexis | účinkovala na | C-PLEXIS-2011-11-11 | Plzeňská hudba – Plexis | archivní záznam |
+| E-PLEXIS-002 | 6 | C-PLEXIS-2011-11-11 | spoluúčinkovala | Genetická chyba | Plzeňská hudba – Plexis a Genetická chyba | shodný archivní záznam |
+| E-GCH-001 | 7 | Genetická chyba | účinkovala na | C-GCH-2010-10-23 | Plzeňská hudba – Genetická chyba | archivní záznam |
+| E-GCH-002 | 8 | C-GCH-2010-10-23 | spoluúčinkovala | Wayward Caines | Plzeňská hudba – Genetická chyba a Wayward Caines | shodný archivní záznam |
+| E-WC-001 | 9 | Wayward Caines | účinkovala na | C-WC-2014-02-22 | Plzeňská hudba – Wayward Caines | archivní záznam |
+| E-WC-002 | 10 | C-WC-2014-02-22 | spoluúčinkovala | The Peacocks | Plzeňská hudba – Wayward Caines a The Peacocks | shodný archivní záznam; zahraniční koncový uzel |
+
+Cesta od kořene P.V.A. k prvnímu řádku této tabulky je doložena hranami E-PVA-020 a E-PVA-022: P.V.A. → koncert 23. 4. 2011 ve Watt Music Clubu → Zputnik. Následuje osm hran E-ZP-001 až E-WC-002, celkem tedy deset hran od kořene.
+
 ## Další potvrzené cesty k rozvinutí
 
 - P.V.A. → C-PVA-2012-10-12 → Kohout plaší smrt → vlastní koncertní síť KPS (od 1997; oficiální historie) → další účinkující a místa.
