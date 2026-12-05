@@ -1,16 +1,3 @@
-## Krok 40 – Oddělení druhé svatby v Obědném a předběžný line-up
-- Datum: 2026-12-05
-- Zdroje: Klikotoč Records „Dnes v Obědné je svatba“, Paměť národa – Antonín Mikšík, Spodní proudy a ČT Bigbít.
-- Potvrzena samostatná svatba Romana Moravce v Kulturním domě Obědná dne 8. 11. 1986; Antonín Mikšík ji výslovně označuje jako druhou událost po Jankově svatbě a potvrzuje policejní zásah.
-- Klikotoč uvádí sedm účinkujících: Řeřicha, Krokodýl, Zlínská dlažba, Stará dobrá ruční práce, Absolutní bezedno, Elektrická svině a Duševní otřes. Event 000023 ani nové profily zatím nevytvořeny; identity je třeba prověřit.
-- ČT Bigbít potvrzuje také policejně rozehnaný koncert Hally Belly v Obědném, ale bez data; Hally Belly nejsou v line-upu Klikotoče, účast na svatbě Romana Moravce není potvrzena.
-- ABS AKR 36, jednotka 1539, uvádí pro Obědné v roce 1986 odlišný seznam kapel bez data a názvu akce. Není sloučen ani s Jankovou svatbou, ani se svatbou Romana Moravce.
-- Krokodýl není automaticky propojen s Brix Bar Bandem 000039; Řeřicha a vztah názvů Duševní otřes / Duševní deprese – Otřes / Otřes zůstávají nevyřešeny.
-- Aktivní katalog se nemění: 47 kapel, 10 míst, 22 akcí, 0 turné. Žádné nové ID. Produkční import neproveden.
-
-
-
-
 ## Krok 41 – Ověření line-upu svatby Romana Moravce a oprava předběžného závěru
 - Datum a čas: 2026-12-05 14:11 CET
 - Povinný audit před pokračováním: poslední Git commit 82936731d3be9a07a62f544684ee9324b647c92e; WRITE-STATE committed; counters/status 47/10/22/0. Aktivní Git tree: 47 band, 10 venue, 22 event; ID v aktivních názvech souborů jedinečná. Band indexy obsahují 47 položek bez duplicit uvnitř typu; roční event indexy 22 položek; venue indexy 10. Kontrola všech 22 event souborů potvrdila unikátní event ID. Žádné nové katalogové ID zatím rezervováno.
@@ -20,6 +7,7 @@
 - Datum: Klikotoč Records a VONS/Paměť národa uvádějí 8. 11. 1986; kniha uvádí 9. 11. 1986. Mikšík popisuje zásah kolem půlnoci. Pro event se zachová 8. 11. podle katalogu nahrávky a dobového bulletinu; rozdíl na 9. 11. bude výslovně uveden v poznámce.
 - Individuální veřejné dotazy na eBadatelna/ABS pro šest kapel (Stará dobrá, Absolutní bezedno, Elektrická svině, Zlínská dlažba, Otřes, Hally Belly) nevrátily další jednoznačné jmenné záznamy. ABS AKR 36, inv. jednotka 1539, obsahuje „Hali Beli“, Starou dobrou ruční práci a Otřes z Rožnova, ale bez data/názvu akce; nepoužívá se jako samostatný důkaz účasti na svatbě. Přímý fulltext eBadatelny a studium kartonu 208 zůstávají otevřené.
 - Legacy source dossier ID 000876 a band IDs 000229, 000892, 000912–000915 jsou z předchozího katalogu; zůstávají jen archivními odkazy, nikoli aktivními ID. Aktivní katalog se zatím nemění. Produkční import neproveden.
+
 
 
 
@@ -33,12 +21,14 @@
 - Read-back všech šesti profilů, eventu, Brix profilu a sedmi dotčených indexů prošel. Aktivní Git tree 53 band / 10 venue / 23 event / 0 tour; žádné duplicitní ID v rámci typů. Všechny nové entity mají zdroje, bez pole members; event má osm položek line-upu a sedm unikátních band_id. Produkční import neproveden.
 
 
+
 ## Krok 43 – Závěrečný read-back a uzavření transakce
 - Datum a čas: 2026-12-05 14:11 CET
 - Po dokončení dokumentace byl jako poslední datový soubor zapsán status.json. Zpětné načtení potvrzuje completed 53/10/23/0 a shodu s counters.json 53/10/23/0.
 - Závěrečný aktivní Git tree: 53 band, 10 venue, 23 event, 0 tour; žádné duplicitní ID v rámci typů. Indexy pokrývají 53 kapel, 23 akcí a 10 míst; nové indexové položky A/E/H/O/S/Z a CZ 1986 jsou právě jednou.
 - Znovu ověřeny profily 000048–000053, event 000023, Brix Bar Band 000039, venue 000010, dotčené indexy, counters a status. Event má 8 účinkujících: 7 band_id a Roman Řeřicha bez band_id; žádné duplicitní vazby. Všechny nové entity mají zdroje, žádný profil nemá pole members.
 - WRITE-STATE bude uzavřen jako committed po zápisu tohoto kroku a závěrečném ověření journalu. Produkční import neproveden.
+
 
 ## Krok 44 – Pětihopové rozšíření přes Kamenec a Antirockfest 86
 - Datum a čas: 2026-12-05 14:26 CET
@@ -49,3 +39,11 @@
 - Nové kapelní identity pro Antirockfest: Orchestr Bissext (dřívější É Ucho Debil Accord Band, jedna identita) a MCH Band. Založit venue Statek Janka Soldána v Oskavě u Uničova; varianta „Oskava-Libina“ zůstane v popisu.
 - Individuální veřejné webové indexové dotazy site:ebadatelna.cz na MCH Band/Mikoláše Chadimu a Orchestr Bissext/É Ucho Debil Accord Band nepřinesly jednoznačný indexovaný záznam. Nejde o negativní výsledek ABS; přímé rozhraní eBadatelny a fulltext zůstávají otevřené.
 - Produkční import neproveden; zatím nebyly vytvořeny žádné entity ani upraveny counters.
+
+## Krok 45 – Aktivní zápis Kamenec 1986 a Antirockfest 86
+- Datum a čas: 2026-12-05 14:26 CET
+- Založeny profily Orchestr Bissext 000054 (dřívější É Ucho Debil Accord Band, jedna identita) a MCH Band 000055. Založeno místo Statek Janka Soldána 000011 a event 000024 Antirockfest 86, rok 1986 bez měsíce a dne kvůli rozporu zdrojů.
+- Event 000024 má pět kapelních vazeb: MCH Band 000055 (na akci oznámený jako Extempore; program Gorleben), Posádková hudba Marného Slávy 000043, Orchestr Bissext 000054, Hally Belly 000053 a Křečový žíly 000036; Otakar/Ota Veverka je osoba bez band_id. Vlasta Marek měl přednášku; Gorleben je program/nahrávka, nikoli kapela.
+- Event 000021 rozšířen o pět potvrzených kapel z Kamence u Rožnova: Hudební hluch 000031, Hally Belly 000053, Stará dobrá ruční práce 000048, Posádková 000043 a Orchestr Bissext 000054. VONS, ČT Bigbít a USTR podporují, že jde o tentýž event; nový duplicitní event nebyl vytvořen.
+- Aktualizovány profily 000031, 000036, 000043, 000048 a 000053. Indexy M/O, CZ venues a CZ 1986 events aktualizovány. Counters rezervovány na 55/11/24/0.
+- Read-back nových profilů, venue, eventu 000024, eventu 000021, upravených profilů a indexů prošel. Aktivní Git tree 55 band / 11 venue / 24 event / 0 tour; bez duplicitních ID v rámci typů. Status.json zůstává 53/10/23/0 a čeká na poslední zápis. Produkční import neproveden.
