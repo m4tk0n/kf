@@ -703,3 +703,18 @@ Counters: band **688**, venue **170**, event **574**, tour **3**. Produkční im
 1. Ověřit, zda Rocková liga 1987 má dohledatelný program, přesné datum a místo; nekopírovat obecnou účast do samostatné akce bez data.
 2. Rozlišit Ilion a Prospekt a ověřit jejich profily, sestavy a případné koncertní vazby.
 3. Zkoumat osobní síť Jiřího Zikeše, Václava Vonáška, Alana Ryvoly a dalších členů přes související kapely a koncertní prameny.
+
+
+## Ilion a Prospekt – personální předchůdci Troglodytu (2026-12-05)
+
+- Doplněny částečné profily **Ilion 000689** a **Prospekt 000690**, které již existovaly jako stagingové soubory, ale nebyly zahrnuty v indexech ani v čítači. ID nebyla znovu přidělena; counters byly sjednoceny na poslední již existující ID 000690.
+- ČT Bigbít u Troglodytu 000679 uvádí Jiřího „Pastora“ Zikeše jako ex-Ilion a ex-Prospekt. To potvrzuje personální vazby obou kapel na Troglodyt, nikoli jejich přesná data či koncerty.
+- Prospekt je nezávisle zařazen Encyklopedií Českých Budějovic do druhé generační vlny místní rockové scény kolem poloviny 80. let. Diplomová práce Anny Vlčkové (2007), s. 41, uvádí Prospekt (80–??) a sestavu Tomáš Maxa, Jan Král, Roman Doležal a Jiří Elexhauser. Protože Zikeš v tomto pamětnickém seznamu chybí a autorka upozorňuje na jeho neúplnost, rozpor zůstává otevřený; profily nebyly násilně sjednoceny.
+- U Ilionu je zatím doložena pouze personální stopa Zikeše. Město, období, sestava a diskografie zůstávají neznámé.
+- Vytvořeny source dossiers `source-000689-ilion.json`, `source-000690-prospekt.json` a poznámka `troglodyt-ilion-prospekt.md`. Aktualizovány indexy `indexb_cz_i.json` a `indexb_cz_p.json`; counters band **690**, venue **170**, event **575**, tour **3**.
+- Žádné koncerty ani venues nebyly vytvořeny, protože nebyly nalezeny event-level doklady. Obecný přehled místních klubů a sálů z diplomové práce nebyl chybně převeden na koncertní vazby Ilionu/Prospektu. Přímá rešerše ABS/eBadatelny ani cizojazyčné potvrzení těchto dvou kapel zatím neproběhly.
+
+### Další přesné pokračování
+1. Ověřit další personální a koncertní vazby členů Prospektu (Tomáš Maxa, Jan Král, Roman Doležal, Jiří Elexhauser) a zjistit, zda se některá jména propojují s již existujícími kapelami.
+2. Dohledat primární prameny k Ilionu a upřesnit, zda lze určit jeho město a období.
+3. Pokračovat přes další českobudějovické kapely uvedené v diplomové práci Anny Vlčkové; nejprve porovnat celý seznam s existujícími indexy, neimportovat duplicity a zakládat profily pouze pro doložené identity.
