@@ -4,7 +4,7 @@
   "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
   "domain": "nasrot.cz",
   "reliability": "primary_artist_archive",
-  "note": "Koncert Našrotu v klubu 007 v říjnu 1993. Oficiální chronologie uvádí společný program s německými Monkeys with Tools a francouzskou rockově-divadelní skupinou, jejíž název není uveden. Zahraniční hosté nejsou doplněni jako profily bez bezpečné identifikace.",
+  "note": "Koncert Našrotu v říjnu 1993 v Klubu 007 Strahov 000101. Oficiální chronologie potvrzuje společný program s německými Monkeys With Tools 000877 a neidentifikovanou francouzskou rockově-divadelní skupinou. Dobový německý fanzin EB/Metronom 45 (říjen/listopad 1993), s. 37, poskytuje nezávislý profil Monkeys With Tools.",
   "links": [
     {
       "entity_type": "event",
@@ -20,6 +20,24 @@
       "id": "000207",
       "fields": [
         "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000101",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000877",
+      "fields": [
+        "name",
+        "country",
+        "genres",
         "description"
       ]
     }
