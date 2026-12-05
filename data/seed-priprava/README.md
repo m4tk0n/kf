@@ -1,3 +1,5 @@
+> **AKTUÁLNÍ REŽIM (uživatelský pokyn 2026-12-05): VÝZKUM POUZE VAZEB.** Katalogové entity, profily kapel, koncertů, festivalů, míst a turné se nyní nevytvářejí. Nevytvářejí se ani JSON záznamy, ID, čítače, katalogové indexy ani status katalogu. Zjištění se zapisují výhradně jako výzkumné poznámky/vazby v Markdownu, s přesnými zdroji, mírou jistoty a otevřenými úkoly. Historické metodické části níže zůstávají referencí, ale jakýkoli pokyn k vytváření entit či katalogovým zápisům je do odvolání pozastaven.
+
 # Seed preparation data
 
 This directory contains the staging catalogue for K&F seed research. It is not production data.

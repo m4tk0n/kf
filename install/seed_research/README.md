@@ -1,3 +1,5 @@
+> **ZMĚNA REŽIMU (2026-12-05):** Výzkum nyní probíhá pouze jako mapování a ověřování vazeb. Katalogové zápisy, profily, JSON, ID, indexy, čítače a status se nepoužívají. Zachovávají se pouze metodické dokumenty. Výsledky vazeb se vedou v samostatném Markdownovém výzkumném registru, odděleně od katalogu. Při každém návratu nejprve ověř poslední pracovní krok, otevřené úkoly a neuzavřené vazby; nic neoznačuj za dokončené bez kontroly.
+
 # K&F – metodika rekurzivního koncertního výzkumu
 
 Tento soubor je vstupním bodem pro výzkumnou práci. Závazná pravidla jsou udržována v aktuálních dokumentech pracovního úložiště; tento soubor jejich obsah neduplikuje.

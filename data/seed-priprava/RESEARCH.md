@@ -1,3 +1,5 @@
+> **AKTUÁLNÍ REŽIM (uživatelský pokyn 2026-12-05):** Pracuje se pouze na výzkumu a ověřování vazeb mezi kapelami, koncerty, festivaly, místy, osobami, pořadateli a prameny. Žádné katalogové entity, profily, JSON, ID, čítače ani indexy se nevytvářejí. Výsledky a nehotová práce musí být evidovány jako výzkumné poznámky v Markdownu; každá vazba má stav (ověřená / pravděpodobná / nepotvrzená / vyvrácená), zdroj a konkrétní další krok. Starší části metodiky popisující katalogové zápisy jsou pozastavené, dokud uživatel režim výslovně nezmění.
+
 # Concert-network research methodology
 
 ## Objective
