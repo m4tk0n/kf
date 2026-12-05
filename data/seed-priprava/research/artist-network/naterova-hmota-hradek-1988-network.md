@@ -10,25 +10,31 @@
 
 ## Pětihopové propojení
 
-### 1. Nátěrová hmota → undergroundová akce Hrádek 05/1988
-Oficiální historie Našrotu výslovně uvádí Nátěrovou hmotu mezi kapelami, které se na akci představily. Toto je jediná účast z této větve, která je zatím propojena s aktivním band ID 000029.
+### 1. Nátěrová hmota 000029 → event 000020
+Oficiální historie Našrotu výslovně uvádí Nátěrovou hmotu mezi kapelami na undergroundové akci v květnu 1988. Event 000020 má datum 1988-05-xx, město Hrádek u Nechanic, bez venue a bez vymyšleného pořadí vystoupení.
 
-### 2. Hrádek → Našrot
-Našrot zde odehrál první koncert. Oficiální historie kapely popisuje trio Petr „Hraboš“ Hrabalik (zpěv/kytara), Jiří „Martha“ Dvořák (basa/zpěv) a Josef „Jouza“ Bárta (bicí). Uvádí i skladby „Našrot“, „Koleno“, „Chtěl bych bejt“, „Jsem šťasten, že jsem člověk“ a „Mahaj Beham“. ČT Bigbít nezávisle potvrzuje první koncert Našrotu na akci v Hrádku v květnu 1988.
+### 2. Event 000020 → Našrot 000033
+Našrot zde odehrál první koncert. Kapela vznikla v březnu 1988; Jouza Bárta se připojil zhruba o měsíc později k Hrabošovi a Marthovi. První koncertní trio tvořili Petr „Hraboš“ Hrabalik, Jiří „Martha“ Dvořák a Josef „Jouza“ Bárta. ČT Bigbít nezávisle potvrzuje květen 1988 a Hrádek u Nechanic.
 
-### 3. Hrádek → Gumovej Knedlík
-Na akci se podle oficiální historie Našrotu zkušebně představil také Gumovej Knedlík s bubeníkem Jouzou. Nejde o pouhou plánovanou účast: formulace pramene říká, že skupina na akci hrála. ČT Bigbít potvrzuje obnovování kapely po Jouzově návratu z vojny v březnu 1988 a její další existenci do roku 1992. Jouzova účast v obou projektech je doloženou personální vazbou, nikoli důvodem sloučit identity.
+### 3. Event 000020 → Gumovej Knedlík 000030 → Křečový žíly 000036
+Gumovej Knedlík na akci odehrál zkušební set s Jouzou za bicími. Personální výměna Jouzy Bárty a Petra „Žvatly“ Novotného mezi Gumovým Knedlíkem a Křečovými žilami je doložena ČT Bigbít. Jde o sdílení hudebníků, ne sloučení kapel.
 
-### 4. Hrádek → Kmitací Adaptér / N.V.Ú.
-Našrotův archiv uvádí Kmitací Adaptér; ČT Bigbít uvádí, že na květnové akci v Hrádku poprvé vystoupila formace už pod názvem N.V.Ú. Česká hudební databáze potvrzuje, že N.V.Ú. vzniklo přejmenováním Kmitacího Adaptéru. Jde o jednu kapelní identitu v přechodném období, nikoli o dvě samostatné kapely. Při budoucím profilu zachovat Kmitací Adaptér, N.V.Ú. a Nepřichází v úvahu jako názvové fáze/aliasy; Manichinace je předchozí fáze a musí být popsána opatrně.
+### 4. Event 000020 → Kmitací Adapter / N.V.Ú. 000032
+Našrotův archiv uvádí Kmitací Adapter; ČT Bigbít uvádí první vystoupení N.V.Ú. na Hrádku v květnu 1988. CzechMusic potvrzuje, že N.V.Ú. vzniklo přejmenováním Kmitacího Adaptéru. Jedna identita, dvě názvové fáze.
 
-### 5. Hrádek → Záře
-ČT Bigbít uvádí tradiční androšskou akci Hrádek č. 3 v květnu 1988 a účast Záře. Její profil dokládá vznik v Hradci Králové v roce 1983 z okruhu Elektrického šoku a Masoxu, vývoj sestav i propojení s Hudebním Hluchom a Houpacím křeslem.
+### 5. Event 000020 → Záře 000035
+ČT Bigbít uvádí Zář na Hrádku č. 3 v květnu 1988. Kapela vznikla v Hradci Králové v roce 1983 z okruhu Elektrického šoku a Masoxu; v roce 1988 sdílela hudebníky s Hudebním Hluchom a Houpacím křeslem.
 
-### Další dvě doložené účasti v témže line-upu
-- **Hudební hluch**: Našrotův archiv jej uvádí mezi účinkujícími. ČT profil potvrzuje identitu názvu, ale vlastní biografický text na stránce chybí. Akademická práce Moniky Koťárové uvádí vznik okolo roku 1986, zpěváka Pavla Bivoje Leiera, scénické/performativní prvky a rozpad v roce 1988. ČT profily Záře a Našeho žití dokládají personální průniky: Roman Horák a Joska Vinař byli spojeni se Září i Hudebním Hluchom; Jan „Gary“ Němec a Robert Molina jsou uváděni jako bývalí členové Hudebního Hluchu.
-- **Naše žití visí na vlásku**: Našrotův archiv jej uvádí mezi kapelami na akci. ČT Bigbít popisuje kapelu z Hořic, její vznik v říjnu 1987, doložené členy a poslední vystoupení v Hrádku u Nechanic při Robertově svatbě. Je možné, že jde o tutéž květnovou akci, ale samotná stránka ČT měsíc svatby neuvádí; květnové zařazení proto opíráme o Našrotův archiv, ne o domněnku.
-- **Křečový žíly**: Na akci se podle Našrotova archivu měly objevit, ale nedorazily. Nejsou účinkující a nesmějí být přidány do line-upu jako `performed`.
+### Další strukturované účasti eventu 000020
+- **Hudební hluch 000031** – potvrzen v primárním line-upu Našrotu; profil doplněn také o VONS/InfoCh a akademické zdroje.
+- **Naše žití visí na vlásku 000034** – potvrzeno v primárním line-upu Našrotu; ČT Bigbít uvádí jejich poslední vystoupení v Hrádku u Nechanic při Robertově svatbě.
+- Celkem je v eventu 000020 sedm potvrzených účinkujících: 000029–000035 s výjimkou pořadí; Křečový žíly 000036 se měly objevit, ale nedorazily.
+
+### 6. Hudební hluch 000031 → event 000021, Rožnov 1986
+VONS/InfoCh 17/1987, s. 18–19, potvrzuje produkci skupiny v Rožnově pod Radhoštěm v roce 1986 a videozáznam, který měla StB získat při razii. Event 000021 má pouze rok, město a kapelu; přesný den a venue nejsou doloženy. VONS uvádí předvolání a výstrahy, ale výslovně říká, že trestní stíhání zahájeno nebylo.
+
+### 7. Našrot 000033 → Křečový žíly 000036 → Maama 000037
+Hraboš, Martha a Jouza byli dříve spojeni s Křečovými žilami; Našrot převzal dvě jejich skladby. Křečové žíly navázaly v roce 1982 na havlíčkobrodskou Maamu a v letech 1983–1984 sdílely s ní personální i komunitní zázemí v hostinci U Hnáta. Maama nikdy veřejně nekoncertovala; šlo o undergroundové zvukové happeningy a společenské centrum, nikoli o běžnou koncertní kapelu.
 
 ## Aktivní profily a legacy ID
 
