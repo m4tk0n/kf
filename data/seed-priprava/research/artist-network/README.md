@@ -549,3 +549,6 @@ Prověřit Igelit/Contingent a následně rozšířit koncertní vazby Visacího
 1. V přehledu ABS projít protokoly kontrarozvědné agendy odpovídající archivním číslům KR-766xxx a dohledat konkrétní záznam KR-766264 „ŽID“ včetně knihy, strany, registrujícího útvaru, data registrace a případného archivního čísla.
 2. V eBadatelně prověřit, zda je KR-766264 veden jako dohledatelná inventární jednotka; samotná existence osobního svazku neprokazuje jeho fyzické dochování.
 3. Pokračovat v hledání datace lipeneckého koncertu přes dobové fotografie, svědectví Karla Habala a členů Nápravny. Bez přesného data nezakládat event.
+
+
+- Doplňující kontrola eBadatelny: centrální strom sbírky KR skutečně obsahuje rozsah **KR-760000 MV až KR-769999 MV**, do kterého spadá citované KR-766264. Stránka rozsahu však sama neidentifikuje Iva Pospíšila ani konkrétní inventární jednotku; nejde tedy o potvrzení, že jeho konkrétní svazek je v eBadatelně katalogizován či digitalizován. ABS popisuje sbírku KR jako operativní svazky ke sledování osob nebo skupin a výslovně upozorňuje, že některé regionální svazky a materiály trvalé hodnoty nejsou v eBadatelně vloženy.
