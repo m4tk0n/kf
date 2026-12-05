@@ -2,18 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 5 – vyhodnocení procesní chyby
-- Datum: 2026-12-05
-- Záměr: zaznamenat příčinu nedostatečného postupu a zavést auditní stopu.
-- Provedeno: porovnána posloupnost založení eventů s metodikou; připravena povinnost vést posledních pět kroků a oddělovat rešerši line-upu od zápisu eventu.
-- Zjištění: eventy byly založeny před dokončením hledání a ověření účinkujících. Prázdný line-up zakryl neprovedenou rešerši.
-- Změny katalogu: žádné v tomto kroku.
-- Ověření: pravidla auditního deníku doplněna do README a RESEARCH metodiky; katalogové záznamy zůstaly beze změny.
-- Stav: dokončeno.
-
-## Další krok
-Než se vytvoří nebo upraví jakákoli akce, pokračovat v identifikaci účinkujících pro Černovír 1988 a pražský parník 1988. Pro každou nalezenou kapelu nejprve ověřit identitu, vytvořit její profil a doložit skutečné vystoupení. Teprve poté upravovat line-up a vazby akce.
-
 ## Krok 6 – zavedení obnovitelného zápisu a ochrany ID
 - Datum: 2026-12-05
 - Záměr: zabránit tomu, aby přerušení vícesouborového zápisu zanechalo neúplnou entitu, vadný index nebo nesoulad čítače.
@@ -54,4 +42,15 @@ Než se vytvoří nebo upraví jakákoli akce, pokračovat v identifikaci účin
 - Vazby: všech sedm eventů propojeno s HNF 000001; poslední koncert navíc s Masomlejnem 000002 a Buřinkami II 000003. Rockfesty propojeny s Palácem kultury, Rock Bilance s Lucernou a poslední koncert se Žalákem. Musilka zůstává bez venue_id, dokud nebude prostor přesně identifikován.
 - Zdroje: ČT Bigbít, Paměť národa, dobový fanzin Za 2 piva, Punk.cz, Fobiazine, Patriot magazín a oficiální informace o místech. Každý zdroj je uložen přímo u příslušné entity.
 - Ověření: profily, místa, eventy a indexy byly znovu načteny z GitHubu; ID, typy, source pole, line-up vazby a čítače odpovídají. Čítače: band 3, venue 4, event 9, tour 0.
-- Stav: katalogové soubory, indexy, checkpoint a pracovní deník hotové a zpětně ověřené; status.json je poslední zbývající katalogový soubor před uzavřením journalu.
+- Stav: katalogové soubory, indexy, checkpoint, pracovní deník i status.json byly zpětně ověřeny; journal byl následně uzavřen jako committed.
+
+
+## Krok 10 – Rockový kolotoč, Bratislava 1987
+- Datum/čas: 2026-12-05 19:10–19:25 Europe/Prague
+- Záměr: navázat na HNF koncertní síť a ověřit konkrétní slovenskou koncertní stopu z roku 1987.
+- Provedeno: znovu prověřen oficiální koncertní archiv Zóny A, její historie a diskografie; porovnáno se setlist.fm, dochovaným záznamem koncertu a registrem architektury Mladé Gardy.
+- Zjištění: Rockový kolotoč se konal 11. 4. 1987 na Mladé Gardě v Bratislavě. Potvrzeni Zóna A, HNF a Masomlejn. Přesný sál a případní další účinkující nejsou doloženi.
+- Změněné soubory/ID: band 000004 (Zóna A), venue 000005 (Internát Mladá Garda), event 000010; indexy indexb_sk_z.json, indexv_sk.json a indexe_sk_1987.json; counters.json; checkpoint README.
+- Zdroje: https://www.zonaa.sk/koncerty.html ; https://www.zonaa.sk/historia.html ; https://www.zonaa.sk/diskografia.html ; https://www.setlist.fm/setlist/hrdinove-nove-fronty/1987/unknown-venue-bratislava-slovakia-33d1a0d5.html ; https://www.youtube.com/watch?v=uVoCQH2BbeI ; https://register-architektury.sk/objekt/259-internat-mlada-garda ; https://garda.sk/faq/ .
+- Ověření: čerstvé načtení všech tří entit a tří indexů z GitHubu; JSON parsování, typy, ID, datum, tři lineup vazby, venue vazba, inline zdroje a čítače prošly. Produkční import neproveden.
+- Stav: zápis a validace dokončeny; transakce čeká na aktualizaci statusu a závěrečné označení journalu jako committed.
