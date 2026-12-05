@@ -1669,3 +1669,17 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.idn
 4. Pokračovat chronologicky do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.cecek.com/main.php3?id=2 ; https://www.cecek.com/primitiv.php3 ; https://mojastodola.blogspot.com/2016/12/historia-pewnej-piosenki-zeznanie-funny.html ; https://bandzone.cz/nonsense?at=info ; https://bezvydavatele.cz/_storage/vzorove_stranky/vzor_1509.pdf#page=4 .
+
+
+### Našrot 1999 – září doplnění a říjen (eventy 000685–000687)
+- **Praha–Futurum, 9. 9. 1999 – event 000685:** Našrot vystoupil při znovuotevření klubu Futurum / Generalita Popmusea. Fotografický archiv Petra Hrabalika potvrzuje vystoupení při znovuotevření; oficiální historie klubu stanovuje otevření na 9. 9. 1999. Založeno venue **Futurum Music Bar 000187**, adresa Zborovská 82/7, Praha 5.
+- **Praha–Rock Café, říjen 1999 – event 000686:** Našrot + EB Squad + Bossworth. Obě předkapely jsou zatím neidentifikované; nepřipojuji stejnojmenné pozdější kapely. Použito existující venue **000004 – Rock Café**.
+- **Chotusice u Kutné Hory, říjen 1999 – event 000687:** účast Našrotu na undergroundové zábavě; další účinkující, přesný den a konkrétní místo nejsou doloženy.
+- Aktualizovány profil a source dossier Našrot **000207**, založeno venue Futurum **000187** včetně source dossier a doplněny tři event source dossiers a indexy venue CZ a event CZ/1999. Counters: band **850**, venue **187**, event **687**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Listopad 1999: Pardubice se Zónou A a Žďár nad Sázavou. Ověřit přesné dny, venue a zda se Zóna A objevila na stejném programu.
+2. Prosinec 1999: Vinárna U Sudu Praha s Plexis. Ověřit datum, venue a případné další účinkující.
+3. Rok 2000: pokračovat chronologicky od ledna, včetně festivalů, zahraničních výjezdů a koncertních vazeb; uzavřít výzkum k 31. 12. 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.memoryofnations.eu/cs/hrabalik-petr-1962 ; https://futurum.musicbar.cz/historie-klubu/ ; https://futurum.musicbar.cz/kontakty/ .
