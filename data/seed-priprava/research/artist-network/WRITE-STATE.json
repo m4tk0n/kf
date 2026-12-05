@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "recovering",
   "transaction": {
     "transaction_id": "mrtvy-miminka-1984-1985-20261205-29",
     "prepared_at": "2026-12-05T14:46:00+01:00",
@@ -20,7 +20,10 @@
       "event": [
         "000029",
         "000030",
-        "000031"
+        "000031",
+        "000032",
+        "000033",
+        "000034"
       ],
       "tour": []
     },
@@ -29,9 +32,9 @@
       "json/band/cz/p/000058_plexis.json",
       "json/band/cz/z/000059_zastavka-milec.json",
       "json/band/cz/a/000060_a-64.json",
-      "json/event/cz/1984/09/1984-09-xx_000029_punkova-svatba-slunecna.json",
-      "json/event/cz/1984/10/1984-10-xx_000030_kladno-a64-plexis-mrtvy-miminka.json",
-      "json/event/cz/1985/xx/1985-xx-xx_000031_stara-lysa-punkova-akce.json"
+      "json/event/cz/1984/09/1984-09-xx_000032_punkova-svatba-slunecna.json",
+      "json/event/cz/1984/10/1984-10-xx_000033_kladno-a64-plexis-mrtvy-miminka.json",
+      "json/event/cz/1985/xx/1985-xx-xx_000034_stara-lysa-punkova-akce.json"
     ],
     "modified_files": [],
     "index_files": [
@@ -58,10 +61,10 @@
       "audit_active_counts_and_indexes": true,
       "verify_reserved_ids_and_paths": true,
       "research_mrtvy_branch_and_event_lineups": true,
-      "create_mrtvy_miminka_profile": false,
-      "create_plexis_profile": false,
-      "create_zastavka_milec_profile": false,
-      "create_a64_profile": false,
+      "create_mrtvy_miminka_profile": true,
+      "create_plexis_profile": true,
+      "create_zastavka_milec_profile": true,
+      "create_a64_profile": true,
       "create_slunecna_event": false,
       "create_kladno_event": false,
       "create_stara_lysa_event": false,
@@ -73,8 +76,20 @@
       "final_read_back": false,
       "final_commit": false
     },
-    "notes": "Pre-write audit complete. Active catalogue before reservation: 56 bands, 14 venues, 28 events, 0 tours; counters agree. No same-type ID collisions; target names are absent from active profiles. New IDs reserved 000057–000060 (bands) and 000029–000031 (events). No catalogue writes have occurred yet. Production import=false.",
-    "validation": ""
+    "notes": "Recovery required: a concurrent Orchestr Bissext transaction exposed pre-existing active event IDs 000029 (1980), 000030 (1984) and 000031 (1990), plus venue 000015, after this transaction had reserved/written event IDs 000029–000031. Existing records are preserved. This transaction's three event records are being reassigned to fresh IDs 000032–000034; 000029–000031 are explicitly retired for this transaction and will not be reused. Band profiles 000057–000060 are unique. Production import=false.",
+    "validation": "",
+    "retired_ids": {
+      "event": [
+        "000029",
+        "000030",
+        "000031"
+      ]
+    },
+    "recovery_files": [
+      "json/event/cz/1984/09/1984-09-xx_000029_punkova-svatba-slunecna.json",
+      "json/event/cz/1984/10/1984-10-xx_000030_kladno-a64-plexis-mrtvy-miminka.json",
+      "json/event/cz/1985/xx/1985-xx-xx_000031_stara-lysa-punkova-akce.json"
+    ]
   },
   "last_completed": {
     "transaction_id": "mch-band-gorleben-and-international-1985-1989-20261205-28",
