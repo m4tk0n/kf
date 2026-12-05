@@ -2110,3 +2110,16 @@ Fotografický doklad Kilashica Bandu v Oskavě 1987 zůstává u profilu Brix Ba
 
 ### Další pokračování
 Dohledat archivní a svědecké prameny pro tři zahradní festivaly Oskava 1985; ověřit, zda existuje samostatný dobový seznam kapel nebo nahrávka. Poté rozpracovat účinkující svatby Romana Moravce v Obědné 8. 11. 1986 (bez automatického přiřazení Bílkových myší, jejichž účast Jana Soldána není potvrzena), a koncertní vazby Povinné slepoty, Střeštidla a Žaludečních vředů. Paralelně naplánovat opravu historických duplicitních event ID.
+
+
+## Oskava 1985, Jankova svatba a Dudkova personální síť – další ověření (2026-12-05)
+
+- Paměť národa potvrzuje, že Jan Soldán pořádal v roce 1985 **tři menší tajné festivaly na zahradě bývalého mlýna Jaroslava Bílka v Oskavě**. Mezi skupiny, které na některém z nich vystoupily, řadí Posádkovou Hudbu Marného Slávy, Dvě hodiny pohromadě, Bílkovy myši a Pod hladinou; vystoupil také divadelní soubor Hurvínkova koloběžka. Fotografie Rostislava Zapletala samostatně potvrzuje Dvě hodiny pohromadě na jednom z festivalů. Prameny nerozlišují, která kapela hrála na kterém ze tří termínů, proto nevznikají tři uměle přesné eventy.
+- Vztah k venue **000086 Statek Janka Soldána**: Jan Soldán bydlel v bývalém mlýně na okraji Oskavy u Jaroslava Bílka a zahradní festivaly 1985 i akce 1986 se konaly na této usedlosti. ČT Bigbít používá název „statek Janka Soldána v Oskavě-Libině“. Je velmi pravděpodobné, že jde o tutéž lokalitu, ale dostupné texty výslovně neprokazují totožnost názvu ani vlastnický vztah; venue 000086 zůstává jediným záznamem a nová duplicitní lokalita nevzniká.
+- Nová personální hrana: **Zdeněk „Krokodýl“ Dudka / Brix Bar Band 000900 → Dvě hodiny pohromadě 000906**. Musicbase v profilu Stena Vlče výslovně uvádí Dudku s kapelou Dvě hodiny pohromadě. Přesné období a charakter členství zatím nejsou známy.
+- Katalog nahrávek Jankovy svatby v **INFOCH 4/1987, s. 29** rozšiřuje archivní stopu o názvy **Františkův odpočinek** a **Hudba pod psa**. U Hudebního hluchu se objevuje varianta „Hudební sluch“ a poslední název je zapsán jako „Přísidents“. Paměť národa uvádí devět účinkujících; katalog může zachycovat názvy jednotlivých stran nebo další páskové položky. Rozpor zůstává otevřený a další názvy nebyly zatím převedeny na samostatné profily.
+- **Oskava 1987 / Kilashica Band**: fotografický popisek v profilu Jaroslava Klíče zůstává zdrojem k profilu Brix Bar Bandu 000900. Samostatný eventový JSON byl odstraněn kvůli kolizi ID: **000873 patří Festivalu Jana Soldána v Libině v roce 1985**. Nový event lze založit až s dalším volným ID po kontrole counters.
+- Counters: **band 906, venue 198, event 873, tour 7**. Produkční import neproveden.
+
+### Další přesné pokračování
+Prověřit původ a sestavy Františkova odpočinku a Hudby pod psa, ověřit, zda „Hudební sluch“ je pouze chybný přepis Hudebního hluchu, a dohledat další doklady k Bílkovým myším. U tří zahradních festivalů v Oskavě hledat samostatné datumové či fotografické stopy, ale nevytvářet eventy bez rozlišení jednotlivých termínů.
