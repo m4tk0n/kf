@@ -4,8 +4,8 @@
   "state": "in_progress",
   "completed": {
     "bands": 915,
-    "venues": 198,
-    "events": 879,
+    "venues": 199,
+    "events": 888,
     "tours": 7
   },
   "open": true,
@@ -434,7 +434,8 @@
     "2026-12-05: Finální kontrola Git tree po souběžných zápisech nalezla také profily 000912 Zlínská dlažba a 000913 Elektrická svině; counters/status sjednoceny na band 913, venue 198, event 878, tour 7. Produkční import neproveden.",
     "2026-12-05: Opakovaný audit Git tree po souběžných zápisech zachytil další profily 000914 Otres (Rožnov) a 000915 Absolutní bezedno; counters/status sjednoceny na band 915, venue 198, event 878, tour 7. Produkční import neproveden.",
     "2026-12-05: Event 000876 line-up subsequently expanded using Antonín Mikšík's letter quoted by Lukáš Haberland and Klikotoč Records catalogue: Roman Řeřicha, Kilashica/Brix Bar Band 000900, Stará dobrá ruční práce 000229, Elektrická svině 000913, Zlínská dlažba 000912, Otřes (Rožnov) 000914, Absolutní bezedno 000915 and Hally Belly 000892. ABS inventory 1539 remains a separate contextual source; Povinná slepota and Hurvínkova koloběžka are not assigned to the wedding without date-specific confirmation. Counters 915/198/878/7. Production import not performed.",
-    "2026-12-05: Added event 000879 Vlnobytí ’83 in Olomouc-Černovír with Elektrická svině 000913, MCH Band 000183 and Precedens 000238. Existing event 000155 Vlnobytí ’88 and 000713 Chotěnice 1989 expanded with Elektrická svině. Counters 915/198/879/7. Production import not performed."
+    "2026-12-05: Added event 000879 Vlnobytí ’83 in Olomouc-Černovír with Elektrická svině 000913, MCH Band 000183 and Precedens 000238. Existing event 000155 Vlnobytí ’88 and 000713 Chotěnice 1989 expanded with Elektrická svině. Counters 915/198/879/7. Production import not performed.",
+    "2026-12-05: Rozšířena ostrovská větev 1983–1985: event 000886 (červen 1983, první přehlídka alternativy; F.P.B. 000156, Visací zámek 000178, Abraxas 000549; místo neuvedeno), event 000887 (6. 10. 1984, Kulturní dům Ostrov 000077; Babalet 000558, Oi Oi Hubert Macháně 000043, MCH Band 000183 pod krycím názvem Alfred Startka) a event 000888 (6. 10. 1985, Kulturní dům Ostrov; potvrzen MCH Band). Profil Hubert Macháně opraven: vznik cca 1983, doložená koncertní aktivita od 1984. Doplněny profily a source dossiers F.P.B., Visacího zámku, Abraxasu, Babaletu, MCH Bandu, Hubert Macháně a venue 000077; indexy 1983–1985 aktualizovány. Nahrávky F.P.B. a Dybbuk z Ostrova 1985 a účast Rádia zůstávají nepropojenými stopami, dokud nebude potvrzen přesný den. Counters 915/199/888/7. Audit zachytil existující duplicitní venue IDs 000196 a 000199, neopraveno. Produkční import neproveden."
   ],
   "history": [
     "2026-12-04: Egypt 000518 – zpřístupněn a vytěžen plný OCR report „Zpráva dobrá“ v Za 2 piva č. 63 ke Koncertu pro Arménii 14. 1. 1989. Dobová recenze potvrzuje skutečné vystoupení Egypta po Psích vojácích a před Echt!, popisuje jeho kytarový bigbít a rockovější vokál Petra Kumandžase; zároveň identifikuje další skutečně vystupující kapely a výslovně uvádí, že Laura a její tygři nevystoupili. Aktualizován event 000179 (kanonický titul, částečný lineup doplněn o již existující profily) a profily/source Egypta. Další krok: prověřit identity a vytvořit profily dosud nezakatalogizovaných kapel z reportu. Counters beze změny, produkce nedotčena.",
@@ -530,6 +531,10 @@
     {
       "date": "2026-12-05",
       "summary": "Expanded Elektrická svině concert network: Vlnobytí 1983, Vlnobytí 1988 and Chotěnice 1989."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Expanded Ostrov alternative/rock showcase network: events 000886–000888 (1983–1985), connected F.P.B., Visací zámek, Abraxas, Babalet, Oi Oi Hubert Macháně and MCH Band; counters reconciled to band 915, venue 199, event 888, tour 7."
     }
   ]
 }
