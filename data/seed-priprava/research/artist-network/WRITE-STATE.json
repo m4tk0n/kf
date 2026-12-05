@@ -1,95 +1,104 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "hradek-1988-extended-lineup-and-hudebni-hluch-20261205-24",
+    "transaction_id": "jankova-svatba-obedne-1986-active-network-20261205-25",
     "prepared_at": "2026-12-05",
-    "operation": "create_complete_available_band_profiles_for_horice_1988_lineup_and_hudebni_hluch_network; structure_lineup; add_roznov_1986_event",
+    "operation": "create_jankova_svatba_1986_event_and_venue; create_complete_or_explicitly_partial_band_profiles; preserve_ambiguous_recording_catalog_names_and_separate_abs_obedne_branch",
     "entity_types": [
       "band",
+      "venue",
       "event"
     ],
     "reserved_ids": {
       "band": [
-        "000030",
-        "000031",
-        "000032",
-        "000033",
-        "000034",
-        "000035",
-        "000036",
-        "000037"
+        "000038",
+        "000039",
+        "000040",
+        "000041",
+        "000042",
+        "000043",
+        "000044",
+        "000045",
+        "000046",
+        "000047"
       ],
-      "venue": [],
+      "venue": [
+        "000010"
+      ],
       "event": [
-        "000021"
+        "000022"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/band/cz/g/000030_gumovej-knedlik.json",
-      "json/band/cz/h/000031_hudebni-hluch.json",
-      "json/band/cz/k/000032_kmitaci-adapter.json",
-      "json/band/cz/n/000033_nasrot.json",
-      "json/band/cz/n/000034_nase-ziti-visi-na-vlasku.json",
-      "json/band/cz/z/000035_zare.json",
-      "json/band/cz/k/000036_krecovy-zily.json",
-      "json/band/cz/m/000037_maama.json",
-      "json/event/cz/1986/xx/1986-xx-xx_000021_koncert-hudebniho-hluchu.json"
+      "json/band/cz/a/000038_adolf-morgenstern.json",
+      "json/band/cz/b/000039_brix-bar-band.json",
+      "json/band/cz/f/000040_frantiskuv-odpocinek.json",
+      "json/band/cz/h/000041_hudba-pod-psa.json",
+      "json/band/cz/n/000042_nejvetsi-svine.json",
+      "json/band/cz/p/000043_posadkova-hudba-marneho-slavy.json",
+      "json/band/cz/p/000044_povinna-slepota.json",
+      "json/band/cz/p/000045_prasidets.json",
+      "json/band/cz/s/000046_strestidlo.json",
+      "json/band/cz/z/000047_zaludecni-vredy.json",
+      "json/venue/cz/000010_kulturni-dum-obedna.json",
+      "json/event/cz/1986/01/1986-01-25_000022_jankova-svatba.json"
     ],
-    "modified_files": [
-      "json/band/cz/n/000029_naterova-hmota.json",
-      "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce-hradek-u-horic.json",
-      "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce.json"
-    ],
+    "modified_files": [],
     "index_files": [
-      "json/index/indexb_cz_g.json",
+      "json/index/indexb_cz_a.json",
+      "json/index/indexb_cz_b.json",
+      "json/index/indexb_cz_f.json",
       "json/index/indexb_cz_h.json",
-      "json/index/indexb_cz_k.json",
-      "json/index/indexb_cz_m.json",
       "json/index/indexb_cz_n.json",
+      "json/index/indexb_cz_p.json",
+      "json/index/indexb_cz_s.json",
       "json/index/indexb_cz_z.json",
-      "json/index/indexe_cz_1986.json",
-      "json/index/indexe_cz_1988.json"
+      "json/index/indexv_cz.json",
+      "json/index/indexe_cz_1986.json"
     ],
     "counter_file": "counters.json",
     "status_file": "status.json",
     "expected_links": [
-      "Event 000020 Hrádek May 1988 links Nátěrová hmota 000029, Gumovej Knedlík 000030, Hudební hluch 000031, Kmitací Adapter/N.V.Ú. 000032, Našrot 000033, Naše žití visí na vlásku 000034, Záře 000035. No billing order is claimed. Křečový žíly 000036 did not attend; do not add them to lineup.",
-      "Našrot 000033, Křečový žíly 000036 and Maama 000037 profiles record the supported shared-personnel and chronology network; these are band-history links, not event attendance links.",
-      "Event 000021 records Hudební hluch 000031 in Rožnov pod Radhoštěm in 1986, based on InfoCh 17/1987 page 18. Exact date and venue are unknown; venue_id=null.",
-      "Kmitací Adapter and N.V.Ú. are one band identity with a documented name transition; no separate N.V.Ú. profile.",
-      "Hrádek location is normalized to Hrádek u Nechanic based on multiple ČT Bigbít pages; Našrot's primary archive variant 'Hrádek u Hořic' is preserved in the event note and source citation.",
-      "ABS identity candidates are not asserted as confirmed; Jiří Rakaš and Pavel Doležal entries remain qualified, unlinked archival candidates pending identity verification."
+      "Event 000022 Jankova svatba, 1986-01-25, Kulturní dům Obědná 000010; confirmed lineup per Paměť národa: Povinná slepota 000044, Střeštidlo 000046, Žaludeční vředy 000047, Krokodýlova skupina/Brix Bar Band 000039, Hudební hluch 000031, Největší svině 000042, Posádková hudba Marného Slávy 000043, Prasidets 000045; Adolf Morgenstern is named by source but its identity match to the Dolní Kounice band profile 000038 remains unlinked pending stronger evidence.",
+      "INFOCH 4/1987 tape catalogue additionally names Františkův odpočinek 000040 and Hudba pod psa 000041; do not add them to the confirmed event lineup because the eyewitness list does not name them.",
+      "INFOCH spelling variants Hudební sluch and Přísidents are preserved as source variants of Hudební hluch 000031 and likely Prasidets 000045; do not create duplicate bands.",
+      "Krokodýlova skupina is an explicit alias of Brix Bar Band per ČT Bigbít; one identity only.",
+      "ABS AKR 36, inventory unit 1539, records underground concerts in Obědné in 1986 with a different set of names; do not merge it into Jankova svatba or infer its exact date. Keep the possible November 1986 Roman Moravec wedding / separate Obědné concert as a distinct open branch.",
+      "Legacy source-dossier IDs 000859 and 000901–000906 are not active IDs and must not be reused; active IDs are freshly allocated from counters 37/9/21/0."
     ],
     "checklist": {
-      "audit_counters_and_indexes": true,
-      "verify_target_ids_and_names": true,
-      "create_gumovej_knedlik": true,
-      "create_hudebni_hluch": true,
-      "create_kmitaci_adapter": true,
-      "create_nasrot": true,
-      "create_nase_ziti": true,
-      "create_zare": true,
-      "create_krecovy_zily": true,
-      "create_maama": true,
-      "create_roznov_event": true,
-      "update_hradek_event_lineup": true,
-      "normalize_hradek_location_and_path": true,
-      "update_naterova_profile": true,
-      "update_band_indexes": true,
-      "update_event_indexes": true,
-      "update_counters": true,
-      "update_status": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_repair_log": true,
-      "read_back": true,
-      "final_commit": true
+      "audit_counters_status_and_latest_commit": true,
+      "audit_previous_transaction_and_work_log": true,
+      "verify_reserved_ids_and_duplicate_names": true,
+      "create_adolf_morgenstern_profile": false,
+      "create_brix_bar_band_profile": false,
+      "create_frantiskuv_odpocinek_partial_profile": false,
+      "create_hudba_pod_psa_partial_profile": false,
+      "create_nejvetsi_svine_profile": false,
+      "create_posadkova_profile": false,
+      "create_povinna_slepota_profile": false,
+      "create_prasidets_profile": false,
+      "create_strestidlo_partial_profile": false,
+      "create_zaludecni_vredy_partial_profile": false,
+      "create_obedna_venue": false,
+      "create_jankova_event": false,
+      "update_band_indexes": false,
+      "update_venue_index": false,
+      "update_event_index": false,
+      "reserve_counters": false,
+      "update_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_repair_log": false,
+      "validate_all_json_and_links": false,
+      "update_status_last": false,
+      "final_read_back": false,
+      "final_commit": false
     },
-    "notes": "No venue IDs are allocated because neither Hrádek nor Rožnov sources identify an exact building. Do not model members as a separate field. Do not conflate old legacy IDs (e.g. legacy N.V.Ú. 000029) with current active ID 000029 Nátěrová hmota. Jankova svatba 25.1.1986 is a separate open event branch; its eight other named acts require their own profiles and are not included in this transaction.",
-    "completed_at": "2026-12-05",
-    "validation": "Final read-back passed. Eight new band JSON files 000030–000037 parse; identity_id equals id, each has sources and description. Existing band 000029 Nátěrová hmota updated. Event 000020 parses, has seven performed band links [000029,000033,000030,000032,000035,000031,000034], all targets exist; no billing order invented. Event 000021 parses, links Hudební hluch 000031 to Rožnov pod Radhoštěm in 1986 with date precision year only and venue_id=null. Event 000020 normalized to Hrádek u Nechanic based on multiple ČT Bigbít profiles; Našrot's Hrádek u Hořic variant preserved in note and source. Old event path deleted, new path indexed once. Band indexes G/H/K/M/N/Z and event indexes CZ 1986/1988 include all new/changed records; no duplicate IDs. Active tree counts 37 bands, 9 venues, 21 events; counters and status both 37/9/21/0. Research note, checkpoint, work log and repair log read back. ABS name candidates Jiří Rakaš and Pavel Doležal remain explicitly unlinked; no StB collaboration inferred. No venue IDs allocated; production import=false."
+    "notes": "Prepared transaction only. No entity write has occurred yet. Adolf Morgenstern profile is created for the documented Dolní Kounice group, but its event-lineup link remains null until identity is resolved. Františkův odpočinek and Hudba pod psa are source-only partial profiles, not confirmed lineup links. Venue address and GPS remain null; no invented times or billing order.",
+    "validation": null
   },
   "last_completed": {
     "transaction_id": "hradek-1988-extended-lineup-and-hudebni-hluch-20261205-24",
@@ -212,46 +221,122 @@
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
   "previous_last_completed": {
-    "transaction_id": "hradek-u-horic-naterova-hmota-may-1988-event-20261205-23",
+    "transaction_id": "hradek-1988-extended-lineup-and-hudebni-hluch-20261205-24",
     "completed_at": "2026-12-05",
     "entity_ids": [
-      "000029",
-      "000020"
+      "000030",
+      "000031",
+      "000032",
+      "000033",
+      "000034",
+      "000035",
+      "000036",
+      "000037",
+      "000020",
+      "000021"
     ],
     "files": [
       {
-        "path": "json/band/cz/n/000029_naterova-hmota.json",
-        "blob_sha": "d9f1b5a24c818ffe61008bdada91cb9ffcd226f2"
+        "path": "json/band/cz/g/000030_gumovej-knedlik.json",
+        "blob_sha": "a66122f3681f11a03ddb371fb8e0631fac4db922"
       },
       {
-        "path": "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce-hradek-u-horic.json",
-        "blob_sha": "cd0a7d8c14f24075c89382026afa4257838ef813"
+        "path": "json/band/cz/h/000031_hudebni-hluch.json",
+        "blob_sha": "de526f37cd9d91ee143df3d92ffcc23acc770ee6"
+      },
+      {
+        "path": "json/band/cz/k/000032_kmitaci-adapter.json",
+        "blob_sha": "a5556ff51978518476280a4a99957364b5199ea5"
+      },
+      {
+        "path": "json/band/cz/n/000033_nasrot.json",
+        "blob_sha": "827cf46c4f320a4a2dfd2131582fd12384019f85"
+      },
+      {
+        "path": "json/band/cz/n/000034_nase-ziti-visi-na-vlasku.json",
+        "blob_sha": "83275ea9a39a6d64c0b2b4eb8da2db6ef397e74d"
+      },
+      {
+        "path": "json/band/cz/z/000035_zare.json",
+        "blob_sha": "9585ba6bda315803d4f3d10585d9c1aa149cd4cf"
+      },
+      {
+        "path": "json/band/cz/k/000036_krecovy-zily.json",
+        "blob_sha": "03bbcd68481164c8924953398399f68c7d98f996"
+      },
+      {
+        "path": "json/band/cz/m/000037_maama.json",
+        "blob_sha": "f6785f80d1a7f78ad38431dbba48afd9642b677a"
+      },
+      {
+        "path": "json/band/cz/n/000029_naterova-hmota.json",
+        "blob_sha": "dbfb39a163894a124d0b14a6899a893c28485b4d"
+      },
+      {
+        "path": "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce.json",
+        "blob_sha": "24ac684322ba95e272bf3283500ec1f337eddf72"
+      },
+      {
+        "path": "json/event/cz/1986/xx/1986-xx-xx_000021_koncert-hudebniho-hluchu.json",
+        "blob_sha": "884671a7b5ce1346582198c80afe21f8fdb0a669"
+      },
+      {
+        "path": "json/index/indexb_cz_g.json",
+        "blob_sha": "68edc68ab9407ae85e63832a7f4b0f0e04b488c6"
+      },
+      {
+        "path": "json/index/indexb_cz_h.json",
+        "blob_sha": "30579022a1d2b400f255dc8133b92ccb60a8b593"
+      },
+      {
+        "path": "json/index/indexb_cz_k.json",
+        "blob_sha": "b5721e884938361656128481dd92171da3718d98"
+      },
+      {
+        "path": "json/index/indexb_cz_m.json",
+        "blob_sha": "ac811fe15e9a5636db3fb3f11aa4ec6ccd3e24e2"
+      },
+      {
+        "path": "json/index/indexb_cz_n.json",
+        "blob_sha": "e9fd6449a089fc39306996896576f0b29349519c"
+      },
+      {
+        "path": "json/index/indexb_cz_z.json",
+        "blob_sha": "fe4d1157354bb884e3fd1dfc6a1b1b47b10f3485"
+      },
+      {
+        "path": "json/index/indexe_cz_1986.json",
+        "blob_sha": "7a72ee77bfc5f8df3cbdbe5ed5aed15caf04ceb3"
       },
       {
         "path": "json/index/indexe_cz_1988.json",
-        "blob_sha": "94b5a5cf8fb69d7ea9b243fc1827ce49807aea13"
+        "blob_sha": "b8747ea73b69984c2e2c35f89ebeebcc37325a29"
       },
       {
         "path": "counters.json",
-        "blob_sha": "7451f660f1b399d719d5d96bb618985d12dea047"
+        "blob_sha": "2a0aff0480cd15ccaf97aa4d533316f01b4a457f"
       },
       {
         "path": "status.json",
-        "blob_sha": "a4b90a974200cfddcfd93903cfac29944c581820"
+        "blob_sha": "75e079d14c7bef5f25a76aeed2fc3bd91cbabd4c"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "d119043e1ed6a4593e45008b5f151f7f4cfe8939"
+        "blob_sha": "88f467aa0e5a886864c1bea2e8abc2ea88bc9cd6"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "f450737b836c542f097b174cf52c9246b514c78b"
+        "blob_sha": "ce6ce0772671ef57bb14f284ec9df8a20ba7ec00"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "aded7b73822569ca2ef5e99ef63ab4179d35021f"
+        "blob_sha": "4037fca06cc851f46edb1b441743c8af8ffaa89a"
+      },
+      {
+        "path": "research/artist-network/naterova-hmota-hradek-1988-network.md",
+        "blob_sha": "9abd9216f18ac85538909b319196356be17cbaaa"
       }
     ],
-    "validation": "All transaction writes read back; counters/status/index consistent; event 000020 and band 000029 linked; no venue ID or new band ID; production import=false."
+    "validation": "Read-back passed; counters/status 37/9/21/0; no duplicate IDs; production import=false."
   }
 }
