@@ -1,0 +1,32 @@
+{
+  "type": "event",
+  "title": "Našrot – Uherské Hradiště, prosinec 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu potvrzuje prosincový koncert v Uherském Hradišti popsaný jako „bitva na Moravském poli“. Přesný den, venue a další účinkující nejsou uvedeni.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000673",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a adresa venue nejsou doloženy."
+  ]
+}
