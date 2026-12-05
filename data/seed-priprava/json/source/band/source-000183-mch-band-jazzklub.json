@@ -43,6 +43,32 @@
         "city",
         "description"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000887",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000888",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "note": "Oficiální archiv MCH Bandu: přehlídky rockových skupin v Kulturním domě Ostrov 6. 10. 1984 a 6. 10. 1985."
     }
   ]
 }
