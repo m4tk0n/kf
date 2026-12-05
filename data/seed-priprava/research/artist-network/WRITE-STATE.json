@@ -1,108 +1,45 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "rockfest-1988-tri-sestry-profile-20261205-07",
-    "prepared_at": "2026-12-05T21:40:00+01:00",
-    "operation": "add_tri_sestry_profile_and_record_unresolved_rockfest_1988_date",
+    "transaction_id": "rockfest-1988-official-archive-lineup-20261205-08",
+    "prepared_at": "2026-12-05T12:19:00+01:00",
+    "operation": "update_rockfest_1988_confirmed_performers",
     "entity_types": [
-      "band"
+      "band",
+      "event"
     ],
     "reserved_ids": {
-      "band": [
-        "000025"
-      ],
+      "band": [],
       "venue": [],
-      "event": []
+      "event": [],
+      "tour": []
     },
     "entity_files": [
+      "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
+      "json/band/sk/z/000004_zona-a.json",
+      "json/band/cz/v/000023_visaci-zamek.json",
       "json/band/cz/t/000025_tri-sestry.json"
     ],
-    "index_files": [
-      "json/index/indexb_cz_t.json"
-    ],
+    "index_files": [],
     "counter_file": "counters.json",
-    "documentation_files": [
-      "research/artist-network/README.md",
-      "research/artist-network/WORK-LOG.md",
-      "status.json"
-    ],
     "expected_links": [
-      "Tři sestry were founded in Prague in 1985 and are a punk/pub-rock band.",
-      "ČT Bigbít confirms that Tři sestry appeared at Rockfest 1988 on the Tvrdé jádro stage in April 1988. The source does not specify the exact day.",
-      "Because event 000006 currently represents the poster-dated programme on 1 April, Tři sestry will not be attached to that day-specific event until an exact date or unambiguous event-level source is found."
+      "Event 000006 confirms performed: Radegast 000021, HNF 000001, Zóna A 000004, Visací zámek 000023 and Tři sestry 000025.",
+      "The official Zóna A concert archive lists the 1 April 1988 Rockfest in Prague and names Visací zámek, Tři sestry and HNF as co-performers; as this is Zóna A's own concert archive, Zóna A is also confirmed.",
+      "No new IDs are allocated; F.P.B. 000019, Majklův strýček 000020 and Už jsme doma 000022 remain scheduled until separately confirmed."
     ],
     "checklist": {
       "reserve_counters": true,
-      "create_band_profile": true,
-      "update_index": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_status": true,
-      "read_back_profile": true,
-      "validate_sources": true,
-      "final_commit": true
+      "update_event": false,
+      "update_band_profiles": false,
+      "read_back_entities": false,
+      "validate_links_and_sources": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_status": false,
+      "final_commit": false
     },
-    "notes": "No new event or venue. Preserve month-only uncertainty and avoid duplicate event records. Production import not performed.",
-    "validation": {
-      "entity_counts": {
-        "bands": 1,
-        "venues": 0,
-        "events": 0
-      },
-      "ids": {
-        "band": "000025"
-      },
-      "identity": "Tři sestry, Praha, founded 1985.",
-      "rockfest_relation": "ČT Bigbít confirms appearance on Tvrdé jádro at Rockfest 1988 in April, but not exact day. The 1 April poster does not list the band, so no event link was created.",
-      "index": "indexb_cz_t.json read back and contains ID 000025.",
-      "counters": {
-        "band": 25,
-        "venue": 7,
-        "event": 12,
-        "tour": 0
-      },
-      "status": {
-        "bands": 25,
-        "venues": 7,
-        "events": 12,
-        "tours": 0,
-        "production_import": false
-      },
-      "documentation": "Checkpoint and five-step rolling WORK-LOG updated and freshly read back; exact-day uncertainty preserved.",
-      "production_import": false,
-      "final_readback": "Band profile, index, counters, status, checkpoint and work log freshly read back. Profile has six inline sources; no unsupported event or venue link created.",
-      "work_log_sha": "b4c6d9bdc4560267576eb2a633c3d6e2ef26b7a0",
-      "checkpoint_sha": "309eb8ecf0a3cf0938b704e1ab5e3b82a2728293",
-      "status_sha": "abf03291d61f24ec782b129dae06ad70620e62a3"
-    },
-    "files": [
-      {
-        "path": "json/band/cz/t/000025_tri-sestry.json",
-        "blob_sha": "ce6cdf3920c0a0d59ef93bcdfb56c5a85dbfff74"
-      },
-      {
-        "path": "json/index/indexb_cz_t.json",
-        "blob_sha": "035eb17751f19287048d645d8a15adad2a1f7889"
-      },
-      {
-        "path": "counters.json",
-        "blob_sha": "af9cacd762762a22fa54ccec2b4e286643880f3d"
-      },
-      {
-        "path": "status.json",
-        "blob_sha": "abf03291d61f24ec782b129dae06ad70620e62a3"
-      },
-      {
-        "path": "research/artist-network/README.md",
-        "blob_sha": "309eb8ecf0a3cf0938b704e1ab5e3b82a2728293"
-      },
-      {
-        "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "b4c6d9bdc4560267576eb2a633c3d6e2ef26b7a0"
-      }
-    ],
-    "committed_at": "2026-12-05T21:45:00+01:00"
+    "notes": "Edit-only recovery transaction; no IDs reserved or counters changed. Keep billing null for Tři sestry because the official archive confirms co-billing but not its order. Production import=false."
   },
   "last_completed": {
     "transaction_id": "rockfest-1988-tri-sestry-profile-20261205-07",
