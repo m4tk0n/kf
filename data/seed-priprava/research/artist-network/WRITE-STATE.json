@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "rockfest-1988-festival-level-appearances-20261205-12",
     "prepared_at": "2026-12-05",
@@ -26,76 +26,70 @@
       "Do not change event 000006 day-level scheduled status without exact date evidence; do not allocate new IDs."
     ],
     "checklist": {
-      "read_existing_profiles": false,
-      "verify_sources": false,
-      "update_majkl_profile": false,
-      "update_ujd_profile": false,
-      "write_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_repair_log": false,
-      "read_back": false,
-      "final_commit": false
+      "read_existing_profiles": true,
+      "verify_sources": true,
+      "update_majkl_profile": true,
+      "update_ujd_profile": true,
+      "write_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_repair_log": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "Festival-level evidence is not sufficient to attach these bands as performed to the 1988-04-01 day-specific event 000006. F.P.B. remains scheduled only; no 1988 performance evidence found."
+    "notes": "Festival-level evidence is not sufficient to attach these bands as performed to the 1988-04-01 day-specific event 000006. F.P.B. remains scheduled only; no 1988 performance evidence found.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified updated profiles 000020 and 000022, new research note, checkpoint, WORK-LOG, REPAIR-LOG and status. Majklův strýček is confirmed at Rockfest 1988 by a Popmuseum/iDNES photograph, but no exact day or scene; Už jsme doma has preserved Rockfest 1988 video footage according to ČT Bigbít, but no exact day or scene. ČT Bigbít confirms two April 1988 Tvrdé jádro appearances by Modrý tanky, without exact dates. F.P.B. remains scheduled only. Day-specific event 000006 lineup statuses were not changed; Modrý tanky were not attached. No new IDs; counters and indexes unchanged. Production import=false."
   },
   "last_completed": {
-    "transaction_id": "rockovy-kolotac-1987-profile-history-audit-20261205-11",
+    "transaction_id": "rockfest-1988-festival-level-appearances-20261205-12",
     "completed_at": "2026-12-05",
     "entity_ids": [
-      "000010",
-      "000001",
-      "000004",
-      "000002",
-      "000005"
+      "000020",
+      "000022",
+      "000024",
+      "000019",
+      "000006"
     ],
     "files": [
       {
-        "path": "json/event/sk/1987/04/1987-04-11_000010_rockovy-kolotac.json",
-        "blob_sha": "b5d77cf09658ebdd40b48fd9ecbc938d658d6461"
+        "path": "json/band/cz/m/000020_majkluv-strycek.json",
+        "blob_sha": "868be588b340b8eafd5aa6355cd4f7256f2deb94"
       },
       {
-        "path": "json/venue/sk/000005_internat-mlada-garda.json",
-        "blob_sha": "5f8af11fa8085fe9a4836202571f3b5a96e8db8e"
+        "path": "json/band/cz/u/000022_uz-jsme-doma.json",
+        "blob_sha": "5762ebbebadb622c3dcea028a90ff44be2a6c17f"
       },
       {
-        "path": "json/band/cz/h/000001_hnf.json",
-        "blob_sha": "da3621f0463c4406c2add9a100f1cadabd7dd089"
+        "path": "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json",
+        "blob_sha": "de607f2c821e7d11abb35db6de6b046e4f6e8c08"
       },
       {
-        "path": "json/band/sk/z/000004_zona-a.json",
-        "blob_sha": "de3b8b4dfd50b8fe8e4c3d09191f68b88869293d"
+        "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
+        "blob_sha": "0800a927823e33f36e05d40f49c6cf9e6142648f"
       },
       {
-        "path": "json/band/cz/m/000002_masomlejn.json",
-        "blob_sha": "dc78e0b48b3986fd556a991f3c230dde8543c68a"
+        "path": "research/artist-network/README.md",
+        "blob_sha": "57338626b0a001e8be733d58eaa2571d253f8543"
       },
       {
-        "path": "json/index/indexe_sk_1987.json",
-        "blob_sha": "17786788547b7da722fe78de7377b37e4732bde8"
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "917735c0aa1de805a64a700b0bfb3fbc30b64832"
+      },
+      {
+        "path": "research/artist-network/REPAIR-LOG.md",
+        "blob_sha": "d1da2a0e1f035ed38be8f005a45760bb5afc2326"
+      },
+      {
+        "path": "status.json",
+        "blob_sha": "e6c3045d9721ed021c24ce0ddb7f96179ff2c491"
       },
       {
         "path": "counters.json",
         "blob_sha": "df8b3586ab3eeec718a09e4d69e0c99f5e14d150"
-      },
-      {
-        "path": "status.json",
-        "blob_sha": "b104a523bfb3d71814f4ecf881c5c41cedca8a1a"
-      },
-      {
-        "path": "research/artist-network/README.md",
-        "blob_sha": "33ffd8bc4a4799b378639b7c3f0f8ef271ae372f"
-      },
-      {
-        "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "29cac94ac0e7832f35d98151fa0d5fc5214c4654"
-      },
-      {
-        "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "a9f658e43010ce710506e2981f4b39bcb890716b"
       }
     ],
-    "validation": "Read-back verified; audit scope and limitations are documented in README, WORK-LOG and REPAIR-LOG. Production import=false."
+    "validation": "Read-back passed. Festival-level evidence is explicitly separated from day-specific participation; no unsupported event links or new IDs. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
