@@ -1113,3 +1113,18 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 3. Doložit další koncerty Slut 1991–2000, zejména rané koncerty v klubu U Zoufalců a personální návaznosti na Gummy Pig a Akutní otravu.
 4. Dohledat původní prameny ke kapelám To je jedno a Riziko plechového ráje a potvrdit jejich případnou účast na Satanově Březí; teprve poté zakládat jejich profily a performer vazby.
 5. U Mdloby hledat dobové koncertní reportáže, fanziny a členy; nepřisuzovat jí pražské sídlo jen z účasti na koncertech v klubu 007.
+
+
+## Slut – Cross Town Traffic 1994 a německá festivalová vazba (2026-12-05)
+
+- Rozšířena koncertní historie Slut **000766** o doloženou účast na festivalu **Cross Town Traffic** v Praze na Výstavišti v srpnu 1994. Novinky (23. 9. 2021) výslovně uvádějí Slut společně s německými kapelami Headcrash a Spermbirds; Concert Archives uvádí termín 26.–27. 8. 1994 a lokaci Výstaviště. UMD eviduje dobovou recenzi festivalu v Bang! č. 31 z 7. 9. 1994, str. 14.
+- Založen event **000590 – Cross Town Traffic**, 26.–27. 8. 1994, Praha. Venue ID zůstává null: prameny určují areál Výstaviště, nikoli konkrétní halu nebo scénu. Line-up je výslovně částečný a obsahuje Slut 000766, Headcrash 000774 a Spermbirds 000775; přesný den vystoupení jednotlivých kapel není doložen.
+- Založeny zahraniční profily **Headcrash 000774** (německo-americký crossover/alternative metal, Pirmasens) a **Spermbirds 000775** (německá hardcore-punková skupina z Kaiserslauternu), včetně source dossiers a indexů DE/H a DE/S. Headcrash není žánrově označen jako punk; do katalogu vstupuje přes přímou vazbu na festival se Slut.
+- UMD bibliografický záznam potvrzuje dobovou recenzi Cross-town Traffic v Bang! 7. 9. 1994, ale neobsahuje její text. Concert Archives eviduje část festivalového programu (Spermbirds, Boo-Yaa T.R.I.B.E., Think About Mutation, Disorderly Conduct); tyto další zahraniční kapely zatím nejsou připojeny k eventu, protože úplný program a konkrétní denní rozpis nejsou ověřeny.
+- Counters sjednoceny: band **775**, venue **177**, event **590**, tour **3**. Produkční import neproveden.
+
+### Další konkrétní kroky
+1. Získat text dobové recenze Cross Town Traffic v Bang! 31/1994 a případný plakát/program; rozdělit line-up podle dnů a doplnit další účinkující jen po ověření.
+2. Pro Slut vytěžit UMD odkazy na Bang! 12/1993 (live recenze), 3/1994 a 31/1994 a Rock & Pop 18/1994; datum článku neplést s datem koncertu.
+3. Doložit přesný koncert Slut s Tar v Bunkru v roce 1993, jejich vystoupení v klubu U Zoufalců a případné další akce do 31. 12. 2000.
+4. Dokončit samostatnou archivní rešerši ABS/eBadatelna pro A.M.B., Gummy Pig, Akutní otravu a P.S.; zaznamenat varianty jmen a negativní výsledky.
