@@ -2,15 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 1 – kontrola pravidel po upozornění na neúplný line-up
-- Datum: 2026-12-05
-- Záměr: ověřit, zda metodika vyžaduje rešerši kapel před založením akce.
-- Provedeno: znovu načten `install/seed_research/README.md`, `data/seed-priprava/README.md` a `data/seed-priprava/RESEARCH.md`.
-- Zjištění: pravidla vyžadují zdrojové ověření line-upu, skutečného vystoupení a profilu každé identifikované kapely; neúplné údaje nelze vydávat za dokončenou rešerši.
-- Změny katalogu: žádné.
-- Ověření: text metodiky načten z aktuálního GitHubu.
-- Stav: dokončeno.
-
 ## Krok 2 – kontrola záznamů akcí z roku 1988
 - Datum: 2026-12-05
 - Záměr: zjistit, jaké údaje byly uloženy u festivalu v Černovíru a koncertu na pražském parníku.
@@ -49,3 +40,13 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 
 ## Další krok
 Než se vytvoří nebo upraví jakákoli akce, pokračovat v identifikaci účinkujících pro Černovír 1988 a pražský parník 1988. Pro každou nalezenou kapelu nejprve ověřit identitu, vytvořit její profil a doložit skutečné vystoupení. Teprve poté upravovat line-up a vazby akce.
+
+## Krok 6 – zavedení obnovitelného zápisu a ochrany ID
+- Datum: 2026-12-05
+- Záměr: zabránit tomu, aby přerušení vícesouborového zápisu zanechalo neúplnou entitu, vadný index nebo nesoulad čítače.
+- Provedeno: doplněn transakční postup do `data/seed-priprava/README.md` a `data/seed-priprava/RESEARCH.md`; vytvořen `research/artist-network/WRITE-STATE.json`; trvalé rozhodnutí zapsáno do `REPAIR-LOG.md`.
+- Zjištění: jednotlivé GitHub soubory se ukládají samostatně, proto vícesouborový zápis není atomický. Je nutné evidovat rozpracovanou operaci a po návratu ji nejprve dokončit nebo opravit.
+- Rozhodnutí: nové ID se nejprve rezervuje; při přerušení se nikdy neuvolní ani znovu nepoužije. Nová alokace je zakázána, dokud journal není vyřešen.
+- Změněné soubory: `README.md`, `RESEARCH.md`, `WRITE-STATE.json`, `REPAIR-LOG.md`, `WORK-LOG.md`.
+- Ověření: README commit `c1f1626`, WRITE-STATE commit `2a98b46`, RESEARCH commit `9c2c1fa`, REPAIR-LOG commit `869d6a4`. Následuje zpětné načtení všech pěti souborů.
+- Stav: pravidla a journal zapsány; závěrečná read-back kontrola právě probíhá.
