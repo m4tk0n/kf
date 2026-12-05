@@ -1,57 +1,66 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "modry-tanky-noutonice-debut-event-202603-000015-20261205-19",
+    "transaction_id": "suchdol-hardcore-voknoviny-1988-03-10-entities-20261205-20",
     "prepared_at": "2026-12-05",
-    "operation": "create_month_precision_noutonice_debut_event_from_voknoviny_and_ct_sources",
+    "operation": "create_suchdol_hardcore_event_and_three_complete_band_profiles_from_contemporary_voknoviny",
     "entity_types": [
-      "event",
-      "band"
+      "band",
+      "event"
     ],
     "reserved_ids": {
-      "band": [],
+      "band": [
+        "000026",
+        "000027",
+        "000028"
+      ],
       "venue": [],
       "event": [
-        "000015"
+        "000016"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/event/cz/1988/03/1988-03-xx_000015_modry-tanky-prvni-koncert-noutonice.json",
-      "json/band/cz/m/000024_modry-tanky.json",
-      "json/band/cz/t/000025_tri-sestry.json"
+      "json/band/cz/k/000026_kriticka-situace.json",
+      "json/band/cz/s/000027_suicidal-commando.json",
+      "json/band/cz/p/000028_p-s.json",
+      "json/event/cz/1988/03/1988-03-10_000016_suchdolsky-hardcore-prehlidka-chlivu.json"
     ],
     "index_files": [
+      "json/index/indexb_cz_k.json",
+      "json/index/indexb_cz_p.json",
+      "json/index/indexb_cz_s.json",
       "json/index/indexe_cz_1988.json"
     ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Voknoviny 05, page 3 contemporaneously reports the debut performance of Modry Tanky, followed by Tři sestry and Demoliční četa.",
-      "ČT Bigbit identifies the debut event as March 1988 in Noutonice; exact day and pub name are not given.",
-      "Create event 000015 at month precision, city Noutonice, venue_id=null and descriptive venue_name only; do not invent exact day or venue identity.",
-      "Link Modry Tanky 000024 and Tři sestry 000025; keep Demoliční četa as unresolved mention in lineup_note until its identity is verified.",
-      "Update indexe_cz_1988, counters event 14->15, status events 14->15; no new band or venue ID."
+      "Voknoviny issue 5, page 3, dates the Suchdol hardcore concert to Thursday 10 March and gives lineup order Kritická situace, Suicidal Commando, P.S.",
+      "Create complete band profiles: Kritická situace 000026 (origin E.I.K.), Suicidal Commando 000027 (origin A.W.B.), P.S. 000028.",
+      "Create event 000016 on 1988-03-10, city Praha, venue_id=null and descriptive venue_name 'Koleje v Suchdole (konkrétní kolej nezjištěna)'.",
+      "Lineup all three as performed with billing 1-3. Note that Kritická situace used singer and drummer from P.S. during the set; do not model those temporary musicians as separate band links.",
+      "Update band indexes for K, P, and create S index; update CZ 1988 event index.",
+      "Advance counters bands 25->28 and events 15->16; status completed likewise. No venue IDs."
     ],
     "checklist": {
-      "read_sources": true,
-      "verify_event_not_existing": true,
-      "create_event": true,
-      "update_modry_profile": true,
-      "update_tri_sestry_profile": true,
-      "update_event_index": true,
-      "update_counters": true,
-      "update_status": true,
-      "update_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_repair_log": true,
-      "read_back": true,
-      "final_commit": true
+      "read_voknoviny": false,
+      "verify_band_histories": false,
+      "create_kriticka_situace": false,
+      "create_suicidal_commando": false,
+      "create_ps": false,
+      "create_suchdol_event": false,
+      "update_band_indexes": false,
+      "update_event_index": false,
+      "update_counters": false,
+      "update_status": false,
+      "update_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_repair_log": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "Month-precision event. Exact Saturday and pub name remain unknown. Demoliční četa is mentioned by contemporary source but identity unresolved; do not create or link a band profile.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back verified event 000015 (1988-03-xx, Noutonice) with venue_id=null and descriptive unnamed pub label; Voknoviny contemporary source confirms lineup order Modry Tanky, Tři sestry, Demoliční četa, while CT Bigbit identifies Noutonice and March 1988. Band links 000024 and 000025 resolve and are performed. Demoliční četa remains unresolved in lineup_note without band_id. Event index CZ 1988 contains 000015; counters and status now 25/8/15/0. Profiles 000024 and 000025, research note, checkpoint, WORK-LOG and REPAIR-LOG read back. No new band or venue ID; production import=false."
+    "notes": "All three new band profiles must include full available chronology, lineups in description, discography, aliases and sources. P.S. is the band whose aliases include Pohlavní styk and Práce na silnici; avoid conflating it with later groups using P.S. abbreviation. No new venue because exact dormitory building is unknown."
   },
   "last_completed": {
     "transaction_id": "modry-tanky-noutonice-debut-event-202603-000015-20261205-19",
