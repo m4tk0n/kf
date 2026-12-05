@@ -252,3 +252,14 @@ Zdroje:
 - Lukáš Haberland, *Kapitoly z undergroundu na severní Moravě v letech 1970–1989*, s. 88: https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf
 
 Produkční import neproveden.
+
+
+## Archivní inventář ABS – Obědné 1986
+
+Ve veřejném inventáři Archivu bezpečnostních složek byl nalezen fond **AKR 36 (X. správa SNB), inventární jednotka 1539, karton 208**, regest „Volná mládež – underground“, časový rozsah 1986. Regest jmenuje koncerty nelegálních skupin v Obědném: Povinná slepota z Uničova, Hali Beli z Prahy, „Duševní deprese – Otřes“, Hurvínkova koloběžka, Stará dobrá ruční práce z Přerova a Otřes z Rožnova pod Radhoštěm.
+
+Tento inventární záznam může souviset se svatbou Romana Moravce a Lenky Hudáčkové v Obědném (event **000876**, 8. 11. 1986), ale neuvádí datum ani název konkrétní akce. Proto je jako potvrzená účast na svatbě vedena pouze Hally Belly (v inventáři „Hali Beli“), jejichž vystoupení nezávisle potvrzuje Antonín Mikšík. Povinná slepota a Stará dobrá ruční práce jsou pouze doloženy v Obědném během roku 1986; další jména z regestu se neztotožňují bez přímého ověření.
+
+Zdroj: https://www.abscr.cz/wp-content/uploads/2022/06/A-36-01_INV_web.pdf#page=96. Jde o veřejný inventář, nikoli o přímé prostudování vlastní archivní jednotky. Další krok: vyžádat nebo osobně prostudovat AKR 36, inv. 1539, karton 208.
+
+Produkční import neproveden.
