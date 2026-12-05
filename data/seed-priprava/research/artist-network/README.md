@@ -2191,3 +2191,19 @@ Prověřit koncertní historii Elektrické svině a Absolutního bezedna mimo Ob
 
 ### Další pokračování
 Prověřit koncert Elektrické svině v Bratislavě na Hradě a v Olomouci U Kapličky; ověřit, zda existuje konkrétní datum pro černovírský koncert s Marno Union. Poté rozpracovat koncertní síť Absolutního bezedna a Otřesu a dohledat sestavy Zlínské dlažby.
+
+
+## Ostrov nad Ohří – alternativní přehlídky 1983–1985 (2026-12-05)
+
+- Založen event **000886 – První přehlídka alternativy**, červen 1983, Ostrov nad Ohří. Rozhovor pořadatele Františka Volfa, publikovaný Lukášem Hanzlem, potvrzuje line-up **F.P.B. 000156, Visací zámek 000178 a Abraxas 000549**. Přesný den a konkrétní prostor nejsou doloženy; venue_id zůstává null.
+- Založen event **000887 – Přehlídka rockových skupin**, **6. 10. 1984**, Kulturní dům Ostrov **000077**. Oficiální archiv MCH Bandu uvádí premiéru sestavy a programu „1980rwell“ pod krycím názvem **Alfred Startka**. Retrospektiva Oi Oi Hubert Macháně potvrzuje, že kapela hrála mezi **Babaletem 000558** a **MCH Bandem 000183**. Line-up a pořadí proto obsahují Babalet → Oi Oi Hubert Macháně 000043 → MCH Band.
+- Profil **Hubert Macháně 000043** opraven v chronologii: založení přibližně **1983**, první doložená koncertní aktivita **1984**. Doplněny nahrávky „Ostrov nad Ohří 84“ a živý záznam „Oi! Oi! Hubert Macháně – A64 – F.P.B.“ (1985). Návaznost na festival 1983 je inspirační, nikoli vystoupení.
+- Založen event **000888 – Přehlídka rockových skupin**, **6. 10. 1985**, Kulturní dům Ostrov 000077; potvrzeným účinkujícím je zatím pouze MCH Band 000183. V roce 1985 se ostrovská festivalová řada přejmenovala na Mladou rockovou scénu Ostrov. Nahrávky F.P.B. a Dybbuk z Ostrova 1985 a účast Rádia na ostrovské scéně jsou evidovány jako související stopy, ale nejsou automaticky připsány právě tomuto dni.
+- Aktualizovány profily F.P.B., Visacího zámku, Abraxasu, Babaletu, Oi Oi Hubert Macháně, MCH Bandu a venue 000077; doplněny source dossiers a indexy 1983–1985.
+- ID audit po zápisu: nejvyšší band **000915**, venue **000199**, event **000888**, tour **000007**. V existujícím stromu jsou dvě různé venue s ID **000199** a také kolize venue ID **000196**; jde o starší/souběžnou nekonzistenci mimo tuto větev, kterou nyní neopravujeme ani nemažeme. Event 000879 byl mezitím přidán v jiné větvi; nebyl změněn.
+- Counters sjednoceny na **band 915, venue 199, event 888, tour 7**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Rozlišit nahrávky F.P.B. „Ostrov 1985“ a Dybbuk „Live Ostrov 1985“ vůči přehlídce 6. 10. 1985; line-up doplnit jen při přímém potvrzení.
+2. Prověřit další účinkující ostrovské Mladé rockové scény 1985 (zejména Rádio a případné další kapely) a zachytit rozdíly mezi jednotlivými přehlídkami.
+3. Vrátit se k pražské koncertní síti F.P.B. 1982–1985: Gong, Opatov, Chmelnice a Strahov. Zatím doložené obecné klubové vazby nezakládat jako samostatné koncerty bez data či konkrétního záznamu.
