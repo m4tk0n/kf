@@ -1,0 +1,43 @@
+{
+  "type": "venue",
+  "title": "Unic Club – Bratislava, Mlynská dolina",
+  "url": "https://www.chvm.sk/chvm-rarity/",
+  "domain": "chvm.sk",
+  "reliability": "high",
+  "note": "Historický vysokoškolský klub Unic v Mlynskej doline. CHVM zde vystoupilo v roce 1985. Nezaměňovat s U-Clubem v bunkru pod Bratislavským hradem.",
+  "sources": [
+    {
+      "url": "https://www.chvm.sk/chvm-rarity/",
+      "note": "Přímé svědectví CHVM o koncertu v Unic clube na vysokoškolských internátech v Mlynskej doline."
+    },
+    {
+      "url": "https://fns.uniba.sk/en/study/bachelor-studies/bachelor-study-programmes/study-programmes-in-english/practical-information/entertainment/",
+      "note": "Univerzita Komenského uvádí, že dnešní Unique Club navazuje na čtyřicetiletou tradici klubu dříve známého jako Unic."
+    },
+    {
+      "url": "https://www.bratislavaguide.com/sk/kam-na-drink-v-bratislave",
+      "note": "Rozlišuje Unique Club v Mlynskej doline od U-Clubu v bunkru pod hradem."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000164",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000556",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
