@@ -4,7 +4,7 @@
   "url": "https://www.bandzone.cz/igelitcontingent?at=info",
   "domain": "bandzone.cz",
   "reliability": "primary",
-  "note": "Kapelní životopis popisuje počátky Igelitu, sestavy 1983–1985, demo nahrávky, neúspěšné pokusy o veřejné vystoupení, výslech StB a obnovení pod názvem Igelit & Contingent v roce 2009. Punk.cz uvádí rok vzniku 1983, zatímco katalogové pole na téže stránce uvádí 1984; profil zachovává 1983 jako rok zahájení zkoušení a rozpor výslovně zaznamenává.",
+  "note": "Kapelní životopis popisuje počátky Igelitu, sestavy 1983–1985, demo nahrávky, neúspěšné pokusy o veřejné vystoupení, výslech StB a obnovení pod názvem Igelit & Contingent v roce 2009. Punk.cz uvádí rok vzniku 1983, zatímco katalogové pole na téže stránce uvádí 1984; profil zachovává 1983 jako rok zahájení zkoušení a rozpor výslovně zaznamenává. Doplňující retrospektiva Punk.cz navíc výslovně identifikuje školní předchůdčí skupinu Parazit (nový profil 000669), založenou Pazderou a Šimůnkem.",
   "sources": [
     {
       "url": "https://www.punk.cz/index.asp?menu=602&record=10894",
@@ -40,6 +40,14 @@
         "date",
         "city",
         "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000669",
+      "fields": [
+        "name",
+        "description"
       ]
     }
   ]
