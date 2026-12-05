@@ -1457,3 +1457,18 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.pal
 3. V otevřených identitách 1997 prověřit zejména Artherey, Pro Babalu Aye, Pesticide a historickou identitu Kejvavých koní. Neopakovat již doložené základní hledání; hledat pouze nové nezávislé prameny, plakáty a dobový tisk.
 
 Zdroje pro srpen–prosinec 1997: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.festivaltrutnoff.cz/cs/history ; https://www.pametnaroda.cz/cs/hrabalik-petr-1962?clipId=143740 ; https://www.bojistetrutnov.cz/pronajem ; https://www.brno.cz/documents/20121/2330661/Materi%C3%A1l_38-38.pdf/f4a39568-c5ed-6352-8821-4b4c83b14358?t=1677010360467#page=9 ; https://plexis.ic.cz/koncerty.htm ; https://www.sachsenpunk.de/index_alt.html ; https://deploy.musik-sammler.de/artist/rebel-power/ ; https://www.czechmusic.net/band.php?id=223-Wohnout ; https://www.idnes.cz/kultura/hudba/kapela-wohnout-jsme-veseli-lidi.A_990302_234705_hudba_pch ; https://musicbase.net/scruffa ; https://musicbase.net/the-guide-to-the-wild-years ; https://www.fobiazine.net/redaction_detail/2/marty?page=9 ; https://www.zizka.fob.cz/?p=138 .
+
+
+### Našrot 1998 – leden až únor (eventy 000645–000648)
+- **Beroun, leden 1998 – event 000645:** koncert Našrotu; přesný den, venue a další účinkující nejsou doloženi.
+- **Plzeň, leden 1998 – event 000646:** koncert Našrotu; nezávisle jej potvrzuje archivní popisek fotografie Petra Hrabalika na Paměti národa („Našrot v Plzni“, leden 1998). Přesný den a venue nejsou uvedeny.
+- **Dolní Třebáň, únor 1998 – event 000647:** zábava s Našrot a zmíněným „lidovým orchestrem Fr. Sahuly“. Orchestr je zachován v line-upu jako neidentifikovaný záznam bez band ID; není bez důkazu slučován se Syny výčepu ani jiným projektem Františka Sahuly. Přesný den a venue nejsou doloženy. Datum 14. 2. v primární chronologii označuje natáčení videoklipu Flashbacks v Praze, nikoli automaticky tuto zábavu.
+- **Harrachov, únor 1998 – event 000648:** koncert Našrotu na akci kolem snowboardových závodů. Závody se nakonec nekonaly, koncert však proběhl; event je proto veden jako uskutečněné vystoupení, nikoli jako zrušená akce. Přesný den a venue nejsou doloženy.
+- Aktualizovány profil a source dossier Našrot **000207**, založeny event source dossiers a event index CZ/1998. Žádné nové kapely ani místa nebyly přidány; u lidového orchestru Fr. Sahuly se čeká na nezávislou identifikaci. Counters: band **828**, venue **184**, event **648**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Pokračovat březnem 1998 podle primární chronologie: Praha–Klub 007, Liberec, Pardubice, Frýdek-Místek a Ostrava. U vícedenního víkendu rozlišit jednotlivé koncerty, dohledat přesná data a místa; nepřevádět popis „bezsenný víkend“ na jednu společnou akci.
+2. Následně duben 1998: Kutná Hora s Perpetuum Debile 000821, Havlíčkův Brod s Kejváči a Red Nose 000810 a Chrudim s místní grungeovou skupinou. Ověřit, zda „Kejváči“ označují Kejvavé koně 000822, a identifikovat chrudimskou skupinu pouze při nezávislém dokladu.
+3. Pokračovat květnem 1998 (Kraslice/Suimate, Žďár nad Sázavou, Svitavy/Hypnotic Face) a dále až do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.pametnaroda.cz/cs/hrabalik-petr-1962 .
