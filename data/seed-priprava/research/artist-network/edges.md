@@ -144,7 +144,7 @@ Hloubka se počítá od kořenové kapely P.V.A. po jednotlivých hranách. Cíl
 | E-AM-029 | 4 | C-AM-2012-08-17 | spoluúčinkovala | Minute of Fame | Plzeňská hudba – AM | archivní záznam |
 | E-AM-030 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2013-09-27 | Plzeňská hudba – AM | archivní záznam |
 | E-AM-031 | 4 | C-AM-2013-09-27 | spoluúčinkovala | Fiasko | Plzeňská hudba – AM | archivní záznam |
-| E-AM-032 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2016-10-21 | Plzeňská hudba – AM | sdílený uzel C-PVA-2016-10-21, nezakládat znovu |
+| E-AM-032 | 3 | Adult Misery (AM) | účinkovala na | C-PVA-2016-10-21 | Plzeňská hudba – AM | sdílený kanonický uzel P.V.A./AM |
 | E-MOF-001 | 5 | Minute of Fame | účinkovala na | C-MOF-2010-09-11 | Plzeňská hudba – Minute of Fame | archivní záznam |
 | E-MOF-002 | 6 | C-MOF-2010-09-11 | konal se v | Divadlo pod lampou, Plzeň | Plzeňská hudba | archivní záznam |
 | E-MOF-003 | 5 | Minute of Fame | účinkovala na | C-MOF-2010-10-06 | Plzeňská hudba – Minute of Fame | archivní záznam |
@@ -167,8 +167,8 @@ Hloubka se počítá od kořenové kapely P.V.A. po jednotlivých hranách. Cíl
 | E-VF-004 | 5 | Vipýchaná fčela | účinkovala na | C-VF-2010-08-27 | Plzeňská hudba – Vipýchaná fčela | archivní záznam |
 | E-VF-005 | 6 | C-VF-2010-08-27 | spoluúčinkovala | Delusion | Plzeňská hudba | archivní záznam |
 | E-VF-006 | 6 | C-VF-2010-08-27 | spoluúčinkovala | Mara Jade | Plzeňská hudba | archivní záznam |
-| E-VF-007 | 5 | Vipýchaná fčela | účinkovala na | C-VF-2011-03-26 | Plzeňská hudba – Vipýchaná fčela | sdílený uzel C-TB-2011-03-26-CHUDENICE |
-| E-VF-008 | 6 | C-VF-2011-03-26 | spoluúčinkovala | Taras Bullba | Plzeňská hudba | archivní záznam |
+| E-VF-007 | 5 | Vipýchaná fčela | účinkovala na | C-TB-2011-03-26-CHUDENICE | Plzeňská hudba – Vipýchaná fčela | sdílený kanonický uzel Taras Bullba/Vipýchaná fčela |
+| E-VF-008 | 6 | C-TB-2011-03-26-CHUDENICE | spoluúčinkovala | Taras Bullba | Plzeňská hudba | archivní záznam |
 
 ## Další potvrzené cesty k rozvinutí
 
