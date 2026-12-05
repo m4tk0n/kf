@@ -82,11 +82,118 @@
       "final_read_back": true,
       "final_commit": true
     },
-    "notes": "Research and pre-write audit complete. No entity write has occurred. Previous transaction committed and counters/status agree at 55/11/24/0. Production import=false.",
-    "validation": "Final read-back passed. Active Git tree contains 56 bands, 14 venues, 28 events, 0 tours; counters.json and status.json both match 56/14/28/0. No duplicate active IDs by entity type. New events 000025–000028 parse and have expected MCH Band/Šanov 1 links; unknown venue for Martin remains null. All eight touched indexes parse and contain no duplicate IDs; paths match the created files. MCH Band profile 000055 and Šanov 1 profile 000056 read back. Status was written after the checkpoint, work log, repair log and dossier updates. Production import=false.",
+    "notes": "Recovered a partially written prepared transaction. Git history and fresh read-back confirmed all entity/index writes had already occurred; status.json, checkpoint, WORK-LOG and REPAIR-LOG were updated before the journal was finalized. No ID was reallocated. Production import=false.",
+    "validation": "Fresh read-back verified all 8 entity JSON files and 1 modified band profile; all parse. Event links resolve: 000025→MCH Band 000055/venue 000012; 000026→MCH Band 000055/no venue (source gives only Martin); 000027→MCH Band 000055 + Šanov 1 000056/venue 000013; 000028→MCH Band 000055/venue 000014. All 8 relevant indexes contain each expected entry exactly once with correct relative paths. Counters 56/14/28/0 agree with status.json completed counts. Active Git tree: 56 bands, 14 venues, 28 events, 0 tours; no duplicate IDs within types. No production import.",
     "completed_at": "2026-12-05T14:43:00+01:00"
   },
   "last_completed": {
+    "transaction_id": "mch-band-gorleben-and-international-1985-1989-20261205-28",
+    "completed_at": "2026-12-05T14:46:00+01:00",
+    "entity_ids": [
+      "000056",
+      "000012",
+      "000013",
+      "000014",
+      "000025",
+      "000026",
+      "000027",
+      "000028",
+      "000055"
+    ],
+    "files": [
+      {
+        "path": "json/band/cz/s/000056_sanov-1.json",
+        "blob_sha": "6cee7a20025b400c3d59ebafb6e64145be5e28fe"
+      },
+      {
+        "path": "json/venue/cz/000012_kulturni-stredisko-opatov.json",
+        "blob_sha": "b290d87d2e5cef1ff8478f8cf93a3fa2e4c96688"
+      },
+      {
+        "path": "json/venue/pl/000013_sal-vysoke-skoly-umeleckoprumyslove.json",
+        "blob_sha": "13a43347e7d4c209d64fa6c22c8564c349d417aa"
+      },
+      {
+        "path": "json/venue/dk/000014_den-gra-hal.json",
+        "blob_sha": "b97e8ebdbe41a8fb0841b82465bc75d18bb939c9"
+      },
+      {
+        "path": "json/event/cz/1985/09/1985-09-13_000025_premiera-gorleben.json",
+        "blob_sha": "7b05e6438f2ea15c529d9495e7ad79f7e23f4f3b"
+      },
+      {
+        "path": "json/event/sk/1986/12/1986-12-06_000026_derniere-gorleben.json",
+        "blob_sha": "2d3daa94c93d71721cec9996248ac2cdbfd3616d"
+      },
+      {
+        "path": "json/event/pl/1989/11/1989-11-05_000027_festival-nezavisle-kultury.json",
+        "blob_sha": "d442bb4050b408fec2bcb4550897196ba59a94d0"
+      },
+      {
+        "path": "json/event/dk/1989/12/1989-12-02_000028_permutant-89.json",
+        "blob_sha": "878d8fe9eae543bb6966fc6186c43b5bca23bcaa"
+      },
+      {
+        "path": "json/band/cz/m/000055_mch-band.json",
+        "blob_sha": "8d47e4bad9ebe0b2d3aec8291e534688d2e80421"
+      },
+      {
+        "path": "json/index/indexb_cz_s.json",
+        "blob_sha": "bbc942405f9ac40287664a226d10979d867bfbac"
+      },
+      {
+        "path": "json/index/indexv_cz.json",
+        "blob_sha": "09bf527d34381d0afc2d4cf85cb191b45cfc2919"
+      },
+      {
+        "path": "json/index/indexv_pl.json",
+        "blob_sha": "5e1bcf17b49c46de63628f861f4e9cbc426e99d8"
+      },
+      {
+        "path": "json/index/indexv_dk.json",
+        "blob_sha": "7c8f7ea76327661108d4e02a8397428371d99a3c"
+      },
+      {
+        "path": "json/index/indexe_cz_1985.json",
+        "blob_sha": "baab69ff497095c81a1993f355e330ea5fe17895"
+      },
+      {
+        "path": "json/index/indexe_sk_1986.json",
+        "blob_sha": "7fd3f5c76b90b7ab44f1c475c129672ce79383d1"
+      },
+      {
+        "path": "json/index/indexe_pl_1989.json",
+        "blob_sha": "88fc11edab22322157bfe8e346b3e1aa70740da1"
+      },
+      {
+        "path": "json/index/indexe_dk_1989.json",
+        "blob_sha": "fb4271acd79413e152f721f0b5e198b42562f662"
+      },
+      {
+        "path": "counters.json",
+        "blob_sha": "82f96e122d1f978053b4ffe124455fe2906aa72b"
+      },
+      {
+        "path": "status.json",
+        "blob_sha": "0e3c7c51036369c2a9ac37d549f3e0fc140e64fa"
+      },
+      {
+        "path": "research/artist-network/README.md",
+        "blob_sha": "7b153820f960d9e381954e27b72df232f400aa9a"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "2efd2a1f2435da9833d479bda79ef242b5e93662"
+      },
+      {
+        "path": "research/artist-network/REPAIR-LOG.md",
+        "blob_sha": "3f53e47110ef87b11e62a5c6d41bb75d092c2743"
+      }
+    ],
+    "validation": "Fresh read-back verified all 8 entity JSON files and 1 modified band profile; all parse. Event links resolve: 000025→MCH Band 000055/venue 000012; 000026→MCH Band 000055/no venue (source gives only Martin); 000027→MCH Band 000055 + Šanov 1 000056/venue 000013; 000028→MCH Band 000055/venue 000014. All 8 relevant indexes contain each expected entry exactly once with correct relative paths. Counters 56/14/28/0 agree with status.json completed counts. Active Git tree: 56 bands, 14 venues, 28 events, 0 tours; no duplicate IDs within types. No production import."
+  },
+  "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
+  "previous_last_completed": {
     "transaction_id": "mch-band-gorleben-and-international-1985-1989-20261205-28",
     "completed_at": "2026-12-05T14:43:00+01:00",
     "entity_ids": [
@@ -178,125 +285,5 @@
       }
     ],
     "validation": "56/14/28/0; counters/status agree; no duplicate IDs; all new indexes and links verified; production import=false."
-  },
-  "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first.",
-  "previous_last_completed": {
-    "transaction_id": "hradek-1988-extended-lineup-and-hudebni-hluch-20261205-24",
-    "completed_at": "2026-12-05",
-    "entity_ids": [
-      "000030",
-      "000031",
-      "000032",
-      "000033",
-      "000034",
-      "000035",
-      "000036",
-      "000037",
-      "000020",
-      "000021"
-    ],
-    "files": [
-      {
-        "path": "json/band/cz/g/000030_gumovej-knedlik.json",
-        "blob_sha": "a66122f3681f11a03ddb371fb8e0631fac4db922"
-      },
-      {
-        "path": "json/band/cz/h/000031_hudebni-hluch.json",
-        "blob_sha": "de526f37cd9d91ee143df3d92ffcc23acc770ee6"
-      },
-      {
-        "path": "json/band/cz/k/000032_kmitaci-adapter.json",
-        "blob_sha": "a5556ff51978518476280a4a99957364b5199ea5"
-      },
-      {
-        "path": "json/band/cz/n/000033_nasrot.json",
-        "blob_sha": "827cf46c4f320a4a2dfd2131582fd12384019f85"
-      },
-      {
-        "path": "json/band/cz/n/000034_nase-ziti-visi-na-vlasku.json",
-        "blob_sha": "83275ea9a39a6d64c0b2b4eb8da2db6ef397e74d"
-      },
-      {
-        "path": "json/band/cz/z/000035_zare.json",
-        "blob_sha": "9585ba6bda315803d4f3d10585d9c1aa149cd4cf"
-      },
-      {
-        "path": "json/band/cz/k/000036_krecovy-zily.json",
-        "blob_sha": "03bbcd68481164c8924953398399f68c7d98f996"
-      },
-      {
-        "path": "json/band/cz/m/000037_maama.json",
-        "blob_sha": "f6785f80d1a7f78ad38431dbba48afd9642b677a"
-      },
-      {
-        "path": "json/band/cz/n/000029_naterova-hmota.json",
-        "blob_sha": "dbfb39a163894a124d0b14a6899a893c28485b4d"
-      },
-      {
-        "path": "json/event/cz/1988/05/1988-05-xx_000020_undergroundova-akce.json",
-        "blob_sha": "24ac684322ba95e272bf3283500ec1f337eddf72"
-      },
-      {
-        "path": "json/event/cz/1986/xx/1986-xx-xx_000021_koncert-hudebniho-hluchu.json",
-        "blob_sha": "884671a7b5ce1346582198c80afe21f8fdb0a669"
-      },
-      {
-        "path": "json/index/indexb_cz_g.json",
-        "blob_sha": "68edc68ab9407ae85e63832a7f4b0f0e04b488c6"
-      },
-      {
-        "path": "json/index/indexb_cz_h.json",
-        "blob_sha": "30579022a1d2b400f255dc8133b92ccb60a8b593"
-      },
-      {
-        "path": "json/index/indexb_cz_k.json",
-        "blob_sha": "b5721e884938361656128481dd92171da3718d98"
-      },
-      {
-        "path": "json/index/indexb_cz_m.json",
-        "blob_sha": "ac811fe15e9a5636db3fb3f11aa4ec6ccd3e24e2"
-      },
-      {
-        "path": "json/index/indexb_cz_n.json",
-        "blob_sha": "e9fd6449a089fc39306996896576f0b29349519c"
-      },
-      {
-        "path": "json/index/indexb_cz_z.json",
-        "blob_sha": "fe4d1157354bb884e3fd1dfc6a1b1b47b10f3485"
-      },
-      {
-        "path": "json/index/indexe_cz_1986.json",
-        "blob_sha": "7a72ee77bfc5f8df3cbdbe5ed5aed15caf04ceb3"
-      },
-      {
-        "path": "json/index/indexe_cz_1988.json",
-        "blob_sha": "b8747ea73b69984c2e2c35f89ebeebcc37325a29"
-      },
-      {
-        "path": "counters.json",
-        "blob_sha": "2a0aff0480cd15ccaf97aa4d533316f01b4a457f"
-      },
-      {
-        "path": "status.json",
-        "blob_sha": "75e079d14c7bef5f25a76aeed2fc3bd91cbabd4c"
-      },
-      {
-        "path": "research/artist-network/README.md",
-        "blob_sha": "88f467aa0e5a886864c1bea2e8abc2ea88bc9cd6"
-      },
-      {
-        "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "ce6ce0772671ef57bb14f284ec9df8a20ba7ec00"
-      },
-      {
-        "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "4037fca06cc851f46edb1b441743c8af8ffaa89a"
-      },
-      {
-        "path": "research/artist-network/naterova-hmota-hradek-1988-network.md",
-        "blob_sha": "9abd9216f18ac85538909b319196356be17cbaaa"
-      }
-    ],
-    "validation": "Read-back passed; counters/status 37/9/21/0; no duplicate IDs; production import=false."
   }
 }
