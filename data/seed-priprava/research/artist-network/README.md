@@ -1282,3 +1282,20 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 1. Ověřit dochovaný záznam **Live Alcoholic Bootleg** (duben 1993, Našrot + Gnu, Klub 007) – dohledat, zda lze získat přesnější datum, celý line-up nebo původní nahrávku.
 2. Prověřit další koncerty Gnu v letech 1993–1999 a jejich skutečné propojení s OTK, Mud Pies a Slut; rozlišovat inspirace, společné koncerty a personální vazby.
 3. Pokračovat historickou sítí Slut 1997–2000 a návazností na Mud Pies/OTK pouze na základě konkrétních dokladů.
+
+
+## Scrape 'n' Bastards – Belmondo a personální větev Slut (2026-12-05)
+
+- Primární historie Našrotu uvádí účast na HC festivalu Scrape 'n' Bastards v Praze-Belmondu v oddílu leden–únor 1995. Přesný den není doložen; event 000607 proto používá pouze rok 1995. Potvrzený line-up v rozsahu jmenovaném pramenem: Našrot 000207, Slut 000766, Mud Pies 000797, M.A.C. OF MAD 000799 a OTK 000798. Zdroj zmiňuje také La Garrapata a další kapely; La Garrapata zůstává identitně nerozřešená, proto není propojena s domnělým profilem.
+- Založen historický venue Belmondo 000179. Podklad Prahy 3 jej lokalizuje do podzemních prostor Švehlovy koleje; kronika Brutus uvádí provoz klubu v letech 1994–1997.
+- Mud Pies 000797: pražský rap-hardcore, vznik jaro 1993. Zakládající členové Petr Víšek a Jan Hladík, dále Radek Vondráček a Jan Žalud. První koncert září 1993 na 007; demo On The Bamb"o"ski (1993), kazeta Kurt Konrád 94 (1994), rozpad během přípravy CD v roce 1995. Profil a source dossier vycházejí z profilu kapely na Bandzone.
+- OTK 000798: pražská alternativní/noise-rocková skupina založená roku 1988 na Hanspaulce. Baskytarista Jan Žalud po odchodu ze Slut později působil v OTK; databáze UMDMUSIC uvádí jeho příchod přibližně v březnu 1997. Přesné datum přechodu zůstává přibližné.
+- M.A.C. OF MAD 000799: pražský industriální/metalový projekt vzniklý roku 1993 přejmenováním a vývojem Střední Evropy; doloženo oficiálním archivem kapely a dobovým Metal Breath. Přidán úplný profil a source dossier.
+- Aktualizován profil a source dossier Slut 000766 o odchod Jana Hladíka do Mud Pies a pozdější působení Jana Žaluda v OTK. Personální historie zůstává v popisech, bez samostatného pole members.
+- Založeny event a source dossier 000607, venue a source dossier 000179, profily a source dossiers kapel, indexy CZ/M, CZ/O, CZ venue a CZ/1995. Counters: band 799, venue 179, event 607, tour 4. Produkční import neproveden.
+- Zdroje: https://www.nasrot.cz/page/historie-1992-1996/s44.aspx ; https://bandzone.cz/mudpies ; https://bandzone.cz/slut?at=info ; https://www.silver-rocket.org/kapely/otk ; https://www.hudebniskupiny.cz/otk ; https://www.umdmusic.com/default.asp?Lang=Czech&Umd=H12278 ; https://macofmad.com/ ; https://metalbreath.cz/PDF/MB%2031.pdf#page=23 ; https://www.praha3.cz/getFile/id%3A923860/RMC_2014_0880.pdf#page=7 ; https://brutusrock.cz/200812.htm .
+
+### Další přesné pokračování
+1. Ověřit přesný den Scrape 'n' Bastards a identitu La Garrapata; nehledat nový event bez dalšího pramene.
+2. Pokračovat personálními a koncertními vazbami Mud Pies, Slut a OTK do konce roku 2000; oddělit personální propojení od společných koncertů.
+3. Projít Našrot 1995–1996: Scrape 'n' Bastards už je event 000607; navazovat na 4 Maniacs Tour a další doložené akce bez duplicit.
