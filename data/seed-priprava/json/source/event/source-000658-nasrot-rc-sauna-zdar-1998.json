@@ -1,0 +1,40 @@
+{
+  "type": "event",
+  "title": "Našrot – RC Sauna, Žďár nad Sázavou, květen 1998",
+  "url": "https://www.nasrot.cz/page/historie-2006-2008/s47.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_video_archive_and_primary_artist_chronology",
+  "note": "Primární chronologie uvádí koncert Našrotu ve Žďáře nad Sázavou v květnu 1998. Archivní popisky tří videí z května 1998 uvádějí RC Sauna a kameru Milana Bárty. Přesný den a další účinkující nejsou doloženi.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000658",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000185",
+      "fields": [
+        "name",
+        "address",
+        "city"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a další účinkující nejsou doloženi."
+  ]
+}
