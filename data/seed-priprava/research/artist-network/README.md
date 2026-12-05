@@ -2223,3 +2223,14 @@ Prověřit koncert Elektrické svině v Bratislavě na Hradě a v Olomouci U Kap
 
 ### Další pokračování
 Prověřit další Chromkovy akce v Dubčanech (1986), U Potoka v Mariánském údolí (1987), Na Pile a U Kaple v Olomouci (1988–1989) a na parníku Vltava (1987). Zvlášť ověřit, zda existují samostatné line-upy a zda se některé akce již nevyskytují pod jinými názvy v event indexech.
+
+
+## Chromkův parník na Vltavě (2026-12-05)
+
+- Založen event **000881 – podzemní koncert na parníku po Vltavě**, Praha, rok **1987**. Paměť národa ve videozáznamu potvrzuje Tři sestry **000223**; Musicbase v profilu Jaroslava Chromka uvádí také Starou dobrou ruční práci **000229**.
+- Konkrétní plavidlo není doloženo, proto event nemá venue_id a není sloučen s Parníkem Vltava **000148**, který je potvrzen pro jiný koncert 6. 7. 1985 (event 000878).
+- Fotografie na profilu Paměti národa mají popisky „koncert na parníku v Praze v roce 1988“. Není jisté, zda jde o stejnou akci chybně datovanou, nebo další plavbu; fotografická stopa zůstává samostatně nevyřešená.
+- Counters: **band 916, venue 199, event 881, tour 7**. Produkční import neproveden.
+
+### Další pokračování Chromkovy sítě
+Dohledat samostatné line-upy a případné přesnější termíny pro Dubčany 1986, U Potoka v Mariánském údolí 1987, Na Pile a U Kaple v Olomouci 1988–1989. Prověřit, zda existuje druhý koncert na parníku v roce 1988, a nezaměňovat jej s eventem 000881 ani s punkovým parníkem 000878 z roku 1985.
