@@ -201,3 +201,28 @@ Pro tuto dávku nebyla provedena přímá rešerše v eBadatelně ABS ani ve jme
 - ID **000873** patří Festivalu Jana Soldána v Libině v roce 1985. Samostatný eventový JSON pro Kilashica Band v Oskavě 1987 byl proto odstraněn a jeho položka vyřazena z indexu 1987.
 - Fotografie a popisek Kilashica Bandu v Oskavě 1987 zůstávají doloženy v profilu Brix Bar Bandu 000900 a v rešeršních poznámkách. Nový event lze založit až s dalším volným ID po kontrole counters.
 - Counters: band 906, venue 198, event 873, tour 7. Produkční import neproveden.
+
+
+## Brix Bar Band a Oskava 1985–1987 (2026-12-05)
+
+### Třemešek 18. května 1985
+Paměť národa a diplomová práce Lukáše Haberlanda potvrzují datum 18. 5. 1985, louku u domu Antonína Ďuriše a přibližně 200 návštěvníků. Hudební program tvořili Výtah pro 4 osoby, Brix Bar Band (na nahrávce „Uničov 85“ uveden jako Invalid), Vojenská divize Ministerstva vnitra / Divize MV, Křečový žíly a folkař Roman Morocz. Po policejním zásahu se akce přesunula na zahradu domu a následovala hra Zdeňka Dudky „Panychida za lidstvo“. Dřívější datum 2. 5. bylo chybné: vycházelo pouze z narozenin Antonína Mikšíka, nikoli z data festivalu.
+
+### Oskava – tři malé festivaly v roce 1985
+Jan Soldán ve svědectví Paměti národa uvádí tři menší tajné festivaly na zahradě bývalého mlýna, kde dočasně bydlel u Jaroslava Bílka a jeho rodiny. Jmenuje Posádkovou hudbu Marného Slávy, Dvě hodiny pohromadě, Bílkovy myši a Pod hladinou. Fotografie Rostislava Zapletala výslovně zachycuje Dvě hodiny pohromadě na tajném festivalu v Oskavě v roce 1985. Fotografie a popisek u Jaroslava Hýbnera datují vystoupení divadelního souboru Hurvínkova koloběžka na Bílkově statku do podzimu 1985. Proto byl založen jediný konkrétně doložený event **000875** (podzim 1985); do jeho line-upu nebyly přeneseny kapely, u nichž zdroje neurčují, na kterém ze tří festivalů hrály. Přesná lokalita zahrady a vztah ke statku Janka Soldána 000086 zůstávají neověřené.
+
+### Kilashica Band – Oskava 1987
+Fotografický popisek v profilu Jaroslava Klíče dokládá Kilashica Band na tajném rockovém festivalu v Oskavě v roce 1987. ČT Bigbít uvádí Kilashica Band jako alias Brix Bar Bandu 000900. Event byl kvůli kolizi ID oddělen od festivalu Jana Soldána v Libině 1985: Libina zůstává **000873**, Oskava 1987 má unikátní ID **000874**.
+
+### Personální chronologie
+Diplomová práce Lukáše Haberlanda uvádí, že Brix Bar Band vznikl v Libině kolem roku 1982 a první koncert odehrál v roce 1983. U Janka Soldána zůstává rozpor: ČT Bigbít jej popisuje jako zpěváka pozdější sestavy kolem roku 1987, zatímco jeho vlastní svědectví uvádí, že v Brix Bar Bandu působil už od šestnácti let. Bez dalšího pramene nelze rozhodnout, zda šlo o časný vstup a pozdější návrat.
+
+### Zdroje
+- Paměť národa – Antonín Mikšík: https://www.pametnaroda.cz/cs/miksik-antonin-20180208-0
+- Paměť národa – Jan Soldán: https://www.pametnaroda.cz/cs/soldan-jan-20170703-0
+- Paměť národa – Jaroslav Hýbner: https://www.pametnaroda.cz/cs/hybner-jaroslav-1963
+- Paměť národa – Rostislav Zapletal: https://www.pametnaroda.cz/cs/zapletal-rostislav-1961
+- ČT Bigbít – Brix Bar Band: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2867-brix-bar-band/
+- Lukáš Haberland, *Kapitoly z undergroundu na severní Moravě v letech 1970–1989*: https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf
+
+Produkční import neproveden.
