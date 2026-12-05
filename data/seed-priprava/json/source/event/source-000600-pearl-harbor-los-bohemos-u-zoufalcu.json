@@ -1,0 +1,47 @@
+{
+  "type": "event",
+  "title": "Pearl Harbor + Los Bohemos – U Zoufalců, 22. 6. 1993",
+  "url": "https://trust-zine.de/misc/backissues/Trust-040.pdf#page=18",
+  "domain": "trust-zine.de",
+  "reliability": "contemporary_tour_ad_and_event_archive",
+  "note": "Dobová reklama X’N’O v TRUST č. 40 uvádí Pearl Harbor, podporu švédských Los Bohemos a pražský termín 22. 6. 1993 s OCR podobou místa „Ousofalou“. Concert Archives eviduje téhož dne Pearl Harbor / Los Bohemos v existujícím klubu U Zoufalců; shoda data, města i fonetického přepisu místa podporuje identifikaci. Koncert je proto veden jako performed a venue 000116 je znovu použito.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000600",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000116",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000793",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000794",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný denní rozpis setů a pořadí účinkujících nejsou doloženy."
+  ]
+}
