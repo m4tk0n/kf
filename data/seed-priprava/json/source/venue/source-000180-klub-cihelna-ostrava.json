@@ -1,0 +1,34 @@
+{
+  "type": "venue",
+  "title": "Klub Cihelna – Ostrava-Přívoz",
+  "url": "https://www.ostrava.cz/cs/o-meste/prezentace/tiskoviny/archiv-2000-2006/ostravska-radnice-2000-2006/c-documents-and-settings-krzyzankovavl-plocha-plone-foto-or-archiv-2000-2006-or200102.pdf/at_download/file#page=11",
+  "domain": "ostrava.cz",
+  "reliability": "municipal_publication_and_concert_archive",
+  "note": "Městský zpravodaj uvádí bývalý rockový klub Cihelna na Mariánskohorské ulici č. 29 v Ostravě-Přívoze. Oficiální archiv MCH Bandu opakovaně uvádí Klub Cihelna Ostrava v letech 1991–1997, včetně května 1995. Primární archiv Našrotu potvrzuje koncert v ostravské Cihelně v listopadu 1995.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000180",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000610",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "tour_id"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den koncertu Našrotu v listopadu 1995 není doložen.",
+    "Další účinkující na koncertu nejsou uvedeni."
+  ]
+}
