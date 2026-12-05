@@ -2725,3 +2725,16 @@ Ověřit sedm jmen z Klikotoče a rozlišit je od širšího regestu ABS 1539 a 
 3. Rozšířit Elektrickou svini přes Vlnobytí ’83, Vlnobytí ’88, samostatný Černovír 1983 a Chotěnice 1989.
 4. Rozšířit Absolutní bezedno přes narozeniny Romana Oravce 1986 a Chromkův první undergroundový festival v Dělnickém domě Černovír v prosinci 1986; prověřit Klikoroh a Moderní dobu.
 5. Ověřit další historii a ABS/eBadatelnu u Zlínské dlažby a Otřesu; nezaměňovat „Otřes“ s „Duševní deprese – Otřes“.
+
+
+## Další dokončená rešerše – Kamenec a Antirockfest 86 (před zápisem)
+
+- **Kamenec u Rožnova 1986**: ČT Bigbít – Hally Belly uvádí na jedné akci v Kamenci Hally Belly, Starou dobrou ruční práci, Posádkovou hudbu Marného Slávy, Orchestr Bissext a Hudební hluch. VONS/INFOCH 17/1987 potvrzuje Hudební hluch v Rožnově v roce 1986; USTR dokládá video Orchestru Bissext z Kamence 1986. Větev se proto připojí k eventu 000021, bez vytváření druhého eventu; den a konkrétní venue zůstávají neznámé.
+- **Antirockfest 86 – Statek Janka Soldána, Oskava**: svědectví Jana Soldána potvrzuje akci a uvádí MCH Band (pro daný den oznámený jako Extempore), program Gorleben, Posádkovou, Orchestr Bissext, Hally Belly a Otakara Veverku. Nasrot doplňuje Křečové žíly. MCH archiv uvádí 21. 6. 1986, profil Jana Soldána 24. 6. a ČT Bigbít u debutu Orchestru Bissext červenec; event bude proto veden pouze rokem 1986, dokud se rozpor nevyřeší.
+- Gorleben je program/nahrávka MCH Bandu, ne samostatná kapela. Extempore je jednorázové označení MCH Bandu pro dané vystoupení. Otakar/Ota Veverka je osoba; Vlasta Marek měl přednášku, ne kapelní vystoupení.
+- Nové profily: Orchestr Bissext (dřívější É Ucho Debil Accord Band, jedna identita) a MCH Band. Nové místo: Statek Janka Soldána, Oskava u Uničova. Kamenec a statek jsou dvě různé lokality.
+- Counters před zápisem: 53/10/23/0. Volná ID: band 000054–000055, venue 000011, event 000024.
+
+### Další krok
+
+Založit Orchestr Bissext 000054, MCH Band 000055, Statek Janka Soldána 000011 a Antirockfest 86 event 000024. Rozšířit event 000021 o potvrzenou sestavu z Kamence. Poté pokračovat pětihopově přes program Gorleben/MCH Band a starší vazby obou kapel.
