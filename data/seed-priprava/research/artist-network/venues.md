@@ -32,6 +32,22 @@ Názvy míst jsou zachovány tak, jak je uvádí pramen. Stejná obec ani podobn
 | V-PINK-PANTHER | Pink Panther Pub | Plzeň | Taras Bullba – 20. 12. 2025 | archivní název |
 | V-MATRIX | Matrix-open air | Stříbro | Taras Bullba – 20. 8. 2010 | open-air lokalita, přesná identita ověřit |
 
+| V-ZALUZI-KD | kulturní dům | Záluží | Adult Misery, Minute of Fame, SPZ 06-05, Vipýchaná fčela – 18. 9. 2010; Adult Misery a další kapely – 27. 11. 2010 | archivní název, obec/objekt ověřit |
+| V-ABSOLUT | Absolut bar | Stříbro | Vipýchaná fčela – 27. 8. 2010 | archivní název |
+| V-SPORTBAR-PATRIOT | Sport bar Patriot | Domažlice | Minute of Fame – 8. 10. 2010 | archivní název |
+| V-SPORTBAR-CLUB | Sport bar Club | Tachov | Minute of Fame – 5. 3. 2011; Vipýchaná fčela – 16. 10. 2010 | ověřit identitu provozovny |
+| V-ROCK-STAR | Rock Star | Stříbro | Adult Misery – 20. 5. 2011; SPZ 06-05 – 24. 7. 2010 | opakovaná identita dle archivu |
+| V-MATRIX-CLUB | Matrix | Stříbro | SPZ 06-05 a Vipýchaná fčela – leden 2011 | nezaměňovat automaticky s Matrix-open air |
+| V-ROCK-PUB-POHODA | Rock pub Pohoda | Klatovy | Adult Misery – 19. 2. a 16. 4. 2011 | archivní název |
+| V-KASINO | Kasíno | Rokycany | Adult Misery – 4. 2. 2011 a 24. 2. 2012 | archivní název |
+| V-LESANKA | Restaurace Lesanka | Třemošná | Adult Misery – 3. 12. 2011 | archivní název |
+| V-ALBION | Restaurace Albion | Třemošná | Adult Misery – 17. 3. 2012 | archivní název |
+| V-LETNI-PARKET-BOWLING | Letní parket u bowlingu | Tachov | Adult Misery – 17. 8. 2012; další festivaly | ověřit přesnou lokalitu |
+| V-PLZEN-NO-LIMIT | Music club No Limit | Holýšov | Adult Misery – 12. 11. 2011 | archivní název |
+| V-HOTEL-MORGI | U Morgiho / U Morgiho | Tachov | Vipýchaná fčela – 11. 12. 2010 a 15. 1. 2011 | pravopis názvu a identitu ověřit |
+| V-KOUZELNA-KRAJINA | Kouzelná krajina | Bor u Tachova | Vipýchaná fčela – 25. 12. 2010 | archivní název |
+| V-SPORTAREAL-DOBRIC | sportovní areál | Dobříč | opakované koncerty Adult Misery 2011–2015 | generický název; místo neidentifikováno |
+
 ## Otevřené kontroly
 
 1. Doplňovat přesné adresy jen z důvěryhodných archivů, mapových/klubových profilů nebo dobových plakátů.
