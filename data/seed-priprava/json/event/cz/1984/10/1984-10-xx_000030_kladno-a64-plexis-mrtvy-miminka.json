@@ -1,0 +1,62 @@
+{
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "type": "event",
+  "id": "000030",
+  "title": "Koncert A 64, Plexis a Mrtvých miminek",
+  "date": "1984-10-xx",
+  "start_date": "1984-10-xx",
+  "end_date": "1984-10-xx",
+  "country": "CZ",
+  "city": "Kladno",
+  "venue_id": null,
+  "venue_name": "Divadelní klub",
+  "lineup": [
+    {
+      "band_id": "000060",
+      "name": "A 64",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000058",
+      "name": "Plexis",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000057",
+      "name": "Mrtvý miminka",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "lineup_note": "Říjnové vystoupení v Kladně v Divadelním klubu. ČT Bigbít výslovně uvádí Mrtvá miminka na posledním koncertě A 64 v Kladně v říjnu 1984 a také účast Plexis; profil Plexis nezávisle uvádí koncert v Kladně s A 64. Přesný den není znám. Tento záznam není slučován s pozdějším kladenským vystoupením A 64 datovaným Punk.cz na 2. 11. 1984. Venue_id zůstává null, protože přesná historická identita a adresa Divadelního klubu nebyla ověřena.",
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2666-mrtvy-miminka",
+      "note": "ČT Bigbít: Mrtvá miminka vystoupila v říjnu 1984 na posledním koncertě A 64 v Kladně; společně s nimi hráli Plexis."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2665-plexis",
+      "note": "ČT Bigbít: Plexis odehráli v roce 1984 neoficiální koncert v Kladně mimo jiné s A 64."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/3-a-64/",
+      "note": "ČT Bigbít: A 64 měla na podzim 1984 dva koncerty, včetně Kladna."
+    },
+    {
+      "url": "https://www.punk.cz/index.asp?menu=3&record=9696",
+      "note": "Punk.cz: říjnový soukromý večírek Plexis v kladenském Divadelním klubu; samostatně popisuje pozdější vystoupení A 64 2. 11. 1984."
+    }
+  ]
+}
