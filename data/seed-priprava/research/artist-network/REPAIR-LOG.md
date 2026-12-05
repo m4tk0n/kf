@@ -18,8 +18,8 @@ Tento soubor je trvalý pracovní registr integrity a pokračování výzkumu. K
 
 ### K opravě / k dalšímu auditu
 
-- Provést úplný průchod všemi event soubory v Git tree a ověřit, že žádné dva různé event soubory nemají stejné event ID. Starší audit označil 000579, 000458–000459, 000452–000454 a 000548–000550; pozdější zápis tvrdí, že byly opraveny. Při tomto běhu byly ověřeny konkrétně jen skupiny 000893–000901, ne celý strom. Do úplného auditu je stav starších ID **předběžně uzavřený, nikoli nově znovu ověřený**.
-- Po úplném průchodu ověřit, že každý event index odkazuje na existující soubor, každý event soubor je uveden právě v odpovídajícím indexu a source dossier ukazuje na správné entity.
+- Starší kolize event ID 000579, 000458–000459, 000452–000454 a 000548–000550 byly znovu prověřeny samostatným hledáním přes přesné číselné prefixy souborů. Pro každé z těchto ID byl nalezen právě jeden event soubor; starší duplicity jsou tedy **znovu ověřeny jako opravené**. Vyhledávání může vracet falešné shody z obsahu jiných souborů, proto se počítají jen skutečné event cesty s daným ID v názvu.
+- Zbývá úplná kontrola obousměrné integrity event indexů (index → soubor a soubor → právě jeden index) a ověření všech source dossier po přečíslování historických eventů a venue.
 - Zkontrolovat stejné typové kolize u band, venue a tour; křížové shody mezi různými typy nehlásit jako chybu.
 - Zkontrolovat všechny source dossier po přečíslování historických eventů a venue; neodstraňovat důkazní soubory bez předchozího sloučení obsahu.
 
