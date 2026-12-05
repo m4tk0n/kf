@@ -119,3 +119,13 @@ Zdroj: https://musicbase.net/f-p-b
 - Na stejné straně následuje samostatná rubrika „Píseň měsíce“ věnovaná Staré dobré ruční práci. Samotné umístění této rubriky v recenzi Rockfestu není důkazem, že kapela na festivalu vystoupila; žádná eventová vazba se nevytváří.
 
 Zdroj: Lidové noviny, květen 1988, č. 5, s. 19, „Rockfest ’88“, Jan Samson: https://files.scriptum.cz/scriptum/lidove-noviny/lidove-noviny_1988_05_ocr.pdf#page=19
+
+## Modrý tanky – upřesnění prvního vystoupení a rozpor u druhého (2026-12-05)
+
+- Nový zdroj: recenze reedice „Všechno je špatně, zpátky na stromy“ na Fobiazine (21. 11. 2023). Autor uvádí, že Modrý tanky na Rockfestu 1988 vystoupily dvakrát: první set v pátek, krátce před přerušením koncertu z technických důvodů; druhý set v neděli v rámci bloku „Jen pro ten dnešní den“.
+- Páteční datace první účasti odpovídá oficiálnímu plakátu: pátek 1. 4. 1988, Malý sál, Tvrdé jádro. Proto byl první set připojen k existujícímu eventu 000006 jako `performed`, s `billing=null`, protože Modrý tanky na dochovaném plakátu uvedeny nejsou.
+- U druhého setu je rozpor: Fobiazine uvádí neděli 3. 4., ale plakát na straně 175 publikace ÚSTR přiřazuje blok „Jen pro ten dnešní den“ k sobotě 2. 4. Samostatný nedělní rozpis na plakátu není. Dokud nebude nalezen další pramen, druhý set zůstává bez eventové vazby; nový event 3. 4. se nezakládá.
+- ČT Bigbít nezávisle potvrzuje dvě vystoupení v dubnu 1988 v rámci Tvrdého jádra, první přerušené poruchou aparatury a druhé úspěšnější. Fobiazine tak doplňuje přesnou páteční dataci prvního setu, ale nedělní datum druhého vyžaduje ověření.
+- Aktualizovány profily Modrých tanků 000024 a event 000006. Nebylo přiděleno nové ID; indexy a čítače se neměnily.
+
+Zdroj: Fobiazine, „MODRÝ TANKY – Všechno je špatně, zpátky na stromy“, 21. 11. 2023: https://www.fobiazine.net/article/13583/modry-tanky-vsechno-je-spatne-zpatky-na-stromy
