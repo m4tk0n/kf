@@ -1653,3 +1653,19 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
 5. Pokračovat chronologicky do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.idnes.cz/kultura/hudba/letni-hudebni-festivaly-leti.A_990715_171218_hudba_and ; https://plexis.ic.cz/clanky.htm ; https://www.ceskatelevize.cz/specialy/bigbit/kalendarium/kapely/2665-plexis/ .
+
+
+### Našrot 1999 – červen a září (eventy 000681–000684)
+- **Havlíčkův Brod–RC Vagon, 3. 6. 1999 – event 000681:** Faunovo Odpoledne, Primitiv Plebs **000850**, The Pictures a Dechová Cvičení **000849**. Záznam pochází z archivu pořadatele Cecek Records. Faunovo Odpoledne a The Pictures zůstávají bez bezpečné identifikace. Tato akce není koncertem Našrotu; rozšiřuje síť přes Dechová Cvičení.
+- **Jihlava, září 1999 – event 000682:** samostatný koncert Našrotu; přesný den a venue nejsou doloženy.
+- **Ostrava, září 1999 – event 000683:** samostatný koncert Našrotu; přesný den a venue nejsou doloženy.
+- **Havlíčkův Brod–RC Vagon, září 1999 – event 000684:** domácí koncert Našrotu s Nonsense **000848**, Funny Hippos (PL) **000847** a Dechovými Cvičeními **000849**. Funny Hippos působili ve Vratislavi v letech 1994–1999; Nonsense vznikli roku 1995 ve Velkém Meziříčí a začínali hardcorovým zvukem; Dechová Cvičení jsou místní bigbít punková skupina.
+- Založeny profily Funny Hippos **000847**, Nonsense **000848**, Dechová Cvičení **000849** a Primitiv Plebs **000850**; založeno venue **RC Vagon 000186**, adresa 5. května 817, Havlíčkův Brod. Aktualizovány Našrot **000207**, source dossiers a indexy PL/F, CZ/N, CZ/D, CZ/P, venue CZ a event CZ/1999. Counters: band **850**, venue **186**, event **684**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Říjen 1999: Rock Café Praha s EB Squad a Bossworth; undergroundová zábava v Chotusicích u Kutné Hory. Dohledat přesná data, venues a identitu kapel.
+2. Listopad 1999: Pardubice se Zónou A a Žďár nad Sázavou.
+3. Prosinec 1999: Vinárna U Sudu Praha s Plexis.
+4. Pokračovat chronologicky do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.cecek.com/main.php3?id=2 ; https://www.cecek.com/primitiv.php3 ; https://mojastodola.blogspot.com/2016/12/historia-pewnej-piosenki-zeznanie-funny.html ; https://bandzone.cz/nonsense?at=info ; https://bezvydavatele.cz/_storage/vzorove_stranky/vzor_1509.pdf#page=4 .
