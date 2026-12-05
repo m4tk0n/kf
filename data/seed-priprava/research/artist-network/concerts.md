@@ -116,7 +116,7 @@ Přepis koncertního archivu Taras Bullba. Záznamy jsou samostatné události; 
 ## D. Adult Misery (AM) – první rekurzivní větev
 
 Zdrojový archiv Adult Misery: https://plzenskahudba.cz/kapely.php?detail=324  
-Archiv uvádí rozsáhlejší koncertní historii 2010–2025 a festivaly 2010–2025. Níže jsou zapsány první dohledané uzly, které rozvíjejí přímou vazbu P.V.A. → koncert 11. 9. 2010 → Adult Misery. Sdílené akce se záznamy P.V.A. nebo Taras Bullba se znovu nezakládají.
+Archiv uvádí rozsáhlejší koncertní historii 2010–2025 a festivaly 2010–2025. Níže jsou zapsány první dohledané uzly, které rozvíjejí přímou vazbu P.V.A. → koncert 11. 9. 2010 → Adult Misery. Sdílené akce se záznamy P.V.A. nebo Taras Bullba se znovu nezakládají. SPZ 06-05 dne 20. 8. 2010 odkazuje na C-TB-2010-08-20; Vipýchaná fčela dne 26. 3. 2011 odkazuje na C-TB-2011-03-26-CHUDENICE.
 
 | Výzkumný klíč | Datum | Město | Místo | Další uvedené kapely / poznámka | Stav |
 |---|---|---|---|---|---|
@@ -148,7 +148,6 @@ Archiv uvádí rozsáhlejší koncertní historii 2010–2025 a festivaly 2010�
 | C-MOF-2010-11-06 | 2010-11-06 | Plzeň | Divadlo pod lampou | Illectronic Rock, Rattle Bucket | archivní záznam Minute of Fame |
 | C-MOF-2011-03-05 | 2011-03-05 | Tachov | Sport bar Club | Keep Panic, SEM-pón, SPZ 06-05, Střet, The New Morning | archivní záznam Minute of Fame |
 | C-SPZ-2010-07-24 | 2010-07-24 | Stříbro | Rock Star | Pornografic girl, Ragulin gang, Revolever, Rocka Rolla | archivní záznam SPZ 06-05 |
-| C-SPZ-2010-08-20 | 2010-08-20 | Stříbro | Matrix-open air | Keep Panic, Taras Bullba, Without Happy Yesterday | archivní záznam SPZ 06-05; společný uzel s Taras Bullba |
 | C-SPZ-2010-08-21 | 2010-08-21 | Zdemyslice | U Komorousů | ATD, Jak Jako?, Koblížc!, Radikální Výraz, Sticx | archivní záznam SPZ 06-05 |
 | C-SPZ-2010-10-14 | 2010-10-14 | Plzeň | Divadlo pod lampou | Burning Streets | archivní záznam SPZ 06-05 |
 | C-SPZ-2010-12-11 | 2010-12-11 | Plzeň | Neutral | ATD, Genetická chyba, Kohout plaší smrt, Sex Deviants | archivní záznam SPZ 06-05 |
@@ -161,7 +160,6 @@ Archiv uvádí rozsáhlejší koncertní historii 2010–2025 a festivaly 2010�
 | C-VF-2010-12-25 | 2010-12-25 | Bor u Tachova | Kouzelná krajina | Neserm!tu, Securitate, SEM-pón | archivní záznam Vipýchaná fčela |
 | C-VF-2011-01-15 | 2011-01-15 | Tachov | U Morgiho | Ethos of Nemesis, Silenced Moonshine, Something Like | archivní záznam Vipýchaná fčela |
 | C-VF-2011-03-11 | 2011-03-11 | Stříbro | Rock Star | Neserm!tu, Pornografic girl, Positive Mind, Project'76, The Critters | archivní záznam Vipýchaná fčela |
-| C-VF-2011-03-26 | 2011-03-26 | Chudenice | Stará škola | Taras Bullba | archivní záznam Vipýchaná fčela; sdílený uzel s Taras Bullba |
 
 ## E. Kontrola duplicit a oprav
 
