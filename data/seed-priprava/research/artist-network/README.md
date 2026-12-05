@@ -651,3 +651,40 @@ Druhá dávka pokračuje v databázi kapel napříč žánry; nejde o výzkum je
 3. Pokračovat i mimo punk a underground – folk, folk-rock, nová vlna, rock a hardcore – vždy s kontrolou existujících indexů a profilů.
 
 Counters po této dávce: band **682**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
+
+
+## Českobudějovická větev – Třetí doba a personální okolí (2026-12-05)
+
+### Nově založené profily
+- **000683 Juniperus Pungens** – studentský projekt Gymnázia Česká, 1985/1986; Martin Pilný, Vláďa Polánka, Ríša Fučík, později Jirka Punda. Dochována garážová nahrávka; jediný známý koncert na zábavě v Dubném jako předskokan metalového Vibrátoru. Přesné datum ani venue nejsou doloženy, event nevznikl.
+- **000684 Za ostnatým drátem** – projekt z roku 1987; Vláďa Polánka, Vojta Tesař, Martin Pilný a Jirka Punda. Po odchodu Pilného se zbylí členové přejmenovali na Třetí dobu a posunuli styl k punku.
+- **000685 Absurdní abatyše** – částečný underground profil. Časový rozpor zůstává otevřen: retrospektiva Třetí doby spojuje Martina Pilného s nově vznikající skupinou po odchodu ze Za ostnatým drátem (po 1987), zatímco ÚSD uvádí založení Zdeňkem Volfem v roce 1993. Není rozhodnuto, zda jde o tutéž identitu nebo různé fáze.
+- **000686 Podvod** – částečný profil; Honza „Rybíz“ Kučera je označen za jediného stálého člena a krátce působil jako frontman Třetí doby. Vláďa Polánka odehrál jeden koncert v jedné ze sestav Podvodu.
+- **000687 Holá doba** – pozdní sestava Třetí doby po odchodu Vojty Tesaře; přidali se Láďa Bartoň a Pavel Rožníček z rozpadlého Holomrázu. Název Holá doba doložen přibližně do let 1994/1995.
+- **000688 Jerusalem** – českobudějovická gothic-rocková kapela založená kolem 1988; Petr Muk, Zdeněk Volf, Jan Dvořák; album *V kruhu* (Monitor, 1992). Personální vazba na Oceán a Absurdní abatyši.
+
+### Rozvinuté vztahy
+- Juniperus Pungens → Za ostnatým drátem → Třetí doba → Holá doba.
+- Martin Pilný: Juniperus Pungens / Za ostnatým drátem / otevřená vazba na Absurdní abatyši.
+- Vláďa Polánka: Juniperus Pungens / Za ostnatým drátem / Třetí doba / Podvod / pozdější Garda.
+- Honza „Rybíz“ Kučera: Podvod / Třetí doba.
+- Láďa Bartoň a Pavel Rožníček: Holomráz / Holá doba.
+- Zdeněk Volf: Absurdní abatyše / Jerusalem; Petr Muk: Oceán / Jerusalem.
+- Třetí doba má doložené společné koncertní působení s Šanovem, Qýchodu, Visacím zámkem, Plexis, Třemi sestrami a Telexem; zatím jde o vztahy doložené retrospektivou kapely, ne o nově vytvořené konkrétní eventy.
+
+### Zdroje a limity
+- Bandzone – retrospektiva Třetí doby: https://bandzone.cz/_124751?at=info
+- ÚSD AV ČR – Zdeněk Volf / 100 studentských revolucí: https://www.studenti89.usd.cas.cz/studenti/volf-zdenek/
+- E15 – Jerusalem uzavřel kruh v Tajné zahradě: https://www.e15.cz/clanek/magazin/jerusalem-uzavrel-kruh-v-tajne-zahrade-839721
+- Česká televize Bigbít – Troglodyt: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2931-troglodyt/
+- Česká televize Bigbít – Oceán: https://www.ceskatelevize.cz/specialy/bigbit/kapely/1238-ocean/
+- Encyklopedie Českých Budějovic – populární a taneční hudba: https://encyklopedie.c-budejovice.cz/clanek/popularni-a-tanecni-hudba
+
+### Další přesné pokračování
+1. Rozlišit a ověřit identitu/fáze Absurdní abatyše; dohledat Martina Pilného, Zdeňka Volfa a dobové prameny.
+2. Rozvinout síť přes koncertní vazby Třetí doby na Šanov, Qýchodu, Visací zámek, Plexis, Tři sestry a Telex; ověřovat jednotlivé akce, nikoli vytvářet obecné společné koncerty.
+3. Vytěžit Troglodyt: členové a předchozí kapely Ilion/Prospekt, zkušebny Plav/Beseda/Pohůrka/Čtyři Dvory, první vystoupení Srnín 1980, Rocková liga 1987 a další doložené koncerty. Nezaměňovat zkušebnu s koncertním místem.
+4. Navázat na jihočeskou punkovou větev přes Qýchodu, Lesní tišinku, Ztracený existence, Zamrzlý mozky, Funus Band, Derat/Serious Music a další; nejprve ověřit existující identity a indexy.
+5. Pro nové československé kapely do 31. 12. 1990 následně provést samostatnou rešerši ABS/eBadatelny podle metodiky; tato dávka zatím neobsahuje přímé archivní ověření.
+
+Counters: band **688**, venue **170**, event **574**, tour **3**. Produkční import neproveden.
