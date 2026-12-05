@@ -2705,3 +2705,23 @@ Ověřit sedm jmen z Klikotoče a rozlišit je od širšího regestu ABS 1539 a 
 - ABS AKR 36, inv. 1539, zůstává samostatnou archivní stopou bez přesného dne a názvu akce. „Duševní deprese – Otřes“ se neslučuje s „Otřesem“ z Rožnova.
 - Nové profily a event budou založeny v aktivním staging katalogu podle aktuálních counters; legacy ID 000876 a 000229/000892/000912–000915 zůstávají pouze v archivních source dokumentech.
 - Další větev po zápisu: propojit Hally Belly a Starou dobrou s Kamenec/Rožnov 1986 a statkem Janka Soldána v Oskavě-Libině; poté rozšířit Elektrickou svini přes Vlnobytí 1983/1988 a Absolutní bezedno přes Chromkův festival v Černovíru 12/1986. Nezaměnit akce a neodvozovat přesná data.
+
+
+## Dokončená větev – svatba Romana Moravce, Obědné 8. 11. 1986
+
+- Aktivní event **000023**: Svatba Romana Moravce, Kulturní dům Obědná **000010**, datum 1986-11-08. V lineup_note je zachován rozpor 8. 11. (Klikotoč, VONS/Paměť národa) vs. 9. 11. (kniha); Mikšík odhaduje zásah kolem půlnoci.
+- Aktivní profily: **000048 Stará dobrá ruční práce**, **000049 Absolutní bezedno**, **000050 Elektrická svině**, **000051 Zlínská dlažba**, **000052 Otřes (Rožnov pod Radhoštěm)** a **000053 Hally Belly**. U Zlínské dlažby a Otřesu zůstávají neznámé údaje null.
+- Line-up: Roman Řeřicha (osoba, bez band profilu), Kilashica Band/Brix Bar Band **000039**, Stará dobrá **000048**, Elektrická svině **000050**, Zlínská dlažba **000051**, Otřes **000052**, Absolutní bezedno **000049**, Hally Belly **000053**. Sedm kapel + jeden hudebník; billing není doložen.
+- Hally Belly jsou potvrzeni Mikšíkovým přípisem z 21. 5. 2020, citovaným v knize *Komunistická strana versus mládež, léta osmdesátá*, s. 364–365. V okamžiku zásahu právě hráli. Tím je překonán předchozí předběžný závěr, že jejich účast není potvrzena.
+- Kilashica Band je alias Brix Bar Bandu 000039 podle ČT Bigbít. „Krokodýl“ je přezdívka Zdeňka Dudky, nikoli další kapela. Roman Řeřicha je osoba.
+- ABS AKR 36, inv. jednotka 1539, zůstává samostatným regestem koncertů v Obědném v roce 1986 bez přesného dne/názvu akce. „Duševní deprese – Otřes“ se neslučuje s Otřesem z Rožnova.
+- Counters/status po uzavření: **53 kapel, 10 míst, 23 akcí, 0 turné**. Žádné produkční změny; produkční import neproveden.
+- Detailní podklady: nasrot-predecessors-full-band-documentation.md a abs-akr36-1539-obedne-1986.md.
+
+### Další přesné pokračování – pětihopová síť
+
+1. Prověřit Kamenec u Rožnova 1986: Hally Belly, Stará dobrá, Posádková hudba Marného Slávy, Orchestr Bissext a Hudební hluch. Porovnat s eventem 000021 (Rožnov 1986); nepropojovat jako stejnou akci bez shody data a pramene.
+2. Prověřit samostatnou akci na statku Janka Soldána v Oskavě-Libině v roce 1986: Hally Belly, MCH Band, Orchestr Bissext a Posádková hudba Marného Slávy. Nezaměnit s Jankovou svatbou v Obědném.
+3. Rozšířit Elektrickou svini přes Vlnobytí ’83, Vlnobytí ’88, samostatný Černovír 1983 a Chotěnice 1989.
+4. Rozšířit Absolutní bezedno přes narozeniny Romana Oravce 1986 a Chromkův první undergroundový festival v Dělnickém domě Černovír v prosinci 1986; prověřit Klikoroh a Moderní dobu.
+5. Ověřit další historii a ABS/eBadatelnu u Zlínské dlažby a Otřesu; nezaměňovat „Otřes“ s „Duševní deprese – Otřes“.
