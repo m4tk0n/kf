@@ -2511,3 +2511,17 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 1. Dohledat původní **Rockfest ’88 Zpravodaj**, *Profily Rockfestu 88* a reportáže v *Melodii* 6/1988; ověřit, které z pěti zatím plánovaných kapel skutečně vystoupily a přesné zařazení Modrých tanků.
 2. Rekonstruovat program **2.–3. 4. 1988** z dobových programů a reportáží; oddělit Palác kultury a Lucernu a rozlišit jednotlivé scény.
 3. Poté pokračovat doloženými koncerty HNF v roce 1987 a chronologicky v Jihlavě a okolí 1985–1986. Nezaměňovat pořadatelské aktivity členů za vystoupení HNF.
+
+
+## Tři sestry – Rockfest 1988 (2026-12-05)
+
+- ČT Bigbít výslovně uvádí, že **Tři sestry 000025** v dubnu 1988 vystoupily na Rockfestu v rámci scény **Tvrdé jádro**; dramaturg Aleš Opekar vysvětluje jejich zařazení hudebními prvky na pomezí punku a pub-rocku.
+- Založen profil **Tři sestry 000025**: vznik v Praze 1985, původní sestava, personální vývoj 1985–1988, diskografie a zdroje. Aktualizován indexb_cz_t.json.
+- Přesný den účasti není v profilu ČT uveden. Plakát ÚSTR vypisuje program Tvrdého jádra pro 1. 4. 1988, ale Tři sestry v tomto seznamu chybí. Kapela proto zatím není připojena k jednodennímu eventu **000006**; nebudeme předpokládat, že šlo o 1. duben, dokud nebude nalezen další dobový doklad.
+- Aktivní čítače: **band 000025, venue 000007, event 000012, tour 000000**. Produkční import neproveden.
+
+### Další přesné pokračování
+
+1. Dohledat původní Rockfest ’88 Zpravodaj a *Melodii* 6/1988, zejména datum vystoupení Tří sester a Modrých tanků v rámci Tvrdého jádra; rozhodnout, zda jde o 1. 4. nebo další den festivalu.
+2. Ověřit skutečné odehrání pěti kapel, které zůstávají pouze scheduled podle plakátu: F.P.B., Majklův strýček, Visací zámek, Zóna A a Už jsme doma.
+3. Poté rekonstruovat program 2.–3. 4. 1988 a pokračovat HNF 1987 a Jihlava 1985–1986.
