@@ -1472,3 +1472,20 @@ Zdroje pro srpen–prosinec 1997: https://www.nasrot.cz/page/historie-1997-2002/
 3. Pokračovat květnem 1998 (Kraslice/Suimate, Žďár nad Sázavou, Svitavy/Hypnotic Face) a dále až do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.pametnaroda.cz/cs/hrabalik-petr-1962 .
+
+
+### Našrot 1998 – březen: začátek Wild Tour 98 (eventy 000649–000653)
+
+- **Praha–Klub 007, březen 1998 – event 000649:** málo navštívený koncert Našrotu v rámci odkládaného propagačního Wild Tour 98. Použito existující venue **000101 – Klub 007 Strahov**. Přesný den a další účinkující nejsou doloženi.
+- **Liberec–RC Golet, 20. 3. 1998 – event 000650:** Našrot + turnovská **51. Chvíle 000829**. Dobová recenze BIG BENG uvádí přesné datum, klub i obě kapely. Zároveň popisuje 51. Chvíli jako hardrockové trio a její první regulérní album vydané pod křídly Kalendáře Liberecka. Použito existující venue **000110 – Golet Rock Club**.
+- **Pardubice, březen 1998 – event 000651:** samostatný koncert Našrotu během víkendu po libereckém vystoupení. Přesný den, venue a další účinkující nejsou doloženi; datum není odvozováno z pořadí textu.
+- **Frýdek-Místek, březen 1998 – event 000652** a **Ostrava, březen 1998 – event 000653:** dvě samostatná vystoupení Našrotu v závěru měsíce. Přesné dny, venue a další účinkující nejsou doloženi.
+- Založen profil **51. Chvíle 000829** (Turnov, hard rock, vznik 1992) a source dossier. Dobová recenze potvrzuje koncert v březnu 1998 a zpěváka Martina Brázdu; pozdější biografické profily Michala Hrůzy uvádějí zánik skupiny v roce 1994, což je v rozporu s dobovým vystoupením. Konec činnosti proto zůstává null. Skupina není označena jako punková; do sítě vstupuje výhradně doloženou společnou koncertní vazbou s Našrot.
+- Rozšířen profil Našrot **000207** i jeho source dossier o pět březnových eventů. Založeno pět event source dossiers; doplněny indexy CZ/P a CZ/1998. Nová venue nebyla potřeba. Counters: band **829**, venue **184**, event **653**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Pokračovat dubnem 1998: Kutná Hora s Perpetuum Debile **000821**, Havlíčkův Brod s „Kejváči“ a Red Nose **000810**, a Chrudim s místní grungeovou skupinou. Ověřit, zda „Kejváči“ označují Kejvavé koně **000822**; identitu chrudimské kapely nezakládat bez nezávislého pramene.
+2. Následně květen 1998: Kraslice (Suimate), Žďár nad Sázavou a Svitavy (Hypnotic Face). Dohledat přesná data, venue a další účinkující.
+3. Pokračovat chronologicky až do 31. 12. 2000. Zachovat přímé koncertní vazby a nepřidávat nesouvisející žánrové projekty.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.nasrot.cz/tisk/recenze-koncertu-nasrot-v-liberci-v-casopisu-big-beng-%28duben-1998/s30n102.aspx ; https://www.studentagency.cz/data/zluty/2013/Zluty_01-13.pdf#page=15 ; https://ct24.ceskatelevize.cz/clanek/kultura/klip-tydne-michal-hruza-se-s-polarkou-prochazel-mezi-soby-90204 .
