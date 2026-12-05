@@ -2443,5 +2443,22 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 ### Další přesné pokračování
 
 1. Rekonstruovat **Čertovo kolo, Bratislava–Pasienky, říjen 1987**: archiv Zóny A uvádí 26. 10. a HNF, Tublatanku, P.V.O. (Psí vojáci) a Bez ladu a skladu; svědectví Ladislava Snopka doplňuje Lauru a její tygři a Z kopce. Dále ověřit úplný program, zejména Vidiek, Krokoband, Krásné nové stroje, Ciment a Dunaj; před připojením do line-upu založit a zdrojově ověřit profily.
-2. Ověřit listopadový koncert Zóny A + HNF v Drahovcích (Dom kultúry); archiv uvádí pouze ?? .11.1987, proto nepřesňovat datum.
+2. Ověřit listopadový koncert Zóny A + HNF v Drahovcích (Dom kultúry); archiv uvádí pouze ??.11.1987, proto nepřesňovat datum.
 3. Poté pokračovat dalšími doloženými koncerty HNF v Jihlavě a okolí 1985–1986 a rekonstruovat line-upy Rockfestů 1987/1988.
+
+
+## Čertovo kolo 1987 – Pasienky (2026-12-05)
+
+- Dobová reportáž **„Čertovo kolo – Petra“** v časopise Západočeskej průser (digitalizace Scriptum, strana 23) poskytla přesné datum **26. 10. 1987**, místo **sportovní hala Na Pasienkoch** a úplné pořadí jedenácti účinkujících. Jde o současný pramen, který popisuje i průběh jednotlivých setů.
+- Line-up v doloženém pořadí: **Krokoband**, **HNF**, **Zóna A**, **Bez ladu a skladu**, **Krásné nové stroje**, **Ciment**, **Tublatanka**, **PVO / Psí vojáci**, **Z kopce**, **Dunaj**, **Laura a její tygři**. PVO je podle ČT Bigbít oficiální zkratka Psí vojáci osobně. PVO byli pořadateli po třetí skladbě vykázáni; účast zůstává doložena.
+- Svědectví organizátora Ladislava Snopka v Paměti národa potvrzuje říjen 1987, halu Pasienky, spolupráci s vysokoškolským klubem Mladá Garda a účast Zóny A, HNF, Laury a jejích tygrů, Bez ladu a skladu a Z kopce. Oficiální archiv Zóny A samostatně potvrzuje 26. 10. 1987 a HNF, Tublatanku, PVO a Bez ladu a skladu.
+- Pozdější retrospektivní článek uvádí navíc Vidiek, ale dobová reportáž jej neobsahuje. Vidiek proto není do tohoto eventu připojen. Krokoband má záměrně omezený profil: zatím je ověřen pouze název, slovenský rockový původ a účast 26. 10. 1987; ostatní biografické údaje zůstávají neznámé.
+- Založeno devět profilů: Krokoband 000005, Bez ladu a skladu 000006, Krásné nové stroje 000007, Ciment 000008, Tublatanka 000009, Psí vojáci 000010, Z kopce 000011, Dunaj 000012 a Laura a její tygři 000013. Založeno místo **Športová hala Pasienky 000006**, Bratislava, Trnavská 29, a event **Čertovo kolo 000011**, 26. 10. 1987. Event odkazuje na všech 11 kapel ve správném pořadí a na místo 000006.
+- Vytvořeno devět band indexů pro CZ/SK a aktualizovány indexv_sk.json a indexe_sk_1987.json. Aktivní čítače: **band 000013, venue 000006, event 000011, tour 000000**. Produkční import neproveden.
+- Zdroje: https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23 ; https://www.zonaa.sk/koncerty.html ; https://www.pametnaroda.cz/sk/snopko-ladislav-1949 ; https://zastupitelstvo.bratislava.sk/data/att/33157.pdf#page=66 ; oficiální profily a diskografie kapel jsou uloženy inline v jejich JSON profilech.
+
+### Další přesné pokračování
+
+1. Ověřit listopadový koncert Zóny A a HNF v Drahovcích; oficiální archiv Zóny A uvádí pouze `??.11.1987`, proto zůstává přesný den neznámý. Dohledat také přesné místo a další účinkující.
+2. Rozvinout další koncertní stopy HNF z roku 1987 (Brno, Praha, Jihlava, Znojmo) pouze tam, kde existuje konkrétní pramen; oddělit skutečná vystoupení od pořadatelské činnosti členů.
+3. Rekonstruovat line-upy Rockfestů 1987 a 1988 a pokračovat chronologicky k HNF 1985–1986 v Jihlavě a okolí.
