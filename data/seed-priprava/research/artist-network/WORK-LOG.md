@@ -108,3 +108,10 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Páteční set odpovídá programu Tvrdého jádra na plakátu pro 1. 4. 1988. Modrý tanky 000024 proto byly přidány do existujícího eventu 000006 jako performed, billing=null.
 - Nedělní set zůstává otevřený: Fobiazine uvádí neděli 3. 4., ale plakát umísťuje stejnojmenný blok do soboty 2. 4. Bez dalšího potvrzení nebyl založen event 3. 4. ani přidána druhá eventová vazba.
 - Změněné soubory: event 000006, profil band 000024, `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Indexy a counters beze změny; žádné nové ID.
+
+## Krok 29 – Neověřená fotografie Modrých tanků označená Rockfest 1987
+- Datum: 2026-12-05
+- Nález: diskuse Punk.cz z 14. 1. 2008 obsahuje fotografii živého vystoupení, kterou uživatel Kilčo označil „Modrý Tanky Rock fest Praha 1987“.
+- Rozpor: ČT Bigbít, Fobiazine a Pork Pie uvádějí první koncert kapely v Noutonicích v březnu 1988. Punk.cz popisek může být chybný, ale pokud je správný, posouvá koncertní začátek do roku 1987. Původ fotografie ani datum zatím nebyly nezávisle ověřeny.
+- Závěr: záznam přidán do profilu band 000024 a do výzkumného dokumentu jako neověřená stopa. Nebyl založen event 1987, nebylo změněno datum koncertní premiéry ani existující eventové vazby.
+- Změněné soubory: profil band 000024, `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Žádné nové ID, indexy ani counters.
