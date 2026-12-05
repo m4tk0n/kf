@@ -221,3 +221,10 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Rozpor v dataci prvního koncertu Nátěrové hmoty (Dobruška 12/1984 vs. Jaroměř 12/1985) byl zachován. Event 000018 zachycuje doloženou akci v Jaroměři, ale není označen jako definitivní debut; event 1984 nebyl vytvořen.
 - P.S. na Domečku odehráli dva songy; billing pořadí F.P.B. a Nátěrové hmoty nebylo domýšleno. Přesná budova v Jaroměři zůstává neznámá.
 - Produkční import neproveden.
+
+## Audit indexů a uzavření transakce Nátěrová hmota/Domeček (2026-12-05)
+
+- Při kontrole rozpracované transakce byly v prvním načtení indexy venue CZ a eventů 1985/1986 neúplné. Následné indexační commity doplnily venue 000009 do `indexv_cz.json`, event 000018 do `indexe_cz_1985.json` a event 000019 do `indexe_cz_1986.json`; band 000029 je v `indexb_cz_n.json`.
+- Fresh read-back na HEAD `c42b15d7a897eae881ffd94a9e5c419b76a3c655` potvrdil všechny čtyři položky. Pět eventových/venue vazeb odpovídá očekávanému stavu.
+- Aktualizován `status.json` na 29 band / 9 venue / 19 event / 0 tour; `counters.json` odpovídá stejným hodnotám. WORK-LOG doplněn krokem 33.
+- Historická ID 000213, 000259 a 000088 nebyla znovu použita; source dossiers zůstaly beze změny. Produkční import neproveden.
