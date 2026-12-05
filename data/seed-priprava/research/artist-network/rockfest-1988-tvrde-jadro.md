@@ -92,3 +92,13 @@ Na reprodukované straně plakátu je uveden program 1. 4. a 2. 4.; samostatný 
 - ÚSTR, Každodenní život v Československu 1945/48–1989, s. 175 (PDF strana 176): plakát Rockfestu ’88 s programem 1. a 2. dubna: https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176
 - Fotografie titulní strany Zpravodaje Rockfestu ’88 a obálky profilové publikace: https://vysehradskej.cz/wp-content/uploads/2021/03/palac-kultury-rockfest-1172x800.jpg
 - Lucie Marková, „Rockfest pohledem plzeňských muzikantů“, MEMO 2019/2, zejména bibliografie dobového Zpravodaje: https://naos-be.zcu.cz/server/api/core/bitstreams/a7bbc326-8076-46a3-a47d-c56063979597/content#page=15
+## Další archivní cesta a dostupnost Melodie
+
+- Punk.cz má stránku „Rockfesty, Rockpaleta, Punkce, Jihočeská pravda“ s dvanácti obrazovými položkami označenými „Rockfest 88“. Stránka uvádí, že jde o tiskoviny poskytnuté uživatelem Benym. Obsah jednotlivých obrazů se v textovém zobrazení stránky nenačetl, takže zatím nelze tvrdit, že jde o úplný Zpravodaj ani z nich přepisovat program. Je to ale konkrétní archivní stopa k možným dalším stránkám zpravodaje.
+- Popmuseum na stránce Melodie výslovně uvádí, že nezveřejňuje kompletní skeny jednotlivých čísel; online nabízí obálky a obsahy ročníků. Fyzická čísla lze studovat v badatelně Popmusea. Tím je vysvětleno, proč se nepodařilo získat plný scan Melodie 6/1988 z této knihovny.
+- Bibliografické údaje pro recenzi Rockfestu ’88 v Melodii 6/1988, s. 10–11, zůstávají potvrzením existence a umístění textu, nikoli jeho přečteným obsahem.
+
+### Odkazy
+
+- Punk.cz, dvanáct obrazových položek označených Rockfest 88: https://www.punk.cz/index.asp?menu=1852&record=9388
+- Popmuseum, Melodie – vysvětlení rozsahu digitalizace a badatelny: https://www.popmuseum.cz/knihovna/hudebni-casopisy/melodie
