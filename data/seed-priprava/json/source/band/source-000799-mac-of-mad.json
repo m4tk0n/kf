@@ -4,7 +4,7 @@
   "url": "https://macofmad.com/",
   "domain": "macofmad.com",
   "reliability": "primary_band_archive_and_contemporary_zine",
-  "note": "Oficiální archiv uvádí vznik M.A.C. OF MAD v roce 1993 přejmenováním a vývojem projektu Střední Evropa, jehož členy byli mimo jiné Miloš Filař a Petr Trpák. Metal Breath 22/1993 recenzuje stejnojmenné demo a uvádí vznik koncem roku 1993; Metal Archives dokumentuje EP 1995 a další diskografii. Našrot uvádí M.A.C. OF MAD mezi účinkujícími Scrape 'n' Bastards v Belmondu v lednu až únoru 1995.",
+  "note": "Oficiální archiv uvádí vznik M.A.C. OF MAD v roce 1993 přejmenováním a vývojem projektu Střední Evropa, jehož členy byli mimo jiné Miloš Filař a Petr Trpák. Metal Breath 22/1993 recenzuje stejnojmenné demo a uvádí vznik koncem roku 1993; Metal Archives dokumentuje EP 1995 a další diskografii. Našrot uvádí M.A.C. OF MAD mezi účinkujícími Scrape 'n' Bastards v Belmondu v lednu až únoru 1995. Doplněna účast M.A.C. OF MAD na pražské zastávce 4 Maniacs Tour: 17. 11. 1995 v Belmondu společně s Našrot a Gnu (event 000608).",
   "links": [
     {
       "entity_type": "band",
@@ -25,6 +25,16 @@
       "fields": [
         "date",
         "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000608",
+      "fields": [
+        "date",
+        "venue_id",
+        "tour_id",
         "lineup"
       ]
     }
