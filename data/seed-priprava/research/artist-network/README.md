@@ -767,3 +767,21 @@ Counters: band **697**, venue **170**, event **575**, tour **3**. Produkční im
 - Při kontrole indexů byly zjištěny kolize ID: 000692 se objevuje u Satelitu i Klíčů; 000695 u Bee Free i dalšího souboru Klíčů; 000696 u Letu i He Bandu. Navíc index Klíčů obsahuje dvě položky Klíče (000692 a 000695).
 - Tyto kolize zatím nebyly automaticky přepisovány, protože je nutné nejprve určit, které záznamy jsou původní, které duplicity a jaké vazby/source soubory na ně odkazují. Další nové ID ani nové entity se do vyřešení kolizí nepřidělují. Produkční import zůstává vypnutý.
 - Další přesný krok: auditovat všechny výskyty ID 000692, 000695 a 000696 v profilech, source dossiers, indexech, event line-upech a výzkumných poznámkách; zachovat původní identitu nejstaršího záznamu, duplicitám přidělit nové ID až po kontrole všech referencí.
+
+
+## Českobudějovická rocková síť – Satelit/Patent/Boule, Klíče a další uzly (2026-12-05)
+
+- Doplněna a propojena českobudějovická větev z diplomové práce Anny Vlčkové (2007), s. 40–48 a přílohy. Detailní poznámka: `satelit-patent-boule-cb-network.md`.
+- Zjištěno, že **Satelit → Patent → Boule** jsou po sobě jdoucí názvové fáze jedné skupiny, nikoli tři samostatné kapely. Kanonický profil **Boule 000697** proto používá aliasy Satelit a Patent; dočasný název **Monolit** během zákazu zůstává jen v popisu.
+- Existující profily **Klíče 000692**, **Hroši 000693**, **Motýlek 000694**, **Bee Free 000695**, **Let 000696** a **Boule 000697** byly porovnány s přehledem kapel a zahrnuty do indexů. **He Band 000700** (dříve Čerpadlo) a českobudějovická **ATD 000701** doplněny jako částečné profily. ATD se neslučuje s prostějovskou skupinou stejného názvu.
+- Patent získal v roce 1982 cenu publika na Festivalu politické písně v Sokolově za *Módní mozek*; event **000578** má přesnost únor 1982. V únoru 1983 získal cenu za *Rajský bál*; event **000577**. Oba eventy odkazují na kanonický profil Boule 000697, protože Patent je historický název téže skupiny. Přesné dny a konkrétní sál nejsou doloženy; venue_id zůstává null. ID **000576** již patří Rockové lize 1987 a nebylo znovu použito.
+- V červnu 1983 ONV odebral Patentu souhlas k veřejnému vystupování. Diplomová práce popisuje zájem StB o skupinu a výslech Antonína Coufa při přípravě odvolání. Není to doklad spolupráce Coufa s StB. Oficiální průkaz souboru v příloze práce uvádí Coufa jako vedoucího a evidenční záznamy 18. 10. 1979 a 28. 11. 1980; bez vysvětlení jejich významu nejsou převáděny na koncertní data.
+- Personální síť se rozšiřuje přes opakovaná jména: Roman Doležal (Patent/Boule/Let; Bandzone uvádí jeho bývalé členství v těchto projektech), Tomáš Maxa, Jan Král, Roman Křenek a Ladislav Faktor. U dalších opakovaných jmen zůstává totožnost osob otevřená; nebyly vytvořeny neověřené personální hrany. Zvlášť oddělen Jan Král z Paměti národa (1967, Ostrava) od českobudějovického kytaristy Jana Krále.
+- Aktualizovány indexy kapel A/B/H/K/L/M a eventové indexy 1982/1983/1987. Counters: band **701**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Dohledat původní čísla Práce 1982/37 a Jihočeské pravdy 1983/140, s. 3; porovnat s diplomovou prací a exilovým časopisem Západ.
+2. Prověřit přímé spisy ABS/eBadatelny k Patentu a Antonínu Coufovi; oddělit doložený výslech od případné evidence spolupráce.
+3. Dohledat programy festivalů 1982 a 1983, přesný den, sál a další účinkující; prověřit Hornický dům jako konkrétní místo jednotlivých ročníků.
+4. Ověřit personální identitu Romana Doležala mezi Prospektem a Patentem/Boulí/Letem a pokračovat přes Tomáše Maxu, Jana Krále a Romana Křenka mezi místními skupinami.
+5. Rozšířit koncertní chronologii Boule/Satelit/Patent a The Fellows z regionálního tisku, rozhlasových archivů, fotografií a plakátů.
