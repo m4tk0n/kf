@@ -1,0 +1,70 @@
+{
+  "type": "event",
+  "title": "Koncert Jaroslava Chromka na parníku Děvín – říjen 1987",
+  "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1987_01_ocr.pdf#page=11",
+  "domain": "files.scriptum.cz",
+  "reliability": "contemporary_samizdat_and_oral_history",
+  "note": "Mašurkovské podzemné 1/1987 přináší dobovou reportáž „V Praze, na Děvíně“ z předposledního říjnového víkendu. Identifikuje kolesový parník Děvín, uvádí čtyři skupiny: Zlínskou dlažbu, nejmenovanou undergroundovou skupinu, Tři sestry a Starou dobrou ruční práci. Práce Lukáše Haberlanda spojuje reportáž s Chromkovým vyprávěním o parníku v roce 1987; Paměť národa potvrzuje účast Tří sester a Staré dobré ruční práce. Rozpor mezi létem v orální vzpomínce a říjnovým datem dobové reportáže zůstává zaznamenán; přesný den není doložen.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000881",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000192",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000912",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000223",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000229",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1987_01_ocr.pdf#page=11",
+      "note": "Přímá dobová reportáž z plavby na Děvíně; identifikuje tři kapely a čtvrtou nechává beze jména."
+    },
+    {
+      "url": "https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf#page=99",
+      "note": "Akademická práce uvádí Chromkovu plavbu na parníku v roce 1987 a odkazuje na dobovou reportáž Mašurkovského podzemného."
+    },
+    {
+      "url": "https://www.pametnaroda.cz/cs/chromek-jaroslav-20170505-0",
+      "note": "Pamětnické vyprávění potvrzuje účast Staré dobré ruční práce a Tří sester na Chromkově parníku."
+    }
+  ]
+}
