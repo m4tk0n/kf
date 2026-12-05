@@ -28,7 +28,6 @@ Výzkumná evidence, nikoli katalogové profily. Každý uzel má stabilní výz
 | B-SPZ-0605 | SPZ 06-05 | Stříbro, punk | aktivní 2010–2012 | Vlastní archiv Plzeňské hudby; propojení přes Adult Misery 18. 9. 2010 a Taras Bullba 20. 8. 2010. |
 | B-VIPYCHANA-FCELA | Vipýchaná fčela | Bor u Tachova, punk rock | aktivní 2010–2012+ | Vlastní archiv Plzeňské hudby; propojení přes Adult Misery 18. 9. 2010 a Taras Bullba 26. 3. 2011. |
 | B-KEEP-PANIC | Keep Panic | zatím neurčeno | aktivní nejpozději 2010 | Opakovaně uvedeni v profilech SPZ 06-05 a Vipýchaná fčela; vlastní identitu a žánr dále ověřit. |
-| B-MINUTE-OF-FAME | Minute of Fame | Plzeň, hardcore | aktivní 2010–2014 | Vlastní archiv Plzeňské hudby; propojení přes Adult Misery 18. 9. 2010. |
 
 ## Zásady identity a aliasů
 
