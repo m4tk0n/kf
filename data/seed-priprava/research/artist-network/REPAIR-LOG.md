@@ -283,3 +283,11 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Nové band a event indexy obsahují všechny záznamy právě jednou; event 000023 odkazuje na existující venue 000010 a sedm existujících kapelních profilů, Roman Řeřicha je veden bez band_id.
 - Všechny změněné entity a indexy parsují; nové profily mají zdroje, bez pole members. Žádné produkční soubory ani data nebyly změněny.
 - Transakce roman-moravec-obedne-1986-active-network-20261205-26 je připravena k finálnímu označení committed v WRITE-STATE.json.
+
+
+## Předběžný audit nové větve Kamenec / Antirockfest – 2026-12-05 14:26 CET
+- Poslední transakce Roman Moravec je committed; counters/status 53/10/23/0; aktivní tree 53/10/23; nové cílové ID 000054/000055, venue 000011 a event 000024 jsou volná.
+- Kamenec 1986 se podle ČT Bigbít, VONS a USTR pravděpodobně kryje s existujícím eventem 000021; bude rozšířen line-up, nový event se nezakládá.
+- Antirockfest 86 na statku Janka Soldána je samostatná lokalita/akce. Datumové zdroje se rozcházejí (21. 6. MCH archiv, 24. 6. profil Jana Soldána, červenec ČT); event bude veden pouze rokem 1986.
+- MCH Band vystoupil pod názvem Extempore a s programem Gorleben; Gorleben není samostatná kapela. Otakar/Ota Veverka je osoba; Vlasta Marek měl přednášku.
+- Nové profily budou jen Orchestr Bissext a MCH Band; žádný profil pro Gorleben, Extempore, Otu Veverku ani Vlastu Marka. Produkční import neproveden.
