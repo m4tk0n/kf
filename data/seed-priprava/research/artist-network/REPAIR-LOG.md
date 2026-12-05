@@ -90,3 +90,28 @@ Každá nová položka musí mít datum, dotčená ID a cesty, důvod, proveden�
 - Poslední dokončená pracovní větev zůstává **Chromek 1986–1988 / V3S a Strahov**; poslední doložený event je 000897 (první koncert V3S ve VŠ klubu 011).
 - Při návratu nejprve načíst tento registr, `status.json`, `counters.json` a poslední část `README.md`. Navázat na otevřené koncertní a line-up úkoly Chromek/V3S; neopakovat opravu ID.
 - Produkční data se nemění.
+
+## Zavedení write-ahead journalu pro vícesouborové zápisy (2026-12-05)
+
+### Důvod
+
+Uživatel upozornil na riziko přerušení práce uprostřed zápisu: může zůstat vytvořená entita bez indexu, neaktualizovaný čítač nebo naopak posunutý čítač bez entity. Takový stav může vést k vadným nebo opakovaně přiděleným ID.
+
+### Změna postupu
+
+- Do `data/seed-priprava/research/artist-network/WRITE-STATE.json` byl přidán write-ahead journal pro právě rozpracovanou transakci.
+- Do `data/seed-priprava/README.md` a `data/seed-priprava/RESEARCH.md` byl doplněn povinný transakční postup: připravit journal, rezervovat ID, zapsat entity a indexy, znovu načíst a validovat všechny dotčené soubory, zapsat status/checkpoint a až nakonec označit transakci jako committed.
+- Po přerušení se nesmí začít nová alokace. Nejdříve se podle journalu dokončí nebo opraví přesně rozpracovaná operace. Rezervované ID se nikdy nevrací do oběhu.
+- WORK-LOG zůstává krátkou stopou posledních pěti kroků; WRITE-STATE je živý stav transakce; tento REPAIR-LOG uchovává trvalou historii rozhodnutí.
+
+### Ověření
+
+- README commit: `c1f162620a1a6b27117a7610d7c3dbc0bc55bf71`.
+- WRITE-STATE commit: `2a98b4606905fd0f8393968fb9db9d777bda9880`.
+- RESEARCH commit: `9c2c1fa0a874fa02291bb85b16c6c712311df7fb`.
+- Vytvořený journal je inicializován ve stavu `idle`; žádná katalogová transakce nebyla tímto krokem zahájena.
+- Katalogové entity, indexy, čítače a produkční data nebyly tímto krokem měněny.
+
+### Omezení
+
+GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy nelze považovat za jednu atomickou databázovou transakci. Write-ahead journal umožňuje bezpečně zjistit a opravit částečný stav, nikoli zabránit samotnému přerušení mezi commity.
