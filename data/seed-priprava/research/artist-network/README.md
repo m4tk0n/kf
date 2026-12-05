@@ -1532,3 +1532,18 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.nas
 3. Pokračovat zářím až prosincem 1998 a dále do konce roku 2000.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2630-debustrol/ ; https://www.debustrol.com/kapela ; https://www.debustrol.com/diskografie ; https://www.fullmoonzine.cz/petr-vysohlid-meat-house-chicago-i-r-a-naval-invence-se-nedal-zvladat-aneb-osudovy-stret-hardcoreu-s-popartem/ ; https://www.kabinetmuz.cz/program/2025-10-17-slut-krest-meat-house-chicago-ira .
+
+
+### Našrot 1998 – červenec a srpen (event 000662)
+- **Červenec 1998:** primární chronologie uvádí pouze symbolické zkoušení v Havlíčkově Brodě–Vršovicích; žádný koncert není uveden. Event se nezakládá.
+- **Lipnice nad Sázavou, srpen 1998 – event 000662:** festival, kde Našrot vystoupil jako headliner společně s **-123min 000835**, **HC-3 000833** a **Satisfucktion 000834**. Primární zdroj jmenuje tyto tři skupiny, další program neuvádí úplně. Přesný den a konkrétní areál nejsou doloženy.
+- Založeny profily **HC3 000833** (Odry, alternativní rock/nu-metal, vznik 1996, rané demo *Littlejamintrofunky* a album *Surprise*), **Satisfvcktion 000834** (Vyšší Brod → České Budějovice, metal-rock, vznik 1991, nahrávky 1994–1998) a **-123min 000835** (vznik 1997, jazz/funk/blues/world music). Všechny tři jsou ne-punkové skupiny; v síti K&F zůstávají výhradně díky doložené přímé vazbě na společný festival s Našrot.
+- Aktualizovány profil a source dossier Našrot **000207**, založeny tři band source dossiers a event source dossier, doplněny indexy CZ/H, CZ/S, CZ/M a CZ/1998. Žádné nové venue nebylo založeno. Neúčast Našrotu na Trutnov Open Air 98 je zaznamenána jen jako negativní nález, nikoli event. Counters: band **835**, venue **185**, event **662**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Září 1998: Havlíčkův Brod – Týden duševního zdraví s Perpetuum Debile **000821** a Na pitevním poli; dále koncert ve Velkém Meziříčí. Ověřit přesné dny, venue a identitu Na pitevním poli.
+2. Říjen 1998: Pardubice s Psychic Attack a Čelákovice. Ověřit přesná data a kluby.
+3. Listopad 1998: Plzeň (Zima, Gauneři), Znojmo, Roxy Praha – 10 let Našrot s GNU, Plexis, Slut a DJ Tráva; dále prosinec Liberec, Žďár nad Sázavou, Jihlava, Uherské Hradiště a Havlíčkův Brod–Garáž.
+4. Pokračovat chronologicky do konce roku 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.ireport.cz/clanky/interpreti/minus123minut ; https://www.hudebniskupiny.cz/hc3 ; https://www.radiobeat.cz/cs/178/18690/hc3/ ; https://satisfucktion.cz/ ; https://www.czechmusic.net/band.php?id=1813-Satisfvcktion&lang=CZ .
