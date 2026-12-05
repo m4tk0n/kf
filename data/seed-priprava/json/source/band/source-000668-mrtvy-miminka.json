@@ -1,10 +1,10 @@
 {
   "type": "band",
-  "title": "Mrtvý miminka – identifikace a profil",
-  "url": "https://www.punk.cz/index.asp?menu=623&record=9696",
-  "domain": "punk.cz",
+  "title": "Mrtvý miminka – profil, sestava a koncertní síť 1984–1985",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2666-mrtvy-miminka",
+  "domain": "ceskatelevize.cz",
   "reliability": "secondary",
-  "note": "Identifikace M M na svatbě ve Slunečné jako Mrtvý miminka je podpořena dvěma texty Punk.cz: historie plzeňského punku uvádí M M na svatbě v pronajatém sále roku 1984, zatímco retrospektiva Plexis výslovně uvádí vystoupení Plexis s Mrtvými miminky na svatbě ve Slunečné v září 1984. Tentýž text navíc rozepisuje MM jako Mrtvý miminka u dalšího koncertu v roce 1985. Rozhovor Martina Kopeckého zmiňuje člověka shánějícího zřizovatele pro kapelu tohoto jména; oficiální text Visacího zámku však název popisuje jako fiktivní. Identita je proto založena jako částečný/nejistý historický profil, nikoli jako plně rekonstruovaná kapela.",
+  "note": "Profil ČT Bigbít jednoznačně identifikuje Mrtvý miminka jako pražskou kapelu 1984–1985, založenou Janem Peterkou. Uvádí sestavu Peterka, Dan Materna, Jiří Mužák a Petr Tůma, koncerty ve Slunečné, Kladně a Staré Lysé, rozpad v roce 1985 a dochovaný záznam ze zkušebny z roku 1984. Punk.cz retrospektiva rozepisuje MM jako Mrtvá miminka a potvrzuje hostování s Plexis; Fobiazine doplňuje Radegast na Staré Lysé. Zkratky MM/M M jsou doloženy, ale motiv jejich používání kvůli cenzuře/StB není samostatně potvrzen dobovým dokumentem. Rozpor s retrospektivou Visacího zámku, která název označuje za fiktivní, zůstává uveden.",
   "links": [
     {
       "entity_type": "band",
@@ -12,6 +12,10 @@
       "fields": [
         "name",
         "aliases",
+        "city",
+        "formed_year",
+        "end_year",
+        "status",
         "description",
         "sources"
       ]
@@ -19,6 +23,26 @@
     {
       "entity_type": "event",
       "id": "000488",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000272",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000573",
       "fields": [
         "title",
         "date",
