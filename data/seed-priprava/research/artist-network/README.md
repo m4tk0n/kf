@@ -968,3 +968,9 @@ Counters po této dávce: band **730**, venue **170**, event **578**, tour **3**
 - Line-up je částečný: Sinners jsou doloženi, úplný program nebyl převzat ani domýšlen. Venue 000068 je existující záznam Lucerny; nevzniká duplicita místa.
 
 Counters po této dávce: band **730**, venue **171**, event **579**, tour **3**. Produkční import neproveden.
+
+
+### Oprava datace 1. československého beat festivalu (2026-12-05)
+- Nové primární a akademické zdroje uzavřely dřívější rozpor: festival proběhl **20.–22. 12. 1967** v Lucerně. Oficiální historie Synkopy 61 uvádí jejich účast 20. a 22. 12.; Petr Směja to potvrzuje v rozhovoru pro Rádio Beat; akademické práce uvádějí stejný rozsah. Anna Vlčková uvádí vystoupení Sinners 21. 12. Muzikusův údaj 20.–22. 11. je v rozporu s těmito zdroji a je považován za chybný měsíc.
+- Event 000579 byl přejmenován na `1967-12-20_000579_1-ceskoslovensky-beat-festival.json`, datum změněno na 20.–22. 12. 1967, index a source dossier aktualizovány. Založen profil Synkopy 61 **000731**, vlastní source dossier a index; event line-up nyní obsahuje Sinners 000707 a Synkopy 61 000731. Úplný line-up 28 kapel zatím není doplněn.
+- Counters po této dávce: band **731**, venue **171**, event **579**, tour **3**. Produkční import neproveden.
