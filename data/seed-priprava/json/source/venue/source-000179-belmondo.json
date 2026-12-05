@@ -1,0 +1,33 @@
+{
+  "type": "venue",
+  "title": "Belmondo – historický pražský klub",
+  "url": "https://www.praha3.cz/getFile/id%3A923860/RMC_2014_0880.pdf#page=7",
+  "domain": "praha3.cz",
+  "reliability": "municipal_record_and_contemporary_band_archive",
+  "note": "Podklad městské části Praha 3 lokalizuje klub Belmondo do podzemních prostor Švehlovy koleje na začátku 90. let. Kronika kapely Brutus uvádí, že klub v těchto prostorách fungoval v letech 1994–1997. Oficiální historie Našrotu potvrzuje, že se zde v lednu až únoru 1995 konal HC festival Scrape 'n' Bastards s účastí Našrot, Slut, Mud Pies, La Garrapata, M.A.C. OF MAD, OTK a dalších (event 000607).",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000179",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000607",
+      "fields": [
+        "date",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den festivalu Scrape 'n' Bastards není doložen.",
+    "Adresa je uvedena na úrovni Švehlovy koleje; konkrétní číslo popisné a vchod klubu nejsou ověřeny."
+  ]
+}
