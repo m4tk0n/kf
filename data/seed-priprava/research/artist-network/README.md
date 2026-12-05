@@ -2589,3 +2589,9 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Musicbase potvrzuje, že nová sestava F.P.B. hrála Rockfest 1987 a následný pokus Milana Nového o obnovení kapely nebyl úspěšný; ČT Bigbít vymezuje působení 1980–1987.
 - Plakát přesto uvádí F.P.B. na 1. 4. 1988. Bez dalšího dokladu z roku 1988 zůstává účast pouze `scheduled`; nelze ji označit za performed ani s jistotou tvrdit, že se jednorázově neuskutečnila.
 - Zdroj doplněn do profilu band 000019 a podrobnosti do `rockfest-1988-tvrde-jadro.md`. Žádná nová ID ani změna eventu/indexů/čítačů.
+
+## Rockfest 1988 – přímé čtení dobové recenze (2026-12-05)
+
+- Přímo přečtena recenze Jana Samsona „Rockfest ’88“ v Lidových novinách, květen 1988, s. 19. Recenze potvrzuje vystoupení HNF: celý sál zpíval „Svět se posral“. Zmiňuje také samostatné punkové pódium a šikanu punkových návštěvníků ze strany VB.
+- Recenze nedává denní lineup; potvrzuje již existující `performed` HNF v eventu 000006, ale nedovoluje změnit status F.P.B., Majklova strýčka ani Už jsme doma. Rubrika „Píseň měsíce“ o Staré dobré ruční práci není dokladem její účasti na festivalu.
+- Podrobnosti jsou v `rockfest-1988-tvrde-jadro.md`. Žádné nové ID ani eventové vazby nebyly vytvořeny.
