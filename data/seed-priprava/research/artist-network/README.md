@@ -2518,7 +2518,7 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - ČT Bigbít výslovně uvádí, že **Tři sestry 000025** v dubnu 1988 vystoupily na Rockfestu v rámci scény **Tvrdé jádro**; dramaturg Aleš Opekar vysvětluje jejich zařazení hudebními prvky na pomezí punku a pub-rocku.
 - Založen profil **Tři sestry 000025**: vznik v Praze 1985, původní sestava, personální vývoj 1985–1988, diskografie a zdroje. Aktualizován indexb_cz_t.json.
 - Přesný den účasti původně nebyl znám z profilu ČT a Tři sestry chyběly na reprodukovaném plakátu. Oficiální koncertní archiv Zóny A však uvádí Tři sestry jako spoluúčinkující na Rockfestu v Paláci kultury v Praze 1. 4. 1988 vedle Visacího zámku a HNF. Tím je přesný den potvrzen a Tři sestry 000025 jsou připojeny k eventu 000006 jako performed; pořadí vystoupení zůstává neznámé.
-- Aktivní čítače: **band 000025, venue 000007, event 000013, tour 000000**. Produkční import neproveden.
+- Aktivní čítače: **band 000025, venue 000008, event 000014, tour 000000**. Produkční import neproveden.
 
 ### Další přesné pokračování
 
@@ -2533,3 +2533,11 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Primární koncertní archiv Zóny A uvádí „23.04.1988 | Bratislava, Mladá Garda [ + Tři sestry, Visací zámek, Masomlejn ... ]“. Zóna A je vlastní kapela archivu; všichni čtyři účinkující jsou proto vedeni jako performed.
 - Aktualizovány profily Zóna A 000004, Tři sestry 000025, Visací zámek 000023 a Masomlejn 000002. Pořadí vystoupení a konkrétní sál nejsou známy; billing zůstává null. Další kapely skryté za výpustkou nebyly domýšleny.
 - Vytvořen indexe_sk_1988.json. Čítače: band 000025, venue 000007, event 000013, tour 000000. Produkční import neproveden.
+
+
+## Zóna A – Dom kultúry Vajnorská (9. 4. 1988)
+
+- Založen event **000014**: Bratislava, Dom kultúry Vajnorská **000008**, 9. 4. 1988; Zóna A **000004** jako performed.
+- Oficiální koncertní archiv Zóny A uvádí spoluúčinkující Mandragoru. Totožnost této kapely není bezpečně ověřena; nezakládat profil ani ji nespojovat s novější Mandragorou založenou roku 1992.
+- Založeno místo **000008**, adresa Vajnorská 21, 831 03 Bratislava. Majetková evidence města uvádí přímo „DK Vajnorská 21“; na stejné adrese dnes sídlí Stredisko kultúry Bratislava-Nové Mesto. Konkrétní sál není znám.
+- Aktualizován profil Zóny A a indexy indexv_sk.json a indexe_sk_1988.json. Čítače: band 000025, venue 000008, event 000014, tour 000000. Produkční import neproveden.
