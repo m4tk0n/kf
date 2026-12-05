@@ -1,187 +1,93 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "iq60-tranovice-letorocky-10-edges-20261205-67-39",
-    "prepared_at": "2026-12-05T19:00:00+01:00",
-    "operation": "create_iq60_tranovice_and_letorocky_network_10_edges",
+    "transaction_id": "igelit-contingent-network-10-edges-20261205-71-42",
+    "prepared_at": "2026-12-05T14:44:04.457Z",
+    "operation": "create_igelit_contingent_network_10_edges",
     "entity_types": [
       "band",
+      "venue",
       "event"
     ],
     "reserved_ids": {
       "band": [
-        "000061",
-        "000062",
-        "000063",
-        "000064",
-        "000065",
-        "000066",
-        "000067"
+        "000068",
+        "000069",
+        "000070",
+        "000071"
       ],
-      "venue": [],
+      "venue": [
+        "000016"
+      ],
       "event": [
-        "000038",
-        "000039"
+        "000040",
+        "000041",
+        "000042"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/band/cz/i/000061_iq-60.json",
-      "json/band/cz/b/000062_brachyblast.json",
-      "json/band/cz/p/000063_pbk-blues.json",
-      "json/band/cz/p/000064_pbk-i.json",
-      "json/band/cz/d/000065_druha-smena-kovosrotu.json",
-      "json/band/cz/k/000066_krach.json",
-      "json/band/cz/t/000067_trirychlostni-pepicek.json",
-      "json/event/cz/1987/10/1987-10-xx_000038_hudebni-prehlidka.json",
-      "json/event/cz/1982/12/1982-12-xx_000039_letorocky.json"
+      "json/band/cz/i/000068_igelit.json",
+      "json/band/cz/p/000069_parazit.json",
+      "json/band/cz/m/000070_marlene.json",
+      "json/band/cz/c/000071_ceska-disharmonie.json",
+      "json/venue/cz/000016_klub-007-strahov.json",
+      "json/event/cz/1985/10/1985-10-xx_000040_marlene-premiere-ostrov.json",
+      "json/event/cz/2009/05/2009-05-16_000041_igelit-contingent-reporyje.json",
+      "json/event/cz/2013/10/2013-10-26_000042_igelit-contingent-klub-007.json"
     ],
     "modified_files": [
-      "json/band/cz/i/000061_iq-60.json",
-      "json/band/cz/b/000062_brachyblast.json",
-      "json/band/cz/p/000063_pbk-blues.json",
-      "json/band/cz/p/000064_pbk-i.json",
-      "json/band/cz/d/000065_druha-smena-kovosrotu.json",
-      "json/band/cz/k/000066_krach.json",
-      "json/band/cz/t/000067_trirychlostni-pepicek.json",
-      "research/artist-network/iq60-tranovice-1982-1987-network.md"
+      "research/artist-network/igelit-contingent-1983-2014-network.md",
+      "research/artist-network/README.md",
+      "research/artist-network/WORK-LOG.md"
     ],
     "index_files": [
-      "json/index/indexb_cz_b.json",
-      "json/index/indexb_cz_d.json",
       "json/index/indexb_cz_i.json",
-      "json/index/indexb_cz_k.json",
       "json/index/indexb_cz_p.json",
-      "json/index/indexb_cz_t.json",
-      "json/index/indexe_cz_1982.json",
-      "json/index/indexe_cz_1987.json"
+      "json/index/indexb_cz_m.json",
+      "json/index/indexb_cz_c.json",
+      "json/index/indexv_cz.json",
+      "json/index/indexe_cz_1985.json",
+      "json/index/indexe_cz_2009.json",
+      "json/index/indexe_cz_2013.json"
     ],
     "counter_file": "counters.json",
     "status_file": "status.json",
     "expected_links": [
-      "1987-10-xx Třanovice musical showcase -> PbK I 000064",
-      "1987-10-xx Třanovice musical showcase -> Adolf Morgenstern 000038",
-      "1987-10-xx Třanovice musical showcase -> Radegast 000021",
-      "1987-10-xx Třanovice musical showcase -> PBK Blues 000063",
-      "1987-10-xx Třanovice musical showcase -> IQ:60 000061",
-      "1987-10-xx Třanovice musical showcase -> Brachyblast 000062",
-      "1987-10-xx Třanovice musical showcase -> Druhá směna kovošrotu 000065 (later name 'Hele, nemáš nějaký drobný?')",
-      "1982-12-xx Létorocky, Žilina/VŠD -> IQ:60 000061",
-      "1982-12-xx Létorocky, Žilina/VŠD -> Krach 000066",
-      "1982-12-xx Létorocky, Žilina/VŠD -> Třírychlostní Pepíček 000067"
+      "Igelit 000068 -> Parazit 000069 through shared founder Martin Pazdera",
+      "Igelit 000068 -> Martin Pazdera (vocals)",
+      "Igelit 000068 -> Jiří Fiala (guitar)",
+      "Igelit 000068 -> Marek Hořínek (bass, early lineup)",
+      "Igelit 000068 -> Zdeněk Horký (bass, 1984 lineup)",
+      "Igelit 000068 -> Marek Vít (drums)",
+      "Igelit 000068 -> Marlene 000070 through ex-Igelit drummer Marek Vít",
+      "Marlene debut event 000040 -> Marlene 000070",
+      "Igelit & Contingent revival event 000041 -> Igelit 000068",
+      "Igelit & Contingent event 000042 -> Igelit 000068 and Česká Disharmonie 000071; event -> Klub 007 000016"
     ],
     "checklist": {
       "audit_previous_transaction": true,
       "audit_global_filename_id_collisions": true,
       "audit_relevant_indexes": true,
       "verify_sources": true,
-      "reserve_band_ids": true,
-      "reserve_event_ids": true,
-      "create_seven_band_profiles": true,
-      "create_two_events": true,
-      "update_band_indexes": true,
-      "create_event_indexes": true,
-      "validate_all_links": true,
-      "validate_json_and_paths": true,
-      "update_checkpoint_and_worklog": true,
-      "update_status_last": true,
-      "final_read_back": true,
-      "final_commit": true
+      "reserve_band_ids": false,
+      "reserve_venue_ids": false,
+      "reserve_event_ids": false,
+      "create_band_profiles": false,
+      "create_venue_profile": false,
+      "create_events": false,
+      "update_band_indexes": false,
+      "update_venue_index": false,
+      "update_event_indexes": false,
+      "validate_all_links": false,
+      "validate_json_and_paths": false,
+      "update_checkpoint_and_worklog": false,
+      "update_status_last": false,
+      "final_read_back": false,
+      "final_commit": false
     },
-    "notes": "Ten verified graph edges across two performances: Létorocky Žilina/VŠD 1982 (IQ:60, Krach, Třírychlostní Pepíček) and Třanovice early October 1987 (PbK I, Adolf Morgenstern, Radegast, PBK Blues, IQ:60, Brachyblast, Druhá směna kovošrotu). The Třanovice year is inferred, not printed in Voknoviny; exact venue is unresolved. PBK & blues normalized to PBK Blues; PbK I remains separate; Druhá směna kovošrotu not conflated with Hudební hluch. Production import=false.",
-    "completed_at": "2026-12-05T19:18:00+01:00",
-    "validation": "Final read-back passed. 7 new band JSONs and 2 event JSONs parse and carry inline sources. Both events have all 10 expected event→band links to active profiles; 7 affected indexes contain each new item exactly once. Git tree: 67 bands, 15 venues, 36 events, 0 tours; no duplicate filename IDs by entity type. Counters high-water 67/15/39/0; status counts 67/15/36/0. Production import=false.",
-    "files": [
-      {
-        "path": "json/band/cz/i/000061_iq-60.json",
-        "blob_sha": "9758cbdf687c68d2a5b6e7ceb0ba0e0104859d2e"
-      },
-      {
-        "path": "json/band/cz/b/000062_brachyblast.json",
-        "blob_sha": "1efa49fd81ef6e3a8a5ad09f9104103ad6764624"
-      },
-      {
-        "path": "json/band/cz/p/000063_pbk-blues.json",
-        "blob_sha": "ac497118be438a6fe4458377570079937d86e3e3"
-      },
-      {
-        "path": "json/band/cz/p/000064_pbk-i.json",
-        "blob_sha": "f8d37dbb1e02bb576e875cbfdc9683ae370acf2a"
-      },
-      {
-        "path": "json/band/cz/d/000065_druha-smena-kovosrotu.json",
-        "blob_sha": "e5dd389b2f8bd9c30d80e1579169fa32fdc538f9"
-      },
-      {
-        "path": "json/band/cz/k/000066_krach.json",
-        "blob_sha": "45f2ea870885d7fecbbe6aba41a3f0ddf3760f95"
-      },
-      {
-        "path": "json/band/cz/t/000067_trirychlostni-pepicek.json",
-        "blob_sha": "c1771e251a1bdc68c11519908d2f789429957ea9"
-      },
-      {
-        "path": "json/event/cz/1987/10/1987-10-xx_000038_hudebni-prehlidka.json",
-        "blob_sha": "f0d308dc13c0f58e86a07c6d04bf5aea2399a411"
-      },
-      {
-        "path": "json/event/sk/1982/12/1982-12-xx_000039_letorocky.json",
-        "blob_sha": "7237bc6a10a3aee94d83e7b7d1ea3d015f320f1f"
-      },
-      {
-        "path": "json/index/indexb_cz_b.json",
-        "blob_sha": "3d2e8536c5e211ebd94391b939ad98326e6fda1f"
-      },
-      {
-        "path": "json/index/indexb_cz_d.json",
-        "blob_sha": "717fb4d903799c9417a2cb36fb85574b08601e0a"
-      },
-      {
-        "path": "json/index/indexb_cz_i.json",
-        "blob_sha": "4935ecd122a2e7062308139989537b541e9105e7"
-      },
-      {
-        "path": "json/index/indexb_cz_k.json",
-        "blob_sha": "ad4db735aba2eaef7a9d44c32c6b4dbecc667183"
-      },
-      {
-        "path": "json/index/indexb_cz_p.json",
-        "blob_sha": "3050c8b7fd0e7db1ec6df3301c0b36fedd0b3add"
-      },
-      {
-        "path": "json/index/indexb_cz_t.json",
-        "blob_sha": "403a47d92152b38eefc94abf42888c02807831e4"
-      },
-      {
-        "path": "json/index/indexe_cz_1987.json",
-        "blob_sha": "09a84d6876248784d143b45ad9a44ec83e977b89"
-      },
-      {
-        "path": "json/index/indexe_sk_1982.json",
-        "blob_sha": "0d816801943a34d633513f8e20aec6e4b3c94ca2"
-      },
-      {
-        "path": "research/artist-network/iq60-tranovice-1982-1987-network.md",
-        "blob_sha": "ab44ee7bc15eea081154a2341dd72b4119687510"
-      },
-      {
-        "path": "research/artist-network/README.md",
-        "blob_sha": "9474ae2826bc153b936be87d6365338a43a7c116"
-      },
-      {
-        "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "f10387e9eeef69a9df2a5b2fc8c6a3ae495042bb"
-      },
-      {
-        "path": "counters.json",
-        "blob_sha": "1572e3013820b6d8f67d5a79869684fa3e5dacc5"
-      },
-      {
-        "path": "status.json",
-        "blob_sha": "47c0be65993c359f46f79cfa67582a86c7f77816"
-      }
-    ]
+    "notes": "10+ source-backed edges across Igelit 1983–1985, its precursor Parazit, the Marek Vít → Marlene personnel bridge, Marlene's October 1985 debut, Igelit & Contingent's 16 May 2009 revival performance, and its documented 26 October 2013 Klub 007 show. The original Igelit did not perform public concerts in 1983–1985; do not invent any. 1985 Ostrov venue and 2009 U Žbánků venue remain unverified, venue_id=null. Production import=false."
   },
   "last_completed": {
     "transaction_id": "iq60-tranovice-letorocky-10-edges-20261205-67-39",
