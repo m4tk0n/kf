@@ -1,0 +1,47 @@
+{
+  "type": "event",
+  "title": "Pearl Harbor + Los Bohemos – ohlášený koncert v klubu 007, 21. 6. 1993",
+  "url": "https://trust-zine.de/misc/backissues/Trust-040.pdf#page=18",
+  "domain": "trust-zine.de",
+  "reliability": "contemporary_tour_ad",
+  "note": "Dobový inzerát X’N’O v TRUST č. 40 (červen/červenec 1993) uvádí Pearl Harbor, support Los Bohemos (Švédsko), a pražskou zastávku 21. 6. v klubu 007. Protože jde o plánovací inzerát bez nezávislého dokladu uskutečnění, event a oba účinkující jsou vedeni jako announced, nikoli performed.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000599",
+      "fields": [
+        "date",
+        "venue_id",
+        "status",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000101",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000793",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000794",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Nebylo nalezeno nezávislé potvrzení, že ohlášený koncert 21. 6. 1993 v klubu 007 skutečně proběhl."
+  ]
+}
