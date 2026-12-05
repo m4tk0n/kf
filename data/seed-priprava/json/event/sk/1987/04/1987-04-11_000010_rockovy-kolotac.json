@@ -1,0 +1,58 @@
+{
+  "type": "event",
+  "id": "000010",
+  "title": "Rockový kolotoč",
+  "date": "1987-04-11",
+  "start_date": "1987-04-11",
+  "end_date": "1987-04-11",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "000005",
+  "venue_name": "Internát Mladá Garda",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000004",
+      "name": "Zóna A",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000001",
+      "name": "HNF",
+      "participation_status": "performed",
+      "billing": null
+    },
+    {
+      "band_id": "000002",
+      "name": "Masomlejn",
+      "participation_status": "performed",
+      "billing": null
+    }
+  ],
+  "lineup_note": "Oficiální koncertní archiv Zóny A eviduje Zónu A jako účinkující a v závorce výslovně uvádí Hrdinové nové fronty a Masomlejn. Setlist.fm nezávisle eviduje koncert HNF v Bratislavě téhož dne a dochovaný setlist. Další účinkující nejsou zatím bezpečně identifikováni; přesný sál Mladé Gardy není znám.",
+  "website_url": "https://www.zonaa.sk/koncerty.html",
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "note": "Primární archiv Zóny A: 11. 4. 1987, Bratislava – Mladá Garda, Rockový kolotoč; Zóna A, HNF a Masomlejn."
+    },
+    {
+      "url": "https://www.setlist.fm/setlist/hrdinove-nove-fronty/1987/unknown-venue-bratislava-slovakia-33d1a0d5.html",
+      "note": "Nezávislý setlistový záznam potvrzuje koncert HNF v Bratislavě 11. 4. 1987 a uvádí sedm odehraných skladeb; venue je zde ponecháno jako neznámé."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uVoCQH2BbeI",
+      "note": "Dochovaný audio/video záznam označený Rockový kolotoč, Mladá Garda, Bratislava 11. 4. 1987; podpůrný zdroj k identifikaci koncertu a setlistu."
+    }
+  ]
+}
