@@ -909,3 +909,25 @@ Counters po této dávce: band **720**, venue **170**, event **578**, tour **3**
 - ČT Bigbít porovnává zásah ve Volenicích 1986 na zábavě Novoduru se zásahem v Čepřovicích 1984 na zábavě Parkánu (event 000579). Obě události jsou správně klasifikovány jako taneční zábavy, nikoli koncerty.
 - Vytvořena poznámka novodur-volenice-1986.md; doplněn source dossier a indexy T/1986.
 - Aktuální auditní counters po dalších profilech beatové větve: band **720**, venue **171**, event **581**, tour **3**. Produkční import neproveden.
+
+
+## Českobudějovické skupiny 70.–80. let a návaznost Dural/Oceán (2026-12-05)
+
+### Nové profily
+- **000721 Fortuna** (od 1971): v přehledu uveden Antonín Libertýn (bicí).
+- **000722 Paraplíčko** (od 1972): doloženo jméno a rok, sestava neznámá.
+- **000723 Cvrčci** (80. léta, bez přesné datace): uveden Jaroslav Stříbrný.
+- **000724 Trilobit** → **Siræl**: jeden profil s aliasem Siræl; uvedeni Jiří Drdák a Pavel Maršík.
+- **000725 MO Band** → **JK Band**: jeden profil s aliasem JK Band; uvedená sestava Jiří Klimeš, Jiří Malšovský, Antonín Hermann, Miloslav Šimánek, Pavel Kročák, Miroslav Kupčák, Josef Krejčí, Miloslav Steinbauer, Vladimír Hakl a Lubomír Klimeš. Výrazný personální překryv s Fluidum 000719 je propojen, ale bez samostatného potvrzení není sloučen do jedné identity.
+
+### Dural a Oceán – vyřešení možné záměny
+- Dural **000671** a Oceán **000677** zůstávají dvě samostatné identity. Přehledová tabulka Anny Vlčkové používá šipku Dural → Oceán a v kapitole o normalizačních zákazech uvádí počešťování názvů; samostatná kapitola o Oceánu ale říká, že skupinu vytvořili roku 1985 po zákazu Duralu.
+- Rozhovory s Petrem Kučerou (Český rozhlas 2025, Novinky 2022) a heslo Českého hudebního slovníku potvrzují, že Dural byl předchozí punkový projekt a Oceán vznikl roku 1985 jako nový projekt s částí bývalých spoluhráčů. Proto jsou propojeny personálně/historicky, nikoli aliasem ani sloučením ID.
+- Do profilů i source dossiers Dural/Oceán doplněny nové participant/encyklopedické zdroje a vysvětlení rozdílu mezi prameny. Zůstává otevřený rozpor v údajích o zakladatelích Duralu (Muk/Bartoň versus Muk/Kučera/Vozáry).
+
+Counters po této dávce: band **725**, venue **170**, event **578**, tour **3**. Produkční import neproveden.
+
+### Další pokračování
+- Doplnit a ověřit Gepard, Faktor, Combo CBB, Abec a Orion z přehledu Anny Vlčkové.
+- Rozpracovat osobní a kapelní návaznosti MO Band/JK Band ↔ Fluidum a Dural ↔ Gas ↔ Oceán.
+- Ověřit místa Pionýrský dům (Pionýrák), Beseda/Dům odborů a Sinners klub; nezakládat eventy bez konkrétních dat.
