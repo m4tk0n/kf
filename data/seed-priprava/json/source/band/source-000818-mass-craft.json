@@ -1,0 +1,32 @@
+{
+  "type": "band",
+  "title": "Mass Craft – profil a koncertní vazba 1996",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Identita je doložena pouze primární koncertní chronologií Našrotu, která potvrzuje společný koncert v pražském Rock Café v prosinci 1996. Další biografické údaje nejsou ověřeny.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000818",
+      "fields": [
+        "name",
+        "description",
+        "genres",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000626",
+      "fields": [
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Nezávislé biografické údaje nebyly dohledány; profil je částečný."
+  ]
+}
