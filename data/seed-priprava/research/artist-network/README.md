@@ -2428,3 +2428,20 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 3. Rekonstruovat line-upy Rockfestů 1987 a 1988 z dobových programů, plakátů, fanzinů a fotografií; nové kapely profilovat před připojením do line-upu.
 4. Identifikovat přesný prostor Musilka v Brně a další případné koncerty na této scéně.
 5. U všech nových kapel pokračovat od počátků jejich historie a jejich koncerty řadit chronologicky.
+
+
+## Bratislava – Rockový kolotoč 1987 (2026-12-05)
+
+- Z oficiálního koncertního archivu Zóny A znovu ověřena akce **Rockový kolotoč, 11. 4. 1987, Mladá Garda, Bratislava**. Archiv uvádí Zónu A jako účinkující a v závorce výslovně jmenuje HNF a Masomlejn. Setlist.fm eviduje HNF v Bratislavě ve stejný den a dochovaný setlist; existuje také dochovaný video/audio záznam označený Rockový kolotoč, Mladá Garda, 11. 4. 1987.
+- Založen nový aktivní profil **Zóna A 000004** (Slovensko, Bratislava). Profil zachycuje historii od předchůdců Destroyer/Slaves/Paradox (1980–1984), založení v roce 1984, personální vývoj, zákazy vystupování a doloženou diskografii. Zdroje jsou přímo v profilu.
+- Založeno místo **000005 – Internát Mladá Garda**, Bratislava, Račianska 103. Historický areál je potvrzen registrem architektury a současným oficiálním webem; konkrétní sál koncertu zůstává neznámý.
+- Založen event **000010 – Rockový kolotoč**, 11. 4. 1987, Mladá Garda. Potvrzený line-up: Zóna A 000004, HNF 000001, Masomlejn 000002. Další účinkující nebyli doplněni bez konkrétního dokladu.
+- Vytvořeny slovenské indexy indexb_sk_z.json, indexv_sk.json a indexe_sk_1987.json. Nové aktivní čítače: **band 000004, venue 000005, event 000010, tour 000000**. Staré source dossiers s historickými ID 000851/000429/000128 zůstávají archivními rešeršními stopami, nikoli aktivními vazbami.
+- Zdroje: https://www.zonaa.sk/koncerty.html ; https://www.zonaa.sk/historia.html ; https://www.zonaa.sk/diskografia.html ; https://www.setlist.fm/setlist/hrdinove-nove-fronty/1987/unknown-venue-bratislava-slovakia-33d1a0d5.html ; https://www.youtube.com/watch?v=uVoCQH2BbeI ; https://register-architektury.sk/objekt/259-internat-mlada-garda ; https://garda.sk/faq/ ; https://www.tyzden.sk/casopis/15507/tridsa-rokov-punku/
+- Produkční import neproveden.
+
+### Další přesné pokračování
+
+1. Rekonstruovat **Čertovo kolo, Bratislava–Pasienky, říjen 1987**: archiv Zóny A uvádí 26. 10. a HNF, Tublatanku, P.V.O. (Psí vojáci) a Bez ladu a skladu; svědectví Ladislava Snopka doplňuje Lauru a její tygři a Z kopce. Dále ověřit úplný program, zejména Vidiek, Krokoband, Krásné nové stroje, Ciment a Dunaj; před připojením do line-upu založit a zdrojově ověřit profily.
+2. Ověřit listopadový koncert Zóny A + HNF v Drahovcích (Dom kultúry); archiv uvádí pouze ?? .11.1987, proto nepřesňovat datum.
+3. Poté pokračovat dalšími doloženými koncerty HNF v Jihlavě a okolí 1985–1986 a rekonstruovat line-upy Rockfestů 1987/1988.
