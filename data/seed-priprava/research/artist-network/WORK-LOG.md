@@ -2,17 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 7 – doplnění chybějící složky kapel
-- Datum: 2026-12-05
-- Záměr: sjednotit fyzickou strukturu katalogu; json/band/ chyběla, přestože ji README a příklady předpokládají.
-- Provedeno: ověřen obsah json/, json/index/ a _examples; vytvořeny json/band/README.md a json/band/cz/README.md.
-- Zjištění: _examples/band/ obsahuje pouze vzorový profil, nikoli skutečnou složku katalogu ani kapelní záznamy. indexf.json je rejstřík fanzinů, nikoli kapel. Příklad kapelního indexu stanoví tvar indexb_cz_{letter}.json.
-- Rozhodnutí: nevytvářet prázdné ani smyšlené kapelní profily a nepřidělovat ID. Písmenovou podsložku a odpovídající index vytvořit společně až s prvním ověřeným profilem daného písmene.
-- Změněné soubory: data/seed-priprava/json/band/README.md, data/seed-priprava/json/band/cz/README.md, WORK-LOG.md.
-- Ověření: čeká se na zpětné načtení obou nových souborů a tohoto deníku.
-- Stav: strukturální oprava provedena; žádná entita ani čítač nebyly změněny.
-
-
 ## Krok 8 – vytvoření nového profilu HNF
 - Datum/čas: 2026-12-05 11:32–11:36 Europe/Prague
 - Záměr: znovu vytvořit úplný profil HNF v čistém staging katalogu, nikoli převzít starý profil nebo jeho ID.
@@ -53,4 +42,14 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Zjištění: přesné datum 26. 10. 1987, sportovní hala Na Pasienkoch; dobová reportáž uvádí 11 kapel v pořadí Krokoband, HNF, Zóna A, Bez ladu a skladu, Krásné nové stroje, Ciment, Tublatanka, PVO/Psí vojáci, Z kopce, Dunaj a Laura a její tygři. Pozdější zmínka o Vidieku není dobovým pramenem potvrzena a do line-upu nebyla převzata.
 - Změněné soubory/ID: band 000005–000013 (devět nových profilů), venue 000006, event 000011; devět nových band indexů; aktualizovány indexv_sk.json a indexe_sk_1987.json; counters.json a checkpoint README.
 - Ověření: čerstvé načtení všech devíti profilů, místa, eventu, 11 indexů a čítačů. Všechna ID, typy, source pole, pořadí line-upu, unikátnost kapel a venue vazba prošly. Krokoband zůstává záměrně částečně zdokumentován, protože dobový pramen další údaje neobsahuje.
+- Stav: status.json aktualizován, všechny entity, indexy a dokumentace znovu načteny a validovány; journal uzavřen jako committed.
+
+
+## Krok 12 – Drahovce, Zóna A + HNF 1987
+- Datum/čas: 2026-12-05 20:10–20:25 Europe/Prague
+- Záměr: prověřit další HNF koncertní stopu v oficiálním archivu Zóny A a zachovat přesnost neúplného data.
+- Provedeno: znovu načten oficiální koncertní archiv Zóny A; ověřena položka ??.11.1987 – Drahovce, Dom kultúry [+ HNF]. Současný obecní web použit pouze k ověření, že v obci funguje kulturní dům; historická adresa nebyla nalezena.
+- Zjištění: Zóna A a HNF vystoupili v Drahovcích v listopadu 1987. Přesný den, adresa a další účinkující nejsou doloženi.
+- Změněné soubory/ID: venue 000007, event 000012 (1987-11-xx); aktualizovány indexv_sk.json, indexe_sk_1987.json, counters.json a checkpoint README.
+- Ověření: čerstvé načtení venue, eventu, obou indexů a čítačů. ID, typy, měsíc, line-up Zóna A 000004 + HNF 000001, venue vazba a inline zdroje prošly. U venue zůstává adresa null.
 - Stav: katalogové zápisy a indexy ověřeny; čeká se na aktualizaci statusu a závěrečné uzavření journalu.
