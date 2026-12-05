@@ -2756,3 +2756,13 @@ Založit Orchestr Bissext 000054, MCH Band 000055, Statek Janka Soldána 000011 
 3. Prověřit další vazby Hally Belly a Staré dobré ruční práce přes Kamenec, Oskavu a Služetín 1987.
 4. Rozvinout Posádkovou hudbu Marného Slávy přes Věrovany, Kamenec a další doložené akce.
 5. Vrátit se ke Křečovým žilám přes sérii Pod tou strážní věží a jejich další historické vazby.
+
+
+## Další větev – MCH Band a mezinárodní síť (před zápisem)
+
+- Program **Gorleben**: premiéra 13. 9. 1985 v KS Opatov (Praha), derniéra 6. 12. 1986 v Martině. Obě události jsou doloženy oficiálním archivem MCH Bandu; Uni potvrzuje programovou historii.
+- **Festival nezávislé české a slovenské kultury**, Wrocław 3.–5. 11. 1989: MCH Band a Šanov 1 vystoupily 5. 11. v sále Vysoké školy uměleckoprůmyslové. MCH archiv uvádí také Adama Michnika.
+- **Permutant ’89**, 2. 12. 1989: MCH Band v Den Grå Hal, Christiania, København; první vystoupení MCH Bandu na Západě.
+- Šanov 1 (Teplice, vznik září 1987) zatím nemá aktivní profil; bude založen profil 000056. Gorleben je program MCH Bandu, Extempore je jednorázové označení MCH Bandu, nikoli nová kapela.
+- Předpokládané nové události 000025–000028 a místa 000012–000014. Counters před zápisem 55/11/24/0.
+
