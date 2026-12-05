@@ -1,107 +1,85 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "jankova-svatba-obedne-1986-active-network-20261205-25",
-    "prepared_at": "2026-12-05",
-    "operation": "create_jankova_svatba_1986_event_and_venue; create_complete_or_explicitly_partial_band_profiles; preserve_ambiguous_recording_catalog_names_and_separate_abs_obedne_branch",
+    "transaction_id": "roman-moravec-obedne-1986-active-network-20261205-26",
+    "prepared_at": "2026-12-05T14:11:10+01:00",
+    "operation": "create_roman_moravec_wedding_1986_event_and_six_band_profiles; link_kilashica_to_brix_bar_band; correct_hally_belly_attendance",
     "entity_types": [
       "band",
-      "venue",
       "event"
     ],
     "reserved_ids": {
       "band": [
-        "000038",
-        "000039",
-        "000040",
-        "000041",
-        "000042",
-        "000043",
-        "000044",
-        "000045",
-        "000046",
-        "000047"
+        "000048",
+        "000049",
+        "000050",
+        "000051",
+        "000052",
+        "000053"
       ],
-      "venue": [
-        "000010"
-      ],
+      "venue": [],
       "event": [
-        "000022"
+        "000023"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/band/cz/a/000038_adolf-morgenstern.json",
-      "json/band/cz/b/000039_brix-bar-band.json",
-      "json/band/cz/f/000040_frantiskuv-odpocinek.json",
-      "json/band/cz/h/000041_hudba-pod-psa.json",
-      "json/band/cz/n/000042_nejvetsi-svine.json",
-      "json/band/cz/p/000043_posadkova-hudba-marneho-slavy.json",
-      "json/band/cz/p/000044_povinna-slepota.json",
-      "json/band/cz/p/000045_prasidets.json",
-      "json/band/cz/s/000046_strestidlo.json",
-      "json/band/cz/z/000047_zaludecni-vredy.json",
-      "json/venue/cz/000010_kulturni-dum-obedna.json",
-      "json/event/cz/1986/01/1986-01-25_000022_jankova-svatba.json"
+      "json/band/cz/s/000048_stara-dobra-rucni-prace.json",
+      "json/band/cz/a/000049_absolutni-bezedno.json",
+      "json/band/cz/e/000050_elektricka-svine.json",
+      "json/band/cz/z/000051_zlinska-dlazba.json",
+      "json/band/cz/o/000052_otres-roznov.json",
+      "json/band/cz/h/000053_hally-belly.json",
+      "json/event/cz/1986/11/1986-11-08_000023_svatba-romana-moravce.json"
     ],
     "modified_files": [
-      "json/band/cz/h/000031_hudebni-hluch.json"
+      "json/band/cz/b/000039_brix-bar-band.json"
     ],
     "index_files": [
       "json/index/indexb_cz_a.json",
-      "json/index/indexb_cz_b.json",
-      "json/index/indexb_cz_f.json",
+      "json/index/indexb_cz_e.json",
       "json/index/indexb_cz_h.json",
-      "json/index/indexb_cz_n.json",
-      "json/index/indexb_cz_p.json",
+      "json/index/indexb_cz_o.json",
       "json/index/indexb_cz_s.json",
       "json/index/indexb_cz_z.json",
-      "json/index/indexv_cz.json",
       "json/index/indexe_cz_1986.json"
     ],
     "counter_file": "counters.json",
     "status_file": "status.json",
     "expected_links": [
-      "Event 000022 Jankova svatba, 1986-01-25, Kulturní dům Obědná 000010; confirmed lineup per Paměť národa: Povinná slepota 000044, Střeštidlo 000046, Žaludeční vředy 000047, Krokodýlova skupina/Brix Bar Band 000039, Hudební hluch 000031, Největší svině 000042, Posádková hudba Marného Slávy 000043, Prasidets 000045; Adolf Morgenstern is named by source but its identity match to the Dolní Kounice band profile 000038 remains unlinked pending stronger evidence.",
-      "INFOCH 4/1987 tape catalogue additionally names Františkův odpočinek 000040 and Hudba pod psa 000041; do not add them to the confirmed event lineup because the eyewitness list does not name them.",
-      "INFOCH spelling variants Hudební sluch and Přísidents are preserved as source variants of Hudební hluch 000031 and likely Prasidets 000045; do not create duplicate bands.",
-      "Krokodýlova skupina is an explicit alias of Brix Bar Band per ČT Bigbít; one identity only.",
-      "ABS AKR 36, inventory unit 1539, records underground concerts in Obědné in 1986 with a different set of names; do not merge it into Jankova svatba or infer its exact date. Keep the possible November 1986 Roman Moravec wedding / separate Obědné concert as a distinct open branch.",
-      "Legacy source-dossier IDs 000859 and 000901–000906 are not active IDs and must not be reused; active IDs are freshly allocated from counters 37/9/21/0."
+      "Event 000023, svatba Romana Moravce, 1986-11-08, Kulturní dům Obědná 000010.",
+      "Line-up: Roman Řeřicha (person, band_id null); Kilashica Band/Brix Bar Band 000039; Stará dobrá ruční práce 000048; Absolutní bezedno 000049; Elektrická svině 000050; Zlínská dlažba 000051; Otřes (Rožnov pod Radhoštěm) 000052; Hally Belly 000053. Seven bands plus one person; billing null.",
+      "Hally Belly attendance is confirmed by Mikšík's letter quoted in Kniha v barvě krve, p. 365; it supersedes the earlier preliminary note that attendance was unconfirmed.",
+      "Kilashica Band is an alias of Brix Bar Band 000039 per ČT Bigbít; Krokodýl is Zdeněk Dudka's nickname, not a separate band.",
+      "Event date discrepancy: Klikotoč and VONS/Paměť národa use 8 Nov 1986; Kniha v barvě krve gives 9 Nov. Event date retained as 1986-11-08 with explicit note; Mikšík places raid around midnight.",
+      "ABS AKR 36 unit 1539 remains a separate undated inventory lead; do not merge its list with this event. Duševní deprese – Otřes remains distinct from Otřes of Rožnov.",
+      "Legacy source-dossier IDs 000876, 000229, 000892, 000912–000915 are not transferred as active IDs; active IDs are allocated from the rebuilt catalogue counters."
     ],
     "checklist": {
-      "audit_counters_and_indexes": true,
-      "audit_previous_transaction_and_work_log": true,
-      "verify_reserved_ids_and_duplicate_names": true,
-      "create_adolf_morgenstern_profile": true,
-      "create_brix_bar_band_profile": true,
-      "create_frantiskuv_odpocinek_partial_profile": true,
-      "create_hudba_pod_psa_partial_profile": true,
-      "create_nejvetsi_svine_profile": true,
-      "create_posadkova_profile": true,
-      "create_povinna_slepota_profile": true,
-      "create_prasidets_profile": true,
-      "create_strestidlo_partial_profile": true,
-      "create_zaludecni_vredy_partial_profile": true,
-      "create_obedna_venue": true,
-      "create_jankova_event": true,
-      "update_band_indexes": true,
-      "update_venue_index": true,
-      "update_event_index": true,
-      "reserve_counters": true,
-      "update_research_note": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_repair_log": true,
-      "validate_all_json_and_links": true,
-      "update_status_last": true,
-      "final_read_back": true,
-      "final_commit": true
+      "audit_current_transaction_and_recent_commits": true,
+      "audit_active_counts_and_indexes": true,
+      "verify_reserved_ids_and_paths": true,
+      "research_miksik_letter_and_catalogue": true,
+      "confirm_brix_kilashica_identity": true,
+      "create_stara_dobra_profile": false,
+      "create_absolutni_bezedno_profile": false,
+      "create_elektricka_svine_profile": false,
+      "create_zlinska_dlazba_partial_profile": false,
+      "create_otres_roznov_partial_profile": false,
+      "create_hally_belly_profile": false,
+      "create_roman_moravec_event": false,
+      "update_brix_profile_source": false,
+      "update_band_indexes": false,
+      "update_event_index": false,
+      "reserve_counters": false,
+      "validate_all_json_and_links": false,
+      "update_status_last": false,
+      "final_read_back": false,
+      "final_commit": false
     },
-    "notes": "Prepared transaction only. No entity write has occurred yet. Adolf Morgenstern profile is created for the documented Dolní Kounice group, but its event-lineup link remains null until identity is resolved. Františkův odpočinek and Hudba pod psa are source-only partial profiles, not confirmed lineup links. Venue address and GPS remain null; no invented times or billing order.",
-    "validation": "Final read-back passed after status.json was written last. Ten band profiles 000038–000047 parse and have matching identity_id, descriptions and sources; no members field. Venue 000010 and event 000022 parse. Event has nine performers, eight resolved active band links and one deliberately unlinked Adolf Morgenstern identity. Band indexes A/B/F/H/N/P/S/Z have no duplicate IDs; CZ venue index has 6 and SK index 4 (10 total); CZ 1986 event index contains 000022. Counters and status both 47/10/22/0. Work log contains only steps 35–39. Checkpoint, dossier and repair log read back. No duplicate IDs or paths; production_import=false.",
-    "completed_at": "2026-12-05"
+    "notes": "Research and pre-write audit complete. No entity write has occurred. New identities are six bands; Roman Řeřicha remains a person without a band profile. Venue 000010 already exists. Date conflict and separate ABS unit are explicitly preserved. Production import=false.",
+    "validation": ""
   },
   "last_completed": {
     "transaction_id": "jankova-svatba-obedne-1986-active-network-20261205-25",
