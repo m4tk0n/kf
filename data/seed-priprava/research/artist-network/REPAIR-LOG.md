@@ -199,3 +199,10 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Založen event 000015 s datem `1988-03-xx`, city Noutonice, venue_id=null a popisným venue_name „Hospoda v Noutonicích (název nezjištěn)“. Přesný den a jméno hospody nebyly v pramenech doloženy.
 - Modrý tanky 000024 a Tři sestry 000025 propojeny jako performed. Demoliční četa je doložena jako třetí účinkující, ale její identita není ověřena vůči skupině SGT – Demoliční četa z nahrávky Eden 1987; není jí proto přidělen band_id ani nové ID.
 - Aktualizován indexe_cz_1988, counters.event 14→15 a status.completed.events 14→15. Žádné nové band/venue ID; produkční import neproveden.
+
+## Zápis Suchdolského hardcore – Přehlídka chlivu (10. 3. 1988) (2026-12-05)
+
+- Voknoviny č. 5, s. 3, přímo potvrzují datum 10. 3. 1988, místo „koleje v Suchdole“ a pořadí Kritická situace, Suicidal Commando, P.S. Pramen uvádí dočasné zapojení zpěváka a bubeníka P.S. do sestavy Kritické situace a rychlou výměnu bubeníků před setem P.S.
+- Založen event 000016 a profily band 000026–000028. Venue_id zůstává null, protože konkrétní kolej není identifikována.
+- Aktualizovány indexy K/P/S a CZ 1988, counters band 28/event 16 a status.completed. Všechny tři nové kapely mají samostatné profily; žádné nové venue ID.
+- Produkční import neproveden.
