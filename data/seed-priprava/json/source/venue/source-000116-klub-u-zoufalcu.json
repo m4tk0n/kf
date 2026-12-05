@@ -4,7 +4,7 @@
   "url": "https://www.concertarchives.org/venues/klub-u-zoufalcu",
   "domain": "concertarchives.org",
   "reliability": "secondary_event_archive_and_eyewitness",
-  "note": "U Zoufalců v pražské Celetné byl významným klubem alternativní a punkové scény první poloviny 90. let. Doložené eventy v katalogu: The God Machine 27. 3. 1993 (000593), Chumbawamba 1. 5. 1993 (000592; datum nezávisle potvrzuje polský pamětník v Onet) a Bloodline/Transcend/Outface 30. 6. 1993 (000405). Archivní záznamy uvádějí také Chumbawambu 2. 5. 1993 a Waltari 5. 7. 1993; tato data zatím zůstávají otevřená. Setlist.fm uvádí Waltari 28. 2. 1993, zatímco jiný archiv 5. 7. 1993. Support Lesbiens v retrospektivním rozhovoru potvrzují Waltari v klubu v lednu 1993, přesný den však neuvádějí.",
+  "note": "U Zoufalců v pražské Celetné byl významným klubem alternativní a punkové scény první poloviny 90. let. Doložené eventy v katalogu: The God Machine 27. 3. 1993 (000593), Chumbawamba 1. 5. 1993 (000592; datum nezávisle potvrzuje polský pamětník v Onet) a Bloodline/Transcend/Outface 30. 6. 1993 (000405). Archivní záznamy uvádějí také Chumbawambu 2. 5. 1993 a Waltari 5. 7. 1993; tato data zatím zůstávají otevřená. Setlist.fm uvádí Waltari 28. 2. 1993, zatímco jiný archiv 5. 7. 1993. Support Lesbiens v retrospektivním rozhovoru potvrzují Waltari v klubu v lednu 1993, přesný den však neuvádějí. Doplněny další eventy: Agnostic Front + Madball 8. 2. 1993 (event 000596; dochovaný flyer a turné archiv) a Slapshot 25. 4. 1993 (event 000597; Concert Archives + setlist.fm).",
   "links": [
     {
       "entity_type": "venue",
@@ -61,6 +61,22 @@
       "fields": [
         "name",
         "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000596",
+      "fields": [
+        "date",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000597",
+      "fields": [
+        "date",
+        "lineup"
       ]
     }
   ],
