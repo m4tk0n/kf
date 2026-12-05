@@ -280,3 +280,19 @@ ABS, fond AKR 36, inventární jednotka 1539, karton 208, eviduje undergroundov�
 Datum svatby zůstává v pramenech rozporné: VONS Infoch 3/1987 a Paměť národa uvádějí 8. 11. 1986, práce Lukáše Haberlanda 9. 11. 1986. VONS uvádí přibližně 13 zadržených, Haberland 33. Event je veden datem 8. 11. podle dobového bulletinu; rozdíl je zachován v poznámce.
 
 Counters: band 915, venue 198, event 878, tour 7. Produkční import neproveden.
+
+
+## Úplnější line-up svatby Romana Moravce – 8. listopadu 1986
+
+Katalog Klikotoč Records k původní nahrávce **„Dnes v Obědném je svatba“** uvádí účinkující Řeřicha, Krokodýl, Zlínská dlažba, Stará dobrá ruční práce, Absolutní bezedno, Elektrická svině a Duševní otřes. Práce Lukáše Haberlanda v poznámce 525 upřesňuje, že Řeřicha byl Roman Řeřicha (sólový výstup), Krokodýl byl uničovský Kilashica Band/Brix Bar Band, Duševní otřes pocházel z Rožnova pod Radhoštěm a dále hrály Stará dobrá ruční práce, Elektrická svině, Zlínská dlažba, Absolutní bezedno a Hally Belly. Vystoupení Hally Belly potvrzuje také Antonín Mikšík ve svědectví citovaném v práci.
+
+Event **000876** proto obsahuje osm doložených položek: Roman Řeřicha (sólo), Brix Bar Band/Krokodýlova skupina 000900, Zlínská dlažba 000912, Stará dobrá ruční práce 000229, Absolutní bezedno 000915, Elektrická svině 000913, Duševní otřes/Otřes z Rožnova 000914 a Hally Belly 000892. Roman Řeřicha není veden jako kapela. Zlínské dlažbě není přiřazeno město původu pouze podle názvu.
+
+Katalog Klikotoč současně uvádí, že jde o záznam svatební akce z **8. 11. 1986**. Toto datum potvrzují také dobový bulletin VONS a Paměť národa; Haberlandův hlavní text uvádí 9. 11. a 33 zadržených. Rozpor zůstává zaznamenán.
+
+Zdroje:
+- Klikotoč Records: https://www.guerilla.cz/masurky/klikotoc.htm
+- Lukáš Haberland, poznámka 525: https://static.artforum.sk/media/products-files/74/e1/169672_7221e91.pdf#page=1
+- Paměť národa – Jan Soldán: https://www.pametnaroda.cz/cs/soldan-jan-20170703-0
+
+Produkční import neproveden.
