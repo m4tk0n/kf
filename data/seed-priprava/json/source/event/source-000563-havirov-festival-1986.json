@@ -1,0 +1,42 @@
+{
+  "type": "event",
+  "title": "Undergroundový festival Havířov 1986",
+  "url": "https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf#page=105",
+  "domain": "theses.cz",
+  "reliability": "secondary",
+  "note": "Poslední ročník festivalové série se konal v roce 1986 v hospodě U Jelena na periferii Havířova; účast Psích vojáků potvrzují dva nezávislé prameny.",
+  "sources": [
+    {
+      "url": "https://www.pametnaroda.cz/cs/kiss-radomir-20250920-0",
+      "note": "Paměť národa potvrzuje místo a účast Psích vojáků."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000563",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000168",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000185",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
+}
