@@ -162,3 +162,11 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Inventura aktivního katalogu: band 25/25 jedinečných ID, venue 8/8, event 14/14, tour 0. Žádné duplicitní ID ani chybějící ID v aktivních názvech souborů. Event indexy CZ 1985–1988 a SK 1987–1988 pokrývají všech 14 eventů; venue indexy CZ/SK pokrývají všech 8 míst. Counters a status shodně 25/8/14/0.
 - Oprava: checklist transakce byl po kontrole skutečných uložených dat a dokumentace nastaven na true a transakce uzavřena jako `committed`; `last_completed` aktualizován aktuálními blob SHA.
 - Produkční import neproveden. Audit neznamená úplnou věcnou revizi všech historických událostí; potvrzuje inventuru aktivních ID/indexů a detailní vazby poslední transakce.
+
+## Rockfest 1988 – ochrana před chybným přiřazením festivalové účasti k 1. 4. (2026-12-05)
+
+- Nové prameny potvrzují festivalovou účast Majklova strýčka 000020 (fotografie Popmusea/iDNES) a dochované videozáběry Už jsme doma 000022 z Rockfestu 1988 (ČT Bigbít). Neuvádějí však přesný den ani scénu.
+- ČT Bigbít potvrzuje dvě vystoupení Modrých tanků 000024 v dubnu 1988 v rámci Tvrdého jádra; přesná data nejsou uvedena.
+- Oprava nebyla provedena v jednodenním eventu 000006: Majklův strýček a Už jsme doma zůstávají `scheduled` pro 1. 4., Modrý tanky nejsou připojeny. Tím se zabránilo nepodloženému převodu festivalové účasti na konkrétní den.
+- F.P.B. 000019 zůstává `scheduled`; nezávislý doklad skutečného vystoupení v roce 1988 nebyl nalezen, zatímco ČT Bigbít uvádí konec činnosti v roce 1987.
+- Žádné nové ID, žádný nový event, žádná změna indexů/čítačů. Detailní zdrojový rozbor je v `rockfest-1988-tvrde-jadro.md`.
