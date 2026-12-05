@@ -24,6 +24,12 @@ Výzkumná evidence, nikoli katalogové profily. Každý uzel má stabilní výz
 | B-SISUS-RALSIS | Sisus Ralsis | zatím neurčeno | aktivní nejpozději 2017 | Společné koncerty s P.V.A. v letech 2017–2018. |
 | B-ROUGH-RELIGION | Rough Religion | Německo, skatepunk | aktivní nejpozději 2017 | Společný koncert s P.V.A. 6. 1. 2023; potvrzuje reportáž Hudební knihovny, která uvádí německý původ. |
 
+| B-MINUTE-OF-FAME | Minute of Fame | Plzeň, hardcore | aktivní 2010–2014 | Vlastní archiv Plzeňské hudby; propojení přes Adult Misery 18. 9. 2010. |
+| B-SPZ-0605 | SPZ 06-05 | Stříbro, punk | aktivní 2010–2012 | Vlastní archiv Plzeňské hudby; propojení přes Adult Misery 18. 9. 2010 a Taras Bullba 20. 8. 2010. |
+| B-VIPYCHANA-FCELA | Vipýchaná fčela | Bor u Tachova, punk rock | aktivní 2010–2012+ | Vlastní archiv Plzeňské hudby; propojení přes Adult Misery 18. 9. 2010 a Taras Bullba 26. 3. 2011. |
+| B-KEEP-PANIC | Keep Panic | zatím neurčeno | aktivní nejpozději 2010 | Opakovaně uvedeni v profilech SPZ 06-05 a Vipýchaná fčela; vlastní identitu a žánr dále ověřit. |
+| B-MINUTE-OF-FAME | Minute of Fame | Plzeň, hardcore | aktivní 2010–2014 | Vlastní archiv Plzeňské hudby; propojení přes Adult Misery 18. 9. 2010. |
+
 ## Zásady identity a aliasů
 
 - „P.V.A.“, „PVA“ a „Prasata Vyšší Autority“ se nesmějí automaticky sloučit jako tři názvy kapely: Prasata Vyšší Autority je doložený název kazety a rozvedení zkratky, nikoli bezpečně samostatný alias identity.
