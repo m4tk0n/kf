@@ -4,7 +4,7 @@
   "url": "https://bandzone.cz/akutniotrava",
   "domain": "bandzone.cz",
   "reliability": "primary",
-  "note": "Vlastní biografie kapely: vznik, sestava, styl, první koncert 19. 12. 1989, přibližně 23 koncertů, spolupracující kapely, diskografie a poslední koncert 29. 4. 1992 na Štvanici. Oficiální stránka České disharmonie potvrzuje první koncert Akutní otravy 19. 12. 1989 na Sedmičce společně s Českou disharmonií a Kritickou situací. Historie České disharmonie potvrzuje její aktivitu v letech 1985–1990 a dobové nahrávky.",
+  "note": "Vlastní biografie kapely: vznik, sestava, styl, první koncert 19. 12. 1989, přibližně 23 koncertů, spolupracující kapely, diskografie a poslední koncert 29. 4. 1992 na Štvanici. Oficiální stránka České disharmonie potvrzuje první koncert Akutní otravy 19. 12. 1989 na Sedmičce společně s Českou disharmonií a Kritickou situací. Historie České disharmonie potvrzuje její aktivitu v letech 1985–1990 a dobové nahrávky. Doložená vazba na festival Satanovo Březí, Březí u Říčan, 17. 5. 1991 (event 000589); datum a line-up jsou rozlišeny podle archivní chronologie a svědectví v A2.",
   "links": [
     {
       "entity_type": "band",
@@ -17,6 +17,15 @@
         "genres",
         "description",
         "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000589",
+      "fields": [
+        "date",
+        "city",
+        "lineup"
       ]
     }
   ]
