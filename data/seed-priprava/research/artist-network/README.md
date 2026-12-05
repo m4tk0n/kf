@@ -790,8 +790,8 @@ Counters: band **697**, venue **170**, event **575**, tour **3**. Produkční im
 ## České Budějovice – první beatová generace a festival ve Strážském (2026-12-05)
 
 ### Nové historické profily
-- **000701 Střela** – školní kapela vzniklá kolem 1963–1964 v Nové ulici; doložena vzpomínkou Zdeňka Charváta na webu Helios. Předcházela založení Heliosu; společný personální základ Karel Živnůstka a Zdeněk Charvát.
-- **000702 The Sinners** (alias Sinners, Hříšníci) – českobudějovická beatová skupina založená 1965; v roce 1969 přejmenování na Hříšníky, pod tímto jménem krátce. Zdroje: diplomová práce Anny Vlčkové a vlastní retrospektiva kapely.
+- **000706 Střela** – školní kapela vzniklá kolem 1963–1964 v Nové ulici; doložena vzpomínkou Zdeňka Charváta na webu Helios. Předcházela založení Heliosu; společný personální základ Karel Živnůstka a Zdeněk Charvát.
+- **000707 The Sinners** (alias Sinners, Hříšníci) – českobudějovická beatová skupina založená 1965; v roce 1969 přejmenování na Hříšníky, pod tímto jménem krátce. Zdroje: diplomová práce Anny Vlčkové a vlastní retrospektiva kapely.
 - **000703 Sharpers** – českobudějovická beatová skupina doložená od 1966; sestava z pamětnického přehledu Anny Vlčkové.
 - **000704 Helios** (pozdější název Helios Band) – založen 1965, původní etapa 1965–1968; detailní vzpomínka Zdeňka Charváta dokládá sestavy, repertoár, jihočeská vystoupení a vítězství na festivalu ve Strážském.
 - **000705 Lillys** – českobudějovická beatová skupina doložená od 1968; do Lillys po rozpadu původního Heliosu přešli Milan Šindelář a Vlastimil Tuček.
@@ -817,3 +817,9 @@ Counters: band **697**, venue **170**, event **575**, tour **3**. Produkční im
 3. Ověřit místa Heliosu (Pionýrský dům, Beseda) a Sinners klubu; oddělit zkušebny, klubovou činnost a veřejné koncerty.
 4. Rozvinout personální vazby přes Jitřenku, Avant Quintet, Lillys a další kapely z českobudějovické scény.
 5. Pro každou nově zpracovanou československou historickou kapelu provést samostatnou rešerši ABS/eBadatelny podle metodiky; zatím tato dávka přímé archivní ověření ABS neobsahuje.
+
+
+### Oprava ID nových profilů v dávce 2026-12-05
+- Při následné úplné kontrole stromu `json/band/` bylo zjištěno, že ID **000701** již patří kapele ATD a ID **000702** kapele Parkan (obě existovaly před touto dávkou, ale předchozí `counters.json` je nezachytil). Nově vytvořené profily Střela a The Sinners proto kolidovaly s již existujícími identitami.
+- Kolize byla opravena bez zásahu do původních ATD 000701 a Parkan 000702: Střela byla převedena na **000706**, The Sinners na **000707**; jejich source dossiers, indexy a navazující vazby v Sharpers/Helios byly aktualizovány. Původní chybné soubory 000701 Střela a 000702 The Sinners byly odstraněny až po ověření nových záznamů a odkazů.
+- Skutečné současné identity: ATD 000701, Parkan 000702, Sharpers 000703, Helios 000704, Lillys 000705, Střela 000706, The Sinners 000707. Counters band **707**. Tato oprava nahrazuje jakékoli starší poznámky, které uváděly Střela 000701 nebo The Sinners 000702.
