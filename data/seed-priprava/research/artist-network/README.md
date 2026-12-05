@@ -1020,3 +1020,23 @@ Counters po této dávce: band **755**, venue **171**, event **579**, tour **3**
 ## Audit ID po souběžných zápisech (2026-12-05)
 
 - Následný audit stromu po souběžném doplnění dalších profilů zjistil nejvyšší band ID **763** (předchozí checkpoint uváděl 761). Counters i status jsou nyní sjednoceny: band **763**, venue **176**, event **586**, tour **3**. Před každým dalším zápisem se znovu načítá strom a counters, aby nedošlo ke kolizi ID.
+
+
+## Návrat k počátkům československého punku – teplická personální větev F.P.B. (2026-12-05)
+
+**Aktivní směr podle nového výslovného pokynu:** soustředit se na 70., 80. a 90. léta a rekonstruovat skutečné počátky punku přes osoby, kapely, koncerty, místa, pořadatele, fanziny a návazné projekty. Samostatné rozšiřování beatové scény 60. let není součástí aktivní punkové větve; šedesátá léta používat pouze jako kontext, pokud je doložená konkrétní vazba na vznik punku. Nezakládat další nesouvisející profily z 60. let.
+
+### Zpracovaná návaznost F.P.B. (000156)
+- Profil F.P.B. rozšířen o názvové varianty **Čtvrtá cenová skupina / Fourth Price Band / F.P.B.**, detailní personální etapy, diskografii a návaznost do 90. let (vydání alba *Kdo z koho, ten z toho* a live záznamů v roce 1991).
+- **Elektron 000762**: částečný profil teplické hardrockové skupiny z konce 70. let. ČT Bigbít dokládá Miroslava Wanka, Ladislava Zedníka a Zdeňka Mazače. Přímá personální hrana Elektron → F.P.B. přes Wanka.
+- **Mikron 000763**: částečný profil skupiny, v níž působil bubeník Milan Nový. ČT Bigbít uvádí, že Wanek při formování F.P.B. přizval Nového i jeho tehdejší skupinu; Wanek v rozhovoru vzpomíná, že Mikron odehrál přibližně sedm skladeb před prvním krátkým setem F.P.B. v ústecké Setuze na podzim 1980.
+- Personální síť: Wanek + Petr Růžička → vznik F.P.B.; Milan Nový/Mikron → raná sestava F.P.B.; Wanek a Romek Hanzlík → Už jsme doma **000179**; pozdější F.P.B. → Šanov 1 **000046** přes Radovana Uhlíře a manažerskou návaznost Petra Růžičky.
+- Kontext vzniku: Wanekovo působení v Elektronu, návštěva 9. Pražských jazzových dnů 1979 (event **000299**, kde hrály Energie G **000247** a Zikkurat **000246**) a poslech prvního alba The Damned. Jde o doložený inspirační kontext, nikoli o členství F.P.B. v těchto kapelách nebo o společné vystoupení.
+- Rozpor v dataci F.P.B. zůstává otevřen: ČT Bigbít uvádí založení v prosinci 1980; Wanek v rozhovoru Headliner vzpomíná na vznik na podzim 1979 a první koncert na podzim 1980; další akademický zdroj posouvá první vystoupení do roku 1981. Event Setuza zatím nezakládat, dokud nebude rozpor a přesná datace lépe vyřešena.
+- Aktualizován profil F.P.B., vytvořen source dossier, doplněn index CZ/F; vytvořeny profily a source dossiers Elektron a Mikron a indexy CZ/E a CZ/M.
+
+### Přesné pokračování této větve
+1. Ověřit chronologii a konkrétní koncerty F.P.B. v letech 1980–1987, zejména první Setuzu, Prahu, Starou Lysou, Jarocin, východní Berlín a Rockfest 1986/1987. U každého odlišit vzpomínku, archivní záznam, skutečný koncert a pouze plánovaný/zrušený koncert.
+2. Rozvinout přechod F.P.B. → Už jsme doma (A.S.P. jako předchůdce UJD, punkový parník 1985, personální přesuny Wanek/Hanzlík/Nový/Horváth) a F.P.B. → Šanov 1 (Růžička, Uhlíř, Kalousek, Kyselka, Horváth) až do 90. let.
+3. Vrátit se k prvním punkovým uzlům 1977–1979: Hlavy 2000, Energie G, Zikkurat, Extempore, DOM a Nová Víska. Propojovat pouze doložené koncertní/personální hrany; neplést proto-punk, alternativu a čistý punk do jedné žánrové kategorie.
+4. Navazovat na již existující eventy a místa; před každým novým ID znovu kontrolovat counters a indexy. Aktuální auditní maxima: band **763**, venue **176**, event **586**, tour **3**. Produkční import neproveden.
