@@ -1,0 +1,57 @@
+{
+  "type": "event",
+  "title": "Support Lesbiens – U Zoufalců, po Vánocích 1992",
+  "url": "https://www.novinky.cz/clanek/kultura/support-lesbiens-byli-jsme-takovi-mladi-pankaci-40105876",
+  "domain": "novinky.cz",
+  "reliability": "first_person_witness",
+  "note": "Hynek Toman vzpomíná na koncert Support Lesbiens v U Zoufalců hned po Vánocích 1992 a uvádí, že Waltari hráli dva dny před nimi. Kryštof Michal v rozhovoru pro iDNES potvrzuje, že první koncert kapely proběhl v Roxy; event proto představuje raný koncert U Zoufalců, nikoli debut.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000602",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000116",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000795",
+      "fields": [
+        "name",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000601",
+      "fields": [
+        "date",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000780",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den koncertu Support Lesbiens není v rozhovoru uveden."
+  ]
+}
