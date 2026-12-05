@@ -1347,3 +1347,16 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 1. Zjistit, zda lze dohledat dobový program nebo přesný den teplické zastávky 4 Maniacs Tour; event 000609 zatím správně zůstává pouze na úrovni listopadu.
 2. Ověřit plzeňský koncert a jeho skutečný line-up; nepřidávat Požár mlýna bez přímého dokladu účasti.
 3. Pokračovat Našrot 1996–2000 podle primární chronologie, zvláště únorové akce v Havlíčkově Brodě a Chraníšově; navazovat na profily nových kapel a místa až po ověření identity.
+
+
+### 4 Maniacs Tour 1995 – Plzeň (event 000611)
+- Primární historie Našrotu uvádí v listopadu 1995 „solidní Plzeň“ jako další zastávku 4 Maniacs Tour. Založen event **000611** s datem `1995-11-xx`, city Plzeň, `venue_id: null` a line-upem pouze Našrot 000207. Přesný den, konkrétní klub a další účinkující nejsou doloženi.
+- Důležitá interpretační oprava: text dále říká, že před koncertem Našrot navštívil hospodu Emila z Požáru mlýna. **Není to doklad, že Požár mlýna na koncertě vystoupil**; kapela proto nebyla přidána do line-upu ani jako nová hrana.
+- Turné 000005 nyní obsahuje čtyři doložené české zastávky: Praha–Belmondo 17. 11. (000608), Teplice (000609), Ostrava–Cihelna (000610) a Plzeň (000611). U posledních tří zůstává datum pouze na úrovni listopadu; Teplice/Plzeň nemají potvrzené konkrétní venue.
+- Aktualizovány event index CZ/1995, turné 000005, profil/source dossier Našrot 000207, counters a status. Aktuální maxima: band **802**, venue **180**, event **611**, tour **5**. Produkční import neproveden.
+- Zdroj: https://www.nasrot.cz/page/historie-1992-1996/s44.aspx .
+
+### Další přesné pokračování
+1. Pokračovat Našrot 1996: ověřit únorovou akci v Havlíčkově Brodě v kulturním domě psychiatrické léčebny – line-up Wild-Screen, Point Break, Našrot a Snuff Tobacco; dohledat přesný den, instituci/venue a profily nových kapel.
+2. Prověřit únorový Chraníšov a Domažlice 1996; u Domažlic oddělit plánovanou čtyřhodinovou taneční zábavu od skutečného hodinového koncertu podle smlouvy.
+3. Všechna nová zjištění držet do 31. 12. 2000, ověřovat identitu kapel a míst, nevytvářet eventy z pouhých zmínek.
