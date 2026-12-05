@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "Klub 007 Praha, březen 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární archiv Našrotu uvádí v březnu 1998 málo navštívený koncert v pražském Klubu 007 v rámci Wild Tour 98.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000649",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a další účinkující nejsou doloženi."
+  ]
+}
