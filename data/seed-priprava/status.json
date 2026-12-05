@@ -3,9 +3,9 @@
   "root": "Počátky československého punku (1977–1981) a navazující síť do roku 2000",
   "state": "in_progress",
   "completed": {
-    "bands": 916,
-    "venues": 199,
-    "events": 881,
+    "bands": 917,
+    "venues": 203,
+    "events": 892,
     "tours": 7
   },
   "open": true,
@@ -438,7 +438,8 @@
     "2026-12-05: Rozšířena ostrovská větev 1983–1985: event 000886 (červen 1983, první přehlídka alternativy; F.P.B. 000156, Visací zámek 000178, Abraxas 000549; místo neuvedeno), event 000887 (6. 10. 1984, Kulturní dům Ostrov 000077; Babalet 000558, Oi Oi Hubert Macháně 000043, MCH Band 000183 pod krycím názvem Alfred Startka) a event 000888 (6. 10. 1985, Kulturní dům Ostrov; potvrzen MCH Band). Profil Hubert Macháně opraven: vznik cca 1983, doložená koncertní aktivita od 1984. Doplněny profily a source dossiers F.P.B., Visacího zámku, Abraxasu, Babaletu, MCH Bandu, Hubert Macháně a venue 000077; indexy 1983–1985 aktualizovány. Nahrávky F.P.B. a Dybbuk z Ostrova 1985 a účast Rádia zůstávají nepropojenými stopami, dokud nebude potvrzen přesný den. Counters 915/199/888/7. Audit zachytil existující duplicitní venue IDs 000196 a 000199, neopraveno. Produkční import neproveden.",
     "2026-12-05: Následný audit Git tree zachytil souběžně přidaný profil Klikoroh 000916; counters/status sjednoceny na band 916, venue 199, event 888, tour 7. Produkční import neproveden.",
     "2026-12-05: Added venue 000199 Dělnický dům Černovír, band 000916 Klikoroh and event 000880 – first underground festival organized by Jaroslav Chromek in December 1986. Confirmed acts include Psí vojáci 000185, Stará dobrá ruční práce 000229, Klikoroh 000916, Absolutní bezedno 000915 and Moderní doba 000562. Counters 916/199/880/7. Production import not performed.",
-    "2026-12-05: Added event 000881 – Jaroslav Chromek's underground concert on a steamboat on the Vltava in 1987, with Stará dobrá ruční práce 000229 and Tři sestry 000223. Exact day and vessel unknown; not conflated with Parník Vltava 000148 event 000878 from 1985. Photo captions from 1988 remain unresolved. Counters 916/199/881/7. Production import not performed."
+    "2026-12-05: Added event 000881 – Jaroslav Chromek's underground concert on a steamboat on the Vltava in 1987, with Stará dobrá ruční práce 000229 and Tři sestry 000223. Exact day and vessel unknown; not conflated with Parník Vltava 000148 event 000878 from 1985. Photo captions from 1988 remain unresolved. Counters 916/199/881/7. Production import not performed.",
+    "2026-12-05: Added venue 000200 U Kapličky (unique ID after collision fix), venue 000201 Junior klub Na Chmelnici, band 000917 V3S and events 000889–000892: F.P.B. Gong 14.12.1984, F.P.B. Opatov 1985, F.P.B. + V3S at Na Chmelnici 26.9.1985 at 16:00 and 19:00. Elektrická svině links to U Kapličky, Bratislava Hrad (alias Orchestr Františka Macháčka) and undated Černovír with Marno Union documented without speculative event dates. Counters 917/203/892/7. Production import not performed."
   ],
   "history": [
     "2026-12-04: Egypt 000518 – zpřístupněn a vytěžen plný OCR report „Zpráva dobrá“ v Za 2 piva č. 63 ke Koncertu pro Arménii 14. 1. 1989. Dobová recenze potvrzuje skutečné vystoupení Egypta po Psích vojácích a před Echt!, popisuje jeho kytarový bigbít a rockovější vokál Petra Kumandžase; zároveň identifikuje další skutečně vystupující kapely a výslovně uvádí, že Laura a její tygři nevystoupili. Aktualizován event 000179 (kanonický titul, částečný lineup doplněn o již existující profily) a profily/source Egypta. Další krok: prověřit identity a vytvořit profily dosud nezakatalogizovaných kapel z reportu. Counters beze změny, produkce nedotčena.",
@@ -550,6 +551,10 @@
     {
       "date": "2026-12-05",
       "summary": "Added Jaroslav Chromek's 1987 steamboat concert with Stará dobrá ruční práce and Tři sestry."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Added U Kapličky and Junior klub Na Chmelnici venues; F.P.B. Gong/Opatov concerts; two dated F.P.B. + V3S Chmelnice shows; historic V3S profile."
     }
   ]
 }
