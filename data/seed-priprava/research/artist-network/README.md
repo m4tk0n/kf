@@ -1710,3 +1710,19 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.zon
 5. Prosinec: Hradec Králové, domácí křest ve Vagonu a Chrudim s Chocolate Jesus.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.memoryofnations.eu/cs/hrabalik-petr-1962 ; https://plexis.ic.cz/koncerty.htm ; https://prague.eu/cs/objevujte/vinarna-u-sudu/ .
+
+
+### Našrot 2000 – duben (eventy 000691–000693)
+- **Znojmo, duben 2000 – event 000691:** samostatný koncert Našrotu; přesný den a venue nejsou doloženy.
+- **Pardubice, duben 2000 – event 000692:** samostatný koncert Našrotu; přesný den a venue nejsou doloženy.
+- **Nové Veselí u Žďáru nad Sázavou, duben 2000 – event 000693:** festival s Našrot, Zabloudil **000853**, Mashy Muxx **000852**, N.O.A. a Klafárek. Zabloudil je přerovská experimentální skupina vzniklá roku 1987, s ranými punkovými kořeny a pozdějším industrial/noise zvukem. Mashy Muxx je brněnská alternativní kapela vzniklá roku 1993 jako Mashy Mugs. N.O.A. a Klafárek zůstávají bez bezpečné identifikace. Přesný den a areál festivalu nejsou doloženy.
+- Založeny profily Mashy Muxx **000852** a Zabloudil **000853**, source dossiers a indexy CZ/M, CZ/Z a event CZ/2000; aktualizován Našrot **000207** a jeho source dossier. Counters: band **853**, venue **189**, event **693**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Červen 2000: festival „15 let souboru kreténů“ (Tři sestry, Divokej Bill, Plexis, Visací zámek, Hagen Baden), festival Branišovice (-123min, Kashmir 9:41, Kurtizány z 25. Avenue, Arakain, Psí vojáci, Dust, M. Pavlíček & Big Heads) a domácí koncert v Havlíčkově Brodě s Post It, Kurtizánami a Oxidem.
+2. Červenec 2000: Chodov s EsQmeq a Short Time; Našrot nahrává album The Mirror & The Mask.
+3. Listopad 2000: minifestiválek Chotusice (T.H.C., Nenie, Navzdory) a křest alba 25. 11. v Rock Café.
+4. Prosinec 2000: Hradec Králové, domácí křest ve Vagonu a Chrudim s Chocolate Jesus.
+5. Uzavřít výzkum k 31. 12. 2000.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://scool-mag.cz/wp-content/uploads/2015/02/SCOOL_18.pdf#page=11 ; https://csindustrial19822010.blogspot.com/2024/11/zabloudil-proste-je-to-potreba.html .
