@@ -1406,3 +1406,14 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 - Insania **000812**: veřejně indexované výsledky ABS/eBadatelny pro varianty Insania, Skimmed a doložená jména členů nepřinesly přímý archivní záznam. Tento výsledek není považován za dokončenou negativní rešerši; přímé hledání v aplikaci eBadatelna, rejstřících a případný tematický dotaz ABS zůstávají otevřené. Oficiální eBadatelna výslovně upozorňuje na neúplnost zpřístupněných fondů a doporučuje obrátit se na archiv, pokud se hledaný svazek nenajde.
 - Doplněny/ověřeny source dossiers pro kapely **000811–000819** a event **000626**; vytvořen chybějící source dossier Jolly Joker **000816**. Eventový index CZ/1996 obsahuje všech sedm záznamů 000621–000627 a kapelní indexy CZ/K, I, N, U, A, J, H a M obsahují příslušné nové identity.
 - Auditní maxima a čítače jsou sjednoceny: band **819**, venue **181**, event **627**, tour **5**. Žádné nové venue nebylo založeno; Rock Café používá existující ID **000004**. Produkční import neproveden.
+
+
+### Našrot 1997 – první doložená akce roku (event 000628)
+- **Praha–Roxy, leden 1997 – event 000628:** narozeninová akce Hraboše s názvem „Lůzr párty aneb definitely last Hraboš's birthday“. Primární archiv Našrotu uvádí vedle Našrotu také Slut 000766, Plexis 000037 a Gnu 000796. Přesný den není doložen.
+- Založeno venue **Roxy 000182**, adresa Dlouhá 33, Praha 1; oficiální historie klubu uvádí otevření v roce 1992. Event je zapsán pouze jednou pod kanonickou cestou data/seed-priprava/json/event/cz/1997/01/1997-01-xx_000628_luzr-party-roxy.json; duplicitní pracovní cesta byla odstraněna.
+- Aktualizovány index venue CZ, nový event index CZ/1997, profil a source dossier Našrot 000207 a source dossier Roxy. Aktuální maxima: band **819**, venue **182**, event **628**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Pokračovat chronologií Našrot 1997 od března: Brno a Praha–Akropolis; duben Trutnov a Okříšky; květen Mírovka a Ledeč nad Sázavou. Rozlišovat samostatné koncerty a festivaly, identifikovat účinkující i konkrétní místa.
+2. Následně zpracovat léto a podzim 1997 včetně Ledče, Trutnova, Přibyslavi, Drážďan, Day For Šnajc, Rakovníka a Krucemburku.
+3. Neznámé názvy kapel a neúplné line-upy ponechávat v poznámkách, dokud nebude ověřena jejich identita; přesná data neodvozovat z pořadí odstavců.
