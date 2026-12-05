@@ -8,16 +8,9 @@
 - **Režim:** pouze výzkumné Markdown registry. Žádné katalogové entity, JSON profily, produkční ID, čítače, import ani zásah do produkce.
 - **Poslední kontrola:** 2026-12-05. Ověřen HEAD a poslední změny; opraven chybný duplicitní záznam 27. 10. 2011 v Nepomuku a sloučeny duplicitní koncertní/festivalové uzly mezi profily P.V.A. a Taras Bullba.
 
-## Struktura registru
+## Stav pracovních souborů
 
-| Soubor | Obsah |
-|---|---|
-| [bands.md](bands.md) | Kapely, jejich identita, aliasy, žánr, stav ověření a pořadí dalších větví |
-| [concerts.md](concerts.md) | Jednotlivé koncertní uzly, data, místa, line-upy, historické milníky a opravy |
-| [festivals.md](festivals.md) | Festivaly a samostatné ročníky; sdílené ročníky pouze jednou |
-| [venues.md](venues.md) | Kluby, kulturní domy, festivalové areály a další místa; identity se neslučují bez důkazu |
-| [edges.md](edges.md) | Explicitní hrany s hloubkou, typem vztahu, zdrojem a stavem ověření |
-| [sources.md](sources.md) | Bibliografie a hodnocení zdrojů |
+Samostatné pracovní soubory `bands.md`, `concerts.md`, `festivals.md`, `venues.md`, `edges.md` a `sources.md` byly odstraněny na výslovný pokyn uživatele, protože šlo o nově vytvořené pomocné soubory. Tento původní README/checkpoint zůstává zachován jako autoritativní záznam stavu a dalšího kroku. Jeho obsah níže shrnuje dosud doloženou práci a otevřené úkoly; odstraněné soubory se nemají automaticky obnovovat.
 
 ## Výsledek poslední dávky
 
