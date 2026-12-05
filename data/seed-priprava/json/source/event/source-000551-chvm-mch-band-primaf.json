@@ -1,0 +1,52 @@
+{
+  "type": "event",
+  "title": "CHVM + MCH Band – Primaf, 8. 12. 1984",
+  "url": "https://www.chvm.sk/mch-band/comment-page-1/",
+  "domain": "chvm.sk",
+  "reliability": "high",
+  "note": "Přímá vzpomínka Ľuboše Dzúrika uvádí společný koncert CHVM a MCH Bandu v Primafu 8. 12. 1984; stejný text popisuje nahrání dvou skladeb MCH Bandu na aparatuře CHVM.",
+  "sources": [
+    {
+      "url": "https://www.chvm.sk/mch-band/comment-page-1/",
+      "note": "Přímé svědectví Ľuboše Dzúrika a přesné datum."
+    },
+    {
+      "url": "https://www.popular.sk/mikolas-chadima-pro-muzikanty-je-dobry-byt-zastupovan",
+      "note": "Nezávislá vzpomínka na společné koncertování CHVM a MCH Bandu v Primafu v roce 1984."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000551",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000659",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000183",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000163",
+      "fields": [
+        "name",
+        "city"
+      ]
+    }
+  ]
+}
