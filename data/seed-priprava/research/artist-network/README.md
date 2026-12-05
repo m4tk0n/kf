@@ -2234,3 +2234,23 @@ Prověřit další Chromkovy akce v Dubčanech (1986), U Potoka v Mariánském �
 
 ### Další pokračování Chromkovy sítě
 Dohledat samostatné line-upy a případné přesnější termíny pro Dubčany 1986, U Potoka v Mariánském údolí 1987, Na Pile a U Kaple v Olomouci 1988–1989. Prověřit, zda existuje druhý koncert na parníku v roce 1988, a nezaměňovat jej s eventem 000881 ani s punkovým parníkem 000878 z roku 1985.
+
+
+## Elektrická svině – U Kapličky a Bratislava (2026-12-05)
+
+- Založeno venue **000200 – Hospoda U Kapličky**, Olomouc–Řepčín. Jan Blüml dokládá v 80. letech koncert Elektrické svině společně s Ještě jsme se nedohodli **000234**. Adresa Břetislavova 29/3 pochází z pozdějšího koncertu v roce 2007; její shoda s historickým umístěním není potvrzena. Proto není založen samostatný event bez data.
+- Rozhovor v *Mašurkovském podzemném* 9/1990 potvrzuje vystoupení Elektrické svině v „honosném klubu v Bratislavě na Hradě“ pod názvem **Orchestr Františka Macháčka**. Přesné datum ani identifikace klubu nejsou doloženy; nevzniká event ani samostatná kapela.
+- ČT Bigbít rozlišuje samostatný koncert Elektrické svině v Černovíru s Marno Union (1983) od Vlnobytí ’83 s MCH Bandem a Precedens. Přesný den prvního koncertu s Marno Union se nepodařilo zjistit; zůstává koncertní stopou v profilu, ne samostatným eventem.
+- Venue 000200 bylo přiděleno po zjištění, že ID 000199 už patří Dělnickému domu Černovír. Kolize 000199 je tím pro novou položku odstraněna; starší venue kolize 000127, 000138, 000139, 000140 a 000196 zůstávají otevřené.
+
+## F.P.B. – Gong, Opatov a Chmelnice (2026-12-05)
+
+- Přidán event **000889 – F.P.B. v Kulturním domě Gong**, Praha, **14. 12. 1984**, venue 000152. Datum a místo potvrzuje živá nahrávka „Live Praha / Gong 14.12.1984“ a její vydání.
+- Přidán event **000890 – F.P.B. v Kulturním středisku Opatov**, Praha, rok **1985**, venue 000084. Vystoupení zachycuje film *Hudba 85* a živá nahrávka „Opatov – live“; přesný den není doložen.
+- Založeno venue **000201 – Junior klub Na Chmelnici**, Koněvova 219, Praha 3, a kapela **000917 – V3S** (pražský punk, 1983–1987; nezaměňovat s V3SKA 000063).
+- Archiv Junior klubu potvrzuje **26. 9. 1985** dvě samostatná vystoupení **F.P.B. + V3S**: event **000891 v 16:00** a **000892 v 19:00**. Paměť národa dokládá společný koncert F.P.B. a V3S na Chmelnici v roce 1985.
+- U koncertní stopy F.P.B. v Ostrově nad Ohří z roku 1983 zůstává vztah k přehlídce 000886 pouze pravděpodobný. Jiří Křivka ze Zikkuratu potvrzuje, že na jednom koncertě F.P.B. v Ostrově hrál na bicí, ale datum ani ztotožnění s přehlídkou nejsou doloženy.
+- Counters po auditu: **band 917, venue 203, event 892, tour 7**. Venue 202 a 203 (Chromkova větev) jsou zahrnuty do maxima; produkční import neproveden.
+
+### Další pokračování
+Navázat na poslední Chromkovu větev: dohledat samostatné line-upy a přesnější termíny pro Dubčany 1986, U Potoka v Mariánském údolí 1987, Na Pile a U Kaple v Olomouci 1988–1989. Prověřit druhý koncert na parníku v roce 1988 a zachovat odlišení od eventu 000881 (1987) a punkového parníku 000878 (1985). F.P.B. větev lze dále rozšířit o přesné koncerty na Strahově, pokud se najdou datované programy.
