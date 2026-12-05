@@ -131,3 +131,9 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Opraven event 000006: Visací zámek 000023 a Zóna A 000004 změněny ze scheduled na performed; přidány Tři sestry 000025 jako performed s billing=null, protože pořadí není doloženo. Již potvrzené HNF 000001 a Radegast 000021 zůstávají performed. F.P.B. 000019, Majklův strýček 000020 a Už jsme doma 000022 zůstávají scheduled.
 - Stejný pramen doplněn do profilů Zóny A, Visacího zámku a Tří sester; zastaralá poznámka, že Tři sestry nelze připojit k 1. 4., byla nahrazena potvrzeným datem.
 - Read-back ověřil event, tři profily, jejich existující indexy a event index 1988. Čítače zůstávají band 000025, venue 000007, event 000012, tour 000000; žádné ID nebylo přiděleno ani změněno. Produkční import neproveden.
+
+
+## Mladá Garda – Bratislava, 23. 4. 1988 (2026-12-05)
+
+- Z primárního koncertního archivu Zóny A vytvořen event 000013: Zóna A 000004, Tři sestry 000025, Visací zámek 000023 a Masomlejn 000002; venue Internát Mladá Garda 000005. Všechny čtyři účasti jsou performed; pořadí ani konkrétní sál nejsou doloženy, billing=null.
+- Aktualizovány všechny čtyři band profily a vytvořen indexe_sk_1988.json. Event counter navýšen z 12 na 13; band/venue/tour counters beze změny. Produkční import neproveden.
