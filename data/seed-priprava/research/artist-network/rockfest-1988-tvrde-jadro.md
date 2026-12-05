@@ -66,3 +66,29 @@ Aktualizováno: 2026-12-05
 - ČT Bigbít, F.P.B.: https://www.ceskatelevize.cz/specialy/bigbit/kapely/118-f-p-b/
 - Popmuseum, Profily Rockfestu / Rockové profily: https://www.popmuseum.cz/knihovna/hudebni-casopisy/profily-rockfestu-rockove-profily
 - Ultimate Music Database – bibliografické odkazy na recenzi Melodie 6/1988, s. 10–11: https://www.umdmusic.com/
+## Program soboty 2. 4. 1988 – plakát ÚSTR, s. 175
+
+Plakát na s. 175 publikace ÚSTR uvádí začátek sobotního programu v 17:00 a čtyři souběžné scény:
+
+- **Společenský sál – Rockový výběr ’88:** OK Band; Michal Prokop a Framus 5; Yo Yo Band; Dade Krama (Ghana); Panika; Výběr.
+- **Foyer Sjezdového sálu – Novoromantický podvečer:** Generál Bass; Omnibus; Jižní pól; Máma Bubo; Egypt; Kokrment; Vidiek.
+- **Malý sál – Jen pro ten dnešní den:** Ženy; Váša + Strašidla; Art inkognito; Žloutenka; Marian Varga; Pražská a Brněnská bicí konkláva (Fait–Chlumecký); Bára Basiková; Brněnský ochotnický kroužek; Stanislav Diviš a Čeští přátelé rapu.
+- **Komorní sál – Nic míň, než blues:** Blues bujon; Tucet; Pohromadě na přehradě; J. Letecký–Šveda; Bluesberry; Nocna zmiana bluesa (PLR).
+
+Plakát v záhlaví uvádí festivalové prostory Palác kultury a Lucerna Praha, ale u sobotních čtyř sálů nepřiřazuje jednotlivé body samostatně k jiné budově; konkrétní místnost je uvedena, nikoli další adresa. Časy jednotlivých kapel ani jejich pořadí uvnitř bloku nejsou doloženy.
+
+### Neděle 3. 4. 1988
+
+Na reprodukované straně plakátu je uveden program 1. 4. a 2. 4.; samostatný nedělní rozpis 3. 4. na této straně není. Festivalový rozsah 1.–3. 4. potvrzuje záhlaví plakátu a titulní strana Zpravodaje Rockfestu ’88, ale nedělní lineup z toho nelze domýšlet.
+
+### Zpravodaj Rockfestu ’88 – dohledaná titulní strana
+
+- Našel jsem fotografii první strany Zpravodaje Rockfestu ’88: záhlaví uvádí termín 1.–3. dubna 1988 a Palác kultury a Lucernu Praha. První strana obsahuje úvodní text Milana Teplého a článek Dr. Ivana Poledňáka, nikoli podrobný denní rozpis kapel.
+- Odborná studie Lucie Markové v časopise MEMO 2019/2 bibliograficky potvrzuje další konkrétní obsah Zpravodaje: Milan Teplý, s. 1; Stanislav Diviš / Krásné nové stroje, s. 2; VZ, s. 4; Tři sestry a Garuda, s. 6; rozhovor s šéfdramaturgem Petrem Dvořákem, s. 10. To jsou užitečné archivní stopy, ale nikoli samy o sobě důkaz konkrétního dne vystoupení.
+- Popmuseum má digitalizované Profily Rockfestu / Rockové profily, včetně profilyRF088.pdf; tento soubor je samostatná profilová publikace, ne totožný se Zpravodajem Rockfestu ’88.
+
+## Zdroje doplněné v tomto kroku
+
+- ÚSTR, Každodenní život v Československu 1945/48–1989, s. 175 (PDF strana 176): plakát Rockfestu ’88 s programem 1. a 2. dubna: https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176
+- Fotografie titulní strany Zpravodaje Rockfestu ’88 a obálky profilové publikace: https://vysehradskej.cz/wp-content/uploads/2021/03/palac-kultury-rockfest-1172x800.jpg
+- Lucie Marková, „Rockfest pohledem plzeňských muzikantů“, MEMO 2019/2, zejména bibliografie dobového Zpravodaje: https://naos-be.zcu.cz/server/api/core/bitstreams/a7bbc326-8076-46a3-a47d-c56063979597/content#page=15
