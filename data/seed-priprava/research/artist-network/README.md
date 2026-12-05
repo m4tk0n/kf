@@ -2462,3 +2462,18 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 1. Ověřit listopadový koncert Zóny A a HNF v Drahovcích; oficiální archiv Zóny A uvádí pouze `??.11.1987`, proto zůstává přesný den neznámý. Dohledat také přesné místo a další účinkující.
 2. Rozvinout další koncertní stopy HNF z roku 1987 (Brno, Praha, Jihlava, Znojmo) pouze tam, kde existuje konkrétní pramen; oddělit skutečná vystoupení od pořadatelské činnosti členů.
 3. Rekonstruovat line-upy Rockfestů 1987 a 1988 a pokračovat chronologicky k HNF 1985–1986 v Jihlavě a okolí.
+
+
+## Drahovce – Zóna A + HNF 1987 (2026-12-05)
+
+- Oficiální koncertní archiv Zóny A obsahuje samostatnou položku **??.11.1987 – Drahovce, Dom kultúry [+ HNF]**. Jde o doložené vystoupení Zóny A a HNF; přesný den není v prameni uveden.
+- Založeno místo **Dom kultúry Drahovce 000007** a event **000012 – Zóna A + HNF, listopad 1987**. Event je záměrně uložen s datem `1987-11-xx`; další kapely nebyly přidány.
+- Současný obecní web Drahovců potvrzuje kulturní dům jako místo veřejných kulturních akcí, ale nedokládá přesnou adresu ani to, že jde o tutéž budovu z roku 1987. Venue proto má `address:null` a popis tuto nejistotu výslovně zachovává.
+- Aktualizovány indexv_sk.json a indexe_sk_1987.json. Aktivní čítače: **band 000013, venue 000007, event 000012, tour 000000**. Produkční import neproveden.
+- Zdroje: https://www.zonaa.sk/koncerty.html ; https://www.obecdrahovce.sk/obecny-urad/kalendar-akcii/ .
+
+### Další přesné pokračování
+
+1. Pokračovat po dalších HNF koncertech roku 1987: ověřit stopy pro Brno, Prahu, Jihlavu a Znojmo z dobových fanzinů, plakátů, archivních fotografií a svědectví. Nepřebírat města jako automatické zastávky turné bez konkrétního dokladu.
+2. Chronologicky doplnit HNF v Jihlavě a okolí 1985–1986; zvlášť rozlišovat pořadatelské akce členů od jejich skutečných vystoupení.
+3. Rekonstruovat line-upy Rockfestů 1987 a 1988, kde je HNF potvrzeno, ale další kapely je nutné ověřit jednotlivě.
