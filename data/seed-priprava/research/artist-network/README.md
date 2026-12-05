@@ -2160,3 +2160,15 @@ Dohledat úplnější line-up svatby Romana Moravce z dobových záznamů a foto
 1. Prověřit fotografický a filmový doklad koncertu F.P.B. v Ostrově nad Ohří (1983?) a zjistit, zda lze identifikovat datum a sál; neodvozovat přesný den jen z označení nahrávky.
 2. Vytěžit chronologii koncertů F.P.B. v Praze 1982–1985: Gong, Opatov, Chmelnice a Strahov. Rozlišit skutečně doložené akce od obecných vzpomínek na deset pražských koncertů.
 3. Prověřit přesné datum a line-up prvního Rockfestu 1986, východoberlínskou stopu a pozdější etapu „Nové F.P.B.“ po odchodu Wanka a Hanzlíka. Navazovat přes personální přechody do Už jsme doma a Šanovu 1 bez slučování samostatných identit.
+
+
+## Svatba Romana Moravce – doplnění line-upu a archivní vazby (2026-12-05)
+
+- Event **000876** má nyní rozšířený line-up podle přípisu Antonína Mikšíka z 21. 5. 2020, citovaného v práci Lukáše Haberlanda, a katalogu Klikotoč Records **„Dnes v Obědné je svatba“**: Roman Řeřicha (hudebník), Kilashica Band / Brix Bar Band **000900**, Stará dobrá ruční práce **000229**, Elektrická svině **000913**, Zlínská dlažba **000912**, Duševní otřes z Rožnova / Otřes **000914**, Absolutní bezedno **000915** a Hally Belly **000892**.
+- Vznikly profily **000912 Zlínská dlažba**, **000913 Elektrická svině**, **000914 Otřes (Rožnov pod Radhoštěm)** a **000915 Absolutní bezedno**. U Zlínské dlažby zůstává původní město neznámé; u Otřesu je zachován rozdíl mezi názvem „Duševní otřes“ v knize a „Otřes“ v inventáři ABS. Samostatný výraz „Duševní deprese – Otřes“ se s nimi zatím neslučuje.
+- ABS inventář **AKR 36, inv. 1539, karton 208** uvádí v Obědném v roce 1986 také Povinnou slepotu, Hali Beli, Duševní deprese – Otřes, Hurvínkovu koloběžku, Starou dobrou ruční práci a Otřes z Rožnova. Regest neuvádí datum; Povinná slepota a Hurvínkova koloběžka proto nejsou automaticky přidány do line-upu svatby. Stará dobrá ruční práce je na svatbě potvrzena samostatným svědectvím Mikšíka.
+- Rozpor v datu svatby zůstává: dobový VONS Infoch a Paměť národa uvádějí **8. 11. 1986**, práce Lukáše Haberlanda uvádí **9. 11. 1986**. Rozpor v počtu zadržených (cca 13 podle VONS vs. 33 podle Haberlanda) je rovněž zachován.
+- ID **000911** zůstává Jogurt BB; duplicitní pokus o přiřazení Elektrické svině k tomuto ID byl odstraněn. Counters nyní: **band 915, venue 198, event 878, tour 7**. Produkční import neproveden.
+
+### Další pokračování
+Prověřit koncertní historii Elektrické svině a Absolutního bezedna mimo Obědné; dohledat sestavy Zlínské dlažby a Otřesu; oddělit „Duševní deprese – Otřes“ od rožnovského Otřesu, pokud se najde další pramen. Poté pokračovat přes Povinnou slepotu a Hally Belly k dalším akcím v Obědném, Oskavě a Libině v letech 1986–1987.
