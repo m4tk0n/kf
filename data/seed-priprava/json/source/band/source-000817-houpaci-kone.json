@@ -1,19 +1,21 @@
 {
   "type": "band",
-  "title": "Houpací koně – profil a koncertní vazba 1996",
-  "url": "https://www.repy.cz/system/files/files/Repska_sedmnactka%2C_zari_2018.pdf#page=22",
-  "domain": "repy.cz",
-  "reliability": "primary_and_secondary_sources",
-  "note": "Ústecká skupina založená v lednu 1991 v Božtěšicích; rozhovor s kapelou dokládá první koncert před Šanovem 1. Našrotův archiv uvádí koncert v Nové Pace v prosinci 1996.",
+  "title": "Houpací koně – profil, album Záříjen a koncert Nová Paka 1996",
+  "url": "https://www.czechmusic.net/record.php?id=5931-Zarijen",
+  "domain": "czechmusic.net",
+  "reliability": "secondary_and_primary_event_archive",
+  "note": "Český rozhlas a retrospektivní rozhovor dokládají vznik ústecké skupiny v roce 1991 v Božtěšicích a její alternativně-rockový charakter. CzechMusic eviduje album Záříjen (1996) a sestavu Jiří Imlauf, Jan Brambůrek a Jan Strnad. Našrotova chronologie uvádí Houpací koně na koncertě v Nové Pace v prosinci 1996.",
   "links": [
     {
       "entity_type": "band",
       "id": "000817",
       "fields": [
         "name",
-        "description",
+        "city",
+        "formed_year",
         "genres",
-        "city"
+        "description",
+        "discography"
       ]
     },
     {
@@ -25,6 +27,5 @@
         "lineup"
       ]
     }
-  ],
-  "negative_findings": []
+  ]
 }
