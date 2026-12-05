@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "title": "Koncert Bon Pari – 27. 4. 1984 20:00",
+  "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=33",
+  "domain": "dspace.cuni.cz",
+  "reliability": "institutional",
+  "note": "Programová tabulka Junior klubu uvádí Bon Pari 27. 4. 1984 v 20:00, návštěvnost 230.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000570",
+      "fields": [
+        "title",
+        "date",
+        "start_time",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000071",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000612",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
