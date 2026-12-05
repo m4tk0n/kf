@@ -2285,9 +2285,9 @@ Prověřit, zda existují další fotografie, nahrávky nebo dobové zprávy k U
 
 ## Samostatný parník – Dinovy narozeniny, září 1989 (2026-12-05)
 
-- Přidán event **000893 – Dinoovy narozeniny na parníku**, **polovina září 1989**. Účastník rozhovoru na Guerilla Records potvrzuje šest připravených skladeb a line-up **Orchestr Bissext 000197, Aku Aku 000868, Litinovej Pepa + Průmyslovej Plyn 000456 a Hally Belly 000892**.
+- Přidán event **000896 – Dinoovy narozeniny na parníku**, **polovina září 1989**. Účastník rozhovoru na Guerilla Records potvrzuje šest připravených skladeb a line-up **Orchestr Bissext 000197, Aku Aku 000868, Litinovej Pepa + Průmyslovej Plyn 000456 a Hally Belly 000892**.
 - Rozhovor neuvádí přesný den, město, řeku ani konkrétní loď; tyto údaje zůstávají prázdné. Event není slučován s Chromkovým parníkem 1987 (000881), s fotografickým popiskem parníku 1988 ani s punkovým parníkem 1985 (000878).
-- Counters: **band 919, venue 204, event 893, tour 7**. Produkční import neproveden.
+- Counters: **band 919, venue 208, event 896, tour 7**. Produkční import neproveden.
 
 ### Další pokračování
 Dohledat další svědectví nebo fotografické popisky k parníku 1988 a určit, zda jde o další samostatnou akci. U hospody U Kaple pokračovat v hledání přesné polohy, line-upů a jednotlivých termínů v letech 1988–1989. Neztotožňovat automaticky parníky z let 1987, 1988, 1989 a 1985.
@@ -2298,7 +2298,7 @@ Dohledat další svědectví nebo fotografické popisky k parníku 1988 a určit
 - Do písmenného indexu míst doplněna již existující venue **000204–000208**: Hospoda U Kaple (Olomouc), Klub Eden (Praha), KaSS Dubí, Dělnický dům (Prostějov) a Kulturní dům Barikádníků (Praha). Všech pět má vlastní source dossier.
 - Klub Eden je doložen pro Extempore 15. 3. a 13. 12. 1978; KaSS Dubí pro premiéru nové sestavy Extempore 24. 3. 1978; Dělnický dům Prostějov pro předpremiéru Dům č.p. 112/34 dne 7. 4. 1978. KD Barikádníků (Barča) má doložené využití pro koncert k vydání rockového slovníku Kerrang v březnu 1994.
 - Události z let 1978 a 1994 nejsou v této dávce znovu zakládány; propojení na existující eventy je třeba provést až po řízené opravě historických duplicitních event ID (zejména 000444/000445 a dalších kolizí).
-- Counters po auditu stromu: **band 919, venue 208, event 893, tour 7**. Produkční import neproveden.
+- Counters po auditu stromu: **band 919, venue 208, event 896, tour 7**. Produkční import neproveden.
 
 
 ## Oprava kolizí ID a sloučení duplicit (2026-12-05)
@@ -2315,3 +2315,9 @@ Dohledat další svědectví nebo fotografické popisky k parníku 1988 a určit
 
 ### Další pokračování
 Pokračovat v Chromkově síti podle předchozího checkpointu: ověřit Dubčany 1986, U Potoka 1987, Na Pile a U Kaple 1988–1989, včetně samostatných line-upů a dat; paralelně dohledat datované koncerty F.P.B. na Strahově. Nevytvářet event bez konkrétního doložení.
+
+
+### Oprava kolize ID eventu (2026-12-05)
+
+- Při doplnění Extempore byla zjištěna kolize: event **000893** patří koncertu Extempore „Ebonitový samotář“ v Klubu Eden dne 15. 3. 1978. Parník k Dinovým narozeninám ze září 1989 byl proto přečíslován na **000896**; index 1989, source dossier a vazby kapel Orchestr Bissext, Aku Aku, Litinovej Pepa a Hally Belly byly opraveny. Event **000894** patří premiéře nové sestavy Extempore v KaSS Dubí 24. 3. 1978. ID 000895 zůstává volné.
+- Aktuální maxima: **band 919, venue 208, event 896, tour 7**. Produkční import neproveden.
