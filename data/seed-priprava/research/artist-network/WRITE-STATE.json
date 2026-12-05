@@ -1,12 +1,14 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "post-reset-counter-notes-reconciliation-20261205-16",
+    "transaction_id": "modry-tanky-rockfest-friday-appearance-link-20261205-17",
     "prepared_at": "2026-12-05",
-    "operation": "preserve_pre_reset_counter_notes_as_archive_and_correct_current_counter_annotation",
+    "operation": "link_first_modry_tanky_rockfest_appearance_to_friday_1_april_and_preserve_sunday_conflict",
     "entity_types": [
-      "metadata"
+      "band",
+      "event",
+      "research"
     ],
     "reserved_ids": {
       "band": [],
@@ -14,31 +16,31 @@
       "event": [],
       "tour": []
     },
-    "entity_files": [],
+    "entity_files": [
+      "json/band/cz/m/000024_modry-tanky.json",
+      "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json"
+    ],
     "index_files": [],
     "counter_file": "counters.json",
     "expected_links": [
-      "Current active JSON catalogue has 25 band profiles, 8 venue profiles, 14 events and 0 tours.",
-      "All active entity IDs match their filenames and are unique within each type.",
-      "All 14 events are covered by six annual country indexes; all 8 venues are covered by CZ/SK venue indexes; all 25 bands are covered by 18 country-letter indexes.",
-      "All event venue_id references resolve to existing venue profiles and all event lineup band_id references resolve to existing band profiles.",
-      "Historical counters.notes is preserved under legacy_notes_archive and no historical source text is discarded."
+      "Fobiazine 2023 states first Modry Tanky Rockfest 1988 appearance was Friday before the show was interrupted for technical reasons.",
+      "The official poster dates the Friday Tvrdé jádro program to 1 April 1988; attach one performed appearance to event 000006.",
+      "Fobiazine states a second Sunday appearance in the block Jen pro ten dnešní den, while the poster assigns a same-named block to Saturday 2 April; preserve the discrepancy and do not create a Sunday event yet."
     ],
     "checklist": {
-      "audit_current_tree": true,
-      "verify_all_event_links": true,
-      "verify_indexes": true,
-      "preserve_legacy_notes": true,
-      "correct_counter_note": true,
-      "update_repair_log": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "read_back": true,
-      "final_commit": true
+      "read_event_and_profile": false,
+      "verify_poster_and_secondary_source": false,
+      "update_event_lineup": false,
+      "update_band_profile": false,
+      "update_research_note": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_repair_log": false,
+      "update_status": false,
+      "read_back": false,
+      "final_commit": false
     },
-    "notes": "Metadata repair only. No entity IDs, entity files, indexes or event lineups are to be changed.",
-    "completed_at": "2026-12-05",
-    "validation": "Fresh read-back verified: active catalogue 25 bands, 8 venues, 14 events, 0 tours; all 14 event files, 25 band profiles and 8 venue profiles have matching internal IDs; all event band and venue references resolve; 18 band indexes cover all 25 bands, six annual event indexes cover all 14 events, and two venue indexes cover all 8 venues. The original 26,114-character counters.notes was preserved unchanged in legacy_notes_archive; current counters.notes now describes only active post-reset inventory. Research note, checkpoint, work log, repair log and status audit note read back. Event 000006 lineup unchanged; no entity IDs or event links changed. Production import=false."
+    "notes": "Only one existing event and band profile are to be updated. No new IDs, event records, venue records or index changes."
   },
   "last_completed": {
     "transaction_id": "post-reset-counter-notes-reconciliation-20261205-16",
