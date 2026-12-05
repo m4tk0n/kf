@@ -61,3 +61,10 @@ Existující profily v síti:
 3. Dohledat přesný program festivalů 1982 a 1983, datum, Hornický dům a případné další amatérské kapely v line-upu.
 4. Ověřit personální identitu Romana Doležala v Prospektu, Patentu, Bouli a Letu; následně Tomáše Maxu, Jana Krále a Romana Křenka mezi Fellows, Klíči, Hroši, Motýlkem a Prospektem.
 5. Rozšířit koncertní chronologii Boule/Satelit/Patent a The Fellows přes dobový regionální tisk, rozhlasové archivy, fotografie, plakáty a pamětníky.
+
+
+## Ověřená personální větev Tomáše Maxy → Parkán
+
+Oficiální historie Parkánu doplňuje dříve otevřenou personální stopu: Tomáš Maxa (Máša) přišel do Park „X“ z bývalých The Fellows 000691 a v roce 1989 se vrátil do Parkánu z Prospektu 000690, přičemž přivedl bubeníka Libora Špatného. Toto propojení je nyní doloženo přímým pramenem, nikoli pouze shodou jmen. Záznam Parkán 000702 a event 000579 (taneční zábava v Čepřovicích 29. 9. 1984) jsou popsány v samostatné poznámce `parkan-park-x-ceprovice-1984.md`.
+
+Zdroj: https://kapelaparkan.cz/nas-pribeh
