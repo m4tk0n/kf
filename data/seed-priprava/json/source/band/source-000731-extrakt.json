@@ -4,7 +4,7 @@
   "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/30882/130009470.pdf?isAllowed=y&sequence=1",
   "domain": "dspace.cuni.cz",
   "reliability": "secondary_with_primary_document",
-  "note": "Martina Schwubová, Punková subkultura v Písku (2010), s. 16–17 a 23, řadí Extrakt mezi jihočeské novovlnné kapely a popisuje, že ve druhé polovině roku 1982 navštívili dvě jeho taneční zábavy Petr Bakalerov a Radek Marek. Informace pochází z vojenského kontrarozvědného spisu OTAVA a z rozhovorů v bakalářské práci. Přesná data a místa těchto dvou zábav ani sestava Extraktu nejsou uvedeny.",
+  "note": "Martina Schwubová, Punková subkultura v Písku (2010), s. 16–17 a 23, řadí Extrakt mezi jihočeské novovlnné kapely a popisuje, že ve druhé polovině roku 1982 navštívili dvě jeho taneční zábavy Petr Bakalerov a Radek Marek. Informace pochází z vojenského kontrarozvědného spisu OTAVA a z rozhovorů v bakalářské práci. Přesná data a místa těchto dvou zábav ani sestava Extraktu nejsou uvedeny. Bandzone retrospektiva doplňuje původní sestavu z Rotoru, Honzu Tyla z Park X, Vladimíra Pajera z Vodňan, zkušebnu v Pionýrském domě, časté hraní v Doubravici, tlak kulturního odboru v létě 1982, poslední původní produkci po Vánocích 1982, emigraci Stuchlíka a Tyla v roce 1983 a obnovení Extraktu v roce 2011. Datace Tylova odchodu z Park X je rozporná: Bandzone klade první vystoupení Extraktu na začátek 1981, historie Parkánu uvádí Tylův odchod v roce 1982.",
   "links": [
     {
       "entity_type": "band",
@@ -39,6 +39,15 @@
       "fields": [
         "name",
         "aliases",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000736",
+      "fields": [
+        "name",
         "city",
         "description"
       ]
