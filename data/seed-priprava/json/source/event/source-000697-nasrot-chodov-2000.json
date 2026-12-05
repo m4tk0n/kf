@@ -1,0 +1,54 @@
+{
+  "type": "event",
+  "title": "Našrot + Esgmeq + Short Time – Chodov, červenec 2000",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive_and_contemporary_band_press",
+  "note": "Primární chronologie Našrotu uvádí koncert v Chodově v červenci 2000 s EsQmeq a Short Time. Chebský deník z 22. 8. 2000 potvrzuje, že Esgmeq existuje šest let a vydala první vinyl Devil's Servant; jde tedy o chebskou kapelu Esgmeq. Short Time je rovněž doloženo jako chebská kapela, ale kontinuita historické sestavy s obnoveným projektem není jistá. Přesný den a venue nejsou uvedeny; přesná obec Chodov zůstává neověřená.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000697",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000858",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000859",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy.",
+    "Přesná identifikace obce Chodov není ověřena.",
+    "Kontinuita historického Short Time s obnovenou sestavou není zcela potvrzena."
+  ]
+}
