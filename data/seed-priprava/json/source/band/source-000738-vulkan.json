@@ -1,0 +1,40 @@
+{
+  "type": "band",
+  "title": "Vulkán – historický profil a účast na festivalu 1967",
+  "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1002688&option=com_mdictionary&task=record.record_detail",
+  "domain": "ceskyhudebnislovnik.cz",
+  "reliability": "institutional_secondary",
+  "note": "Brněnská skupina od roku 1963; odborné heslo uvádí vznik, sestavu na 1. čs. beat festivalu a přejmenování na Skupinu Aleše Sigmunda v červenci 1970. iBrno doplňuje personální a koncertní historii.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000738",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "formed_year",
+        "end_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "event_type",
+        "lineup"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/clanky/245-1-ceskoslovensky-beat-festival-1967/",
+      "note": "Program festivalu uvádí Vulkán 21. 12. 1967."
+    }
+  ]
+}
