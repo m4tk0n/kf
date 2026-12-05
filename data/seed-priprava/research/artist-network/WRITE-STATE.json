@@ -1,86 +1,81 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "roman-moravec-obedne-1986-active-network-20261205-26",
-    "prepared_at": "2026-12-05T14:11:10+01:00",
-    "operation": "create_roman_moravec_wedding_1986_event_and_six_band_profiles; link_kilashica_to_brix_bar_band; correct_hally_belly_attendance",
+    "transaction_id": "antirockfest-86-kamenec-1986-20261205-27",
+    "prepared_at": "2026-12-05T14:26:00+01:00",
+    "operation": "extend_kamenec_1986_event_and_create_antirockfest_86_venue_event_and_profiles",
     "entity_types": [
       "band",
+      "venue",
       "event"
     ],
     "reserved_ids": {
       "band": [
-        "000048",
-        "000049",
-        "000050",
-        "000051",
-        "000052",
-        "000053"
+        "000054",
+        "000055"
       ],
-      "venue": [],
+      "venue": [
+        "000011"
+      ],
       "event": [
-        "000023"
+        "000024"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/band/cz/s/000048_stara-dobra-rucni-prace.json",
-      "json/band/cz/a/000049_absolutni-bezedno.json",
-      "json/band/cz/e/000050_elektricka-svine.json",
-      "json/band/cz/z/000051_zlinska-dlazba.json",
-      "json/band/cz/o/000052_otres-roznov.json",
-      "json/band/cz/h/000053_hally-belly.json",
-      "json/event/cz/1986/11/1986-11-08_000023_svatba-romana-moravce.json"
+      "json/band/cz/o/000054_orchestr-bissext.json",
+      "json/band/cz/m/000055_mch-band.json",
+      "json/venue/cz/000011_statek-janka-soldana.json",
+      "json/event/cz/1986/xx/1986-xx-xx_000024_antirockfest-86.json"
     ],
     "modified_files": [
-      "json/band/cz/b/000039_brix-bar-band.json"
+      "json/event/cz/1986/xx/1986-xx-xx_000021_koncert-hudebniho-hluchu.json",
+      "json/band/cz/h/000031_hudebni-hluch.json",
+      "json/band/cz/k/000036_krecovy-zily.json",
+      "json/band/cz/p/000043_posadkova-hudba-marneho-slavy.json",
+      "json/band/cz/s/000048_stara-dobra-rucni-prace.json",
+      "json/band/cz/h/000053_hally-belly.json"
     ],
     "index_files": [
-      "json/index/indexb_cz_a.json",
-      "json/index/indexb_cz_e.json",
-      "json/index/indexb_cz_h.json",
+      "json/index/indexb_cz_m.json",
       "json/index/indexb_cz_o.json",
-      "json/index/indexb_cz_s.json",
-      "json/index/indexb_cz_z.json",
+      "json/index/indexv_cz.json",
       "json/index/indexe_cz_1986.json"
     ],
     "counter_file": "counters.json",
     "status_file": "status.json",
     "expected_links": [
-      "Event 000023, svatba Romana Moravce, 1986-11-08, Kulturní dům Obědná 000010.",
-      "Line-up: Roman Řeřicha (person, band_id null); Kilashica Band/Brix Bar Band 000039; Stará dobrá ruční práce 000048; Absolutní bezedno 000049; Elektrická svině 000050; Zlínská dlažba 000051; Otřes (Rožnov pod Radhoštěm) 000052; Hally Belly 000053. Seven bands plus one person; billing null.",
-      "Hally Belly attendance is confirmed by Mikšík's letter quoted in Kniha v barvě krve, p. 365; it supersedes the earlier preliminary note that attendance was unconfirmed.",
-      "Kilashica Band is an alias of Brix Bar Band 000039 per ČT Bigbít; Krokodýl is Zdeněk Dudka's nickname, not a separate band.",
-      "Event date discrepancy: Klikotoč and VONS/Paměť národa use 8 Nov 1986; Kniha v barvě krve gives 9 Nov. Event date retained as 1986-11-08 with explicit note; Mikšík places raid around midnight.",
-      "ABS AKR 36 unit 1539 remains a separate undated inventory lead; do not merge its list with this event. Duševní deprese – Otřes remains distinct from Otřes of Rožnov.",
-      "Legacy source-dossier IDs 000876, 000229, 000892, 000912–000915 are not transferred as active IDs; active IDs are allocated from the rebuilt catalogue counters."
+      "Extend event 000021 (1986 Rožnov/Kamenec) with Hudební hluch 000031, Hally Belly 000053, Stará dobrá ruční práce 000048, Posádková hudba Marného Slávy 000043 and Orchestr Bissext 000054. Keep one event; day and exact venue remain unknown.",
+      "Create event 000024 Antirockfest 86 at venue 000011 Statek Janka Soldána, Oskava u Uničova, date 1986-xx-xx due conflicting 21 June / 24 June / July sources.",
+      "Event 000024 lineup: MCH Band 000055 (announced as Extempore; programme Gorleben), Posádková hudba Marného Slávy 000043, Orchestr Bissext 000054, Hally Belly 000053, Křečový žíly 000036, Otakar/Ota Veverka as a person without band_id.",
+      "Gorleben is an MCH Band programme/recording, not a separate band. Extempore is a one-off announcement name for MCH Band at this event, not a separate profile. Ota Veverka is a person; Vlasta Marek delivered a lecture.",
+      "Orchestr Bissext and earlier É Ucho Debil Accord Band are one identity; do not create duplicate band. The 1986 Kamenec event and Oskava Antirockfest are distinct locations/events.",
+      "Venue 000011 uses city Oskava u Uničova (MCH archive); preserve Oskava-Libina as a variant locality in description.",
+      "Do not split the conflicting Antirockfest date sources into separate events without evidence; retain year-only date."
     ],
     "checklist": {
-      "audit_current_transaction_and_recent_commits": true,
+      "audit_previous_transaction_and_recent_commits": true,
       "audit_active_counts_and_indexes": true,
       "verify_reserved_ids_and_paths": true,
-      "research_miksik_letter_and_catalogue": true,
-      "confirm_brix_kilashica_identity": true,
-      "create_stara_dobra_profile": true,
-      "create_absolutni_bezedno_profile": true,
-      "create_elektricka_svine_profile": true,
-      "create_zlinska_dlazba_partial_profile": true,
-      "create_otres_roznov_partial_profile": true,
-      "create_hally_belly_profile": true,
-      "create_roman_moravec_event": true,
-      "update_brix_profile_source": true,
-      "update_band_indexes": true,
-      "update_event_index": true,
-      "reserve_counters": true,
-      "validate_all_json_and_links": true,
-      "update_status_last": true,
-      "final_read_back": true,
-      "final_commit": true
+      "research_kamenec_and_antirockfest_sources": true,
+      "confirm_orchestr_bissext_identity": true,
+      "confirm_mch_band_extempore_gorleben_identity": true,
+      "update_kamenec_event_000021": false,
+      "create_orchestr_bissext_profile": false,
+      "create_mch_band_profile": false,
+      "create_statek_janka_soldana_venue": false,
+      "create_antirockfest_event_000024": false,
+      "update_related_band_profiles": false,
+      "update_band_venue_event_indexes": false,
+      "reserve_counters": false,
+      "validate_all_json_and_links": false,
+      "update_status_last": false,
+      "final_read_back": false,
+      "final_commit": false
     },
-    "notes": "Transaction complete. Status.json was the last data-file write. All entity, event, index, counter, status and research-document writes have been read back. No production import.",
-    "validation": "Final read-back passed after status.json was written last. Six new band profiles 000048–000053 and event 000023 parse with correct IDs, identity_id, descriptions, sources, and no members field. Event 000023 has date 1986-11-08, venue 000010, seven confirmed band links plus Roman Řeřicha without band_id; no duplicate lineup links. Brix Bar Band 000039 contains the Kilashica wedding source. Band indexes A/E/H/O/S/Z and event index CZ 1986 contain each new entity exactly once. Active Git tree: 53 bands, 10 venues, 23 events, 0 tours; no duplicate IDs within types. Counters and status both 53/10/23/0. Work log contains steps 39–43; checkpoint, dossier, ABS note and repair log read back. Production import=false.",
-    "completed_at": "2026-12-05T14:11:10+01:00"
+    "notes": "Research and pre-write audit complete. No entity write has occurred. Previous transaction committed and counters/status agree at 53/10/23/0. Production import=false.",
+    "validation": ""
   },
   "last_completed": {
     "transaction_id": "roman-moravec-obedne-1986-active-network-20261205-26",
