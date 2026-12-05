@@ -234,3 +234,14 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - Oficiální historie Našrotu potvrzuje, že Nátěrová hmota vystoupila na undergroundové akci v Hrádku u Hořic v květnu 1988. Založen event 000020 s datem 1988-05-xx a propojen band 000029 jako performed.
 - Přesný den a konkrétní prostor nejsou uvedeny; venue_id zůstává null. Další kapely uvedené v prameni jsou zaznamenány v lineup_note bez band_id, dokud nebudou ověřeny jejich identity a profily. Křečové žíly se měly objevit, ale nedorazily; nejsou vedeny jako performed.
 - Aktualizován indexe_cz_1988, counters.event 19→20, status.completed.events 19→20, profil Nátěrové hmoty, výzkumný dokument, checkpoint a WORK-LOG. Produkční import neproveden.
+
+
+## Reconciliace Hrádku 05/1988 a uzavření lineup transakce 24 (2026-12-05)
+
+- Nové nezávislé profily ČT Bigbít pro Našrot, Kmitací Adapter/N.V.Ú., Záře a Naše žití potvrzují lokalizaci Hrádku u Nechanic; oficiální archiv Našrotu používá variantu Hrádek u Hořic. Event 000020 byl proto normalizován na Hrádek u Nechanic, původní variantní citace zůstala zachována v poznámce a source.
+- Soubor eventu 000020 byl přejmenován z `1988-05-xx_000020_undergroundova-akce-hradek-u-horic.json` na `1988-05-xx_000020_undergroundova-akce.json`; index CZ 1988 byl aktualizován a starý soubor odstraněn. Read-back potvrzuje, že stará cesta neexistuje a nová existuje.
+- Do line-upu 000020 bylo přidáno šest profilovaných kapel: 000030, 000031, 000032, 000033, 000034 a 000035. Křečový žíly 000036 zůstávají mimo line-up, protože na akci nedorazily. Maama 000037 je historická personální vazba, nikoli účinkující.
+- Vytvořen event 000021 pro produkci Hudebního hluchu v Rožnově pod Radhoštěm v roce 1986 podle InfoCh 17/1987, s přesností pouze na rok a venue_id=null.
+- Při aktualizaci indexu M bylo zjištěno, že soubor `indexb_cz_m.json` již existuje (obsahoval Masomlejn, Majklův strýček a Modré tanky); místo vytvoření duplicitního indexu byl načten a aktualizován. Žádná položka nebyla přepsána.
+- Fresh read-back: 37 band, 9 venue, 21 event; žádné duplicitní aktivní ID. Nové band/event indexy obsahují všechny přidané položky. Counters odpovídají 37/9/21/0. Status se aktualizuje až po dokončení dokumentace; produkční import neproveden.
+- ABS kandidáti Jiří Rakaš a Pavel Doležal zůstávají nepropojeni s hudebníky; identita ani spolupráce s StB se nevyvozují z homonymního záznamu.
