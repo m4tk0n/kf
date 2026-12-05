@@ -1,0 +1,30 @@
+{
+  "type": "venue",
+  "title": "Ostrov Štvanice – Praha 7",
+  "url": "https://prague.eu/cs/objevujte/ostrov-stvanice/",
+  "domain": "prague.eu",
+  "reliability": "official_city_tourism_and_event_history",
+  "note": "Prague City Tourism uvádí adresu Ostrov Štvanice, 170 00, Holešovice, Praha 7. Historie Tří sester potvrzuje výroční koncert 15 let souboru kreténů na pražské Štvanici 10. 6. 2000; primární archiv Našrotu uvádí účast Našrotu.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000190",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000694",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
