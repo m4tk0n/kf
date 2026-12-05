@@ -1,0 +1,50 @@
+{
+  "type": "event",
+  "title": "E!E – první koncert v hospodě U Podařilů",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2677-e-e-hudebni-krouzek-e-e-e-ecka",
+  "domain": "ceskatelevize.cz",
+  "reliability": "institutional",
+  "note": "ČT Bigbít uvádí koncertní premiéru E!E v lednu 1988 v příbramské hospodě U Podařilů a cituje vzpomínku Roberta Kysela ve Vokně. Punk.cz uvádí stejný měsíc; regionální články z let 2012, 2022 a 2025 uvádějí léto 1988. Záznam zachovává rozpor a používá leden jako přesnější, institucionálně podpořenou dataci.",
+  "sources": [
+    {
+      "url": "https://www.punk.cz/index.asp?menu=602&pgf0=40&record=5074&tot0=429",
+      "note": "Potvrzuje leden 1988 a U Podařilů; reprodukuje vzpomínku Roberta Kysela ve Vokně."
+    },
+    {
+      "url": "https://www.ireport.cz/smrt-si-rika-rock-n-roll/news/rozhovory/clanky/redaktori-ireport/clanky/interpreti/14796-ee",
+      "note": "Rozporná pozdější datace: léto 1988."
+    },
+    {
+      "url": "https://www.zpravypribram.cz/punkova-legenda-ee-slavi-35-let-existence/",
+      "note": "Rozporná pozdější datace: léto 1988."
+    }
+  ],
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000032",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000572",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000170",
+      "fields": [
+        "name",
+        "address"
+      ]
+    }
+  ]
+}
