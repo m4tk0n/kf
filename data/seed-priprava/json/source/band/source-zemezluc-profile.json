@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/",
   "domain": "www.ceskatelevize.cz",
   "reliability": "secondary",
-  "note": "ČT Bigbít, CzechMusic Database a Encyklopedie dějin města Brna dokládají vznik, sestavu a diskografii; archiv DIY fanzinů uvádí koncert v Prievidzi 1. 5. 1992.",
+  "note": "ČT Bigbít, CzechMusic Database a Encyklopedie dějin města Brna dokládají vznik, sestavu a diskografii; archiv DIY fanzinů uvádí koncert v Prievidzi 1. 5. 1992. Primární archiv Našrotu potvrzuje účast Zeměžluče na undergroundovém koncertu v holešovickém squatu v únoru 2000 (event 000698); konkrétní squat ani přesný den nejsou uvedeny. Předběžná archivní kontrola ABS: provedeny veřejné webové dotazy na varianty Zeměžluč/Zemezluc a jména Pavel Zachoval, Roman Kubík/Kubik, Tomáš Bělka/Belka a Martin Maleček/Malecek; ve veřejně indexovaných výsledcích se neobjevil konkrétní relevantní nález. Rozhraní eBadatelny bylo otevřeno a ověřeny možnosti fulltextu/OCR, ale samotné interní dotazy do jejího vyhledávacího formuláře nebyly v této relaci provedeny. Nejde tedy o negativní výsledek ABS; archivní prověření zůstává otevřené.",
   "links": [
     {
       "entity_type": "band",
@@ -17,6 +17,19 @@
         "genres",
         "description"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000698",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
     }
+  ],
+  "negative_findings": [
+    "ABS: veřejné webové dotazy na název kapely a čtyři doložená členská jména nepřinesly indexovaný relevantní výsledek; eBadatelna fulltext nebyl přímo dotázán, archivní rešerše proto není uzavřena."
   ]
 }
