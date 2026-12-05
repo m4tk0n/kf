@@ -1,0 +1,48 @@
+{
+  "type": "event",
+  "id": "000015",
+  "title": "Modrý tanky – koncertní premiéra (Noutonice)",
+  "date": "1988-03-xx",
+  "start_date": "1988-03-xx",
+  "end_date": "1988-03-xx",
+  "country": "CZ",
+  "city": "Noutonice",
+  "venue_id": null,
+  "venue_name": "Hospoda v Noutonicích (název nezjištěn)",
+  "tour_id": null,
+  "event_type": "concert",
+  "status": "performed",
+  "start_time": null,
+  "end_time": null,
+  "price": null,
+  "lineup": [
+    {
+      "band_id": "000024",
+      "name": "Modrý tanky",
+      "participation_status": "performed",
+      "billing": 1
+    },
+    {
+      "band_id": "000025",
+      "name": "Tři sestry",
+      "participation_status": "performed",
+      "billing": 2
+    }
+  ],
+  "lineup_note": "Dobový samizdat Voknoviny č. 5, s. 3, v reportáži „Bigbít — Kačer Mimóza“ popisuje sobotní koncert v malé vesnici nedaleko Prahy: jako první vystoupili Modrý tanky, po nich Tři sestry a jako třetí Demoliční četa. Text uvádí, že šlo o první vystoupení Modrých tanků („svůj křest“), a že po příchodu „bengálů“ byla produkce ukončena. ČT Bigbít identifikuje koncertní premiéru Modrých tanků jako březen 1988 v Noutonicích. Přesný den ani název hospody nejsou doloženy; proto je datum pouze 1988-03-xx, venue_id zůstává null a venue_name je pouze popisná lokalizace. Demoliční četa je v dobovém prameni uvedena jako třetí účinkující, ale její identita zatím není ověřena vůči dochovanému profilu SGT – Demoliční četa; zůstává proto v poznámce bez band_id.",
+  "website_url": null,
+  "facebook_url": null,
+  "email": null,
+  "phone": null,
+  "poster_url": null,
+  "sources": [
+    {
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_05.pdf#page=3",
+      "note": "Dobový samizdat Voknoviny č. 5, s. 3, reportáž „Bigbít — Kačer Mimóza“: popisuje sobotní vystoupení v malé vesnici nedaleko Prahy; pořadí Modrý tanky, Tři sestry, Demoliční četa; první vystoupení Modrých tanků („svůj křest“). Přesný den ani název obce/hospody v textu uvedeny nejsou."
+    },
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2474-modry-tanky",
+      "note": "ČT Bigbít uvádí koncertní premiéru Modrých tanků v březnu 1988 v Noutonicích společně s Třemi sestrami a Demoliční četou; zdroj upřesňuje měsíc a obec."
+    }
+  ]
+}
