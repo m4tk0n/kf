@@ -137,3 +137,29 @@ Pro tuto dávku nebyla provedena přímá rešerše v eBadatelně ABS ani ve jme
 - Event **000870**: Křečový žíly vystoupily v březnu 1984 jako hosté na zábavě poblíž Ústí nad Orlicí. ČT Bigbít neuvádí přesnou obec ani venue, proto zůstávají nevyplněné.
 - Divize MV: potvrzené obsazení tvořili Pavel „Krýzl“ Krysl (zpěv/kytara) a Andulka Tesárková (bicí); doprovodné vokály obstarávaly Maruška Tesárková a Kateřina „Káča“ Dvořáková. V Třemešku hostoval na baskytaru Martin Zápalka; v červnovém lomu v Havlíčkově Brodě Josef „Pepino“ Frič z Maamy.
 - Zdroj: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/4681-divize-mv/ a https://www.ceskatelevize.cz/specialy/bigbit/kapely/2713-krecovy-zily/.
+
+
+## Třemešek, Ostrov nad Oslavou a Brix Bar Band (2026-12-05)
+
+### Brix Bar Band / Invalid / Krokodýlova skupina – profil 000900
+- Nový profil **Brix Bar Band 000900** sjednocuje varianty **Invalid**, **Invalid Band**, **Krokodýlova skupina** a **Kilashica Band** podle ČT Bigbít. Nejde o čtyři samostatné kapely.
+- Působiště Uničov–Libina, počátky na konci 70. let. Sestava se stabilizovala kolem roku 1982: Jiří Zuška (bicí), Jaroslav Klíč (alt saxofon), Tonda z Třemešku (tenor saxofon), Ivoš Ocetek (kytara), Ivan „Piňos“ Petřík (baskytara). Zdeněk Dudka/Krokodýl hrál na domácí nástroj minifon, druhou baskytaru, zpíval a skládal; napsal partitury a většinu textů. První koncert mohl proběhnout kolem roku 1983.
+- Nahrávka „Uničov 85“ je záznam z festivalu v Třemešku; kapela je na ní uvedena jako Invalid. Našrotova kronika ji jmenuje vedle Divize MV a Křečových žil.
+- Po odchodu Dudky v roce 1986 se sestava zmenšila; kolem roku 1987 se připojil na zpěv Janek Soldán. Kapela pokračovala v různých sestavách v 90. letech i později.
+
+### Třemešek – oprava místa a zpřesnění data eventu 000866
+- Festival v Třemešku byl pořádán v rámci 25. narozenin fotografa Antonína Mikšíka. Paměť národa uvádí jeho narození **2. 5. 1960** a popisky fotografií potvrzují festival v roce 1985 na jeho 25. narozeniny; datum eventu proto zpřesněno na **2. 5. 1985**. Toto datum je odvozeno z data narození a popisu narozeninové akce, nikoli opsáno jako samostatný datumový údaj v popisku.
+- Fotografie potvrzují místo u domu Antonína Ďuriše v Třemešku. Přesná adresa není zveřejněna; venue zůstává bez samostatného ID.
+- Administrativně je Třemešek místní část obce **Oskava, okres Šumperk**, nikoli obec u Uničova. Opraveno city na „Třemešek, Oskava“; starší formulace „Třemešek u Uničova“ byla nepřesná geografická zkratka. Název nahrávky „Uničov 85“ je označení záznamu, ne přesná lokalita.
+- Line-up eventu 000866 nyní zahrnuje **Divizi MV, Brix Bar Band (na nahrávce jako Invalid) a Křečové žíly**. Zpřesněna vazba na Martina Zápalku jako hostujícího baskytaristu Divize MV.
+- Eventový soubor přejmenován na 1985-05-02_000866_undergroundovy-festival-tremesek.json; ID 000866 zůstává stejné.
+
+### Ostrov nad Oslavou – nový event 000872
+- Oficiální chronologie Našrotu uvádí koncert Křečových žil v Ostrově nad Oslavou na začátku roku 1985. S kapelou vystoupila hostující houslistka **Šura**; přesné jméno zatím neznáme.
+- Kronika zmiňuje Brunovo hraní na klarinet ve stojce a údajnou nahrávku, patrně poškozenou nepravidelným posunem pásku.
+- Založen event **000872** s datem pouze na úrovni roku a městem Ostrov nad Oslavou. Přesný den, sál a pořadatel zůstávají neznámé; neexistuje zatím dostatek důkazů pro venue.
+
+### Metodika a otevřené body
+- Třemešek je nyní propojen přes event 000866 s Brix Bar Bandem, Divizí MV a Křečovými žilami; Brix Bar Band se dále rozvíjí přes své personální a názvové vazby.
+- Zůstává otevřeno: úplné jméno houslistky Šury, přesný sál a datum koncertu v Ostrově nad Oslavou, původní nahrávka Ostrov, identifikace Tondy z Třemešku a další koncertní stopy Brix Bar Bandu v Libině, Obědné, Mostkově a Uničově.
+- Counters: **band 900, venue 197, event 872, tour 7**. Produkční import neproveden.
