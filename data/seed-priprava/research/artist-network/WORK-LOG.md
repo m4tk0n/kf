@@ -1,14 +1,3 @@
-## Krok 45 – Aktivní zápis Kamenec 1986 a Antirockfest 86
-- Datum a čas: 2026-12-05 14:26 CET
-- Založeny profily Orchestr Bissext 000054 (dřívější É Ucho Debil Accord Band, jedna identita) a MCH Band 000055. Založeno místo Statek Janka Soldána 000011 a event 000024 Antirockfest 86, rok 1986 bez měsíce a dne kvůli rozporu zdrojů.
-- Event 000024 má pět kapelních vazeb: MCH Band 000055 (na akci oznámený jako Extempore; program Gorleben), Posádková hudba Marného Slávy 000043, Orchestr Bissext 000054, Hally Belly 000053 a Křečový žíly 000036; Otakar/Ota Veverka je osoba bez band_id. Vlasta Marek měl přednášku; Gorleben je program/nahrávka, nikoli kapela.
-- Event 000021 rozšířen o pět potvrzených kapel z Kamence u Rožnova: Hudební hluch 000031, Hally Belly 000053, Stará dobrá ruční práce 000048, Posádková 000043 a Orchestr Bissext 000054. VONS, ČT Bigbít a USTR podporují, že jde o tentýž event; nový duplicitní event nebyl vytvořen.
-- Aktualizovány profily 000031, 000036, 000043, 000048 a 000053. Indexy M/O, CZ venues a CZ 1986 events aktualizovány. Counters rezervovány na 55/11/24/0.
-- Read-back nových profilů, venue, eventu 000024, eventu 000021, upravených profilů a indexů prošel. Aktivní Git tree 55 band / 11 venue / 24 event / 0 tour; bez duplicitních ID v rámci typů. Status.json zůstává 53/10/23/0 a čeká na poslední zápis. Produkční import neproveden.
-
-
-
-
 ## Krok 46 – Závěrečný read-back Antirockfestu a uzavření transakce
 - Datum a čas: 2026-12-05 14:26 CET
 - Status.json byl zapsán jako poslední datový soubor. Zpětné načtení potvrzuje completed 55/11/24/0 a shodu s counters.json 55/11/24/0.
@@ -49,3 +38,17 @@
 - Založeno venue 000015 Baráčnická rychta; adresa zůstává null. Eventy Orchestru Bissext původně rezervované jako 000029–000031 byly odstraněny kvůli kolizi; znovu budou založeny až po uzavření současné transakce s ID 000035–000037.
 - Event 000002 (Chromkův pražský parník 1988) doplněn o USTR fotografický popisek Orchestru Bissext na parníku Vokna. Totožnost akce není potvrzena a line-up zůstává prázdný.
 - Aktuální aktivní počty po dokončení recovery: 60 band / 15 venue / 31 event / 0 tour; counters high-water 60/15/34/0. Produkční import neproveden.
+
+## Krok 49 – Mrtvý miminka: Slunečná, Kladno a Stará Lysá (1984–1985)
+- Datum a čas: 2026-12-05 14:46 CET
+- Před zahájením načteny metodika, checkpoint, status, counters a WRITE-STATE. Předchozí MCH transakce byla committed a zpětně ověřena. Následný audit odhalil souběžné změny ve větvi Orchestr Bissext a venue 000015 Baráčnická rychta; původní čítače/status proto nebyly aktuální.
+- Rešerše: ČT Bigbít (profily Mrtvý miminka, Plexis, Zastávka Mileč, A 64), Punk.cz (retrospektivy Plexis a plzeňského punku, A 64), CzechMusic (Plexis/A 64), Paměť národa (Petr Škabrada), Fobiazine (Stará Lysá 1985), Out of Step/Dokořán (s. 68, pozn. 16) a archiv koncertů Plexis.
+- Profil Mrtvých miminek: Praha, 1984–1985; Jan Peterka, Dan Materna, Jiří Mužák a Petr Tůma. Varianty MM, M M a Mrtvá miminka sloučeny jako aliasy jednoho profilu. Dochovaný záznam Záznam ze zkušebny (1984).
+- Profilově doplněny také potvrzené návazné kapely: Plexis 000058 (raně Plexis P.M.), Zastávka Mileč 000059 (alias M.P. provoz) a A 64 000060 (rané označení Plastelína). Historie, sestavy a doložená diskografie jsou v description/discography; žádné pole members nebylo přidáno.
+- Event 000032: Slunečná, září 1984 – Mrtvý miminka, Plexis, Zastávka Mileč. ČT potvrzuje premiéru MM a derniéru Zastávky; Punk.cz uvádí M M/Plexis/Zastávku. Pronajatý sál není přesně identifikován.
+- Event 000033: Kladno, říjen 1984 – A 64, Plexis, Mrtvý miminka. ČT potvrzuje MM na posledním koncertě A 64 v Kladně; přesný den není doložen. Divadelní klub zůstává pouze venue_name, bez venue_id.
+- Event 000034: Stará Lysá, rok 1985 – Mrtvý miminka, Plexis, Radegast. Datumové zdroje se rozcházejí (léto; 6. 9.; 7. 9.; 4. 10.), proto zapsán pouze rok. F.P.B. vynecháno z potvrzeného line-upu kvůli rozporu Fobiazine vs. Punk.cz; Test Department byl pouze plánován a nehrál.
+- Kolize ID: event 000029–000031 byly souběžně použity v jiné větvi. Dočasné soubory této transakce s těmito ID byly odstraněny; finální eventy mají 000032–000034. ID 000029–000031 jsou výslovně retired v WRITE-STATE. Opraveny indexy CZ 1984/1985. Souběžně existující venue 000015 zahrnuta do čítače.
+- Změněné soubory: 4 band profily 000057–000060, 3 eventy 000032–000034, indexy A/M/P/Z a CZ 1984/1985, counters.json, checkpoint README, tento WORK-LOG, REPAIR-LOG, research note mrtvy-miminka-1984-1985.md a následně status.json/WRITE-STATE.
+- Read-back: všech 7 nových entit parsuje; soubory odpovídají ID, zdroje jsou vyplněny, band_id vazby vedou na aktivní profily, indexy obsahují každou novou položku právě jednou. Git tree: 60 band, 15 venue, 31 event, 0 tour; bez duplicitních ID. Counters 60/15/34/0 (poslední přidělená ID), status bude aktualizován až po checkpointu.
+- Produkční import neproveden. Další větev: IQ:60; poté Igelit & Contingent, Visací zámek a Bon Pari.
