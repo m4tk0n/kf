@@ -234,7 +234,7 @@ Produkční import neproveden.
 - Statek Janka Soldána 000086 je podle ČT Bigbít lokalizován do Oskavy-Libiny. Jan Soldán podle Paměti národa bydlel v bývalém mlýně na okraji Oskavy u Jaroslava Bílka a na jejich zahradě pořádal festivaly. Totožnost usedlosti je velmi pravděpodobná, ale ne výslovně prokázaná; venue 000086 se proto zachovává bez vytváření duplicitního místa.
 - Musicbase v profilu Stena Vlče uvádí Zdeňka „Krokodýla“ Dudku s kapelou **Dvě hodiny pohromadě 000906**. Jde o personální vazbu mezi Brix Bar Bandem 000900 a Dvěma hodinami pohromadě; přesné období spolupráce není známo.
 - INFOCH 4/1987, s. 29, katalogizuje nahrávky Jankovy svatby a uvádí názvy Františkův odpočinek a Hudba pod psa. U Hudebního hluchu je varianta „Hudební sluch“, poslední kapela je uvedena jako „Přísidents“. Tyto záznamy se liší od devíti kapel vyjmenovaných Janem Soldánem v Paměti národa; bez dalšího dokladu nejsou považovány za potvrzené další samostatné kapely.
-- Oskava 1987: fotografický popisek Kilashica Bandu zůstává u profilu Brix Bar Bandu. Eventový záznam byl odstraněn, protože ID 000873 patří Festivalu Jana Soldána v Libině 1985.
+- Oskava 1987: fotografický popisek Kilashica Bandu je veden u profilu Brix Bar Bandu 000900 a samostatný event je nyní správně založen pod ID 000874. ID 000873 patří Festivalu Jana Soldána v Libině 1985.
 - Counters: band 906, venue 198, event 873, tour 7. Produkční import neproveden.
 
 
@@ -357,3 +357,7 @@ Produkční import neproveden.
 - **Venue 000202 Hospoda Na Pile**, Olomouc; event **000884** v roce 1988. Musicbase uvádí Moderní dobu 000562, Játro U 000918 a Alexej Pancerfaust 000919; fotografický popisek Paměti národa potvrzuje Alexeje Pancerfausta na Na Pile. Adresa historické hospody není známa a není automaticky ztotožněna se současnou restaurací Na Pile na Pavlovické ulici.
 - Akce v hospodě U Kaple (Olomouc, 1988/1989) zůstává bez samostatného eventu, protože není jasné přiřazení konkrétního roku k místu a nejsou známy line-upy. Nezaměňovat s U Kapličky v Řepčíně.
 - Counters: band 919, venue 203, event 892, tour 7. Produkční import neproveden.
+
+
+## Oprava závěrečného ID Oskava 1987
+Event **000874** je aktivní záznam tajného festivalu v Oskavě 1987 s Kilashica Bandem (Brix Bar Band 000900). Event **000873** zůstává samostatným festivalem Jana Soldána v Libině 1985. Counters nyní evidují event maximum 892.
