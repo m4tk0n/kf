@@ -46,7 +46,7 @@ Oficiální historie obce uvádí zahájení stavby sálu 15. února 1974 a kola
 4. Horneťák, *Protisocialistické živly zmlátili těžkooděnci. Ze září roku 1984 mrazí* (2025; vzpomínkový článek založený na svědectví rodiny a místních) – https://medium.seznam.cz/clanek/hornetak-protisocialisticke-zivly-zmlatili-tezkoodenci-ze-zari-roku-1984-mrazi-145274
 5. Obec Čepřovice, *Historie kulturního domu* – https://www.ceprovice.cz/obec/kulturni-dum-ceprovice/historie-kulturniho-domu/
 6. Obec Čepřovice, *Modernizace vybavení KD Čepřovice* – https://www.ceprovice.cz/obec/kulturni-dum-ceprovice/modernizace-kd-ceprovice/modernizace-vybaveni-kd-ceprovice-39cs.html
-7. bbkult.net, *Parkán* – https://www.bbkult.net/cz/addresses/66467-parkan/
+7. bbkult.net, *Parkán* – https://www.bbkult.net/addresses/174666-parkan-coverrock/
 
 ## Další výzkum
 
