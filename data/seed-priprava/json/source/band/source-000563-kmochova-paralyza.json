@@ -2,7 +2,7 @@
   "type": "band",
   "title": "Kmochova paralýza",
   "reliability": "high",
-  "note": "Havířovská recesistická undergroundová skupina založená kolem roku 1987; dobový report popisuje její set na Věrovanech 8. 7. 1989.",
+  "note": "Havířovská recesistická undergroundová skupina založená kolem roku 1987; Radomír Kiss se po rozpadu Analfabet Bandu podílel na jejím vzniku a působil v ní jako saxofonista. Dobový report popisuje její set na Věrovanech 8. 7. 1989.",
   "sources": [
     {
       "url": "https://3odboj.mo.gov.cz/aktuality/radomir-kiss",
@@ -11,6 +11,10 @@
     {
       "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=40",
       "note": "Mašurkovské podzemné 7/1989: druhé vystoupení festivalu Hudba správných hochů ve Věrovanech 8. 7. 1989; popis setu Kmochovy paralýzy."
+    },
+    {
+      "url": "https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf#page=105",
+      "note": "Akademická práce uvádí, že Kmochova paralýza navázala po rozpadu Analfabet Bandu."
     }
   ],
   "links": [
@@ -33,6 +37,14 @@
         "date",
         "venue_id",
         "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000664",
+      "fields": [
+        "name",
+        "description"
       ]
     }
   ]
