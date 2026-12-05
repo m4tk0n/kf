@@ -2052,3 +2052,15 @@ Prověřit koncert Křečových žil na zábavě poblíž Ústí nad Orlicí (b�
 - Přidán event **000870**: Křečový žíly jako hosté na zábavě poblíž Ústí nad Orlicí. ČT Bigbít potvrzuje měsíc a oblast, ale ne obec, sál ani pořadatele; místo proto zůstává bez venue a city.
 - Zpřesněna sestava Divize MV: Pavel „Krýzl“ Krysl (zpěv/kytara), Andulka Tesárková (bicí), doprovodné vokály Maruška Tesárková a Kateřina „Káča“ Dvořáková. Na Třemešku hostoval na baskytaru Martin Zápalka, v červnovém lomu Josef „Pepino“ Frič z Maamy.
 - Counters: band 899, venue 197, event 870, tour 7. Produkční import neproveden.
+
+
+## Brix Bar Band, Třemešek a Ostrov nad Oslavou (2026-12-05)
+
+- Založen profil **Brix Bar Band 000900**, který podle ČT Bigbít zahrnuje aliasy Invalid, Invalid Band, Krokodýlova skupina a Kilashica Band. Doplněna stabilizovaná sestava, role Zdeňka Dudky/Krokodýla a nahrávka Uničov 85.
+- Event **000866 – Třemešek** zpřesněn na **2. 5. 1985** podle narozeninového festivalu k 25. narozeninám Antonína Mikšíka (nar. 2. 5. 1960). Paměť národa fotograficky potvrzuje festival, dům Antonína Ďuriše, Invalid Band a Vojenskou divizi MV. Našrot potvrzuje trojici účinkujících: Divize MV, Invalid/Krokodýlova skupina a Křečový žíly.
+- Opraveno umístění Třemešku: jde o místní část obce Oskava v okrese Šumperk. Starší označení „Třemešek u Uničova“ je geograficky nepřesné; Uničov je název nahrávky a výchozí město účastníků.
+- Přidán event **000872**: Křečový žíly v Ostrově nad Oslavou na začátku roku 1985, hostující houslistka Šura, údajná poškozená nahrávka. Přesný den a venue nejsou doloženy.
+- Counters: band **900**, venue **197**, event **872**, tour **7**. Produkční import neproveden.
+
+### Další pokračování
+Rozpracovat Brix Bar Band do hloubky tří hran: ověřit jeho starší a pozdější personální projekty (Obelisk, HK Botulin Band, Josef Novák, Pokojíček, Bílkovy myši) a koncertní síť Libina–Obědná–Mostkov–Třemešek–Uničov. Samostatně dohledat houslistku Šuru a případnou nahrávku koncertu Křečových žil v Ostrově nad Oslavou. Nezakládat duplicitní profily a eventy; produkční import neprovádět.
