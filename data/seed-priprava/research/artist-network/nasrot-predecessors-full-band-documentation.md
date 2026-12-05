@@ -531,3 +531,8 @@ Zdroje:
 - Band **000055** – MCH Band; na Antirockfestu jednorázově oznámený jako Extempore; Gorleben je název programu/nahrávky.
 - Venue **000011** – Statek Janka Soldána, Oskava u Uničova; v některých pramenech Oskava-Libina.
 - Datum Antirockfestu zůstává pouze rokem: MCH Band archiv 21. 6. 1986, profil Jana Soldána 24. 6. 1986, ČT Bigbít uvádí červenec pro debut Orchestru Bissext. Bez důkazu nebyly vytvořeny samostatné eventy pro jednotlivé datumové varianty.
+
+
+### Převod historických ID do aktivního stagingu po resetu katalogu (5. 12. 2026)
+
+Historický výzkumný text výše používá ID z dřívějšího katalogu (např. event 000876, Hally Belly 000892). Tato čísla jsou pouze archivní reference a nejsou aktivními ID. V obnoveném staging katalogu je svatba Romana Moravce vedena jako event **000023**, venue Kulturní dům Obědná **000010**. Aktivní vazby line-upu: Brix Bar Band/Kilashica Band **000039**, Stará dobrá ruční práce **000048**, Absolutní bezedno **000049**, Elektrická svině **000050**, Zlínská dlažba **000051**, Otřes (Rožnov pod Radhoštěm) **000052**, Hally Belly **000053**. Roman Řeřicha je osoba bez band profilu. Bílkovy myši nejsou line-upem potvrzeny. Staré identifikátory se nepoužívají v nových vazbách.
