@@ -1880,3 +1880,14 @@ Začít rok **1994**: lednová Legenda Praha; únorový Rituál mechanické dest
 
 ### Další krok – Našrot
 Pokračovat zářím 1994: turné **Mechanical Destruction** (Lomnice nad Popelkou, Okrouhlice, Kladno s Pink Chubby Cigar, Žatec, Karlovy Vary), založit samostatný tour záznam a propojit jednotlivé zastávky. Poté říjen–prosinec 1994 včetně Žiliny a Drážďan.
+
+
+## Našrot – Mechanical Destruction Tour 1994 (2026-12-05)
+
+- Založeno samostatné turné **000006 – Mechanical Destruction Tour 1994** podle názvu v oficiální historii Našrotu.
+- Pět zastávek: **000776** Lomnice nad Popelkou, **000777** Okrouhlice (stodola Michala Ambrože; vedle Našrotu také ĎETI a S.H.I.T.), **000778** Kladno (společně s Pink Chubby Cigar), **000779** Žatec a **000780** Karlovy Vary. Přesné dny zůstávají neznámé.
+- Každá zastávka má `tour_id=000006` a vlastní source dossier; vytvořen záznam turné i zdrojový dossier a aktualizovány indexy, profil Našrotu a čítače.
+- Counters: band **868**, venue **195**, event **780**, tour **6**. Produkční import neproveden.
+
+### Další krok – Našrot
+Pokračovat říjnem až prosincem 1994: Kamenná, Hradec Králové, Brno, Jihlava, Olomouc (M.A.C. OF MAD), Ostrava, Pardubice, zahraniční koncerty Žilina (Deus Pacis, Kabát) a Drážďany (Aaron Braxley), dále Chraníšov, Brno, Nová Paka a Klub 007. U zahraničních skupin ověřit identitu a vazbu před založením profilů.
