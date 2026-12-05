@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Našrot + Kejvaví koně – Mírovka, květen 1997",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí v květnu 1997 koncert v Mírovce u Havlíčkova Brodu společně s Kejvavými koňmi. Přesný den a konkrétní venue nejsou uvedeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000633",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000822",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy; historická identita Kejvavých koní zůstává provizorní."
+  ]
+}
