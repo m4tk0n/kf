@@ -1,0 +1,29 @@
+{
+  "type": "venue",
+  "title": "Klub Eden",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Pražský klub Eden, kde Extempore 15. 3. 1978 odehrálo derniéru Ebonitového samotáře a 13. 12. 1978 premiéru Zabíjačky. Přesná adresa není ověřena.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000205",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000893",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
