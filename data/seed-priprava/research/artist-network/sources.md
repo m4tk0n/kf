@@ -29,6 +29,13 @@ Zdroje se citují u jednotlivých tvrzení/hranic. Tento seznam slouží jako ro
 | S-SPZ-PLH | Plzeňská hudba – SPZ 06-05 | https://plzenskahudba.cz/kapely.php?detail=227 | Punková kapela ze Stříbra; koncerty 2010–2012, včetně společných akcí s AM a Taras Bullba | Agregátor |
 | S-VF-PLH | Plzeňská hudba – Vipýchaná fčela | https://plzenskahudba.cz/kapely.php?detail=30 | Punk-rocková kapela z Boru u Tachova; koncerty 2010–2012+, společné akce s AM, SPZ a Taras Bullba | Agregátor |
 
+| S-DR-PLH | Plzeňská hudba – Do řady! | https://www.plzenskahudba.cz/kapely.php?detail=1080 | Punk-rocková kapela z Teplic; koncerty 2011–2026, společný koncert se Zputnikem 22. 10. 2011 | Agregátor |
+| S-PLEXIS-PLH | Plzeňská hudba – Plexis | https://plzenskahudba.cz/kapely.php?detail=556 | Punková kapela z Prahy; koncerty 2010–2022, společný koncert se Zputnikem a Do řady! | Agregátor |
+| S-SANOV-PLH | Plzeňská hudba – Šanov 1 | https://www.plzenskahudba.cz/kapely.php?detail=906 | Punková kapela z Teplic; společný koncert se Zputnikem, Plexis a Do řady! 22. 10. 2011 | Agregátor |
+| S-GCH-PLH | Plzeňská hudba – Genetická chyba | https://www.plzenskahudba.cz/kapely.php?detail=216 | Punková kapela z Plzně; koncerty a propojení se S.A.S., Plexis, Wayward Caines, KPS a Zputnikem | Agregátor |
+| S-WC-PLH | Plzeňská hudba – Wayward Caines | https://www.plzenskahudba.cz/kapely.php?detail=1161 | Punková kapela s uvedeným původem Leipzig/Huntington Beach/Praha; koncerty s Genetickou chybou a The Peacocks | Agregátor; mezinárodní původ převzat z profilu |
+| S-PEACOCKS-PLH | Plzeňská hudba – The Peacocks | https://www.plzenskahudba.cz/kapely.php?detail=871 | Švýcarská rockabilly kapela; společný koncert s Wayward Caines 22. 2. 2014 | Agregátor; zahraniční koncový uzel, bez další rekurze |
+
 ## Zásady citování
 
 1. Každá hrana v souboru edges.md musí odkazovat na jeden nebo více klíčů z tohoto registru nebo přímo uvádět URL.
