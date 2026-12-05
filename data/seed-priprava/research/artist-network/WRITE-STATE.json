@@ -1,52 +1,55 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "zona-a-mlada-garda-1988-04-23-20261205-09",
+    "transaction_id": "zona-a-vajnorska-1988-04-09-20261205-10",
     "prepared_at": "2026-12-05T12:20:00+01:00",
-    "operation": "create_mlada_garda_concert_and_link_existing_bands",
+    "operation": "create_zona_a_dk_vajnorska_concert",
     "entity_types": [
       "event",
+      "venue",
       "band"
     ],
     "reserved_ids": {
       "band": [],
-      "venue": [],
+      "venue": [
+        "000008"
+      ],
       "event": [
-        "000013"
+        "000014"
       ],
       "tour": []
     },
     "entity_files": [
-      "json/event/sk/1988/04/1988-04-23_000013_zona-a-mlada-garda.json",
-      "json/band/sk/z/000004_zona-a.json",
-      "json/band/cz/t/000025_tri-sestry.json",
-      "json/band/cz/v/000023_visaci-zamek.json",
-      "json/band/cz/m/000002_masomlejn.json"
+      "json/venue/sk/000008_dom-kultury-vajnorska.json",
+      "json/event/sk/1988/04/1988-04-09_000014_zona-a-dom-kultury-vajnorska.json",
+      "json/band/sk/z/000004_zona-a.json"
     ],
     "index_files": [
+      "json/index/indexv_sk.json",
       "json/index/indexe_sk_1988.json"
     ],
     "counter_file": "counters.json",
     "expected_links": [
-      "Event 000013, 1988-04-23, Internát Mladá Garda venue 000005.",
-      "Official Zóna A concert archive lists Tři sestry, Visací zámek and Masomlejn as co-billed; Zóna A's own archive confirms its performance.",
-      "All four performers have existing band profiles; no band IDs or venue IDs are allocated."
+      "Event 000014, 1988-04-09, Bratislava, venue 000008 Dom kultúry Vajnorská.",
+      "Zóna A 000004 is the confirmed performing band from its own concert archive.",
+      "Mandragora is recorded only as an unresolved co-billed name in the event note; no identity or band profile is created."
     ],
     "checklist": {
-      "reserve_counters": true,
-      "create_event": true,
-      "update_band_profiles": true,
-      "create_event_index": true,
-      "update_counters": true,
-      "update_status": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "read_back_entities": true,
-      "validate_links_and_sources": true,
-      "final_commit": true
+      "reserve_counters": false,
+      "create_venue": false,
+      "create_event": false,
+      "update_band_profiles": false,
+      "update_indexes": false,
+      "update_counters": false,
+      "update_status": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "read_back_entities": false,
+      "validate_links_and_sources": false,
+      "final_commit": false
     },
-    "notes": "Single exact-date concert from primary artist archive. Billing order is not supplied; set billing=null for all four acts. Production import=false."
+    "notes": "Address Vajnorská 21 confirmed by Bratislava municipal property inventory (DK Vajnorská 21); current Stredisko kultúry at the same address. Mandragora identity unresolved; do not link to the unrelated 1992 band. Production import=false."
   },
   "last_completed": {
     "transaction_id": "zona-a-mlada-garda-1988-04-23-20261205-09",
