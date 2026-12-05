@@ -255,3 +255,13 @@ GitHub ukládá jednotlivé soubory samostatnými commity; více souborů tedy n
 - ABS AKR 36, jednotka 1539, byla otevřena přímo v inventáři. Regest uvádí koncerty v Obědném v roce 1986 a šest názvů, které se nekryjí s line-upem Jankovy svatby. Proto nebyl připojen k eventu 000022. Přesný den a název akce v regestu chybí.
 - Katalog INFOCH 4/1987 uvádí Františkův odpočinek a Hudbu pod psa; oba názvy dostaly pouze částečné profily bez potvrzené vazby na line-up. Adolf Morgenstern zůstává v line-upu bez band_id kvůli neprokázané identitě s dolnokounickou skupinou.
 - Zatím žádná oprava dat či kolize ID nebyla nutná. Counters byly po rezervaci ID aktualizovány na 47/10/22/0; produkční import neproveden.
+
+
+## Oprava předběžného závěru – svatba Romana Moravce (2026-12-05 14:11 CET)
+- Audit před pokračováním: poslední commit 82936731d3be9a07a62f544684ee9324b647c92e; WRITE-STATE committed; counters/status 47/10/22/0; aktivní tree 47/10/22, indexy 47/22/10; žádné duplicitní aktivní ID.
+- Nový primární důkaz: přípis Antonína Mikšíka z 21. 5. 2020, citovaný v knize *Komunistická strana versus mládež, léta osmdesátá*, s. 364–365. Potvrzuje Hally Belly přímo na pódiu v okamžiku zásahu a jmenuje sedm kapel plus Romana Řeřichu. Předchozí tvrzení, že Hally Belly nejsou potvrzeni na svatbě, se ruší.
+- Opravené identity: Roman Řeřicha = osoba; Kilashica Band = Brix Bar Band 000039; Krokodýl = přezdívka Zdeňka Dudky; Duševní otřes z Rožnova = inventární „Otřes“ z Rožnova, nikoli automaticky „Duševní deprese – Otřes“.
+- Datum 8. 11. (Klikotoč, VONS/Paměť národa) vs. 9. 11. (kniha) zůstává otevřený rozpor; event bude veden na 8. 11. s poznámkou o půlnočním zásahu.
+- Legacy ID 000876 a band IDs 000229/000892/000912–000915 zůstávají pouze v archivech předchozího katalogu; do aktivního katalogu se nepřenášejí.
+- Individuální veřejné dotazy eBadatelna/ABS pro šest kapel nepřinesly další jednoznačné jmenné záznamy. Inventář AKR 36, jednotka 1539, je pouze regest bez dne/názvu akce; přímé studium kartonu 208 zůstává otevřené.
+- Žádné entity ani counters zatím změněny; aktivní stav zůstává 47/10/22/0. Produkční import neproveden.
