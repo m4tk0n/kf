@@ -1171,3 +1171,17 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 3. Získat druhé nezávislé potvrzení koncertu Chumbawamby 2. 5. 1993; do té doby ponechat pouze event 1. 5.
 4. Prověřit existující event 000405 a profily Outface 000433, Bloodline 000434 a Transcend 000435; odlišit jistou identitu Outface z Clevelandu od dosud neurčených jmen Bloodline a Transcend.
 5. Pokračovat přes Slut 1997–2000 a propojení jejich personálu s Mud Pies, OTK a dalšími pražskými kluby.
+
+
+## Lucerna 20.–21. 9. 1993 – Nick Cave, The God Machine a Tindersticks (2026-12-05)
+
+- V návaznosti na profil The God Machine **000784** byla ověřena pražská zastávka 20. 9. 1993 ve Velkém sále Lucerny. Loud Memories, Concert Archives a setlist.fm uvádějí Nick Cave and the Bad Seeds jako headlinera a The God Machine jako support.
+- Založen profil **Nick Cave and the Bad Seeds 000785** (Austrálie, Melbourne, od 1983) a event **000594** s The God Machine 20. 9. 1993, venue **000068 – Lucerna, Velký sál**.
+- Následující den 21. 9. 1993 proběhl ve stejném sále samostatný koncert Nick Cave and the Bad Seeds s Tindersticks jako support. Potvrzují jej archiv Nick Cave, Concert Archives a Loud Memories. Založen profil **Tindersticks 000786** a samostatný event **000595**. Oba večery zůstávají oddělené, line-upy nejsou slučovány.
+- Doplněny profily a source dossiers The God Machine, Nick Cave and the Bad Seeds a Tindersticks; aktualizován profil a source dossier venue Lucerna 000068. Zahraniční profily jsou zařazeny pouze kvůli přímým pražským koncertům, bez rozvíjení jejich zahraničních turné.
+- Counters sjednoceny: band **786**, venue **178**, event **595**, tour **3**. Produkční import neproveden.
+
+### Další konkrétní kroky
+1. Ověřit, zda The God Machine 20. 9. 1993 a Tindersticks 21. 9. 1993 mají dochované plakáty, recenze či setlisty v českém tisku a archivech.
+2. Vrátit se k otevřeným stopám U Zoufalců: Waltari (leden/28. 2./5. 7. 1993), druhý záznam Chumbawamby 2. 5. 1993 a koncerty Pearl Harbor / Los Bohemos 22. 6. 1993; nejasné identity nezakládat bez ověření.
+3. Prověřit další české koncerty The God Machine a Tindersticks pouze tehdy, pokud jsou přímo doloženy českým zdrojem; nerozvíjet jejich zahraniční koncertní historii.
