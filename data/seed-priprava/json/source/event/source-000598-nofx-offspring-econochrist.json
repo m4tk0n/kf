@@ -1,0 +1,57 @@
+{
+  "type": "event",
+  "title": "NOFX + The Offspring + Econochrist – U Zoufalců, 19. 7. 1993",
+  "url": "https://www.idnes.cz/kultura/hudba/kytarista-offspring-o-praze-tahal-jsem-tu-bedny-pil-pivo-nadhera.A110816_155628_hudba_jaz",
+  "domain": "idnes.cz",
+  "reliability": "surviving_flyer_and_first_person_witness",
+  "note": "Flyer ShowSpace potvrzuje line-up NOFX, The Offspring a Econochrist a datum 19. 7. 1993, avšak používá označení Basement. Kytarista The Offspring Noodles v rozhovoru pro iDNES (2011) a Novinky (2016) potvrzuje, že šlo o jejich první pražský koncert před NOFX v klubu U Zoufalců; setlist.fm eviduje všechny tři kapely v U Zoufalcích. Concert Archives používá variantu Basement Bar. Event je proto propojen s existujícím venue 000116, bez vytváření duplicitního místa.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000598",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000116",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000790",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000791",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000792",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Archivní název Basement/ Basement Bar je v rozporu s osobní vzpomínkou a českými rozhovory; pro event se používá U Zoufalců.",
+    "Přesný čas koncertu a další případné předkapely nejsou doloženy."
+  ]
+}
