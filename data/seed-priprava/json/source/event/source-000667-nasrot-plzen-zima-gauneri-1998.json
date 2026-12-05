@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Našrot + Zima + Gauneři – Plzeň, listopad 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí listopadový koncert v Plzni s předkapelami Zima a Gauneři 000113. Identita Zima zůstává neověřená; přesný den a venue nejsou uvedeny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000667",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000113",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a venue nejsou doloženy."
+  ]
+}
