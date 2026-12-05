@@ -1,0 +1,34 @@
+{
+  "type": "band",
+  "title": "Short Time – chebská hardcoreová skupina",
+  "url": "https://bandzone.cz/shortime",
+  "domain": "bandzone.cz",
+  "reliability": "current_band_profile_and_primary_historical_artist_archive",
+  "note": "Současný profil uvádí emo-hardcore/post-hardcore skupinu z Chebu a její návrat v roce 2025; Czechcore a regionální zpravodaj Hranice ji popisují jako historickou chebskou skupinu známou z ašského Klubíčka. Primární chronologie Našrotu potvrzuje, že Short Time vystoupili s Našrot v Chodově v červenci 2000 (event 000697). Přesná kontinuita historické a obnovené sestavy není doložena.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000859",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000697",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Rok vzniku a úplná historická sestava nejsou doloženy.",
+    "Kontinuita sestavy mezi historickým a současným obdobím není potvrzena."
+  ]
+}
