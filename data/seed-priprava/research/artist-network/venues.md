@@ -44,7 +44,7 @@ Názvy míst jsou zachovány tak, jak je uvádí pramen. Stejná obec ani podobn
 | V-ALBION | Restaurace Albion | Třemošná | Adult Misery – 17. 3. 2012 | archivní název |
 | V-LETNI-PARKET-BOWLING | Letní parket u bowlingu | Tachov | Adult Misery – 17. 8. 2012; další festivaly | ověřit přesnou lokalitu |
 | V-PLZEN-NO-LIMIT | Music club No Limit | Holýšov | Adult Misery – 12. 11. 2011 | archivní název |
-| V-HOTEL-MORGI | U Morgiho / U Morgiho | Tachov | Vipýchaná fčela – 11. 12. 2010 a 15. 1. 2011 | pravopis názvu a identitu ověřit |
+| V-HOTEL-MORGI | U Morgiho | Tachov | Vipýchaná fčela – 11. 12. 2010 a 15. 1. 2011 | pravopis názvu a identitu ověřit |
 | V-KOUZELNA-KRAJINA | Kouzelná krajina | Bor u Tachova | Vipýchaná fčela – 25. 12. 2010 | archivní název |
 | V-SPORTAREAL-DOBRIC | sportovní areál | Dobříč | opakované koncerty Adult Misery 2011–2015 | generický název; místo neidentifikováno |
 
