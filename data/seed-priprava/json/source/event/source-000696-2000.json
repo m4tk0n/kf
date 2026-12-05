@@ -1,0 +1,54 @@
+{
+  "type": "event",
+  "title": "Našrot + Post-It + Kurtizány + Oxid – RC Vagon, Havlíčkův Brod, červen 2000",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive_and_independent_event_history",
+  "note": "Primární chronologie Našrotu potvrzuje domácí koncert v RC Vagon v Havlíčkově Brodě v červnu 2000 s Post-It 000857, Kurtizánami z 25. Avenue 000820 a skupinou Oxid. Identita Oxid není v prameni dále upřesněna. Venue RC Vagon je 000186, adresa 5. května 817.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000696",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000857",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000820",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000186",
+      "fields": [
+        "name",
+        "city",
+        "address"
+      ]
+    }
+  ],
+  "negative_findings": []
+}
