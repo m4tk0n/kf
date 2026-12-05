@@ -1,0 +1,64 @@
+{
+  "type": "venue",
+  "title": "Lucerna – Velký sál: koncerty Nick Cave 20.–21. 9. 1993",
+  "url": "https://www.loudmemories.com/concerts/nick-cave-and-the-bad-seeds-at-lucerna-velky-sal-prague-czech-republic-on-20-september-1993-8222194",
+  "domain": "loudmemories.com",
+  "reliability": "secondary_event_archives_and_artist_tour_archive",
+  "note": "Velký sál Lucerny hostil dva samostatné koncerty Nick Cave and the Bad Seeds: 20. 9. 1993 s The God Machine (event 000594) a 21. 9. 1993 s Tindersticks (event 000595). Loud Memories a Concert Archives potvrzují oba večery; archiv Nick Cave rozlišuje 21. 9. s Tindersticks. Venue 000068 je historický Velký sál na Štěpánské 61, nikoli Lucerna Music Bar.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000068",
+      "fields": [
+        "name",
+        "address",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000594",
+      "fields": [
+        "date",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000595",
+      "fields": [
+        "date",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000784",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000785",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000786",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesné časy a délky setů nejsou doloženy.",
+    "Dva večery jsou vedeny jako samostatné eventy; line-upy nejsou slučovány."
+  ]
+}
