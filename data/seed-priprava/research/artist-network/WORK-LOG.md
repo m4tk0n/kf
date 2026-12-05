@@ -46,7 +46,7 @@
 - Read-back: všech 7 nových entit parsuje; soubory odpovídají ID, zdroje jsou vyplněny, band_id vazby vedou na aktivní profily, indexy obsahují každou novou položku právě jednou. Git tree: 60 band, 15 venue, 31 event, 0 tour; bez duplicitních ID. Counters 60/15/34/0 (poslední přidělená ID), status byl po aktualizaci checkpointu zapsán s počty 60/15/31/0.
 - Produkční import neproveden. Další větev: IQ:60; poté Igelit & Contingent, Visací zámek a Bon Pari.
 
-## Krok 50 – Orchestr Bissext: první koncert, Javornice a poslední vystoupení
+## Krok 51 – Orchestr Bissext: první koncert, Javornice a poslední vystoupení
 - Datum: 2026-12-05
 - Po uzavření recovery transakce Mrtvý miminka byly eventy Orchestru Bissext znovu založeny s novými ID 000035–000037; retired ID 000029–000031 nebyla znovu použita.
 - Event 000035: první vystoupení É Ucho Debil Accord Band ve Velichově u Žatce před Vánocemi 1980; přesný den a objekt neznámé.
