@@ -1334,3 +1334,16 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 1. Prověřit, zda se podaří určit konkrétní den a místo ostravské zastávky 4 Maniacs Tour; existující venue Cihelna v Ostravě je třeba ověřit proti roku 1995, ne automaticky převzít současnou identitu.
 2. Prověřit plzeňskou zastávku a zda Požár mlýna skutečně vystoupil, nebo je v historii uvedena jen návštěva Emila Hrubého; současný pramen **nepotvrzuje Požár mlýna jako účinkujícího**.
 3. Pokračovat chronologií Našrotu 1996–2000 a souvisejícími kapelami pouze přes doložené koncertní vazby; eventy 000608 a 000609 neopakovat.
+
+
+### 4 Maniacs Tour 1995 – Ostrava, Klub Cihelna (event 000610)
+- Primární historie Našrotu potvrzuje výborný koncert v ostravském klubu Cihelna v listopadu 1995 v rámci 4 Maniacs Tour. Založen event **000610** s datem `1995-11-xx`, venue **000180 – Klub Cihelna**, line-up zatím pouze Našrot 000207; další účinkující pramen nejmenuje.
+- Identita místa a adresa byly ověřeny napříč nezávislými zdroji: oficiální archiv MCH Bandu opakovaně uvádí Klub Cihelna Ostrava v letech 1991–1997 (včetně května 1995); dobový program z roku 1998 uvádí Rockový klub Cihelna na Mariánskohorské; městský zpravodaj Ostravy lokalizuje bývalý rockový klub na Mariánskohorskou 29 v Ostravě-Přívoze. Založen venue **000180** s adresou Mariánskohorská 29.
+- Praha 17. 11. (000608), Teplice 11/1995 (000609) a Ostrava 11/1995 (000610) jsou nyní tři samostatné doložené zastávky 4 Maniacs Tour 000005. Plzeň zůstává otevřená: Našrotova historie říká pouze „solidní Plzeň“ a následnou návštěvu hospody Emila z Požáru mlýna; **nepotvrzuje, že Požár mlýna na koncertě vystoupil**.
+- Aktualizovány event index CZ/1995, venue index CZ, turné 000005, profil a source dossier Našrot 000207, counters a status. Aktuální maxima: band **802**, venue **180**, event **610**, tour **5**. Produkční import neproveden.
+- Zdroje: https://www.nasrot.cz/page/historie-1992-1996/s44.aspx ; https://www.mchband.cz/archiv_koncerty.html ; https://www.vsb.cz/share/uploadedfiles/akademik/pdf/1998/01-1998.pdf#page=13 ; https://www.ostrava.cz/cs/o-meste/prezentace/tiskoviny/archiv-2000-2006/ostravska-radnice-2000-2006/c-documents-and-settings-krzyzankovavl-plocha-plone-foto-or-archiv-2000-2006-or200102.pdf/at_download/file#page=11 .
+
+### Další přesné pokračování
+1. Zjistit, zda lze dohledat dobový program nebo přesný den teplické zastávky 4 Maniacs Tour; event 000609 zatím správně zůstává pouze na úrovni listopadu.
+2. Ověřit plzeňský koncert a jeho skutečný line-up; nepřidávat Požár mlýna bez přímého dokladu účasti.
+3. Pokračovat Našrot 1996–2000 podle primární chronologie, zvláště únorové akce v Havlíčkově Brodě a Chraníšově; navazovat na profily nových kapel a místa až po ověření identity.
