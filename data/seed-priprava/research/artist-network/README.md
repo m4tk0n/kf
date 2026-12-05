@@ -2028,3 +2028,20 @@ Prověřit úplný strom profilů a indexů pro Maamu a Křečový žíly; dopln
 ### Další přesné pokračování
 
 Rozpracovat jednotlivé akce Pod tou strážní věží, Knyk 1983 a doložené výjezdy Křečových žil; potom doplnit diskografické a personální detaily raných rockových projektů Hraboše. Pro každou kapelu samostatně provést archivní rešerši ABS. Neopakovat již zapsané profily a nepřidávat eventy bez nového důkazu.
+
+
+## Koncertní síť Křečových žil a přidružených kapel (2026-12-05, pokračování)
+
+- Založeny nové profily: **Hally Belly 000892**, **Největší svině 000893** (jednorázový projekt z ledna 1986), **Divize MV 000894**, **Pod hladinou 000895**, **Homo Hemeroid Band 000896**, **Šilhavý Olin 000897**, **Beru Všechno 000898** a **Die Untere Welt 000899**. U Šilhavého Olina a Die Untere Welt zůstává identita minimální: jsou známy jen názvy v seznamu účinkujících. Homo Hemeroid Band / Home Homeroid Band je vedeno jako jedna předběžně sjednocená identita s variantou názvu.
+- Založeno venue **Statek Maa Šmerdy 000197** v Lomničce u Hracholusk. Přesná adresa a GPS nejsou doloženy.
+- Nové eventy **000860–000869**: minifestival v Knyku (jaro 1983), happening Křečových žil v kočárkárně (začátek 1983), Juliánbar (31. 12. 1983), první akce Pod tou strážní věží (květen 1984), Baráček (prosinec 1984), Baráček s Křečovými žilami/Gumovým knedlíkem/Divizí MV (duben 1985), Třemešek (květen 1985), 1. lom (červen 1985), Lomnička (léto 1985) a 2. lom – Underground Festival of Music (14. 9. 1985).
+- Festival v Knyku je doložen s účastí Křečových žil, Gumového knedlíku a havlíčkobrodského PVC. U akcí Pod tou strážní věží jsou line-upy doplněny pouze v rozsahu doloženém kronikou Našrotu, ČT Bigbít a archivními záznamy.
+- Záznam **Pod hladinou – Live 1985** umožnil zpřesnit datum závěrečného festivalu Pod tou strážní věží VIII na **14. 9. 1985**. Počet kapel a návštěvníků se mezi prameny liší: Našrot uvádí přibližně 10 kapel a 250 lidí, ČT asi 7 kapel a 300 lidí. V záznamu je uvedeno sedm jmenovitě doložených kapel; Test Department byl pouze očekáván a nedorazil.
+- Antirockfest 86: event **000173** byl přesunut na **21. 6. 1986** podle oficiálního archivu MCH Bandu. Doplněny vazby na MCH Band, Posádkovou hudbu Marného slávy, Orchestr Bissext, Hally Belly a Křečové žíly. „Gorleben“ je název programu MCH Bandu, ne samostatná kapela. Původní event **000174 Live in Oskava 1986** byl sloučen do eventu 000173; jeho source dossier zůstává zachován jako doklad živého záznamu.
+- Event **000859** zachycuje lednovou undergroundovou akci u Libiny 1986 se skupinou Největší svině (Bruno, Jouza, Hraboš). Paměť národa dokládá festival při svatbě Jana Soldána v Obědné dne 25. 1. 1986; shoda obou akcí není přímo prokázána, proto event 000859 zůstává na úrovni měsíce a bez přiřazeného místa.
+- Counters po zápisu: **band 899, venue 197, event 869, tour 7**. Aktualizovány band/event/venue indexy, source dossiers a profily Křečových žil, Gumového knedlíku a PVC.
+- Přímá rešerše eBadatelny ABS nebyla v této dávce provedena. Je nadále otevřená; žádný webový negativní výsledek není vydáván za archivní negativní nález.
+- Produkční import neproveden.
+
+### Další přesné pokračování
+Prověřit koncert Křečových žil na zábavě poblíž Ústí nad Orlicí (březen 1984), výjezd do Ostrova nad Oslavou (začátek 1985), další záznamy z Třemešku a identitu všech účinkujících z festivalu v září 1985. Poté pokračovat ve třech hranách od nově doplněných kapel a míst, bez opakování existujících eventů.
