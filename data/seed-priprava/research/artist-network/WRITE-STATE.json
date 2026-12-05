@@ -74,8 +74,8 @@
       "final_read_back": true,
       "final_commit": false
     },
-    "notes": "All entity/event/profile/index writes are complete and read back. Status.json remains the final data-file write after research documentation is updated. Production import=false.",
-    "validation": "Read-back passed: Orchestr Bissext 000054 and MCH Band 000055 profiles parse with identity_id, descriptions, source arrays and no members field; venue 000011 and event 000024 parse; event 000024 has year-only date due 21 June/24 June/July conflict, venue 000011 and five band links plus Otakar Veverka as a person. Event 000021 now has five confirmed band links and no venue/date invented. Updated profiles 000031, 000036, 000043, 000048, 000053 parse and include sources. Indexes M/O, CZ venues and CZ 1986 events contain each new path once. Active Git tree: 55 bands, 11 venues, 24 events, 0 tours; no duplicate IDs within types. Counters 55/11/24/0. Status remains 53/10/23/0 and is pending as final data-file write. Production import=false."
+    "notes": "Entity, event, profile and index writes are complete and read back. Research documents updated; status.json remains final data-file write. Production import=false.",
+    "validation": "Read-back passed: Orchestr Bissext 000054 and MCH Band 000055, venue 000011, event 000024, expanded event 000021, and updated profiles 000031/000036/000043/000048/000053 parse correctly. Event 000024 has five band links plus Otakar Veverka as a person; event 000021 has five unique band links and no invented venue/date. Indexes M/O, CZ venue, and CZ 1986 event contain new paths once. Active Git tree 55 bands, 11 venues, 24 events, 0 tours; no duplicate IDs within types. Counters 55/11/24/0. Status remains 53/10/23/0 and is pending as final data-file write. Production import=false."
   },
   "last_completed": {
     "transaction_id": "roman-moravec-obedne-1986-active-network-20261205-26",
