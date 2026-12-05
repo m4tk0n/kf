@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "suchdol-hardcore-voknoviny-1988-03-10-entities-20261205-20",
     "prepared_at": "2026-12-05",
@@ -43,76 +43,95 @@
       "Advance counters bands 25->28 and events 15->16; status completed likewise. No venue IDs."
     ],
     "checklist": {
-      "read_voknoviny": false,
-      "verify_band_histories": false,
-      "create_kriticka_situace": false,
-      "create_suicidal_commando": false,
-      "create_ps": false,
-      "create_suchdol_event": false,
-      "update_band_indexes": false,
-      "update_event_index": false,
-      "update_counters": false,
-      "update_status": false,
-      "update_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_repair_log": false,
-      "read_back": false,
-      "final_commit": false
+      "read_voknoviny": true,
+      "verify_band_histories": true,
+      "create_kriticka_situace": true,
+      "create_suicidal_commando": true,
+      "create_ps": true,
+      "create_suchdol_event": true,
+      "update_band_indexes": true,
+      "update_event_index": true,
+      "update_counters": true,
+      "update_status": true,
+      "update_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_repair_log": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "All three new band profiles must include full available chronology, lineups in description, discography, aliases and sources. P.S. is the band whose aliases include Pohlavní styk and Práce na silnici; avoid conflating it with later groups using P.S. abbreviation. No new venue because exact dormitory building is unknown."
+    "notes": "All three new band profiles must include full available chronology, lineups in description, discography, aliases and sources. P.S. is the band whose aliases include Pohlavní styk and Práce na silnici; avoid conflating it with later groups using P.S. abbreviation. No new venue because exact dormitory building is unknown.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified full profiles 000026 Kritická situace, 000027 Suicidal Commando and 000028 P.S.; event 000016 (1988-03-10, Praha-Suchdol) has all three as performed in source order. The contemporary Voknoviny report is attached to all records. Exact dormitory building is unknown, so venue_id=null. Band indexes K/P/S and CZ 1988 event index contain all new IDs. Counters/status are 28 bands, 8 venues, 16 events, 0 tours. Research note, checkpoint, WORK-LOG and REPAIR-LOG read back. No venue ID; production import=false."
   },
   "last_completed": {
-    "transaction_id": "modry-tanky-noutonice-debut-event-202603-000015-20261205-19",
+    "transaction_id": "suchdol-hardcore-voknoviny-1988-03-10-entities-20261205-20",
     "completed_at": "2026-12-05",
     "entity_ids": [
-      "000015",
-      "000024",
-      "000025"
+      "000026",
+      "000027",
+      "000028",
+      "000016"
     ],
     "files": [
       {
-        "path": "json/event/cz/1988/03/1988-03-xx_000015_modry-tanky-prvni-koncert-noutonice.json",
-        "blob_sha": "53c651f3d3f459fc74db732fedf01a64f27e754a"
+        "path": "json/band/cz/k/000026_kriticka-situace.json",
+        "blob_sha": "8468bba8e02fdb6ee7f9005a592456cc639feba3"
       },
       {
-        "path": "json/band/cz/m/000024_modry-tanky.json",
-        "blob_sha": "4e47431ff1263cf8888fc0b1b53fc199933c0e53"
+        "path": "json/band/cz/s/000027_suicidal-commando.json",
+        "blob_sha": "2d0fc31bd3efc140224dfdf6ce5044ce723a71da"
       },
       {
-        "path": "json/band/cz/t/000025_tri-sestry.json",
-        "blob_sha": "86ef8377f161eef1decd4eecc08e3e633c04537d"
+        "path": "json/band/cz/p/000028_p-s.json",
+        "blob_sha": "35334eefe72ebce533a32b12087e364acc0da29f"
+      },
+      {
+        "path": "json/event/cz/1988/03/1988-03-10_000016_suchdolsky-hardcore-prehlidka-chlivu.json",
+        "blob_sha": "4db4ec30451c20399030dea144fb88cc65806046"
+      },
+      {
+        "path": "json/index/indexb_cz_k.json",
+        "blob_sha": "23ddaf03b379fcbbaf9ab1b4a977c316831ae133"
+      },
+      {
+        "path": "json/index/indexb_cz_p.json",
+        "blob_sha": "d75c1cceace310aaae69ae13387cee005770c6c6"
+      },
+      {
+        "path": "json/index/indexb_cz_s.json",
+        "blob_sha": "d9f322b65f62c62e70dc19e3bc6f9544df211de3"
       },
       {
         "path": "json/index/indexe_cz_1988.json",
-        "blob_sha": "eb814bfed1aa4053a20165385e4f04ee6949da63"
+        "blob_sha": "3ce734ccdc466ed460c37487bed0e373209f560b"
       },
       {
         "path": "counters.json",
-        "blob_sha": "b56259f0a7cc794ff41bbab7f573648d8626486a"
+        "blob_sha": "92cbe81ebbb119b26bc4fd72cea2fce486176f72"
       },
       {
         "path": "status.json",
-        "blob_sha": "f6c6b99ab61a094b69173dbe0c8856f23220b846"
+        "blob_sha": "e22a31939457471de41efba87247d1e07e6646ba"
       },
       {
-        "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
-        "blob_sha": "bcf7b600f5dc0078ac657487db721765d1ada180"
+        "path": "research/artist-network/suchdol-hardcore-1988.md",
+        "blob_sha": "95b3d6602e8419a2bdeb4d3c9ecbcffbc18b2569"
       },
       {
         "path": "research/artist-network/README.md",
-        "blob_sha": "8d55ad3ed57bdcc06ed7ca466fb8b321e9019641"
+        "blob_sha": "29827a9b5617667aebae700ef5478204c710fcd3"
       },
       {
         "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "94a58ac1ac81ce38ac5b705616b0baf839300fb0"
+        "blob_sha": "d008643e647ff79aa9647cca1c7bdb836788d3b3"
       },
       {
         "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "734d0f7db12f263642c0451b7e836cbdf822bf8a"
+        "blob_sha": "c0702ee6c1f64991ebd659aa499bd07085cbc21c"
       }
     ],
-    "validation": "Read-back passed. Month precision preserved; unnamed venue not assigned an ID; unresolved third act not falsely linked. Production import=false."
+    "validation": "Read-back passed; all three band profiles and one concert event are indexed and linked. No new venue record due unknown building. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
