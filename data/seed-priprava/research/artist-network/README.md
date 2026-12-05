@@ -863,3 +863,11 @@ Counters po této dávce: band **710**, venue **170**, event **578**, tour **3**
 - Festival politické písně 1982 je nyní **event 000580**. ID 000578 již bylo obsazeno jiným eventem – I. festival SKM v srpnu 1968. Event 1983 zůstává 000577, Parkán v Čepřovicích 000579 a Rocková liga 1987 000576.
 - Aktuální čítače po následném rozšíření sítě: band **707**, venue **171**, event **580**, tour **3**. Před každým dalším zápisem znovu načíst counters i strom souborů; samotný counter nemusí zachytit dosud neindexované profily.
 - Produkční import nebyl proveden.
+
+
+## Aktuální audit sítě po rozšíření beatové větve (2026-12-05)
+
+- Do sítě přibyly profily **Gama 000708**, **Flamings 000709** a **Everyday People 000710**; jejich vazby na Helios 000704 jsou popsány v příslušných source dossiers. U variant Gama/Gamma a Flamings/Flemings zůstává pravopisná nejistota zachována.
+- Při auditu byly obnoveny indexové položky **Pan Club 000577** a **Prospekt 000690** v indexu P a **Everyday People 000710** v indexu E. Zkontrolovány zůstaly také profily 691–707, venue 000171 a eventy 000576–000580.
+- Festival politické písně 1982 je **event 000580**; 000578 patří slovenskému festivalu SKM z roku 1968. Festival 1983 zůstává 000577, Parkán v Čepřovicích 000579 a Rocková liga 1987 000576.
+- Aktuální counters po auditu: band **710**, venue **171**, event **580**, tour **3**. Produkční import neproveden.
