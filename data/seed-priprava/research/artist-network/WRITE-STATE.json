@@ -45,8 +45,8 @@
       "update_indexes": true,
       "read_back_entities": true,
       "validate_links_and_sources": true,
-      "update_checkpoint": false,
-      "update_work_log": false,
+      "update_checkpoint": true,
+      "update_work_log": true,
       "update_status": false,
       "final_commit": false
     },
@@ -71,7 +71,9 @@
         "tour": 0
       },
       "source_checks": "All three entities have inline sources. Fresh GitHub read-back parsed every JSON file; entity types, IDs, event date, line-up and venue link passed.",
-      "production_import": false
+      "production_import": false,
+      "checkpoint_sha": "58e8b3f93e96f1f038539531603cc5924d45ceef",
+      "work_log_sha": "cdd292effe989b7a23c8f3a59101bdc63d5fd4bb"
     },
     "files": [
       {
