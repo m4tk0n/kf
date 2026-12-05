@@ -1,10 +1,10 @@
 {
   "type": "band",
-  "title": "Insania – profil a koncertní vazba 1996",
+  "title": "Insania – profil, koncertní vazba 1996 a archivní rešeršní stopa",
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2660-insania-skimmed/",
   "domain": "ceskatelevize.cz",
-  "reliability": "primary_and_secondary_sources",
-  "note": "Brněnská kapela založená roku 1987, s doloženými punkovými a hardcoreovými vlivy; po zákazu pokračovala jako Skimmed a v roce 1992 obnovila jméno Insania. Našrotův archiv potvrzuje účast na festivalu v Náměšti nad Oslavou v říjnu 1996.",
+  "reliability": "institutional_and_primary_event_archive",
+  "note": "ČT Bigbít dokládá vznik Insanie v roce 1987, ranou sestavu, punk/hardcore/metalové vlivy, zákaz činnosti a pokračování pod názvem Skimmed; CzechMusic doplňuje sestavy a diskografii. Našrotova primární chronologie uvádí Insanii na festivalu v Náměšti nad Oslavou v říjnu 1996.",
   "links": [
     {
       "entity_type": "band",
@@ -13,7 +13,8 @@
         "name",
         "description",
         "genres",
-        "city"
+        "city",
+        "discography"
       ]
     },
     {
@@ -26,5 +27,7 @@
       ]
     }
   ],
-  "negative_findings": []
+  "negative_findings": [
+    "Ve veřejně indexovaných výsledcích vyhledávání ABS/eBadatelny nebyl nalezen přímý záznam pro varianty Insania, Skimmed, Petr Pálenský, Martin Maleček a Martin Vrbík. Nejde o dokončené hledání uvnitř všech rejstříků a OCR eBadatelny ani o archivní potvrzení neexistence spisu; samostatná přímá rešerše v aplikaci ABS zůstává otevřená."
+  ]
 }
