@@ -732,3 +732,26 @@ Counters: band **688**, venue **170**, event **574**, tour **3**. Produkční im
 1. Ověřit identitu Jana Krále a Tomáše Maxy mezi Fellows a Prospektem přímými prameny.
 2. Prověřit další českobudějovické kapely z přehledu Anny Vlčkové (Klíče, Patent, Boule, He Band, ATD) proti existujícím profilům a doplnit chybějící historické vazby.
 3. Hledat konkrétní koncertní chronologii The Fellows a jednotlivá vystoupení v Besedě či dalších sálech.
+
+
+## Prospekt – personální návaznosti (2026-12-05)
+
+- **000692 Klíče** – českobudějovická rocková skupina (67–??); pamětnický přehled uvádí Tomáše Maxu, Jana Krále a další sestavu.
+- **000693 Hroši** – českobudějovická rocková skupina (od 1971?); uvádí Tomáše Maxu a další členy.
+- **000694 Motýlek** – českobudějovická rocková skupina (od 1973?); uvádí Jana Krále a Romana Křenka.
+- **000695 Bee Free** – českobudějovická rocková skupina s nedatovaným obdobím; uvádí Jana Krále, Miroslava Strnada, Jana Ciezlera, Zemana a Karla Hrušku.
+- **000696 Let** – českobudějovická rocková skupina s nedatovaným obdobím; sestava Ladislav Faktor, Roman Doležal (flétna) a Lubomír Klimeš.
+- **000697 Boule** – profil jedné skupiny s názvovými fázemi Satelit (1978–1981), Patent (1981–1983) a Boule (1987–1991); obnovení od 2006. Nejsou vytvářeny duplicitní záznamy pro každou změnu názvu.
+
+### Personální vazby a jistota
+- Diplomová práce Anny Vlčkové (2007), s. 41, uvádí Jana Krále u The Fellows, Klíčů, Motýlku, Bee Free a Prospektu; Tomáše Maxu u Klíčů, Hrochů a Prospektu. Vlastní web The Fellows potvrzuje pozdějšího zpěváka Tomáše Maxu. Shody jsou velmi významné, ale bez přímého svědectví nejsou zatím zapsány jako potvrzené identity osob.
+- Roman Doležal je v diplomové práci uveden u Prospektu, Patentu a Letu jako flétnista. Bandzone u Steel Town uvádí Romana Doležala jako bývalého člena Patentu, Boule a Letu; vlastní retrospektiva Boule jej uvádí mezi zpěváky. Jde o silnou identifikační stopu pro personální kontinuitu Patent–Let–Boule a pravděpodobnou vazbu na Prospekt, která však potřebuje přímé potvrzení.
+- Jiří Elexhauser se objevuje v pozdější sestavě českobudějovického Dědek Bandu. Přímý doklad totožnosti s členem Prospektu nebyl nalezen; bez něj se vazba nezapisuje jako potvrzená.
+- Vytvořeny profily a source dossiers pro všech šest nových identit; aktualizovány indexy CZ/B,H,K,L,M, profily Prospektu a The Fellows, source dossier Prospektu, counters a status. Žádné nové eventy ani venues: nebyla doložena konkrétní data a místa koncertů.
+
+### Další přesné pokračování
+1. Získat přímé svědectví nebo dobový pramen k totožnosti Jana Krále a Tomáše Maxy napříč The Fellows, Klíči, Hrochy a Prospektem.
+2. Ověřit, zda Roman Doležal z Prospektu je totožný s flétnistou Patentu/Letu a zpěvákem uváděným u Boule; dohledat archiv Patent / vlastní web Romana Doležala.
+3. Dohledat úplnější prameny k Jiřímu Elexhauserovi a Ilionu; poté pokračovat přes další kapely z přehledu Anny Vlčkové, bez vytváření duplicit.
+
+Counters: band **697**, venue **170**, event **575**, tour **3**. Produkční import neproveden.
