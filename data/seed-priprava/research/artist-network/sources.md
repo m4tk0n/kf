@@ -8,7 +8,7 @@ Zdroje se citují u jednotlivých tvrzení/hranic. Tento seznam slouží jako ro
 | S-PVA-BANDZONE | Bandzone – P.V.A. | https://bandzone.cz/pva?at=info | Detailní vlastní historie, 2002–2003, poslední koncert na Slovensku, návraty a sestavy | Vlastní profil kapely; nejpřímější zdroj pro vlastní chronologii |
 | S-PVA-PLH | Plzeňská hudba – P.V.A. | https://www.plzenskahudba.cz/kapely.php?detail=962 | Koncertní a festivalový archiv P.V.A. | Agregátor výpisů; web výslovně uvádí, že není pořadatelem akcí |
 | S-TB-PLH | Plzeňská hudba – Taras Bullba | https://plzenskahudba.cz/kapely.php?detail=1344 | Koncerty 2010–2026, festivaly 2011–2026, line-upy a místa | Stejný limit agregátoru; jednotlivé akce je třeba ověřovat plakáty a dalšími zdroji |
-| S-AM-PLH | Plzeňská hudba – Adult Misery | https://www.plzenskahudba.cz/kapely.php?detail=324 | Vlastní koncerty Adult Misery a společný koncert 11. 9. 2010 | Agregátor |
+| S-AM-PLH | Plzeňská hudba – Adult Misery | https://plzenskahudba.cz/kapely.php?detail=324 | Koncertní síť 2010–2025, festivaly 2010–2025 a společné akce s P.V.A., Taras Bullba a dalšími kapelami | Agregátor; jednotlivé akce ověřovat nezávisle |
 | S-ZPUTNIK-PLH | Plzeňská hudba – Zputnik | https://plzenskahudba.cz/kapely.php?detail=1480 | Koncertní síť Zputnik, společný koncert 23. 4. 2011 | Agregátor |
 | S-KPS-OFFICIAL | Kohout plaší smrt – O nás | https://kohoutplasismrt.cz/about/ | Založení 1996, personální historie, první koncerty od 1997, diskografie a festivaly | Vlastní oficiální historie kapely |
 | S-KPS-PLH | Plzeňská hudba – Kohout plaší smrt | https://plzenskahudba.cz/kapely.php?detail=755 | Koncerty KPS a vazby s P.V.A. | Agregátor |
@@ -25,7 +25,6 @@ Zdroje se citují u jednotlivých tvrzení/hranic. Tento seznam slouží jako ro
 | S-KPS-NOVINKY | Novinky – 20 let Kohout plaší smrt | https://www.novinky.cz/clanek/kultura-skupina-kohout-plasi-smrt-uz-davno-nejsme-klasicky-punk-40012227 | Výročí 20 let, personální historie | Rozhovor z 21. 10. 2016 |
 | S-PLH-INFO | Plzeňská hudba – upozornění provozovatele | https://plzenskahudba.cz/ | Upozornění, že web pouze informuje o akcích a není pořadatelem | Důležité omezení interpretace koncertních seznamů |
 
-| S-AM-PLH-ARCHIVE | Plzeňská hudba – Adult Misery | https://plzenskahudba.cz/kapely.php?detail=324 | Koncertní síť Adult Misery 2010–2025 a festivaly 2010–2025 | Agregátor; rozsáhlý archiv, jednotlivé akce ověřovat nezávisle |
 | S-MOF-PLH | Plzeňská hudba – Minute of Fame | https://plzenskahudba.cz/kapely.php?detail=1126 | Hardcore kapela z Plzně; koncerty 2010–2014, včetně společných akcí s AM | Agregátor |
 | S-SPZ-PLH | Plzeňská hudba – SPZ 06-05 | https://plzenskahudba.cz/kapely.php?detail=227 | Punková kapela ze Stříbra; koncerty 2010–2012, včetně společných akcí s AM a Taras Bullba | Agregátor |
 | S-VF-PLH | Plzeňská hudba – Vipýchaná fčela | https://plzenskahudba.cz/kapely.php?detail=30 | Punk-rocková kapela z Boru u Tachova; koncerty 2010–2012+, společné akce s AM, SPZ a Taras Bullba | Agregátor |
