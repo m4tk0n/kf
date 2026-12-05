@@ -2635,4 +2635,4 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 
 - Historie na Disorderbrain cituje fanzin Attack č. 2 a datuje první koncert Suicidal Commando na 31. 7. 1987 v Jahodnici.
 - Založen event 000017 s přesným datem, městem Praha a popisným místem „Jahodnice (konkrétní prostor nezjištěn)“. Propojeno pouze Suicidal Commando 000027; další účinkující ani budova nejsou doloženi.
-- Index CZ 1987 a counters/status aktualizovány na 17 akcí. Scan Attack č. 2 zůstává k dohledání; podrobnosti v `suchdol-hardcore-1988.md`.
+- Index CZ 1987 a counters/status aktualizovány na 17 akcí. Scan Attack č. 2 zůstává k dohledání; podrobnosti v `suicidal-commando-jahodnice-1987.md`.
