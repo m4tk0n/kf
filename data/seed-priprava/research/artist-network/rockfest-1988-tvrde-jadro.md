@@ -129,3 +129,15 @@ Zdroj: Lidové noviny, květen 1988, č. 5, s. 19, „Rockfest ’88“, Jan Sam
 - Aktualizovány profily Modrých tanků 000024 a event 000006. Nebylo přiděleno nové ID; indexy a čítače se neměnily.
 
 Zdroj: Fobiazine, „MODRÝ TANKY – Všechno je špatně, zpátky na stromy“, 21. 11. 2023: https://www.fobiazine.net/article/13583/modry-tanky-vsechno-je-spatne-zpatky-na-stromy
+
+## Možná fotografie Modrých tanků z Rockfestu 1987 – neověřená datace (2026-12-05)
+
+- V diskusi „Předrevoluční punk“ na Punk.cz připojil uživatel Kilčo dne 14. 1. 2008 fotografii s popiskem „Modrý Tanky Rock fest Praha 1987“ (soubor `mt1.jpg`). Samotný snímek zachycuje živé vystoupení kapely na pódiu.
+- Pokud je popisek správný a kapela je identifikována správně, znamenalo by to vystoupení v roce 1987 a rozpor s dosud uváděnou koncertní premiérou v Noutonicích v březnu 1988.
+- ČT Bigbít, Fobiazine a Pork Pie však uvádějí koncertní premiéru v Noutonicích v březnu 1988 a Rockfest až v dubnu 1988. Punk.cz příspěvek neuvádí původ fotografie ani další ověření datace; samotný název stránky či popisek není dostatečný důkaz roku 1987.
+- Závěr: fotografie je vedena jako neověřená archivní stopa. Nebyl založen event Rockfest 1987 ani změněn profilový začátek koncertní činnosti; do vyjasnění zůstává pracovní chronologie 1988 s výslovně zaznamenaným rozporem.
+
+Zdroje:
+- Punk.cz, diskuse z 14. 1. 2008, příspěvek Kilča: https://www.punk.cz/index.asp?menu=1750&pgf0=1300&tot0=1631
+- Připojená fotografie `mt1.jpg`: https://www.punk.cz/data/USR_001_USR_IMAGES/mt1.jpg
+- Srovnávací chronologie: ČT Bigbít https://www.ceskatelevize.cz/specialy/bigbit/kapely/2474-modry-tanky ; Fobiazine https://www.fobiazine.net/article/13583/modry-tanky-vsechno-je-spatne-zpatky-na-stromy ; Pork Pie https://porkpie-ezin.blogspot.com/2021/01/svobodu-vam-vezou-modry-tanky.html
