@@ -1,16 +1,3 @@
-## Krok 44 – Pětihopové rozšíření přes Kamenec a Antirockfest 86
-- Datum a čas: 2026-12-05 14:26 CET
-- Povinný audit před novou transakcí: poslední commit uzavřel transakci Roman Moravec; WRITE-STATE committed; counters/status 53/10/23/0. Aktivní Git tree 53 band / 10 venue / 23 event; nové cílové ID 000054/000055, venue 000011 a event 000024 jsou v aktivním katalogu volná. M index, O index, venue CZ index a event CZ 1986 index bez kolizí.
-- Kamenec u Rožnova 1986: ČT Bigbít – Hally Belly výslovně spojuje Hally Belly, Starou dobrou ruční práci, Posádkovou hudbu Marného Slávy, Orchestr Bissext a Hudební hluch s akcí v Kamenci u Rožnova v roce 1986. VONS/INFOCH 17/1987 již dokládá Hudební hluch v Rožnově v roce 1986; USTR článek uvádí video Orchestru Bissext z Kamence 1986. Vzhledem ke shodě místa/roku a Hudebního hluchu je to pravděpodobně event 000021, proto se rozšiřuje existující záznam, nevytváří se duplicitní event. Den a konkrétní venue zůstávají neznámé.
-- Antirockfest 86, statek Janka Soldána: svědectví Jana Soldána v Paměti národa potvrzuje Antirockfest 1986 v Oskavě; uvádí MCH Band (pro daný den vystoupil pod názvem Extempore), program Gorleben, Posádkovou hudbu Marného Slávy, Orchestr Bissext, Hally Belly a Otakara Veverku (v přepisu také „Vlasta Veverka“). Nasrot navíc uvádí Křečové žíly. MCH Band archiv eviduje soukromý koncert na statku 21. 6. 1986; profil Jana Soldána uvádí 24. 6.; ČT Bigbít u debutu Orchestru Bissext uvádí červenec. Proto bude datum eventu pouze 1986-xx-xx, dokud nebude rozpor vyřešen.
-- „Gorleben“ je program/nahrávka MCH Bandu, nikoli samostatná kapela. „Extempore“ je v tomto svědectví název, pod kterým MCH Band pro dané vystoupení oznámili; nebude vytvářen duplicitní profil. Otakar/Ota Veverka je osoba, nikoli kapela; Vlasta Marek v programu přednesl přednášku a nebude veden jako účinkující kapela.
-- Nové kapelní identity pro Antirockfest: Orchestr Bissext (dřívější É Ucho Debil Accord Band, jedna identita) a MCH Band. Založit venue Statek Janka Soldána v Oskavě u Uničova; varianta „Oskava-Libina“ zůstane v popisu.
-- Individuální veřejné webové indexové dotazy site:ebadatelna.cz na MCH Band/Mikoláše Chadimu a Orchestr Bissext/É Ucho Debil Accord Band nepřinesly jednoznačný indexovaný záznam. Nejde o negativní výsledek ABS; přímé rozhraní eBadatelny a fulltext zůstávají otevřené.
-- Produkční import neproveden; zatím nebyly vytvořeny žádné entity ani upraveny counters.
-
-
-
-
 ## Krok 45 – Aktivní zápis Kamenec 1986 a Antirockfest 86
 - Datum a čas: 2026-12-05 14:26 CET
 - Založeny profily Orchestr Bissext 000054 (dřívější É Ucho Debil Accord Band, jedna identita) a MCH Band 000055. Založeno místo Statek Janka Soldána 000011 a event 000024 Antirockfest 86, rok 1986 bez měsíce a dne kvůli rozporu zdrojů.
@@ -18,6 +5,7 @@
 - Event 000021 rozšířen o pět potvrzených kapel z Kamence u Rožnova: Hudební hluch 000031, Hally Belly 000053, Stará dobrá ruční práce 000048, Posádková 000043 a Orchestr Bissext 000054. VONS, ČT Bigbít a USTR podporují, že jde o tentýž event; nový duplicitní event nebyl vytvořen.
 - Aktualizovány profily 000031, 000036, 000043, 000048 a 000053. Indexy M/O, CZ venues a CZ 1986 events aktualizovány. Counters rezervovány na 55/11/24/0.
 - Read-back nových profilů, venue, eventu 000024, eventu 000021, upravených profilů a indexů prošel. Aktivní Git tree 55 band / 11 venue / 24 event / 0 tour; bez duplicitních ID v rámci typů. Status.json zůstává 53/10/23/0 a čeká na poslední zápis. Produkční import neproveden.
+
 
 
 
@@ -30,6 +18,7 @@
 - WRITE-STATE bude uzavřen jako committed po závěrečném ověření journalu. Produkční import neproveden.
 
 
+
 ## Krok 47 – MCH Band: Gorleben a zahraniční koncertní větev
 - Datum a čas: 2026-12-05 14:31 CET
 - Audit před pokračováním: poslední transakce antirockfest-86-kamenec-1986-20261205-27 je committed; counters/status 55/11/24/0; aktivní tree 55 band / 11 venue / 24 event; bez duplicitních ID. Volná aktivní ID: band 000056, venues 000012–000014, events 000025–000028. MCH Band 000055 je již aktivní, profil má 6 zdrojů.
@@ -40,6 +29,7 @@
 - Gorleben je program/nahrávka MCH Bandu, ne samostatná kapela. MCH Band vystupoval na Antirockfestu 86 jako Extempore; to není další kapela.
 - Zatím žádné katalogové entity, indexy ani counters nebyly změněny. Produkční import neproveden.
 
+
 ## Krok 48 – Uzavření MCH Band / Gorleben / zahraniční síť
 - Datum a čas: 2026-12-05 14:43 CET
 - Před zápisem ověřen Git strom: 56 band, 14 venue, 28 event, 0 tour; žádné duplicitní aktivní ID v rámci typů. Counters 56/14/28/0; status byl dosud 55/11/24/0 a čekal na finální zápis po připravené transakci MCH.
@@ -49,3 +39,13 @@
 - Gorleben zůstává program/nahrávka MCH Bandu, Extempore jednorázové označení téže kapely; žádný duplicitní band profil nevznikl. Zahraniční místa jsou evidována jen kvůli přímým vazbám na české kapely.
 - Současný katalog: 56/14/28/0. Produkční import neproveden.
 - Další větev: Orchestr Bissext 000054 / É Ucho Debil Accord Band; následně Hally Belly 000053, Stará dobrá ruční práce 000048, Posádková 000043 a Křečové žíly 000036.
+
+## Krok 49 – Mrtvý miminka 1984–1985 a oprava kolize ID; rozšíření Orchestr Bissext
+- Datum: 2026-12-05
+- Před zápisem ověřen Git strom, poslední commit a stav journalu. Souběžná transakce Mrtvý miminka měla rezervována ID 000029–000031, zatímco paralelní větev Orchestr Bissext již tato čísla použila. Kolize byla odhalena před uzavřením transakce; žádný existující band ani venue nebyl přepsán.
+- Nové profily: Mrtvý miminka 000057, Plexis 000058, Zastávka Mileč 000059, A 64 000060. Nové eventy byly přečíslovány na 000032 Slunečná, 000033 Kladno a 000034 Stará Lysá. Původní ID 000029–000031 jsou retired a nesmějí být znovu použita.
+- Indexy kapel A/M/P/Z a eventů CZ 1984/1985 aktualizovány; indexy 1984 a 1985 obsahují eventy 000032–000034 bez duplicitních položek. Staré duplicitní event soubory 000029–000031 byly odstraněny.
+- Paralelně rozšířen profil Orchestr Bissext 000054: první vystoupení ve Velichově před Vánocemi 1980, Javornice leden 1984, 7 koncertů od roku 1983 pod názvem É Ucho, 16 koncertů do listopadu 1989 pod názvem Orchestr Bissext a poslední koncert 13. 6. 1990 v Baráčnické rychtě v Lounech.
+- Založeno venue 000015 Baráčnická rychta; adresa zůstává null. Eventy Orchestru Bissext původně rezervované jako 000029–000031 byly odstraněny kvůli kolizi; znovu budou založeny až po uzavření současné transakce s ID 000035–000037.
+- Event 000002 (Chromkův pražský parník 1988) doplněn o USTR fotografický popisek Orchestru Bissext na parníku Vokna. Totožnost akce není potvrzena a line-up zůstává prázdný.
+- Aktuální aktivní počty po dokončení recovery: 60 band / 15 venue / 31 event / 0 tour; counters high-water 60/15/34/0. Produkční import neproveden.
