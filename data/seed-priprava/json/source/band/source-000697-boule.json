@@ -4,7 +4,7 @@
   "url": "https://bandzone.cz/boulerock?at=info",
   "domain": "bandzone.cz",
   "reliability": "secondary",
-  "note": "Českobudějovická rocková skupina s navazujícími historickými názvy a etapami: Satelit (1978–1981), Patent (1981–1983), zákaz veřejné činnosti (1983–1987) a Boule (1987–1991); obnovení činnosti je doloženo od května 2006. Nejde o tři nezávislé kapely, ale o po sobě jdoucí fáze jedné skupiny. V ranějších sestavách působili Antonín Couf, Zdeněk Couf, Zbyšek Raška, Jiří Malšovský, Roman Doležal a Martin Marek; později Petr Kolář a další. Roman Doležal je doložen také v Prospektu a Letu. Přímý rozhovor s Doležalem a Martinem Markem potvrzuje jejich společné působení v českobudějovickém Patentu; spolu s pamětnickým přehledem Anny Vlčkové je kontinuita Doležalovy osoby mezi Prospektem, Patentem/Boule a Letem považována za potvrzenou.",
+  "note": "Českobudějovická rocková skupina s navazujícími historickými názvy a etapami: Satelit (1978–1981), Patent (1981–1983), zákaz veřejné činnosti (1983–1987) a Boule (1987–1991); obnovení činnosti je doloženo od května 2006. Nejde o tři nezávislé kapely, ale o po sobě jdoucí fáze jedné skupiny. V ranějších sestavách působili Antonín Couf, Zdeněk Couf, Zbyšek Raška, Jiří Malšovský, Roman Doležal a Martin Marek; později Petr Kolář a další. Roman Doležal je doložen také v Prospektu a Letu. Přímý rozhovor s Doležalem a Martinem Markem potvrzuje jejich společné působení v českobudějovickém Patentu; spolu s pamětnickým přehledem Anny Vlčkové je kontinuita Doležalovy osoby mezi Prospektem, Patentem/Boule a Letem považována za potvrzenou. Doplněné historické vazby: Patent získal v roce 1982 cenu publika za Módní mozek a v únoru 1983 za Rajský bál; v červnu 1983 ONV odebral souhlas k veřejnému vystupování. Diplomová práce popisuje zájem StB o kapelu a výslech Antonína Coufa při přípravě odvolání, nikoli jeho spolupráci s StB. Během zákazu členové hráli na studentských kolejích v Praze pod smyšleným jménem Monolit. Oficiální průkaz souboru lidových hudebníků v příloze práce uvádí Coufa jako vedoucího Patentu a evidenční záznamy 18. 10. 1979 a 28. 11. 1980; jejich význam není popsán, a proto nejsou vykládány jako koncertní data.",
   "links": [
     {
       "entity_type": "band",
@@ -18,17 +18,55 @@
         "genres",
         "description"
       ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000577",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000578",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
     }
   ],
   "negative_findings": [
     "Satelit, Patent a Boule jsou vedeny jako názvové fáze jedné skupiny, nikoli jako tři duplicitní identity.",
     "Cílené hledání podle názvu a českobudějovického kontextu v češtině a angličtině a variantní dotazy v němčině, polštině a maďarštině nepřinesly nezávislý relevantní pramen.",
-    "Přímá rešerše v eBadatelně ABS pro tuto kapelu zatím nebyla provedena. Otevřen byl pouze oficiální portál a ověřena možnost vyhledávání v metadatech bez přihlášení; nelze proto vykazovat negativní archivní nález."
+    "Přímá rešerše v eBadatelně ABS pro tuto kapelu zatím nebyla provedena. Otevřen byl pouze oficiální portál a ověřena možnost vyhledávání v metadatech bez přihlášení; nelze proto vykazovat negativní archivní nález.",
+    "Přesné dny festivalových ročníků 1982 a 1983 a konkrétní sál nejsou zatím doloženy; eventy mají pouze měsíční přesnost a venue_id null.",
+    "Přímý archivní spis StB k Antonínu Coufovi a Patentu nebyl dohledán; akademická práce popisuje výslech a zájem StB, nikoli evidenci spolupracovníka."
   ],
   "sources": [
     {
-      "url": "https://s-vami-a-o-vas0.webnode.cz/",
-      "note": "Přímý rozhovor s Romanem Doležalem a Martinem Markem potvrzuje jejich společné působení v českobudějovickém Patentu."
+      "url": "https://bandzone.cz/boulerock?at=info",
+      "note": "Vlastní retrospektiva kapely: Satelit 1978–1981, Patent 1981–1983, zákaz 1983–1987, Boule 1987–1991, obnovení 2006."
+    },
+    {
+      "url": "https://dspace.jcu.cz/bitstream/handle/20.500.14390/26165/AnnaVlckova2007.pdf?isAllowed=y&sequence=1",
+      "note": "Anna Vlčková (2007), s. 41, 43, 46–48 a příloha: sestavy, festivalové ceny 1982/1983, zákaz 1983, StB a výslech Coufa, název Monolit, Boule, turné v Bělorusku, singl Supraphonu a úřední průkaz Patentu."
+    },
+    {
+      "url": "https://www.ustrcr.cz/data/pdf/casopis_zapad/1983_5.pdf#page=10",
+      "note": "Dobový exilový časopis Západ (říjen 1983) komentuje zákaz Patentu a jeho ocenění na Festivalu politické písně."
+    },
+    {
+      "url": "https://www.magazinuni.cz/vytvarne-umeni/jen-rekni-sokolov-festival-politicke-pisne-1973-1988/",
+      "note": "Retrospektiva Festivalu politické písně potvrzuje únorové konání."
+    },
+    {
+      "url": "https://bandzone.cz/steeltown?at=info",
+      "note": "Profil Steel Town uvádí Romana Doležala jako bývalého člena Patentu, Boule a Letu."
     }
   ]
 }
