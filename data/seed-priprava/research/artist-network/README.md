@@ -1232,3 +1232,18 @@ Ověřit, zda Satanovo Březí 17. 5. 1991 je samostatná akce nebo incident ved
 2. Chumbawamba 2. 5. 1993: hledat nezávislé svědectví nebo dobový program; dosavadní přímé potvrzení se týká pouze 1. 5.
 3. Identifikovat Bloodline 000434 a Transcend 000435 přes dobový německý turné rozpis TRUST 40/1993 a další prameny; ověřit, zda jde o stejné americké kapely z evropského turné.
 4. Pokračovat koncertní historií Slut 1997–2000 a návazností na Mud Pies a OTK; nepřekračovat datum 31. 12. 2000.
+
+
+## Bloodline / Transcend – rozlišení identit a evropské turné 1993 (2026-12-05)
+
+- Identita **Bloodline 000434** byla určena jako americká hardcoreová kapela z oblasti **St. Paul–Minneapolis, Minnesota**. Archiv Vort’n Vis uvádí původ, sestavy, diskografii a popisuje „raging moshcore“. Erik Funk a Mike Paradise v přímých vzpomínkách potvrzují evropské turné 1993 a rozpad kapely po jeho skončení.
+- Identita **Transcend 000435** byla určena jako americká pozitivní hardcoreová skupina z **Toleda, Ohio**. Vort’n Vis dokumentuje její vazbu na Doghouse Records, členy, diskografii a společné evropské turné s Bloodline.
+- Důležitá personální korekce: Bloodline měla na evropském turné současně dva různé hudebníky jménem Erik – Erika Funka (kytara) a Erika Finka (baskytara). Sestava na turné se lišila od dřívější sestavy. U Transcend se sestava turné lišila od dřívějšího obsazení; poslední člen je ve vzpomínce Andyho Leitnera identifikován pouze jako Steve z okolí Ann Arbor. Přesnou sestavu pražského koncertu proto neuvádět.
+- Pražský koncert **000405 – Bloodline + Transcend + Outface**, 30. 6. 1993, U Zoufalců 000116, zůstává jediným eventem této akce. Jeho identifikační poznámka byla doplněna o původ obou kapel a společné turné. Dobový turné rozpis TRUST 40/1993 uvádí Bloodline/Transcend v Evropě v sousedních dnech 26.–27. 6. a 1.–4. 7.; konkrétní pražský den 30. 6. samostatně potvrzují Concert Archives a DIY archiv.
+- Profily 000434 a 000435 byly přesunuty z neznámé země XX do US, doplněny o biografie, diskografie a zdroje; opraveny indexy XX/B, XX/T a US/B, vytvořen US/T. Doplněny source dossiers obou kapel a nový event source dossier pro 000405. ID se neměnila. Counters zůstávají band **795**, venue **178**, event **602**, tour **3**. Produkční import neproveden.
+- Zdroje: https://90svortnvis.wordpress.com/tag/vort-n-vis/page/11/ ; https://www.musik-sammler.de/artist/transcend/ ; https://www.qobuz.com/ie-en/album/one-thousand-screams-bloodline/bsz6oiphnkcmc ; https://www.qobuz.com/ie-en/label/doghouse-records/download-streaming-albums/15946/page/4 ; https://trust-zine.de/misc/backissues/Trust-040.pdf#page=18 ; https://ziny-archiv.blogspot.com/2016/08/archiv_24.html .
+
+### Další přesné pokračování
+1. Prověřit, zda Waltari 28. 2. a 5. 7. 1993 představují další samostatné koncerty v U Zoufalců; prosincová první návštěva 1992 je už doložena a zapsána jako event 000601.
+2. Chumbawamba 2. 5. 1993: hledat nezávislé svědectví nebo dobový program; dosavadní přímé potvrzení se týká pouze 1. 5.
+3. Pokračovat koncertní historií Slut 1997–2000 a návazností na Mud Pies a OTK; nepřekračovat datum 31. 12. 2000.
