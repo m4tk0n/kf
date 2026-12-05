@@ -2291,3 +2291,11 @@ Prověřit, zda existují další fotografie, nahrávky nebo dobové zprávy k U
 
 ### Další pokračování
 Dohledat další svědectví nebo fotografické popisky k parníku 1988 a určit, zda jde o další samostatnou akci. U hospody U Kaple pokračovat v hledání přesné polohy, line-upů a jednotlivých termínů v letech 1988–1989. Neztotožňovat automaticky parníky z let 1987, 1988, 1989 a 1985.
+
+
+## Dodatečný audit míst – Eden, Dubí, Prostějov a Barča (2026-12-05)
+
+- Do písmenného indexu míst doplněna již existující venue **000204–000208**: Hospoda U Kaple (Olomouc), Klub Eden (Praha), KaSS Dubí, Dělnický dům (Prostějov) a Kulturní dům Barikádníků (Praha). Všech pět má vlastní source dossier.
+- Klub Eden je doložen pro Extempore 15. 3. a 13. 12. 1978; KaSS Dubí pro premiéru nové sestavy Extempore 24. 3. 1978; Dělnický dům Prostějov pro předpremiéru Dům č.p. 112/34 dne 7. 4. 1978. KD Barikádníků (Barča) má doložené využití pro koncert k vydání rockového slovníku Kerrang v březnu 1994.
+- Události z let 1978 a 1994 nejsou v této dávce znovu zakládány; propojení na existující eventy je třeba provést až po řízené opravě historických duplicitních event ID (zejména 000444/000445 a dalších kolizí).
+- Counters po auditu stromu: **band 919, venue 208, event 893, tour 7**. Produkční import neproveden.
