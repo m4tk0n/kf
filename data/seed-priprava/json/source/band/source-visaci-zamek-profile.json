@@ -4,7 +4,7 @@
   "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2663-visaci-zamek-v-z-nebo-traktor/",
   "domain": "ceskatelevize.cz",
   "reliability": "secondary",
-  "note": "Vznik 1982, Praha, zakládající sestava, koncerty, projekt V.Z. (V zastoupení), obnovení původní sestavy v roce 1987, Rockfest a diskografie.",
+  "note": "Vznik 1982, Praha, zakládající sestava, koncerty, projekt V.Z. (V zastoupení), obnovení původní sestavy v roce 1987, Rockfest a diskografie. Doplněny doložené koncertní vazby: Žofín 21. 2. 1984 a Mladá Garda 23. 4. 1988.",
   "links": [
     {
       "entity_type": "band",
@@ -19,6 +19,26 @@
         "genres",
         "description",
         "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000558",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000559",
+      "fields": [
+        "title",
+        "date",
+        "venue_id",
+        "lineup"
       ]
     }
   ]
