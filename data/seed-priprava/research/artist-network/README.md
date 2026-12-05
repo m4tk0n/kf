@@ -1835,3 +1835,14 @@ Zdroje: https://www.nasrot.cz/page/historie-1988-1992/s43.aspx ; https://www.nas
 
 ### Další pokračování
 Zpracovat zahraniční koncerty a mini-turné Rakousko/Švýcarsko 1991, poté koncertní síť 1992 a navazující roky 1993–1995. Neopakovat 1996–2000.
+
+
+## Našrot – pokračování 1992 (2026-12-05)
+
+- Doplněna druhá polovina roku 1992 podle oficiální chronologie Našrotu: **000729** Football underground fest, Chrast u Chrudimi, září (Red Nose 000810; pořadatel František Free); **000730** undergroundová akce Nová Ves u Světlé, říjen; **000731** zkušební koncert Brno, říjen; **000732** Klub 007 Praha, listopad; **000733** Strakonice, listopad (návštěva 20 lidí); **000734** Bunkr Praha, listopad; **000735** Ústí nad Labem, listopad; **000736** Litvínov, listopad; **000737** akce za legalizaci marihuany, Havlíčkův Brod, listopad; **000738** Pardubice, prosinec, společně s N.V.Ú. 000029.
+- Všech deset akcí má samostatný source dossier a je zařazeno do `indexe_cz_1992.json`; rozšířen profil Našrotu a jeho source dossier.
+- Přesné dny a neznámá místa zůstávají null / na úrovni měsíce. U Chrasti je potvrzen Red Nose 000810; u Pardubic N.V.Ú. 000029. Žádné další kapely nebyly domýšleny.
+- Counters: band **868**, venue **195**, event **738**, tour **5**. Produkční import neproveden.
+
+### Další krok – Našrot
+Pokračovat rokem **1993** v oficiální chronologii a paralelně dohledat dobové plakáty, koncertní záznamy a další účinkující. Ověřit, zda lze rozšířit line-up Football underground festu v Chrasti a identifikovat přesná místa akcí bez venue. Neopakovat již zapsané koncerty 1992.
