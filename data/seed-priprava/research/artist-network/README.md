@@ -2078,3 +2078,17 @@ Rozpracovat Brix Bar Band do hloubky tří hran: ověřit jeho starší a pozdě
 
 ### Další pokračování
 Prověřit tři tajné festivaly na zahradě bývalého mlýna v Oskavě v roce 1985 a jejich line-upy; identifikovat Bílkovy myši a ověřit, zda mají doložitelnou punkovou složku. Dále rozpracovat Kilashica Band / Brix Bar Band kolem roku 1987, včetně možné souvislosti s Oskavou a Rohle, ale nezaměňovat odlišné akce. U Křečových žil hledat nahrávku z Ostrova nad Oslavou a další vystoupení Šárky Mejstříkové.
+
+
+## Libina, Jankova svatba a Oskava 1985 (2026-12-05)
+
+- Prozatímní event **000859** byl bezpečně ztotožněn s **Jankovou svatbou – 25. 1. 1986 v kulturním domě v Obědné (Libina)**. Dříve byl veden jen jako lednová akce u Libiny. Paměť národa uvádí více než 300 návštěvníků a devět kapel; Ears & Wind Records potvrzuje datum a záznam Halfskina na Unitra M1417.
+- Založeno venue **000198 Kulturní dům Obědná**. Line-up eventu 000859: Adolf Morgenstern, Povinná slepota, Střeštidlo, Žaludeční vředy, Krokodýlova skupina (= Brix Bar Band 000900), Hudební hluch, Největší svině, Posádková Hudba Marného Slávy a Prasidets. Ears & Wind zapisuje poslední název jako „Präsidents“; pravopisná totožnost zůstává otevřená.
+- Nové profily **000901–000904**: Povinná slepota (Uničov, vznik 1983, původní sestava a pozdější obnova), Střeštidlo, Žaludeční vředy a Prasidets/Präsidents. U posledních tří zůstává dokumentace zatím na úrovni doložené účasti, bez domýšlení sestavy či původu.
+- Nové profily **000905 Bílkovy myši** a **000906 Dvě hodiny pohromadě**. Obě skupiny jsou doloženy v souvislosti se třemi menšími tajnými festivaly na zahradě Jaroslava Bílka v Oskavě v roce 1985. Bílkovy myši založil Jan Soldán po působení v Brix Bar Bandu; doloženi jsou také Jura „Čunín“ Žák, Aleš Velčovský a Česťa ze Zábřehu (trubka). Dvě hodiny pohromadě potvrzuje také fotografie Rostislava Zapletala. Protože zdroje nerozlišují, na kterém ze tří festivalů jednotlivé skupiny hrály, nebyly vytvořeny tři falešně přesné eventy.
+- Přidán samostatný event **000873 Festival Jana Soldána v Libině (1985)**. Původně se měl konat v hospodě v centru, po zákazu úřady se přesunul na pole za obcí. Přesný den, hospoda a line-up nejsou doloženy.
+- Zatím nebylo rozhodnuto, zda zahrada/statkářství Jaroslava Bílka v Oskavě souvisí s místem vedeným jako Statek Janka Soldána 000086. Záznamy se neslučují bez přímého důkazu.
+- Counters: **band 906, venue 198, event 873, tour 7**. Produkční import neproveden.
+
+### Další pokračování
+Ověřit vztah mezi statkem Jaroslava Bílka a statkem Janka Soldána; rozdělit tři menší festivaly v Oskavě 1985, pokud budou nalezeny samostatné datumové/line-up stopy; dohledat sestavy a původ Střeštidla, Žaludečních vředů a Prasidets/Präsidents; pokračovat přes členy Brix Bar Bandu a Povinné slepoty. Neimportovat do produkce.
