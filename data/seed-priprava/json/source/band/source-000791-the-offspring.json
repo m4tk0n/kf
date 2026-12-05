@@ -1,0 +1,35 @@
+{
+  "type": "band",
+  "title": "The Offspring – kalifornská punkrocková skupina",
+  "url": "https://www.allmusic.com/artist/mn0000472925",
+  "domain": "allmusic.com",
+  "reliability": "secondary_and_first_person_concert_witness",
+  "note": "AllMusic dokládá vznik The Offspring v Garden Grove roku 1984 a diskografii. Noodles v rozhovoru pro iDNES (2011) a v Novinkách (2016) potvrzuje první pražský koncert v roce 1993 jako předkapela NOFX v klubu U Zoufalců; vzpomíná na nošení aparatury do sklepa.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000791",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000598",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Některé koncertní databáze a dochovaný flyer používají označení Basement; osobní svědectví a české rozhovory určují historické místo jako U Zoufalců."
+  ]
+}
