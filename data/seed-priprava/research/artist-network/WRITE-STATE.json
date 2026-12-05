@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "modry-tanky-noutonice-debut-event-202603-000015-20261205-19",
     "prepared_at": "2026-12-05",
@@ -34,57 +34,76 @@
       "Update indexe_cz_1988, counters event 14->15, status events 14->15; no new band or venue ID."
     ],
     "checklist": {
-      "read_sources": false,
-      "verify_event_not_existing": false,
-      "create_event": false,
-      "update_modry_profile": false,
-      "update_tri_sestry_profile": false,
-      "update_event_index": false,
-      "update_counters": false,
-      "update_status": false,
-      "update_research_note": false,
-      "update_checkpoint": false,
-      "update_work_log": false,
-      "update_repair_log": false,
-      "read_back": false,
-      "final_commit": false
+      "read_sources": true,
+      "verify_event_not_existing": true,
+      "create_event": true,
+      "update_modry_profile": true,
+      "update_tri_sestry_profile": true,
+      "update_event_index": true,
+      "update_counters": true,
+      "update_status": true,
+      "update_research_note": true,
+      "update_checkpoint": true,
+      "update_work_log": true,
+      "update_repair_log": true,
+      "read_back": true,
+      "final_commit": true
     },
-    "notes": "Month-precision event. Exact Saturday and pub name remain unknown. Demoliční četa is mentioned by contemporary source but identity unresolved; do not create or link a band profile."
+    "notes": "Month-precision event. Exact Saturday and pub name remain unknown. Demoliční četa is mentioned by contemporary source but identity unresolved; do not create or link a band profile.",
+    "completed_at": "2026-12-05",
+    "validation": "Fresh read-back verified event 000015 (1988-03-xx, Noutonice) with venue_id=null and descriptive unnamed pub label; Voknoviny contemporary source confirms lineup order Modry Tanky, Tři sestry, Demoliční četa, while CT Bigbit identifies Noutonice and March 1988. Band links 000024 and 000025 resolve and are performed. Demoliční četa remains unresolved in lineup_note without band_id. Event index CZ 1988 contains 000015; counters and status now 25/8/15/0. Profiles 000024 and 000025, research note, checkpoint, WORK-LOG and REPAIR-LOG read back. No new band or venue ID; production import=false."
   },
   "last_completed": {
-    "transaction_id": "modry-tanky-rockfest-1987-photo-date-conflict-20261205-18",
+    "transaction_id": "modry-tanky-noutonice-debut-event-202603-000015-20261205-19",
     "completed_at": "2026-12-05",
     "entity_ids": [
+      "000015",
       "000024",
-      "000006"
+      "000025"
     ],
     "files": [
       {
+        "path": "json/event/cz/1988/03/1988-03-xx_000015_modry-tanky-prvni-koncert-noutonice.json",
+        "blob_sha": "53c651f3d3f459fc74db732fedf01a64f27e754a"
+      },
+      {
         "path": "json/band/cz/m/000024_modry-tanky.json",
-        "blob_sha": "1aa9f3b822f93fbf3d5ab45bfdaada9c30b9bb9a"
+        "blob_sha": "4e47431ff1263cf8888fc0b1b53fc199933c0e53"
       },
       {
-        "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
-        "blob_sha": "1ed286fc13d2359a5f338a18e8652c0d0c7bff4e"
+        "path": "json/band/cz/t/000025_tri-sestry.json",
+        "blob_sha": "86ef8377f161eef1decd4eecc08e3e633c04537d"
       },
       {
-        "path": "research/artist-network/README.md",
-        "blob_sha": "f991b526c4ecf0f6e8c50e2ca6b333829ceccd16"
+        "path": "json/index/indexe_cz_1988.json",
+        "blob_sha": "eb814bfed1aa4053a20165385e4f04ee6949da63"
       },
       {
-        "path": "research/artist-network/WORK-LOG.md",
-        "blob_sha": "9e3414ecc633975a5339991e00ddb9048f6b8d15"
-      },
-      {
-        "path": "research/artist-network/REPAIR-LOG.md",
-        "blob_sha": "9b47edf5a8ea6910fde3bea65a717f24d61c1f43"
+        "path": "counters.json",
+        "blob_sha": "b56259f0a7cc794ff41bbab7f573648d8626486a"
       },
       {
         "path": "status.json",
-        "blob_sha": "6a045f9154c0bc7ed4d76932d83e49e71a94ea6c"
+        "blob_sha": "f6c6b99ab61a094b69173dbe0c8856f23220b846"
+      },
+      {
+        "path": "research/artist-network/rockfest-1988-tvrde-jadro.md",
+        "blob_sha": "bcf7b600f5dc0078ac657487db721765d1ada180"
+      },
+      {
+        "path": "research/artist-network/README.md",
+        "blob_sha": "8d55ad3ed57bdcc06ed7ca466fb8b321e9019641"
+      },
+      {
+        "path": "research/artist-network/WORK-LOG.md",
+        "blob_sha": "94a58ac1ac81ce38ac5b705616b0baf839300fb0"
+      },
+      {
+        "path": "research/artist-network/REPAIR-LOG.md",
+        "blob_sha": "734d0f7db12f263642c0451b7e836cbdf822bf8a"
       }
     ],
-    "validation": "Read-back passed; 1987 photo caption retained as unverified, no unsupported event created. Production import=false."
+    "validation": "Read-back passed. Month precision preserved; unnamed venue not assigned an ID; unresolved third act not falsely linked. Production import=false."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
