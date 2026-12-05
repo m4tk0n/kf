@@ -33,3 +33,9 @@ Voknoviny č. 5, s. 3, obsahují dobovou reportáž „Suchdolský hardcore aneb
 - Suicidal Commando – ProjektPunk: https://www.projektpunk.cz/online/Suicidal-commando
 - P.S. – Fobiazine / PHR, 2024: https://www.fobiazine.net/article/14053/p-s-v-oslovskych-lavicich
 - Hard Core – Czech Core, Luboš Vlach: https://christiania.cz/hard-core-%E2%80%93-czech-core-%E2%80%93-lubos-vlach
+
+## Předchozí koncertní premiéra Suicidal Commando – Jahodnice, 31. 7. 1987
+
+- Historie Suicidal Commando na Disorderbrain cituje dobový fanzin Attack č. 2 a uvádí první koncert skupiny 31. 7. 1987 na Jahodnici. Před vystoupením kapela podle citace zkoušela pouze dvakrát.
+- Založen event 000017 s přesným datem 1987-07-31, městem Praha a popisným místem „Jahodnice (konkrétní prostor nezjištěn)“. V databázi je jako `performed` propojeno pouze Suicidal Commando 000027; další účinkující ani konkrétní budova nejsou doloženi.
+- Zdroj: https://disorderbrain.estranky.cz/clanky/hudba/suicidial-comando.html (článek cituje Attack č. 2; samotný scan fanzinu zatím nebyl dohledán).
