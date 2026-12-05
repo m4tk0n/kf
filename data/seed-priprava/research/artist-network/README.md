@@ -755,3 +755,15 @@ Counters: band **688**, venue **170**, event **574**, tour **3**. Produkční im
 3. Dohledat úplnější prameny k Jiřímu Elexhauserovi a Ilionu; poté pokračovat přes další kapely z přehledu Anny Vlčkové, bez vytváření duplicit.
 
 Counters: band **697**, venue **170**, event **575**, tour **3**. Produkční import neproveden.
+
+
+## Roman Doležal – potvrzená personální kontinuita (2026-12-05)
+
+- Nový přímý rozhovor s Romanem Doležalem a Martinem Markem potvrzuje jejich dlouholeté přátelství a společné působení v českobudějovickém Patentu. Doležal popisuje počátky jejich spolupráce a vznik Patentu; Marek uvádí, že spolu hráli již od roku 1979. Zdroj: https://s-vami-a-o-vas0.webnode.cz/.
+- Diplomová práce Anny Vlčkové, s. 41 a 43, uvádí Romana Doležala ve skupinách Prospekt, Patent a Let; u Patentu jej popisuje jako zpěváka, flétnistu a textaře, u Letu jako flétnistu. Bandzone profil Steel Town jej dále uvádí jako bývalého člena Patentu, Boule a Letu. Společně jde o dostatečně silnou shodu jména, regionu, období a doloženého přímého svědectví; kontinuita osoby Roman Doležal mezi Prospektem, Patentem/Boule a Letem je nyní vedena jako potvrzená.
+- Aktualizovány profily Prospekt 000690, Let 000696 a Boule 000697 a jejich source dossiers; u Prospektu jsou doplněny vazby na Boule a Let. Žádné nové eventy ani venues: nebyla doložena konkrétní data a místa vystoupení.
+
+### Kontrola integrity ID – před dalším zakládáním záznamů
+- Při kontrole indexů byly zjištěny kolize ID: 000692 se objevuje u Satelitu i Klíčů; 000695 u Bee Free i dalšího souboru Klíčů; 000696 u Letu i He Bandu. Navíc index Klíčů obsahuje dvě položky Klíče (000692 a 000695).
+- Tyto kolize zatím nebyly automaticky přepisovány, protože je nutné nejprve určit, které záznamy jsou původní, které duplicity a jaké vazby/source soubory na ně odkazují. Další nové ID ani nové entity se do vyřešení kolizí nepřidělují. Produkční import zůstává vypnutý.
+- Další přesný krok: auditovat všechny výskyty ID 000692, 000695 a 000696 v profilech, source dossiers, indexech, event line-upech a výzkumných poznámkách; zachovat původní identitu nejstaršího záznamu, duplicitám přidělit nové ID až po kontrole všech referencí.
