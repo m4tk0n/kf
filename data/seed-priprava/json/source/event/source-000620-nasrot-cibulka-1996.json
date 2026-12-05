@@ -1,0 +1,48 @@
+{
+  "type": "event",
+  "title": "Našrot + Slut + Michael's Uncle – Cibulka, červen 1996",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární archiv Našrotu potvrzuje pohodový koncert v Praze na Cibulce v červnu 1996 společně se Slut a Michael's Uncle. Michael's Uncle je identifikován jako Majklův strýček 000177. Cibulka není konkrétní venue; přesný den a sál nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000620",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000766",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000177",
+      "fields": [
+        "name",
+        "aliases"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den není uveden.",
+    "Cibulka je lokalita, nikoli ověřený název venue."
+  ]
+}
