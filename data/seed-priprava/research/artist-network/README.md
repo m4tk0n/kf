@@ -2837,3 +2837,5 @@ Aktuální staging: **60 kapel, 15 míst, 34 akcí, 0 turné**; counters high-wa
 - Event **000038 – Hudební přehlídka**, Třanovice, začátek října 1987 (rok odvozen z kontextu; zdrojový článek jej neuvádí výslovně): PbK I, Adolf Morgenstern, Radegast, PBK Blues, IQ:60, Brachyblast a Druhá směna kovošrotu / „Hele, nemáš nějaký drobný?“.
 - Třanovický kulturní dům není přesně identifikován; venue_id zůstává null. PbK I není sloučeno s PBK Blues. Druhá směna kovošrotu není sloučena s hradeckým Hudebním hluch/Druhou směnou v kovošrotě.
 - Deset hran je vypsáno v `iq60-tranovice-1982-1987-network.md`. Produkční import neproveden.
+
+- Finální read-back: **67 kapel, 15 míst, 36 akcí, 0 turné**; čítače high-water **67/15/39/0**. Aktivní ID jsou unikátní ve všech typech; dotčené indexy B/D/I/K/P/T, CZ 1987 a SK 1982 neobsahují duplicitní položky. Všechny nové JSON profily a eventy parsují, mají zdroje a všechny event→band vazby vedou na aktivní profily. Produkční import neproveden.
