@@ -4,7 +4,7 @@
   "url": "https://www.punk.cz/index.asp?menu=623&record=17697",
   "domain": "punk.cz",
   "reliability": "primary_oral_history",
-  "note": "Rozhovor s Honzou Rausem a Martinem Walterem (2015) uvádí založení Z ničeho nic v září 1989, první koncert 4. 5. 1990 ve Sokolovně Strakonice s blatenským Faustem, demo Bahno (1991), Punkci v Sokolovně Blatná přibližně v srpnu 1990, akci Stop vivisekci ve Strakonicích v září 1990 a koncert proti válkám v Iráku a Jugoslávii v roce 1991. U Punkce je uveden částečný lineup; u pozdějších akcí chybí přesný den a venue.",
+  "note": "Rozhovor s Honzou Rausem a Martinem Walterem (2015) uvádí založení Z ničeho nic v září 1989, první koncert 4. 5. 1990 ve Sokolovně Strakonice s blatenským Faustem, demo Bahno (1991), Punkci v Sokolovně Blatná přibližně v srpnu 1990, akci Stop vivisekci ve Strakonicích v září 1990 a koncert proti válkám v Iráku a Jugoslávii v roce 1991. U Punkce je uveden částečný lineup; u pozdějších akcí chybí přesný den a venue. Profil kapely na Punk.cz (record 5513) doplňuje původní sestavu Martin Walter, Jan Raus, Miloš Hůda, Milan Marek a Miloslav Laňka; osm dalších akcí v roce 1990 s Telexem, Zelenými Kanibaly, Číšníky, The GIED, Cela pro Klárku, E!E, Plexis, P.S., Išatým kolem a Znouzectností; patronát Znouzectnosti; demo Bahno nahrané na jaře 1991 v improvizovaném studiu ZNC v Plzni za mixu Caina a Goldy; poslední koncert původní etapy 15. 5. 1993 s The Rest a ZNC. Rozhovor z roku 2015 doplňuje Jirku Limpoucha, Martina „Matěje“ Štěpánka z Telexu, Martina „Bobíka“ Českého ze Zelených Kanibalů, Petra Samce a CVČM/DDM Strakonice, soukromé zkušebny a zřizovatele SSM Mutěnice.",
   "links": [
     {
       "entity_type": "band",
@@ -85,11 +85,135 @@
         "city",
         "address"
       ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000124",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000215",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000768",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000769",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000140",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000032",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000037",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000144",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000760",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000772",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000177",
+      "fields": [
+        "name",
+        "city",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000587",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "lineup"
+      ]
     }
   ],
   "negative_findings": [
     "Přesný den Punkce v srpnu 1990 není znám; lineup je jen částečný.",
     "U akce Stop vivisekci chybí přesný den a venue.",
     "U koncertu proti válkám v roce 1991 chybí datum, město i venue."
+  ],
+  "unresolved_links": [
+    "P.S. je v seznamu z roku 1990 uvedeno bez dalšího rozlišení; profil P.S. 000072 má nejasnou identitu a není k němu vytvořena potvrzená hrana.",
+    "Išatý kolo v profilu ZNN může být pravopisná varianta Šišatého kola 000760, ale není potvrzeno.",
+    "Cela pro Klárku 000140 má stejné jméno a město, ale kontinuita se skupinou z roku 1990 není potvrzena."
+  ],
+  "sources": [
+    {
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5513",
+      "note": "Podrobná historie ZNN, původní sestava, osm akcí v roce 1990, ZNC patronát, demo Bahno, Cain a Golda, poslední koncert 15. 5. 1993."
+    },
+    {
+      "url": "https://www.punk.cz/index.asp?menu=623&record=17697",
+      "note": "Rozhovor z roku 2015: Jirka Limpouch, pomoc Matěje Štěpánka a Bobíka Českého, CVČM/DDM Strakonice, Petr Samec, SSM Mutěnice, zkušební prostory."
+    }
   ]
 }
