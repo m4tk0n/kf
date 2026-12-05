@@ -2,16 +2,6 @@
 
 Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje nejvýše pět posledních jednotlivých kroků; trvalé opravy a rozhodnutí se zapisují také do `REPAIR-LOG.md`. Časová zóna: Europe/Prague.
 
-## Krok 6 – zavedení obnovitelného zápisu a ochrany ID
-- Datum: 2026-12-05
-- Záměr: zabránit tomu, aby přerušení vícesouborového zápisu zanechalo neúplnou entitu, vadný index nebo nesoulad čítače.
-- Provedeno: doplněn transakční postup do `data/seed-priprava/README.md` a `data/seed-priprava/RESEARCH.md`; vytvořen `research/artist-network/WRITE-STATE.json`; trvalé rozhodnutí zapsáno do `REPAIR-LOG.md`.
-- Zjištění: jednotlivé GitHub soubory se ukládají samostatně, proto vícesouborový zápis není atomický. Je nutné evidovat rozpracovanou operaci a po návratu ji nejprve dokončit nebo opravit.
-- Rozhodnutí: nové ID se nejprve rezervuje; při přerušení se nikdy neuvolní ani znovu nepoužije. Nová alokace je zakázána, dokud journal není vyřešen.
-- Změněné soubory: `README.md`, `RESEARCH.md`, `WRITE-STATE.json`, `REPAIR-LOG.md`, `WORK-LOG.md`.
-- Ověření: README commit `c1f1626`, WRITE-STATE commit `2a98b46`, RESEARCH commit `9c2c1fa`, REPAIR-LOG commit `869d6a4`. Následuje zpětné načtení všech pěti souborů.
-- Stav: pravidla a journal zapsány; závěrečná read-back kontrola právě probíhá.
-
 ## Krok 7 – doplnění chybějící složky kapel
 - Datum: 2026-12-05
 - Záměr: sjednotit fyzickou strukturu katalogu; json/band/ chyběla, přestože ji README a příklady předpokládají.
@@ -53,4 +43,14 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Změněné soubory/ID: band 000004 (Zóna A), venue 000005 (Internát Mladá Garda), event 000010; indexy indexb_sk_z.json, indexv_sk.json a indexe_sk_1987.json; counters.json; checkpoint README.
 - Zdroje: https://www.zonaa.sk/koncerty.html ; https://www.zonaa.sk/historia.html ; https://www.zonaa.sk/diskografia.html ; https://www.setlist.fm/setlist/hrdinove-nove-fronty/1987/unknown-venue-bratislava-slovakia-33d1a0d5.html ; https://www.youtube.com/watch?v=uVoCQH2BbeI ; https://register-architektury.sk/objekt/259-internat-mlada-garda ; https://garda.sk/faq/ .
 - Ověření: čerstvé načtení všech tří entit a tří indexů z GitHubu; JSON parsování, typy, ID, datum, tři lineup vazby, venue vazba, inline zdroje a čítače prošly. Produkční import neproveden.
-- Stav: zápis a validace dokončeny; transakce čeká na aktualizaci statusu a závěrečné označení journalu jako committed.
+- Stav: status.json aktualizován, všechny soubory znovu načteny a validovány; journal uzavřen jako committed.
+
+
+## Krok 11 – Čertovo kolo, Pasienky 1987
+- Datum/čas: 2026-12-05 19:35–20:00 Europe/Prague
+- Záměr: ověřit úplný line-up festivalu Čertovo kolo a propojit všechny doložené kapely, akci a místo.
+- Provedeno: dobová reportáž Západočeskej průser (Scriptum OCR, str. 23) porovnána s oficiálním archivem Zóny A, svědectvím organizátora Ladislava Snopka v Paměti národa a městským seznamem pamětihodností.
+- Zjištění: přesné datum 26. 10. 1987, sportovní hala Na Pasienkoch; dobová reportáž uvádí 11 kapel v pořadí Krokoband, HNF, Zóna A, Bez ladu a skladu, Krásné nové stroje, Ciment, Tublatanka, PVO/Psí vojáci, Z kopce, Dunaj a Laura a její tygři. Pozdější zmínka o Vidieku není dobovým pramenem potvrzena a do line-upu nebyla převzata.
+- Změněné soubory/ID: band 000005–000013 (devět nových profilů), venue 000006, event 000011; devět nových band indexů; aktualizovány indexv_sk.json a indexe_sk_1987.json; counters.json a checkpoint README.
+- Ověření: čerstvé načtení všech devíti profilů, místa, eventu, 11 indexů a čítačů. Všechna ID, typy, source pole, pořadí line-upu, unikátnost kapel a venue vazba prošly. Krokoband zůstává záměrně částečně zdokumentován, protože dobový pramen další údaje neobsahuje.
+- Stav: katalogové zápisy a indexy ověřeny; čeká se na aktualizaci statusu a závěrečné uzavření journalu.
