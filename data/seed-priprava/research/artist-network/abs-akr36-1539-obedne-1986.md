@@ -34,3 +34,13 @@ Produkční import neproveden.
 
 Přípis Antonína Mikšíka, citovaný v práci Lukáše Haberlanda (str. 88), a katalog Klikotoč Records „Dnes v Obědné je svatba“ umožnily rozšířit line-up eventu 000876. ABS inventární jednotka 1539 zůstává samostatným archivním dokladem undergroundových koncertů v Obědném v roce 1986, ale sama o sobě neurčuje konkrétní den. Proto jsou účinkující svatby rozlišeni od dalších skupin uvedených jen v regestu.
 
+
+## Aktualizace po ověření Mikšíkova přípisu – aktivní katalog
+
+Kniha *Komunistická strana versus mládež, léta osmdesátá*, s. 364–365 (PDF str. 1), reprodukuje přípis Antonína Mikšíka z 21. 5. 2020. Tento přímý účastnický zdroj potvrzuje line-up svatby Romana Moravce: Roman Řeřicha (hudebník, nikoli kapela), Kilashica Band, Stará dobrá ruční práce, Elektrická svině, Zlínská dlažba, Duševní otřes z Rožnova, Absolutní bezedno a Hally Belly. Při zásahu právě hráli Hally Belly. Tím se opravuje dřívější předběžný závěr, že Hally Belly na svatbě nejsou potvrzeni.
+
+- Kilashica Band je varianta Brix Bar Bandu (aktivní profil 000039); ČT Bigbít uvádí také Invalid a Krokodýlovu skupinu. Krokodýl je přezdívka Zdeňka Dudky.
+- „Duševní otřes z Rožnova“ je v inventáři AKR 36 veden jako „Otřes“ z Rožnova. „Duševní deprese – Otřes“ je samostatný záznam a bez dalšího důkazu se neslučuje.
+- Klikotoč a VONS/Paměť národa datují svatbu na 8. 11. 1986; kniha uvádí 9. 11. 1986. Mikšík popisuje zásah kolem půlnoci. Rozpor zůstává zachován.
+- Legacy event ID 000876 a legacy band IDs 000229, 000892, 000912–000915 jsou archivní identifikátory předchozího katalogu. V aktivním staging katalogu budou použita ID podle aktuálních counters; staré ID se nepřenášejí jako aktivní vazby.
+- ABS AKR 36, jednotka 1539, zůstává samostatným inventárním regestem; jeho datum a přesná identita akce nejsou potvrzeny. Přímé studium kartonu 208 a fulltext eBadatelny zůstávají otevřené.
