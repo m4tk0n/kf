@@ -1,0 +1,31 @@
+{
+  "type": "event",
+  "title": "První happening Křečových žil v kočárkárně",
+  "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2713-krecovy-zily/",
+  "domain": "www.ceskatelevize.cz",
+  "reliability": "primary_artist_archive",
+  "note": "První vystoupení Křečových žil na začátku roku 1983 v kočárkárně domu, kde většina členů bydlela. Šlo spíše o happening než běžný koncert.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000861",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000884",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
