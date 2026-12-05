@@ -1,0 +1,34 @@
+{
+  "type": "venue",
+  "title": "Sokolovna Strakonice – první koncert Z ničeho nic",
+  "url": "https://www.punk.cz/index.asp?menu=623&record=17697",
+  "domain": "punk.cz",
+  "reliability": "primary_oral_history",
+  "note": "Honza Raus ze Z ničeho nic uvádí, že kapela odehrála první koncert 4. 5. 1990 ve strakonické Sokolovně s blatenskou kapelou Faust. Atlas české architektury a městský plán rozvoje sportu potvrzují adresu Na Stráži 340 a historickou budovu z roku 1896.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000176",
+      "fields": [
+        "name",
+        "city",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000583",
+      "fields": [
+        "title",
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Z rozhovoru není doloženo, zda se první koncert odehrál ve velkém historickém sále nebo v jiném prostoru sokolovny."
+  ]
+}
