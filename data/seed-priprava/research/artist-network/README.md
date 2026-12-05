@@ -1489,3 +1489,17 @@ Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.pam
 3. Pokračovat chronologicky až do 31. 12. 2000. Zachovat přímé koncertní vazby a nepřidávat nesouvisející žánrové projekty.
 
 Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx ; https://www.nasrot.cz/tisk/recenze-koncertu-nasrot-v-liberci-v-casopisu-big-beng-%28duben-1998/s30n102.aspx ; https://www.studentagency.cz/data/zluty/2013/Zluty_01-13.pdf#page=15 ; https://ct24.ceskatelevize.cz/clanek/kultura/klip-tydne-michal-hruza-se-s-polarkou-prochazel-mezi-soby-90204 .
+
+
+### Našrot 1998 – duben (eventy 000654–000656)
+- **Kutná Hora, duben 1998 – event 000654:** Našrot + Perpetuum Debile **000821**. Primární chronologie potvrzuje společný koncert; přesný den a venue nejsou doloženy.
+- **Havlíčkův Brod, duben 1998 – event 000655:** narozeninová akce tří příznivců Našrotu; účast Našrot + Red Nose **000810** a dále skupiny označené „Kejváči“. Toto označení není bez dalšího důkazu ztotožněno s Kejvavými koňmi **000822**. Přesný den a venue nejsou doloženy.
+- **Chrudim, duben 1998 – event 000656:** Našrot + nejmenovaná místní grungeová skupina. Neznámá kapela není domýšlena ani zakládána jako profil. Přesný den a venue nejsou doloženy.
+- Aktualizovány profily Perpetuum Debile **000821**, Red Nose **000810**, Našrot **000207** a source dossier Našrot; založeny tři event source dossiers a rozšířen index CZ/1998. Žádné nové band ID ani venue nebylo přiděleno. Counters: band **829**, venue **184**, event **656**, tour **5**. Produkční import neproveden.
+
+### Další přesné pokračování
+1. Květen 1998: koncert v Kraslicích (malý klub, další kapela Suimate), Žďár nad Sázavou a následující den Svitavy s Hypnotic Face. Dohledat přesná data, venue, identitu Suimate a další line-up.
+2. Pokračovat červnem 1998: pražský klub Tango s Gnu, Slut a Dead House Chicago I.R.A.; festival v Branišovicích s doloženými kapelami. Ověřit přesný program a místo.
+3. Pokračovat chronologicky do konce roku 2000, s průběžným ověřováním koncertních a festivalových vazeb.
+
+Zdroje: https://www.nasrot.cz/page/historie-1997-2002/s45.aspx .
