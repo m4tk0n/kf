@@ -2766,3 +2766,22 @@ Založit Orchestr Bissext 000054, MCH Band 000055, Statek Janka Soldána 000011 
 - Šanov 1 (Teplice, vznik září 1987) zatím nemá aktivní profil; bude založen profil 000056. Gorleben je program MCH Bandu, Extempore je jednorázové označení MCH Bandu, nikoli nová kapela.
 - Předpokládané nové události 000025–000028 a místa 000012–000014. Counters před zápisem 55/11/24/0.
 
+
+## Dokončená větev – MCH Band, Gorleben a zahraniční koncerty 1985–1989
+
+- **MCH Band 000055**: rozšířen profil o programy a mezinárodní síť. Gorleben je koncertní program/nahrávka MCH Bandu, nikoli samostatná kapela; Extempore je jednorázový název použitý pro vystoupení na Antirockfestu 86, nikoli další identita.
+- **Premiéra Gorlebenu**, 13. 9. 1985, Kulturní středisko Opatov **000012**, Praha – event **000025**.
+- **Derniéra Gorlebenu**, 6. 12. 1986, Martin, Slovensko; přesná budova není doložena – event **000026**.
+- **Festival nezávislé české a slovenské kultury**, 3.–5. 11. 1989, Wrocław; MCH Band a **Šanov 1 000056** vystoupily 5. 11. v Sále Vysoké školy uměleckoprůmyslové **000013** – event **000027**. Adam Michnik je zachycen v archivní dokumentaci jako osoba, nikoli jako účinkující kapela.
+- **Permutant ’89 – Festival for Performance, Experimental Music and Video**, 2. 12. 1989, Den Grå Hal **000014**, Christiania, København – MCH Band, event **000028**. Archiv MCH Bandu uvádí první vystoupení skupiny na Západě.
+- Nový profil Šanova 1 obsahuje ověřenou historii, sestavy a diskografii; veřejný indexový dotaz eBadatelny nebyl vydáván za negativní archivní výsledek. Přímá rešerše eBadatelny/ABS zůstává otevřená.
+- Zahraniční místa jsou zařazena pouze proto, že jsou přímo spojena s českými kapelami. Nejsou z nich odvozovány další zahraniční koncertní sítě.
+- Aktivní katalog po uzavření: **56 kapel, 14 míst, 28 akcí, 0 turné**. Produkční import neproveden.
+
+### Současná aktivní větev – svatba Romana Moravce
+
+Aktivní event po resetu katalogu je **000023**, nikoli historické ID 000876 uvedené v archivním výzkumném dossieru. V současném stagingu je line-up propojen takto: Brix Bar Band/Kilashica Band **000039** (aliasové propojení), Stará dobrá ruční práce **000048**, Absolutní bezedno **000049**, Elektrická svině **000050**, Zlínská dlažba **000051**, Otřes z Rožnova **000052** a Hally Belly **000053**. Roman Řeřicha je veden jako osoba bez band profilu. Hally Belly potvrzuje svědectví Antonína Mikšíka; Bílkovy myši nejsou do line-upu přidány, protože Jan Soldán podle svědectví odjel před začátkem zásahu/vystoupení. Starší ID 000876 a 000892 v archivním dossieru jsou pouze historické identifikátory a nesmějí být zaměněny s aktivními ID.
+
+### Další přesné pokračování
+
+Pokračovat přes **Orchestr Bissext 000054 / É Ucho Debil Accord Band**: ověřit předchozí programy a kazetové záznamy, vystoupení v Žatci a další doložená místa; následně propojit Hally Belly **000053** a Starou dobrou ruční práci **000048** přes Kamenec, Oskavu a Služetín 1987. Poté pokračovat Posádkovou hudbou Marného Slávy **000043** přes Věrovany a Křečovými žilami **000036** přes sérii Pod tou strážní věží.
