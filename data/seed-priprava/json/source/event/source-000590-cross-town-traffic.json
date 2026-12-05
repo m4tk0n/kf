@@ -1,0 +1,52 @@
+{
+  "type": "event",
+  "title": "Cross Town Traffic – Praha, 26.–27. 8. 1994",
+  "url": "https://www.novinky.cz/clanek/kultura-slut-oslavili-30-let-a-chystaji-novou-desku-40372909",
+  "domain": "novinky.cz",
+  "reliability": "secondary_press_and_event_archive",
+  "note": "Novinky potvrzují vystoupení pražské kapely Slut na festivalu Cross Town Traffic v roce 1994 na Výstavišti, společně s německými kapelami Headcrash a Spermbirds. Concert Archives uvádí termín 26.–27. 8. 1994 a lokaci Výstaviště Praha; UMD eviduje dobovou recenzi festivalu v Bang! č. 31 z 7. 9. 1994. Event je veden jako dvoudenní festival s částečným line-upem. Přesný den jednotlivých kapel a konkrétní scéna/halle nejsou zjištěny.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000590",
+      "fields": [
+        "date",
+        "start_date",
+        "end_date",
+        "city",
+        "venue_name",
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000766",
+      "fields": [
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000774",
+      "fields": [
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000775",
+      "fields": [
+        "description",
+        "discography"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Novinky potvrzují Slut, Headcrash a Spermbirds na festivalu, ale neuvádějí den jejich konkrétního vystoupení.",
+    "Concert Archives uvádí 26.–27. 8. 1994 a část line-upu; nelze z něj vyvozovat úplný program.",
+    "Přesný prostor v areálu Výstaviště není doložen; event proto nemá venue_id."
+  ]
+}
