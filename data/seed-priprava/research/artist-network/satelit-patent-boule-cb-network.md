@@ -52,6 +52,7 @@ Existující profily v síti:
 6. Encyklopedie Českých Budějovic, *Populární a taneční hudba* – https://encyklopedie.c-budejovice.cz/clanek/popularni-a-tanecni-hudba
 7. CzechMusic, Boule – https://www.czechmusic.net/band.php?id=1020-Boule
 8. Ultimate Music Database, Boule – https://umdmusic.com/default.asp?Lang=English&Umd=B23946
+9. Václav Soldát, *Všichni se sejdeme v Sokolově* – https://zabava-artes.cz/?p=7440 (uvádí Hornický dům kultury jako základnu festivalu; konkrétní umístění ročníků 1982/1983 zatím neověřeno)
 
 ## Další výzkum
 
