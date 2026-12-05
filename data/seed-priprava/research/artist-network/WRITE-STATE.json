@@ -1,150 +1,74 @@
 {
   "schema_version": 1,
-  "state": "committed",
+  "state": "prepared",
   "transaction": {
-    "transaction_id": "hnf-rockfest-1987-lineup-20261205-05",
-    "prepared_at": "2026-12-05T20:35:00+01:00",
-    "operation": "expand_hnf_rockfest_1987_lineup_and_refine_date",
+    "transaction_id": "rockfest-1988-tvrde-jadro-20261205-06",
+    "prepared_at": "2026-12-05T21:15:00+01:00",
+    "operation": "repair_rockfest_1987_worklog_and_reconstruct_rockfest_1988_tvrde_jadro",
     "entity_types": [
       "band",
       "event"
     ],
     "reserved_ids": {
       "band": [
-        "000014",
-        "000015",
-        "000016",
-        "000017",
-        "000018"
+        "000019",
+        "000020",
+        "000021",
+        "000022",
+        "000023",
+        "000024"
       ],
       "venue": [],
       "event": []
     },
     "entity_files": [
-      "json/band/cz/b/000014_buty.json",
-      "json/band/cz/t/000015_titanic.json",
-      "json/band/cz/b/000016_betula-pendula.json",
-      "json/band/cz/h/000017_hudba-praha.json",
-      "json/band/cz/p/000018_precedens.json",
-      "json/event/cz/1987/04/1987-04-24_000005_rockfest-1987.json"
+      "json/band/cz/f/000019_fpb.json",
+      "json/band/cz/m/000020_majkluv-strycek.json",
+      "json/band/cz/r/000021_radegast.json",
+      "json/band/cz/u/000022_uz-jsme-doma.json",
+      "json/band/cz/v/000023_visaci-zamek.json",
+      "json/band/cz/m/000024_modry-tanky.json",
+      "json/event/cz/1988/04/1988-04-01_000006_rockfest-1988-tvrde-jadro.json"
+    ],
+    "old_entity_files": [
+      "json/event/cz/1988/xx/1988-xx-xx_000006_rockfest-1988-tvrde-jadro.json"
     ],
     "index_files": [
-      "json/index/indexb_cz_b.json",
-      "json/index/indexb_cz_t.json",
-      "json/index/indexb_cz_h.json",
-      "json/index/indexb_cz_p.json",
-      "json/index/indexe_cz_1987.json"
-    ],
-    "delete_files": [
-      "json/event/cz/1987/xx/1987-xx-xx_000005_rockfest-1987.json"
+      "json/index/indexb_cz_f.json",
+      "json/index/indexb_cz_m.json",
+      "json/index/indexb_cz_r.json",
+      "json/index/indexb_cz_u.json",
+      "json/index/indexb_cz_v.json",
+      "json/index/indexe_cz_1988.json"
     ],
     "counter_file": "counters.json",
+    "documentation_files": [
+      "research/artist-network/README.md",
+      "research/artist-network/WORK-LOG.md",
+      "status.json"
+    ],
     "expected_links": [
-      "Existing Rockfest 1987 event 000005 links HNF 000001, Z kopce 000011, Laura a její tygři 000013, Buty 000014, Titanic 000015, Betula Pendula 000016, Hudba Praha 000017 and Precedens 000018.",
-      "The official Czech Television retrospective identifies the seven latter bands (except HNF) as laureates/participants of Rockfest 87; Pavel Štěpán testimony confirms HNF at the same festival.",
-      "The 1987 Rockfest ran 24–26 April 1987 at Palác kultury; update date range and rename event file to start-date convention."
+      "Event 000006 represents the 1 April 1988 Rockfest 'Tvrdé jádro' stage at Palác kultury venue 000002.",
+      "The contemporary Rockfest 88 poster lists Radegast, FPB, Majklův strýček, VZ, Zóna A, HNF and Už jsme doma for the 1 April 'Tvrdé jádro' programme. Poster presence is a scheduled programme, not by itself proof of performance.",
+      "Contemporary May 1988 Lidové noviny report confirms HNF performed and the audience sang along to 'Svět se posral'. ČT Bigbít confirms Radegast was the first act of the 'Tvrdé jádro' punk evening. These two are marked performed.",
+      "Other poster-listed acts are marked scheduled pending independent performance confirmation. Modrý tanky 000024 has a separate ČT Bigbít source confirming two performances at Rockfest 88 within 'Tvrdé jádro'; exact day is not stated, so it is not linked to the 1 April event yet.",
+      "No new venue; event links existing Palác kultury 000002. Existing HNF 000001 and Zóna A 000004 are reused."
     ],
     "checklist": {
-      "reserve_counters": true,
-      "create_band_profiles": true,
-      "update_event": true,
-      "update_indexes": true,
-      "rename_event_file": true,
-      "read_back_entities": true,
-      "validate_links_and_sources": true,
-      "update_checkpoint": true,
-      "update_work_log": true,
-      "update_status": true,
-      "final_commit": true
+      "reserve_counters": false,
+      "create_band_profiles": false,
+      "update_event": false,
+      "update_indexes": false,
+      "rename_event_file": false,
+      "read_back_entities": false,
+      "validate_links_and_sources": false,
+      "repair_previous_worklog_step": false,
+      "update_checkpoint": false,
+      "update_work_log": false,
+      "update_status": false,
+      "final_commit": false
     },
-    "notes": "Only festival laureates explicitly listed by ČT and HNF directly confirmed by participant testimony are added to the active line-up. Additional bands in the Punk.cz photo gallery are not automatically treated as performers because captions alone do not prove their stage participation. No production import.",
-    "validation": {
-      "entity_counts": {
-        "bands": 5,
-        "venues": 0,
-        "events": 1
-      },
-      "ids": {
-        "bands": [
-          "000014",
-          "000015",
-          "000016",
-          "000017",
-          "000018"
-        ],
-        "event": "000005"
-      },
-      "date_range": {
-        "start": "1987-04-24",
-        "end": "1987-04-26"
-      },
-      "lineup": "Eight confirmed participants: HNF 000001, Z kopce 000011, Buty 000014, Laura a její tygři 000013, Titanic 000015, Betula Pendula 000016, Hudba Praha 000017 and Precedens 000018.",
-      "venue_link": "Event 000005 retains Palác kultury venue 000002.",
-      "indexes": "Updated indexb_cz_b/h/p, created indexb_cz_t, updated indexe_cz_1987 to date-precision path.",
-      "counters": {
-        "band": 18,
-        "venue": 7,
-        "event": 12,
-        "tour": 0
-      },
-      "sources": "All five new band profiles and the event have inline sources. Additional photo-gallery captions were not converted to performer links without stronger evidence.",
-      "production_import": false,
-      "final_readback": "Fresh GitHub read-back passed for five band profiles, updated event, four band indexes, event index and counters. Old year-only event path was deleted.",
-      "checkpoint_sha": "a81a7e4c96be52c89d2beb2a9532848d40467040",
-      "work_log_sha": "f3198951deefbbd3fb94155b998541e16d996433",
-      "status_sha": "58c8c49446d644f10a0aab6c6d916809505a32cb"
-    },
-    "files": [
-      {
-        "path": "json/band/cz/b/000014_buty.json",
-        "blob_sha": "dc06a93e8c6cd8aa08f437bc9793041269d7c650"
-      },
-      {
-        "path": "json/band/cz/t/000015_titanic.json",
-        "blob_sha": "0942e184f49927fb2c83766e53ec4232ecc21d1a"
-      },
-      {
-        "path": "json/band/cz/b/000016_betula-pendula.json",
-        "blob_sha": "ee8a0298933a39fadf10741eada5dc3d2407942d"
-      },
-      {
-        "path": "json/band/cz/h/000017_hudba-praha.json",
-        "blob_sha": "cf8cd542ec88d82ad9150ec4db110631015bfb7f"
-      },
-      {
-        "path": "json/band/cz/p/000018_precedens.json",
-        "blob_sha": "e224fe3771cdce742c1bde23b3c393707cf032d8"
-      },
-      {
-        "path": "json/event/cz/1987/04/1987-04-24_000005_rockfest-1987.json",
-        "blob_sha": "56782e418ca2290c0531ab5077a72cd0ddd9baa7"
-      },
-      {
-        "path": "json/index/indexb_cz_b.json",
-        "blob_sha": "69ad35799bbbf0959bcadb02f2c942950ee72496"
-      },
-      {
-        "path": "json/index/indexb_cz_t.json",
-        "blob_sha": "4b8c2286d1bfbcc776cf38dc52b310d866eee1fa"
-      },
-      {
-        "path": "json/index/indexb_cz_h.json",
-        "blob_sha": "183d385aff0b1fc9e4a7930741a7481e2a35f118"
-      },
-      {
-        "path": "json/index/indexb_cz_p.json",
-        "blob_sha": "9598edfaddea26db465dd29a233cf2e277b611b9"
-      },
-      {
-        "path": "json/index/indexe_cz_1987.json",
-        "blob_sha": "66409cb1fa54589662034c718a2522686a6c3dfb"
-      },
-      {
-        "path": "json/event/cz/1987/xx/1987-xx-xx_000005_rockfest-1987.json",
-        "deleted": true
-      }
-    ],
-    "committed_at": "2026-12-05T21:00:00+01:00"
+    "notes": "Repair the stale Step 13 status line in WORK-LOG.md. Keep the last five steps only. No production import."
   },
   "last_completed": {
     "transaction_id": "hnf-rockfest-1987-lineup-20261205-05",
