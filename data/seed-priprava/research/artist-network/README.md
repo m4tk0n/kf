@@ -1971,3 +1971,14 @@ Dokončit otevřené hraniční záznamy: Knyk u Havlíčkova Brodu (konec 1990 
 
 ### Další krok – Našrot 1992
 Dokončit kontrolu června 1992 proti nezávislým rakouským zdrojům (festivalový program Eberschwang, koncertní prostor v Timelkam(u), squat v Innsbrucku), poté ověřit, zda první polovina roku obsahuje další doložené akce, a pokračovat rokem 1993 pouze v místech, kde ještě existují nové vazby. Neopakovat eventy 000729–000738 z druhé poloviny roku 1992.
+
+
+## Našrot – uzavření chronologické kontroly roku 1992 (2026-12-05)
+
+- Oficiální chronologie 1988–1992 končí po červnových rakouských koncertech záznamem o červencové změně sestavy; další koncert v červenci neuvádí. Druhá polovina roku je již v indexu pokryta eventy **000729–000738** (září–prosinec). První polovina roku a zahraniční červnové akce jsou nyní doplněny eventy **000846–000858**. Rok 1992 je z hlediska dostupné oficiální chronologie pokryt bez domýšlení chybějících dat.
+- Doplňková rešerše Seaweed: archivní tour listing v časopise Trust dokládá evropskou trasu Seaweed v červnu 1992 a koncert v curyšské Rote Fabrik dne 20. 6. 1992. Tato akce není doložena jako společná s Našrot; podle pravidla pro zahraniční kapely ji proto **nepřidávám** a Seaweed dále samostatně nerozvíjím. Slouží pouze jako kontext pro ověření evropského turné.
+- U názvu Bulldog Rock Festival v Eberschwangu nebyl nalezen nezávislý dobový program z roku 1992. Článek KUPF popisuje pozdější každoroční festival pořádaný spolkem Bulldog od roku 2001; nelze z něj vyvozovat, že šlo o tutéž akci nebo areál. Záznam 000856 proto ponechává venue_id i adresu prázdné a zachovává jen pojmenování z primární historie Našrotu.
+- Counters: band **873**, venue **195**, event **858**, tour **7**. Produkční import neproveden.
+
+### Další krok – kontrola roku 1993
+Provést audit CZ/SK indexů 1993 proti oficiální chronologii Našrotu 1992–1996. Nezakládat znovu existující eventy; hledat pouze chybějící společné koncerty, nové spoluúčinkující, festivaly a ověřitelné venue. Zahraniční kapely neexpandovat do jejich samostatných koncertů mimo přímé vazby na CZ/SK scénu.
