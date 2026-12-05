@@ -2849,3 +2849,11 @@ Aktuální staging: **60 kapel, 15 míst, 34 akcí, 0 turné**; counters high-wa
 - Event 000042: Igelit & Contingent + Česká Disharmonie, 26. 10. 2013, Klub 007 Strahov 000016.
 - Důležitá korekce: Igelit se v letech 1983–1985 bezvýsledně snažil získat veřejné koncerty; žádný koncert z tohoto období nebyl vytvořen. Marek Vít propojuje Igelit s postpunkovou Marlene. Parazit je samostatný školní předchůdce Martina Pazdery a Radka Šimůnka.
 - Deset a více hran a otevřené otázky jsou v igelit-contingent-1983-2014-network.md. Další větev: Visací zámek, poté Bon Pari. Produkční import neproveden.
+
+
+## Vsetín and Přerov predecessor branch (2026-12-05)
+
+- Added Berryoza Underschmidt Band 000072, Horolezecký oddíl TJ Vsetín 000073 and WSO 000074.
+- Person links: Berryoza → Posádková hudba Marného Slávy; Horolezecký oddíl → Posádková hudba Marného Slávy; WSO → Stará dobrá ruční práce.
+- Profiles and indexes were read back and validated. No event or venue IDs were allocated in this batch. Current active staging: 74 bands, 16 venues, 39 events, 0 tours; counters high-water 74/16/42/0.
+- Detail: `vsetin-prerov-predecessors-1979-1988.md`.
