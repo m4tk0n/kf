@@ -1858,3 +1858,14 @@ Pokračovat rokem **1993** v oficiální chronologii a paralelně dohledat dobov
 
 ### Další krok – Našrot
 Pokračovat červnem až prosincem 1993: Ústí nad Labem, Woodstock Svojšice, Rock festival Polná, Kutná Hora, Repre club, Klub 007, Mladá Boleslav-Debř, Olomouc Nausea, Teplice, Beroun, Plzeň, České Budějovice a Alterna Komotovka. Poté zpracovat 1994 a 1995. Neopakovat eventy 000603–000606 ani nově doplněné 000739–000749.
+
+
+## Našrot – dokončení roku 1993 (2026-12-05)
+
+- Doplněny eventy **000750–000764** podle oficiální chronologie: červen – Ústí nad Labem a Woodstock Svojšice (Jolly Joker & P.B.U. 000816; Money Factor dosud bez identity); srpen – Rock festival Polná (Red Nose 000810; Drunk President a Charlie the Bomber dosud neidentifikováni); září – nedohraný koncert Kutná Hora a Repre club Praha s Gnu 000796; říjen – Klub 007 (Monkeys with Tools a neidentifikovaná francouzská rockově-divadelní skupina), Mladá Boleslav-Debř, Ústí nad Labem a Olomouc/Nausea; listopad – Teplice, Beroun, Plzeň; prosinec – České Budějovice, Ústí nad Labem s Crime and Punishment 000407 a Alterna Komotovka Praha.
+- U každého eventu je samostatný source dossier. Doplněn roční index 1993, profil Našrotu 000207 a jeho source dossier.
+- Neidentifikované zahraniční a domácí skupiny nebyly zakládány jako profily ani připojeny k line-upu bez ověření. U Futurum 1993 zůstává venue_id null; venue 000187 je doloženo až od znovuotevření v roce 1999.
+- Counters: band **868**, venue **195**, event **764**, tour **5**. Produkční import neproveden.
+
+### Další krok – Našrot
+Začít rok **1994**: lednová Legenda Praha; únorový Rituál mechanické destrukce v Repre clubu s ĎETI; koncerty Jihlava, Žatec, Litvínov a Havlíčkův Brod; červencový festival Kamýk, Havlíčkův Brod a Vinaře; srpnový Pardubický Woodstock a Vinaře s Peruánskými indiány, Disorderly Conduct a X-Rays; turné Mechanical Destruction (Lomnice nad Popelkou, Okrouhlice, Kladno, Žatec, Karlovy Vary); říjen–prosinec další koncerty včetně zahraniční Žiliny a Drážďan. Poté rok 1995. Neopakovat 1993.
