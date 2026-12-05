@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Festival – Nová Včelnice, květen 1996",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární historie potvrzuje vystoupení Našrot na festivalu v Nové Včelnici v květnu 1996 a jmenuje mezi dalšími účinkujícími ZNC, Kashmir, Michael's Uncle, Pink Chubby Cigar a Red Nose. V tomto záznamu je zatím linkován Našrot a Pink Chubby Cigar; ostatní identity se mají ověřit proti indexu a profilům.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000618",
+      "fields": [
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000806",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den, oficiální název festivalu a venue nejsou uvedeny.",
+    "Další účinkující jsou v textu jmenováni, ale nebyli zatím propojeni s ověřenými profily."
+  ]
+}
