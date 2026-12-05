@@ -1,0 +1,17 @@
+{
+  "type": "band",
+  "title": "Chór vážskych muzikantov (CHVM) – Trenčín",
+  "reliability": "high",
+  "note": "Profil založen na oficiální chronologii kapely a rozhovorech s Ľubošem Dzúrikem. Historické názvy The We, Yellow Dodo and Company a WECO jsou doloženy jako předchozí označení stejné skupiny; název CHVM se ustálil na začátku roku 1983.",
+  "sources": [
+    {"url": "https://www.chvm.sk/chvm-2/historia/", "note": "Oficiální historie kapely, vznik v září 1980, první sestavy a koncerty až do roku 2000."},
+    {"url": "https://www.popular.sk/chor-vazskych-muzikantov-40-rokov-nezavislej-tvorby", "note": "Rozhovor s Ľubošem Dzúrikem o začátcích, Primafu, MCH Bandu, Rockletu a Rockfestu."},
+    {"url": "https://www.pohodafestival.sk/sk/novinky/pohoda-97-chor-vazskych-muzikantov", "note": "Pohoda: historie kapely, její význam pro trenčínskou alternativní scénu a vazba na Bez ladu a skladu."},
+    {"url": "https://www.gregi.net/clanky/profil-tyzdna-chor-vazskych-muzikantov/", "note": "Retrospektivní chronologie a line-up akce 20 rokov CHVM."}
+  ],
+  "links": [
+    {"entity_type": "band", "id": "000659", "fields": ["name", "aliases", "city", "formed_year", "genres", "description"]},
+    {"entity_type": "event", "id": "000546", "fields": ["title", "date", "city", "lineup"]},
+    {"entity_type": "event", "id": "000547", "fields": ["title", "date", "city", "venue_id", "lineup"]}
+  ]
+}
