@@ -1,0 +1,30 @@
+{
+  "type": "venue",
+  "title": "KaSS Dubí",
+  "url": "https://www.mchband.cz/archiv_koncerty.html",
+  "domain": "mchband.cz",
+  "reliability": "primary",
+  "note": "Kulturní a společenské středisko v Dubí, kde Extempore 24. 3. 1978 představilo novou sestavu. Historická adresa budovy KaSS je Sadová 192, Dubí 3.",
+  "links": [
+    {
+      "entity_type": "venue",
+      "id": "000206",
+      "fields": [
+        "name",
+        "city",
+        "country",
+        "address",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000894",
+      "fields": [
+        "date",
+        "venue_id",
+        "lineup"
+      ]
+    }
+  ]
+}
