@@ -1,10 +1,10 @@
 {
   "type": "event",
-  "title": "Undergroundová akce u Libiny – leden 1986",
-  "url": "https://www.nasrot.cz/page/historie-1962-1987/s42.aspx",
-  "domain": "nasrot.cz",
-  "reliability": "primary_artist_archive",
-  "note": "Oficiální chronologie Našrotu dokládá undergroundovou akci u Libiny v lednu 1986 a jednorázovou sestavu Největší svině. Doplňková rešerše Paměti národa nalezla festival při svatbě Jana Soldána v Obědné 25. 1. 1986; shoda akce zatím není prokázána.",
+  "title": "Jankova svatba – Obědné, 25. 1. 1986",
+  "url": "https://www.pametnaroda.cz/cs/soldan-jan-20170703-0",
+  "domain": "pametnaroda.cz",
+  "reliability": "primary_testimony",
+  "note": "Akce dříve vedená pouze jako undergroundová událost u Libiny je nyní bezpečně ztotožněna s Jankovou svatbou v kulturním domě v Obědné dne 25. 1. 1986. Paměť národa uvádí přes 300 návštěvníků a devět kapel; Ears & Wind Records potvrzuje datum a záznam Halfskina na Unitra M1417. Posádková hudba Marného Slávy je uvedena na obou discích. Pravopis poslední kapely se liší: Prasidets / Präsidents.",
   "links": [
     {
       "entity_type": "event",
@@ -14,12 +14,85 @@
         "date",
         "city",
         "venue_id",
-        "lineup"
+        "lineup",
+        "lineup_note"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000198",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000459",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000901",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000902",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000903",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000900",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000187",
+      "fields": [
+        "name",
+        "description"
       ]
     },
     {
       "entity_type": "band",
       "id": "000893",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000567",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000904",
       "fields": [
         "name",
         "description"
