@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "state": "prepared",
+  "state": "committed",
   "transaction": {
     "transaction_id": "hnf-band-000001-20261205-01",
     "prepared_at": "2026-12-05T11:32:00+01:00",
@@ -24,9 +24,9 @@
       "read_back_entity": true,
       "read_back_index": true,
       "validate_sources": true,
-      "update_status": false,
+      "update_status": true,
       "update_checkpoint": true,
-      "final_commit": false
+      "final_commit": true
     },
     "notes": "Rebuilt staging catalogue: historical ID 000175 remains only in preserved legacy source dossiers; current band sequence was reset to 0 and no current band profile/index exists. New active catalogue ID is 000001.",
     "validation": {
@@ -39,14 +39,38 @@
       "sources": 7,
       "discography_items": 14,
       "checks": "JSON parse; type/id/identity_id match; no members field; index contains exactly one matching entry; counter includes reserved ID; all source entries embedded."
-    }
+    },
+    "committed_at": "2026-12-05T11:38:00+01:00"
   },
   "last_completed": {
-    "transaction_id": null,
-    "completed_at": null,
-    "entity_ids": [],
-    "files": [],
-    "validation": "No transaction has yet been recorded in this journal."
+    "transaction_id": "hnf-band-000001-20261205-01",
+    "completed_at": "2026-12-05T11:38:00+01:00",
+    "entity_ids": [
+      "000001"
+    ],
+    "files": [
+      {
+        "path": "data/seed-priprava/json/band/cz/h/000001_hnf.json",
+        "blob_sha": "8446b65a88f5498360d53dfaa66da3185b84fe70"
+      },
+      {
+        "path": "data/seed-priprava/json/index/indexb_cz_h.json",
+        "blob_sha": "47555e4147dd77a91856b417c5468799b7bed01e"
+      },
+      {
+        "path": "data/seed-priprava/counters.json",
+        "blob_sha": "0563354d86f41ee179f8401b10bea16c9ac862ac"
+      },
+      {
+        "path": "data/seed-priprava/status.json",
+        "blob_sha": "5e6d7865dbd624d16f2c0db685913ee0ee036412"
+      },
+      {
+        "path": "data/seed-priprava/research/artist-network/WORK-LOG.md",
+        "blob_sha": "4e4aa0db12274630f570d5a62ad29fc6e2dc4e94"
+      }
+    ],
+    "validation": "Fresh GitHub read-back passed: all JSON parses; band type/id/identity_id valid; seven inline sources; 14 discography entries; no members field; index contains the entity exactly once; band counter is 000001; status completed.bands=1 and production_import=false; WORK-LOG contains exactly five steps."
   },
   "rule": "Never allocate a new ID while state is prepared or recovering. Resolve the pending transaction first."
 }
