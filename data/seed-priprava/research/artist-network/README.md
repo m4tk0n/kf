@@ -2207,3 +2207,7 @@ Prověřit koncert Elektrické svině v Bratislavě na Hradě a v Olomouci U Kap
 1. Rozlišit nahrávky F.P.B. „Ostrov 1985“ a Dybbuk „Live Ostrov 1985“ vůči přehlídce 6. 10. 1985; line-up doplnit jen při přímém potvrzení.
 2. Prověřit další účinkující ostrovské Mladé rockové scény 1985 (zejména Rádio a případné další kapely) a zachytit rozdíly mezi jednotlivými přehlídkami.
 3. Vrátit se k pražské koncertní síti F.P.B. 1982–1985: Gong, Opatov, Chmelnice a Strahov. Zatím doložené obecné klubové vazby nezakládat jako samostatné koncerty bez data či konkrétního záznamu.
+
+
+### Následná kontrola souběžných zápisů (2026-12-05)
+- Po předchozím auditu byl do stromu souběžně přidán profil **000916 Klikoroh**. Counters a status proto navýšeny na **band 916, venue 199, event 888, tour 7**. Žádné ID této ostrovské větve se nemění. Produkční import neproveden.
