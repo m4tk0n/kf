@@ -109,6 +109,67 @@ Hloubka se počítá od kořenové kapely P.V.A. po jednotlivých hranách. Cíl
 | E-TB-047 | 4 | C-TB-2025-06-14-BOZKOV | spoluúčinkovala | LUSKY | Plzeňská hudba | archivní záznam |
 | E-TB-048 | 4 | C-TB-2025-06-14-BOZKOV | spoluúčinkovala | Presumpce neviny | Plzeňská hudba | archivní záznam |
 
+## Hrany Adult Misery a navazujících kapel
+
+| Klíč | Hloubka | Z | Vztah | Do | Zdroj | Stav |
+|---|---:|---|---|---|---|---|
+| E-AM-001 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2010-09-18 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-002 | 4 | C-AM-2010-09-18 | konal se v | kulturní dům, Záluží | Plzeňská hudba | archivní záznam |
+| E-AM-003 | 4 | C-AM-2010-09-18 | spoluúčinkovala | Minute of Fame | Plzeňská hudba – AM a Minute of Fame | archivní záznam, shoda dvou profilů |
+| E-AM-004 | 4 | C-AM-2010-09-18 | spoluúčinkovala | SPZ 06-05 | Plzeňská hudba – AM a SPZ 06-05 | archivní záznam, shoda dvou profilů |
+| E-AM-005 | 4 | C-AM-2010-09-18 | spoluúčinkovala | Vipýchaná fčela | Plzeňská hudba – AM a Vipýchaná fčela | archivní záznam, shoda dvou profilů |
+| E-AM-006 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2010-10-30 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-007 | 4 | C-AM-2010-10-30 | spoluúčinkovala | Dirty Way | Plzeňská hudba – AM | archivní záznam |
+| E-AM-008 | 4 | C-AM-2010-10-30 | spoluúčinkovala | Jak Jako? | Plzeňská hudba – AM | archivní záznam |
+| E-AM-009 | 4 | C-AM-2010-10-30 | spoluúčinkovala | Koblížc! | Plzeňská hudba – AM | archivní záznam |
+| E-AM-010 | 4 | C-AM-2010-10-30 | spoluúčinkovala | Last Time | Plzeňská hudba – AM | archivní záznam |
+| E-AM-011 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2010-11-27 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-012 | 4 | C-AM-2010-11-27 | spoluúčinkovala | Bunch Up | Plzeňská hudba – AM | archivní záznam |
+| E-AM-013 | 4 | C-AM-2010-11-27 | spoluúčinkovala | Retro | Plzeňská hudba – AM | archivní záznam |
+| E-AM-014 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2011-01-21 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-015 | 4 | C-AM-2011-01-21 | spoluúčinkovala | Los Pedofilos | Plzeňská hudba – AM | archivní záznam |
+| E-AM-016 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2011-02-03 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-017 | 4 | C-AM-2011-02-03 | spoluúčinkovala | Hmota | Plzeňská hudba – AM | archivní záznam |
+| E-AM-018 | 4 | C-AM-2011-02-03 | spoluúčinkovala | The Critters | Plzeňská hudba – AM | archivní záznam |
+| E-AM-019 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2011-05-20 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-020 | 4 | C-AM-2011-05-20 | spoluúčinkovala | Keep Panic | Plzeňská hudba – AM | archivní záznam |
+| E-AM-021 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2011-07-23 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-022 | 4 | C-AM-2011-07-23 | spoluúčinkovala | SPZ 06-05 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-023 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2011-09-17 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-024 | 4 | C-AM-2011-09-17 | spoluúčinkovala | Epik Fajl | Plzeňská hudba – AM | archivní záznam |
+| E-AM-025 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2012-02-02 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-026 | 4 | C-AM-2012-02-02 | spoluúčinkovala | Cheers! | Plzeňská hudba – AM | archivní záznam |
+| E-AM-027 | 4 | C-AM-2012-02-02 | spoluúčinkovala | Sticx | Plzeňská hudba – AM | archivní záznam |
+| E-AM-028 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2012-08-17 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-029 | 4 | C-AM-2012-08-17 | spoluúčinkovala | Minute of Fame | Plzeňská hudba – AM | archivní záznam |
+| E-AM-030 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2013-09-27 | Plzeňská hudba – AM | archivní záznam |
+| E-AM-031 | 4 | C-AM-2013-09-27 | spoluúčinkovala | Fiasko | Plzeňská hudba – AM | archivní záznam |
+| E-AM-032 | 3 | Adult Misery (AM) | účinkovala na | C-AM-2016-10-21 | Plzeňská hudba – AM | sdílený uzel C-PVA-2016-10-21, nezakládat znovu |
+| E-MOF-001 | 5 | Minute of Fame | účinkovala na | C-MOF-2010-09-11 | Plzeňská hudba – Minute of Fame | archivní záznam |
+| E-MOF-002 | 6 | C-MOF-2010-09-11 | konal se v | Divadlo pod lampou, Plzeň | Plzeňská hudba | archivní záznam |
+| E-MOF-003 | 5 | Minute of Fame | účinkovala na | C-MOF-2010-10-06 | Plzeňská hudba – Minute of Fame | archivní záznam |
+| E-MOF-004 | 6 | C-MOF-2010-10-06 | spoluúčinkovala | Behind the Barricade | Plzeňská hudba | archivní záznam |
+| E-MOF-005 | 6 | C-MOF-2010-10-06 | spoluúčinkovala | Paraschutist | Plzeňská hudba | archivní záznam |
+| E-MOF-006 | 5 | Minute of Fame | účinkovala na | C-MOF-2011-03-05 | Plzeňská hudba – Minute of Fame | archivní záznam |
+| E-MOF-007 | 6 | C-MOF-2011-03-05 | spoluúčinkovala | Keep Panic | Plzeňská hudba | archivní záznam |
+| E-MOF-008 | 6 | C-MOF-2011-03-05 | spoluúčinkovala | SPZ 06-05 | Plzeňská hudba | archivní záznam |
+| E-SPZ-001 | 5 | SPZ 06-05 | účinkovala na | C-SPZ-2010-07-24 | Plzeňská hudba – SPZ 06-05 | archivní záznam |
+| E-SPZ-002 | 6 | C-SPZ-2010-07-24 | konal se v | Rock Star, Stříbro | Plzeňská hudba | archivní záznam |
+| E-SPZ-003 | 5 | SPZ 06-05 | účinkovala na | C-SPZ-2010-08-21 | Plzeňská hudba – SPZ 06-05 | archivní záznam |
+| E-SPZ-004 | 6 | C-SPZ-2010-08-21 | spoluúčinkovala | ATD | Plzeňská hudba | archivní záznam |
+| E-SPZ-005 | 6 | C-SPZ-2010-08-21 | spoluúčinkovala | Jak Jako? | Plzeňská hudba | archivní záznam |
+| E-SPZ-006 | 5 | SPZ 06-05 | účinkovala na | C-SPZ-2010-12-11 | Plzeňská hudba – SPZ 06-05 | archivní záznam |
+| E-SPZ-007 | 6 | C-SPZ-2010-12-11 | spoluúčinkovala | Kohout plaší smrt | Plzeňská hudba | archivní záznam |
+| E-SPZ-008 | 6 | C-SPZ-2010-12-11 | spoluúčinkovala | Sex Deviants | Plzeňská hudba | archivní záznam |
+| E-VF-001 | 5 | Vipýchaná fčela | účinkovala na | C-VF-2010-07-30 | Plzeňská hudba – Vipýchaná fčela | archivní záznam |
+| E-VF-002 | 6 | C-VF-2010-07-30 | spoluúčinkovala | Ethos of Nemesis | Plzeňská hudba | archivní záznam |
+| E-VF-003 | 6 | C-VF-2010-07-30 | spoluúčinkovala | Positive Mind | Plzeňská hudba | archivní záznam |
+| E-VF-004 | 5 | Vipýchaná fčela | účinkovala na | C-VF-2010-08-27 | Plzeňská hudba – Vipýchaná fčela | archivní záznam |
+| E-VF-005 | 6 | C-VF-2010-08-27 | spoluúčinkovala | Delusion | Plzeňská hudba | archivní záznam |
+| E-VF-006 | 6 | C-VF-2010-08-27 | spoluúčinkovala | Mara Jade | Plzeňská hudba | archivní záznam |
+| E-VF-007 | 5 | Vipýchaná fčela | účinkovala na | C-VF-2011-03-26 | Plzeňská hudba – Vipýchaná fčela | sdílený uzel C-TB-2011-03-26-CHUDENICE |
+| E-VF-008 | 6 | C-VF-2011-03-26 | spoluúčinkovala | Taras Bullba | Plzeňská hudba | archivní záznam |
+
 ## Další potvrzené cesty k rozvinutí
 
 - P.V.A. → C-PVA-2012-10-12 → Kohout plaší smrt → vlastní koncertní síť KPS (od 1997; oficiální historie) → další účinkující a místa.
