@@ -117,3 +117,16 @@ Each branch checkpoint should state its root, verified records and relationships
 - U každé události musí být samostatně dohledatelné: (1) hledání účinkujících, (2) ověření identity každé kapely, (3) ověření, zda skutečně vystoupila, nikoli jen byla ohlášena, (4) vytvoření/aktualizace profilů kapel, (5) vytvoření akce a vazeb, (6) následná kontrola indexů a ID. Nevynechávej kroky jen proto, že výsledek je negativní.
 - Deník udržuj jako okno posledních pěti kroků; zásadní opravy, chybné postupy a trvalá metodická rozhodnutí přenes také do `research/artist-network/REPAIR-LOG.md` (tam se historie nemaže).
 - Před pokračováním načti deník a navazuj přesně na poslední ověřený krok. Neopakuj hotové hledání bez důvodu, ale nikdy nepovažuj pouhý záměr nebo neověřenou stopu za hotový výsledek.
+
+
+## Recoverable catalogue writes and ID integrity
+
+- Každá operace měnící katalog je vícesouborová transakce: entita, příslušný index, čítač a případně status/checkpoint. Jednotlivé GitHub zápisy nejsou atomické jako celek; přerušení proto může zanechat částečný stav.
+- Před prvním katalogovým zápisem založ transakci ve `research/artist-network/WRITE-STATE.json` se stavem `prepared`. Uveď transakční ID, čas, typ operace, typ entity, rezervovaná ID, přesné cílové cesty, indexy, očekávané vazby a kontrolní seznam kroků.
+- Rezervuj ID v `counters.json` a nikdy jej při chybě ani přerušení nevracej k opětovnému použití. Zápis entity, indexu, čítače a statusu považuj za dokončený až po zpětném načtení a validaci všech dotčených souborů.
+- Pořadí: (1) write-state prepared, (2) rezervace ID/čítač, (3) entity JSON, (4) indexy, (5) zpětné načtení a kontrola JSON/ID/cest/vazeb/zdrojů, (6) status a checkpoint, (7) write-state committed s ověřenými soubory a výsledkem validace.
+- Při návratu vždy načti WRITE-STATE jako první. Pokud je stav `prepared` nebo `recovering`, nesmí začít žádný nový výzkumný zápis ani alokace ID. Nejprve dokonči nebo oprav přesně rozpracovanou transakci; neopakuj naslepo již provedené create operace.
+- Pokud bylo ID rezervováno, ale entita nevznikla, ID zůstává rezervované. Transakci dokonči se stejným ID, nebo ID výslovně označ jako retired; nikdy nesnižuj čítač a nikdy ID znovu nepoužij.
+- Pokud entita existuje, ale chybí index, čítač nebo vazba, oprav nejprve tyto části. Rozpor mezi journalem a repozitářem zaznamenej také do REPAIR-LOG.md.
+- Stav `committed` je povolen až po čerstvém načtení všech změněných souborů a úspěšné kontrole: parsovatelný JSON, shoda ID v obsahu a názvu, unikátnost v rámci typu, právě jedna položka v indexu, existující a typově správné cíle vazeb a úplné zdroje.
+- WORK-LOG eviduje posledních pět pracovních kroků; WRITE-STATE je živý recovery journal právě probíhající transakce; REPAIR-LOG uchovává trvalou historii chyb a oprav. Tyto tři evidence se navzájem nenahrazují.
