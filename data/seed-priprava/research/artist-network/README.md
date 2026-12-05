@@ -439,3 +439,17 @@ Po uzavření této dílčí CHVM větve pokračovat kapelami **Mrtvá miminka, 
 - Z oficiálního webu Visacího zámku ověřeno, že živý záznam **Julda Fulda** byl nahrán **30. 4. 1988 na letní scéně PKOJF**. Založen event **000571** s Visacím zámkem 000178.
 - Založeno venue **000169 – Letní scéna Výstaviště** s aliasem Letní scéna PKOJF. Přesná poloha uvnitř areálu není doložena; místo je odlišeno od sportovní haly Výstaviště 000125.
 - Existující event MCH Bandu **000191** z 22. 8. 1989, dosud s venue_id null a názvem Letní scéna Výstaviště, byl propojen s venue 000169. Aktualizovány profily, source dossiers, indexy CZ a counters: band **667**, venue **169**, event **571**, tour **3**. Produkční import neproveden.
+
+## IQ:60 – kontrola Třanovic 1983 (2026-12-05)
+
+- Potvrzeno, že druhý ročník festivalu v Třanovicích proběhl v roce 1983; svědectví Jiřího Fiedora v diplomové práci Lukáše Haberlanda jej popisuje jako opakování prvního ročníku.
+- ČT Bigbít uvádí IQ:60 mezi koncerty v Třanovicích v roce 1983. Oficiální archiv Sboru hudby eviduje v září 1983 soukromou akci na statku v Třanovicích (event 000288). Dostupné prameny však výslovně nepotvrzují, že jde o tutéž akci; event 000288 proto zůstává samostatný a lineup nebyl rozšířen o IQ:60.
+- IQ:60 již má doložené vazby na eventy 000284 (Valná hromada, Praha, 25. 2. 1983), 000290 (Ostrava-Radvanice, 1983), 000291 (Hnojník, 1983), 000479 (severní Morava, 7. 5. 1988) a 000561 (Třanovice, 1982). Bez nového důkazu se nic neduplikuje.
+
+## Bon Pari → E!E – propojení do tří hran (2026-12-05)
+
+- Profil E!E **000032** již existoval. ČT Bigbít, iReport a regionální prameny potvrzují, že vznik E!E inspirovala příbramská novovlnná kapela Bon Pari **000612**; nebyla zakládána nová identita ani alias.
+- Založeno venue **000170 – Hospoda U Podařilů**, Příbram, historický objekt na náměstí T. G. Masaryka 152–153, známý také jako Hotel Buchar / Grandhotel Podařil. Přesný sál není doložen.
+- Založen event **000572 – První koncert E!E**, leden 1988, venue 000170, line-up E!E 000032. ČT Bigbít a Punk.cz uvádějí leden 1988; iReport a regionální články uvádějí léto 1988. Záznam zachovává rozpor a neuvádí neověřený den.
+- Vazební cesta: Bon Pari 000612 → E!E 000032 → event 000572 → venue 000170. Dále se v této větvi nepokračovalo nad tři hrany.
+- Aktualizovány profily Bon Pari a E!E, source dossiers, index venue a eventů 1988. Counters: band 667, venue 000170, event 000572, tour 3. Produkční import neproveden.
