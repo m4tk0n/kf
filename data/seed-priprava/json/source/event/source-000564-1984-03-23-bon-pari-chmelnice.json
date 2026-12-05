@@ -1,0 +1,37 @@
+{
+  "type": "event",
+  "title": "Koncert Bon Pari – 1984-03-23 19:30",
+  "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=33",
+  "domain": "dspace.cuni.cz",
+  "reliability": "institutional",
+  "note": "Program Junior klubu uvádí Bon Pari 23. 3. 1984 v 19:30; evidovaný počet návštěvníků 230. Programová tabulka Junior klubu uvádí účinkující a návštěvnost.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000564",
+      "fields": [
+        "title",
+        "date",
+        "start_time",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "venue",
+      "id": "000071",
+      "fields": [
+        "name",
+        "city"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000612",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ]
+}
