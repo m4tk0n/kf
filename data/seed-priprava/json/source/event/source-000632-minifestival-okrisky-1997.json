@@ -1,0 +1,47 @@
+{
+  "type": "event",
+  "title": "Našrot – minifestival Okříšky, duben 1997",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí v dubnu 1997 minifestival v Okříškách a výslovně jmenuje Kurtizány z 25. Avenue a Pink Chubby Cigar. Formulace „atd.“ potvrzuje, že vyjmenované kapely nejsou úplným line-upem.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000632",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000820",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000806",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den, venue, oficiální název festivalu a úplný line-up nejsou doloženy."
+  ]
+}
