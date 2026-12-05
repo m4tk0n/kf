@@ -19,7 +19,7 @@ Pokud se dokumenty dostanou do rozporu, datovou strukturu určuje `data/seed-pri
 
 - Výzkum rozvíjej jako propojenou síť kapel, koncertů, festivalů, míst a zdrojů.
 - Základní geografický a žánrový rozsah určuje `data/seed-priprava/RESEARCH.md`.
-- Pro každou nově nalezenou kapelu je cílem zpracovat až **1 000 ověřených hran a vazeb**. Nejde o limit hloubky jedné cesty: rozvíjej celou síť do šířky i do dalších úrovní, dokud přibývají nové doložené vazby. Výslovný novější pokyn uživatele stanovuje tento rozsah a má přednost před dřívějším limitem 3 hran.
+- Rekurzivní cesty rozvíjej do **10 hran hloubky** podle aktuálního výslovného pokynu uživatele. Hloubka není počet všech hran v síti: souběžně rozvíjej síť do šířky a eviduj všechny nové doložené vazby. Dřívější objemový cíl až 1 000 ověřených hran pro nově zkoumanou kapelu zůstává dlouhodobým cílem, pokud jej uživatel později nezmění.
 - Navazuj na poslední nedokončený checkpoint. Dokončené hledání neopakuj, pokud se neobjeví nový důvod nebo zdroj.
 - Průběžně ověřuj celé line-upy, návazné koncerty a identitu míst. Každou vazbu podlož konkrétním zdrojem.
 - Časová výjimka pro HNF: u koncertů a souvisejících vazeb do 31. 12. 1990 lze zahrnovat také hardcore, metalové a rockové kapely, i když nemají přímou punkovou složku. Po roce 1990 zahrnuj punk, punk rock, ska-punk a další žánry pouze s doloženou punkovou vazbou; čistý metal a rock bez ní vyřazuj. Každou klasifikaci dolož zdrojem.
