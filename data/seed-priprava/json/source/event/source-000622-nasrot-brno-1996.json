@@ -1,0 +1,39 @@
+{
+  "type": "event",
+  "title": "Našrot + Pink Chubby Cigar – Brno, 1996-09-xx",
+  "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí v září 1996 koncert v Brně a jako další účinkující Pink Chubby Cigar a Mechanický Pomeranč. Identita Mechanického Pomeranče není zatím bezpečně vyřešena: nalezený pozdější profil stejného názvu uvádí vznik až v roce 2010, zatímco u něj existuje archivní video z roku 1996. Proto není bez dalšího ověření propojen s tímto eventem. Přesný den a venue nejsou doloženy.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000622",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000806",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Mechanický Pomeranč zůstává nepropojen kvůli nevyřešené identitě; přesný den a venue chybí."
+  ]
+}
