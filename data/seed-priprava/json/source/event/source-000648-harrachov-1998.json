@@ -1,0 +1,30 @@
+{
+  "type": "event",
+  "title": "Našrot – Harrachov, snowboardová akce, únor 1998",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive",
+  "note": "Primární chronologie Našrotu uvádí koncert na akci v Harrachově spojené se snowboardovými závody. Závody se nakonec nekonaly, koncert ale proběhl. Event je proto veden jako uskutečněné vystoupení, nikoli jako zrušená akce.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000648",
+      "fields": [
+        "date",
+        "city",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den, venue a další účinkující nejsou doloženi."
+  ]
+}
