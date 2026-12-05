@@ -107,3 +107,26 @@ The staging database is being rebuilt from scratch. Apply these rules to every n
 - Po každém výzkumném kroku přidej nový záznam na konec a odstraň pouze nejstarší záznam tak, aby zůstalo přesně nejvýše 5 posledních kroků. Historické opravy a zásadní rozhodnutí patří navíc do `REPAIR-LOG.md` a nesmějí se zkracovat.
 - Před zápisem entity zapiš rešeršní kroky a ověření; po zápisu přidej samostatný krok pro validaci souboru, indexu, čítače a vazeb. Tím bude dohledatelné, zda chyba vznikla při rešerši, interpretaci zdroje, zápisu nebo validaci.
 - Při každém návratu načti WORK-LOG jako první auditní stopu. Pokud deník chybí nebo je neúplný, výslovně to uveď a nic nedoplňuj zpětným odhadem.
+
+## Povinný audit při každém pokynu „Pokračuj“
+
+Každý pokyn uživatele **„Pokračuj“** v projektu seed-priprava automaticky znamená, že se před jakýmkoli novým výzkumem nebo zápisem musí provést kontrola poslední práce. Toto pravidlo je povinné a má přednost před okamžitým rozšiřováním databáze.
+
+### Pořadí povinných kontrol
+
+1. Načti aktuální HEAD repozitáře, `WRITE-STATE.json`, poslední checkpoint, `WORK-LOG.md` a `REPAIR-LOG.md`. Navazuj pouze na skutečně uložený stav; ne na předchozí tvrzení asistenta.
+2. Zkontroluj poslední výzkumné kroky a všechny soubory změněné v posledních commitech. Proveď čerstvý read-back uložených dat.
+3. Proveď kontrolu kolizí a duplicit ID samostatně pro kapely, místa, akce a turné. Ověř také shody názvů/aliasů, duplicitní soubory a nesprávné názvy souborů.
+4. Prověř referenční integritu každé dotčené akce: existenci místa, všech účinkujících a případného turné; ověř správnost data, stavů účasti a obousměrné návaznosti tam, kde ji datový model vyžaduje.
+5. Porovnej entity s indexy, čítači, `status.json` a aktivní strukturou katalogu. Zkontroluj, že indexy neobsahují osiřelé nebo duplicitní položky a že žádný existující záznam není vynechán.
+6. Prověř nedokončené nebo chybně označené transakce v `WRITE-STATE.json`, chybějící zápisy, nesoulad checkpointu a deníku a případné nechtěné změny mimo staging.
+7. Pokud se najde chyba, nejprve ji oprav. Každou opravu zaznamenej do `REPAIR-LOG.md`, pracovní postup do `WORK-LOG.md` a aktuální místo pokračování do checkpointu. Opravu následně znovu načti a ověř.
+8. Nový výzkum a přidělování ID začni až po dokončení auditu a oprav. Před zápisem rezervuj ID podle aktuálních čítačů a zkontroluj je proti skutečnému stromu souborů; nikdy nepředpokládej, že samotný čítač je úplný nebo správný.
+9. Každou novou nebo opravenou dávku ověř čerstvým read-backem včetně všech vazeb, indexů a čítačů. Transakci označ jako `committed` až po úspěšné validaci všech položek checklistu.
+
+### Pravidlo pro hlášení stavu
+
+- V odpovědi stručně uveď, co bylo zkontrolováno, jaké chyby/kolize/duplicity byly nalezeny, co bylo opraveno a odkud se pokračuje.
+- Nikdy netvrď, že jsou „všechny kolize opraveny“, pokud nebyl proveden úplný audit příslušného aktivního katalogu.
+- Pokud audit nelze dokončit, jasně odděl ověřené části od neověřených a nepokračuj zápisem nových entit, který by mohl prohloubit nekonzistenci.
+- Samotný commit nebo úspěšné volání zápisu není důkaz správnosti. Rozhodující je následný read-back a kontrola integrity.
