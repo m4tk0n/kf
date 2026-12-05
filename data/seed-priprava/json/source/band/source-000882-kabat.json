@@ -1,0 +1,32 @@
+{
+  "type": "band",
+  "title": "Kabát – Teplice",
+  "url": "https://kabat.cz/historie/",
+  "domain": "kabat.cz",
+  "reliability": "official_artist_history",
+  "note": "Oficiální historie kapely uvádí založení v Teplicích kolem roku 1983, zakladatele, vývoj sestavy, přerušení a obnovení činnosti i diskografii. Našrotův archiv potvrzuje společný koncert v Žilině v listopadu 1994.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000882",
+      "fields": [
+        "name",
+        "country",
+        "city",
+        "formed_year",
+        "genres",
+        "description",
+        "discography"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000788",
+      "fields": [
+        "date",
+        "city",
+        "lineup"
+      ]
+    }
+  ]
+}
