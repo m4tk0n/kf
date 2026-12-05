@@ -1,0 +1,53 @@
+{
+  "type": "event",
+  "title": "Festival – Roztěž u Kutné Hory, duben 1999",
+  "url": "https://www.nasrot.cz/page/historie-1997-2002/s45.aspx",
+  "domain": "nasrot.cz",
+  "reliability": "primary_artist_archive_and_band_history",
+  "note": "Primární chronologie Našrotu uvádí vystoupení na festivalu v Roztěži u Kutné Hory v dubnu 1999 a jako příklady dalších účinkujících X-Raid, P.S.P. a The Happy Pischcots. P.S.P. je identifikováno jako Půlnoční Svoz Popela 000836; The Happy Pischcots jako kutnohorská hardcoreová skupina 000837. X-Raid zůstává neidentifikováno.",
+  "links": [
+    {
+      "entity_type": "event",
+      "id": "000675",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "lineup"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000207",
+      "fields": [
+        "name",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000836",
+      "fields": [
+        "name",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "band",
+      "id": "000837",
+      "fields": [
+        "name",
+        "city",
+        "genres",
+        "description"
+      ]
+    }
+  ],
+  "negative_findings": [
+    "Přesný den a areál festivalu nejsou doloženy.",
+    "X-Raid nelze bezpečně identifikovat."
+  ]
+}
