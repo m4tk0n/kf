@@ -115,3 +115,10 @@ Tento soubor je krátká auditní stopa pro dohledání chyb v postupu. Obsahuje
 - Rozpor: ČT Bigbít, Fobiazine a Pork Pie uvádějí první koncert kapely v Noutonicích v březnu 1988. Punk.cz popisek může být chybný, ale pokud je správný, posouvá koncertní začátek do roku 1987. Původ fotografie ani datum zatím nebyly nezávisle ověřeny.
 - Závěr: záznam přidán do profilu band 000024 a do výzkumného dokumentu jako neověřená stopa. Nebyl založen event 1987, nebylo změněno datum koncertní premiéry ani existující eventové vazby.
 - Změněné soubory: profil band 000024, `rockfest-1988-tvrde-jadro.md`, checkpoint README a WORK-LOG. Žádné nové ID, indexy ani counters.
+
+## Krok 30 – Koncertní premiéra Modrých tanků v Noutonicích
+- Datum zápisu: 2026-12-05
+- Primární pramen: Voknoviny č. 5, s. 3, reportáž „Bigbít — Kačer Mimóza“. Popisuje sobotní koncert v malé vesnici nedaleko Prahy; první hrály Modrý tanky („křest“), druhé Tři sestry, třetí Demoliční četa. Po příchodu „bengálů“ byla produkce ukončena.
+- ČT Bigbít identifikuje koncertní premiéru Modrých tanků jako březen 1988 v Noutonicích a uvádí stejné spoluúčinkující. Založen event 000015 s datem 1988-03-xx; přesná sobota ani název hospody nejsou doloženy, proto venue_id=null.
+- Lineup: Modrý tanky 000024 a Tři sestry 000025 jako performed, billing 1 a 2. Demoliční četa je doložena jako třetí vystupující, ale identita není ověřena vůči SGT – Demoliční četa z nahrávky Eden 1987; zůstává bez band_id v lineup_note.
+- Změněné soubory: nový event 000015, profily band 000024 a 000025, indexe_cz_1988, counters.json, status.json, výzkumný dokument, checkpoint a WORK-LOG. Event counter 14→15. Žádné nové band/venue ID.
