@@ -1,0 +1,39 @@
+{
+  "type": "band",
+  "title": "George & Beatovens – historický profil a účast na festivalu 1967",
+  "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000417&option=com_mdictionary&task=record.record_detail",
+  "domain": "ceskyhudebnislovnik.cz",
+  "reliability": "institutional_secondary",
+  "note": "Pražská skupina Petra Nováka založená 1963, původně Beatles, následně George & Beatovens podle bubeníka Jiřího Jiráska. Odborné heslo a CzechMusic dokumentují sestavy a opakované návraty; festivalový program uvádí vystoupení 21. 12. 1967.",
+  "links": [
+    {
+      "entity_type": "band",
+      "id": "000752",
+      "fields": [
+        "name",
+        "aliases",
+        "city",
+        "formed_year",
+        "genres",
+        "description"
+      ]
+    },
+    {
+      "entity_type": "event",
+      "id": "000579",
+      "fields": [
+        "date",
+        "city",
+        "venue_id",
+        "event_type",
+        "lineup"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/clanky/245-1-ceskoslovensky-beat-festival-1967/",
+      "note": "Oficiální program festivalu uvádí George & Beatovens 21. 12. 1967."
+    }
+  ]
+}
