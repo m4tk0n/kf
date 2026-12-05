@@ -2610,3 +2610,9 @@ Všech sedm nových eventů má přímou vazbu na HNF 000001. Poslední koncert 
 - Páteční set je podle oficiálního plakátu přiřazen k pátečnímu Tvrdému jádru 1. 4. 1988 a přidán do existujícího eventu 000006 jako `performed` (billing=null; kapela není na plakátu).
 - Nedělní datace druhého setu je rozporná: Fobiazine říká neděle 3. 4., ale plakát umísťuje stejnojmenný blok „Jen pro ten dnešní den“ do soboty 2. 4. Druhý set zůstává bez eventové vazby, dokud nebude rozpor ověřen dalším zdrojem.
 - Aktualizovány band 000024, event 000006 a `rockfest-1988-tvrde-jadro.md`; žádné nové ID, indexy ani counters.
+
+## Modrý tanky – neověřený popisek fotografie z Rockfestu 1987 (2026-12-05)
+
+- Punk.cz diskuse z 14. 1. 2008 obsahuje fotografii živého vystoupení označenou uživatelem Kilčo „Modrý Tanky Rock fest Praha 1987“.
+- Popisek je v rozporu s ČT Bigbít, Fobiazine a Pork Pie, které kladou koncertní premiéru Modrých tanků do Noutonic v březnu 1988. Původ fotografie ani její datace nebyly nezávisle ověřeny.
+- Fotografie byla přidána jako neověřená archivní stopa do profilu band 000024 a do `rockfest-1988-tvrde-jadro.md`. Nebyl založen event 1987 ani změněn začátek koncertní chronologie.
