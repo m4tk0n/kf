@@ -42,7 +42,9 @@ async function renderCalendar() {
     let raceEvents = [];
     if (isRacesMode) {
         try {
-            raceEvents = await loadRaceEvents(formatDate(startDate), formatDate(endDate));
+            raceEvents = (await loadRaceEvents(formatDate(startDate), formatDate(endDate))).filter(event =>
+                Number(event.splneno) !== 1 && (event.datum_do || event.datum_od) >= todayStr
+            );
         } catch (error) {
             // Kalendář musí zůstat vykreslený i bez dostupných závodních dat.
             // Chyba načtení nesmí nahradit celou mřížku chybovou hláškou.
