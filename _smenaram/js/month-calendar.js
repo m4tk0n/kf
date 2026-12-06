@@ -163,6 +163,7 @@ async function renderCalendar() {
             // Barevné linky ukazují souvislou platnost každé akce.
             const eventLines = document.createElement('div');
             eventLines.className = 'race-event-lines';
+            let sameDayStartIndex = 0;
             eventsForDay
                 .filter(event => event.typ !== 'zavod')
                 .slice()
@@ -172,8 +173,12 @@ async function renderCalendar() {
                     line.className = 'race-event-line';
                     line.style.setProperty('--race-line-lane', raceLineLanes.get(event) ?? 0);
                     line.style.backgroundColor = event.barva || (event.typ === 'medaile' ? '#d6a400' : '#4090ff');
-                    line.classList.toggle('is-start', (event.datum_od || '') === dateStr);
+                    const isStart = (event.datum_od || '') === dateStr;
+                    line.classList.toggle('is-start', isStart);
                     line.classList.toggle('is-end', (event.datum_do || event.datum_od || '') === dateStr);
+                    // Nově začínající akce odsazujeme od levého okraje po 5 px.
+                    line.style.left = isStart ? `${5 + sameDayStartIndex * 5}px` : '0';
+                    if (isStart) sameDayStartIndex++;
                     line.title = event.nazev || 'Akce';
                     eventLines.appendChild(line);
                 });
