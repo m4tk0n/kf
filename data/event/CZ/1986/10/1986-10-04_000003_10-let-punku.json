@@ -9,5 +9,58 @@
   "band_ids": [
     "000001"
   ],
-  "tour_id": null
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S2",
+      "title": "Hrdinové nové fronty (HNF) – československý profil",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Doplňující profil a přehled koncertních a nahrávacích aktivit HNF; uvádí koncertní záznam Zborná 1985."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
 }
