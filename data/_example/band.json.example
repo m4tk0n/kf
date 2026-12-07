@@ -22,5 +22,60 @@
       "nazev": "Example Demo",
       "nosic": "MC"
     }
-  ]
+  ],
+  "sources": [],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
 }
