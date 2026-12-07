@@ -23,32 +23,32 @@
     {
       "rok": 1986,
       "nazev": "Demo",
-      "nosic": "MC"
+      "nosic": null
     },
     {
       "rok": 1989,
       "nazev": "Demo 2",
-      "nosic": "MC"
+      "nosic": null
     },
     {
       "rok": 1990,
       "nazev": "Nikomu nevěř (Studio + Live)",
-      "nosic": "MC"
+      "nosic": null
     },
     {
       "rok": 1991,
       "nazev": "Radegast + Skimmed Live",
-      "nosic": "MC"
+      "nosic": null
     },
     {
       "rok": 1992,
       "nazev": "Otrávená generace",
-      "nosic": "MC"
+      "nosic": null
     },
     {
       "rok": 2021,
       "nazev": "Demos 86/89",
-      "nosic": "LP"
+      "nosic": null
     }
   ],
   "sources": [
@@ -214,11 +214,8 @@
       ]
     },
     "/diskografie/0/nosic": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/diskografie/1/rok": {
       "verified": true,
@@ -235,11 +232,8 @@
       ]
     },
     "/diskografie/1/nosic": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/diskografie/2/rok": {
       "verified": true,
@@ -254,10 +248,8 @@
       ]
     },
     "/diskografie/2/nosic": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/diskografie/3/rok": {
       "verified": true,
@@ -272,10 +264,8 @@
       ]
     },
     "/diskografie/3/nosic": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/diskografie/4/rok": {
       "verified": true,
@@ -294,12 +284,8 @@
       ]
     },
     "/diskografie/4/nosic": {
-      "verified": true,
-      "source_ids": [
-        "S2",
-        "S3",
-        "S6"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/diskografie/5/rok": {
       "verified": true,
@@ -314,9 +300,21 @@
       ]
     },
     "/diskografie/5/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
       "verified": true,
       "source_ids": [
-        "S4"
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
