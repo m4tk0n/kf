@@ -159,6 +159,23 @@ Několik různých kapel může používat stejný název (například Selfish n
 - Při identifikaci je vhodné porovnat také zemi, město a případně členy kapely.
 - Rok vzniku ani datum prvního koncertu nenahrazují jedinečné ID kapely; každá odlišná kapela má vlastní ID.
 
+### Historické názvy a samostatná evidence kapel
+
+Samostatný záznam `band` zakládáme pro každý název, pod kterým kapela prokazatelně odehrála alespoň jeden koncert.
+
+- **Doložený koncert je podmínkou samostatného záznamu.** Pouhá existence názvu, zkušební období, personální etapa nebo přejmenování bez doloženého koncertu pod tímto názvem samostatné ID nezakládá.
+- Pokud kapela používala několik názvů, ale koncert odehrála až pod jedním z nich, předchozí názvy bez doloženého koncertu uvedeme v popisu výsledné kapely jako její historické či vývojové etapy. Popis chronologicky vysvětlí posloupnost názvů a uvede, pod kterým názvem kapela odehrála první doložený koncert.
+- Pokud kapela odehrála koncert pod více různými názvy, každý takový koncertně doložený název dostane vlastní záznam a vlastní ID, i když šlo o krátkodobou sestavu nebo vývojovou etapu téže skupiny.
+- U souvisejících záznamů v popisu přirozeně vysvětlíme historickou, personální nebo vývojovou návaznost a uvedeme odkaz na ID související kapely. Pokud je to relevantní, odkazy budou vzájemné.
+- Historické souvislosti formulujeme podle konkrétních doložených skutečností. Neoznačujeme dvě kapely za totožné ani jednu za přímého předchůdce druhé, pokud to zdroje nepotvrzují.
+- Koncertní činnost pod daným názvem musí být doložitelná zdrojem. Pokud se ji nepodaří ověřit, samostatný záznam zatím nezakládáme; nejistotu lze popsat u souvisejícího záznamu.
+
+Příklad formulace popisu, pokud skupina před prvním koncertem změnila několik názvů:
+
+> Skupina během svého vzniku prošla několika názvovými etapami. Zpočátku používala názvy Jméno 1 a Jméno 2. Později přijala název Jméno 3, pod kterým odehrála svůj první doložený koncert. Předchozí názvy představují vývojové etapy skupiny, nikoliv samostatné koncertně doložené kapely.
+
+Formulace se vždy přizpůsobí konkrétní historii a pramenům; uvedený text je pouze ilustrační.
+
 ## Venue – místa konání
 
 Formát cesty:
@@ -191,7 +208,6 @@ ID je povinné i při známém kompletním datu. Neznámé části data se zapis
 | Rok a měsíc | `event/CZ/2026/05/2026-05-xx_000001_nazev.json` |
 | Pouze rok | `event/CZ/2026/xx/2026-xx-xx_000001_nazev.json` |
 | Datum neznámé | `event/CZ/xxxx/xxxx-xx-xx_000001_nazev.json` |
-
 
 ## Tour – turné
 
