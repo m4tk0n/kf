@@ -1,0 +1,97 @@
+{
+  "id": "000003",
+  "name": "Palác Lucerna – Velký sál",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Koncertní sál v Paláci Lucerna v Praze. V prosinci 1988 zde Hrdinové nové fronty vystoupili na akci Rock Bilance 88; podle profilu Paměti národa šlo o jeden z vrcholů koncertní kariéry kapely.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pavel Štěpán (1967)",
+      "publisher": "Paměť národa",
+      "url": "https://www.memoryofnations.eu/en/stepan-pavel-20260719-0",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Uvádí vystoupení HNF na Rockové bilanci v Paláci Lucerna v Praze v roce 1988."
+    },
+    {
+      "id": "S2",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Uvádí prosincové vystoupení Rock Bilance 88 v pražské Lucerně."
+    },
+    {
+      "id": "S3",
+      "title": "Michael's Uncle – koncertní historie",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/bands/michael-s-uncle",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Databázový záznam Rock Bilance '88 v Lucerně uvádí datum 4. prosince 1988 a sestavu účinkujících včetně HNF; přesný den je zatím považován za neověřené tvrzení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
