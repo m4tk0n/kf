@@ -10,6 +10,29 @@ Tento dokument zachycuje dosud schválená pravidla ukládání dat K&F. Cesty j
 - První běžný záznam každé entity má ID `000001`.
 - ID je identifikátor entity; název souboru je pouze její čitelná část.
 
+## Požadavky pro budoucí migraci do MySQL
+
+Všechny JSON soubory musí být navrženy tak, aby jejich obsah bylo možné později převést do relační databáze MySQL bez nutnosti zásadně měnit datový model nebo ručně opravovat data.
+
+Při návrhu JSON se proto dodržují tato pravidla:
+
+- **Stabilní identifikátory:** každá entita má vlastní jednoznačné ID. ID se ukládá jako řetězec, aby zůstaly zachované úvodní nuly (například `"000001"`).
+- **Jednoznačné vazby:** vztahy mezi entitami se zapisují pomocí ID, nikdy pouze pomocí názvu. Odkazované ID musí odpovídat existující entitě.
+- **Samostatné atributy:** každá informace má vlastní pojmenované pole. Neslučovat několik různých údajů do jednoho textu, pokud mají být později samostatně vyhledatelné nebo filtrovatelné.
+- **Stabilní datové typy:** stejné pole má ve všech souborech stejný typ. Text je řetězec, číselná hodnota číslo, příznak boolean a seznam pole JSON.
+- **Datumy:** úplná data zapisovat ve formátu `YYYY-MM-DD`. Neznámé datum nevyplňovat smyšlenými hodnotami. Částečně známá data musí být reprezentována jednoznačně a konzistentně tak, aby šla bezpečně převést do databáze.
+- **Neznámé hodnoty:** používat `null`, pokud hodnota není známa nebo není k dispozici. Nezaměňovat neznámou hodnotu za prázdný řetězec, nulu nebo `false`.
+- **Více hodnot:** seznamy, například žánry nebo zastávky turné, ukládat jako JSON pole. Při migraci se mohou převést do samostatných relačních tabulek.
+- **Žádné proměnlivé názvy polí:** názvy klíčů musí být stabilní; nepoužívat názvy kapel, roky nebo jiné hodnoty jako názvy vlastností objektu.
+- **Jednotný formát:** používat UTF-8, platný JSON, dvojité uvozovky, bez komentářů a bez koncových čárek.
+- **Oddělení dat a souborové organizace:** adresáře a názvy souborů slouží k organizaci JSON souborů. Nejsou náhradou za ID ani za vazby uvnitř dat.
+- **Bez duplicitních autoritativních údajů:** stejná vazba nebo informace nemá být uložena na více místech jako nezávisle upravovaná pravda. Pokud je kvůli přehledu někde zopakována, musí být určeno, které místo je autoritativní.
+- **Ověřitelnost údajů:** stav ověření a případné zdroje informací musí být strukturované údaje, ne pouze volný text. Konkrétní podoba těchto polí bude stanovena samostatně.
+
+Při návrhu je nutné počítat s tím, že JSON pole obsahující seznamy nebo vnořené objekty se při převodu do relační databáze mohou rozdělit do více tabulek. Například seznam zastávek turné může být v JSON uložen jako pole ID akcí a v MySQL převeden na vazební tabulku. Samotná migrace proto nesmí vyžadovat změnu významu dat.
+
+Cílem je, aby JSON byl přenosným zdrojem dat a MySQL pouze jiným způsobem jejich uložení.
+
 ## Band – kapely a účinkující
 
 Kapely a jednotliví účinkující tvoří jednu společnou entitu `band`.
