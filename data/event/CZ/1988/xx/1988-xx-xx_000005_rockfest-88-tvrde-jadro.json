@@ -4,8 +4,8 @@
   "datum_od": "1988-xx-xx",
   "datum_do": "1988-xx-xx",
   "country": "CZ",
-  "city": null,
-  "venue_id": null,
+  "city": "Praha",
+  "venue_id": "000002",
   "band_ids": [
     "000001",
     "000002"
@@ -40,6 +40,15 @@
       "accessed_at": "2026-12-07",
       "type": "encyclopedia",
       "notes": "Uvádí velký ohlas Masomlejnu na pražském Rockfestu v roce 1988."
+    },
+    {
+      "id": "S3",
+      "title": "Pavel Štěpán (1967)",
+      "publisher": "Paměť národa",
+      "url": "https://www.memoryofnations.eu/en/stepan-pavel-20260719-0",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Potvrzuje koncert HNF na Rockfestu v Paláci kultury v Praze."
     }
   ],
   "field_verification": {
@@ -72,12 +81,16 @@
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/band_ids": {
       "verified": true,
