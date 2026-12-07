@@ -68,13 +68,7 @@ ID je povinné i při známém kompletním datu. Neznámé části data se zapis
 
 ## Tour – turné
 
-Turné má vlastní ID řady `t`. Rok ve složce je rok, kdy turné začalo.
-
-Formát:
-
-```text
-tour/{yyyy}/{id}_{nazev}.json
-```
+Turné má vlastní ID řady `t`. Samostatné soubory turné se nevytvářejí; všechna data turné jsou uložena přímo v indexu.
 
 Index turné:
 
@@ -82,10 +76,10 @@ Index turné:
 index/indext_{yyyy}.json
 ```
 
-Záznam turné obsahuje:
+Rok v názvu indexu je rok, kdy turné začalo. Každá položka indexu obsahuje:
 - ID turné,
 - název turné,
-- jednotlivé zastávky jako seznam ID akcí (`event`).
+- seznam zastávek jako ID akcí (`event`).
 
 Zastávky jsou tedy odkazy na event ID, nikoliv přímo na venue. Každá akce samostatně uchovává vazby na účinkující a místo konání.
 
@@ -93,12 +87,22 @@ Zastávky jsou tedy odkazy na event ID, nikoliv přímo na venue. Každá akce s
 
 Indexové soubory jsou v adresáři `index/`. Obsahují pouze identifikátor a název záznamu; cestu k datovému JSON souboru lze odvodit z pravidel dané entity.
 
-Položka indexu má tvar:
+Běžné položky indexů band, event a venue mají tvar:
 
 ```json
 {
   "id": "000001",
   "nazev": "Název záznamu"
+}
+```
+
+Položka indexu turné navíc obsahuje zastávky jako seznam ID akcí:
+
+```json
+{
+  "id": "000001",
+  "nazev": "Název turné",
+  "zastavky": ["000101", "000102"]
 }
 ```
 
@@ -109,7 +113,7 @@ Názvy indexů:
 - Venue: `index/indexv_{iso2}_{skupina}.json`, například `indexv_CZ_O.json` nebo `indexv_CZ_#.json`.
 - Tour: `index/indext_{yyyy}.json`.
 
-Index je vyhledávací katalog. Autoritativní data jsou v samostatných JSON souborech entit.
+Indexy band, event a venue jsou vyhledávací katalogy; autoritativní data těchto entit jsou v samostatných JSON souborech. U turné je index `indext_{yyyy}.json` zároveň jediným úložištěm záznamů turné včetně jejich zastávek.
 
 ## Limit počtu souborů
 
