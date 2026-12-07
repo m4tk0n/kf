@@ -1,0 +1,241 @@
+{
+  "id": "000005",
+  "name": "IQ:60",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Havířov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Havířovská punková kapela se dvěma obdobími činnosti: 1981–1984 a 1987–1988. Vznikla na přelomu let 1981–1982; první sestavu tvořili Jaroslav „Semiš“ Sonnek, Pavel „Eskimo“ Kaniok, Modrák a Mouka. Po obnovení v roce 1982 se sestava proměnila a kapela svůj styl označovala jako punk&roll. V létě 1983 natočila první demo. Po návratu Semiše z vojny se v roce 1987 obnovila v nové sestavě, která hrála pestřejší punk a novou vlnu. Činnost ukončila v červenci 1988.",
+  "rok-od": 1981,
+  "rok-do": 1988,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1983,
+      "nazev": "Nahrávky 1983",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1987,
+      "nazev": "Bohemia Punk Vol. 1",
+      "nosic": null
+    },
+    {
+      "rok": "1987–1988",
+      "nazev": "Mini-demo",
+      "nosic": null
+    },
+    {
+      "rok": 1989,
+      "nazev": "Rytmická mládež 009",
+      "nosic": null
+    },
+    {
+      "rok": 2001,
+      "nazev": "Punk’n’roll",
+      "nosic": "CD"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "IQ:60",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2684-iq-60/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Historie kapely, obě období činnosti, sestavy, koncerty, první demo, konec činnosti v červenci 1988 a přehled dochovaných nahrávek."
+    },
+    {
+      "id": "S2",
+      "title": "Havířovsko-valmezská „Rytmická mládež“",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/80-leta/clanky/203-havirovsko-valmezska-rytmicka-mladez/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia_article",
+      "notes": "Kontext havířovské scény, propojení kapel IQ:60, Klec, Radegast a Masomlejn a činnost vydavatelství Rytmická mládež."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
