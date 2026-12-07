@@ -1,0 +1,141 @@
+{
+  "id": "000025",
+  "name": "Oscar Band",
+  "genres": [],
+  "country": "CZ",
+  "city": "Pardubice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pardubická undergroundová skupina založená na jaře 1986. Vystoupila na neoficiální undergroundové akci na začátku října 1987 po boku Závodničky 5, HNF, Houpacího křesla, Mrtvé dlažby, Radegastu, Prdel Páně, MCH Bandu a Hudebního hluchu. Česká televize uvádí, že kapela vznikla v prostředí pardubického undergroundu a její první vystoupení proběhlo na Májovce u Přelouče v květnu 1986.",
+  "rok-od": 1986,
+  "rok-do": 1990,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Nič se neděje? – reportáž z undergroundových akcí",
+      "publisher": "Voknoviny 1988/07 – digitalizát Scriptum / VONS",
+      "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_07_ocr.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source",
+      "notes": "Dobová reportáž v části „Začátek října“ zachycuje vystoupení Závodničky 5, HNF, Houpacího křesla, Mrtvé dlažby, Radegastu, Prdel Páně, Oscar Bandu, MCH Bandu a Hudebního hluchu."
+    },
+    {
+      "id": "S2",
+      "title": "Oscar Band",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2735-oscar-band/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Historie, období 1986–1990, Pardubice, sestava a první koncert na Májovce u Přelouče."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
