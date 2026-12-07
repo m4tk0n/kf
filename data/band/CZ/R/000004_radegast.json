@@ -1,0 +1,323 @@
+{
+  "id": "000004",
+  "name": "Radegast",
+  "genres": [
+    "punk",
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": "Havířov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Havířovská punková a hardcoreová kapela založená Milanem Jonštou, jejíž počátky spadají do roku 1981. První období tvořili mimo jiné Jaroslav „Semiš“ Sonnek a Miroslav Staněk; od roku 1984 se k Jonštovi připojil baskytarista Jiří „Bobeš“ Prokš. Po personálních změnách a dočasném útlumu v roce 1986 se kapela v roce 1987 znovu rozjela se sestavou Jonšta, Prokš a Josef Jano. V roce 1988 Jano odešel na vojnu a nahradil jej Jiří „Ďábel“ Pavlica. Radegast patřil k průkopníkům českého hardcore punku; jeho činnost v původním období skončila v roce 1993.",
+  "rok-od": 1981,
+  "rok-do": 1993,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1986,
+      "nazev": "Demo",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Demo 2",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Nikomu nevěř (Studio + Live)",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Radegast + Skimmed Live",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Otrávená generace",
+      "nosic": "MC"
+    },
+    {
+      "rok": 2021,
+      "nazev": "Demos 86/89",
+      "nosic": "LP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Radegast",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2637-radegast",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Historie kapely, původní období, vývoj sestavy, hudební směřování a dochované nahrávky."
+    },
+    {
+      "id": "S2",
+      "title": "Radegast",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=1937-Radegast",
+      "accessed_at": "2026-12-07",
+      "type": "database",
+      "notes": "Přehled členů s časovými obdobími a diskografie; uvádí aktivitu od roku 1981."
+    },
+    {
+      "id": "S3",
+      "title": "Radegast – Otrávená generace",
+      "publisher": "PHR Records",
+      "url": "https://phr.cz/radegast-otravena-generace/",
+      "accessed_at": "2026-12-07",
+      "type": "label_catalog",
+      "notes": "Historický text vydavatele a tracklist alba Otrávená generace."
+    },
+    {
+      "id": "S4",
+      "title": "Demos 86/89",
+      "publisher": "Papagájův hlasatel Records – Bandcamp",
+      "url": "https://papagajuvhlasatelrecords.bandcamp.com/album/demos-86-89",
+      "accessed_at": "2026-12-07",
+      "type": "label_catalog",
+      "notes": "Oficiální stránka vydavatele; potvrzuje kompilaci Demos 86/89 a vydání 7. 11. 2021."
+    },
+    {
+      "id": "S5",
+      "title": "Havířovsko-valmezská „Rytmická mládež“",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/80-leta/clanky/203-havirovsko-valmezska-rytmicka-mladez/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia_article",
+      "notes": "Kontext havířovské punk-hardcore scény a role Jiřího Prokše a vydavatelství Rytmická mládež."
+    },
+    {
+      "id": "S6",
+      "title": "Otrávená generace",
+      "publisher": "Supraphonline.cz",
+      "url": "https://www.supraphonline.cz/album/672076-otravena-generace",
+      "accessed_at": "2026-12-07",
+      "type": "label_catalog",
+      "notes": "Katalogová metadata alba; uvádí první vydání v roce 1992, dokončení nahrávky v roce 1991 a vydavatele PHR Records."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S6"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    }
+  }
+}
