@@ -1,0 +1,124 @@
+{
+  "id": "000007",
+  "name": "Rockfest 89",
+  "datum_od": "1989-xx-xx",
+  "datum_do": "1989-xx-xx",
+  "country": "CZ",
+  "city": null,
+  "venue_id": null,
+  "band_ids": [
+    "000002"
+  ],
+  "tour_id": null,
+  "date_claims": [
+    {
+      "date": "1989",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "ČT uvádí účast Masomlejnu na Rockfestu v roce 1989; přesné datum ani konkrétní místo festivalového vystoupení neuvádí."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Masomlejn",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Uvádí účast Masomlejnu na Rockfestu 1989."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
