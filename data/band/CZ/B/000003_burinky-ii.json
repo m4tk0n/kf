@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Ostravská punková kapela, která vznikla původně pod názvem Knedlík vzor 58. První koncert pod názvem Buřinky II odehrála 11. 12. 1988 v ostravském klubu Žalák, kde vystoupila před HNF a Masomlejnem.",
+  "description": "Ostravská punková kapela, která vznikla na konci roku 1987 původně pod názvem Knedlík vzor 58. První koncert odehrála 11. 12. 1988 v ostravském klubu Žalák; těsně před vystoupením přijala název Buřinky II a do sestavy přibyl zpěvák Rosťa Petřík. Původní etapa skončila rozpadem v roce 1995. Kolem roku 2006 navázala změněná sestava pod názvem Buřinky III; tato etapa skončila v roce 2019. V lednu 2025 se část sestavy znovu aktivovala a vrátila k názvu Buřinky II.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": "1988-12-11",
@@ -55,6 +55,24 @@
       "accessed_at": "2026-12-07",
       "type": "article",
       "notes": "Historie klubu Žalák; uvádí koncert HNF, Masomlejnu a Buřinek II dne 11. prosince 1988 a poslední koncert HNF."
+    },
+    {
+      "id": "S10",
+      "title": "Buřinky II",
+      "publisher": "ProjektPunk.cz – Encyklopedie československé alternativní scény",
+      "url": "https://www.projektpunk.cz/online/Burinky-II",
+      "accessed_at": "2026-12-07",
+      "type": "music_database",
+      "notes": "Uvádí období 1987–1995 a dochované nahrávky včetně Mrtvot (1990); u živých nahrávek rozlišuje roky a neznámá data."
+    },
+    {
+      "id": "S11",
+      "title": "Koncert Metal Punk United v Barráku byl unikátním setkáním dvou hudebních legend z Ostravy",
+      "publisher": "Ostravan.cz",
+      "url": "https://www.ostravan.cz/94850/koncert-metal-punk-united-v-barraku-byl-unikatnim-setkanim-dvou-hudebnich-legend-z-ostravy/",
+      "accessed_at": "2026-12-07",
+      "type": "concert_review",
+      "notes": "Novější koncertní reportáž potvrzuje vznik Buřinek II v roce 1987 a první koncert v Ostravě v roce 1988; popisuje současnou sestavu."
     }
   ],
   "field_verification": {
@@ -114,26 +132,35 @@
       "source_ids": [
         "S7",
         "S8",
-        "S9"
+        "S9",
+        "S4",
+        "S11"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
         "S7",
-        "S8"
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/rok-do": {
       "verified": true,
       "source_ids": [
+        "S7",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     },
     "/prvni koncert": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     },
     "/email": {
       "verified": false,
@@ -145,7 +172,10 @@
     },
     "/diskografie": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S9",
+        "S10"
+      ]
     },
     "/genres/0": {
       "verified": true,
