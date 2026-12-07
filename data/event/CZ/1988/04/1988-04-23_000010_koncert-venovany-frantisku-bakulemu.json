@@ -1,0 +1,160 @@
+{
+  "id": "000010",
+  "name": "Koncert věnovaný Františku Bakulému a jeho zpěváčkům",
+  "datum_od": "1988-04-23",
+  "datum_do": "1988-04-23",
+  "country": "CZ",
+  "city": "Jihlava",
+  "venue_id": null,
+  "band_ids": [
+    "000016",
+    "000018",
+    "000019",
+    "000020",
+    "000021"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zdařilá akce v Jihlavě – Koncert věnovaný Františku Bakulému a jeho zpěváčkům",
+      "publisher": "Voknoviny 1988/07 – digitalizát Scriptum / VONS",
+      "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_07_ocr.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source",
+      "notes": "Dobová reportáž uvádí 23. dubna téhož roku jihlavskou přehlídku a její účinkující."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988-04-23",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Dobová reportáž uvádí 23. 4. t.r.; číslo Voknovin je z roku 1988."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
