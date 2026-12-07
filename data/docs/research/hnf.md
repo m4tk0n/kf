@@ -35,7 +35,18 @@
 
 Poznámka: U položek označených „Neověřeno“ nebyl při prvním průchodu spolehlivě potvrzen fyzický nosič. V JSON je proto hodnota `nosic` nastavena na `null`. U položek s více formáty jsou v JSON jednotlivé nosiče vedeny samostatně.
 
-## Zpracovaná akce
+## Zpracované akce
+
+### 2. 11. 1985 – přehlídka punkových skupin, Zborná
+
+- Účinkující doložený v této fázi: Hrdinové nové fronty.
+- Další účinkující a přesné místo konání zatím nejsou ověřeny.
+
+### 4. 10. 1986 – 10 let punku
+
+- Účinkující doložený v této fázi: Hrdinové nové fronty.
+- Dochovaly se dva patnáctiminutové filmové záznamy koncertu.
+- Místo konání a další účinkující zatím nejsou ověřeni.
 
 ### 11. 12. 1988 – klub Žalák, Ostrava
 
@@ -46,8 +57,7 @@ Poznámka: U položek označených „Neověřeno“ nebyl při prvním průchod
 
 ## Další koncertní stopy k ověření
 
-- 2. 11. 1985 – přehlídka punkových skupin ve Zborné; účinkující mimo HNF zatím nezjištěni.
-- 4. 10. 1986 – akce 10 let punku; existují dva patnáctiminutové filmové záznamy. Místo a kompletní lineup je třeba ověřit.
+- U přehlídky ve Zborné a akce 10 let punku dohledat další účinkující a přesné místo konání.
 - 1987 – Rockfest; dohledat konkrétní ročník, termín, místo a lineup.
 - 1987 – Pakul; koncertní záznam „Reálný punk kontra reálný hnůj – Live in Pakul '87“.
 - 1988 – Rockfest 88, koncert „tvrdého jádra“.
