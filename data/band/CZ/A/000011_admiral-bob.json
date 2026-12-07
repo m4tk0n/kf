@@ -1,0 +1,139 @@
+{
+  "id": "000011",
+  "name": "Admirál Bob",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Jihlava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Jihlavská kapela, v níž Petr „Biafra“ Štěpán zpíval a hrál na bicí. Podle profilu na Bandzone vznikla v roce 1982; po personálních změnách koncertovala od jara 1983 a po zákazu vystupování a neúspěšném hledání baskytaristy se na jaře 1985 rozpadla. Petr Štěpán v ní působil souběžně s dalšími hudebními aktivitami a v roce 1985 z ní odešel před vznikem Hrdinů nové fronty (band ID 000001).",
+  "rok-od": 1982,
+  "rok-do": 1985,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Admirál Bob",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/admiralbob",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil uvádí založení v roce 1982, sestavu, koncertní činnost od jara 1983 a rozpad na jaře 1985."
+    },
+    {
+      "id": "S2",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Uvádí Admirál Bob jako předchozí jihlavskou kapelu Petra Štěpána, v níž zpíval a občas hrál na bicí."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Maglajz: Reportáž",
+      "publisher": "Punk.cz – přepis dobového fanzinu",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10574",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source_reprint",
+      "notes": "Dobová reportáž z 1. září 1985 dokládá hostování člena Admirálu Bob při vystoupení Sidolu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
