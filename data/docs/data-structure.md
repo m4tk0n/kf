@@ -63,9 +63,8 @@ ID je povinné i při známém kompletním datu. Neznámé části data se zapis
 | Rok, měsíc a den | `event/CZ/2026/05/2026-05-15_000001_nazev.json` |
 | Rok a měsíc | `event/CZ/2026/05/2026-05-xx_000001_nazev.json` |
 | Pouze rok | `event/CZ/2026/xx/2026-xx-xx_000001_nazev.json` |
-| Datum neznámé | `event/CZ/xxxx/xx/xxxx-xx-xx_000001_nazev.json` |
+| Datum neznámé | `event/CZ/xxxx/xxxx-xx-xx_000001_nazev.json` |
 
-Poznámka: u neznámého roku je měsícová složka `xx`, aby odpovídala neznámému měsíci v názvu souboru.
 
 ## Tour – turné
 
