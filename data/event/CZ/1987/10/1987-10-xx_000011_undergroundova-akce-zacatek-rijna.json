@@ -1,0 +1,222 @@
+{
+  "id": "000011",
+  "name": "Undergroundová akce – začátek října 1987",
+  "datum_od": "1987-10-xx",
+  "datum_do": "1987-10-xx",
+  "country": "CZ",
+  "city": null,
+  "venue_id": null,
+  "band_ids": [
+    "000015",
+    "000001",
+    "000022",
+    "000023",
+    "000004",
+    "000024",
+    "000025",
+    "000026",
+    "000027"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Nič se neděje? – reportáž z undergroundových akcí",
+      "publisher": "Voknoviny 1988/07 – digitalizát Scriptum / VONS",
+      "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_07_ocr.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source",
+      "notes": "Dobová reportáž v části „Začátek října“ popisuje koncertní akci a uvádí vystoupení devíti skupin."
+    },
+    {
+      "id": "S2",
+      "title": "Česká nová vlna v rockové hudbě a politika přestavby 1986–1989",
+      "publisher": "Akademická studie – Academia.edu",
+      "url": "https://www.academia.edu/44448355/%C4%8Cesk%C3%A1_nov%C3%A1_vlna_v_rockov%C3%A9_hudb%C4%9B_a_politika_p%C5%99estavby_1986_1989",
+      "accessed_at": "2026-12-08",
+      "type": "academic_study",
+      "notes": "Identifikuje první z popsaných akcí jako začátek října 1987 a přepisuje lineup včetně názvu Houpací křeslo."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1987-10",
+      "precision": "month",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Voknoviny uvádějí „Začátek října“; akademická studie klade tuto akci na začátek října 1987. Přesný den a místo nejsou zjištěny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
