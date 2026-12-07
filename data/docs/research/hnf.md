@@ -26,6 +26,8 @@
 | 1988 | Nová drákulománia | MC | Demo, nahráno v srpnu 1988 |
 | 1991 | Válečný území | LP | Výběr demo a koncertních nahrávek |
 | 2008 | Na barikádách z popelnic 1985–1988 | 3×CD | Kompilace pěti dem; Monitor/EMI |
+| 2017 | Válka | 2×LP | Reedice prvního dema u PHR Records |
+| 2021 | Obyčejní hrdinové | 2×LP | Kompletní remasterovaná reedice druhého dema |
 | 2021 | Když se bombardéry vracejí | CD, LP | Nové studiové nahrávky původních skladeb |
 | 2023 | Punk a pogo (Live in Rockfest 87) | LP | Koncertní záznam z Rockfestu 1987 |
 | 2023 | Dům na demolici / Hororový věk | CD, LP | Reedice obou nahrávek |
@@ -63,5 +65,7 @@ Poznámka: U položek označených „Neověřeno“ nebyl při prvním průchod
 8. Indies.eu, Punk a pogo (Live in Rockfest 87): https://www.indies.eu/alba/6439/punk-a-pogo-live-in-rockfest-87-lp/
 9. Indies.eu, Dům na demolici / Hororový věk: https://www.indies.eu/alba/6438/dum-na-demolici-hororovy-vek/
 10. Indies.eu, Nová Drákulomania: https://www.indies.eu/alba/7610/nova-drakulomania/
-11. Magazín Patriot, historie klubu Žalák a koncert 11. 12. 1988: https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti
-12. Buřinky II, oficiální web – historie kapely: https://www.burinky2.cz/
+11. PHR Records, Válka (2×LP, reedice): https://phr.cz/hrdinove-nove-fronty-valka.htm
+12. Martinus, Obyčejní hrdinové (2×LP, 2021): https://www.martinus.cz/29067-hrdinove-nove-fronty-obycejni-hrdinove-lp/hudba
+13. Magazín Patriot, historie klubu Žalák a koncert 11. 12. 1988: https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti
+14. Buřinky II, oficiální web – historie kapely: https://www.burinky2.cz/
