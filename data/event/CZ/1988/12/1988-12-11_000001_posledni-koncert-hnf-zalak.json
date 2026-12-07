@@ -39,6 +39,24 @@
       "accessed_at": "2026-12-07",
       "type": "primary_web",
       "notes": "Vlastní historie kapely; původní název Knedlík vzor 58, vznik v Ostravě, sestava a vystoupení v Žaláku v prosinci 1988 s HNF a Masomlejnem."
+    },
+    {
+      "id": "S8",
+      "title": "Když jsem hrál střepem z flašky, máničky utíkaly, vypráví legenda punku",
+      "publisher": "iDNES.cz",
+      "url": "https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv",
+      "accessed_at": "2026-12-07",
+      "type": "interview",
+      "notes": "Rozhovor s Petrem Štěpánem potvrzuje poslední koncert HNF v Ostravě v prosinci 1988."
+    },
+    {
+      "id": "S9",
+      "title": "To svět se posral. Hrdinové nové fronty jsou stále aktuální.",
+      "publisher": "Hudební knihovna.cz",
+      "url": "https://www.hudebniknihovna.cz/to-svet-se-posral-hrdinove-nove-fronty-jsou-stale-aktualni-.html",
+      "accessed_at": "2026-12-07",
+      "type": "article",
+      "notes": "Potvrzuje poslední koncert HNF v Ostravě v roce 1988 a identifikuje jej jako záznam vydaný na druhém CD kompletu."
     }
   ],
   "field_verification": {
@@ -116,6 +134,112 @@
         "S4",
         "S7"
       ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S8",
+        "S9"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/date_claims/2/date": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/date_claims/2/precision": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/date_claims/2/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/date_claims/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
     }
-  }
+  },
+  "date_claims": [
+    {
+      "date": "1988-12-11",
+      "precision": "day",
+      "source_ids": [
+        "S4"
+      ],
+      "notes": "Magazín PATRIOT uvádí konkrétní datum koncertu HNF, Masomlejnu a Buřinek II v Žaláku."
+    },
+    {
+      "date": "1988-12",
+      "precision": "month",
+      "source_ids": [
+        "S8"
+      ],
+      "notes": "Petr Štěpán v rozhovoru potvrzuje poslední koncert v Ostravě v prosinci 1988."
+    },
+    {
+      "date": "1988",
+      "precision": "year",
+      "source_ids": [
+        "S9"
+      ],
+      "notes": "Retrospektivní článek uvádí poslední koncert v Ostravě v roce 1988."
+    }
+  ]
 }
