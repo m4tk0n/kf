@@ -1,0 +1,136 @@
+{
+  "id": "000010",
+  "name": "Sidol",
+  "genres": [
+    "new wave"
+  ],
+  "country": "CZ",
+  "city": "Jihlava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Jihlavská novovlnná skupina, kterou založil Pavel Štěpán s Bedřichem Musilem a Leošem Kosteleckým. Kapela složila přibližně deset skladeb a vystupovala na hudebních přehlídkách, mimo jiné na jihlavské přehlídce Politická píseň. V roce 1985 se její členové rozešli; Pavel Štěpán a Leoš Kostelecký následně vytvořili s Petrem Štěpánem jednorázovou sestavu Vylízaný palice a poté Hrdiny nové fronty (band ID 000001).",
+  "rok-od": null,
+  "rok-do": 1985,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pavel Štěpán (1967)",
+      "publisher": "Paměť národa",
+      "url": "https://www.memoryofnations.eu/en/stepan-pavel-20260719-0",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Pavel Štěpán popisuje založení Sidolu s Bedřichem Musilem a Leošem Kosteleckým, jeho novovlnný charakter a vystoupení na jihlavské přehlídce Politická píseň."
+    },
+    {
+      "id": "S2",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Uvádí Sidol jako jednu ze dvou kapel, jejichž rozpad v roce 1985 předcházel vzniku HNF; Pavel Štěpán a Leoš Kostelecký hráli v Sidolu."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Maglajz: Reportáž",
+      "publisher": "Punk.cz – přepis dobového fanzinu",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10574",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source_reprint",
+      "notes": "Dobová reportáž z 1. září 1985 dokládá vystoupení Sidolu na festivalu v Pečičkách."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
