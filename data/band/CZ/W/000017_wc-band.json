@@ -1,0 +1,165 @@
+{
+  "id": "000017",
+  "name": "WC Band",
+  "genres": [
+    "psychedelic rock",
+    "new wave",
+    "funk"
+  ],
+  "country": "CZ",
+  "city": "Jihlava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Jihlavská undergroundová skupina založená kolem roku 1972. První vystoupení odehrála v roce 1973 na maškarním bále v Jihlavě. V polovině 70. let hrála mimo jiné v klubovně spolku neslyšících v centru Jihlavy, kde pořádala neoficiální večírky. V dalších letech vystupovala na undergroundových akcích v Plačkově, Žabčicích, Lipnici nad Sázavou a Stříteži u Dobronína. V roce 1983 se umístila na třetím místě celostátního Beatsalonu. Pod názvem The Park a se změněnou sestavou se v první polovině 80. let věnovala nové vlně; dochovaly se nahrávky „The Park ’83–’84“ a „The Park 1985“. V roce 1986 působil v sestavě také Pavel Štěpán (bicí), současně člen Hrdinů nové fronty (band ID 000001); skupina tehdy používala krycí název Modré oči. V 90. letech se vrátila k názvu WC Band.",
+  "rok-od": 1972,
+  "rok-do": 1996,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": "1983–1984",
+      "nazev": "The Park ’83–’84",
+      "nosic": "audio záznam"
+    },
+    {
+      "rok": 1985,
+      "nazev": "The Park 1985",
+      "nosic": "audio záznam"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "WC Band",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/3980-wc-band/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Historie kapely 1972–1996, první vystoupení 1973 v Jihlavě, koncerty v klubovně neslyšících, Plačkově, Žabčicích, Lipnici a Stříteži; období The Park a sestava s Pavlem Štěpánem v roce 1986."
+    },
+    {
+      "id": "S2",
+      "title": "Českomoravská Vysočina (moravská část)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/clanky/224-ceskomoravska-vysocina-moravska-cast/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_article",
+      "notes": "Regionální přehled jihlavské undergroundové scény; řadí WC Band mezi místní podzemní soubory."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": false
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": false
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": false
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": false
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": false
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": false
+    },
+    "/url_logo": {
+      "verified": true,
+      "source_ids": false
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": true
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": true
+    }
+  }
+}
