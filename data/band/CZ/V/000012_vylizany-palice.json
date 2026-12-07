@@ -1,0 +1,156 @@
+{
+  "id": "000012",
+  "name": "Vylízaný palice",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Jednorázová punková sestava vzniklá v roce 1985 z hudebníků Sidolu a Admirálu Bob. Pod názvem Vylízaný palice vystoupili bratři Petr a Pavel Štěpánovi a Leoš Kostelecký; dobová reportáž uvádí dvě odehrané skladby na festivalu punkové kultury v Pečičkách dne 1. září 1985. Po této koncertní epizodě se sestava přejmenovala na Hrdinové nové fronty (band ID 000001). Pozdější vzpomínkový profil Pavla Štěpána klade jednorázové vystoupení do Henčova; tuto odlišnou lokalizaci zatím nelze bezpečně ztotožnit s doloženým festivalem v Pečičkách.",
+  "rok-od": 1985,
+  "rok-do": 1985,
+  "prvni koncert": "1985-09-01",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punk Maglajz: Reportáž",
+      "publisher": "Punk.cz – přepis dobového fanzinu",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10574",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source_reprint",
+      "notes": "Dobová reportáž výslovně datuje festival v Pečičkách na 1. září 1985 a popisuje závěrečné vystoupení Vylízaných palic se dvěma skladbami."
+    },
+    {
+      "id": "S2",
+      "title": "XIII. století – 15 let Bratrstva vlkodlaka, část 1",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/2438/xiii--stoleti--15-let-bratrstva-vlkodlaka---cast-1-/",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Uvádí, že bratři Štěpánovi a Leoš Kostelecký vystoupili pod názvem Vylízaný palice v září 1985 na jediném koncertu; následně se název změnil na Hrdinové nové fronty."
+    },
+    {
+      "id": "S3",
+      "title": "Pavel Štěpán (1967)",
+      "publisher": "Paměť národa",
+      "url": "https://www.memoryofnations.eu/en/stepan-pavel-20260719-0",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Vzpomínkový profil popisuje jednorázové vystoupení Vylízaných palic v Henčově v roce 1985 a následný vznik HNF; lokalizace se liší od dobové reportáže z Pečiček."
+    },
+    {
+      "id": "S4",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Uvádí krátké předpremiérové vystoupení pod názvem Vylízaný palice v září 1985."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
