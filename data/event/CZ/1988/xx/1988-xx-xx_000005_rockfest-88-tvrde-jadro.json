@@ -7,7 +7,8 @@
   "city": null,
   "venue_id": null,
   "band_ids": [
-    "000001"
+    "000001",
+    "000002"
   ],
   "tour_id": null,
   "date_claims": [
@@ -15,9 +16,10 @@
       "date": "1988",
       "precision": "year",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
-      "notes": "Česká televize uvádí vystoupení HNF v rámci koncertu „Tvrdé jádro“ na Rockfestu 1988; přesné datum ani místo v rámci festivalu v profilu neuvádí."
+      "notes": "ČT dokládá vystoupení HNF v rámci koncertu Tvrdé jádro na Rockfestu 1988 a účast Masomlejnu na pražském Rockfestu 1988; přesný den není doložen."
     }
   ],
   "sources": [
@@ -29,6 +31,15 @@
       "accessed_at": "2026-12-07",
       "type": "encyclopedia",
       "notes": "Uvádí vystoupení HNF v rámci koncertu „Tvrdé jádro“ na Rockfestu 1988; přesné datum a město samostatně neuvádí."
+    },
+    {
+      "id": "S2",
+      "title": "Masomlejn",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Uvádí velký ohlas Masomlejnu na pražském Rockfestu v roce 1988."
     }
   ],
   "field_verification": {
@@ -71,7 +82,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -105,7 +117,8 @@
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0/source_ids/0": {
@@ -118,6 +131,18 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
