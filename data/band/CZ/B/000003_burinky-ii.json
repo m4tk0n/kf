@@ -18,5 +18,134 @@
   "prvni koncert": "1988-12-11",
   "email": null,
   "url_logo": null,
-  "diskografie": []
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S7",
+      "title": "Historie",
+      "publisher": "Buřinky II – oficiální web",
+      "url": "https://www.burinky2.cz/",
+      "accessed_at": "2026-12-07",
+      "type": "primary_web",
+      "notes": "Vlastní historie kapely; původní název Knedlík vzor 58, vznik v Ostravě, sestava a vystoupení v Žaláku v prosinci 1988 s HNF a Masomlejnem."
+    },
+    {
+      "id": "S8",
+      "title": "Buřinky ll",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2682-burinky-ll/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Profil Buřinek II, období 1987–1995 a původní sestava."
+    },
+    {
+      "id": "S9",
+      "title": "Buřinky II",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5549",
+      "accessed_at": "2026-12-07",
+      "type": "database",
+      "notes": "Doplňující historický profil kapely; sekundární zdroj."
+    },
+    {
+      "id": "S4",
+      "title": "Žalák: Kdysi knajpa ockerů, dnes ji drží mariánskohorští patrioti a štamgasti",
+      "publisher": "Magazín PATRIOT",
+      "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
+      "accessed_at": "2026-12-07",
+      "type": "article",
+      "notes": "Historie klubu Žalák; uvádí koncert HNF, Masomlejnu a Buřinek II dne 11. prosince 1988 a poslední koncert HNF."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S7",
+        "S8"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S7",
+        "S8"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S7",
+        "S8"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S7",
+        "S8"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S8",
+        "S9"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
 }
