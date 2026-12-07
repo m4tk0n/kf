@@ -1,0 +1,137 @@
+{
+  "id": "000006",
+  "name": "Mixuláš 86",
+  "datum_od": "1986-xx-xx",
+  "datum_do": "1986-xx-xx",
+  "country": "CZ",
+  "city": "Olomouc",
+  "venue_id": null,
+  "band_ids": [
+    "000002"
+  ],
+  "tour_id": null,
+  "date_claims": [
+    {
+      "date": "1986",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "ČT uvádí koncertní premiéru Masomlejnu na konci roku 1986 na akci Mixuláš v olomouckém S-klubu; přesný den ani měsíc neuvádí."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Masomlejn",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Uvádí koncertní premiéru Masomlejnu na konci roku 1986 na akci Mixuláš v olomouckém S-klubu."
+    },
+    {
+      "id": "S2",
+      "title": "Z Valmezu na Hanou",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/80-leta/clanky/205-z-valmezu-na-hanu/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia_article",
+      "notes": "Potvrzuje, že olomoucký S-klub pořádal přehlídky Mixuláš od roku 1986."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
