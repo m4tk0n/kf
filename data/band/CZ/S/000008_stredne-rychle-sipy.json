@@ -1,0 +1,142 @@
+{
+  "id": "000008",
+  "name": "Středně rychlé šípy",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Havířov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Havířovská punková skupina vzniklá přibližně v roce 1985 v okruhu hudebníků kolem hospody Tiskárna. Sestavu tvořili Luboš „Hubert“ Niesner (zpěv), Oldřich „Medvídek“ Juran (baskytara), Kláda (kytara) a Pavel „Mladý Ďábel“ Pavlica (bicí). V září 1986 natočila sedmipísňové demo, které pořídil Jiří „Bobeš“ Prokš; doprovodné sbory nazpívali členové Radegastu a Klece. Po nahrávání se skupina rozešla.",
+  "rok-od": 1985,
+  "rok-do": 1986,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1986,
+      "nazev": "Demo (sedm písní)",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Středně rychlé šípy",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2685-stredne-rychle-sipy/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Období 1985–1986, město, sestava, vznik kapely, sedmipísňové demo natočené v září 1986 a rozpad po nahrávání."
+    },
+    {
+      "id": "S2",
+      "title": "Havířovsko-valmezská „Rytmická mládež“",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/80-leta/clanky/203-havirovsko-valmezska-rytmicka-mladez/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia_article",
+      "notes": "Zařazuje Středně rychlé šípy do havířovské punkové scény a propojuje je s kapelami Klec a IQ:60."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
