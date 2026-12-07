@@ -9,5 +9,44 @@
   "band_ids": [
     "000000"
   ],
-  "tour_id": null
+  "tour_id": null,
+  "sources": [],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
 }
