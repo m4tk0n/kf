@@ -59,119 +59,182 @@
   "field_verification": {
     "/id": {
       "verified": true,
-      "source_ids": true
+      "source_ids": []
     },
     "/name": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/genres": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/country": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/city": {
       "verified": true,
-      "source_ids": true
-    },
-    "/urls": {
-      "verified": true,
-      "source_ids": true
-    },
-    "/urls/web": {
-      "verified": true,
-      "source_ids": false
-    },
-    "/urls/bandzone": {
-      "verified": true,
-      "source_ids": false
-    },
-    "/urls/facebook": {
-      "verified": true,
-      "source_ids": false
-    },
-    "/urls/spotify": {
-      "verified": true,
-      "source_ids": false
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/description": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/rok-od": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/rok-do": {
       "verified": true,
-      "source_ids": true
-    },
-    "/prvni koncert": {
-      "verified": true,
-      "source_ids": false
-    },
-    "/email": {
-      "verified": true,
-      "source_ids": false
-    },
-    "/url_logo": {
-      "verified": true,
-      "source_ids": false
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/diskografie": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
     },
     "/genres/0": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/genres/1": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/diskografie/0/rok": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/diskografie/0/nazev": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/diskografie/0/nosic": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/diskografie/1/rok": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/diskografie/1/nazev": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/diskografie/1/nosic": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/diskografie/2/rok": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/diskografie/2/nazev": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/diskografie/2/nosic": {
       "verified": true,
-      "source_ids": true
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   }
 }
