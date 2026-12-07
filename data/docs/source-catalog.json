@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "description": "Centrální katalog online pramenů a výzkumných portálů pro K&F. Před novým hledáním nejprve projít tento soubor; při nalezení dalšího relevantního archivu nebo zdroje přidat položku. Jednotlivé záznamy kapel a akcí si nadále uchovávají vlastní konkrétní citace v poli sources.",
+  "last_reviewed": "2026-12-08",
+  "sources": [
+    {
+      "id": "SRC001",
+      "name": "Voknoviny",
+      "url": "https://www.vons.cz/voknoviny",
+      "type": "primary_source_archive",
+      "coverage": "1987–1990",
+      "focus": [
+        "underground",
+        "koncerty",
+        "festivaly",
+        "místní scény",
+        "represivní zásahy"
+      ],
+      "notes": "Kompletní digitální verze samizdatového bulletinu; přednostně procházet jednotlivá čísla a OCR."
+    },
+    {
+      "id": "SRC002",
+      "name": "Vokno",
+      "url": "https://www.vons.cz/vokno",
+      "type": "primary_source_archive",
+      "coverage": "1979–1989",
+      "focus": [
+        "underground",
+        "koncerty",
+        "druhá kultura",
+        "samizdat"
+      ],
+      "notes": "Digitalizovaný samizdatový časopis."
+    },
+    {
+      "id": "SRC003",
+      "name": "Scriptum – digitální knihovna",
+      "url": "https://scriptum.cz/cs/periodika",
+      "type": "digital_library",
+      "coverage": "různá období",
+      "focus": [
+        "samizdat",
+        "fanziny",
+        "underground",
+        "periodika"
+      ],
+      "notes": "Rozcestník digitalizovaných periodik a OCR. Obsahuje mimo jiné Voknoviny, Vokno a Mašurkovské podzemné."
+    },
+    {
+      "id": "SRC004",
+      "name": "Oslí uši",
+      "url": "https://scriptum.cz/cs/periodika/masurkovske-podzemne",
+      "type": "primary_source_fanzine_reference",
+      "coverage": "1989–1990",
+      "focus": [
+        "punk",
+        "hardcore",
+        "fanzin",
+        "regionální scény"
+      ],
+      "notes": "Stránka Mašurkovského podzemného uvádí Oslí uši (3 čísla) a jejich spojení s MP v roce 1992. Samostatný kompletní digitální archiv Oslích uší zatím není ověřen."
+    },
+    {
+      "id": "SRC005",
+      "name": "Mašurkovské podzemné",
+      "url": "https://scriptum.cz/cs/periodika/masurkovske-podzemne",
+      "type": "primary_source_archive",
+      "coverage": "od konce 80. let do 2003",
+      "focus": [
+        "punk",
+        "underground",
+        "koncerty",
+        "regionální scény",
+        "fanziny"
+      ],
+      "notes": "Důležitý moravský samizdat; obsahuje také odkazy na Oslí uši a další archivní materiály."
+    },
+    {
+      "id": "SRC006",
+      "name": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/",
+      "type": "secondary_source",
+      "coverage": "zejména 50.–90. léta",
+      "focus": [
+        "kapely",
+        "členové",
+        "koncerty",
+        "regionální scény",
+        "diskografie",
+        "samizdaty"
+      ],
+      "notes": "Rozsáhlá encyklopedie české rockové, punkové a undergroundové scény. Používat také články a regionální přehledy."
+    },
+    {
+      "id": "SRC007",
+      "name": "Punk Maglajz – přehled samizdatů a nahrávek",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/80-leta/punk-hardcore/clanky/196-samizdaty-a-nahravky-druha-polovina-80-let/",
+      "type": "secondary_source",
+      "coverage": "druhá polovina 80. let",
+      "focus": [
+        "punk",
+        "hardcore",
+        "fanziny",
+        "kazety"
+      ],
+      "notes": "Článek ČT popisuje mimo jiné Oslí uši, Punk Maglajz a Šot."
+    },
+    {
+      "id": "SRC008",
+      "name": "Paměť národa",
+      "url": "https://www.pametnaroda.cz/",
+      "type": "oral_history_archive",
+      "coverage": "20. století až současnost",
+      "focus": [
+        "pamětníci",
+        "kapely",
+        "koncerty",
+        "underground",
+        "lokální historie"
+      ],
+      "notes": "Vzpomínky pamětníků; vždy rozlišovat vzpomínkový údaj od dobového dokladu a ověřovat rozpory."
+    },
+    {
+      "id": "SRC009",
+      "name": "Ústav pro studium totalitních režimů",
+      "url": "https://www.ustrcr.cz/",
+      "type": "research_archive",
+      "coverage": "zejména období komunistického režimu",
+      "focus": [
+        "underground",
+        "státní bezpečnost",
+        "represivní zásahy",
+        "regionální scény",
+        "archivní dokumenty"
+      ],
+      "notes": "Odborné studie, edice dokumentů a výzkumy neoficiální kultury."
+    },
+    {
+      "id": "SRC010",
+      "name": "Libri prohibiti",
+      "url": "https://www.libpro.cz/",
+      "type": "archive_library",
+      "coverage": "20. století",
+      "focus": [
+        "samizdat",
+        "fanziny",
+        "periodika",
+        "osobní fondy"
+      ],
+      "notes": "Knihovna uchovávající samizdatová periodika; důležitá pro dohledávání fyzických čísel a fondů."
+    },
+    {
+      "id": "SRC011",
+      "name": "Fobiazine",
+      "url": "https://www.fobiazine.net/",
+      "type": "music_zine",
+      "coverage": "současnost a retrospektivy",
+      "focus": [
+        "punk",
+        "hardcore",
+        "metal",
+        "rozhovory",
+        "recenze",
+        "historie kapel"
+      ],
+      "notes": "Doplňkový zdroj; u historických tvrzení ověřovat původní citace."
+    },
+    {
+      "id": "SRC012",
+      "name": "Punk.cz",
+      "url": "https://www.punk.cz/",
+      "type": "music_archive",
+      "coverage": "historie punku a současnost",
+      "focus": [
+        "punk",
+        "kapely",
+        "diskografie",
+        "historie scény"
+      ],
+      "notes": "Používat jako sekundární rozcestník a ověřovat informace z dalších pramenů."
+    },
+    {
+      "id": "SRC013",
+      "name": "Magazín Patriot",
+      "url": "https://www.patriotmagazin.cz/",
+      "type": "regional_media",
+      "coverage": "současnost a retrospektivy",
+      "focus": [
+        "regionální historie",
+        "koncerty",
+        "kapely",
+        "pamětníci"
+      ],
+      "notes": "Regionální články a vzpomínky; důležité pro lokální události."
+    },
+    {
+      "id": "SRC014",
+      "name": "iDNES.cz",
+      "url": "https://www.idnes.cz/",
+      "type": "news_archive",
+      "coverage": "současnost a retrospektivy",
+      "focus": [
+        "rozhovory",
+        "kapely",
+        "pamětníci",
+        "historie koncertů"
+      ],
+      "notes": "Doplňkový zdroj rozhovorů a retrospektiv; citovat konkrétní článek, ne pouze domovskou stránku."
+    },
+    {
+      "id": "SRC015",
+      "name": "Fanziny a samizdaty – Moravská zemská knihovna",
+      "url": "https://www.mzk.cz/",
+      "type": "library_research",
+      "coverage": "historické fondy",
+      "focus": [
+        "samizdat",
+        "punkové fanziny",
+        "bibliografie",
+        "regionální tisk"
+      ],
+      "notes": "Bibliografické a odborné materiály k samizdatu; vhodné pro ověřování existence, datace a vydavatelů periodik."
+    },
+    {
+      "id": "SRC016",
+      "name": "Guerilla Records – Mašurkovské podzemné",
+      "url": "https://www.guerilla.cz/masurky/historie-news.htm",
+      "type": "publisher_archive",
+      "coverage": "od 90. let, retrospektivy 80. let",
+      "focus": [
+        "underground",
+        "fanziny",
+        "vydavatelé",
+        "kapely",
+        "archivní nahrávky"
+      ],
+      "notes": "Historie vydavatelství a časopisu; uvádí také spolupráci Rostislava Bezděka/Oslí uši."
+    },
+    {
+      "id": "SRC017",
+      "name": "Fobia / lokální hudební archivy a rozhovory",
+      "url": "https://www.fobiazine.net/",
+      "type": "music_zine",
+      "coverage": "různá období",
+      "focus": [
+        "regionální punk",
+        "hardcore",
+        "kapely",
+        "rozhovory"
+      ],
+      "notes": "Doplňkový zdroj pro dohledávání návazností a pamětníků."
+    },
+    {
+      "id": "SRC018",
+      "name": "České diplomové a odborné práce – Theses.cz",
+      "url": "https://theses.cz/",
+      "type": "academic_repository",
+      "coverage": "moderní odborné práce o historii",
+      "focus": [
+        "underground",
+        "regionální scény",
+        "samizdat",
+        "kapely",
+        "koncerty"
+      ],
+      "notes": "Hledat konkrétní názvy kapel, obcí, klubů a pamětníků; citovat přesnou práci a stranu."
+    },
+    {
+      "id": "SRC019",
+      "name": "VONS – Výbor na obranu nespravedlivě stíhaných",
+      "url": "https://www.vons.cz/",
+      "type": "document_archive",
+      "coverage": "zejména 70.–90. léta",
+      "focus": [
+        "represivní zásahy",
+        "policie",
+        "soudy",
+        "underground",
+        "samizdat"
+      ],
+      "notes": "Dokumenty a chronologie represí; užitečné pro kontext koncertů a zásahů."
+    },
+    {
+      "id": "SRC020",
+      "name": "Concert Archives",
+      "url": "https://www.concertarchives.org/",
+      "type": "concert_database",
+      "coverage": "různá období",
+      "focus": [
+        "koncerty",
+        "data",
+        "místa",
+        "line-up"
+      ],
+      "notes": "Pomocný databázový zdroj. U historických koncertů považovat za neověřený, dokud není podpořen dobovým pramenem."
+    },
+    {
+      "id": "SRC021",
+      "name": "Hudební knihovna",
+      "url": "https://www.hudebniknihovna.cz/",
+      "type": "music_reference",
+      "coverage": "různá období",
+      "focus": [
+        "alba",
+        "diskografie",
+        "nahrávky",
+        "kapely"
+      ],
+      "notes": "Doplňkový zdroj pro diskografii a vydání."
+    },
+    {
+      "id": "SRC022",
+      "name": "Indies Scope",
+      "url": "https://www.indies.eu/",
+      "type": "label_catalog",
+      "coverage": "současnost a reedice",
+      "focus": [
+        "reedice",
+        "alba",
+        "diskografie",
+        "vydavatelé"
+      ],
+      "notes": "Používat pro ověřování vydání, reedicí a katalogových údajů."
+    },
+    {
+      "id": "SRC023",
+      "name": "Radio Prague International",
+      "url": "https://cesky.radio.cz/",
+      "type": "media_archive",
+      "coverage": "moderní články a retrospektivy",
+      "focus": [
+        "samizdat",
+        "underground",
+        "historie médií"
+      ],
+      "notes": "Sekundární články a historické souvislosti."
+    }
+  ],
+  "research_rules": [
+    "Před zahájením dalšího webového hledání projít tento katalog a využít známé portály i jejich interní vyhledávání.",
+    "U každého konkrétního tvrzení ukládat do záznamu přesnou URL článku, čísla periodika nebo dokumentu; katalogový odkaz nenahrazuje citaci konkrétního pramene.",
+    "Upřednostňovat dobové primární prameny (fanziny, samizdat, plakáty, letáky, policejní a archivní dokumenty, dobový tisk).",
+    "Vzpomínky, rozhovory, databáze koncertů a moderní články používat jako sekundární zdroje a ověřovat jejich tvrzení.",
+    "Při každém novém relevantním nálezu katalog průběžně rozšiřovat; neověřené nebo nedostupné archivy označit v notes."
+  ]
+}
