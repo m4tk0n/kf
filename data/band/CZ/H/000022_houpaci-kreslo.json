@@ -1,0 +1,141 @@
+{
+  "id": "000022",
+  "name": "Houpací křeslo",
+  "genres": [],
+  "country": "CZ",
+  "city": "Hradec Králové",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Východočeská undergroundová skupina spojená s Hradcem Králové. Vystoupila na neoficiální undergroundové akci na začátku října 1987 po boku Závodničky 5, HNF, Mrtvé dlažby, Radegastu, Prdel Páně, Oscar Bandu, MCH Bandu a Hudebního hluchu. Luděk Pucholt je doložen jako zakladatel skupiny; Paměť národa uvádí, že Houpací křeslo vystupovalo na neoficiálních setkáních mladých lidí odmítajících režimní kulturu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Nič se neděje? – reportáž z undergroundových akcí",
+      "publisher": "Voknoviny 1988/07 – digitalizát Scriptum / VONS",
+      "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_07_ocr.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source",
+      "notes": "Dobová reportáž v části „Začátek října“ zachycuje vystoupení Závodničky 5, HNF, Houpacího křesla, Mrtvé dlažby, Radegastu, Prdel Páně, Oscar Bandu, MCH Bandu a Hudebního hluchu."
+    },
+    {
+      "id": "S2",
+      "title": "Luděk Pucholt (1963)",
+      "publisher": "Paměť národa / ÚSTR",
+      "url": "https://www.pametnaroda.cz/cs/pucholt-ludek-0",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_biography",
+      "notes": "Medailon uvádí, že Luděk Pucholt založil Houpací křeslo a skupina vystupovala na neoficiálních setkáních."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
