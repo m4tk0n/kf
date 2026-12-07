@@ -253,6 +253,24 @@
       "accessed_at": "2026-12-07",
       "type": "label_catalog",
       "notes": "Katalog Warner Music: potvrzuje reedici Dům na demolici & Hororový věk vydanou 9. 6. 2023; eviduje CD i 2×LP variantu."
+    },
+    {
+      "id": "S14",
+      "title": "Když se bombardéry vracejí (CD)",
+      "publisher": "Supraphonline.cz",
+      "url": "https://www.supraphonline.cz/album/660092-kdyz-se-bombardery-vraceji/cd",
+      "accessed_at": "2026-12-07",
+      "type": "label_catalog",
+      "notes": "Katalog Warner Music: potvrzuje vydání CD Když se bombardéry vracejí dne 12. 11. 2021 a uvádí jeho osm skladeb."
+    },
+    {
+      "id": "S15",
+      "title": "Dům na demolici & Hororový věk (2×LP)",
+      "publisher": "Supraphonline.cz",
+      "url": "https://www.supraphonline.cz/album/756712-dum-na-demolici-hororovy-vek/lp",
+      "accessed_at": "2026-12-07",
+      "type": "label_catalog",
+      "notes": "Katalog Warner Music: potvrzuje vydání 2×LP Dům na demolici & Hororový věk dne 9. 6. 2023."
     }
   ],
   "field_verification": {
@@ -667,10 +685,8 @@
       ]
     },
     "/diskografie/14/rok": {
-      "verified": true,
-      "source_ids": [
-        "S12"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/diskografie/14/nazev": {
       "verified": true,
@@ -687,19 +703,19 @@
     "/diskografie/15/rok": {
       "verified": true,
       "source_ids": [
-        "S11"
+        "S14"
       ]
     },
     "/diskografie/15/nazev": {
       "verified": true,
       "source_ids": [
-        "S11"
+        "S14"
       ]
     },
     "/diskografie/15/nosic": {
       "verified": true,
       "source_ids": [
-        "S11"
+        "S14"
       ]
     },
     "/diskografie/16/rok": {
@@ -753,19 +769,19 @@
     "/diskografie/19/rok": {
       "verified": true,
       "source_ids": [
-        "S13"
+        "S15"
       ]
     },
     "/diskografie/19/nazev": {
       "verified": true,
       "source_ids": [
-        "S13"
+        "S15"
       ]
     },
     "/diskografie/19/nosic": {
       "verified": true,
       "source_ids": [
-        "S13"
+        "S15"
       ]
     },
     "/diskografie/20/rok": {
