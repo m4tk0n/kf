@@ -32,6 +32,16 @@ band/CZ/S/000001_sps.json
 band/CZ/#/000002_111-pivni-perut.json
 ```
 
+### Rozlišení kapel se stejným názvem
+
+Několik různých kapel může používat stejný název (například Selfish nebo Fosgen). Samotný název proto není dostatečný pro určení, zda jde o stejnou kapelu.
+
+- `rok-od` zaznamenává rok vzniku kapely.
+- `prvni koncert` zaznamenává datum jejího prvního koncertu.
+- Tyto údaje slouží mimo jiné k rozlišení kapel se stejným názvem a k zabránění jejich nechtěnému sloučení do jednoho záznamu.
+- Při identifikaci je vhodné porovnat také zemi, město a případně členy kapely.
+- Rok vzniku ani datum prvního koncertu nenahrazují jedinečné ID kapely; každá odlišná kapela má vlastní ID.
+
 ## Venue – místa konání
 
 Formát cesty:
