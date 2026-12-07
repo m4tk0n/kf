@@ -11,5 +11,90 @@
     "000002",
     "000003"
   ],
-  "tour_id": null
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S4",
+      "title": "Žalák: Kdysi knajpa ockerů, dnes ji drží mariánskohorští patrioti a štamgasti",
+      "publisher": "Magazín PATRIOT",
+      "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
+      "accessed_at": "2026-12-07",
+      "type": "article",
+      "notes": "Historie klubu Žalák; uvádí koncert HNF, Masomlejnu a Buřinek II dne 11. prosince 1988 a poslední koncert HNF."
+    },
+    {
+      "id": "S1",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Historie HNF, období 1985–1988, Jihlava, původní sestava, vývoj a konec kapely; uvádí první koncerty v listopadu 1985 a derniéru v Žaláku."
+    },
+    {
+      "id": "S7",
+      "title": "Historie",
+      "publisher": "Buřinky II – oficiální web",
+      "url": "https://www.burinky2.cz/",
+      "accessed_at": "2026-12-07",
+      "type": "primary_web",
+      "notes": "Vlastní historie kapely; původní název Knedlík vzor 58, vznik v Ostravě, sestava a vystoupení v Žaláku v prosinci 1988 s HNF a Masomlejnem."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S1",
+        "S7"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S7"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
 }
