@@ -1,0 +1,204 @@
+{
+  "id": "000006",
+  "name": "Klec",
+  "genres": [
+    "punk",
+    "psychedelic rock"
+  ],
+  "country": "CZ",
+  "city": "Havířov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Havířovská kapela spojená s několika personálně i názvově propojenými etapami. V roce 1981 zde působila punková parta P.O.K. (Parta ohryzaných kostí), na kterou navázal projekt Krach a později kapela Klec. Jejím ústředním členem byl Vlastimil „Klec“ Dlabaja. V polovině 80. let se skupina posunula od punku k temné psychedelické hudbě; v roce 1985 natočila čtrnáctipísňové demo. V letech 1986–1988 došlo k personálním změnám, kapela koncertovala v regionu a působila s přestávkami do roku 1994.",
+  "rok-od": 1981,
+  "rok-do": 1994,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1985,
+      "nazev": "Klec ’86",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1988,
+      "nazev": "Na pěknú notečku",
+      "nosic": null
+    },
+    {
+      "rok": 1989,
+      "nazev": "Rytmická mládež 009",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Klec (P.O.K., Krach)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2683-klec-p-o-k-krach/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Historie P.O.K., Krachu a Klece, sestavy, vývoj hudebního stylu, období činnosti a dochované nahrávky."
+    },
+    {
+      "id": "S2",
+      "title": "Havířovsko-valmezská „Rytmická mládež“",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/80-leta/clanky/203-havirovsko-valmezska-rytmicka-mladez/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia_article",
+      "notes": "Kontext havířovské punk-hardcore scény a role vydavatelství Rytmická mládež."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
