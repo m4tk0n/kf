@@ -28,6 +28,15 @@
       "accessed_at": "2026-12-07",
       "type": "encyclopedia",
       "notes": "Uvádí koncertní audiozáznam „Zborná 1985“; neuvádí přesný den ani měsíc."
+    },
+    {
+      "id": "S3",
+      "title": "Hrdinové nové fronty (HNF) – československý profil",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Potvrzuje existenci koncertního audiozáznamu „Zborná 1985“; neuvádí přesnější datum ani konkrétní místo konání."
     }
   ],
   "field_verification": {
@@ -130,6 +139,14 @@
       "verified": true,
       "source_ids": [
         "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
       ]
     }
   },
