@@ -18,5 +18,119 @@
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": []
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S5",
+      "title": "Masomlejn",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2638-masomlejn",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Historie Masomlejnu, založení v Havířově roku 1986, Martin Lukáš a další členové, hudební činnost a nahrávky."
+    },
+    {
+      "id": "S6",
+      "title": "PROSINEC 1988 – STRANA 17",
+      "publisher": "Lidové noviny / Scriptum",
+      "url": "https://files.scriptum.cz/scriptum/lidove-noviny/lidove-noviny_1988_12_ocr.pdf#page=17",
+      "accessed_at": "2026-12-07",
+      "type": "periodical",
+      "notes": "Dobový tiskový zdroj z prosince 1988 zmiňující Masomlejn jako kapelu z Havířova."
+    },
+    {
+      "id": "S4",
+      "title": "Žalák: Kdysi knajpa ockerů, dnes ji drží mariánskohorští patrioti a štamgasti",
+      "publisher": "Magazín PATRIOT",
+      "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
+      "accessed_at": "2026-12-07",
+      "type": "article",
+      "notes": "Historie klubu Žalák; uvádí koncert HNF, Masomlejnu a Buřinek II dne 11. prosince 1988 a poslední koncert HNF."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    }
+  }
 }
