@@ -1,0 +1,159 @@
+{
+  "id": "000023",
+  "name": "Mrtvá dlažba",
+  "genres": [],
+  "country": "CZ",
+  "city": "Gottwaldov (dnes Zlín)",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Moravská undergroundová hudební skupina doložená vystoupením na neoficiální akci na začátku října 1987, kde hrála po boku Závodničky 5, HNF, Houpacího křesla, Radegastu, Prdel Páně, Oscar Bandu, MCH Bandu a Hudebního hluchu. Česká televize ji v regionálním přehledu jižní Moravy uvádí jako doprovodnou skupinu písničkářky Katky Šarközi; dobový text Voknovin z roku 1987 označuje Mrtvou dlažbu za gottwaldovskou kapelu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Nič se neděje? – reportáž z undergroundových akcí",
+      "publisher": "Voknoviny 1988/07 – digitalizát Scriptum / VONS",
+      "url": "https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_07_ocr.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source",
+      "notes": "Dobová reportáž v části „Začátek října“ zachycuje vystoupení Závodničky 5, HNF, Houpacího křesla, Mrtvé dlažby, Radegastu, Prdel Páně, Oscar Bandu, MCH Bandu a Hudebního hluchu."
+    },
+    {
+      "id": "S2",
+      "title": "Mírový koncert – Plzeň",
+      "publisher": "Voknoviny / VONS",
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_02.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source",
+      "notes": "Dobový text označuje Mrtvou dlažbu jako gottwaldovskou kapelu."
+    },
+    {
+      "id": "S3",
+      "title": "Na dolním toku Moravy",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/clanky/206-na-dolnim-toku-moravy/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_article",
+      "notes": "Uvádí Mrtvou dlažbu jako kapelu písničkářky Katky Šarközi."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
