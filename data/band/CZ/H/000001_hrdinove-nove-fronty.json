@@ -135,5 +135,136 @@
       "nazev": "Nová Drákulomania",
       "nosic": "LP"
     }
-  ]
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Historie HNF, období 1985–1988, Jihlava, původní sestava, vývoj a konec kapely; uvádí první koncerty v listopadu 1985 a derniéru v Žaláku."
+    },
+    {
+      "id": "S2",
+      "title": "Hrdinové nové fronty (HNF) – československý profil",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Doplňující profil a přehled koncertních a nahrávacích aktivit HNF; uvádí koncertní záznam Zborná 1985."
+    },
+    {
+      "id": "S3",
+      "title": "Hrdinové nové fronty",
+      "publisher": "CzechMusic Database",
+      "url": "https://w.czechmusic.net/band.php?id=1256-Hrdinove-nove-fronty",
+      "accessed_at": "2026-12-07",
+      "type": "database",
+      "notes": "Profil, období činnosti a diskografie; sekundární databázový zdroj."
+    },
+    {
+      "id": "S4",
+      "title": "Žalák: Kdysi knajpa ockerů, dnes ji drží mariánskohorští patrioti a štamgasti",
+      "publisher": "Magazín PATRIOT",
+      "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
+      "accessed_at": "2026-12-07",
+      "type": "article",
+      "notes": "Historie klubu Žalák; uvádí koncert HNF, Masomlejnu a Buřinek II dne 11. prosince 1988 a poslední koncert HNF."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
 }
