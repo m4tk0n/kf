@@ -95,6 +95,38 @@ Pravidla:
 - Pokud zdroj potvrzuje pouze obecný údaj (například rok nebo město), nesmí se jím automaticky označit jako ověřený přesnější údaj (například konkrétní den nebo adresní číslo).
 - Při změně hodnoty je nutné znovu posoudit její ověření a vazbu na zdroje.
 
+### Rozporná a různě přesná data akcí
+
+U akcí lze na nejvyšší úrovni použít také pole `date_claims`. Slouží k zachování jednotlivých datových tvrzení ze zdrojů, zejména pokud se zdroje rozcházejí nebo uvádějí různou přesnost data.
+
+Každá položka obsahuje:
+- `date`: datum nebo jeho známou část; například `1988-12-11`, `1988-12` nebo `1985`;
+- `precision`: přesnost tvrzení (`day`, `month` nebo `year`);
+- `source_ids`: zdroje, které právě toto tvrzení uvádějí;
+- `notes`: vysvětlení kontextu, případně rozdílu oproti jiným tvrzením.
+
+Příklad:
+```json
+{
+  "date_claims": [
+    {
+      "date": "1986-10-04",
+      "precision": "day",
+      "source_ids": ["S1"],
+      "notes": "Dobový pramen uvádí přesný den."
+    },
+    {
+      "date": "1986-10-05",
+      "precision": "day",
+      "source_ids": ["S2"],
+      "notes": "Jiný pramen uvádí následující den; rozpor zůstává zachován."
+    }
+  ]
+}
+```
+
+Pole `datum_od` a `datum_do` představují aktuálně vyhodnocené datum akce. Pokud přesný den není doložen, musí zůstat pouze známá část data (například `1985-xx-xx`); nesmí se doplnit odhadovaný den. Jednotlivá tvrzení v `date_claims` se nepřepisují podle vyhodnoceného data a musí zůstat dohledatelná přes své zdroje. Každé pole v `date_claims` má zároveň vlastní položku ve `field_verification`.
+
 ## Band – kapely a účinkující
 
 Kapely a jednotliví účinkující tvoří jednu společnou entitu `band`.
