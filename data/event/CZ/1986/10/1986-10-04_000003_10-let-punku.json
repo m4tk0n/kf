@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-07",
       "type": "encyclopedia",
       "notes": "Doplňující profil a přehled koncertních a nahrávacích aktivit HNF; uvádí koncertní záznam Zborná 1985."
+    },
+    {
+      "id": "S3",
+      "title": "HNF PUNK SCHROTT (MAGAZIN)",
+      "publisher": "Punk.cz – přepis dobového fanzinu SCHROTT",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10272",
+      "accessed_at": "2026-12-07",
+      "type": "primary_source_reprint",
+      "notes": "Dobový text uvádí, že HNF program Válka naposledy uvedli 4. října 1986 při výročí 10 let punku; zmiňuje dva patnáctiminutové filmy a reportáž v 5. čísle PUNK: MAGLAJZ."
     }
   ],
   "field_verification": {
@@ -33,12 +42,16 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/datum_do": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/country": {
       "verified": false,
@@ -67,6 +80,46 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     }
-  }
+  },
+  "date_claims": [
+    {
+      "date": "1986-10-04",
+      "precision": "day",
+      "source_ids": [
+        "S3"
+      ],
+      "notes": "Dobový text HNF otištěný v časopise SCHROTT, dnes přepsaný na Punk.cz, uvádí datum posledního uvedení programu Válka při výročí 10 let punku."
+    }
+  ]
 }
