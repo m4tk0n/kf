@@ -15,7 +15,7 @@
   "description": "Jednorázová punková sestava vzniklá v roce 1985 z hudebníků Sidolu a Admirálu Bob. Pod názvem Vylízaný palice vystoupili bratři Petr a Pavel Štěpánovi a Leoš Kostelecký; dobová reportáž uvádí dvě odehrané skladby na festivalu punkové kultury v Pečičkách dne 1. září 1985. Po této koncertní epizodě se sestava přejmenovala na Hrdinové nové fronty (band ID 000001). Pozdější vzpomínkový profil Pavla Štěpána klade jednorázové vystoupení do Henčova; tuto odlišnou lokalizaci zatím nelze bezpečně ztotožnit s doloženým festivalem v Pečičkách.",
   "rok-od": 1985,
   "rok-do": 1985,
-  "prvni koncert": "1985-09-01",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -133,10 +133,11 @@
       ]
     },
     "/prvni koncert": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2",
+        "S3",
         "S4"
       ]
     },
