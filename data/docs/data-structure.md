@@ -49,6 +49,52 @@ JSON používá vlastní šestimístná textová ID. Aktuální SQL tabulky pou�
 
 Cílem je, aby MySQL obsahovala efektivní základní data pro chod aplikace a JSON zůstal úplným zdrojem detailních informací.
 
+## Zdroje a ověřování v JSON souborech
+
+Každý datový JSON záznam (band, event i venue) obsahuje přímo na nejvyšší úrovni:
+
+- `sources`: pole zdrojů. Může obsahovat libovolný počet položek; každý zdroj má vlastní stabilní ID, název, vydavatele, URL, datum přístupu, typ a poznámku, jaké informace dokládá. Pokud záznam zatím nemá dohledaný zdroj, je pole prázdné, nikoliv vynechané.
+- `field_verification`: objekt, ve kterém má každé datové pole vlastní záznam. Klíčem je JSON Pointer cesta k poli (například `/name`, `/urls/web` nebo `/diskografie`). Každý záznam obsahuje `verified` jako boolean a `source_ids` jako pole ID zdrojů, které dané pole dokládají.
+
+Příklad:
+
+```json
+{
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Název zdroje",
+      "publisher": "Vydavatel",
+      "url": "https://example.org",
+      "accessed_at": "2026-12-07",
+      "type": "article",
+      "notes": "Které konkrétní údaje zdroj dokládá."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": ["S1"]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
+```
+
+Pravidla:
+- Každé pole datového záznamu musí mít odpovídající položku ve `field_verification`, včetně vnořených polí a položek seznamů; u polí objektů a polí lze evidovat i jejich podřízené cesty.
+- `verified: true` znamená, že hodnota je doložena uvedenými zdroji. U interně přidělených identifikátorů může být `source_ids` prázdné.
+- `verified: false` znamená, že hodnota zatím není spolehlivě doložena; její přítomnost v JSON neznamená, že je ověřená.
+- Každé `source_ids` smí odkazovat pouze na ID existující v poli `sources`.
+- Jeden zdroj může dokládat více polí a jedno pole může být doloženo více zdroji.
+- Zdroje se ukládají v každém příslušném JSON samostatně, nikoli pouze v centrálním seznamu.
+- Nový zdroj se přidá jako další položka pole `sources`; existující zdroje se nepřepisují ani neomezují na jeden odkaz.
+- Pokud zdroj potvrzuje pouze obecný údaj (například rok nebo město), nesmí se jím automaticky označit jako ověřený přesnější údaj (například konkrétní den nebo adresní číslo).
+- Při změně hodnoty je nutné znovu posoudit její ověření a vazbu na zdroje.
+
 ## Band – kapely a účinkující
 
 Kapely a jednotliví účinkující tvoří jednu společnou entitu `band`.
