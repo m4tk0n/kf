@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punková kapela ze Svitav založená v roce 1988. Podle historického textu vydavatelství Střílek Records ji založili osvětlovači metalové skupiny. Původní sestavu tvořili Fifi (zpěv), Čabas (baskytara) a Blondýn (kytara); zpočátku si půjčovali bubeníky od jiných kapel. Přibližně v roce 1989 přišel kytarista Ludwig, po jeho příchodu Blondýn odešel. Později se po inzerátu připojil bubeník Samba a kapela začala fungovat se stálou sestavou. V roce 1991 vydala demo Bordel v bordelu, následovaly nahrávky Stejnej bordel (1992), No Future (1994), Fucking World (1998) a Live (2004). V říjnu a listopadu 2005 se s kapelou po sedmnácti letech rozloučil zpěvák Fifi; dočasně jej nahradil Kočka ze Sněžné Slepóty. Činnost byla znovu zahájena koncertem v hospodě U Rumpála ve Svitavách v květnu 2006. Dne 11. 12. 2016 kapela oznámila pozastavení činnosti a zrušení plánovaného koncertu v Lesnici 17. 12. 2016. Bandzone eviduje další koncertní aktivitu v následujících letech; konkrétní vystoupení je nutné evidovat jednotlivě podle pramenů.",
+  "description": "Punková kapela ze Svitav založená v roce 1988. Podle historického textu vydavatelství Střílek Records ji založili osvětlovači metalové skupiny. Původní sestavu tvořili Fifi (zpěv), Čabas (baskytara) a Blondýn (kytara); zpočátku si půjčovali bubeníky od jiných kapel. Přibližně v roce 1989 přišel kytarista Ludwig, po jeho příchodu Blondýn odešel. Později se po inzerátu připojil bubeník Samba a kapela začala fungovat se stálou sestavou. V roce 1991 vydala demo Bordel v bordelu, následovaly nahrávky Stejnej bordel (1992), No Future (1994), Fucking World (1998) a Live (2004). V říjnu a listopadu 2005 se s kapelou po sedmnácti letech rozloučil zpěvák Fifi; dočasně jej nahradil Kočka ze Sněžné Slepóty. Činnost byla znovu zahájena koncertem v hospodě U Rumpála ve Svitavách v květnu 2006. Dne 11. 12. 2016 kapela oznámila pozastavení činnosti a zrušení plánovaného koncertu v Lesnici 17. 12. 2016. Bandzone eviduje další koncertní aktivitu v následujících letech; konkrétní vystoupení je nutné evidovat jednotlivě podle pramenů. Dne 3. února 2018 prokazatelně vystoupila na festivalu Úmrtí Sida fest v plzeňském Božkově společně s dalšími devíti kapelami.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -154,40 +154,233 @@
       "accessed_at": "2026-12-08",
       "type": "event_listing",
       "notes": "Listing uvádí Čertůf punk v programu akce 3. 10. 2026 v GoGo Music Clubu ve Znojmě. Je to doklad uvedení v programu, nikoli potvrzení skutečného vystoupení."
+    },
+    {
+      "id": "S13",
+      "title": "Punkový mejdan v hospodě Pod Kopcem v Plzni 3. 2. 2018",
+      "publisher": "Luděk Blovský",
+      "url": "https://ludek.blovsky.cz/punkovy-mejdan-v-hospode-pod-kopcem-v-plzni-3-2-2018",
+      "accessed_at": "2026-12-08",
+      "type": "concert_review",
+      "notes": "Přímá reportáž potvrzuje skutečné vystoupení Čertůf punk na Úmrtí Sida festu 3. 2. 2018 v Plzni-Božkově; popisuje koncert kapely."
     }
   ],
   "field_verification": {
-    "/id": { "verified": true, "source_ids": [] },
-    "/name": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/genres": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/country": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/city": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/urls": { "verified": true, "source_ids": ["S2"] },
-    "/urls/web": { "verified": false, "source_ids": [] },
-    "/urls/bandzone": { "verified": true, "source_ids": ["S2"] },
-    "/urls/facebook": { "verified": false, "source_ids": [] },
-    "/urls/spotify": { "verified": false, "source_ids": [] },
-    "/description": { "verified": true, "source_ids": ["S1", "S2", "S4", "S5", "S6", "S7"] },
-    "/rok-od": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/rok-do": { "verified": false, "source_ids": [] },
-    "/prvni koncert": { "verified": false, "source_ids": ["S1"] },
-    "/email": { "verified": false, "source_ids": [] },
-    "/url_logo": { "verified": false, "source_ids": [] },
-    "/diskografie": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/diskografie/0/rok": { "verified": true, "source_ids": ["S1", "S2"] },
-    "/diskografie/0/nazev": { "verified": true, "source_ids": ["S1", "S2"] },
-    "/diskografie/0/nosic": { "verified": true, "source_ids": ["S1"] },
-    "/diskografie/1/rok": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/diskografie/1/nazev": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/diskografie/1/nosic": { "verified": true, "source_ids": ["S1", "S2"] },
-    "/diskografie/2/rok": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/diskografie/2/nazev": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/diskografie/2/nosic": { "verified": true, "source_ids": ["S1", "S2"] },
-    "/diskografie/3/rok": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/diskografie/3/nazev": { "verified": true, "source_ids": ["S1", "S2", "S3"] },
-    "/diskografie/3/nosic": { "verified": true, "source_ids": ["S1", "S2"] },
-    "/diskografie/4/rok": { "verified": true, "source_ids": ["S1", "S2"] },
-    "/diskografie/4/nazev": { "verified": true, "source_ids": ["S1", "S2"] },
-    "/diskografie/4/nosic": { "verified": true, "source_ids": ["S1", "S2"] }
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S13"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
   }
 }
