@@ -1,0 +1,141 @@
+{
+  "id": "000261",
+  "name": "Undergroundová akce – Našrot + Gumovej knedlík – Hrádek u Hořic",
+  "datum_od": "1988-05-xx",
+  "datum_do": "1988-05-xx",
+  "country": "CZ",
+  "city": "Hrádek u Hořic",
+  "venue_id": null,
+  "band_ids": [
+    "000103"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Našrot",
+      "band_id": "000103",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Gumovej knedlík",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Kmitací adaptér",
+      "country": "CZ",
+      "status": "performed_reported",
+      "notes": "Později známý jako N.V.Ú."
+    },
+    {
+      "name": "Nátěrová hmota",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Záře",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Hudební hluch",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Naše žití visí na vlásku",
+      "country": "CZ",
+      "status": "performed_reported"
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988-05",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oficiální historie Našrotu uvádí undergroundovou akci v Hrádku u Hořic v květnu 1988. Křečový žíly se měly objevit, ale nakonec přijelo trio uvedené jako Našrot; na akci zkusmo zahrál také Gumovej knedlík. Další kapely jsou uvedeny jako příklady ('třeba'), proto seznam nemusí být úplný."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie 1988–1992",
+      "publisher": "Našrot – oficiální web",
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Oficiální historie Našrotu uvádí undergroundovou akci v Hrádku u Hořic v květnu 1988. Křečový žíly se měly objevit, ale nakonec přijelo trio uvedené jako Našrot; na akci zkusmo zahrál také Gumovej knedlík. Další kapely jsou uvedeny jako příklady ('třeba'), proto seznam nemusí být úplný."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
