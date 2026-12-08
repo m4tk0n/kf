@@ -1,0 +1,140 @@
+{
+  "id": "000019",
+  "name": "Zastávka Mileč",
+  "genres": [
+    "punk",
+    "new wave"
+  ],
+  "country": "CZ",
+  "city": "Plzeň",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Plzeňská punková skupina vzniklá v létě 1983. Základní sestavu tvořili kytarista a zpěvák Déma, bubeník a zpěvák Jožžin a později baskytarista Bowí. Skupina hrála jednoduchý, melodický a úderný punk s prvky nové vlny. Vystupovala mimo jiné jako předkapela a v září 1984 absolvovala derniéru na punkové svatbě ve Slunečné u České Lípy společně s Plexis a Mrtvými miminky. Nahrála zkušebnovou kazetu „Zzzzzzz Mmmmmmmm“. Po rozpadu její členové později stáli u vzniku Znouzectnosti.",
+  "rok-od": 1983,
+  "rok-do": 1984,
+  "prvni koncert": "1983-xx-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zastávka Mileč",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2668-zastavka-milec/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Plzeňská punková skupina 1983–1984, sestava a derniéra na svatbě ve Slunečné v září 1984."
+    },
+    {
+      "id": "S2",
+      "title": "Znouzectnost",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2625-znouzectnost-take-znc/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Potvrzuje kořeny Znouzectnosti v Zastávce Mileč a její sestavu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
