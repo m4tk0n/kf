@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina vzniklá v roce 1988 z hudebníků spojených s kapelami Barbus a Krach. První koncert jejího předchůdce bez ustáleného názvu se odehrál v březnu 1988 v Drahovcích; pod názvem Lord Alex skupina poprvé vystoupila v srpnu 1988 ve VŠ klubu na Konventní ulici v Bratislavě. V říjnu 1989 hrála na festivalu Punk Eden v Praze. V první polovině roku 1990 se rozpadla. Fanzin In Flagranti č. 11 (1989) obsahuje dobovou koncertní recenzi Lord Alex; podle popisu digitalizovaného čísla recenze zmiňuje osmnáct odehraných skladeb, avšak neumožňuje určit konkrétní datum ani místo koncertu. Bubeník Mikko (Miro Šimboch) současně působil od ledna do léta 1989 v hardcore/metalové skupině Anestezia.",
+  "description": "Bratislavská punková skupina vzniklá v roce 1988 z hudebníků spojených s kapelami Barbus a Krach. První koncert jejího předchůdce bez ustáleného názvu se odehrál v březnu 1988 v Drahovcích; pod názvem Lord Alex skupina poprvé vystoupila v srpnu 1988 ve VŠ klubu na Konventní ulici v Bratislavě. V říjnu 1989 hrála na festivalu Punk Eden v Praze. V první polovině roku 1990 se rozpadla. Fanzin In Flagranti č. 11 (1989) obsahuje dobovou koncertní recenzi Lord Alex; podle popisu digitalizovaného čísla recenze zmiňuje osmnáct odehraných skladeb, avšak neumožňuje určit konkrétní datum ani místo koncertu. Bubeník Mikko (Miro Šimboch) současně působil od ledna do léta 1989 v hardcore/metalové skupině Anestezia. První demo Dni a noci bylo podle informace kapely nahráno v září 1988, šestnáct dní po prvním koncertě pod názvem Lord Alex.",
   "rok-od": 1988,
   "rok-do": 1990,
   "prvni koncert": "1988-03-xx",
@@ -100,6 +100,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_history",
       "notes": "Chronologie uvádí, že Mikko (Miro Šimboch) hrál od ledna 1989 v hc/metalové skupině Anestezia a v létě 1989 z ní odešel. Potvrzuje personální propojení Lord Alex a Anestezie; neuvádí její úplnou sestavu ani přesné město."
+    },
+    {
+      "id": "S7",
+      "title": "BARBUS + LORD ALEX – re-ups",
+      "publisher": "Muzika-Komunika",
+      "url": "https://muzika-komunika.blogspot.com/2018/04/barbus-lord-alex-re-ups.html",
+      "accessed_at": "2026-12-08",
+      "type": "recording_reissue_and_band_note",
+      "notes": "Příspěvek reprodukuje informaci kapely, že první demo kazeta Dni a noci byla nahrána v září 1988 v zkušebně na Lackovej ulici, šestnáct dní po prvním koncertě Lord Alex na Konventnej. Potvrzuje MC nosič a rok 1988; přesný den nahrávání neuvádí."
     }
   ],
   "field_verification": {
@@ -185,7 +194,8 @@
         "S2",
         "S3",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -221,25 +231,29 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S7"
       ]
     },
     "/diskografie/0/rok": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S7"
       ]
     },
     "/diskografie/0/nazev": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S7"
       ]
     },
     "/diskografie/0/nosic": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S7"
       ]
     },
     "/diskografie/1/rok": {
