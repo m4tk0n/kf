@@ -1,0 +1,177 @@
+{
+  "id": "e000185D",
+  "name": "První koncert Davové psychózy – Muko klub, Bratislava",
+  "datum_od": "1988-xx-xx",
+  "datum_do": "1988-xx-xx",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "v000073M",
+  "band_ids": [
+    "b000046D",
+    "b000045L"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Davová psychóza",
+      "publisher": "Kultura.cz",
+      "url": "https://www.kultura.cz/profile/19529-davova-psychoza",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí první koncert Davové psychózy v létě 1988 v Muko klubu v Bratislavě společně s Lord Alex a Mladými rozlety."
+    },
+    {
+      "id": "S2",
+      "title": "Davová psychóza",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/davova-psychoza",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Potvrzuje první vystoupení v létě 1988 v Muko klubu společně s Lord Alex a Mladými rozlety."
+    },
+    {
+      "id": "S3",
+      "title": "Davová psychóza – historie",
+      "publisher": "CS MUSIC",
+      "url": "https://csmusic.sk/skup-141-davova-psychoza",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí první koncert v létě 1988 v bratislavském Muko klubu s Lord Alex a Mladými rozlety."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988-xx-xx",
+      "precision": "season",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Všechny tři zdroje uvádějí léto 1988; měsíc ani den není doložen."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
