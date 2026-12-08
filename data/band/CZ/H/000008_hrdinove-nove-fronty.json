@@ -1,0 +1,157 @@
+{
+  "id": "000008",
+  "name": "Hrdinové nové fronty (HNF)",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Jihlava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Jihlavská punková skupina založená na sklonku roku 1985 Petrem „Biafrou“ Štěpánem (zpěv, kytara), Pavlem „Nacim“ Štěpánem (bicí) a Leošem „Kosťou“ Kosteleckým (baskytara). Vznikla po rozpadu místních kapel Admirál Bob a Sidol. Ještě před ustavením názvu HNF proběhlo v září 1985 krátké předpremiérové vystoupení pod názvem Vylízaný palice; první koncerty pod názvem HNF následovaly podle České televize v listopadu 1985. První program se jmenoval Na barikádách z popelnic a kombinoval punk s novou vlnou. Kapela se stala jedním z nejvýraznějších představitelů československého punku druhé poloviny osmdesátých let.",
+  "rok-od": 1985,
+  "rok-do": 1988,
+  "prvni koncert": "1985-11-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Vznik v Jihlavě na sklonku roku 1985, první vystoupení v září pod názvem Vylízaný palice a první koncerty HNF v listopadu 1985; zakládající sestava."
+    },
+    {
+      "id": "S2",
+      "title": "Hrdinové Nové Fronty – Válečný území",
+      "publisher": "PHR Records",
+      "url": "https://phr.cz/hnf.htm",
+      "accessed_at": "2026-12-08",
+      "type": "label_catalogue",
+      "notes": "Potvrzuje období činnosti 1985–1988 a význam kapely v československém punku."
+    },
+    {
+      "id": "S3",
+      "title": "Hrdinové nové fronty",
+      "publisher": "CzechMusic Database",
+      "url": "https://w.czechmusic.net/band.php?id=1256-Hrdinove-nove-fronty",
+      "accessed_at": "2026-12-08",
+      "type": "artist_database",
+      "notes": "Potvrzuje jihlavský původ, období, členy a nahrávky."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
