@@ -1,0 +1,163 @@
+{
+  "id": "000064",
+  "name": "Totální nasazení",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Slaný",
+  "urls": {
+    "web": "https://totaci.cz/",
+    "bandzone": "https://bandzone.cz/totaci",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slánská punková skupina vzniklá na přelomu listopadu a prosince 1990 z punk-metalové kapely Dehöt. Zakládající sestavu tvořili Martin Janda, Svatopluk Šváb a Pavel Pospíšil; později nastoupil Pavel Pešata (P.P. Cvok). Plzeňská hudba dokládá společný koncert s Dilemma In Cinema, Vipýchanou fčelou a zakázanÝovoce 24. 3. 2012 ve Stříbře.",
+  "rok-od": 1990,
+  "rok-do": null,
+  "prvni koncert": 1991,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie skupiny Totální nasazení",
+      "publisher": "Oficiální web Totální nasazení",
+      "url": "https://totaci.cz/kapela",
+      "accessed_at": "2026-12-08",
+      "type": "official_artist_bio",
+      "notes": "Historie vzniku z Dehöt, sestavy a současní i bývalí členové."
+    },
+    {
+      "id": "S2",
+      "title": "Totální nasazení",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&pgf0=0&record=5465&tot0=185",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí vznik 1990, punkový styl, Slaný a první koncert 1991."
+    },
+    {
+      "id": "S3",
+      "title": "Totální nasazení – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=748",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí koncert 24. 3. 2012 ve Stříbře s Dilemma In Cinema, Vipýchanou fčelou a zakázanÝovoce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
