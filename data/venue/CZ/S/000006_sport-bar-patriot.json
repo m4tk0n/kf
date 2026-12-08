@@ -1,0 +1,84 @@
+{
+  "id": "000006",
+  "name": "Sport bar Patriot",
+  "country": "CZ",
+  "city": "Domažlice",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Hudební klub v Domažlicích. Plzeňská hudba eviduje odehraný koncert E!E, S.A.S. a S.P.S. dne 22. 10. 2010.",
+  "urls": {
+    "facebook": null,
+    "web": "http://www.sportbar-patriot.cz/music-club/"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sport bar Patriot (Domažlice) – archiv míst",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/mista.php?detail=593",
+      "accessed_at": "2026-12-08",
+      "type": "venue_archive",
+      "notes": "Uvádí Sport bar Patriot v Domažlicích a konkrétní odehraný koncert 22. 10. 2010."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
