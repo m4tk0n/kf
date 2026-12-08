@@ -85,7 +85,7 @@ Accessed: 2026-12-08.
 6. Continue parallel searches for foreign punk bands that performed in CZ/SK and Czech/Slovak bands' domestic and cross-border event records. Do not add a foreign act to an event without event-specific evidence.
 
 ## Data handling
-This is a research checkpoint only. Do not create or alter catalogue JSON, IDs, counters, indexes, or production data under this research-mode instruction. Record new evidence here as research findings and unresolved leads.
+This README is a supplementary research log, not a substitute for the K&F catalogue. Apply the current processing rule in `data/seed-priprava/research/PRAVIDLA_ZPRACOVANI_NALEZU.md`: check the live catalogue first, then immediately create or update the appropriate entity JSON for every sufficiently verified finding. If the correct record already exists and is complete, do not duplicate it; record only a genuinely new source, correction or unresolved discrepancy where useful. Keep uncertain claims as research leads and do not promote them to verified facts. The catalogue JSON, its indexes and valid entity relationships are the primary deliverable; this README is secondary.
 
 
 ## Foreign punk bands performing in Czechoslovakia before 1989
@@ -2766,7 +2766,7 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 
 - **4. 4. 1989 – Brno, Klub mládeže Křenová: Zóna A + Zeměžluč + S.R.K. + Vzor 60.**
   - Event 000098 již existuje s přesným datem, venue_id 000014 a účinkujícími. Punk.cz popisuje pořadí vystoupení Zóna A, Zeměžluč, S.R.K. a Vzor 60; oficiální archiv Zóny A dokládá datum a místo.
-  - Nezakládat duplicitu. Upozornění: v eventovém JSON je v band_ids čtveřice skupin, ale pole lineup není vyplněno; při další katalogové revizi doplnit pořadí, pokud schéma a zdroje dovolí.
+  - Nezakládat duplicitu. Kontrola aktuálního JSON potvrdila, že band_ids obsahuje všechny čtyři kapely v doloženém pořadí. Samostatné pole lineup není součástí aktuálního schématu; pořadí je vyjádřeno pořadím ID v band_ids. Dne 8. 12. 2026 byla doplněna úplná field_verification pro čtvrtého účinkujícího a upřesněny poznámky ke zdrojům.
   - Zdroje:
     - https://www.zonaa.sk/koncerty.html
     - https://www.punk.cz/index.asp?menu=623&pgf0=0&record=9896&tot0=120
@@ -2811,3 +2811,16 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 - Zdroje:
   - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2680-vzor-60/
   - https://pisnicky-akordy.cz/vzor-60
+
+
+## Katalogová kontrola a nové zdroje – The Ex v Československu (1987)
+
+- Katalog již obsahuje oba doložené koncerty The Ex: Brno 30. 4. 1987 (event `000231`) a Křepice 1. 5. 1987 (event `000232`). Nebyly zakládány duplicitní eventy.
+- Nově dohledaná nezávislá akademická studie Kirsty Lohman, „Dutch punk with eastern connections: Mapping cultural flows between East and West Europe“, *Punk & Post-Punk* 2(2), s. 147–163, uvádí, že The Ex odehráli v Československu v roce 1987 dvě vystoupení organizovaná Chartou 77. Jedno se konalo pod zástěrkou klasického koncertu; druhé na venkově v areálu kolektivního hospodářství 1. května.
+- Studie neuvádí město ani konkrétní místo prvního vystoupení. Jeho ztotožnění s archivním záznamem Brno 30. 4. 1987 je pravděpodobné, ale studie to výslovně nepotvrzuje.
+- U druhého vystoupení studie potvrzuje datum 1. 5. 1987 a venkovský/zemědělský kontext, ale nejmenuje Křepice ani konkrétní statek. Ztotožnění s křepickou stodolou proto vychází z kombinace data, venkovského kontextu a samostatného svědectví Paměti národa.
+- Zdroj S3 byl přidán do obou existujících event JSON. Datum, město a venue zůstaly ověřeny pouze těmi prameny, které je skutečně uvádějí; studie nebyla použita jako přímý důkaz těchto detailů.
+- Záznamy po aktualizaci ověřeny na GitHubu:
+  - Brno: https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1987/04/1987-04-30_000231_koncert-the-ex-brno.json
+  - Křepice: https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1987/05/1987-05-01_000232_koncert-the-ex-krepice.json
+- Studie: https://static1.squarespace.com/static/5dc16a2df6c374073f137e27/t/5dd6a031a8c5393bf2aba454/1574346802692/PUNK%2B2.2_2_Lohman.pdf
