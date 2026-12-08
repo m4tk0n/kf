@@ -193,3 +193,14 @@ Accessed: 2026-12-08.
 13. Resolve the full pseudonym “... Hele, nemáš nějaký drobný?” and identify Druhá směna kovošrotu.
 14. Identify the town “S.” and pub for the 30–31 January 1988 “Horečka sobotní noci” event; determine the missing Žatec band only from independent evidence.
 15. Follow the documented 1987 Radegast concert leads in Pardubice, Havířov and Brno without inventing exact dates or venues.
+
+
+### Venue-name correction / hypothesis – The Ex, Brno, 30 April 1987
+- The Ex's official concert archive transcribes the venue as “Ks Sezepka” (literal archive string).
+- Likely intended venue: Šelepka, Brno (club at Šelepova 1). The similarity is strong, and the place-name is consistent with a Czech venue name, but no contemporary independent source located so far explicitly confirms The Ex played at Šelepka on 30 April 1987.
+- Keep the catalogue/research venue field as unresolved pending corroboration; record “Šelepka” as a proposed identification, not a confirmed correction. Preserve the source transcription “Ks Sezepka”.
+- Supporting context: Brno city encyclopedia documents the Šelepka club and its foundation; iDNES describes its long history. Neither source confirms this specific 1987 The Ex concert.
+- Sources:
+  - The Ex official archive: https://theex.nl/concerts-archive.html
+  - Brno City Encyclopedia, Šelepova: https://encyklopedie.brna.cz/home-mmb/?acc=profil-ulice&load=5391
+  - iDNES history of Šelepka: https://www.idnes.cz/brno/zpravy/selepka-klub-brno-oslava-vyroci-bohdalova-janzurova.A190427_472818_brno-zpravy_vh
