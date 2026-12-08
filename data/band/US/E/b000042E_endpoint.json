@@ -1,0 +1,129 @@
+{
+  "id": "b000042E",
+  "name": "Endpoint",
+  "genres": [
+    "hardcore punk",
+    "melodic hardcore"
+  ],
+  "country": "US",
+  "city": "Louisville",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Americká hardcore-punková skupina z Louisville v Kentucky, založená v roce 1988. V Praze vystoupila 31. prosince 1992 v klubu 007 Strahov.",
+  "rok-od": 1988,
+  "rok-do": 1994,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Endpoint – Louisville Punk/Hardcore History",
+      "publisher": "Louisville Hardcore History",
+      "url": "https://history.louisvillehardcore.com/index.php?title=Endpoint",
+      "accessed_at": "2026-12-08",
+      "type": "scene_archive",
+      "notes": "Uvádí původ v Louisville, Kentucky, hardcore-punkový styl a poslední koncert 31. 12. 1994."
+    },
+    {
+      "id": "S2",
+      "title": "Endpoint – Praha 31. 12. 1992",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/concerts/endpoint-8ef8a900-e618-4e92-8413-8f0b910c542b",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Uvádí Endpoint v klubu 007 Strahov v Praze 31. prosince 1992."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
