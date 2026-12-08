@@ -1,0 +1,146 @@
+{
+  "id": "000003",
+  "name": "Punkový festival Stará Lysá",
+  "datum_od": "1985-09-07",
+  "datum_do": "1985-09-07",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": null,
+  "band_ids": [
+    "000007",
+    "000009"
+  ],
+  "tour_id": null,
+  "description": "Punkový festival ve Staré Lysé. Doložena účast F.P.B. a Plexis; archivní přehled uvádí také Radegast. Přesný areál ani adresa nejsou v použitých zdrojích identifikovány. Záznam Radegastu bude doplněn po spolehlivém rozlišení konkrétní kapely.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Plexis P.M. 1984–85",
+      "publisher": "DWD.cz",
+      "url": "https://www.dwd.cz/article/plexis-p-m-1984-85",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Datování punkového festivalu ve Staré Lysé na 7. 9. 1985 a účast Plexis."
+    },
+    {
+      "id": "S2",
+      "title": "KDE BUDOU HRÁT – koncertní přehled Plexis",
+      "publisher": "Plexis (archivní web)",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí 7. 9. Stará Lysá a lineup Plexis, F.P.B. a Radegast."
+    },
+    {
+      "id": "S3",
+      "title": "F.P.B.",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5547",
+      "accessed_at": "2026-12-08",
+      "type": "band_database",
+      "notes": "Popisuje festival ve Staré Lysé, policejní razii a odebrání povolení k vystupování."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1985-09-07",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Přesné datum uvedeno v historickém přehledu koncertů."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
