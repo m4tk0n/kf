@@ -1,0 +1,125 @@
+{
+  "id": "000015",
+  "name": "Plexis – koncert v Ostrově nad Ohří",
+  "datum_od": "1985-02-16",
+  "datum_do": "1985-02-16",
+  "country": "CZ",
+  "city": "Ostrov nad Ohří",
+  "venue_id": null,
+  "band_ids": [
+    "000009"
+  ],
+  "tour_id": null,
+  "description": "Koncert Plexis v Ostrově nad Ohří, doložený archivním seznamem kapely. Přesné místo konání a další účinkující nejsou v dostupném záznamu uvedeni.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "KDE BUDOU HRÁT",
+      "publisher": "Plexis (archivní web)",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí 16. 2. 1985 Ostrov nad Ohří."
+    },
+    {
+      "id": "S2",
+      "title": "Plexis",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2665-plexis/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Potvrzuje koncertní činnost Plexis v Ostrově nad Ohří v první polovině roku 1985."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1985-02-16",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Přesné datum doloženo zdrojem."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
