@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina založená v roce 1984 Peterem Schredlem a Jaroslavem Lederleitnerem. Plánovaný koncert v červnu 1984 zakázal Národní výbor; premiéru kapela odehrála v červenci 1984 v Lamači. Do roku 1993 jsou doloženy živé záznamy z Bratislavy, Prahy a Teplic. Peter Schredl zároveň vydával samizdatový fanzin In Flagranti (1987–1991); jeho číslo 6 z října 1987 obsahovalo reportáž z policejního zásahu v Horském parku. Podle Koňýkova retrospektivního svědectví byl po zásahu vystaven nátlaku StB kvůli koncertům a distribuci fanzinu.",
+  "description": "Bratislavská punková skupina založená v roce 1984 Peterem Schredlem a Jaroslavem Lederleitnerem. Plánovaný koncert v červnu 1984 zakázal Národní výbor; premiéru kapela odehrála v červenci 1984 v Lamači. Do roku 1993 jsou doloženy živé záznamy z Bratislavy, Prahy a Teplic. Peter Schredl zároveň vydával samizdatový fanzin In Flagranti (1987–1991); jeho číslo 6 z října 1987 obsahovalo reportáž z policejního zásahu v Horském parku. ÚPN uvádí, že jej ŠtB od roku 1987 evidovala jako prověřovanou osobu (SPEVÁK) a od srpna 1988 jako tajného spolupracovníka (LANO); registrační protokol uvádí kategorie prověřovaná osoba, důvěrník a agent. Přesný obsah a okolnosti spolupráce je nutné ověřit v dochovaném svazku.",
   "rok-od": 1984,
   "rok-do": null,
   "prvni koncert": "1984-07",
@@ -65,6 +65,24 @@
       "type": "contemporary_fanzine_digital_republication",
       "notes": "Příspěvek představuje šesté číslo fanzinu In Flagranti (říjen 1987) a uvádí, že obsahuje reportáž o zrušeném koncertu kapel Zóna A, Barbus, Krach a Tlak v Horském parku. Dokládá čtveřici plánovaných/uváděných kapel a dobový fanzinový záznam, nikoli přesný rozsah odehraných setů.",
       "id": "S5"
+    },
+    {
+      "title": "Disent pod dohľadom Štátnej bezpečnosti",
+      "publisher": "Ľudmila Pastierová – Peter Jašek, Pamäť národa 4/2023, s. 77–78",
+      "url": "https://www.upn.gov.sk/publikacie_web/pamat-naroda/pamat-naroda-04-2023.pdf#page=80",
+      "accessed_at": "2026-12-08",
+      "type": "institutional_historical_study",
+      "notes": "Autoři uvádějí, že ŠtB evidovala Petera Schredla (Koňýka) od roku 1987 jako prověřovanou osobu s krycím jménem SPEVÁK; v srpnu 1988 mělo být krycí jméno změněno na LANO a kategorie na tajného spolupracovníka. Jde o sekundární institucionální studii, která odkazuje na evidenci ŠtB; pro zjištění konkrétní činnosti je nutné ověřit dochovaný svazek.",
+      "id": "S6"
+    },
+    {
+      "title": "Registračné protokoly agentúrnych a operatívnych zväzkov ŠtB – Peter Schrédl",
+      "publisher": "Ústav pamäti národa (ÚPN), registrační protokoly krajských správ ZNB",
+      "url": "https://www.upn.gov.sk/projekty/regpro/vysledky-vyhladavania/?priezvisko=schredl",
+      "accessed_at": "2026-12-08",
+      "type": "archival_register_database",
+      "notes": "Výsledek vyhledávání pro příjmení Schrédl uvádí Petera Schrédla, datum narození 18. 7. 1961, krycí jména Spevák a Lano, kategorie „preverovaná osoba, dôverník, agent“, registrační číslo 37405, série II, kraj Bratislava. Registrační protokol je evidenční pomůcka: sám o sobě neobsahuje obsah svazku, konkrétní úkoly, rozsah předávání informací ani okolnosti případného podpisu závazku. Kategorie agenta je v legendě ÚPN řazena mezi kategorie vědomých spolupracovníků; pro historické hodnocení je nutné prostudovat archivní svazek a dokumenty.",
+      "id": "S7"
     }
   ],
   "field_verification": {
@@ -126,7 +144,9 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
