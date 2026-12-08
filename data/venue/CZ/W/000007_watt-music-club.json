@@ -1,0 +1,105 @@
+{
+  "id": "000007",
+  "name": "Watt Music Club",
+  "country": "CZ",
+  "city": "Plzeň",
+  "address": {
+    "street": "Americká",
+    "number": "14"
+  },
+  "description": "Hudební klub v Plzni na Americké ulici. Plzeňská hudba eviduje odehraný koncert Compromysh, E!E a S.A.S. dne 18. 12. 2010.",
+  "urls": {
+    "facebook": "https://www.facebook.com/WattPlzen",
+    "web": "https://medvedclubs.cz/kluby/watt-music-club"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Watt Music Club",
+      "publisher": "Kulturní Plzeň",
+      "url": "https://kultura.plzen.eu/kulturni-infrastruktura/objekty-a-zarizeni/watt-music-club/",
+      "accessed_at": "2026-12-08",
+      "type": "official_venue_profile",
+      "notes": "Uvádí adresu Americká 14, Plzeň a využití jako hudební klub."
+    },
+    {
+      "id": "S2",
+      "title": "E!E – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=922",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí koncert Compromysh, E!E a S.A.S. dne 18. 12. 2010 ve Watt Music Clubu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
