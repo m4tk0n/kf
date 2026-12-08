@@ -16,7 +16,7 @@
   "description": "Bratislavská punková skupina založená v lednu 1980 Peterem Schredlem (Koňýk) a Jaroslavem Lederleitnerem (Leďo). Po několika letech zkoušení odehrála první veřejné vystoupení v březnu 1983 v rámci obvodní přehlídky amatérských skupin v Kamelu v Karlově Vsi; první samostatný koncert následoval v květnu 1983 v Osvetové besedě v Lamači. Skupina odehrála několik koncertů, poslední 3. dubna 1984 v Domě lodníků. Z jejího personálního a repertoárového základu vznikla v roce 1984 Zóna A.",
   "rok-od": 1980,
   "rok-do": 1984,
-  "prvni koncert": "1983-03-xx",
+  "prvni koncert": "1983-03-19",
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-08",
       "type": "academic_study",
       "notes": "Označuje Paradox za první oficiální a veřejnou punkovou kapelu/akci na Slovensku v roce 1983."
+    },
+    {
+      "id": "S4",
+      "title": "Odohrané koncerty – koncertní archív Zóna A",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "band_concert_archive",
+      "notes": "Uvádí 19. března 1983 vystoupení v Kamelu Karlova Ves; oficiální historie Paradoxu označuje březen 1983 za první veřejné vystoupení."
     }
   ],
   "field_verification": {
@@ -109,7 +118,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     "/sources": {
@@ -117,7 +127,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     }
   }
