@@ -8,7 +8,8 @@
   "venue_id": null,
   "band_ids": [
     "000072",
-    "000074"
+    "000074",
+    "000081"
   ],
   "tour_id": null,
   "sources": [
@@ -120,6 +121,12 @@
       ]
     },
     "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S1"
