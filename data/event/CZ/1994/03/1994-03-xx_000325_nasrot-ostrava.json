@@ -1,0 +1,110 @@
+{
+  "id": "000325",
+  "name": "Našrot – Ostrava",
+  "datum_od": "1994-03-xx",
+  "datum_do": "1994-03-xx",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": null,
+  "band_ids": [
+    "000103"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Našrot",
+      "band_id": "000103",
+      "country": "CZ",
+      "status": "performed"
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1994-03",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oficiální historie označuje březnový koncert Našrotu v Ostravě za vynikající."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie 1992–1996",
+      "publisher": "Našrot – oficiální web",
+      "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Oficiální historie označuje březnový koncert Našrotu v Ostravě za vynikající."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
