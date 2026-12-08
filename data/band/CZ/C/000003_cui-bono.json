@@ -1,0 +1,139 @@
+{
+  "id": "000003",
+  "name": "Cui Bono",
+  "genres": [
+    "jazz rock",
+    "nová vlna"
+  ],
+  "country": "CZ",
+  "city": "Trutnov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Trutnovská rocková skupina založená roku 1977. Její počátky sahají přibližně do roku 1974, kdy spolu hráli Miroslav Votoček a Bohumil Doležálek. Později sestavu doplnili bubeník Miroslav Dewat a baskytarista Luděk Kozák; Doležálek přešel ke klávesám. Skupina hrála převážně vlastní tvorbu na pomezí jazz rocku, rocku a alternativy. Vystoupila na 9. Pražských jazzových dnech 4. 11. 1979 na Folimance. V osmdesátých letech se v její hudbě objevily prvky nové vlny. Po personálních změnách pokračovala do roku 1988; v letech 2004–2007 se na čas vrátila v obměněné sestavě.",
+  "rok-od": 1977,
+  "rok-do": 1988,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Využití klávesových elektrofonů v rockových kapelách na Trutnovsku",
+      "publisher": "Univerzita Hradec Králové – Roman Jehlička",
+      "url": "https://theses.cz/id/56x8ph/STAG89009.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "thesis",
+      "notes": "Str. 95–97: historie, obsazení, žánry, působení 1977–1988 a vystoupení na Pražských jazzových dnech 1979."
+    },
+    {
+      "id": "S2",
+      "title": "9. Pražské jazzové dny",
+      "publisher": "Jazzová sekce",
+      "url": "https://jazzova-sekce.cz/9-prazske-jazzove-dny/",
+      "accessed_at": "2026-12-08",
+      "type": "event_program",
+      "notes": "Program 4. 11. 1979 uvádí Cui Bono na Folimance."
+    },
+    {
+      "id": "S3",
+      "title": "Jazz klub Trutnov 1979–1981",
+      "publisher": "Jazzová sekce – Pavel Dostál",
+      "url": "https://jazzova-sekce.cz/jazz-klub-trutnov-1979-1981/",
+      "accessed_at": "2026-12-08",
+      "type": "first_person_history",
+      "notes": "Historie trutnovského Jazz klubu a vystoupení Cui Bono v roce 1979."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
