@@ -1,0 +1,122 @@
+{
+  "id": "000084",
+  "name": "První koncert Slobodné Európy – amfiteátr Trnava",
+  "datum_od": "1990-02-xx",
+  "datum_do": "1990-02-xx",
+  "country": "SK",
+  "city": "Trnava",
+  "venue_id": null,
+  "band_ids": [
+    "000072"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punk Rock v Československu v období normalizácie",
+      "publisher": "Univerzita Palackého v Olomouci",
+      "url": "https://theses.cz/id/d3d0mo/Krocity_bakalarska_praca.pdf#page=58",
+      "accessed_at": "2026-12-08",
+      "type": "academic_study",
+      "notes": "Studie uvádí, že první koncert Slobodné Európy se odehrál v únoru 1990 v amfiteátru v Trnavě. Přesný den není uveden."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1990-02",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Zdroj uvádí pouze únor 1990; přesný den není znám."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
