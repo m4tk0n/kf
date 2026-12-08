@@ -56,6 +56,24 @@
       "accessed_at": "2026-12-08",
       "type": "interview",
       "notes": "Pamětnické svědectví zmiňuje Travex jako starší název Problému 5 a řadí Problém 5 mezi rané bratislavské punkové skupiny."
+    },
+    {
+      "id": "S5",
+      "title": "Protištátny punkáč za tlačiarenským strojom s cimbalistom",
+      "publisher": "Ministerstvo pôdohospodárstva a rozvoja vidieka SR",
+      "url": "https://www.mpsr.sk/aktualne/protistatny-punkac-za-tlaciarenskym-strojom-s-cimbalistom/9154/?ver=fullversion",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Rozhovor s Romanem Neumahrem, spojeným s kapelou Problém 5, popisuje zákazy koncertů a represivní jednání komunistických orgánů; uvádí také, že mu za organizaci koncertu odmítli vydat školní vysvědčení."
+    },
+    {
+      "id": "S6",
+      "title": "Punkrockové Slovensko",
+      "publisher": "Miroslav Michela, História 5/2017, Dejiny kultúry",
+      "url": "https://www.sav.sk/journals/uploads/03122129michela%20a.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "academic_historical_study",
+      "notes": "Odborná studie výslovně identifikuje Travex jako předchůdce Problému 5 a zařazuje kapelu do bratislavské punkové scény první poloviny 80. let; popisuje také širší represivní kontext."
     }
   ],
   "field_verification": {
@@ -97,7 +115,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -105,7 +125,8 @@
       "source_ids": [
         "S1",
         "S3",
-        "S4"
+        "S4",
+        "S6"
       ]
     },
     "/rok-do": {
@@ -133,7 +154,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     }
   }
