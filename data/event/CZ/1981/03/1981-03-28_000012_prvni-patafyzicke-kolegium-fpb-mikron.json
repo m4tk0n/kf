@@ -1,0 +1,128 @@
+{
+  "id": "000012",
+  "name": "První patafyzické kolegium – F.P.B. a Mikron",
+  "datum_od": "1981-03-28",
+  "datum_do": "1981-03-28",
+  "country": "CZ",
+  "city": "Dubí",
+  "venue_id": "000006",
+  "band_ids": [
+    "000015",
+    "000007"
+  ],
+  "tour_id": null,
+  "description": "Akce prvního patafyzického kolegia v restauraci Chaloupka v Dubí s tématem „Odstraňování traumatu při vyměšování v panelové výstavbě“. Po programu vystoupila raná F.P.B.; podle vzpomínky Miroslava Wanka nejprve odehrál Mikron sedm vlastních skladeb a následně F.P.B. svůj krátký set. Prameny popisují tuto akci jako první společné vystoupení rané sestavy F.P.B. s Mikronem. Vztah k dalším vzpomínkám na první koncert F.P.B. v ústecké Setuze zůstává otevřený – může jít o samostatné rané koncerty, nikoli nutně o totožnou událost.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pako – patafyzika v Teplicích a její historie",
+      "publisher": "Skupina XXVI",
+      "url": "https://www.xxvi.cz/index.php/novinky/pako-patafyzika-v-teplicich-a-jeji-historie",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Uvádí přesné datum 28. 3. 1981, restauraci Chaloupka v Dubí, první patafyzické kolegium a vystoupení F.P.B."
+    },
+    {
+      "id": "S2",
+      "title": "Mýty české hudební alternativy osmdesátých let",
+      "publisher": "Univerzita Karlova – Pavla Jonssonová",
+      "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/52883/140027781.pdf?isAllowed=y&sequence=1#page=82",
+      "accessed_at": "2026-12-08",
+      "type": "dissertation",
+      "notes": "Popisuje první společné vystoupení Mikronu a rané F.P.B. v restauraci Chaloupka v Dubí; uvádí sedm skladeb Mikronu a následný odchod jeho členů kromě Milana Nového."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1981-03-28",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum prvního patafyzického kolegia uvádí Skupina XXVI."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
