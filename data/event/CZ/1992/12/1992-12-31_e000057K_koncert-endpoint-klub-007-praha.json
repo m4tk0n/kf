@@ -1,0 +1,124 @@
+{
+  "id": "e000057K",
+  "name": "Koncert Endpoint – Klub 007 Strahov, Praha",
+  "datum_od": "1992-12-31",
+  "datum_do": "1992-12-31",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000006K",
+  "band_ids": [
+    "b000042E"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Endpoint – Praha 31. 12. 1992",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/concerts/endpoint-8ef8a900-e618-4e92-8413-8f0b910c542b",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Záznam uvádí Endpoint v klubu 007 Strahov v Praze 31. 12. 1992."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1992-12-31",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Záznam uvádí přesný den a venue."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
