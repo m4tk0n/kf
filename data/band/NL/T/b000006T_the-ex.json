@@ -1,0 +1,116 @@
+{
+  "id": "b000006T",
+  "name": "The Ex",
+  "genres": [
+    "post-punk",
+    "anarcho-punk"
+  ],
+  "country": "NL",
+  "city": "Amsterdam",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Nizozemská post-punková skupina z Amsterdamu. Doložené vystoupení v Československu se uskutečnilo 1. května 1987 ve stodole v Křepicích u Brna během cesty z Polska do Maďarska.",
+  "rok-od": 1979,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ivan Bačina – svědectví a archivní fotografie z koncertu The Ex v Křepicích",
+      "publisher": "Paměť národa",
+      "url": "https://www.pametnaroda.cz/en/bacina-ivan-1964?clipId=310840",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Popisky fotografií identifikují The Ex, nizozemský původ, Křepice a datum 1. května 1987; místo konání byla stodola Blanky Šimoníčkové."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
