@@ -1,0 +1,144 @@
+{
+  "id": "000066",
+  "name": "Davová psychóza",
+  "genres": [
+    "punk",
+    "hardcore punk"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela z Bratislavy, založená v roce 1987. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladé rozlety. Některé texty neprošly tehdejším schvalováním kulturní komisí. Poslední koncert před listopadem 1989 odehrála na internátu Mladá garda společně s polskou skupinou Armia. V říjnu 1989 nahrála první demo ve studiu Opus; podle dostupného profilu nebylo tehdy oficiálně vydáno.",
+  "rok-od": 1987,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Davová psychóza",
+      "publisher": "Kultura.cz",
+      "url": "https://www.kultura.cz/profile/19529-davova-psychoza",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí vznik v roce 1987, první koncert v létě 1988 v klubu Muko s Lord Alex a Mladé rozlety, zákaz některých textů, koncert s Armia na Mladé gardě a demo z října 1989."
+    },
+    {
+      "id": "S2",
+      "title": "Punková legenda podporí kampaň proti ťažbe uránu",
+      "publisher": "Econnect",
+      "url": "https://nno.ecn.cz/index.stm?apc=zkzx1-2211090&x=2195022",
+      "accessed_at": "2026-12-08",
+      "type": "news_profile",
+      "notes": "Potvrzuje vznik Davové psychózy v roce 1987 v Bratislavě, první koncert v létě 1988 v Muko klubu a vystoupení s Armia na Mladej garde jako poslední koncert za komunismu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
