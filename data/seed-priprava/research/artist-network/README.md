@@ -1228,3 +1228,63 @@ Oficiální koncertní archiv MCH uvádí:
 - **17. 11. 1994 – Spanish Fly's + Penguin in Bondage:** názvy samy o sobě neprokazují zahraniční původ; ponechat jako domácí/nejisté.
 - **1. 11. 1994 – Celtic Ray:** bez důkazu, zda jde o zahraniční kapelu.
 - **30. 11. 1994 – Walk Choc Ice; 6. 12. – Blast; 10. 12. – Shannen Grey; 13. 12. – Die El. Eleffant:** tyto názvy je třeba ověřovat jednotlivě; neklasifikovat automaticky jako zahraniční jen podle anglicky znějícího jména.
+
+
+## Nový checkpoint – Junior klub 1995: zahraniční účinkující a hosté
+
+### 14. 1. 1995 – Praha, Junior klub Na Chmelnici: X-Rays (Polsko)
+- Klubový program uvádí **14. 1. 1995, 19:30 – X-Rays: Polsko**.
+- Zatím není bezpečně identifikována konkrétní polská skupina. Pozor na stejnojmenné britské X-Rays z Nottinghamu, které mají vlastní diskografii z 90. let; neslučovat je s pražskou položkou označenou „Polsko“.
+- V katalogu lze evidovat event s performerem přesně „X-Rays“ a původem podle dobového/klubového programu Polsko; identitu kapely ponechat otevřenou.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=37153&hc_index=0&no=98
+  - https://www.palacakropolis.cz/work/29690?event=37153&hc_index=0&no=98
+- Priorita: dohledat polský koncertní program a ověřit, zda název není přepis/variantní zápis.
+
+### 22. 4. 1995 – Praha, Junior klub Na Chmelnici: Phil Schoenfelt + Daniel Šustr + Vladimír Pecha + Michal Koval
+- Program uvádí **22. 4. 1995, 19:30** toto společné vystoupení.
+- Phil Schoenfelt je anglický hudebník a zpěvák, který se později usadil v Praze; český profilový článek jej výslovně označuje za Angličana a popisuje jeho působení v New Yorku a následné pražské hudební aktivity.
+- Jde o event s jedním zahraničním účinkujícím a třemi českými spoluhráči; nezapisovat automaticky jako koncert jeho pozdější kapely Southern Cross, protože program uvádí konkrétní čtveřici.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=37153&hc_index=0&no=98
+  - https://www.reportmag.cz/wp-content/uploads/2024/09/r-03-09.pdf#page=28
+
+### 5. 5. 1995 – Praha, Junior klub Na Chmelnici: Twinckel Troubadour (ND)
+- Program uvádí **5. 5. 1995, 20:00 – Twinckel Troubadour: ND**.
+- „ND“ je pravděpodobně zkratka Nederland/Nizozemsko, ale klubový program nevysvětluje zkratku a přesná identita vystupujícího projektu není ověřena.
+- Nizozemská stránka současné hudebnice Marieke Plantinga uvádí rodinný projekt „Twinckel Troubadours“, v němž vystupovala s rodiči a bratrem. Není však prokázáno, že jde o stejný soubor jako pražská položka z roku 1995.
+- Evidovat jako zahraniční lead s pravděpodobným nizozemským původem, nikoli jako potvrzenou identitu Twinckel Troubadours.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=37153&hc_index=0&no=98
+  - https://www.musicmaatje.nl/index.php
+
+### 26. 6. 1995 – Praha, Junior klub Na Chmelnici: Celtic Ray + Patrik Ewen (Francie)
+- Program uvádí **26. 6. 1995, 19:30 – Celtic Ray + Patrik Even: Francie**.
+- Jméno v programu je zapsáno „Patrik Even“. Pravděpodobně jde o bretaňského francouzského zpěváka, hudebníka a vypravěče **Patrika Ewena** (rodným jménem Patrick Even), nikoli o osobu jménem Patrick Even.
+- Patrik Ewen je francouzský hudebník bretaňské folk/chanson scény, hraje mimo jiné na housle, banjo, mandolínu, kytaru, harmoniku a akordeon.
+- Ponechat zdrojový zápis „Patrik Even“ a normalizaci „Patrik Ewen“ jako vysoce pravděpodobnou; eventový původ Francie je v programu výslovný.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=0&no=98
+  - https://fr.wikipedia.org/wiki/Patrik_Ewen
+  - https://commons.wikimedia.org/wiki/Category:Patrik_Ewen
+
+### 31. 10. 1995 – Praha, Junior klub Na Chmelnici: Butter (USA)
+- Program uvádí **31. 10. 1995, 19:30 – Butter: USA**.
+- Přehled koncertních aktivit Junior klubu v knižním přehledu výslovně řadí „Butter (USA) – 1995“ mezi zahraniční interprety, kteří v klubu vystoupili.
+- Konkrétní identita skupiny Butter zatím není určena; stejnojmenné projekty existují v několika zemích a obdobích. Neztotožňovat automaticky s Butter 08 (vznik 1995/album 1996), protože pro takové spojení zatím chybí důkaz.
+- Event lze evidovat podle názvu a země uvedené klubem; identitu kapely ponechat otevřenou.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=0&no=98
+  - https://www.knihydaniela.cz/book-preview-162535.pdf#page=90
+
+### 25. 10. 1995 – Praha, Junior klub Na Chmelnici: Phil Schoenfelt & band
+- Program uvádí **25. 10. 1995, 19:30 – Phil Shöenfelt & band**.
+- Jde o samostatný event od 22. 4. 1995; nezaměňovat ani neslučovat obě data. U říjnového večera je účinkující označen jako „& band“, bez uvedení jmen doprovodných hudebníků.
+- Phil Schoenfelt je anglický hudebník usazený v Praze; pozdější profilové zdroje potvrzují jeho anglický původ.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=0&no=98
+  - https://www.philshoenfelt.de/goldenvanity-d.html
+  - https://www.reportmag.cz/wp-content/uploads/2024/09/r-03-09.pdf#page=28
+
+### Poznámka k rozsahu
+- Tento checkpoint doplňuje pouze eventy, které lze přímo vyčíst z programu roku 1995 nebo z doplňujících historických přehledů. Anglicky znějící názvy kapel bez výslovné země či nezávislé identifikace zůstávají mimo potvrzený zahraniční seznam.
