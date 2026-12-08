@@ -34,7 +34,7 @@
       "url": "https://muzika-komunika.blogspot.com/2009/09/barbus-prve-vydanie.html",
       "accessed_at": "2026-12-08",
       "type": "archival_demo_reissue_and_band_history",
-      "notes": "Uvádí vznik v roce 1986, sestavu Erik Dritomský, Miko Šimboch, Maroš Veselovský a Robo Schönhauser, dva koncerty, jediné demo Prvé vydanie a rozchod v roce 1987. Uvádí také hosty Konyka ze Zóny A a Leda z Krachu."
+      "notes": "Uvádí vznik v roce 1986, sestavu Erik Dritomský, Miko Šimboch, Maroš Veselovský a Robo Schönhauser, dva koncerty, jediné demo Prvé vydanie a rozchod v roce 1987. Uvádí také hosty Konyka ze Zóny A a Leda z Krachu. Zdroj uvádí vznik v roce 1986; bakalářská práce (S12) uvádí vznik Barbusu v roce 1985."
     },
     {
       "id": "S2",
@@ -116,6 +116,24 @@
       "accessed_at": "2026-12-08",
       "type": "archival_research_finding_aid",
       "notes": "Metodický zdroj pro další pátrání: zveřejněné registrační a archivní protokoly jsou pouze orientační jmenný rejstřík; absence výsledku neprokazuje absenci spisu a nalezený záznam sám nepotvrzuje dochování fyzického spisu. Pro slovenské krajské správy odkazuje ABS na evidenční podklady ÚPN."
+    },
+    {
+      "id": "S11",
+      "title": "K holiči do Bratislavy – vzpomínka na Horský park",
+      "publisher": "Punk.cz; text připisovaný samizdatovým Voknovinám",
+      "url": "https://www.punk.cz/index.asp?pgf0=2520&tot0=2559",
+      "accessed_at": "2026-12-08",
+      "type": "samizdat_republication",
+      "notes": "Reprodukce textu „K holiči do Bratislavy“ a vzpomínky přímého účastníka; uvádí datum 27. 9. 1987, zásah policie, 34 zadržených a akci veřejné zkoušky Zóny A s kapelami Krach a Barbus. Přesné datum je zde doloženo sekundární reprodukcí; originál Voknovin je třeba dohledat."
+    },
+    {
+      "id": "S12",
+      "title": "Punk rock v Československu v období normalizácie – bakalářská práce",
+      "publisher": "Univerzita Jana Evangelisty Purkyně",
+      "url": "https://portal.ujep.cz/StagPortletsJSR168/PagesDispatcherServlet?pp_destElement=%23ssSouboryStudentuDivId_167&pp_locale=en&pp_nameSpace=G233937&pp_page=souboryStudentuDownloadPage&pp_portlet=souboryStudentuPagesPortlet&pp_reqType=render&soubidno=69430",
+      "accessed_at": "2026-12-08",
+      "type": "academic_thesis",
+      "notes": "Sekundární akademická práce uvádí Horský park v září 1987 a kapely Barbus a Krach; zároveň klade vznik Barbusu do roku 1985, což se rozchází s rokem 1986 uváděným Muzika-Komunika. Rozpor roku vzniku zůstává otevřený."
     }
   ],
   "field_verification": {
@@ -158,18 +176,20 @@
         "S1",
         "S2",
         "S3",
-        "S4",
         "S5",
         "S6",
         "S8",
-        "S9"
+        "S9",
+        "S11",
+        "S12"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S5"
+        "S5",
+        "S12"
       ]
     },
     "/rok-do": {
@@ -225,7 +245,9 @@
         "S7",
         "S8",
         "S9",
-        "S10"
+        "S10",
+        "S11",
+        "S12"
       ]
     }
   }
