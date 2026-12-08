@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková skupina založená koncem roku 1989 v Bratislavě. Vznikla po odchodech Sveťa Korbela, Braňa Alexa a Oziho ze Zóny A; její první zkoušebnou byla zkušebna Extipu. Dochované koncertní záznamy dokládají vystoupení v roce 1990 v Božtěticích.",
+  "description": "Slovenská punkrocková skupina založená koncem roku 1989 v Bratislavě. Vznikla po odchodech Sveťa Korbela, Braňa Alexa a Oziho ze Zóny A; její první zkoušebnou byla zkušebna Extipu. Dochované koncertní záznamy dokládají vystoupení v roce 1990 v Božtěticích. Dobový fanzin In Flagranti č. 13 (březen 1990) obsahoval text o rozdělení Zóny A a vzniku Slobodné Európy; přesný průběh a datum vzniku je třeba ověřit v samotném čísle.",
   "rok-od": 1989,
   "rok-do": null,
   "prvni koncert": null,
@@ -37,6 +37,15 @@
       "accessed_at": "2026-12-08",
       "type": "music_research_database",
       "notes": "Záznamy skladeb a živých nahrávek dokládají koncertní materiál včetně Live Božtětice 1990."
+    },
+    {
+      "id": "S10",
+      "title": "IN FLAGRANTI zin č. 13 (marec 1990)",
+      "publisher": "Muzika-Komunika – digitalizace dobového fanzinu",
+      "url": "https://muzika-komunika.blogspot.com/2010/08/",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_fanzine_digital_republication",
+      "notes": "Popis čísla 13 uvádí, že obsahuje příběh rozdělení Zóny A a vznik Slobodné Európy. Jde o současný popis digitalizovaného dobového čísla; konkrétní chronologii a personální posloupnost je třeba ověřit přímo v naskenovaném textu."
     }
   ],
   "field_verification": {
@@ -94,7 +103,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
