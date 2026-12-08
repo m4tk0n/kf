@@ -346,3 +346,36 @@ Additional references:
 24. Narrow the date of Hector Zazou's Kníničky performance and identify the exact event organizer/venue record.
 25. Find the exact September 1988 date and original documentation for Swans at Šelepka; compare the official naming of the venue/OKVS district in period sources.
 26. Continue searching for foreign acts in Slovakia and Czech lands beyond these Brno/Prague cases, and connect each verified event to local organizers, supporting acts and venue histories.
+
+
+## Critical correction: Swans at Šelepka – year and month conflict
+
+The previous Event P entry followed the 2011 Zimmerhaklová study's statement that the Swans performance at the OKVS club in Šelepova Street took place in September 1988. Newly checked sources reveal a stronger and unresolved contradiction:
+
+- **Contemporary/near-contemporary SOT 7/1989** contains a first-person letter stating: “V říjnu 1987 jsem byl na koncertu SWANS v Brně.” The same issue advertises a one-hour recording of “Swans Live v Brně na Šelepce” and reproduces a cassette cover explicitly labelled “SWANS live in BRNO 1987”. This is unusually strong evidence for a Brno/Šelepka concert in 1987, though the letter itself says only Brno and October, while the tape ad connects the recording with Šelepka and 1987.
+  https://files.scriptum.cz/scriptum/sot/sot_1989_07_ocr.pdf
+- **Respekt (5 December 2010)** describes the secret Swans concert at Šelepka as a September evening in 1987, with the act disguised as “Art Inkognito”. This supports 1987 and September, but conflicts with the SOT writer's October recollection.
+  https://www.respekt.cz/tydenik/2010/49/labute-za-zdi?page=2
+- **Setlist.fm** gives 2 September 1987 at “Sálu Šelepce”, Brno. This is a user-generated setlist record and should be treated as a lead, not primary evidence.
+  https://www.setlist.fm/setlist/swans/1987/salu-selepce-brno-czechia-3d6c9c7.html
+- **Full Moon** retrospective says Swans played at Šelepka in September 1988, while the **Zimmerhaklová 2011 study** also gives September 1988 and identifies the club as the OKVS Brno V in Šelepova Street.
+  https://www.fullmoonzine.cz/swans-provedou-fledu-hudebnim-ocistcem/
+  https://sd.usd.cas.cz/artkey/sod-201103-0006_nico-a-music-underground-legend-in-brno-and-prague-concerts-by-foreign-musicians-in-communist-czechoslovakia.php
+
+### Revised assessment
+- The year **1987 is currently better supported** by the 1989 SOT issue and Respekt's detailed 2010 reconstruction; the cassette reproduction explicitly says 1987 and is tied in the same issue to a Šelepka recording.
+- Month remains conflicted: September (Respekt and setlist.fm) versus October (SOT eyewitness letter). Do not assign an exact day as a fact.
+- The 2011 academic study's September 1988 date is a significant contrary source and must remain visible in the evidence notes. It may be a date error, or it may refer to a second appearance; neither possibility is established yet.
+- For research/catalogue purposes, use provisional event dating **1987, September–October (conflicting accounts)** and venue **Šelepka / OKVS, Šelepova Street, Brno**, with explicit uncertainty. Do not silently overwrite the conflicting 1988 source.
+- This is also strong independent corroboration that Šelepka was a venue for underground foreign acts, but it does not alone prove The Ex's 30 April 1987 concert there.
+
+## New foreign-act network leads from Respekt and Zimmerhaklová
+- Respekt's 2010 reconstruction names further foreign acts that performed in Czechoslovakia through the Prague/Jazz Section network: This Heat, Go-Betweens, Pedestrians and guitarist/saxophonist Elliott Sharp. It also mentions Art Bears (1979) and the Recommended Records / Rough Trade touring circuit. These are leads for event-level research, not yet complete event records.
+- Zimmerhaklová's study specifically mentions secret concerts in Prague by Laughing Clowns and Go-Betweens, organized by Miloš Čuřík at the Modrý pavilon. Dates and complete venue details need extraction from the referenced sources.
+- The same study documents Pedestrians at Koleje Vltava, Prague, on either 5 or 6 May 1984 (see Event M above).
+- Follow up each act separately; avoid treating a general list of groups that “appeared” in Czechoslovakia as sufficient evidence for a particular date, venue or concert.
+
+## Additional next research actions
+27. Resolve Swans at Šelepka: compare SOT 7/1989, Respekt 2010, Zimmerhaklová 2011 and Lenka Zogatová's cited 2008 iDNES article; determine whether the 1988 date is a typo or a second concert.
+28. Inspect the 1989 SOT page image and cassette reproduction for all printed details; identify the author of the October 1987 eyewitness note if possible.
+29. Find event-specific evidence for This Heat, Go-Betweens, Elliott Sharp, Laughing Clowns and Art Bears in Czechoslovakia; extract dates, cities, venues, organizers and local supporting acts.
