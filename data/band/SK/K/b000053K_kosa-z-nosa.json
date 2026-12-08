@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská skupina založená přibližně v roce 1987. V počátcích se orientovala na punk rock; dobový report ve Voknovinách č. 10 dokládá její vystoupení 30. srpna 1988 na společné akci v malém klubu v centru Bratislavy. Později se její hudební projev posouval k alternativnímu rocku a autorským písním.",
+  "description": "Bratislavská skupina založená přibližně v roce 1987. V počátcích se orientovala na punk rock; dobový report ve Voknovinách č. 10 dokládá její vystoupení 30. srpna 1988 na společné akci v malém klubu v centru Bratislavy. Později se její hudební projev posouval k alternativnímu rocku a autorským písním. Chronologie vzniku není zcela jednotná: Hudba.sk a agenturní zpráva SITA uvádějí veřejné vystupování od roku 1987, zatímco Rádio_FM v roce 2015 datuje působení na scéně již od roku 1986. Údaj 1987 proto ponecháváme jako doložený začátek veřejného vystupování; rok 1986 zůstává alternativním retrospektivním tvrzením.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -47,6 +47,24 @@
       "accessed_at": "2026-12-08",
       "type": "oral_history_interview",
       "notes": "Boris Ondreička vzpomíná na vznik Kosa z nosa přibližně v roce 1987 a na začátky s Braňem Špačkem; rozhovor upřesňuje, že kapela se později odklonila od čistě punkového zařazení."
+    },
+    {
+      "id": "S4",
+      "title": "Naživo_FM: Kosa z nosa",
+      "publisher": "Rádio_FM / STVR",
+      "url": "https://fm.stvr.sk/rubriky/hudba_fm/nazivo_fm/89788/nazivo_fm-kosa-z-nosa",
+      "accessed_at": "2026-12-08",
+      "type": "radio_interview",
+      "notes": "Rádio_FM v roce 2015 uvádí, že Kosa z nosa působí na scéně od roku 1986. Jde o pozdější retrospektivní údaj, který se rozchází s profilem Hudba.sk a agenturní zprávou uvádějící veřejné vystupování od roku 1987."
+    },
+    {
+      "id": "S5",
+      "title": "Bratislavská legenda Kosa z nosa ožíva",
+      "publisher": "SITA – Slovenská tlačová agentúra",
+      "url": "https://sita.sk/bratislavska-legenda-kosa-z-nosa-oziva/",
+      "accessed_at": "2026-12-08",
+      "type": "press_article",
+      "notes": "Zpráva z 14. října 2010 uvádí, že skupina koncertuje nepravidelně od roku 1987, postupně přidala folkové písničkářství a hip-hopové prvky; v té době ještě neměla vydané album."
     }
   ],
   "field_verification": {
@@ -118,14 +136,18 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-do": {
