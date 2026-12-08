@@ -1,0 +1,82 @@
+{
+  "id": "000006",
+  "name": "Restaurace Chaloupka",
+  "country": "CZ",
+  "city": "Dubí",
+  "address": null,
+  "description": "Restaurace Chaloupka v Dubí, místo konání prvního patafyzického kolegia dne 28. 3. 1981. Po programu vystoupila raná sestava F.P.B.; podle vzpomínek zde nejprve hrál Mikron. Přesná adresa původní restaurace není v použitých pramenech uvedena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pako – patafyzika v Teplicích a její historie",
+      "publisher": "Skupina XXVI",
+      "url": "https://www.xxvi.cz/index.php/novinky/pako-patafyzika-v-teplicich-a-jeji-historie",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Uvádí datum 28. 3. 1981, restauraci Chaloupka v Dubí a vystoupení punk-rockové skupiny F.P.B."
+    },
+    {
+      "id": "S2",
+      "title": "Mýty české hudební alternativy osmdesátých let",
+      "publisher": "Univerzita Karlova – Pavla Jonssonová",
+      "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/52883/140027781.pdf?isAllowed=y&sequence=1#page=82",
+      "accessed_at": "2026-12-08",
+      "type": "dissertation",
+      "notes": "Popisuje první společné vystoupení rané F.P.B. s Mikronem v restauraci Chaloupka v Dubí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
