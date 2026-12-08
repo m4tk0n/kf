@@ -1,0 +1,80 @@
+{
+  "id": "000011",
+  "name": "Punkový parník – přístaviště Braník",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Místo konání punkového koncertu 6. 7. 1985. Akce začala na parníku plujícím po Vltavě; po rozhodnutí kapitána se hudební vystoupení přesunula na loď zakotvenou v přístavišti v Braníku, aparatura byla umístěna na molu a publikum sledovalo koncert ze břehu.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkový parník 6. července 1985",
+      "publisher": "Paměť národa",
+      "url": "https://magazin.pametnaroda.cz/pribehy/umelci/udelame-koncert-na-parniku-40letodslavneho-punkoveho-parniku-1985-2025",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_article",
+      "notes": "Popisuje plavbu po Vltavě, přesun do přístaviště v Braníku a pokračování koncertu na zakotvené lodi s aparaturou na molu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
