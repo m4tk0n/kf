@@ -1,0 +1,100 @@
+{
+  "id": "e000028P",
+  "name": "Poslední koncert Huberta Macháně v Liberci",
+  "datum_od": "1992-06-xx",
+  "datum_do": "1992-06-xx",
+  "country": "CZ",
+  "city": "Liberec",
+  "venue_id": "v000009R",
+  "band_ids": [
+    "b000024H"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hubert Macháně",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10721",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil uvádí poslední koncert v červnu 1992 v hospodě Růžový palouček v Liberci."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1992-06",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Zdroj uvádí pouze červen 1992."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
