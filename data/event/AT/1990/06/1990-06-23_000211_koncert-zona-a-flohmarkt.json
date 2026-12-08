@@ -18,7 +18,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "official_concert_archive",
-      "notes": "Oficiální koncertní archiv Zóny A uvádí vystoupení v daném datu a místě."
+      "notes": "Oficiální koncertní archiv Zóny A uvádí datum, město, místo konání a další skupiny označené znakem + nebo uvedené v hranaté závorce. Seznam s výpustkou není úplný."
     }
   ],
   "date_claims": [
@@ -117,6 +117,20 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    }
+  ]
 }
