@@ -1,0 +1,374 @@
+{
+  "id": "b000073A",
+  "name": "A bude hůř",
+  "genres": [
+    "punk",
+    "underpunk"
+  ],
+  "country": "CZ",
+  "city": "Hříměždice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká underpunková skupina spojená s Hříměždicemi a dobříšským okolím. Kapela uvádí, že vznikla 24. dubna 1992, název přijala 30. dubna, první zkoušku absolvovala 2. května a první koncert odehrála 9. května 1992 v hostinci U Drobečka. V počátcích odehrála přibližně patnáct koncertů do roku 1997 a pořídila tři dema.",
+  "rok-od": 1992,
+  "rok-do": null,
+  "prvni koncert": "1992-05-09",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1997,
+      "nazev": "Lipence",
+      "nosic": "CD demo"
+    },
+    {
+      "rok": 1998,
+      "nazev": "Bohnice",
+      "nosic": "CD demo"
+    },
+    {
+      "rok": 1999,
+      "nazev": "Kopry",
+      "nosic": "CD demo"
+    },
+    {
+      "rok": 2001,
+      "nazev": "Basket",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Vovar mezi uschima",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Velitel je žena",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2009,
+      "nazev": "Kdo chce zapalovat, musí sám hořet",
+      "nosic": "CD"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie",
+      "publisher": "A bude hůř – oficiální web",
+      "url": "https://abudehur.com/historie.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Kapela uvádí přesné datum vzniku, první zkoušky a prvního koncertu 9.5.1992 v hostinci U Drobečka, ranou sestavu a první dema."
+    },
+    {
+      "id": "S2",
+      "title": "A Bude hůř",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5099",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí založení 1992, první koncert 9.5.1992 a žánrové označení underpunk."
+    },
+    {
+      "id": "S3",
+      "title": "A bude hůř – diskografie a koncerty",
+      "publisher": "Oblíbený.cz",
+      "url": "https://www.oblibeny.cz/hudba/A-bude-hur/",
+      "accessed_at": "2026-12-09",
+      "type": "discography_and_concerts",
+      "notes": "Doplňuje diskografii alb a koncertní působení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/field_verification": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
