@@ -1,0 +1,153 @@
+{
+  "id": "000055",
+  "name": "Šanov 1",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Teplice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Teplická punková kapela založená v roce 1987. V září 1987 ji jako náhradu za končící F.P.B. vybral manažer Petr Růžička. Zakládající sestavu tvořili Pavel Báča, Pavel Kyselka, Petr „Biafra“ Čermák a Karel Kalousek. První koncert odehráli v listopadu 1987 na Strahovských kolejích. Kapela má personální vazby na F.P.B.",
+  "rok-od": 1987,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Šanov 1 – doložená účast na koncertě 17. 12. 2016",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Koncertní archiv S.A.S. uvádí kapelu v seznamu odehraného koncertu 17. 12. 2016 v Pankráci u Nýřan."
+    },
+    {
+      "id": "S2",
+      "title": "Šanov 1",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2616-sanov-1/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Historie kapely od roku 1987, Teplice, zakládající sestava a personální vazby na F.P.B."
+    },
+    {
+      "id": "S3",
+      "title": "Šanov 1",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&pgf0=80&record=5532&tot0=122",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Doplňuje sestavy a personální návaznosti na F.P.B., Už jsme doma a další skupiny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
