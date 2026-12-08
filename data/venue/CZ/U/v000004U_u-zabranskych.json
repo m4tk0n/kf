@@ -1,0 +1,82 @@
+{
+  "id": "v000004U",
+  "name": "U Zábranských",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Sál hospody v pražském Karlíně. V únoru 1979 zde Extempore uvedlo punkový program.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kmeny 0 – Punk",
+      "publisher": "Punk.cz / Kmeny",
+      "url": "https://www.punk.cz/data/USR_120_NOVY/KMENY0_A_F_Punk.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "book_chapter",
+      "notes": "Uvádí sál hospody U Zábranských v pražském Karlíně jako místo vystoupení Extempore 23. února 1979."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
