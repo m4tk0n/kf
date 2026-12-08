@@ -1,0 +1,129 @@
+{
+  "id": "b000041F",
+  "name": "Fugazi",
+  "genres": [
+    "post-hardcore",
+    "punk"
+  ],
+  "country": "US",
+  "city": "Washington, D.C.",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Americká post-hardcoreová skupina z Washingtonu, D.C., založená v roce 1987. V Praze vystoupila 13. června 1992 v klubu Roxy.",
+  "rok-od": 1987,
+  "rok-do": 2002,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Fugazi – live archive and history",
+      "publisher": "Fugazi Live Series / scholarly reference",
+      "url": "https://www.escholarship.org/content/qt0hg4624v/qt0hg4624v.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "academic_study",
+      "notes": "Odborná studie uvádí Fugazi jako zásadní washingtonskou punk/post-hardcore skupinu a její první koncert v září 1987."
+    },
+    {
+      "id": "S2",
+      "title": "Fugazi – Praha 13. 6. 1992",
+      "publisher": "ShowSpace",
+      "url": "https://www.showspace.org/locations/prague-cz",
+      "accessed_at": "2026-12-08",
+      "type": "concert_flyer_archive",
+      "notes": "Uvádí Fugazi v klubu Roxy v Praze 13. června 1992."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
