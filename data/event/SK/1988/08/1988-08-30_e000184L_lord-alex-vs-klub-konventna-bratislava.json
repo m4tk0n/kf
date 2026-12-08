@@ -68,6 +68,14 @@
         "S3"
       ],
       "notes": "Diplomová práce na s. 63 uvádí přesný den premiéry obou kapel a odkazuje na knihu Filipa Fuchse Kytary a řev, s. 144."
+    },
+    {
+      "date": "1986-08-30",
+      "precision": "day",
+      "source_ids": [
+        "S5"
+      ],
+      "notes": "Dobový report ve Voknovinách č. 10 tiskne datum „30.8.86“, současně ale výslovně uvádí úterý. Dne 30. 8. 1986 byla sobota, takže rok 1986 je vnitřně rozporný. Dne 30. 8. 1988 bylo úterý a tento rok podporují další nezávislé retrospektivní zdroje. Původní tiskové tvrzení zachováno jako alternativní claim, nikoli přijato jako datum akce."
     }
   ],
   "field_verification": {
@@ -140,7 +148,8 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S3",
+        "S5"
       ]
     },
     "/date_claims/0/date": {
@@ -164,7 +173,8 @@
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S3",
+        "S5"
       ]
     },
     "/band_ids/1": {
@@ -197,6 +207,31 @@
       "verified": true,
       "source_ids": [
         "S1",
+        "S5"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3",
         "S5"
       ]
     }
