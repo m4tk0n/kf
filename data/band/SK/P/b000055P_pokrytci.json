@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina doložená vystoupením na společném koncertě s Kosou z nosa, Mladými rozlety a Lord Alex ve VŠ klubu na Konventné ulici 30. srpna 1988. Dobový report ve Voknovinách popisuje tři debutující kapely a Lord Alex jako již třikrát veřejně vystupující; pozdější historie Lord Alex výslovně jmenuje Pokrytce mezi účinkujícími. Další historii, sestavu, dobu vzniku a diskografii se zatím nepodařilo doložit.",
+  "description": "Bratislavská punková skupina doložená dobovým reportem z koncertu v jednom malém klubu v centru Bratislavy. Voknoviny č. 10 výslovně popisují její vystoupení po Lord Alex a označují ji za klasicko-punkovou kapelu. Retrospektivní historie Lord Alex ji řadí mezi účinkující na koncertě 30. srpna 1988 ve VŠ klubu na Konventné. Dobový tisk uvádí datum 30. 8. 86, ale současně úterý; tento rok je kalendářně chybný (30. 8. 1986 byla sobota). Přesné místo ani datum proto považujeme za rekonstruované z více zdrojů, nikoli bezrozporně doložené samotným reportem. Další historii, sestavu a diskografii se zatím nepodařilo doložit.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-08",
       "type": "retrospective_band_history",
       "notes": "Retrospektivní chronologie uvádí Pokrytci mezi účinkujícími na prvním koncertě Lord Alex v srpnu 1988 na Konventné."
+    },
+    {
+      "id": "S4",
+      "title": "P. Inflagranti volá Bratislava – Voknoviny č. 10",
+      "publisher": "Vokno / Voknoviny",
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf#page=9",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_samizdat_fanzine",
+      "notes": "Primární dobový report na řádcích 409–424 uvádí Pokrytce jménem a popisuje jejich vystoupení po Lord Alex. Text nadepisuje datum 30. 8. 86 a zároveň uvádí úterý; rok je zjevně vnitřně rozporný, protože 30. 8. 1986 byla sobota, zatímco 30. 8. 1988 bylo úterý. Report současně odkazuje na předchozí rok a zásah v Horském parku."
     }
   ],
   "field_verification": {
@@ -57,21 +66,24 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     "/genres/0": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     "/country": {
@@ -113,7 +125,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
