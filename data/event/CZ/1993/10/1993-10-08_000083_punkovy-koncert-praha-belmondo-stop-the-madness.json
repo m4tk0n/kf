@@ -20,7 +20,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
-      "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město a místo akce; v sestavě jsou uvedeny další kapely. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi."
+      "notes": "Oficiální archiv Zóny A uvádí 8. 10. 1993 na akci Stop the Madness v pražském Belmondu spoluúčinkující S.P.S., Šanov 1 a Mind Bender."
     }
   ],
   "date_claims": [
@@ -133,6 +133,36 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "S.P.S.",
+      "band_id": "000052",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Šanov 1",
+      "band_id": "000055",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Mind Bender",
+      "status": "performed_reported"
+    }
+  ]
 }
