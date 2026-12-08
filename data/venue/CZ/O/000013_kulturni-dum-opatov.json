@@ -1,0 +1,102 @@
+{
+  "id": "000013",
+  "name": "Kulturní dům Opatov",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Kulturní dům Opatov v Praze, doložené koncertní místo československé punkové scény druhé poloviny 80. let. V červnu 1988 zde vystoupil Šanov 1; koncertní záznamy dále dokládají vystoupení Šanova 1 dne 28. ledna 1989 a Plexis s Už jsme doma dne 18. února 1986.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Šanov 1",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2616-sanov-1/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Uvádí videozáznam koncertu Šanov 1 v pražském klubu Opatov z června 1988."
+    },
+    {
+      "id": "S2",
+      "title": "Šanov – Live Praha",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Sanov/5-Live-Praha",
+      "accessed_at": "2026-12-08",
+      "type": "concert_recording_archive",
+      "notes": "Dokládá živou nahrávku koncertu Šanov 1 dne 28. ledna 1989 v Kulturním domě Opatov."
+    },
+    {
+      "id": "S3",
+      "title": "KDE BUDOU HRÁT – koncertní přehled Plexis",
+      "publisher": "Plexis",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "band_concert_archive",
+      "notes": "Uvádí koncert Plexis 18. února 1986 v Praze na Opatově společně s V3S a Už jsme doma."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
