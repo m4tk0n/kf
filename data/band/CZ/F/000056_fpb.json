@@ -1,0 +1,181 @@
+{
+  "id": "000056",
+  "name": "F.P.B.",
+  "genres": [
+    "punk",
+    "post-punk",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Teplice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Teplická punková skupina F.P.B. (Fourth Price Band, Čtvrtá cenová skupina) vznikla v prosinci 1980 kolem Miroslava Wanka a Petra Růžičky. V první sestavě hráli Miroslav Wanek, Jaromír Hanzlík a Milan Nový. Po odchodu Wanka se kapela proměnila v rychlejší punkovou sestavu s Radovanem Uhlířem a Kamilem Krůtou; během přibližně osmi měsíců odehrála kolem čtyřiceti koncertů. V roce 1987 se rozpadla. Personálně a organizačně je důležitá pro vznik Šanov 1: manažer Petr Růžička se po konci F.P.B. začal věnovat Šanovu 1 a přivedl do něj Radovana Uhlíře. Koncertní archiv S.A.S. dokládá, že název F.P.B. byl znovu uveden v line-upu akce v Plzni-Božkově 25. 5. 2019; zatím není ověřeno, zda šlo o původní sestavu, reunion nebo tribute projekt.",
+  "rok-od": 1980,
+  "rok-do": 1987,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "F.P.B.",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/118-f-p-b/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Historie F.P.B. 1980–1987, sestavy, vývoj kapely, koncertní činnost a personální vazba na Šanov 1."
+    },
+    {
+      "id": "S2",
+      "title": "F.P.B.",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5547",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Doplňuje chronologii sestav, manažera Petra Růžičku a koncertní aktivitu."
+    },
+    {
+      "id": "S3",
+      "title": "Příběhy bezpráví – Teplice",
+      "publisher": "Město Teplice",
+      "url": "https://www.teplice.cz/assets/File.ashx?id_dokumenty=45714&id_org=16600#page=10",
+      "accessed_at": "2026-12-08",
+      "type": "official_history",
+      "notes": "Uvádí vznik F.P.B. v Teplicích v roce 1980 a její vliv na vznik dalších teplických punkových kapel."
+    },
+    {
+      "id": "S4",
+      "title": "S.A.S. – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí F.P.B. v line-upu akce 25. 5. 2019 v Plzni-Božkově; identita vystupujícího projektu zatím není ověřena jako původní sestava F.P.B."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
