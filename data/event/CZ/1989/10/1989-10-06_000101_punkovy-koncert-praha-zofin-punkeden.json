@@ -8,7 +8,8 @@
   "venue_id": null,
   "band_ids": [
     "000034",
-    "000069"
+    "000069",
+    "000055"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
       "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město, místo a další účinkující. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi."
+    },
+    {
+      "id": "S2",
+      "title": "Šanov – Live Praha",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Sanov/9-Live-Praha",
+      "accessed_at": "2026-12-08",
+      "type": "concert_recording_archive",
+      "notes": "Potvrzuje, že Šanov 1 vystoupil 6. října 1989 v pražském Žofíně; jde o stejnou akci jako Punkeden uvedený v archivu Zóny A."
     }
   ],
   "date_claims": [
@@ -74,13 +84,15 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -123,6 +135,12 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
