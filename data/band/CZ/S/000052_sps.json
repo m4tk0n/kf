@@ -1,0 +1,153 @@
+{
+  "id": "000052",
+  "name": "S.P.S.",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punková skupina Snížená pracovní schopnost, založená v září 1988. Vznikla z hudebníků skupin Megawatt, Defekt a Modrý tanky. První koncert se uskutečnil v listopadu 1988 v Liberci; následně hrála několik koncertů, převážně společně s příbramskými E!E.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "S.P.S. – doložená účast na koncertě 17. 12. 2016",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Koncertní archiv S.A.S. uvádí kapelu v seznamu odehraného koncertu 17. 12. 2016 v Pankráci u Nýřan."
+    },
+    {
+      "id": "S2",
+      "title": "S.P.S. (Snížená pracovní schopnost)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2674-s-p-s-snizena-pracovni-schopnost/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Vznik v Praze v září 1988, původní sestava, první koncert v listopadu 1988 v Liberci a následné koncerty převážně s E!E."
+    },
+    {
+      "id": "S3",
+      "title": "S.P.S.",
+      "publisher": "Český hudební slovník",
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002761&task=record.record_print&tmpl=component",
+      "accessed_at": "2026-12-08",
+      "type": "music_encyclopedia",
+      "notes": "Potvrzuje pražský původ, rok založení 1988 a základní personální historii."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
