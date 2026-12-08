@@ -86,6 +86,24 @@
       "accessed_at": "2026-12-08",
       "type": "interview",
       "notes": "Sveťo Korbeľ popisuje styl Ex-Tipu a původ skladby, kterou hráli s Ex-Tipem od roku 1981."
+    },
+    {
+      "id": "S6",
+      "title": "Ze života punku – XII. díl: Když hromy divo bily",
+      "publisher": "iREPORT / Report",
+      "url": "https://www.reportmag.cz/wp-content/uploads/2024/09/report-08-11.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_interview",
+      "notes": "Rozhovor s Miki Mikuškou a dalšími aktéry slovenské punkové scény. Miki uvádí, že Extip v letech 1988–1989 hrával na Slovensku velmi málo a v Čechách poměrně často; text také popisuje omezení a rušení punkových akcí na Slovensku."
+    },
+    {
+      "id": "S7",
+      "title": "Biografia – Slobodná Európa",
+      "publisher": "Slobodná Európa (official website)",
+      "url": "https://www.slobodnaeuropa.sk/",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Uvádí, že Sveťo Korbeľ hrával skladbu Analýza dokázala hovno na koncertech Extipu a že zkušebna Extipu se stala první zkušebnou Slobodné Európy."
     }
   ],
   "field_verification": {
@@ -171,7 +189,9 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -279,7 +299,15 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
     }
   }
 }
