@@ -14,7 +14,8 @@
     "000086",
     "000092",
     "000079",
-    "000052"
+    "000052",
+    "000103"
   ],
   "tour_id": null,
   "sources": [
@@ -120,9 +121,7 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3",
-        "S4",
-        "S5"
+        "S3"
       ]
     },
     "/sources": {
@@ -198,8 +197,9 @@
     "/lineup": {
       "verified": true,
       "source_ids": [
-        "S4",
-        "S5"
+        "S1",
+        "S2",
+        "S3"
       ]
     }
   },
@@ -213,7 +213,8 @@
     {
       "name": "Našrot",
       "status": "performed",
-      "notes": "Historický přehled kapely uvádí Našrot mezi dvanácti vystupujícími skupinami."
+      "notes": "Historický přehled kapely uvádí Našrot mezi dvanácti vystupujícími skupinami.",
+      "band_id": "000103"
     },
     {
       "name": "Michael's Uncle",
