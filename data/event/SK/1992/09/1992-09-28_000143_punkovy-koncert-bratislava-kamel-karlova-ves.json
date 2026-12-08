@@ -7,7 +7,8 @@
   "city": "Bratislava",
   "venue_id": null,
   "band_ids": [
-    "000092"
+    "000092",
+    "000082"
   ],
   "tour_id": null,
   "sources": [
@@ -73,7 +74,6 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S1"
       ]
     },
@@ -119,6 +119,26 @@
         "S1",
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Anhrefn",
+      "band_id": "000082",
+      "country": "GB",
+      "status": "performed"
+    }
+  ]
 }
