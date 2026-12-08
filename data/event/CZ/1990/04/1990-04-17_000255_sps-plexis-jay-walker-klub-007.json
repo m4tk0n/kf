@@ -1,0 +1,126 @@
+{
+  "id": "000255",
+  "name": "S.P.S. + Plexis + Jay Walker – Klub 007 Strahov",
+  "datum_od": "1990-04-17",
+  "datum_do": "1990-04-17",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": null,
+  "band_ids": [
+    "000052",
+    "000069",
+    "000104"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "S.P.S.",
+      "band_id": "000052",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Plexis",
+      "band_id": "000069",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Jay Walker",
+      "band_id": "000104",
+      "country": "CH",
+      "status": "performed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Jak jsem se nudil na Plexis",
+      "publisher": "Voknoviny č. 15",
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_15_1990.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_review",
+      "notes": "Dobová recenze v čísle datovaném 20. 4. 1990 uvádí koncert v Klubu 007 na Strahově 17. 4. od 20:00 a potvrzuje účinkující S.P.S., Plexis a švýcarské Jay Walker. Popisuje také průběh vystoupení Jay Walker a jejich tříčlennou sestavu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1990-04-17",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a čas koncertu jsou uvedeny v dobové recenzi vydané tři dny po akci."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
