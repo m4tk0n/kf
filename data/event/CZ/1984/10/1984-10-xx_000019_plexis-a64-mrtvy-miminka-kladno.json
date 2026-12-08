@@ -1,0 +1,141 @@
+{
+  "id": "000019",
+  "name": "Kladno – koncert A 64, Plexis a Mrtvý miminka",
+  "datum_od": "1984-10-xx",
+  "datum_do": "1984-10-xx",
+  "country": "CZ",
+  "city": "Kladno",
+  "venue_id": null,
+  "band_ids": [
+    "000009",
+    "000011",
+    "000018"
+  ],
+  "tour_id": null,
+  "description": "Říjnový koncert v Kladně v rámci rané koncertní činnosti Plexis a A 64. Mrtvý miminka se podle ČT účastnila posledního koncertu A 64 v Kladně. Přesný den a venue nejsou zcela jednoznačně identifikovány; konkrétní divadelní klub uvádí retrospektivní článek o Plexis.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mrtvý miminka",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2666-mrtvy-miminka/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Uvádí říjnový koncert A 64 v Kladně jako další vystoupení Mrtvých miminek a Plexis."
+    },
+    {
+      "id": "S2",
+      "title": "Pro pamětníky: Punk Made In Czechoslovakia? 2. díl",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=9696",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Popisuje říjnový koncert Plexis v kladenském divadelním klubu; Mrtvý miminka se objevují ve stejném koncertním okruhu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1984-10",
+      "precision": "month",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Prameny uvádějí pouze tuto časovou přesnost; přesný den není doložen."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
