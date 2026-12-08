@@ -1,0 +1,122 @@
+{
+  "id": "e000010V",
+  "name": "Vystoupení The Ex v Křepicích",
+  "datum_od": "1987-05-01",
+  "datum_do": "1987-05-01",
+  "country": "CZ",
+  "city": "Křepice",
+  "venue_id": "v000005S",
+  "band_ids": [
+    "b000006T"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ivan Bačina – archivní fotografie a popisky",
+      "publisher": "Paměť národa",
+      "url": "https://www.pametnaroda.cz/en/bacina-ivan-1964?clipId=310840",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Popisky archivu svědka identifikují The Ex, stodolu v Křepicích a datum 1. května 1987."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1987-05-01",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum, místo i interpret jsou uvedeny v popiscích archivních fotografií a svědectví pamětníka."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
