@@ -1,0 +1,156 @@
+{
+  "id": "e000005R",
+  "name": "Rockfest ’88 – Tvrdé jádro",
+  "datum_od": "1988-04-01",
+  "datum_do": "1988-04-01",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000002P",
+  "band_ids": [
+    "b000001H"
+  ],
+  "tour_id": null,
+  "date_claims": [
+    {
+      "date": "1988-04-01",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S6"
+      ],
+      "notes": "Program Rockfestu uvádí HNF v programu Tvrdé jádro v Malém sále 1. dubna 1988 v Paláci kultury."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Vznik, sestava, první koncerty, premiéry programů, Rockfest 1988, Rock bilance 88 a poslední koncert v Ostravě."
+    },
+    {
+      "id": "S6",
+      "title": "Každodenní život v Protektorátu a normalizaci – plakát Rockfest ’88",
+      "publisher": "Ústav pro studium totalitních režimů",
+      "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "archival_document",
+      "notes": "Reprodukce programu Rockfestu ’88; 1. dubna 1988, Malý sál, program Tvrdé jádro, mezi účinkujícími HNF."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    }
+  }
+}
