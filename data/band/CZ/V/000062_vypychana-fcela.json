@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková kapela z Boru u Tachova. Plzeňská hudba eviduje její společné vystoupení s Eternal Fire a Punk Floid dne 3. 6. 2011 v Divadle pod lampou v Plzni; archiv obsahuje také další koncerty kapely na Tachovsku a v Plzeňském kraji.",
+  "description": "Punkrocková kapela z Boru u Tachova. Plzeňská hudba eviduje její společné vystoupení s Eternal Fire a Punk Floid dne 3. 6. 2011 v Divadle pod lampou v Plzni; archiv obsahuje také další koncerty kapely na Tachovsku a v Plzeňském kraji. Dne 24. 3. 2012 vystoupila v klubu Rock Star ve Stříbře s Dilemma In Cinema, Totálním nasazením a zakázanÝovoce.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -29,6 +29,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_archive",
       "notes": "Uvádí punkrockovou kapelu z Boru u Tachova, Bandzone profil a koncert 3. 6. 2011 s Eternal Fire a Punk Floid v Plzni."
+    },
+    {
+      "id": "S2",
+      "title": "Vipýchaná fčela – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=30",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí 24. 3. 2012 v Rock Star ve Stříbře line-up Dilemma In Cinema, Totální nasazení, Vipýchaná fčela a zakázanÝovoce."
     }
   ],
   "field_verification": {
@@ -87,7 +96,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
