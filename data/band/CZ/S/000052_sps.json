@@ -15,7 +15,7 @@
   "description": "Pražská punková skupina Snížená pracovní schopnost, založená v září 1988. Vznikla z hudebníků skupin Megawatt, Defekt a Modrý tanky. První koncert se uskutečnil v listopadu 1988 v Liberci; následně hrála několik koncertů, převážně společně s příbramskými E!E. Dne 12. 3. 2011 vystoupila v klubu Neutral v Plzni společně s Punk Floid. Archiv Plzeňské hudby označuje akci otazníkem jako možný křest alba Útěk z reality, dobový tisk však uvádí oficiální křest až 25. 3. 2011 v pražském Rock Café. Bobr chutná 2x je uveden v jednom koncertním archivu, ale dobový tour announcement jej u plzeňské zastávky nezmiňuje, proto jeho účast zůstává neověřená.",
   "rok-od": 1988,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "1988-11-xx",
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -136,8 +136,10 @@
       "source_ids": []
     },
     "/prvni koncert": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/email": {
       "verified": false,
