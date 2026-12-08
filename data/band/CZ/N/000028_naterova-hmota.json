@@ -72,13 +72,15 @@
     "/genres/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3"
       ]
     },
     "/genres/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3"
       ]
     },
     "/country": {
@@ -88,7 +90,8 @@
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3"
       ]
     },
     "/urls/web": {
@@ -110,13 +113,16 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/rok-do": {
@@ -142,6 +148,13 @@
         "S2",
         "S3",
         "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
       ]
     }
   }
