@@ -2685,3 +2685,41 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 - S.A.S. – koncertní archiv s položkami Na Lazarce:
   - https://plzenskahudba.cz/kapely.php?detail=65
 - Plzeňská hudba výslovně uvádí, že není pořadatelem akcí; archiv je sekundární zdroj a u vybraných eventů je třeba dohledat plakáty, kapelní archivy nebo pořadatelské záznamy.
+
+
+## Identifikace zahraničních kapel – plzeňská venue (2010–2012)
+
+### 6. 5. 2011 – Neutral, Plzeň: Drugsmokkel + Kezus Krijst + Oběti doby + P.S. + S.A.S.
+- Plzeňská hudba uvádí Drugsmokkel a Kezus Krijst na stejném koncertě v Neutralu.
+- **Drugsmokkel** je nizozemská punková skupina z Rotterdamu; profil Plzeňské hudby uvádí místo původu Rotterdam (NL) a archiv Punx.nl dokládá její koncertní působení v Nizozemsku.
+- **Kezus Krijst** je nizozemská punková skupina z okolí Rotterdamu; nizozemské koncertní profily a pořadatelé ji označují jako punkovou kapelu z Rotterdamu.
+- Zapsat obě kapely jako zahraniční účinkující (NL); neplést s podobně pojmenovanými projekty.
+- Zdroje:
+  - https://plzenskahudba.cz/mista.php?detail=24
+  - https://plzenskahudba.cz/kapely.php
+  - https://punx.nl/bands/drugsmokkel/
+  - https://musicon.nl/event/escalpo-kezus-krijst/
+  - https://partyflock.nl/artist/169946%3AKezus-Krijst
+
+### 2. 9. 2011 – Neutral, Plzeň: Malomocnost prázdnoty + S.A.S. + Tagada Jones
+- **Tagada Jones** je francouzská hardcore-punková skupina z Bretaně.
+- Plzeňská hudba potvrzuje koncertní bill i místo; identitu a zemi původu potvrzuje kapelní biografie.
+- Zdroje:
+  - https://plzenskahudba.cz/mista.php?detail=24
+  - https://www.muzikum.eu/en/tagada-jones/biography
+  - https://www.youtube.com/@tagadajonesofficiel
+
+### Watt Music Club – zahraniční účinkující
+- **16. 3. 2011 a 2. 11. 2011 – Adam Bomb:** americký kytarista Adam Brenner ze Seattlu; v archivu Wattu je uveden na dvou samostatných koncertech (16. 3. s Reverends, 2. 11. s Roxor).
+- **3. 4. 2011 – Pellethead:** britská skupina z oblasti Teesside/Middlesbrough, popisovaná jako post-punk/no-wave/garage; v Plzni hrála s Hmotou.
+- **30. 11. 2010 – The Picturebooks:** německá rocková skupina z Güterslohu; v Plzni hrála s Done and Gone.
+- **2. 6. 2011 – The Cute Lepers:** americká punk/pop-punková skupina ze Seattlu; v Plzni hrála s Cirguz, Košutka Hills a Náhradní díly (lidí).
+- **22. 3. 2012 – Nothgard:** německá melodic-death-metalová skupina z Deggendorfu; v Plzni hrála s Aktarum, Odraedir, Panychida a Prarod.
+- Zdroje:
+  - https://plzenskahudba.cz/mista.php?detail=28
+  - https://www.adambomb.com/
+  - https://www.fatsoma.com/e/v1ghrnsf/shrug-pellethead-miserable-les
+  - https://www.noisolution.de/band/the-picturebooks/
+  - https://www.allmusic.com/artist/the-cute-lepers-mn0000996269
+  - https://www.nothgardofficial.com/about
+  - https://www.metal-archives.com/bands/Nothgard/3540325606
