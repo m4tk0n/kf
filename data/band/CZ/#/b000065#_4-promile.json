@@ -1,0 +1,203 @@
+{
+  "id": "b000065#",
+  "name": "4 Promile",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Děčín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Děčínská punková skupina založená Romanem Janečkou na začátku roku 1990. První koncert odehrála 6. ledna 1990 společně s Thonax a Kabátem. První demo ze zkušebny „Jenom na jedno“ bylo nahráno 18. března 1990. CzechMusic Database uvádí období činnosti 1990–1992.",
+  "rok-od": 1990,
+  "rok-do": 1992,
+  "prvni koncert": "1990-01-06",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1990,
+      "nazev": "Jenom na jedno",
+      "nosic": "demo (zkušebnová nahrávka)"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Rebelie III. – Neopunk",
+      "nosic": "LP/CD kompilace; účast kapely"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "4 Promile",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5541",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí založení, první koncert 6.1.1990 s Thonax a Kabátem, sestavu a demo nahrané 18.3.1990."
+    },
+    {
+      "id": "S2",
+      "title": "4 promile",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=935-4-promile&lang=EN",
+      "accessed_at": "2026-12-09",
+      "type": "music_database",
+      "notes": "Uvádí období 1990–1992, členy a účast na kompilaci Rebelie III. – Neopunk (Monitor, 1992)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/field_verification": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
