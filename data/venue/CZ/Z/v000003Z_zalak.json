@@ -1,0 +1,97 @@
+{
+  "id": "v000003Z",
+  "name": "Žalák",
+  "country": "CZ",
+  "city": "Ostrava",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Ostravský klub. V prosinci 1988 zde HNF odehráli svůj poslední koncert.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Vznik, sestava, první koncerty, premiéry programů, Rockfest 1988, Rock bilance 88 a poslední koncert v Ostravě."
+    },
+    {
+      "id": "S7",
+      "title": "Mrtvot skupiny BUŘINKY II se má opět čile k životu",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/22262/mrtvot-skupiny-burinky-ii-se-ma-opet-cile-k-zivotu",
+      "accessed_at": "2026-12-08",
+      "type": "article",
+      "notes": "Uvádí prosinec 1988, klub Žalák v Ostravě a poslední koncert HNF."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S7"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S7"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S7"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S7"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
