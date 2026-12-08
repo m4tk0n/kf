@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina založená Lumpem Čupem přibližně v letech 1985–1986. Původně zkoušela v sestavě kamarádů v sklepní zkušebně na Lackovej 5; ustálené jádro tvořili Kiko (bicí) a Lump (kytara), později Peter Guláš (zpěv) a Rigo (basa). Kiko odešel v době příprav dema; před odchodem s kapelou nahrál čtyři skladby. Následně za bicí usedl Fero Borbély. V roce 1987 kapela vydala demo Naša vec. První koncert odehrála v garáži s Barbus a Šikmou plochou; na dalším vystoupení v Horském parku v rámci akce prezentované jako veřejná zkouška Zóny A zasáhla policie. Po odchodu Riga na vojnu se Krach rozpadl. Část hudebníků navázala na činnost v Lord Alex.",
+  "description": "Bratislavská punková skupina založená Lumpem Čupem přibližně v letech 1985–1986. Původně zkoušela v sklepní zkušebně na Lackovej 5; sestava se proměňovala. Retrospektivní historie uvádí Kika (bicí) a Lumpa (kytara), později Petera Guláše (zpěv), Riga (basa) a Fera Borbélyho (bicí); Kiko před odchodem nahrál čtyři skladby připravovaného dema. V roce 1987 vyšlo demo Naša vec. První koncert odehrál Krach v garáži společně s Barbus a Šikmou plochou; bubeník Šikmé plochy tehdy vypomohl Krachu. Druhé vystoupení se konalo v září 1987 v Horském parku v rámci veřejné zkoušky Zóny A. Podle Veslovy vzpomínky Krach stihl dvě skladby, než zasáhla policie; oficiální chronologie Zóny A potvrzuje, že hrát stihli Barbus a Krach. Po odchodu Riga na vojnu se kapela rozpadla; část hudebníků se následně propojila s bývalými členy Barbusu v projektu Lord Alex.",
   "rok-od": 1985,
   "rok-do": 1987,
   "prvni koncert": "1987-xx-xx",
@@ -43,7 +43,7 @@
       "url": "https://www.zonaa.sk/historia.html",
       "accessed_at": "2026-12-08",
       "type": "official_band_history",
-      "notes": "Chronologie Zóny A popisuje zářijovou akci 1987 v Horském parku jako ilegální veřejnou zkoušku, kterou rozehnala policie; uvádí, že zahrát stihly pouze Barbus a Krach byl přerušen zásahem."
+      "notes": "Oficiální chronologie popisuje zářijovou akci 1987 v Horském parku jako ilegální veřejnou zkoušku rozehnanou policií; uvádí Barbus a Krach mezi kapelami, které stihly zahrát."
     },
     {
       "id": "S3",
@@ -62,6 +62,24 @@
       "accessed_at": "2026-12-08",
       "type": "academic_study",
       "notes": "Odborný kontext bratislavské punkové scény první poloviny 80. let; Krach uvádí mezi tehdejšími bratislavskými kapelami, ale neposkytuje detailní kapelní chronologii."
+    },
+    {
+      "id": "S5",
+      "title": "Rozhovor s kapelou HERETIX – vzpomínka Vesla na Horský park",
+      "publisher": "Muzika-Komunika",
+      "url": "https://muzika-komunika.blogspot.com/2011/10/rozhovor-s-kapelou-heretix.html",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_interview",
+      "notes": "Veslo vzpomíná, že Barbus odehrál celý set a Krach stihl dvě skladby, než zasáhla policie. Akce měla být veřejnou zkouškou Zóny A s účastí Barbusu, Krachu a Tlaku."
+    },
+    {
+      "id": "S6",
+      "title": "Pank zo slovenských garáži – Zóna A (chronologie)",
+      "publisher": "Peter „Koňýk“ Schredl / Zóna A",
+      "url": "https://rock-music.estranky.cz/clanky/pank-zo-slovenskych-garazi-/shhdhistoria.html",
+      "accessed_at": "2026-12-08",
+      "type": "first_person_band_chronology",
+      "notes": "Chronologie Zóny A uvádí, že při policejním zásahu v Horském parku v září 1987 stihly zahrát Barbus (Mikko za bicími) a Krach (Lump na kytaru)."
     }
   ],
   "field_verification": {
@@ -102,7 +120,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -153,7 +173,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     }
   }
