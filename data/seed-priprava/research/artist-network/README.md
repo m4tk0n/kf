@@ -1426,3 +1426,15 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 - Vlastní chronologie Našrotu je mimořádně cenný retrospektivní pramen pro podzemní koncerty, ale často používá pouze měsíc/rok, přibližnou lokalizaci nebo nejistý bill. Zachovat přesně tuto míru jistoty.
 - U květnového prvního koncertu je rozpor Hrádek u Hořic versus Hrádek u Nechanic; nevybírat jednu variantu bez dalšího důkazu.
 - V K&F již existuje Chotěnice 1989 a Punkeden 6. 10. 1989. Tyto položky pouze rozšířit o Našrot jako účinkujícího, nevytvářet nové duplicitní eventy.
+
+
+## Doplnění – přesné datum pražského punkového parníku Našrotu (1988)
+
+### 1. 10. 1988 – Praha, parník Děvín: Plexis + Wanastowi Vjecy + Tři sestry + Našrot
+- Předchozí checkpoint uváděl tuto akci pouze jako „říjen 1988 – pražský punkový parník“, protože takto ji datuje vlastní chronologie Našrotu.
+- Archiv koncertů Plexis nyní poskytuje přesnější údaj: **1. 10. 1988, Praha, parník Děvín**; v billu uvádí Wanastowi Vjecy, Tři sestry a Našrot.
+- Tím se zpřesňuje datum i identifikace lodi pro koncert Našrotu. Ponechat poznámku, že retrospektivní chronologie Našrotu uvádí pouze říjen 1988, ale Plexis archiv přidává konkrétní den a název parníku.
+- Zdroje:
+  - https://plexis.ic.cz/koncerty.htm
+  - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+  - https://www.nasrot.cz/tisk/nasrot-o-bubenika-nasrotu-mela-zajem-i-legendarni-skotska-hcpunkova-kapela-the-exploited-rozhovor-pro-havlickobrodsky-denik-vysocina-kveten-2016/s31n254.aspx
