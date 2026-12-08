@@ -1,0 +1,194 @@
+{
+  "id": "000007",
+  "name": "F.P.B.",
+  "genres": [
+    "punk",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Teplice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Teplická punková skupina, jejíž název je zkratkou anglického Fourth Price Band a současně odkazuje na české označení Čtvrtá cenová skupina. Vznikla v prosinci 1980 z iniciativy Miroslava Wanka a Petra Růžičky. Po rané koncertní etapě se ustálila sestava Miroslav Wanek (zpěv, baskytara), Milan Nový (bicí) a Jaromír „Romek“ Hanzlík (kytara); Petr Růžička působil jako manažer. Kapela spojovala punk rock s vlivy alternativní hudby. V roce 1985 vystoupila mimo jiné na Hudebním parníku Vltava v Praze a na punkovém festivalu ve Staré Lysé. Wanek a Hanzlík se později přesunuli k Už jsme doma; F.P.B. pokračovala s proměnami sestavy a její činnost skončila v roce 1987.",
+  "rok-od": 1980,
+  "rok-do": 1987,
+  "prvni koncert": "1981-02-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "F.P.B.",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/118-f-p-b/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Vznik v prosinci 1980, Teplice, sestavy, první koncert v únoru 1981 v Ústí nad Labem, vývoj kapely a období 1980–1987."
+    },
+    {
+      "id": "S2",
+      "title": "F.P.B.",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=206-F-P-B&lang=CZ",
+      "accessed_at": "2026-12-08",
+      "type": "artist_database",
+      "notes": "Plný název Fourth Price Band/Čtvrtá cenová skupina, Teplice, období, žánr a sestavy."
+    },
+    {
+      "id": "S3",
+      "title": "F.P.B.",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5547",
+      "accessed_at": "2026-12-08",
+      "type": "band_database",
+      "notes": "Počátky v Teplicích, sestava, koncertní činnost, festival ve Staré Lysé a živé nahrávky."
+    },
+    {
+      "id": "S4",
+      "title": "Plexis P.M. 1984–85",
+      "publisher": "DWD.cz",
+      "url": "https://www.dwd.cz/article/plexis-p-m-1984-85",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Uvádí společné koncertní akce Plexis P.M. a F.P.B.; Hudební parník Vltava 6. 7. 1985 a festival ve Staré Lysé 7. 9. 1985."
+    },
+    {
+      "id": "S5",
+      "title": "Mýty české hudební alternativy osmdesátých let",
+      "publisher": "Univerzita Karlova – Pavla Jonssonová",
+      "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/52883/140027781.pdf?isAllowed=y&sequence=1#page=96",
+      "accessed_at": "2026-12-08",
+      "type": "dissertation",
+      "notes": "Str. 96: pražská vystoupení F.P.B. v Opatově, Chmelnici, na Strahově a v Gongu; účast na festivalu Jarocin 1985."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
