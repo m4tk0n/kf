@@ -2264,3 +2264,55 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 - Některé dříve uložené eventy se potvrdily jako správné a nebyly duplikovány (Opatov, Křenová, Bunkr 1993, Belmondo 1993).
 - Nově objevené eventy čekající na event-level zápis: Bunkr 1995–1996, Belmondo 1995 a 1997, Divadlo pod Lampou 1995/2004/2013 a Hospoda Pod kopcem 2017.
 - Zjištěné vazební mezery venue_id: null: Opatov 21. 6. 1988, Lidový dům 8. 6. 1988 a parník Děvín 1. 10. 1988. V tomto research checkpointu se JSON katalogu nemění; jde o úkol pro samostatnou katalogovou revizi.
+
+
+## Doplnění auditu uložených venue – nové eventy a katalogové mezery
+
+### Praha – Bunkr: nové eventy Zóny A
+- **26. 4. 1995 – Zóna A + Kutloch, Bunkr, Praha.** Přesné datum a spoluúčinkující uvádí oficiální archiv Zóny A; event v K&F zatím chybí.
+- **18. 10. 1995 – Zóna A, Bunkr, Praha.** Archiv potvrzuje koncert, ale v dané položce neuvádí další účinkující.
+- **7. 6. 1996 – Zóna A, Bunkr, Praha.** Archiv potvrzuje koncert; bill neuveden.
+- **28. 8. 1996 – Zóna A, Bunkr, Praha: křest alba „V životnej forme“.** Samostatná akce k vydání alba; event zatím chybí.
+- Zdroje:
+  - https://www.zonaa.sk/koncerty.html
+
+### Praha – Belmondo: nové eventy Zóny A
+- **27. 4. 1995 – Zóna A + S.P.S., Belmondo, Praha.**
+- **26. 1. 1997 – Zóna A + Hasiaci Prístroj + Squad 96, Belmondo, Praha.**
+- **11. 6. 1997 – Zóna A + Stains + P.P.H., Belmondo, Praha.**
+- **3. 10. 1997 – Zóna A + Boots and Braces, Belmondo, Praha.**
+- **29. 11. 1997 – Zóna A + S.P.S. + Zvlášňý škola, Belmondo, Praha; 10 let S.P.S.**
+- U Stains, P.P.H. a Boots and Braces zatím nepřiřazovat stát původu bez samostatného ověření; názvy mohou mít homonymní projekty.
+- Zdroje:
+  - https://www.zonaa.sk/koncerty.html
+
+### Plzeň – Divadlo Pod lampou: nové eventy Zóny A
+- **19. 10. 1995 – Zóna A, Divadlo Pod lampou, Plzeň.** Další účinkující v archivní položce nejsou uvedeni.
+- **26. 11. 2004 – Zóna A + Slobodná Európa + Bradavice, Divadlo Pod lampou, Plzeň.**
+- **12. 4. 2013 – Zóna A + the Fialky, Divadlo Pod lampou, Plzeň.**
+- Zdroje:
+  - https://www.zonaa.sk/koncerty.html
+
+### Plzeň – Hospoda Pod kopcem
+- **4. 2. 2017 – Úmrtí Sida Fest 2017, Hospoda Pod kopcem, Plzeň.** Oficiální archiv Zóny A potvrzuje účast na festivalu; úplný festivalový bill zatím neověřen. Venue už v K&F existuje, ale eventový záznam nebyl v současné struktuře nalezen.
+- Zdroj:
+  - https://www.zonaa.sk/koncerty.html
+
+### Praha – parník Děvín: kontrola úplnosti lineupu eventu 000120
+- Event 000120 (1. 10. 1988, parník Děvín) již existuje a jeho datum/místo potvrzuje koncertní přehled Plexis.
+- Plexis archiv uvádí společný program s Wanastowými Vjecmi, Třemi sestrami a Našrotem; vlastní chronologie Našrotu potvrzuje punkový parník v říjnu 1988 a výslovně jmenuje Plexis, Tři sestry a Wanastowi Vjecy.
+- V aktuálním eventovém JSON 000120 jsou však jen dvě band_ids a chybí lineup objekt; Našrot není v eventu uveden. Při budoucí katalogové revizi ověřit mapování všech čtyř kapel a propojení měsíčního Našrot eventu 000262 s přesným eventem 000120.
+- Event 000120 má také venue_id: null, přestože venue Punkový parník existuje pod ID 000011.
+- Zdroje:
+  - https://plexis.ic.cz/koncerty.htm
+  - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+  - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1988/10/1988-10-01_000120_plexis-praha-parnik-devin.json
+
+### Další kontrola Zeměžluče – Bratislava, léto 1989
+- Česká televize i další kapelní profily potvrzují vystoupení Zeměžluče se slovenskými punkovými skupinami v Bratislavě v létě 1989, ale přesný den, venue a úplný bill zatím nedoložily.
+- Archiv Zóny A uvádí několik bratislavských akcí v roce 1989 (např. 2. 6. Primaf – 5 let Zóny A; 11. 8. Amfiteáter Rača; 21. 12. Vianoce bez násilia), ale žádný z těchto záznamů výslovně neuvádí Zeměžluč. Nelze je proto automaticky ztotožnit s koncertem Zeměžluče.
+- Zachovat otevřený lead „Bratislava, léto 1989“ bez přesného eventu, dokud nebude nalezen plakát, fanzin nebo vzpomínka s datem.
+- Zdroje:
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/
+  - https://www.punk.cz/index.asp?menu=623&record=8562
+  - https://www.zonaa.sk/koncerty.html
