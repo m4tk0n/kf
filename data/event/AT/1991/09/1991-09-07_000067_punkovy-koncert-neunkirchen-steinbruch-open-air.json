@@ -118,6 +118,31 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "The Premiere",
+      "status": "performed_reported",
+      "notes": "Další skupina uvedená v koncertním archivu Zóny A; její původ ani další identifikační údaje zatím nejsou ověřeny."
+    },
+    {
+      "name": "Davová psychóza",
+      "band_id": "000066",
+      "country": "SK",
+      "status": "performed"
+    }
+  ]
 }
