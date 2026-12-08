@@ -8,7 +8,8 @@
   "venue_id": "v000069D",
   "band_ids": [
     "b000022Z",
-    "b000045L"
+    "b000045L",
+    "b000051K"
   ],
   "tour_id": null,
   "sources": [
@@ -19,7 +20,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
-      "notes": "Oficiální archiv Zóny A uvádí 1988-03-xx, Drahovce, Dom kultúry. Archiv uvádí pouze březen 1988; hosté Krach, Bez ladu a skladu, Slniečko a Karpatské chrbáty."
+      "notes": "Oficiální archiv Zóny A uvádí 1988-03-xx, Drahovce, Dom kultúry. Archiv uvádí pouze březen 1988; hosté Krach, Bez ladu a skladu, Slniečko a Karpatské chrbáty. Archiv jako hosta uvádí také Krach; kapelní databáze však popisuje rozpad Krachu po událostech roku 1987. Tato chronologická nesrovnalost zůstává otevřená a Krach je zde uveden pouze jako archivem připsaný účastník."
     },
     {
       "id": "S2",
@@ -87,7 +88,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -134,6 +136,12 @@
       "verified": true,
       "source_ids": [
         "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
       ]
     }
   }
