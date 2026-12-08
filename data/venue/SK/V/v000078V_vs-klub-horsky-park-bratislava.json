@@ -1,0 +1,100 @@
+{
+  "id": "v000078V",
+  "name": "VŠ klub Horský park",
+  "country": "SK",
+  "city": "Bratislava",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Vysokoškolský klub v areálu Horského parku v Bratislavě. Přesná adresa ani dobový oficiální název klubu zatím nebyly ověřeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "K holiči do Bratislavy",
+      "publisher": "Voknoviny č. 3 (12/1987), digitalizace VONS / Libri prohibiti",
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_03.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_samizdat_eyewitness_report",
+      "notes": "Dobový report uvádí vysokoškolský klub na Horském parku v Bratislavě jako místo veřejné zkoušky rozehnané policií. Přesný oficiální název klubu ani adresu neuvádí."
+    },
+    {
+      "id": "S2",
+      "title": "Rozhovor s Koňýkem o fanzinu In Flagranti a bratislavské punkové scéně",
+      "publisher": "JustDIY – rozhovor s Peterem „Koňýkem“ Schredlem, archivováno na Bandzone.cz",
+      "url": "https://bandzone.cz/fan/thomasss?at=blog&bp=42",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_interview",
+      "notes": "Koňýk retrospektivně popisuje policejně rozehnanou akci v Horském parku a zadržení přibližně 40 lidí; potvrzuje klubové prostředí, nikoli přesný název nebo adresu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
