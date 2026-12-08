@@ -1288,3 +1288,17 @@ Oficiální koncertní archiv MCH uvádí:
 
 ### Poznámka k rozsahu
 - Tento checkpoint doplňuje pouze eventy, které lze přímo vyčíst z programu roku 1995 nebo z doplňujících historických přehledů. Anglicky znějící názvy kapel bez výslovné země či nezávislé identifikace zůstávají mimo potvrzený zahraniční seznam.
+
+
+## Nový checkpoint – Junior klub 1987: Aki Takase + Jana Koubková
+
+### 6. 4. 1987 – Praha, Junior klub Na Chmelnici: Aki Takase (Japonsko) + Jana Koubková
+- Historický program Junior klubu uvádí **6. 4. 1987, 18:30 – Aki Takase /JP + Jana Koubková**.
+- Aki Takase je japonská jazzová pianistka a skladatelka, narozená v Ósace; od roku 1987 žila v Berlíně, ale její země původu je Japonsko. Program ji výslovně označuje /JP.
+- Album **Jazzperanto** (Aki Takase + Jana Koubková, Supraphon 1988) bylo nahráno ve studiu Hrnčíře 6.–10. 4. 1987; album dokládá uměleckou spolupráci obou hudebnic v bezprostřední časové souvislosti s pražským koncertem, ale nenahradí event-specific potvrzení samotného koncertu. Přesný den a místo koncertu jsou doloženy archivem Junior klubu.
+- V katalogu vést samostatný event s japonskou umělkyní Aki Takase a českou zpěvačkou Janou Koubkovou; nepřiřazovat celý projekt pouze jedné zemi.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=8&no=98
+  - https://www.allaboutjazz.com/musicians/aki-takase
+  - https://fsrecords.net/artists/aki-takase/
+  - https://musicbase.net/cs/jazzperanto
