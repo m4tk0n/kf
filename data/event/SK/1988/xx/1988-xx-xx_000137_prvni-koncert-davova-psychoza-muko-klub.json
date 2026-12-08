@@ -1,0 +1,136 @@
+{
+  "id": "000137",
+  "name": "První koncert Davové psychózy – Muko klub",
+  "datum_od": "1988-xx-xx",
+  "datum_do": "1988-xx-xx",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": null,
+  "band_ids": [
+    "000066",
+    "000078",
+    "000079"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Davová psychóza",
+      "publisher": "Kultura.cz",
+      "url": "https://www.kultura.cz/profile/19529-davova-psychoza",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí první koncert Davové psychózy v létě 1988 v bratislavském Muko klubu společně s Lord Alex a Mladými rozlety. Přesný den není znám."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Zdroj uvádí léto 1988; přesný měsíc a den nejsou uvedeny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
