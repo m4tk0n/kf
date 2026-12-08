@@ -1,9 +1,7 @@
 {
   "id": "b000060A",
   "name": "Allegro",
-  "genres": [
-    "pop"
-  ],
+  "genres": [],
   "country": "CZ",
   "city": null,
   "urls": {
@@ -62,12 +60,8 @@
       ]
     },
     "/genres": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/country": {
       "verified": true,
@@ -132,14 +126,6 @@
     "/diskografie": {
       "verified": false,
       "source_ids": []
-    },
-    "/genres/0": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3"
-      ]
     }
   }
 }
