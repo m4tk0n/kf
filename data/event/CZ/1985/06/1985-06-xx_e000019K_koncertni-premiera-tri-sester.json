@@ -1,0 +1,136 @@
+{
+  "id": "e000019K",
+  "name": "Koncertní premiéra Tří sester",
+  "datum_od": "1985-06-xx",
+  "datum_do": "1985-06-xx",
+  "country": "CZ",
+  "city": null,
+  "venue_id": null,
+  "band_ids": [
+    "b000013T"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tři sestry",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5075",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil uvádí koncertní premiéru na večírku k dvacátým narozeninám jednoho ze zakládajících členů v červnu 1985."
+    },
+    {
+      "id": "S2",
+      "title": "Tři sestry",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Tri-sestry",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Potvrzuje existenci kapely od roku 1985 a pražský původ; místo premiéry není uvedeno."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1985-06",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Zdroj uvádí pouze červen 1985; přesný den, město a venue nejsou doloženy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
