@@ -1,6 +1,6 @@
 {
   "id": "000002",
-  "name": "Přehlídka punkových skupin ve Zborné",
+  "name": "Zborná 1985",
   "datum_od": "1985-xx-xx",
   "datum_do": "1985-xx-xx",
   "country": "CZ",
@@ -45,8 +45,12 @@
       "source_ids": []
     },
     "/name": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/datum_od": {
       "verified": false,
