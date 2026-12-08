@@ -1,0 +1,148 @@
+{
+  "id": "000266",
+  "name": "Monster HC punk koncert – Našrot – Plzeň",
+  "datum_od": "1990-01-21",
+  "datum_do": "1990-01-21",
+  "country": "CZ",
+  "city": "Plzeň",
+  "venue_id": null,
+  "band_ids": [
+    "000103",
+    "000034",
+    "000069"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Znouzectnost",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Našrot",
+      "band_id": "000103",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Tři sestry",
+      "band_id": "000034",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Plexis",
+      "band_id": "000069",
+      "country": "CZ",
+      "status": "performed_reported"
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1990-01-21",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum a město jsou doloženy koncertním archivem Plexis a dobovou reportáží. Znouzectnost, Tři sestry a Plexis jsou uvedeny jako doložený/hlášený program, ale reportážní výpis nemusí být úplným lineupem; venue není z dostupných zdrojů určeno."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Magazín Melodie 3/90 – Monster HC-punk koncert v Plzni",
+      "publisher": "Našrot – oficiální web (reprodukce dobové reportáže)",
+      "url": "https://www.nasrot.cz/tisk/magazin-melodie-3-90-o-monster-hc-punk-koncertu-v-plzni-%2821-1-1990/s30n85.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_press",
+      "notes": "Dobová reportáž z koncertu potvrzuje vystoupení Našrotu a popisuje další kapely programu."
+    },
+    {
+      "id": "S2",
+      "title": "Kde budou hrát – archiv koncertů Plexis",
+      "publisher": "Plexis",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "band_concert_archive",
+      "notes": "Uvádí 21. 1. Plzeň – Monster HC punk koncert a mezi účinkujícími Znouzectnost, Našrot, Tři sestry a další."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
