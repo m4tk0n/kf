@@ -253,3 +253,29 @@ Accessed: 2026-12-08.
 ## Additional next research actions
 19. Compare the Chotěnice footage/photo archives attributed to Lumír “Zilvar” Sokol and P. Hrabalik; determine whether the different profiles refer to the same recording and whether footage contains date/location clues or visible stage announcements.
 20. Search Oscar Band and Záře histories for the other Chotěnice participants and for further cross-linked events in 1988–1989.
+
+
+## Revised source assessment – The Ex, Brno, 30 April 1987 / Ks Sezepka
+
+The user's source collation adds two further listings for the same Brno concert:
+- The Ex official concert archive: 30/04 Brno (Czechoslovakia) – “Ks Sezepka”.
+  https://theex.nl/concerts-archive.html
+- G.W. Sok's personal concert diary: concert no. 0306, 30-04 Brno (CZE) – “Ks Sezepka”.
+  https://gwsok.nl
+- Bacteria.nl's The Ex discography/concert database: 1987.04.30 “Ks Sezepka”, Brno, CZE.
+  https://www.bacteria.nl/the-ex/
+
+Assessment:
+- The Brno concert date and city are now supported by three separately accessible The Ex-related listings. However, the official band archive and G.W. Sok's diary appear to preserve the same tour-log wording; the fan database may also derive from that tour record. Do not count these automatically as three independent contemporary witnesses.
+- The venue identification is very likely **Kulturní středisko Brno-sever – klub Šelepova (Šelepka)**. “Ks” is consistent with “kulturní středisko”, and “Sezepka” is a phonetic/transcriptional rendering of Šelepka. This is a strong identification hypothesis, substantially better supported than an arbitrary venue guess, but the currently located online records do not include an independent Czech-language 1987 document explicitly spelling out the venue.
+- Catalogue/research handling: use **Šelepka / Kulturní středisko Brno-sever, klub Šelepova** as the preferred normalized venue identification with a high-confidence / source-derived identification note; retain the exact source form “Ks Sezepka” and clearly record that the spelling normalization is inferred from the tour-log transcription. Do not claim a surviving Czech poster, photograph or review for the Brno show.
+- Distinguish the Brno event from the next day's Křepice concert (1 May 1987), for which independent Czech participant testimony and visual documentation exist.
+- Blanka Šimoníčková's text “Bejvávalo – The Ex na Moravě 1987” at Polí5 is a further Czech-side research lead; check the text directly before attributing any specific evidence about the Brno venue to it.
+
+Additional references:
+- G.W. Sok personal concert diary: https://gwsok.nl
+- Bacteria.nl The Ex archive: https://www.bacteria.nl/the-ex/
+- Blanka Šimoníčková, “Bejvávalo – The Ex na Moravě 1987”, Polí5 (publication page to locate/verify).
+
+## Follow-up research action
+21. Locate and inspect the full Polí5 text “Bejvávalo – The Ex na Moravě 1987”; determine whether it names Šelepka or adds any Brno-specific first-person evidence. Also seek a period document for the official 1987 name “Kulturní středisko Brno-sever, klub Šelepova”.
