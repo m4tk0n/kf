@@ -1,0 +1,313 @@
+{
+  "id": "b000045L",
+  "name": "Lord Alex",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/lordalex",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská punková skupina vzniklá v roce 1988 z hudebníků spojených s kapelami Barbus a Krach. První koncert jejího předchůdce bez ustáleného názvu se odehrál v březnu 1988 v Drahovcích; pod názvem Lord Alex skupina poprvé vystoupila v srpnu 1988 ve VŠ klubu na Konventní ulici v Bratislavě. V říjnu 1989 hrála na festivalu Punk Eden v Praze. V první polovině roku 1990 se rozpadla.",
+  "rok-od": 1988,
+  "rok-do": 1990,
+  "prvni koncert": "1988-03-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1988,
+      "nazev": "Dni a noci",
+      "nosic": "MC (demo)"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Láska a mier",
+      "nosic": "MC (demo)"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Žiadne pravidlá",
+      "nosic": "MC (demo)"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Krvavý odchod",
+      "nosic": "MC (live)"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Live Rozlet 23.2.1990",
+      "nosic": "MC (live)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lord Alex – Bratislava",
+      "publisher": "Databáza slovenského punku / Archív slovenskej punkovej scény",
+      "url": "https://www.databazapunku.sk/kapela/lord-alex/",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Historii a údaje o kapele poskytl Veslo. Uvádí vznik v roce 1988, první koncert předchůdce v březnu 1988 v Drahovcích, první vystoupení pod názvem Lord Alex v srpnu 1988 ve VŠ klubu na Konventní a účast na Punk Edenu v říjnu 1989."
+    },
+    {
+      "id": "S2",
+      "title": "Lord Alex – bio a historie",
+      "publisher": "Bandzone – Lord Alex",
+      "url": "https://bandzone.cz/lordalex?at=info&vc=1",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_biography",
+      "notes": "Podrobná chronologie od kapely: první bezejmenné vystoupení v březnu 1988 v Drahovcích, vznik názvu Lord Alex a první vystoupení pod názvem v srpnu 1988 ve VŠ klubu na Konventné, Punk Eden v říjnu 1989 a rozpad v dubnu 1990."
+    },
+    {
+      "id": "S3",
+      "title": "Lord Alex",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/lord-alex",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Potvrzuje bratislavský původ, vznik v roce 1988 a nahrávky kapely včetně Live Rozlet 23.2.1990 a Krvavý odchod."
+    },
+    {
+      "id": "S4",
+      "title": "Lord Alex: Krvavý Odchod",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/krvavy-odchod",
+      "accessed_at": "2026-12-08",
+      "type": "recording_database",
+      "notes": "Uvádí, že nahrávka Krvavý Odchod byla pořízena živě v Albrechtu v Bratislavě v roce 1990; bez přesného dne."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
