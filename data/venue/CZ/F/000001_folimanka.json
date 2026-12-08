@@ -1,0 +1,97 @@
+{
+  "id": "000001",
+  "name": "Folimanka",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": "Na Folimance",
+    "number": "2490/2"
+  },
+  "description": "Místo konání 9. Pražských jazzových dnů. Program festivalu uvádí jako dějiště Folimanku. V parku Folimanka byla v letech 1973–1977 vybudována sportovní hala; současná adresa sportovní haly je Na Folimance 2490/2, Praha 2. Ztotožnění historického označení místa v programu s dnešní sportovní halou je velmi pravděpodobné, ale dobový program sám uvádí pouze název Folimanka.",
+  "urls": {
+    "facebook": null,
+    "web": "https://uskpraha.cz/"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "9. Pražské jazzové dny",
+      "publisher": "Jazzová sekce",
+      "url": "https://jazzova-sekce.cz/9-prazske-jazzove-dny/",
+      "accessed_at": "2026-12-08",
+      "type": "event_program",
+      "notes": "Uvádí Folimanku jako dějiště festivalu a program neděle 4. 11. 1979."
+    },
+    {
+      "id": "S2",
+      "title": "Sportovní hala Folimanka, Na Folimance čp. 2490/2",
+      "publisher": "Encyklopedie Prahy 2",
+      "url": "https://encyklopedie.praha2.cz/stavba/1524-folimanka",
+      "accessed_at": "2026-12-08",
+      "type": "heritage_record",
+      "notes": "Identifikace sportovní haly, adresa Na Folimance 2490/2 a datace výstavby 1973–1977."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
