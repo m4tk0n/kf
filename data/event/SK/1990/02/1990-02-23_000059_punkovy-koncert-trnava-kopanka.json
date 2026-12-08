@@ -22,6 +22,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
       "notes": "Oficiální archiv odehraných koncertů Zóny A uvádí datum, město, místo konání a další kapely označené znakem +. Lineup v tomto záznamu přepisuje všechny výslovně uvedené skupiny."
+    },
+    {
+      "id": "S2",
+      "title": "Historia Pidżama Porno",
+      "publisher": "Pidżama Porno – oficiální web",
+      "url": "https://pidzamaporno.pl/press/",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Oficiální historie Pidżama Porno potvrzuje koncertní turné kapely po Československu v roce 1990. Zdroj potvrzuje širší kontext turné, nikoli samostatně přesné datum tohoto koncertu; datum a konkrétní spoluúčinkující dokládá koncertní archiv Zóny A."
     }
   ],
   "date_claims": [
@@ -82,7 +91,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
