@@ -379,3 +379,43 @@ The previous Event P entry followed the 2011 Zimmerhaklová study's statement th
 27. Resolve Swans at Šelepka: compare SOT 7/1989, Respekt 2010, Zimmerhaklová 2011 and Lenka Zogatová's cited 2008 iDNES article; determine whether the 1988 date is a typo or a second concert.
 28. Inspect the 1989 SOT page image and cassette reproduction for all printed details; identify the author of the October 1987 eyewitness note if possible.
 29. Find event-specific evidence for This Heat, Go-Betweens, Elliott Sharp, Laughing Clowns and Art Bears in Czechoslovakia; extract dates, cities, venues, organizers and local supporting acts.
+
+
+## New verified foreign-act leads: Elliott Sharp and This Heat
+
+### Event Q – Elliott Sharp, Brno and Prague, 29 May–1 June 1983 (city/day allocation unresolved)
+- Performer: Elliott Sharp (New York, USA; experimental / avant-garde musician, guitarist and saxophonist).
+- Cities: Brno and Prague, Czechoslovakia.
+- Date range: 1983-05-29 to 1983-06-01. The sleeve notes for Sharp's album *(T)here* state that tracks A1–A5 and B1 were recorded at concerts in Brno and Prague by Daniel Waldner during this range.
+- A 2004 Respekt interview independently reports that Sharp played private concerts in both Prague and Brno in 1983 while travelling through the region to perform in Poland. Sharp recalls a Prague garden performance near a railway station with New York group V-Effect; the audience was told not to applaud so police would not realize it was a concert.
+- The album sleeve proves live recordings from both cities in the date range, but does not allocate individual dates to each city or establish the venue of the Brno concert. Do not assign 29 May to Brno or 1 June to Prague without another source.
+- Personnel on the recordings include Elliott Sharp; Rick Brown appears on one track, with other additional musicians credited on studio recordings. Verify which musicians actually travelled to Czechoslovakia before creating event performer links.
+- Status: confirmed concerts in both cities within the four-day period; exact city/date pairing and Brno venue unresolved.
+- Sources:
+  - Elliott Sharp, *(T)here*, original release sleeve information reproduced on Bandcamp: https://elliottsharp1.bandcamp.com/album/t-here
+  - MusicBase release metadata reproducing the sleeve note: https://musicbase.net/t-here
+  - Respekt, “Vědecký chaos Elliotta Sharpa”, 18 January 2004: https://www.respekt.cz/tydenik/2004/4/vedecky-chaos-elliotta-sharpa
+
+### Event R – This Heat, Prague, April 1982
+- Band: This Heat (United Kingdom; experimental rock).
+- Place: Junior Club / Na Chmelnici, Prague (the source wording varies between “Junior Club” and “Na Chmelnici”; confirm the period venue's formal name before normalizing).
+- Date: during the 11th Prague Jazz Days period, 10–12 April 1982. A user-generated concert archive lists This Heat at Junior Klub on 11 April 1982; academic work describes a non-public rehearsal/performance at Na Chmelnici during the festival period. Treat 11 April as a strong date lead, not yet as an independently proven exact date.
+- Context: the 11th Prague Jazz Days were obstructed/cancelled by authorities, but This Heat nevertheless performed in a spontaneous, unofficial event at Junior Club / Na Chmelnici.
+- Status: performance in Prague in April 1982 supported by academic research; exact day and precise venue naming require checking against primary Jazz Section documents and participant recollections.
+- Do not confuse this actual unofficial performance with the 10th Prague Jazz Days in September 1980, which were cancelled before the planned international programme (including This Heat) could take place.
+- Sources:
+  - “The Impact of Chris Cutler and Rock in Opposition on Czech Rock Music in the Communist Era”: https://database.unearthingthemusic.eu/The_Impact_of_Chris_Cutler_and_Rock_in_Opposition_on_Czech_Rock_Music_in_the_Communist_Era
+  - Dissertation “Mýty české hudební alternativy osmdesátých let”, p. 52: https://dspace.cuni.cz/bitstream/handle/20.500.11956/52883/140027781.pdf?isAllowed=y&sequence=1
+  - Concert Archives venue history, Junior Klub (secondary/user-generated date lead): https://www.concertarchives.org/venues/junior-klub--1267647
+  - ČT Bigbít, Prague Jazz Days: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/progressive-rock/clanky/191-prazske-jazzove-dny/
+
+### Non-event distinction – 10th Prague Jazz Days, September 1980
+- This Heat, Art Bears, Art Zoyd, Etron Fou Leloublan and other international acts were announced/planned for the 10th Prague Jazz Days, but the festival was cancelled by authorities.
+- Do not create held-event records for those planned performances unless separate evidence proves an independent concert took place. This Heat's later April 1982 performance is a separate event.
+- Source: ČT Bigbít, “Pražské jazzové dny – Dny nekonané”: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/progressive-rock/clanky/191-prazske-jazzove-dny/
+
+## Further next research actions
+30. Find the original Brno concert announcement or local testimony for Elliott Sharp's May/June 1983 appearance; allocate exact dates and identify venue(s), other performers and organizers.
+31. Check Elliott Sharp's own archive, Daniel Waldner's recording notes and the original *(T)here* sleeve scan to determine the exact Prague/Brno recording sequence.
+32. Verify This Heat's exact April 1982 date and whether “Junior Club” and “Na Chmelnici” refer to the same named venue or an institutional/club distinction; look for Jazz Section bulletins, contemporary flyers and participant accounts.
+33. Search for event-specific evidence for the other international groups listed in the Jazz Section network, including Art Bears, Go-Betweens, Laughing Clowns and Elliott Sharp's V-Effect collaboration.
