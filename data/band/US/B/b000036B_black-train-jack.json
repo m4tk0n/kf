@@ -1,0 +1,141 @@
+{
+  "id": "b000036B",
+  "name": "Black Train Jack",
+  "genres": [
+    "melodic hardcore",
+    "hardcore punk"
+  ],
+  "country": "US",
+  "city": "New York",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Americká melodická hardcore-punková skupina z New Yorku založená v roce 1992. V Praze vystoupila 16. srpna 1993 v klubu Roxy společně se Sick of It All a Graveyard Rodeo.",
+  "rok-od": 1992,
+  "rok-do": 1995,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Black Train Jack",
+      "publisher": "ShowSpace / artist archive",
+      "url": "https://www.showspace.org/artists/black-train-jack/map",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí původ v New Yorku a dokumentovanou koncertní činnost od roku 1991."
+    },
+    {
+      "id": "S2",
+      "title": "Black Train Jack",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Black_Train_Jack",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí vznik v Queens, New Yorku, v roce 1992 a melodický hardcore/punkový styl."
+    },
+    {
+      "id": "S3",
+      "title": "Prague – flyers and concert history",
+      "publisher": "ShowSpace",
+      "url": "https://www.showspace.org/locations/prague-cz",
+      "accessed_at": "2026-12-08",
+      "type": "concert_flyer_archive",
+      "notes": "Uvádí Black Train Jack v Praze 16. srpna 1993 společně se Sick of It All a Graveyard Rodeo."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
