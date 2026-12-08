@@ -1,0 +1,82 @@
+{
+  "id": "v000012B",
+  "name": "Bez",
+  "country": "SK",
+  "city": "Bratislava",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Prostor s názvem Bez v Bratislavě, kde 24. února 1992 vystoupili UK Subs.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bez – koncertní historie",
+      "publisher": "Concert Archives",
+      "url": "https://cdn-2.concertarchives.org/venues/bez",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Archiv eviduje koncert UK Subs v prostoru Bez v Bratislavě 24. 2. 1992; přesná adresa ani typ prostoru nejsou uvedeny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
