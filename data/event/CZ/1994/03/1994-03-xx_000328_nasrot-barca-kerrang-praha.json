@@ -1,0 +1,135 @@
+{
+  "id": "000328",
+  "name": "Našrot + Železná neděle + Support Lesbiens + Kurtizány z 25. avenue + Debustrol + Arakain – Barča, Praha",
+  "datum_od": "1994-03-xx",
+  "datum_do": "1994-03-xx",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": null,
+  "band_ids": [
+    "000103"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Našrot",
+      "band_id": "000103",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Železná neděle",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Support Lesbiens",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Kurtizány z 25. avenue",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Debustrol",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Arakain",
+      "country": "CZ",
+      "status": "performed_reported"
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1994-03",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Koncert při příležitosti vydání rockového slovníku Kerrang v klubu Barča; oficiální historie vyjmenovává všechny další uvedené kapely."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie 1992–1996",
+      "publisher": "Našrot – oficiální web",
+      "url": "https://www.nasrot.cz/page/historie-1992-1996/s44.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Koncert při příležitosti vydání rockového slovníku Kerrang v klubu Barča; oficiální historie vyjmenovává všechny další uvedené kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
