@@ -1,0 +1,108 @@
+{
+  "id": "000231",
+  "name": "Koncert The Ex v Brně (KS Sezepka)",
+  "datum_od": "1987-04-30",
+  "datum_do": "1987-04-30",
+  "country": "CZ",
+  "city": "Brno",
+  "venue_id": null,
+  "band_ids": [
+    "000094"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Ex: Concerts Archive",
+      "publisher": "The Ex",
+      "url": "https://theex.nl/concerts-archive.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv uvádí 30. 4. 1987 koncert The Ex v Brně na místě označeném jako Ks Sezepka."
+    },
+    {
+      "id": "S2",
+      "title": "The Ex: History",
+      "publisher": "The Ex",
+      "url": "https://theex.nl/history.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Oficiální historie dokládá koncertní činnost a turné skupiny The Ex ve východní Evropě v roce 1987."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1987-04-30",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum uvedené v oficiálním koncertním archivu The Ex."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
