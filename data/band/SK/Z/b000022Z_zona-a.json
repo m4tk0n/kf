@@ -1,0 +1,132 @@
+{
+  "id": "b000022Z",
+  "name": "Zóna A",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská punková skupina založená v roce 1984 Peterem Schredlem a Jaroslavem Lederleitnerem. Plánovaný koncert v červnu 1984 zakázal Národní výbor; premiéru kapela odehrála v červenci 1984 v Lamači. Do roku 1993 jsou doloženy živé záznamy z Bratislavy, Prahy a Teplic.",
+  "rok-od": 1984,
+  "rok-do": null,
+  "prvni koncert": "1984-07",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ZÓNA A + Nohama nad zemí",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=8301",
+      "accessed_at": "2026-12-08",
+      "type": "article",
+      "notes": "Uvádí vznik, Bratislavu, zákaz plánovaného koncertu 15. 6. 1984 a premiéru v červenci 1984 v Lamači."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Zona-A",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Uvádí aktivitu od roku 1984 v Bratislavě a živé záznamy z Bratislavy 1984 a 1985, Prahy 1988 a Teplic 1993."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
