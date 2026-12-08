@@ -1,0 +1,145 @@
+{
+  "id": "000054",
+  "name": "Stamp Out System",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Libořice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela uvedená v koncertním archivu Plzeňské hudby mezi účinkujícími na akci 17. 12. 2016 v Pankráci u Nýřan. Existuje stejnojmenný punkový profil na Bandzone s uvedeným původem v Libořicích; totožnost obou záznamů je pravděpodobná, ale zatím neověřená.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Stamp Out System – doložená účast na koncertě 17. 12. 2016",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Koncertní archiv S.A.S. uvádí kapelu v seznamu odehraného koncertu 17. 12. 2016 v Pankráci u Nýřan."
+    },
+    {
+      "id": "S1",
+      "title": "S.A.S. – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí Stamp Out System v sestavě koncertu 17. 12. 2016 v Pankráci u Nýřan společně s Čertůf punk, S.A.S., Šanov 1 a T.B.N."
+    },
+    {
+      "id": "S2",
+      "title": "Stamp Out System – profil kapely",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/stampoutsystemsos",
+      "accessed_at": "2026-12-08",
+      "type": "artist_profile",
+      "notes": "Profil stejnojmenné punkové kapely z Libořic. Totožnost s kapelou uvedenou v koncertním archivu 17. 12. 2016 je pravděpodobná, ale není zatím nezávisle potvrzena."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
