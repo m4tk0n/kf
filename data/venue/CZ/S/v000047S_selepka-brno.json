@@ -1,0 +1,99 @@
+{
+  "id": "v000047S",
+  "name": "Šelepka",
+  "country": "CZ",
+  "city": "Brno",
+  "address": {
+    "street": "Šelepova",
+    "number": null
+  },
+  "description": "Kulturní a společenské centrum v Brně na Šelepově ulici. V koncertním archivu The Ex je místo zapsáno jako „Ks Sezepka“.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Ex – Concerts Archive 1987",
+      "publisher": "The Ex (official website)",
+      "url": "https://theex.nl/concerts-archive.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Archiv uvádí koncert The Ex dne 30. 4. 1987 v Brně pod zápisem „Ks Sezepka“. Identifikaci tohoto zápisu jako Šelepky na Šelepově ulici upřesnil uživatel."
+    },
+    {
+      "id": "S2",
+      "title": "Brno Concert History",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/locations/brno-czech-republic?page=66",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Nezávislý pomocný záznam potvrzuje koncert The Ex v Brně dne 30. 4. 1987 a zápis místa „KS Sezepka“."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
