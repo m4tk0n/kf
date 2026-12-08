@@ -1,0 +1,140 @@
+{
+  "id": "b000005E",
+  "name": "Extempore",
+  "genres": [
+    "punk",
+    "alternativní rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská alternativní skupina Mikoláše Chadimy. V únoru 1979 uvedla punkový program složený z převzatých skladeb zahraničních skupin s českými texty; vystoupení u Zábranských je uváděno jako jeden z prvních československých punkových koncertů.",
+  "rok-od": 1974,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie Česko-Slovenského punku",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&pgf0=0&record=5705&tot0=44",
+      "accessed_at": "2026-12-08",
+      "type": "article",
+      "notes": "Popisuje punkový program Extempore a jeho uvedení v únoru 1979 v sále U Zábranských."
+    },
+    {
+      "id": "S2",
+      "title": "Kmeny 0 – Punk",
+      "publisher": "Punk.cz / Kmeny",
+      "url": "https://www.punk.cz/data/USR_120_NOVY/KMENY0_A_F_Punk.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "book_chapter",
+      "notes": "Uvádí přesné datum 23. února 1979 a místo U Zábranských v pražském Karlíně."
+    },
+    {
+      "id": "S3",
+      "title": "Punk v tvorbě tuzemských kapel (první polovina 80. let)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/punk-hardcore/clanky/158-punk-v-tvorbe-tuzemskych-kapel-prvni-polovina-80-let/",
+      "accessed_at": "2026-12-08",
+      "type": "article",
+      "notes": "Historický kontext Extempore a raného punku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
