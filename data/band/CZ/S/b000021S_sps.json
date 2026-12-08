@@ -13,13 +13,24 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková skupina (Snížená pracovní schopnost) založená v září 1988. Po neveřejné předpremiéře v agitačním středisku odehrála první veřejný koncert v listopadu 1988 v liberecké hospodě. V roce 1989 se účastnila obvodního kola Rockfestu.",
+  "description": "Pražská punková skupina Snížená pracovní schopnost (S.P.S.) vznikla v roce 1988. Její počátky souvisejí s metalovou skupinou Megawatt; zakládajícími členy byli Zdeněk Růžička a Jiří Šebek, sestavu doplnili bubeník Karel Zelenka a baskytarista Lukáš „Brouk“ Brouček. Kapelu postihovaly dobové restrikce proti nové vlně; na jaře 1989 absolvovala obvodní kolo Rockfestu, ale do hlavní soutěže nepostoupila kvůli nepřípustným textům. V roce 1989 pořídila demo Odplata (údaj z retrospektivní časové osy, dosud bez ověření fyzickým exemplářem). První album Jsme v hajzlu natočila v roce 1991. Kapela sama svůj styl označovala jako „bigbeat punk“.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": "1988-11",
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1989,
+      "nazev": "Odplata",
+      "nosic": "MC (demo; vydání Black Hand podle retrospektivní diskografické evidence, fyzický exemplář zatím neověřen)"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Jsme v hajzlu",
+      "nosic": "album; vydavatel Globus"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -38,6 +49,24 @@
       "accessed_at": "2026-12-08",
       "type": "music_research_database",
       "notes": "Uvádí aktivitu od roku 1988 v Praze a dochované nahrávky do roku 1993."
+    },
+    {
+      "id": "S3",
+      "title": "S.P.S. (Snížená pracovní schopnost)",
+      "publisher": "Český hudební slovník osob a institucí – Masarykova univerzita",
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002761&task=record.record_detail",
+      "accessed_at": "2026-12-09",
+      "type": "scholarly_music_encyclopedia",
+      "notes": "Odborné heslo Centra hudební lexikografie Ústavu hudební vědy FF MU. Potvrzuje vznik S.P.S. v Praze roku 1988, předchozí působení členů v Megawattu, sestavu, restrikce režimu, vyřazení z hlavní soutěže Rockfestu 1989 kvůli nepřípustným textům, album Jsme v hajzlu nahrané v roce 1991 a další vývoj kapely."
+    },
+    {
+      "id": "S4",
+      "title": "SPS – časová osa kapely",
+      "publisher": "Backstagehub",
+      "url": "https://backstagehub.cz/e/sps",
+      "accessed_at": "2026-12-09",
+      "type": "band_timeline",
+      "notes": "Retrospektivní kapelní timeline uvádí vznik v roce 1988, demo Odplata v roce 1989, účast na Rockfestu a pozdější album God Save the President (1995). Jde o doplňkový zdroj; u dema Odplata je vhodné dohledat fyzickou kazetu či dobový katalog."
     }
   ],
   "field_verification": {
@@ -96,7 +125,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -126,7 +157,56 @@
     },
     "/diskografie": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
   }
 }
