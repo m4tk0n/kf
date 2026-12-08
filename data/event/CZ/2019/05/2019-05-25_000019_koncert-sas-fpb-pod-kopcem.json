@@ -32,6 +32,15 @@
       "accessed_at": "2026-12-08",
       "type": "venue_archive",
       "notes": "Archiv místa Pod kopcem v Plzni-Božkově uvádí akci 25. 5. 2019."
+    },
+    {
+      "id": "S3",
+      "title": "Telex Tribute – profil kapely",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=8419",
+      "accessed_at": "2026-12-08",
+      "type": "music_database",
+      "notes": "Potvrzuje, že Telex Tribute je punková kapela ze Strakonic a uvádí stejný koncert 25. 5. 2019."
     }
   ],
   "field_verification": {
@@ -117,7 +126,8 @@
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/date_claims": {
