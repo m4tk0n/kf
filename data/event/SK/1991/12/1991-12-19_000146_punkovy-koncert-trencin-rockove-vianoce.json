@@ -19,7 +19,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
-      "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město, místo a další účinkující. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi."
+      "notes": "Oficiální koncertní archiv Zóny A uvádí datum, město, místo konání a další skupiny v hranaté závorce."
     }
   ],
   "date_claims": [
@@ -118,6 +118,36 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Bez ladu a skladu",
+      "country": "SK",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Mladé rozlety",
+      "band_id": "000079",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Karpatské chrbáty",
+      "country": "SK",
+      "status": "performed_reported"
+    }
+  ]
 }
