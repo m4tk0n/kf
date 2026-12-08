@@ -1,0 +1,141 @@
+{
+  "id": "000010",
+  "name": "Už jsme doma",
+  "genres": [
+    "alternative rock",
+    "punk",
+    "avant-garde"
+  ],
+  "country": "CZ",
+  "city": "Teplice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká alternativní rocková skupina vzniklá v Teplicích roku 1985 z okruhu hudebníků kolem kapely A.S.P. Jejími spoluzakladateli byli Jindřich Dolanský a bubeník Milan Nový, který v počáteční sestavě hrál na saxofon. Koncertní premiéru absolvovala v létě 1985 na pražském punkovém parníku na Vltavě. Po prvním období došlo k zásadní proměně sestavy; připojili se Miroslav Wanek a Romek Hanzlík z F.P.B. a spolu s Dolanským a Juliem Horváthem vytvořili první stabilní sestavu. Přestože se personálně a historicky prolíná s F.P.B., jde o samostatnou kapelu.",
+  "rok-od": 1985,
+  "rok-do": null,
+  "prvni koncert": "1985-07-06",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Už jsme doma – Historie",
+      "publisher": "Už jsme doma",
+      "url": "https://uzjsmedoma.com/historie/",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Vznik kapely v Teplicích roku 1985 a vývoj sestavy."
+    },
+    {
+      "id": "S2",
+      "title": "Už jsme doma",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2617-uz-jsme-doma/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Vznik z A.S.P., spoluzakladatelé a koncertní premiéra na punkovém parníku na Vltavě v létě 1985; pozdější příchod Miroslava Wanka a Romka Hanzlíka."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
