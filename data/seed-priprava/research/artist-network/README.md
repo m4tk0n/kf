@@ -1189,3 +1189,42 @@ Oficiální koncertní archiv MCH uvádí:
 ### Upřesnění mezinárodního složení Sonic Renegates
 - Dobová recenze z května 1991 dokládá, že projekt nebyl jednonárodní: Hans Reichel byl německý hudebník, Wädi Gysi švýcarský hudebník a Amy Denio americká hudebnice.
 - Při evidenci performerů proto nepřiřazovat skupině jedinou zemi; vést ji jako mezinárodní trio s jednotlivými osobami a jejich doloženými zeměmi.
+
+
+## Nový checkpoint – Junior klub 1994: Blast (Nizozemsko) a Jim Meneses (USA)
+
+### 6. 12. 1994 – Praha, Junior klub Na Chmelnici: Blast (Nizozemsko) + Morodochlum
+- Historický program Junior klubu uvádí **6. 12. 1994, 19:30 – Blast (Holandsko) + Morodochlum**. Původní OCR/přepis programu má zkomoleninu „holaqndsko“; anglická verze klubového programu i identifikace skupiny potvrzují, že jde o Nizozemsko.
+- Jde o nizozemskou avant-prog/Rock in Opposition skupinu Blast z Amsterdamu/Tilburgu. Jim Meneses, americký bubeník z Philadelphie, byl v daném období členem Blast; jeho biografie uvádí působení v nizozemské skupině Blast během 90. let.
+- Dobová sestava Blast se v průběhu let měnila; pro pražský koncert nepřebírat automaticky lineup alba *Wire Stitched Ears* z roku 1995. V eventu uvést Blast jako nizozemský soubor s personálním kontextem Jima Menesese (USA), ale konkrétní sestava 6. 12. 1994 zůstává otevřená.
+- Morodochlum ponechat jako spoluúčinkující s neověřenou identitou; neztotožňovat bez pramene s jinou českou kapelou.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=1&no=98
+  - https://blast4tet.bandcamp.com/album/wire-stitched-ears
+  - https://www.allmusic.com/artist/mn0001545605
+  - https://www.washingtonpost.com/archive/lifestyle/1996/05/17/jumpy-blast/352d0f3f-6ffa-4a6a-9a03-bd1467a1fc35/
+  - https://www.progarchives.com/artist.asp?id=3361
+
+### 17. 4. 1994 – Praha, Junior klub Na Chmelnici: Pavel Fajt + Jim Meneses + Iva Bittová
+- Program uvádí **17. 4. 1994, 19:30 – Pavel Fajt + Jim Meneses + Iva Bittová**.
+- Jim Meneses je americký bubeník/perkusionista z Philadelphie; jeho biografie výslovně zmiňuje spolupráci s českým bubeníkem Pavlem Fajtem, která vyústila v album *Songs for the Drums* (1994).
+- Tím je doložen koncert amerického hudebníka v Československu v rámci mezinárodního tria; nezaměňovat s MCH & Pavel Fajt, ani s koncertem samotného MCH Bandu.
+- Zdroj:
+  - https://www.palacakropolis.cz/work/29698?hc_index=1&no=98
+  - https://www.allmusic.com/artist/mn0001545605
+
+### 25. 9. 1994 – Praha, Junior klub Na Chmelnici: Pavel Fajt & Jim Meneses
+- Program uvádí **25. 9. 1994, 19:30 – Pavel Fajt & Jim Meneses**.
+- Samostatný event o pět měsíců později, tentokrát bez Iva Bittové v názvu programu. Zachovat jako samostatnou událost; nepředpokládat totožný repertoár ani lineup nad rámec uvedených dvou jmen.
+- Jim Meneses je v dostupných biografických zdrojích identifikován jako americký bubeník/perkusionista; jeho spolupráce s Fajtem je doložena albem *Songs for the Drums* (1994).
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=1&no=98
+  - https://www.allmusic.com/artist/mn0001545605
+
+### Otevřené zahraniční stopy v programu Chmelnice 1994
+- **9. 6. 1994 – Hudba Praha + Libanon:** samotný název „Libanon“ neprokazuje, že jde o zahraniční kapelu nebo libanonský soubor. Klubový detail pouze potvrzuje název a datum; původ a identita zatím neznámé.
+- **2. 9. 1994 – Tata Bojs + Libanon:** stejný název se opakuje v programu; zatím není jasné, zda jde o stejný projekt/kapelu jako 9. 6. nebo o jiný význam slova. Nezařazovat jako libanonskou kapelu bez ověření.
+- **3. 5. 1994 – Echt! + World Band:** neurčený název, bez důkazu zahraničního původu.
+- **17. 11. 1994 – Spanish Fly's + Penguin in Bondage:** názvy samy o sobě neprokazují zahraniční původ; ponechat jako domácí/nejisté.
+- **1. 11. 1994 – Celtic Ray:** bez důkazu, zda jde o zahraniční kapelu.
+- **30. 11. 1994 – Walk Choc Ice; 6. 12. – Blast; 10. 12. – Shannen Grey; 13. 12. – Die El. Eleffant:** tyto názvy je třeba ověřovat jednotlivě; neklasifikovat automaticky jako zahraniční jen podle anglicky znějícího jména.
