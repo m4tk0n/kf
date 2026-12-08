@@ -1,0 +1,258 @@
+{
+  "id": "b000072V",
+  "name": "Vision Days",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Brněnec",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Brněnce vznikla 1. července 1990 původně pod názvem WA:VD (We Are:Vision Days). V roce 1992 zkrátila název na Vision Days, vydala nahrávku Významy a prošla personálními změnami. První koncert odehrála na jaře 1991 v pardubické hospodě U Kulaté báby. Později pořádala Brněnecfest.",
+  "rok-od": 1990,
+  "rok-do": null,
+  "prvni koncert": "1991",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1992,
+      "nazev": "Významy",
+      "nosic": "demo / první nahrávka"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Řetěz od boudy",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Na háku",
+      "nosic": "CD"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Vision Days",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&pgf0=60&record=5486&tot0=82",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí vznik v roce 1990, Brněnec, první koncert na jaře 1991 v Pardubicích a ranou sestavu."
+    },
+    {
+      "id": "S2",
+      "title": "Rozhovor s kapelou Vision Days",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=1111&record=7838",
+      "accessed_at": "2026-12-09",
+      "type": "oral_history_interview",
+      "notes": "Člen Ian popisuje původní název WA:VD, zkrácení na Vision Days v roce 1992, první nahrávku Významy, dema a další vývoj."
+    },
+    {
+      "id": "S3",
+      "title": "Na háku – 2006",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?album=6412&menu=602&record=5486",
+      "accessed_at": "2026-12-09",
+      "type": "album_discography",
+      "notes": "Uvádí album Na háku, vydání v lednu 2006 u Cecek Records a hostování členů N.V.Ú. a Volantu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/field_verification": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
