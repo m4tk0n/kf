@@ -1,0 +1,117 @@
+{
+  "id": "v000079A",
+  "name": "Amfiteátr Lochotín",
+  "country": "CZ",
+  "city": "Plzeň",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Přírodní divadlo a amfiteátr v plzeňské části Lochotín. Dne 15. září 1987 se zde konal Mírový koncert Olofa Palmeho. Přesná dobová adresa a případné historické oficiální označení areálu nejsou v použitých pramenech uvedeny.",
+  "urls": {
+    "facebook": null,
+    "web": "https://zooplzen.cz/o-nas/amfiteatr/historie-amfiteatru/"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Festival v Lochotíně očima X. správy SNB",
+      "publisher": "Archiv bezpečnostních složek",
+      "url": "https://www.abscr.cz/archivalie/festival-v-lochotine-ocima-x-spravy-snb/",
+      "accessed_at": "2026-12-08",
+      "type": "archival_institutional_study",
+      "notes": "ABS označuje místo jako přírodní divadlo v Plzni-Lochotíně a vztahuje k němu událost 15. 9. 1987."
+    },
+    {
+      "id": "S2",
+      "title": "Historie amfiteátru",
+      "publisher": "Zoo Plzeň",
+      "url": "https://zooplzen.cz/o-nas/amfiteatr/historie-amfiteatru/",
+      "accessed_at": "2026-12-08",
+      "type": "official_venue_history",
+      "notes": "Oficiální historie areálu uvádí Mírový koncert Olofa Palmeho v amfiteátru Lochotín dne 15. 9. 1987."
+    },
+    {
+      "id": "S3",
+      "title": "15.09.1987, Pilsen, Olof Palme Festival",
+      "publisher": "Die Toten Hosen Das Tourdatenarchiv",
+      "url": "https://www.dth-dta.de/de/1982-1990/tour/ein-bunter-abend-fuer-eine-schwarze-republik/1987-09-15-pilsen-amphitheater-lochotin",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Koncertní archiv uvádí venue Amphitheater Lochotín, Pilsen."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
