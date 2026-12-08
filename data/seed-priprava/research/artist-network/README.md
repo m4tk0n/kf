@@ -150,3 +150,46 @@ The claim that The Ex and Trybuna Brudu were the only foreign punk bands at unof
 - The academic thesis “Kapitoly z undergroundu na severní Moravě” independently summarizes the Orlová gathering and its bands; it transcribes “Urnový ráj” and “Piráti kladných vod”, demonstrating that OCR/name variants need checking against the original.
   https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf
 - The official ČT Bigbít profile for Elektrická svině states that it played in Bratislava and at Chotěnice in 1989. Those are new event leads to investigate separately; no dates or venues are added here without checking the underlying article.
+
+
+## Additional contemporaneous concert evidence: Voknoviny 1988/04
+
+Source: Voknoviny 1988/04 OCR, page 3:
+https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1988_04_ocr.pdf
+Accessed: 2026-12-08.
+
+### Event I – Třanovice, cultural house, early October (year unresolved)
+- Place: Třanovice, near Český Těšín; local cultural house (kulturní dům).
+- Date: beginning of October; year is not explicitly stated in the report. Since it appears in the April 1988 issue and describes a return after several years, October 1987 is a plausible hypothesis, not a confirmed date.
+- Reported running order:
+  1. PbK I (Havířov; experimental)
+  2. Adolf Morgenstern (Dolní Kounice; blues)
+  3. “Raděgast” (Havířov; clearly a spelling variant/typo for Radegast, identified by the contemporary report as hardcore punk)
+  4. PBK & blues (Havířov; blues)
+  5. IQ 60 (Havířov; post-punk)
+  6. Brachyblast (Havířov; punk)
+  7. Druhá směna kovošrotu, then performing under a long pseudonym beginning “... Hele, nemáš nějaký drobný?”
+- The source says the concert began at 19:00, the hall was already full before 18:00, and the event proceeded without intervention by state security or local authorities.
+- Do not merge PbK I and PBK & blues without identity evidence; preserve the two separate names as printed.
+- This is a strong contemporary event source, but exact year/date and full final band name remain unresolved.
+
+### Event J – “Horečka sobotní noci”, night of 30–31 January 1988
+- Date: 1988-01-30 to 1988-01-31 (explicit in the report heading).
+- Location: an unnamed town abbreviated “S.” and a pub several kilometres beyond it, in East Bohemia. Exact town and pub not stated.
+- Reported performers: THC Band; Druhá směna v Lovosicích; Naše žití visí na vlásku; Materové hmoty; Stará dobrá ruční práce.
+- A further expected band from Žatec did not arrive because of a car accident; identity not stated.
+- The report describes a private gathering for fewer than 90 listeners and says it ended without the usual identity-checking incident.
+- Exact town, venue and the missing Žatec band's identity remain open.
+
+## Further Radegast and Havířov network leads
+- The Třanovice report is a direct contemporary source for Radegast, IQ:60 and Brachyblast appearing on the same bill. It also names two Havířov blues/experimental acts, PbK I and PBK & blues, which need separate genre/identity research.
+- The ČT Bigbít Radegast profile independently confirms the 1987 active lineup (Milan Jonšta, Jiří Prokš, Josef Jano), reports successful concerts in Pardubice, Havířov and Brno during 1987, and notes qualification from the Ostrava regional Rockfest in December 1987 to the national Rockfest in Prague in April 1988. No exact dates or venues are provided for the three city concerts.
+- Voknoviny 1988/04 also directly classifies IQ 60 as post-punk and Brachyblast as punk in the Třanovice report.
+- Source: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2637-radegast/
+
+## Updated next actions
+11. Verify the year of the Třanovice concert and locate contemporary posters, local records or participant accounts for the cultural house event.
+12. Identify PbK I and PBK & blues separately; establish whether these are related names, variants or distinct groups.
+13. Resolve the full pseudonym “... Hele, nemáš nějaký drobný?” and identify Druhá směna kovošrotu.
+14. Identify the town “S.” and pub for the 30–31 January 1988 “Horečka sobotní noci” event; determine the missing Žatec band only from independent evidence.
+15. Follow the documented 1987 Radegast concert leads in Pardubice, Havířov and Brno without inventing exact dates or venues.
