@@ -1,6 +1,6 @@
 {
   "id": "000155",
-  "name": "Punkový koncert – Bratislava – U-Club",
+  "name": "Koncert Zóna A + Red Letter Day – Bratislava – U-Club",
   "datum_od": "1993-07-09",
   "datum_do": "1993-07-09",
   "country": "SK",
@@ -19,7 +19,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
-      "notes": "Archiv Zóny A uvádí koncert v tomto datu, městě a místě; další účinkující je uveden v line-upu."
+      "notes": "Oficiální archiv odehraných koncertů Zóny A uvádí 9. 7. 1993 v bratislavském U-Clubu koncert Zóny A a jako spoluúčinkující Red Letter Day."
     }
   ],
   "date_claims": [
@@ -126,6 +126,26 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Red Letter Day",
+      "band_id": "000084",
+      "country": "GB",
+      "status": "performed"
+    }
+  ]
 }
