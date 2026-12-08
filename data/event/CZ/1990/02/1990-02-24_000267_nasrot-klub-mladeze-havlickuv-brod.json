@@ -1,0 +1,143 @@
+{
+  "id": "000267",
+  "name": "Koncert Našrot + Tři sestry + Plexis – Klub mládeže, Havlíčkův Brod",
+  "datum_od": "1990-02-24",
+  "datum_do": "1990-02-24",
+  "country": "CZ",
+  "city": "Havlíčkův Brod",
+  "venue_id": null,
+  "band_ids": [
+    "000103",
+    "000034",
+    "000069"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Našrot",
+      "band_id": "000103",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Tři sestry",
+      "band_id": "000034",
+      "country": "CZ",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Plexis",
+      "band_id": "000069",
+      "country": "CZ",
+      "status": "performed_reported"
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1990-02-24",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Přesné datum, město, klub i společné účinkování potvrzují dva nezávislé kapelní zdroje."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie 1988–1992",
+      "publisher": "Našrot – oficiální web",
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Výslovně uvádí koncert Našrotu 24. února v Klubu mládeže v Havlíčkově Brodě společně s Třemi sestrami a Plexis."
+    },
+    {
+      "id": "S2",
+      "title": "Kde budou hrát – archiv koncertů Plexis",
+      "publisher": "Plexis",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "band_concert_archive",
+      "notes": "Potvrzuje datum, město, Klub mládeže a společné účinkování Tří sester a Našrotu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
