@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková skupina Snížená pracovní schopnost, založená v září 1988. Vznikla z hudebníků skupin Megawatt, Defekt a Modrý tanky. První koncert se uskutečnil v listopadu 1988 v Liberci; následně hrála několik koncertů, převážně společně s příbramskými E!E.",
+  "description": "Pražská punková skupina Snížená pracovní schopnost, založená v září 1988. Vznikla z hudebníků skupin Megawatt, Defekt a Modrý tanky. První koncert se uskutečnil v listopadu 1988 v Liberci; následně hrála několik koncertů, převážně společně s příbramskými E!E. Dne 12. 3. 2011 vystoupila v klubu Neutral v Plzni společně s Punk Floid při křtu alba Útěk z reality. Bobr chutná 2x je uveden v jednom koncertním archivu, ale dobový tour announcement jej u plzeňské zastávky nezmiňuje, proto jeho účast zůstává neověřená.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_archive",
       "notes": "Uvádí odehraný koncert 22. 10. 2010 v Domažlicích se skupinami E!E a S.A.S."
+    },
+    {
+      "id": "S4",
+      "title": "SPS vyjedou na klubové turné s novou deskou a Punk Floid",
+      "publisher": "iREPORT",
+      "url": "https://www.ireport.cz/clanky/news/9664-sps-vyjedou-na-klubove-turne-s-novou-deskou-a-punk-floid",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_tour_announcement",
+      "notes": "Dobový tiskový text uvádí 12. 3. 2011 Plzeň, klub Neutrál, S.P.S. a Punk Floid."
     }
   ],
   "field_verification": {
@@ -110,7 +119,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
