@@ -1,0 +1,151 @@
+{
+  "id": "b000069N",
+  "name": "Načo Názov",
+  "genres": [
+    "punk",
+    "old school punk"
+  ],
+  "country": "SK",
+  "city": "Púchov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská old-school punková skupina z Púchova, jejíž počátky sahají do podzimu 1993. Před vznikem názvu Načo Názov působila zakládající sestava pod názvem Punkhard. Punk.cz popisuje přechod od Punkhard k Načo Názov a uvádí zakládající hudebníky; přesné datum prvního koncertu pod názvem Načo Názov zatím není ověřeno.",
+  "rok-od": 1993,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Načo Názov (SK)",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10899",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí založení v roce 1993, Púchov, old-school punk a počátky v kapele Punkhard."
+    },
+    {
+      "id": "S2",
+      "title": "NAČO NÁZOV",
+      "publisher": "Punk.cz – článek",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=11819",
+      "accessed_at": "2026-12-09",
+      "type": "band_history",
+      "notes": "Rozvádí vznik z Punkhard, zakládající členy a události kolem silvestrovského koncertu 1993 v Podhorí pri Beluši."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/field_verification": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
