@@ -459,3 +459,48 @@ The previous Event P entry followed the 2011 Zimmerhaklová study's statement th
 34. Obtain scans of the original daily programme sheets for 8th PJD from Scriptum; compare each programme with the retrospective Jazzová sekce page and capture any additional foreign performers or session details.
 35. Check whether the 1979 Art Bears performance and the Fred Frith / Chris Cutler duo should have distinct event records but shared performer and festival links (yes: separate event dates; shared festival context).
 36. Continue extracting the full international guest list of 8th PJD and distinguish scheduled artists from those explicitly listed as performing in daily programmes.
+
+
+## Primary programme correction and new foreign acts: 11th Prague Jazz Days, April 1982
+
+### Event U – This Heat, Prague, 11 April 1982
+- Band: This Heat (United Kingdom; experimental rock).
+- Date: 1982-04-11 (Sunday), morning.
+- Venue: Junior klub Na Chmelnici, Prague.
+- Context: the 11th Prague Jazz Days (9–12 April 1982) were banned shortly before opening. Jazzová sekce nevertheless records this as an illegal concert / “neveřejná zkouška” by a foreign participant.
+- Status: confirmed exact date and venue by the official Jazzová sekce retrospective programme. This supersedes the earlier less precise “April 1982” dating.
+- Sources:
+  - Jazzová sekce, “11. Pražské jazzové dny”, including the exact list of clandestine concerts: https://jazzova-sekce.cz/11-prazske-jazzove-dny/
+  - Zimmerhaklová, “Nico, legenda hudebního undergroundu…”, Soudobé dějiny 18/3 (2011), note 29, independently says This Heat performed at Junior klub Na Chmelnici during the illegal 11th PJD: https://www.sd.usd.cas.cz/pdfs/sod/2011/03/06.pdf
+  - ČT Bigbít, Prague Jazz Days retrospective: https://www.ceskatelevize.cz/specialy/bigbit/70-leta/jazz/clanky/191-prazske-jazzove-dny/
+
+### Event V – Mögel and Commando M. Pigg, Horní Počernice, 12 April 1982
+- Acts: Mögel (Sweden) and Commando M. Pigg (Sweden); the official Jazzová sekce source adds “aj.” (and others), so this is not a complete lineup.
+- Date: 1982-04-12 (Monday), afternoon.
+- Venue: club in Horní Počernice, Prague (exact club name/address not stated).
+- Context: illegal concert / “neveřejná zkouška” by foreign participants in the banned 11th Prague Jazz Days.
+- Status: confirmed event/date/location at district level and two named Swedish acts by the official Jazzová sekce programme. Exact club and additional performers unresolved.
+- Sources:
+  - Jazzová sekce, “11. Pražské jazzové dny”: https://jazzova-sekce.cz/11-prazske-jazzove-dny/
+  - ČT Bigbít, Prague Jazz Days retrospective: https://www.ceskatelevize.cz/specialy/bigbit/70-leta/jazz/clanky/191-prazske-jazzove-dny/
+
+### Planned vs. performed at the 11th PJD
+- The official programme's planned Lucerna lineup included Mögel and This Heat on 10 April, Chris Cutler solo on 11 April, and Commando M. Pigg on 12 April. These planned Lucerna performances were part of the festival that was banned.
+- The separately listed “neveřejné zkoušky” establish actual performances: This Heat at Junior klub Na Chmelnici on 11 April; Mögel, Commando M. Pigg and others at a club in Horní Počernice on 12 April.
+- Do not create held-event performer links for the planned Lucerna programme merely because an act was announced. Use the actual clandestine venue/date entries above.
+- Source: Jazzová sekce official retrospective programme: https://jazzova-sekce.cz/11-prazske-jazzove-dny/
+
+## New archival lead: Elliott Sharp in Brno, 29 May 1983
+- A 2026 Aukro listing for Elliott Sharp's album *(T)HERE* includes a seller description of an alleged original handmade ticket for “DYSKO ŠOW *5”, dated 29 May 1983, with venue transcribed by the seller as “Restoránd v Kníničkách”. The listing says the reverse has a handwritten setlist and “V-Effect, Elliott Sharp”.
+- The album's original sleeve independently establishes that recordings were made at concerts in Brno and Prague from 29 May to 1 June 1983; Sharp's own 2004 Respekt interview confirms private concerts in both cities in 1983.
+- Assessment: the auction listing is a promising artifact lead, not yet a verified primary source in this research record. The original ticket needs to be inspected directly at high resolution, its exact wording and provenance checked, and ideally corroborated by the concert organizer/attendees. If authentic, it may establish a Brno event on 29 May at a pub/restaurant in Kníničky and possibly the local alias “DYSKO ŠOW *5”.
+- Do not yet normalize the venue or create a confirmed event solely from the seller's description.
+- Sources:
+  - Aukro listing, Elliott Sharp – (T)HERE: https://aukro.cz/elliott-sharp-t-here-lp-7134258152
+  - Elliott Sharp, *(T)here* original release notes: https://elliottsharp1.bandcamp.com/album/t-here
+  - Respekt, “Vědecký chaos Elliotta Sharpa”, 18 January 2004: https://www.respekt.cz/tydenik/2004/4/vedecky-chaos-elliotta-sharpa
+
+## Updated next research actions
+37. Identify the exact Horní Počernice club used for the 12 April 1982 Mögel / Commando M. Pigg event; recover the full “aj.” lineup from Jazzová sekce papers, participant testimony or Swedish band archives.
+38. Locate the original Elliott Sharp / DYSKO ŠOW *5 ticket shown in the Aukro listing at readable resolution; verify the text, date, venue, setlist and provenance with the seller or archive before promoting it to confirmed evidence.
+39. Check Swedish band archives and contemporary correspondence for Mögel and Commando M. Pigg's April 1982 Czechoslovakia trip, including whether either group performed elsewhere during the visit.
