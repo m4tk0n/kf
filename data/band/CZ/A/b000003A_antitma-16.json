@@ -12,9 +12,9 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská školní punková skupina založená v říjnu 1978. První neoficiální koncert odehrála v červnu 1979; v listopadu 1979 vystoupila na 9. Pražských jazzových dnech. V roce 1980 se její další vývoj odklonil od punku a sestava se změnila.",
+  "description": "Pražská školní punková skupina založená v říjnu 1978. První neoficiální koncert odehrála v červnu 1979; v listopadu 1979 vystoupila na 9. Pražských jazzových dnech. V roce 1980 se její další vývoj odklonil od punku a sestava se změnila; přesný rok ukončení činnosti punkové etapy není doložen.",
   "rok-od": 1978,
-  "rok-do": 1980,
+  "rok-do": null,
   "prvni koncert": "1979-06",
   "email": null,
   "url_logo": null,
@@ -102,10 +102,8 @@
       ]
     },
     "/rok-do": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/prvni koncert": {
       "verified": true,
