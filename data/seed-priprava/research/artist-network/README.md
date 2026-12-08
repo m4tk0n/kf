@@ -3045,3 +3045,65 @@ Tato část zachycuje zápisy provedené do aktuálního katalogu po kontrole sk
 - Venue: 9.
 - Turné: 0.
 - Čítače a příslušné indexy byly aktualizovány.
+
+
+## Importní dávka – zahraniční kapely v ČR/SR a zahraniční koncerty Zóny A (2026-12-08)
+
+### Zahraniční kapely doplněné do katalogu
+
+- UK Subs — `b000026U`, Anglie; doloženy koncerty v Praze 1991 a Bratislavě 1992.
+- The Exploited — `b000027T`, Skotsko; doložen koncert v Praze 1991.
+- MDC — `b000028M`, USA; doložen pražský koncert 1992.
+- Agnostic Front — `b000029A`, USA; Praha 1993.
+- Madball — `b000030M`, USA; Praha 1993.
+- NOFX — `b000031N`, USA; Praha 1993.
+- The Offspring — `b000032T`, USA; Praha 1993.
+- Econochrist — `b000033E`, USA; Praha 1993.
+- Sick of It All — `b000034S`, USA; Praha 1993.
+- Graveyard Rodeo — `b000035G`, USA; Praha 1993.
+- Black Train Jack — `b000036B`, USA; Praha 1993.
+- No Use For A Name — `b000037N`, USA; Praha 1992.
+- Rorschach — `b000038R`, USA; Praha 1992.
+- President Fetch — `b000039P`, Dánsko; Praha 1992.
+- Murphy's Law — `b000040M`, USA; Praha 1992.
+- Fugazi — `b000041F`, USA; Praha 1992.
+- Endpoint — `b000042E`, USA; Praha 1992.
+
+### Zahraniční koncerty v ČR/SR
+
+- **27. 2. 1991 – UK Subs, KD Eden, Praha.**
+- **4. 6. 1991 – The Exploited, KC Vltavská, Praha.**
+- **24. 2. 1992 – UK Subs, prostor Bez, Bratislava.**
+- **23. 2. 1992 – Murphy's Law, Klub 007, Praha.**
+- **13. 6. 1992 – Fugazi, Roxy, Praha.**
+- **5. 7. 1992 – MDC, No Use For A Name, Rorschach a President Fetch, Praha.** Zdroje se rozcházejí v místě: Concert Archives uvádí Roxy, ShowSpace Klub 007; venue proto zůstává nevyplněné a rozpor je uložen v eventu.
+- **31. 12. 1992 – Endpoint, Klub 007 Strahov, Praha.**
+- **8. 2. 1993 – Agnostic Front a Madball, Klub U Zoufalců, Praha.**
+- **19. 7. 1993 – NOFX, The Offspring a Econochrist, Basement, Praha.**
+- **16. 8. 1993 – Sick of It All, Graveyard Rodeo a Black Train Jack, Roxy, Praha.**
+
+### Zahraniční koncerty slovenské Zóny A
+
+Oficiální koncertní archiv Zóny A potvrzuje tyto zahraniční koncerty:
+
+- **6. 5. 1990 – Torino, El Paso, Itálie.**
+- **11. 5. 1990 – Bologna, Fabrika, Itálie.**
+- **12. 5. 1990 – Milano, Leoncavallo, Itálie.**
+- **25. 8. 1990 – Schaffhausen, Fasskeller, Švýcarsko.**
+- **27. 8. 1990 – Winterthur, Open Air – Winterthurské hudobné slávnosti, Švýcarsko; společně s Plexis.**
+- **22. 9. 1990 – Wien, Flex, Rakousko; společně se Šanovem.**
+- **5. 2. 1991 – Wien, Rockhaus, Rakousko; společně s UK Subs.**
+
+### Poznámky k důkazům
+
+- Záznam 5. 7. 1992 v Praze má rozporné údaje o venue a částečně i line-upu. Nevyplňovat venue, dokud nebude nalezen dobový plakát nebo další nezávislé potvrzení.
+- U zahraničních kapel byly profily vytvořeny pouze pro doložené interprety; neidentifikované nebo neověřené názvy z line-upů zatím nejsou samostatnými entitami.
+- Oficiální koncertní archiv Zóny A obsahuje další desítky koncertů v ČR a SR v letech 1989–1992. Ty budou dále systematicky převáděny do eventů; tato dávka zahrnuje pouze zahraniční vystoupení.
+
+### Aktuální stav katalogu po třetí dávce
+
+- Kapely: 42.
+- Eventy: 67.
+- Venue: 22.
+- Turné: 0.
+- Aktualizovány čítače a indexy pro kapely, koncerty i místa.
