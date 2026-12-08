@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská školní skupina založená v říjnu 1978 třemi spolužáky Tomášem Archlebem (bicí), Oldřichem Sládkem (baskytara) a Karlem Jančákem (kytara). První neoficiální koncert odehrála v červnu 1979 na oslavě ukončení docházky na základní školu. Po personálních změnách vystoupila 4. 11. 1979 na 9. Pražských jazzových dnech v sestavě Karel Jančák (kytara), Ivan Mikloš (bicí), Jan Bokor (baskytara, zpěv) a Jaroslav Mareš (zpěv, kytara); v repertoáru byly mimo jiné skladby Smrček, Hrbáč a Něco. Po tomto vystoupení se členové rozešli v názorech na další hudební směřování. V roce 1980 pokračovala Antitma 16 v nové sestavě Karel Jančák (kytara), Jan Matouš (bicí), Luděk Adámek (baskytara) a Pavel Kománek (kytara), tentokrát převážně instrumentálním hard rockem s prostorem pro improvizaci, inspirovaným mimo jiné skupinou Zikkurat. Tato sestava přibližně rok zkoušela, ale podle dostupných pramenů již nevystoupila, a následně se rozešla. Kapela je uváděna jako neaktivní od roku 1981. Nahrávky skupiny nejsou doloženy.",
+  "description": "Pražská školní skupina založená v říjnu 1978 třemi spolužáky Tomášem Archlebem (bicí), Oldřichem Sládkem (baskytara) a Karlem Jančákem (kytara). První aparát dali dohromady v únoru 1979 a zkušebnu získali v březnu 1979. První neoficiální koncert odehráli v červnu 1979 na oslavě ukončení docházky na základní školu. Po personálních změnách vystoupila Antitma 16 dne 4. 11. 1979 na 9. Pražských jazzových dnech ve sportovní hale Folimanka v sestavě Karel Jančák (kytara), Ivan Mikloš (bicí), Jan Bokor (baskytara, zpěv) a Jaroslav Mareš (zpěv, kytara). V repertoáru byly mimo jiné skladby Smrček, Hrbáč a Něco. Po tomto vystoupení se členové rozešli v názorech na další hudební směřování. V roce 1980 pokračovala Antitma 16 v nové sestavě Karel Jančák (kytara), Jan Matouš (bicí), Luděk Adámek (baskytara) a Pavel Kománek (kytara), tentokrát převážně instrumentálním hard rockem s prostorem pro improvizaci, inspirovaným mimo jiné skupinou Zikkurat. Tato sestava zkoušela přibližně rok a následně se rozešla. Prameny se však rozcházejí v koncertní činnosti této druhé sestavy: Česká televize uvádí, že pravděpodobně neodehrála žádné další vystoupení, zatímco diplomová práce Radka Rákose z roku 2017 píše o několika dalších vystoupeních po změně stylu, ale neuvádí jejich data ani místa. Žádný z těchto dalších koncertů proto zatím není v katalogu evidován jako samostatná akce. Konec činnosti kapely se klade do roku 1981. Nahrávky Antitmy 16 nejsou doloženy. Po působení v Antitmĕ 16 se Karel Jančák později výrazně uplatnil v Michael's Uncle, Egyptu a Půlnoci; Luděk Adámek později působil ve Vitacitu.",
   "rok-od": 1978,
   "rok-do": 1981,
   "prvni koncert": "1979-06-xx",
@@ -47,6 +47,33 @@
       "accessed_at": "2026-12-08",
       "type": "event_program",
       "notes": "Dobový program potvrzuje vystoupení Antitmy 16 v neděli 4. 11. 1979 od 10 hodin v sále Folimanka."
+    },
+    {
+      "id": "S4",
+      "title": "Historie punkerství a skinheadství v Československu z politologického a ideologického hlediska v průběhu času s ohledem na světový vývoj",
+      "publisher": "Univerzita Jana Evangelisty Purkyně, Filozofická fakulta – Radek Rákos",
+      "url": "https://portal.ujep.cz/StagPortletsJSR168/PagesDispatcherServlet?pp_destElement=%23ssSouboryStudentuDivId_167&pp_locale=en&pp_nameSpace=G233937&pp_page=souboryStudentuDownloadPage&pp_portlet=souboryStudentuPagesPortlet&pp_reqType=render&soubidno=69430",
+      "accessed_at": "2026-12-08",
+      "type": "thesis",
+      "notes": "Str. 17–18: založení Antitmy 16, první neoficiální koncert, vystoupení na 9. PJD, spor o hudební směřování a tvrzení, že po změně stylu následovalo několik dalších vystoupení. Toto tvrzení je v rozporu s profilem České televize."
+    },
+    {
+      "id": "S5",
+      "title": "Zemřel Karel Jančák, kytarista skupin Michael's Uncle a Půlnoc",
+      "publisher": "iDNES.cz",
+      "url": "https://www.idnes.cz/kultura/hudba/zemrel-rockovy-kytarista-karel-jancak.A120730_112053_hudba_ob",
+      "accessed_at": "2026-12-08",
+      "type": "obituary",
+      "notes": "Potvrzuje začátky Karla Jančáka v Antitmĕ 16 a jeho pozdější působení v Michael's Uncle, Egyptu a Půlnoci."
+    },
+    {
+      "id": "S6",
+      "title": "Luděk Adámek",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/artist.php?id=3602-Ludek-Adamek",
+      "accessed_at": "2026-12-08",
+      "type": "artist_database",
+      "notes": "Profil uvádí Luďka Adámka jako baskytaristu, jeho pozdější působení ve Vitacitu od roku 1982 a další skupiny."
     }
   ],
   "field_verification": {
@@ -91,7 +118,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
