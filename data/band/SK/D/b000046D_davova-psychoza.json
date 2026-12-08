@@ -13,7 +13,7 @@
     "facebook": "https://www.facebook.com/davovapsychozaofficial",
     "spotify": null
   },
-  "description": "Bratislavská punková skupina založená na podzim 1987 hudebníky z kapel Kota 22 a Ditruvit. V původní sestavě působili Martin Šebeň, Marcel Duchoň, Roman „Klinec“ Hlobeň a od roku 1988 zpěvák Ján Kassa. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladými rozlety. V roce 1991 vydala debutové album Antropofóbia; později se její tvorba posunula k hardcore punku.",
+  "description": "Bratislavská punková skupina založená na podzim 1987 hudebníky z kapel Kota 22 a Ditruvit. V původní sestavě působili Martin Šebeň, Marcel Duchoň, Roman „Klinec“ Hlobeň a od roku 1988 zpěvák Ján Kassa. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladými rozlety. V říjnu 1989 nahrála v Opus studiu své první demo, které nikdy oficiálně nevyšlo. V roce 1991 vydala debutové album Antropofóbia. U druhého alba Svet žaluje se zdroje rozcházejí: CS MUSIC uvádí prosinec 1992, CzechMusic Database rok 1993; rozpor zatím není vyřešen. Později vydala alba Kríza vedomia (1998), Nakŕmte prežratých (2004) a Emancipácia (2019).",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": "1988-xx-xx",
@@ -81,7 +81,7 @@
       "url": "https://csmusic.sk/skup-141-davova-psychoza",
       "accessed_at": "2026-12-08",
       "type": "band_history",
-      "notes": "Uvádí první koncert v létě 1988 v Muko klubu s Lord Alex a Mladými rozlety; dále základní historii kapely."
+      "notes": "Retrospektivní historie na CS MUSIC uvádí první koncert v létě 1988 v Muko klubu s Lord Alex a Mladými rozlety; první demo bylo nahráno v říjnu 1989 v Opus studiu a nikdy oficiálně nevyšlo. U druhého alba uvádí vydání v prosinci 1992, zatímco CzechMusic Database (S1/S5) katalogizuje Svet žaluje rokem 1993. Rozpor může souviset s rozdílem mezi nahráním, vydáním a katalogizačním rokem; bez primárního obalu/labelového katalogu nelze rozhodnout."
     },
     {
       "id": "S5",
@@ -183,12 +183,13 @@
       "source_ids": []
     },
     "/description": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -235,6 +236,27 @@
         "S4",
         "S5",
         "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": false,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S4",
+        "S5"
       ]
     }
   }
