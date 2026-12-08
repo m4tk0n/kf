@@ -1,0 +1,145 @@
+{
+  "id": "e000012V",
+  "name": "Vystoupení F.P.B. na festivalu Jarocin 1985",
+  "datum_od": "1985-08-13",
+  "datum_do": "1985-08-17",
+  "country": "PL",
+  "city": "Jarocin",
+  "venue_id": null,
+  "band_ids": [
+    "b000007F"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "F.P.B.",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/118-f-p-b/",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "ČT uvádí, že teplické trio F.P.B. vyjelo v roce 1985 na festival do polského Jarocina a hrálo před více než osmi tisíci diváky."
+    },
+    {
+      "id": "S2",
+      "title": "Festiwal Muzyków Rockowych w Jarocinie – Jarocin 85",
+      "publisher": "Instytut Pamięci Narodowej",
+      "url": "https://archiwum.ipn.gov.pl/pl/archiw/archiwalia/archiwalia-lodz/31610,Festiwal-Muzykow-Rockowych-w-Jarocinie.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "archive_document",
+      "notes": "Archiv IPN uvádí termín festivalu Jarocin 86; pro Jarocin 1985 používáme doložené datum 13.–17. 8. 1985 z polské odborné literatury uvedené ve výzkumném protokolu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1985-08",
+      "precision": "month",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "ČT potvrzuje účast F.P.B. na Jarocinu v roce 1985. Festival probíhal 13.–17. srpna; konkrétní den vystoupení F.P.B. není doložen. Rozsah eventu proto představuje termín festivalu, nikoli přesný den setu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
