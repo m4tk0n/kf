@@ -1,0 +1,168 @@
+{
+  "id": "000002",
+  "name": "Zborná 1985",
+  "datum_od": "1985-xx-xx",
+  "datum_do": "1985-xx-xx",
+  "country": "CZ",
+  "city": "Zborná",
+  "venue_id": null,
+  "band_ids": [
+    "000001"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Historie HNF; uvádí první koncerty někdy v listopadu 1985, nikoli konkrétní den Zborné."
+    },
+    {
+      "id": "S2",
+      "title": "Hrdinové nové fronty (HNF) – československý profil",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-07",
+      "type": "encyclopedia",
+      "notes": "Uvádí koncertní audiozáznam „Zborná 1985“; neuvádí přesný den ani měsíc."
+    },
+    {
+      "id": "S3",
+      "title": "Hrdinové nové fronty (HNF) – československý profil",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Potvrzuje existenci koncertního audiozáznamu „Zborná 1985“; neuvádí přesnější datum ani konkrétní místo konání."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  },
+  "date_claims": [
+    {
+      "date": "1985",
+      "precision": "year",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "ČT dokládá koncertní záznam Zborná 1985. Konkrétní den ani měsíc Zborné nedokládá; údaj o prvních koncertech HNF v listopadu 1985 nelze automaticky ztotožnit s tímto záznamem."
+    }
+  ]
+}
