@@ -19,7 +19,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
-      "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město a místo akce; v sestavě jsou uvedeny další kapely. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi. Zóna A není v tomto záznamu evidována jako punková kapela."
+      "notes": "Oficiální archiv Zóny A uvádí 6. 3. 1993 v Ostravě spoluúčinkující S.P.S."
     }
   ],
   "date_claims": [
@@ -124,6 +124,26 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "S.P.S.",
+      "band_id": "000052",
+      "country": "CZ",
+      "status": "performed"
+    }
+  ]
 }
