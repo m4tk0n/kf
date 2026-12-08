@@ -593,3 +593,11 @@ The study states that these bands, like Nico and other touring musicians, were p
 ### Research implications
 - Search Czech and Slovak contemporary press, venue histories and participant recollections for the June 1985 Prague debut; preserve the month-only date until a stronger source appears.
 - Search Jarocin festival programmes and Polish archives for the 1986 invitation/selection, while keeping the band's account of passport confiscation attributed to its own retrospective history.
+
+
+### Correction / refinement – Zóna A in Prague, June 1985
+- The band's official concert archive gives a more specific entry than the narrative history: “??.06.1985 | CZ, Praha, Na Rokosce [ + Problém 5 ]”.
+- Therefore the held Prague concert is now localized to Na Rokosce and Problém 5 is identified as a co-performer. The exact day remains unknown.
+- This refines the earlier June 1985 Prague-debut note; it does not establish a more precise date.
+- Evidence remains first-party retrospective (official band concert archive and history); contemporary independent corroboration is still desirable.
+- Source: https://www.zonaa.sk/koncerty.html
