@@ -5,7 +5,7 @@
     "hardcore punk"
   ],
   "country": "US",
-  "city": "Little Rock",
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
@@ -64,10 +64,8 @@
       ]
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls": {
       "verified": false,
