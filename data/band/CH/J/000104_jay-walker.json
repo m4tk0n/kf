@@ -1,0 +1,125 @@
+{
+  "id": "000104",
+  "name": "Jay Walker",
+  "genres": [
+    "punk",
+    "noise rock",
+    "alternative rock"
+  ],
+  "country": "CH",
+  "city": "Aarau",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Švýcarská alternativní punková skupina z okruhu Aarau, která na přelomu 80. a 90. let koncertovala také ve východní Evropě. Dobová recenze z pražského klubu 007 popisuje její hudbu jako agresivní, ovlivněnou alternativními žánry, zejména punkem, a uvádí vlivy Sonic Youth, Swans, Killdozer, Black Sabbath a Black Flag.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Jay Walker",
+      "year": 1990
+    },
+    {
+      "title": "Jay Walker",
+      "year": 1992
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Jak jsem se nudil na Plexis",
+      "publisher": "Voknoviny č. 15",
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_15_1990.pdf#page=3",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_review",
+      "notes": "Dobová recenze koncertu v pražském klubu 007 dne 17. 4. 1990 potvrzuje švýcarský původ Jay Walker, vystoupení se S.P.S. a Plexis, jejich sestavu ve třech členech a agresivní hudbu s vlivy alternativních žánrů a punku."
+    },
+    {
+      "id": "S2",
+      "title": "Stefan Marti – discography and recording credits",
+      "publisher": "MIT Media Lab alumni archive",
+      "url": "https://alumni.media.mit.edu/~stefanm/sound_video_engineering.html",
+      "accessed_at": "2026-12-08",
+      "type": "recording_archive",
+      "notes": "Uvádí Jay Walker z Aarau a jejich LP nahrávky z listopadu 1990 a března 1992."
+    },
+    {
+      "id": "S3",
+      "title": "Kud Idijoti – Live In Biel (1988)",
+      "publisher": "Muzika-Komunika",
+      "url": "https://muzika-komunika.blogspot.com/2019/05/",
+      "accessed_at": "2026-12-08",
+      "type": "music_archive",
+      "notes": "Identifikuje Jay Walker jako švýcarskou kapelu, která se na počátku 90. let pohybovala po východní Evropě."
+    },
+    {
+      "id": "S4",
+      "title": "Various Artists – Euro Punk Domain",
+      "publisher": "Phono.cz",
+      "url": "https://www.phono.cz/punk-gramofonove-lp-desky/various-artists-euro-punk-domain",
+      "accessed_at": "2026-12-08",
+      "type": "compilation_catalog",
+      "notes": "Uvádí Jay Walker na kompilaci Euro Punk Domain (1991) se skladbami USSA a Aural Exciter."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
