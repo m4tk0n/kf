@@ -1,0 +1,122 @@
+{
+  "id": "000138",
+  "name": "První koncert předchůdce Lord Alex – Drahovce",
+  "datum_od": "1988-03-xx",
+  "datum_do": "1988-03-xx",
+  "country": "SK",
+  "city": "Drahovce",
+  "venue_id": null,
+  "band_ids": [
+    "000078"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lord Alex – Bratislava",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapela/lord-alex/",
+      "accessed_at": "2026-12-08",
+      "type": "punk_scene_archive",
+      "notes": "Uvádí první koncert nového projektu v březnu 1988 v Drahovcích ještě bez názvu; na plakátech stálo „Veslo a jeho strieľajúce traky“. Skupina vystoupila po boku Zóny A, Bez ladu a skladu, Karpatských chrbátů, Slniečka a dalších."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988-03",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Zdroj uvádí březen 1988, přesný den není znám."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
