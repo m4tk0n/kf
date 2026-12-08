@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Britská punkrocková skupina založená v Londýně roku 1976 zpěvákem Charliem Harperem. Patřila k výrazným představitelům druhé vlny britského punku a od konce 70. let intenzivně koncertovala v Evropě. V únoru 1991 vystoupila ve vídeňském Rockhausu na koncertě se Zónou A.",
+  "description": "Britská punkrocková skupina založená v Londýně roku 1976 zpěvákem Charliem Harperem. Patřila k výrazným představitelům druhé vlny britského punku a od konce 70. let intenzivně koncertovala v Evropě. V únoru 1991 vystoupila ve vídeňském Rockhausu na koncertě se Zónou A. V koncertních archivech je doložen také koncert v Bratislavě 24. února 1992.",
   "rok-od": 1976,
   "rok-do": null,
   "prvni koncert": "1976-xx-xx",
@@ -51,6 +51,15 @@
       "accessed_at": "2026-12-08",
       "type": "music_database",
       "notes": "Popisuje vznik v Londýně roku 1976 a zařazení do britského punku."
+    },
+    {
+      "id": "S3",
+      "title": "Bez Concert History – Bratislava",
+      "publisher": "Concert Archives",
+      "url": "https://cdn-2.concertarchives.org/venues/bez",
+      "accessed_at": "2026-12-08",
+      "type": "venue_concert_archive",
+      "notes": "Uvádí U.K. Subs v Bratislavě 24. 2. 1992; místo je označeno jako Bez."
     }
   ],
   "field_verification": {
@@ -89,7 +98,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -107,7 +117,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     }
   }
