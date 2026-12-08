@@ -1,0 +1,125 @@
+{
+  "id": "000005",
+  "name": "Festival Jarocin 1985 – vystoupení F.P.B.",
+  "datum_od": "1985-08-13",
+  "datum_do": "1985-08-17",
+  "country": "PL",
+  "city": "Jarocin",
+  "venue_id": null,
+  "band_ids": [
+    "000007"
+  ],
+  "tour_id": null,
+  "description": "F.P.B. se v roce 1985 ilegálně zúčastnila festivalu v polském Jarocinu. Česká televize uvádí vystoupení před publikem přes osm tisíc lidí. Festival probíhal 13.–17. 8. 1985; konkrétní den vystoupení F.P.B. se zatím nepodařilo zjistit, proto je v záznamu zachován pouze festivalový rozsah.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "F.P.B.",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/118-f-p-b/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Uvádí nelegální výjezd F.P.B. na festival do Jarocina v roce 1985 a publikum přes osm tisíc lidí."
+    },
+    {
+      "id": "S2",
+      "title": "Polish punk scene and Jarocin festival research",
+      "publisher": "Uniwersytet Jana Długosza",
+      "url": "https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895",
+      "accessed_at": "2026-12-08",
+      "type": "academic_article",
+      "notes": "Potvrzuje konání ročníku Jarocin 1985 v termínu 13.–17. 8. 1985; neuvádí konkrétní den F.P.B."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1985",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "ČT datuje účast F.P.B. do roku 1985."
+    },
+    {
+      "date": "1985-08-13/1985-08-17",
+      "precision": "range",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Rozsah festivalu Jarocin 1985; přesný den vystoupení F.P.B. není znám."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
