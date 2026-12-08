@@ -4,14 +4,16 @@
   "datum_od": "1985-09-07",
   "datum_do": "1985-09-07",
   "country": "CZ",
-  "city": "Praha",
+  "city": "Stará Lysá",
   "venue_id": null,
   "band_ids": [
     "000007",
-    "000009"
+    "000009",
+    "000011",
+    "000012"
   ],
   "tour_id": null,
-  "description": "Punkový festival ve Staré Lysé. Doložena účast F.P.B. a Plexis; archivní přehled uvádí také Radegast. Přesný areál ani adresa nejsou v použitých zdrojích identifikovány. Záznam Radegastu bude doplněn po spolehlivém rozlišení konkrétní kapely.",
+  "description": "Punkový festival ve Staré Lysé dne 7. 9. 1985. Česká televize uvádí účast F.P.B., Plexis, Mrtvých miminek a Radegastu; festival skončil příjezdem policejních složek a F.P.B. přišla o povolení k vystupování. Přesný areál ani adresa nejsou v použitých pramenech identifikovány.",
   "sources": [
     {
       "id": "S1",
@@ -47,8 +49,7 @@
       "precision": "day",
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S2"
       ],
       "notes": "Přesné datum uvedeno v historickém přehledu koncertů."
     }
@@ -70,16 +71,14 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/country": {
@@ -94,17 +93,12 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/venue_id": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/band_ids": {
       "verified": true,
@@ -119,12 +113,19 @@
       "source_ids": []
     },
     "/description": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/date_claims": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/band_ids/0": {
       "verified": true,
@@ -138,8 +139,20 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
