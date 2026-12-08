@@ -37,6 +37,15 @@
       "accessed_at": "2026-12-08",
       "type": "book_chapter",
       "notes": "Historický kontext českého punku."
+    },
+    {
+      "id": "S3",
+      "title": "Antitma 16",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/75-antitma-16",
+      "accessed_at": "2026-12-08",
+      "type": "music_encyclopedia",
+      "notes": "Nezávislý institucionální profil potvrzuje vznik v říjnu 1978, první neoficiální koncert v červnu 1979, vystoupení na 9. Pražských jazzových dnech v listopadu 1979 a změnu sestavy i stylu v roce 1980. Uvádí, že pozdější sestava zkoušela přibližně rok, snad bez jediného koncertu, a rozešla se; do roku 1989 nejsou známy žádné zvukové nahrávky. ČT tak podporuje rozlišení rané punkové etapy a pozdější hardrockově improvizační fáze."
     }
   ],
   "field_verification": {
@@ -92,13 +101,15 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/rok-do": {
@@ -108,7 +119,8 @@
     "/prvni koncert": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/email": {
@@ -120,8 +132,10 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     }
   }
 }
