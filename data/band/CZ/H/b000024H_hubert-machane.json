@@ -1,0 +1,118 @@
+{
+  "id": "b000024H",
+  "name": "Hubert Macháně",
+  "genres": [
+    "punk rock",
+    "Oi!"
+  ],
+  "country": "CZ",
+  "city": "Liberec",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Liberecká punkrocková skupina bratrů Macháčkových, která působila v první polovině 80. let a znovu v letech 1989–1992. První vystoupení obnovené sestavy se konalo v zimě 1990 v pivovarské restauraci ve Vratislavicích; poslední koncert kapela odehrála v červnu 1992 v liberecké hospodě Růžový palouček.",
+  "rok-od": 1983,
+  "rok-do": 1992,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hubert Macháně",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10721",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil uvádí působení v letech 1980–1984 a 1989–1992, první koncert obnovené sestavy v zimě 1990 ve Vratislavicích a poslední koncert v červnu 1992 v Liberci."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
