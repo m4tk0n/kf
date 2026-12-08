@@ -27,18 +27,33 @@
     },
     {
       "rok": 1989,
-      "nazev": "Praha Live",
-      "nosic": "MC (live)"
+      "nazev": "1. / Live Praha Chmelnice",
+      "nosic": "MC (demo + live záznam)"
     },
     {
       "rok": 1991,
       "nazev": "Pekný, škaredý deň",
-      "nosic": "album"
+      "nosic": "LP"
     },
     {
       "rok": 1992,
       "nazev": "Demo",
       "nosic": "MC (demo)"
+    },
+    {
+      "rok": 2001,
+      "nazev": "Kraken",
+      "nosic": "CD (reedice debutového alba s bonusovými skladbami)"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Nová stará doba",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Pekný, škaredý deň",
+      "nosic": "LP (reedice)"
     }
   ],
   "sources": [
@@ -113,6 +128,42 @@
       "accessed_at": "2026-12-08",
       "type": "contemporary_fanzine_digital_republication",
       "notes": "Archiv skenů uvádí, že In Flagranti č. 15 (březen 1991) obsahuje rodokmeny Zóny A a Ex-Tipu. Číslo 11 přináší recenze koncertů punkových kapel uskutečněných během roku 1989. Jde o sekundární popis digitalizovaných dobových čísel; konkrétní údaje z rodokmenu je nutné ověřit přímo v naskenovaných stránkách."
+    },
+    {
+      "id": "S9",
+      "title": "Extip",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/extip",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Uvádí kazetu 1. / Live Praha Chmelnice z října 1989; jedna strana demo a druhá koncert v pražském klubu Na Chmelnici dne 28.10.1989; potvrzuje LP debutu z roku 1991."
+    },
+    {
+      "id": "S10",
+      "title": "EXTIP – Extip",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/10520/extip-extip",
+      "accessed_at": "2026-12-08",
+      "type": "music_review",
+      "notes": "Recenze reedice z roku 2017; potvrzuje původní eponymní LP z roku 1991, neoficiální označení Pekný, škaredý deň, reedici s bonusy Kraken z roku 2001 a album Nová stará doba z roku 2008."
+    },
+    {
+      "id": "S11",
+      "title": "Kapela Extip na turné opráši svoj kultový album Pekný, škaredý deň",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/spravy/19-09-2017-kapela-extip-na-turne-oprasi-svoj-kultovy-album-pekny-skaredy-den/",
+      "accessed_at": "2026-12-08",
+      "type": "music_news",
+      "notes": "Potvrzuje LP debut z roku 1991, CD výběr/reedici Kraken z roku 2001 a album Nová stará doba z roku 2008."
+    },
+    {
+      "id": "S12",
+      "title": "Pekný Škaredý Deň",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/pekn%C3%BD-%C5%A1kared%C3%BD-de%C5%88/1680053731",
+      "accessed_at": "2026-12-08",
+      "type": "music_catalog",
+      "notes": "Katalogové zařazení debutu EXTIP jako rockového alba z roku 1991; uvádí také digitální katalogová vydání Live Praha Chmelnice 1989, Kraken 2001 a Nová Stará Doba 2008."
     }
   ],
   "field_verification": {
@@ -232,7 +283,11 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
       ]
     },
     "/diskografie/0/rok": {
@@ -256,37 +311,55 @@
     "/diskografie/1/rok": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S9",
+        "S12"
       ]
     },
     "/diskografie/1/nazev": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S9",
+        "S12"
       ]
     },
     "/diskografie/1/nosic": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S9",
+        "S12"
       ]
     },
     "/diskografie/2/rok": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
       ]
     },
     "/diskografie/2/nazev": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
       ]
     },
     "/diskografie/2/nosic": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
       ]
     },
     "/diskografie/3/rok": {
@@ -317,7 +390,80 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S10",
+        "S11"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S10",
+        "S11"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S10",
+        "S11"
       ]
     }
   }
