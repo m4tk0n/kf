@@ -20,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_flyer_archive",
       "notes": "Archiv plakátů uvádí Agnostic Front a Madball v klubu U Zoufalců dne 8. 2. 1993."
+    },
+    {
+      "id": "S2",
+      "title": "Agnostic Front / Madball – setlist",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlist/agnostic-front/1993/u-zoufalc-prague-czechia-5beddfd8.html",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Setlist.fm potvrzuje datum 8. 2. 1993, venue U zoufalců, Praha a oba interprety."
     }
   ],
   "date_claims": [
@@ -27,7 +36,8 @@
       "date": "1993-02-08",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
       "notes": "Archiv plakátu uvádí přesný den, místo i oba interprety."
     }
