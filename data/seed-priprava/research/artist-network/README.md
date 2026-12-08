@@ -1147,3 +1147,45 @@ Oficiální koncertní archiv MCH uvádí:
   - **24.–25. 5. 1989 – Molecular Theatre (Japonsko): Dopisy – Téma Kafka**.
 - Nejde o hudební koncerty, a proto je nezahrnovat do koncertního event datasetu bez samostatného typu performance/theatre; zachovat jako relevantní přeshraniční kulturní události.
 - Zdroj: https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98
+
+
+## Nový checkpoint – Junior klub 1991: Sonic Renegates a další zahraniční účinkující
+
+### 9. 5. 1991 – Praha, Junior klub Na Chmelnici: Sonic Renegates
+- Klubový program uvádí **9. 5. 1991, 19:30 – Sonic Renegates**.
+- Zásadní nezávislé potvrzení poskytuje dobový samizdat *Mašurkovské podzemné* 12/1991 (článek „Sonic Renegates“, s. 10): text výslovně recenzuje „LIVE PRAHA CHMELNICE, 9.5.1991“ a popisuje sestavu:
+  - Hans Reichel – kytara a další příbuzné nástroje (Německo),
+  - Wädi Gysi – kytara (Švýcarsko),
+  - Amy Denio – saxofon, baskytara, zpěv (USA).
+- Tím je doložen přesný koncert, venue, datum i mezinárodní sestava. Nejde pouze o retrospektivní klubový zápis; recenze vznikla v témže roce a potvrzuje konkrétní pražský večer.
+- Zachovat přesný název **Sonic Renegates** (nikoli „Sonic Renegades“). Dobový klubový program a samizdat se shodují v pravopisu „Renegates“.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=36681&hc_index=4&no=98
+  - https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1991_12_ocr.pdf#page=10
+  - https://www.allmusic.com/artist/p41159
+  - https://www.jazzdaten.ch/de/musiker.php?Musiker=3082
+  - https://ch-cultura.ch/musik-und-tanz/der-schweizer-musiker-saenger-und-eishockeyspieler-waedi-gysi-ist-gestorben/
+
+### 27. 5. 1991 – Praha, Junior klub Na Chmelnici: Rod MacDonald + Mark Dann
+- Klubový program uvádí **27. 5. 1991, 19:30 – Rod Mac Donald + Mark Dann**.
+- Rod MacDonald je americký písničkář spojený s newyorskou Greenwich Village folk scénou; jeho oficiální biografie uvádí narození v Connecticutu a působení v New Yorku.
+- Mark Dann v tomto kontextu pravděpodobně není současný slovenský producent stejného jména. Americký hudební producent, zvukový inženýr a baskytarista Mark Dann popisuje svou dlouholetou práci s hudební scénou Greenwich Village a studii v New Yorku/Woodstocku. Jeho spolupráce s Rodem MacDonaldem je doložena také jejich pozdějšími společnými vydáními a koncertními materiály.
+- Katalogově vést jako společný event Rod MacDonald + Mark Dann, oba pravděpodobně USA; u Marka Danna výslovně připsat identifikační nejistotu kvůli homonymii.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=36681&hc_index=4&no=98
+  - https://rodmacdonald.com/rod-macdonald
+  - https://summersongs.com/blog/dann/
+  - https://www.brambus.com/rodmacdonald/
+
+### 10. 6. 1991 – Praha, Junior klub Na Chmelnici: Levi Banah + Spadla klec – kontrola původu
+- Klubový program uvádí **10. 6. 1991, 19:30 – Levi Banah + Spadla klec**.
+- Ačkoli název Levi Banah může působit jako zahraniční projekt, nalezené české hudební databáze jej spojují s českou scénou a nahrávkou „Fraška“ (1986; vydání/metadata 1991) pod označením Mrs. Levi B. Rozhovor s promotéry Scrape Sound zmiňuje „Mrs. Levi Banah“ jako promotérskou značku René Breily, nikoli jako doklad zahraniční kapely.
+- Proto tuto akci **neklasifikovat jako zahraniční koncert**. Ponechat jako domácí/identifikačně neuzavřený projekt a oddělit od jména promotéra Mrs. Levi Banah.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=33915&hc_index=4&no=98
+  - https://musicbase.net/martin-kontra
+  - https://www.fullmoonzine.cz/bud-promoterkou-mezi-reci-o-fotbale/
+
+### Upřesnění mezinárodního složení Sonic Renegates
+- Dobová recenze z května 1991 dokládá, že projekt nebyl jednonárodní: Hans Reichel byl německý hudebník, Wädi Gysi švýcarský hudebník a Amy Denio americká hudebnice.
+- Při evidenci performerů proto nepřiřazovat skupině jedinou zemi; vést ji jako mezinárodní trio s jednotlivými osobami a jejich doloženými zeměmi.
