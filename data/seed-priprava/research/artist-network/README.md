@@ -204,3 +204,40 @@ Accessed: 2026-12-08.
   - The Ex official archive: https://theex.nl/concerts-archive.html
   - Brno City Encyclopedia, Šelepova: https://encyklopedie.brna.cz/home-mmb/?acc=profil-ulice&load=5391
   - iDNES history of Šelepka: https://www.idnes.cz/brno/zpravy/selepka-klub-brno-oslava-vyroci-bohdalova-janzurova.A190427_472818_brno-zpravy_vh
+
+
+## New event leads: Elektrická svině in Bratislava and Chotěnice
+
+### Event K – Elektrická svině, Bratislava Castle (“na Hradě”), mid-1980s
+- Band: Elektrická svině (Olomouc, Czechoslovakia; underground/experimental).
+- Place as described by a band member: a prestigious club “v Bratislavě na Hradě”. The exact venue name/address has not yet been established.
+- Date: only described retrospectively as “v polovině 80. let” (mid-1980s) in a 1990 interview in Mašurkovské podzemné 9/1990. Do not assign a specific year or day.
+- A band member describes the performance as an approximately hour-long, deliberately provocative and extremely noisy set, performed under the name “Orchestr Františka Macháčka”. This appears to be a performance alias/project name, not a separate band identity unless further evidence says otherwise.
+- ČT Bigbít independently lists an appearance by Elektrická svině “v Bratislavě na Hradě”, but gives no date.
+- Status: the Bratislava appearance is supported by both a retrospective first-person interview and a band profile; precise event date and venue identity remain unresolved.
+- Sources:
+  - Mašurkovské podzemné 9/1990, interview with Elektrická svině, p. 31 (OCR PDF): https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1990_09_ocr.pdf
+  - Česká televize, Bigbít – Elektrická svině: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2871-elektricka-svine/
+
+### Event L – underground gathering, Chotěnice near Chrudim, 1989
+- Band: Elektrická svině (Olomouc); confirmed by the ČT Bigbít profile as having played in Chotěnice in 1989.
+- Date: 1989; Našrot's retrospective chronology places its successful appearance at an underground event in Chotěnice in May 1989. The month is supported by the Našrot chronology; an exact day is not stated.
+- Venue: Chotěnice near Chrudim; precise property/venue not established in the sources checked.
+- The Našrot chronology lists other acts at the event as examples (“dále např.”): Našrot, Odstup, Oscar Band, Záře, Adaptér and Elektrická svině. Treat this as a partial participant list, not a complete running order.
+- ČT Bigbít says photographs and video survive from part of the Elektrická svině performance; its Našrot profile separately confirms a surviving video from the underground event in Chotěnice (1989).
+- Status: held event and Elektrická svině participation confirmed; May 1989 is the best-supported month; exact date, precise venue and full lineup remain open.
+- Sources:
+  - Našrot, “Historie 1988–1992”, May 1989 chronology: https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+  - Česká televize, Bigbít – Elektrická svině: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2871-elektricka-svine/
+  - Česká televize, Bigbít – Našrot: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2610-nasrot/
+
+## New source record
+- Mašurkovské podzemné 9/1990 interview with Elektrická svině: first-person recollection of the Bratislava Castle performance, including the alias “Orchestr Františka Macháčka”; it dates the performance only to the mid-1980s.
+  https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1990_09_ocr.pdf
+- Našrot official chronology: places its Chotěnice underground event in May 1989 and names Elektrická svině among the other participating acts.
+  https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+
+## Additional next research actions
+16. Identify the exact Bratislava Castle club/venue and narrow the mid-1980s date for Elektrická svině using Slovak underground archives, local press, photos or participant testimony.
+17. Find the original Chotěnice 1989 video/photo source and identify the property, exact date, complete running order and any additional Czech/Slovak acts.
+18. Cross-check the Chotěnice participants (Odstup, Oscar Band, Záře, Adaptér, Našrot, Elektrická svině) against their own histories and other independent records; preserve “partial lineup” status until the full programme is established.
