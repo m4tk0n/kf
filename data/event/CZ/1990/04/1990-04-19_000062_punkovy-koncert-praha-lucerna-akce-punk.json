@@ -22,7 +22,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
-      "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město a místo akce; v sestavě jsou uvedeny další kapely. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi. Zóna A není v tomto záznamu evidována jako punková kapela."
+      "notes": "Oficiální koncertní archiv Zóny A uvádí datum, město, místo konání a další skupiny označené znakem + nebo uvedené v hranaté závorce. Seznam s výpustkou není úplný."
     },
     {
       "id": "S2",
@@ -151,6 +151,44 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Tři sestry",
+      "band_id": "000034",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Šanov 1",
+      "band_id": "000055",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Plexis",
+      "band_id": "000069",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Slobodná Európa",
+      "band_id": "000072",
+      "country": "SK",
+      "status": "performed"
+    }
+  ]
 }
