@@ -90,7 +90,7 @@
       ]
     },
     "/city": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2",
@@ -98,12 +98,8 @@
       ]
     },
     "/venue_id": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/band_ids": {
       "verified": true,
