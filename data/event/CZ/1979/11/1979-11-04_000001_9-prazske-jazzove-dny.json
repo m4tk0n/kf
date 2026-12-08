@@ -7,7 +7,8 @@
   "city": "Praha",
   "venue_id": "000001",
   "band_ids": [
-    "000001"
+    "000001",
+    "000002"
   ],
   "tour_id": null,
   "sources": [
@@ -91,6 +92,12 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
       ]
     }
   }
