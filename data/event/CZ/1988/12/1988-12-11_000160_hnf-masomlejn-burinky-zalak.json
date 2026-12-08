@@ -1,0 +1,131 @@
+{
+  "id": "000160",
+  "name": "HNF + Masomlejn + Buřinky II – Žalák",
+  "datum_od": "1988-12-11",
+  "datum_do": "1988-12-11",
+  "country": "CZ",
+  "city": "Havířov",
+  "venue_id": "000001",
+  "band_ids": [
+    "000001",
+    "000002"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Žalák: Kdysi knajpa ockerů, dnes ji drží mariánskohorští patrioti a štamgasti",
+      "publisher": "Magazín PATRIOT",
+      "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti?regionId=1",
+      "accessed_at": "2026-12-08",
+      "type": "article",
+      "notes": "Uvádí koncert HNF, Masomlejnu a Buřinek II v klubu Žalák dne 11. prosince 1988; šlo o poslední koncert HNF."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988-12-11",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Článek uvádí přesné datum koncertu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
