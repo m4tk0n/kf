@@ -28,6 +28,15 @@
       "accessed_at": "2026-12-08",
       "type": "oral_history_archive",
       "notes": "Fotografické popisky potvrzují koncert nizozemské punkové kapely The Ex 1. 5. 1987 ve stodole u Blanky Šimoníčkové v Křepicích; další popisek označuje akci za zřejmě první koncert zahraniční punkové kapely v socialistickém Československu."
+    },
+    {
+      "id": "S3",
+      "title": "Dutch punk with eastern connections: Mapping cultural flows between East and West Europe",
+      "publisher": "Kirsty Lohman, University of Warwick, Punk & Post-Punk 2(2), s. 147–163",
+      "url": "https://static1.squarespace.com/static/5dc16a2df6c374073f137e27/t/5dd6a031a8c5393bf2aba454/1574346802692/PUNK%2B2.2_2_Lohman.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "academic_study",
+      "notes": "Nezávislá akademická studie založená mimo jiné na rozhovoru s členem The Ex potvrzuje, že druhé československé vystoupení se konalo 1. 5. 1987 na venkově v areálu kolektivního hospodářství. Studie neuvádí obec ani název konkrétního statku; ztotožnění s křepickou stodolou proto stojí na spojení data a venkovského kontextu, nikoli na explicitním pojmenování Křepic."
     }
   ],
   "date_claims": [
@@ -110,7 +119,44 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
