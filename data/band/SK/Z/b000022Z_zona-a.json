@@ -119,6 +119,11 @@
       "rok": 2010,
       "nazev": "Všetko najlepšie!",
       "nosic": "CD – výběrové album"
+    },
+    {
+      "rok": 2018,
+      "nazev": "Dneska idem von",
+      "nosic": "7\" vinylový singl"
     }
   ],
   "sources": [
@@ -238,6 +243,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_biography",
       "notes": "Kapelní chronologie uvádí, že LP Potopa bylo nahráno v březnu–dubnu 1990 jako výběr z předchozích dem a vyšlo v listopadu 1990. Dále potvrzuje období personálních změn na přelomu let 1989–1990."
+    },
+    {
+      "id": "S14",
+      "title": "Zóna A – katalóg vydavateľstva",
+      "publisher": "Inflagranti Records",
+      "url": "https://www.inflagrantirecords.sk/zonaa.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_label_catalogue",
+      "notes": "Katalog vydavatelství uvádí singl Dneska idem von z roku 2018 na fialovém vinylu; tři skladby, náklad 500 kusů. Uvádí také podrobnosti reedicí alb a kompilací."
     }
   ],
   "field_verification": {
@@ -337,7 +351,8 @@
       "source_ids": [
         "S11",
         "S12",
-        "S13"
+        "S13",
+        "S14"
       ]
     },
     "/diskografie/0/rok": {
@@ -718,7 +733,26 @@
         "S10",
         "S11",
         "S12",
-        "S13"
+        "S13",
+        "S14"
+      ]
+    },
+    "/diskografie/20/rok": {
+      "verified": true,
+      "source_ids": [
+        "S14"
+      ]
+    },
+    "/diskografie/20/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S14"
+      ]
+    },
+    "/diskografie/20/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S14"
       ]
     }
   }
