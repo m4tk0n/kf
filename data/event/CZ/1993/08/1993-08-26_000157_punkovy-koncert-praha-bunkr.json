@@ -19,7 +19,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
-      "notes": "Archiv Zóny A uvádí koncert v tomto datu, městě a místě; další účinkující je uveden v line-upu."
+      "notes": "Oficiální archiv Zóny A uvádí 26. 8. 1993 v pražském Bunkru spoluúčinkující skupinu Mogel."
     }
   ],
   "date_claims": [
@@ -126,6 +126,26 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Mogel",
+      "band_id": "000087",
+      "country": "CZ",
+      "status": "performed_reported"
+    }
+  ]
 }
