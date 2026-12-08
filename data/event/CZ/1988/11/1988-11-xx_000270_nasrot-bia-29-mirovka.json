@@ -1,0 +1,117 @@
+{
+  "id": "000270",
+  "name": "Našrot + Babalet – BIA 29, Mírovka u Havlíčkova Brodu",
+  "datum_od": "1988-11-xx",
+  "datum_do": "1988-11-xx",
+  "country": "CZ",
+  "city": "Mírovka u Havlíčkova Brodu",
+  "venue_id": null,
+  "band_ids": [
+    "000103"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Našrot",
+      "band_id": "000103",
+      "country": "CZ",
+      "status": "performed",
+      "notes": "Vystoupení bylo po šesti skladbách přerušeno pořadateli."
+    },
+    {
+      "name": "Babalet",
+      "country": "CZ",
+      "status": "performed",
+      "notes": "Podle retrospektivy Našrotu hráli na pódiu po přerušení vystoupení Našrotu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988-11",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oficiální historie Našrotu řadí akci do listopadu 1988; přesný den není uveden."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie 1988–1992",
+      "publisher": "Našrot – oficiální web",
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Retrospektiva popisuje koncert na zábavě BIA 29 v Mírovce u Havlíčkova Brodu, přerušení Našrotu po šesti skladbách a následné vystoupení Babaletu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
