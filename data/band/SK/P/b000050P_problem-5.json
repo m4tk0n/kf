@@ -1,0 +1,140 @@
+{
+  "id": "b000050P",
+  "name": "Problém 5",
+  "genres": [
+    "punk",
+    "new punk"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/problem5",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská punková/new punková kapela, která vznikla kolem roku 1982 pod názvem Travex. Po změně části sestavy a problémech s názvem se v roce 1983 přejmenovala na Problém 5. V letech 1984–1985 vystupovala mimo jiné se Zónou A a Tlakem; část koncertů se uskutečnila v Osvetovej besede Lamač. Na podzim 1985 odešli dva členové na vojnu a kapela přerušila činnost. Krátce se obnovila v letech 1989–1990. Pozor: nejde o pozdější bratislavskou kapelu Travex z 20. let 21. století.",
+  "rok-od": 1982,
+  "rok-do": 1990,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "problem5 – bio a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/problem5",
+      "accessed_at": "2026-12-08",
+      "type": "band_biography",
+      "notes": "Uvádí vznik v roce 1982 pod názvem Travex, přejmenování na Problém 5, sestavu Moťo, Nemo, Zbuďo a Roman, koncerty v letech 1984–1985 a krátkou obnovu v letech 1989–1990."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Problém 5 jako hosta 1984-07-17 a 1984-08-21 v Osvetovej besede Lamač, 1984-08-24 v Kamelu Karlova Ves a v červnu 1985 v pražském klubu Na Rokosce."
+    },
+    {
+      "id": "S3",
+      "title": "História slovenského punku",
+      "publisher": "Punk Not Dead – História Punku",
+      "url": "https://punknotdead.estranky.sk/clanky/historia-punku/historia-slovenskeho-punku.html",
+      "accessed_at": "2026-12-08",
+      "type": "scene_history",
+      "notes": "Uvádí Travex jako předchůdce Problému 5 a zasazuje Problém 5 do druhé vlny slovenského punku."
+    },
+    {
+      "id": "S4",
+      "title": "Rozhovor s Konykom",
+      "publisher": "OZ Different",
+      "url": "https://ozdifferent.ozdifferent.sk/2011/10/26/rozhovor-s-konykom/",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Pamětnické svědectví zmiňuje Travex jako starší název Problému 5 a řadí Problém 5 mezi rané bratislavské punkové skupiny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
