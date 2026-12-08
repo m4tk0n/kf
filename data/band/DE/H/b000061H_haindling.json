@@ -1,10 +1,7 @@
 {
   "id": "b000061H",
   "name": "Haindling",
-  "genres": [
-    "folk rock",
-    "world music"
-  ],
+  "genres": [],
   "country": "DE",
   "city": null,
   "urls": {
@@ -53,11 +50,8 @@
       ]
     },
     "/genres": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/country": {
       "verified": true,
@@ -120,20 +114,6 @@
     "/diskografie": {
       "verified": false,
       "source_ids": []
-    },
-    "/genres/0": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/genres/1": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
     }
   }
 }
