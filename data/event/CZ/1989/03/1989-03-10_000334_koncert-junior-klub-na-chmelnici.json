@@ -1,0 +1,142 @@
+{
+  "id": "000334",
+  "name": "Koncert Psí vojáci + Tři sestry + Půl tváře – Praha – Junior klub Na Chmelnici",
+  "datum_od": "1989-03-10",
+  "datum_do": "1989-03-10",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "000032",
+  "band_ids": [
+    "000116",
+    "000034",
+    "000117"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "1981–1995 Junior Klub – archiv programu",
+      "publisher": "Palác Akropolis – archiv Junior klubu Na Chmelnici",
+      "url": "https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98",
+      "accessed_at": "2026-12-08",
+      "type": "venue_archive",
+      "notes": "Oficiální archiv uvádí 10. 3. 1989 v 19:30 Psí vojáci + Tři sestry + Půl tváře. Historický text Studentských listů samostatně potvrzuje existenci skupiny Půl tváře a její koncertní činnost od ledna 1989."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1989-03-10",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum a čas jsou uvedeny v oficiálním archivu programu Junior klubu Na Chmelnici."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
