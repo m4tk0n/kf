@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Švýcarská alternativní punková skupina z okruhu Aarau, která na přelomu 80. a 90. let koncertovala také ve východní Evropě. Dobová recenze z pražského klubu 007 popisuje její hudbu jako agresivní, ovlivněnou alternativními žánry, zejména punkem, a uvádí vlivy Sonic Youth, Swans, Killdozer, Black Sabbath a Black Flag.",
+  "description": "Švýcarská punková a alternativní skupina Jaywalker (v dobovém českém tisku psaná Jay Walker) z Aarau, založená roku 1987. Na přelomu 80. a 90. let koncertovala také ve východní Evropě. Dobová recenze z pražského klubu 007 popisuje její hudbu jako agresivní, ovlivněnou alternativními žánry, zejména punkem, a uvádí vlivy Sonic Youth, Swans, Killdozer, Black Sabbath a Black Flag.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -66,6 +66,15 @@
       "accessed_at": "2026-12-08",
       "type": "compilation_catalog",
       "notes": "Uvádí Jay Walker na kompilaci Euro Punk Domain (1991) se skladbami USSA a Aural Exciter."
+    },
+    {
+      "id": "S5",
+      "title": "Discography J – Jaywalker",
+      "publisher": "SwissPunk – archiv švýcarské punkové scény",
+      "url": "https://swisspunk.ch/index.php/discography-j/",
+      "accessed_at": "2026-12-08",
+      "type": "punk_archive",
+      "notes": "Uvádí vznik Jaywalker v roce 1987, původ v Aarau, punkrockové a alternativní/hardcore nahrávky z let 1988–1992 a členy Dietmara Gallhammera, Domenique Molleta, Joke a Urse Schwallerse."
     }
   ],
   "field_verification": {
@@ -100,7 +109,8 @@
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S5"
       ]
     },
     "/description": {
@@ -109,7 +119,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/sources": {
@@ -118,7 +129,14 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
