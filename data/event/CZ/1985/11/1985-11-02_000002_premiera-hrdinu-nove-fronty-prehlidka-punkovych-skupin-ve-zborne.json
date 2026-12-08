@@ -1,0 +1,156 @@
+{
+  "id": "000002",
+  "name": "Premiéra Hrdinů nové fronty – přehlídka punkových skupin ve Zborné",
+  "datum_od": "1985-11-02",
+  "datum_do": "1985-11-02",
+  "country": "CZ",
+  "city": "Zborná",
+  "venue_id": null,
+  "band_ids": [
+    "000001"
+  ],
+  "tour_id": null,
+  "date_claims": [
+    {
+      "date": "1985-11-02",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "notes": "iDNES uvádí přesné datum 2. listopadu 1985; ČT potvrzuje první koncerty HNF v listopadu 1985."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Vznik, sestava, první koncerty, premiéry programů, Rockfest 1988, Rock bilance 88 a poslední koncert v Ostravě."
+    },
+    {
+      "id": "S3",
+      "title": "Když jsem hrál střepem z flašky, máničky utíkaly, vypráví legenda punku",
+      "publisher": "iDNES.cz",
+      "url": "https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Rozhovor s Petrem Štěpánem; uvádí premiéru HNF 2. listopadu 1985 na přehlídce punkových skupin ve Zborné."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  }
+}
