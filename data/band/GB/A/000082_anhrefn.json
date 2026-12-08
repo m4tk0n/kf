@@ -38,6 +38,24 @@
       "accessed_at": "2026-12-08",
       "type": "encyclopedia",
       "notes": "Uvádí vznik v Bangoru roku 1982, punkrockový žánr a činnost do roku 1995."
+    },
+    {
+      "id": "S3",
+      "title": "Anhrefn",
+      "publisher": "WICI – The Welsh Music Encyclopedia",
+      "url": "https://wici.porth.ac.uk/index.php/Anhrefn",
+      "accessed_at": "2026-12-08",
+      "type": "music_encyclopedia",
+      "notes": "Potvrzuje, že Anhrefn byla významná velšská punkrocková skupina založená v roce 1982, s počátky v severním Walesu."
+    },
+    {
+      "id": "S4",
+      "title": "Live! Rhedeg I Bohemia",
+      "publisher": "Anhrefn – koncertní LP, Pro Art / KS 0001-1311",
+      "url": "https://www.musik-sammler.de/release/anhrefn-live-rhedeg-i-bohemia-lp-1308573/",
+      "accessed_at": "2026-12-08",
+      "type": "live_recording",
+      "notes": "Nahrávka byla pořízena 24. 9. 1990 ve Zvolenu a 25. 9. 1990 v Bratislavě."
     }
   ],
   "field_verification": {
@@ -76,7 +94,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -97,7 +117,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
