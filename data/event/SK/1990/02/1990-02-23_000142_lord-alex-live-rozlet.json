@@ -1,11 +1,11 @@
 {
   "id": "000142",
-  "name": "Lord Alex – Live Rozlet",
+  "name": "Lord Alex – Live Rozlet (místo neurčeno)",
   "datum_od": "1990-02-23",
   "datum_do": "1990-02-23",
   "country": "SK",
-  "city": "Bratislava",
-  "venue_id": "000018",
+  "city": null,
+  "venue_id": null,
   "band_ids": [
     "000078"
   ],
@@ -27,7 +27,7 @@
       "url": "https://dennikn.sk/2106052/boris-ondrejcka-cast-nasich-pedagogov-prezivala-extremny-strach-ze-ich-budeme-vesat-za-usami-mali-strasne-veci/",
       "accessed_at": "2026-12-08",
       "type": "oral_history",
-      "notes": "Potvrzuje, že klub Rozlet se nacházel na Náměstí hraničiarov v Bratislavě; přesné spojení nahrávky s tímto klubem je odvozeno z názvu Live Rozlet."
+      "notes": "Identifikuje bratislavský klub Rozlet na Náměstí hraničiarov; není však doloženo, že nahrávka Lord Alex Live Rozlet vznikla právě v tomto klubu. Místo koncertu proto zůstává neurčeno."
     }
   ],
   "date_claims": [
@@ -64,24 +64,18 @@
       ]
     },
     "/country": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1",
-        "S2"
+        "S1"
       ]
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/venue_id": {
       "verified": false,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": []
     },
     "/band_ids": {
       "verified": true,
