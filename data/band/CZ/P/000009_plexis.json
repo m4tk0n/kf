@@ -1,0 +1,157 @@
+{
+  "id": "000009",
+  "name": "Plexis",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punková skupina založená kolem Petra „Sida“ Hoška; v raném období vystupovala také s dodatkem P.M. (Punk Music). Koncertní premiéru měla v srpnu 1984 v Českém Meziříčí. První sestavu tvořili Petr Hošek (zpěv, kytara), Áda Vitáček (bicí), Marek Sibřina (baskytara, zpěv) a Martin Bíňovec (kytara). V roce 1985 pokračovala sestava Hošek, Vitáček a Pavel Brož (baskytara). Kapela vystoupila mimo jiné na Hudebním parníku Vltava 6. 7. 1985 a na punkovém festivalu ve Staré Lysé 7. 9. 1985. Po personálních sporech se její první období uzavřelo; název Plexis se později vrátil pro obnovenou skupinu.",
+  "rok-od": 1984,
+  "rok-do": 1985,
+  "prvni koncert": "1984-08-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Plexis",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2665-plexis/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Vznik, sestavy, koncertní premiéra 1984 a účast na Hudebním parníku Vltava v červenci 1985 a festivalu ve Staré Lysé v září 1985."
+    },
+    {
+      "id": "S2",
+      "title": "Plexis P.M. 1984–85",
+      "publisher": "DWD.cz",
+      "url": "https://www.dwd.cz/article/plexis-p-m-1984-85",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Konkrétní datum koncertu v Českém Meziříčí 11. 8. 1984 a data Hudebního parníku 6. 7. 1985 a festivalu ve Staré Lysé 7. 9. 1985."
+    },
+    {
+      "id": "S3",
+      "title": "Petr Hošek – punkstory",
+      "publisher": "Plexis (archivní web)",
+      "url": "https://plexis.ic.cz/punkstory.htm",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Historie kapely, sestavy 1984–1985 a koncertní činnost včetně akcí na parníku a ve Staré Lysé."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
