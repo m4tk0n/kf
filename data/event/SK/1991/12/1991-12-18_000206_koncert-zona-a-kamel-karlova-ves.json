@@ -18,7 +18,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "official_concert_archive",
-      "notes": "Oficiální koncertní archiv Zóny A uvádí přesné datum, město a případně místo vystoupení."
+      "notes": "Oficiální koncertní archiv Zóny A uvádí datum, město, místo konání a další skupiny v hranaté závorce."
     }
   ],
   "date_claims": [
@@ -117,6 +117,26 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Karpina",
+      "country": "SK",
+      "status": "performed_reported",
+      "notes": "Další skupina uvedená v koncertním archivu Zóny A; samostatný profil zatím není přiřazen."
+    }
+  ]
 }
