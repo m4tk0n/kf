@@ -2188,3 +2188,79 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 ### Zdroje klubového auditu 1985
 - Oficiální archiv Junior klubu – program 1985:
   - https://www.palacakropolis.cz/work/29698?hc_index=10&no=98
+
+
+## Audit již uložených klubů – křížová kontrola archivem Zóny A (1988–2017)
+
+### Praha – Kulturní dům Opatov
+- **21. 6. 1988 – Zóna A, Praha-O​​patov:** koncert je již uložen jako event 000224; oficiální archiv Zóny A jej potvrzuje. Eventový JSON má ale venue_id: null, přestože venue Kulturní dům Opatov již existuje pod ID 000013. Jde o vazební nedostatek, nikoli chybějící event.
+- **28. 1. 1989 – Šanov 1, KD Opatov:** event 000129 je již uložen a má správně venue_id 000013.
+- **červen 1988 – Šanov 1, Opatov:** existuje také samostatná měsíčně datovaná položka 000122; nepřevádět na 21. 6. bez dalšího pramene.
+- **8. 6. 1988 – Zóna A, Lidový dům:** event 000222 je již uložen, ale venue_id je null. V současném adresáři venue není odpovídající záznam Lidového domu.
+- Zdroje:
+  - https://www.zonaa.sk/koncerty.html
+  - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1988/06/1988-06-21_000224_koncert-zona-a-opatov.json
+  - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1989/01/1989-01-28_000129_sanov1-praha-opatov.json
+
+### Brno – Klub mládeže Křenová
+- **4. 4. 1989 – Zóna A + Zeměžluč + S.R.K.:** event 000098 již existuje a má venue_id 000014, tedy správně odkazuje na uložený Klub Křenová.
+- **19. 5. 1989 – Brno-Tuřany:** event 000099 již existuje; nejde o stejný venue jako Křenová, přestože akci podle dobového reportu pořádal klub Křenová.
+- **leden 1989 – první koncert Vzoru 60 v Křenové:** event 000136 je již uložen s přesností měsíc.
+- Zdroje:
+  - https://www.zonaa.sk/koncerty.html
+  - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1989/04/1989-04-04_000098_punkovy-koncert-brno-klub-mladeze-krenova.json
+  - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1989/05/1989-05-19_000099_punkovy-koncert-brno-turany.json
+
+### Praha – Bunkr
+- **3. 3. 1993 – Zóna A + Freiwillige Selbstkontrolle:** event 000179 již existuje; přesný den, venue i německý účinkující jsou doloženi archivem Zóny A.
+- **březen 1993 – Našrot v Bunkru:** samostatný event 000296 je již uložen jen na úrovni měsíce. Našrotova historie uvádí koncert v Bunkru „asi s Meat House Chicago I.R.A.“. Nelze zatím prokázat, že jde o stejný koncert 3. 3. 1993 jako Zóna A + Freiwillige Selbstkontrolle; vést jako možný, ale neprokázaný překryv.
+- **26. 8. 1993 – Zóna A + Mogel:** event 000157 již existuje a má venue_id 000021.
+- **26. 4. 1995 – Zóna A + Kutloch:** nově nalezený event, v K&F zatím chybí.
+- **18. 10. 1995 – Zóna A, Bunkr:** archiv uvádí koncert, další bill není v záznamu rozepsán; nový event lead.
+- **7. 6. 1996 – Zóna A, Bunkr:** další koncert, bill neuveden; nový event lead.
+- **28. 8. 1996 – Zóna A, Bunkr: křest alba „V životnej forme“:** samostatný koncertní event, nový záznam; programová poznámka je součástí názvu akce.
+- Zdroje:
+  - https://www.zonaa.sk/koncerty.html
+  - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1993/03/1993-03-03_000179_koncert-zona-a-bunkr.json
+  - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1993/08/1993-08-26_000157_punkovy-koncert-praha-bunkr.json
+  - https://www.nasrot.cz/page/historie-1992-1996/s44.aspx
+
+### Praha – Belmondo
+- **8. 10. 1993 – Stop the Madness:** event 000083 již existuje s venue ID 000024.
+- **27. 4. 1995 – Zóna A + S.P.S.:** nový koncertní event, v K&F zatím chybí.
+- **26. 1. 1997 – Zóna A + Hasiaci Prístroj + Squad 96:** nový event.
+- **11. 6. 1997 – Zóna A + Stains + P.P.H.:** nový event.
+- **3. 10. 1997 – Zóna A + Boots and Braces:** nový event.
+- **29. 11. 1997 – 10 let S.P.S.: Zóna A + S.P.S. + Zvlášňý škola:** nový event; zachovat původní archivní pravopis „Zvlášňý škola“.
+- Zdroje:
+  - https://www.zonaa.sk/koncerty.html
+  - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1993/10/1993-10-08_000083_punkovy-koncert-praha-belmondo-stop-the-madness.json
+
+### Plzeň – Divadlo pod Lampou
+- **19. 10. 1995 – Zóna A, Divadlo Pod lampou:** nový event lead; archiv neuvádí další účinkující.
+- **26. 11. 2004 – Zóna A + Slobodná Európa + Bradavice:** nový event.
+- **12. 4. 2013 – Zóna A + the Fialky:** nový event.
+- Zdroje:
+  - https://www.zonaa.sk/koncerty.html
+
+### Plzeň – Hospoda Pod kopcem
+- **4. 2. 2017 – Úmrtí Sida Fest 2017:** oficiální archiv Zóny A uvádí Plzeň, Hospoda Pod kopcem a festivalový koncert. Venue již v K&F existuje; samostatný event v eventové struktuře zatím nebyl nalezen. Zatím založit jako event lead a doplnit další účinkující z plakátu/programu.
+- Zdroj:
+  - https://www.zonaa.sk/koncerty.html
+
+### Praha – Punkový parník / parník Děvín
+- **1. 10. 1988 – parník Děvín:** event 000120 již existuje s přesným datem a zdrojem Plexis; event má však venue_id: null, přestože venue „Punkový parník“ je v katalogu pod ID 000011.
+- Našrot má navíc samostatný měsíční event 000262 „punkový parník Praha“ z října 1988. Po doplnění přesného data z archivu Plexis jde velmi pravděpodobně o tutéž akci 1. 10. 1988. Nezakládat druhý event; při katalogové deduplikaci prověřit sloučení vazby Našrotu do eventu 000120.
+- Zdroje:
+  - https://plexis.ic.cz/koncerty.htm
+  - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+  - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1988/10/1988-10-01_000120_plexis-praha-parnik-devin.json
+
+### Ostatní uložené venue – první kontrola archivu Zóny A
+- V oficiálním koncertním archivu Zóny A se nepodařilo najít přímou shodu pro názvy **Neutral, Watt Music Club, Setuza sál, Rock Star, Sport Bar Patriot, Na Lazárce**. To neznamená, že v těchto místech Zóna A nehrála; pouze tento konkrétní bandový archiv neposkytl dohledatelný záznam.
+- U těchto venue je potřeba pokračovat přes vlastní klubové programy, plakáty a archivy dalších kapel, nikoli z absence výsledku vyvozovat absenci koncertů.
+
+### Shrnutí auditu existujících venue
+- Některé dříve uložené eventy se potvrdily jako správné a nebyly duplikovány (Opatov, Křenová, Bunkr 1993, Belmondo 1993).
+- Nově objevené eventy čekající na event-level zápis: Bunkr 1995–1996, Belmondo 1995 a 1997, Divadlo pod Lampou 1995/2004/2013 a Hospoda Pod kopcem 2017.
+- Zjištěné vazební mezery venue_id: null: Opatov 21. 6. 1988, Lidový dům 8. 6. 1988 a parník Děvín 1. 10. 1988. V tomto research checkpointu se JSON katalogu nemění; jde o úkol pro samostatnou katalogovou revizi.
