@@ -1,0 +1,117 @@
+{
+  "id": "000232",
+  "name": "Koncert The Ex ve stodole v Křepicích",
+  "datum_od": "1987-05-01",
+  "datum_do": "1987-05-01",
+  "country": "CZ",
+  "city": "Křepice",
+  "venue_id": null,
+  "band_ids": [
+    "000094"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Ex: Concerts Archive",
+      "publisher": "The Ex",
+      "url": "https://theex.nl/concerts-archive.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv uvádí 1. 5. 1987 vystoupení v Krèpice, na adrese/místě označeném Krèpice 165."
+    },
+    {
+      "id": "S2",
+      "title": "Ivan Bačina – fotografie a svědectví",
+      "publisher": "Paměť národa",
+      "url": "https://www.pametnaroda.cz/cs/bacina-ivan-1964",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_archive",
+      "notes": "Fotografické popisky potvrzují koncert nizozemské punkové kapely The Ex 1. 5. 1987 ve stodole u Blanky Šimoníčkové v Křepicích; další popisek označuje akci za zřejmě první koncert zahraniční punkové kapely v socialistickém Československu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1987-05-01",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Přesné datum potvrzuje oficiální koncertní archiv The Ex i popisky fotografií Paměti národa."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
