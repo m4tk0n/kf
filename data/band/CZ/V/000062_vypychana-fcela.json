@@ -1,0 +1,130 @@
+{
+  "id": "000062",
+  "name": "Vipýchaná fčela",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Bor u Tachova",
+  "urls": {
+    "web": null,
+    "bandzone": "http://bandzone.cz/vipychanafcela",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela z Boru u Tachova. Plzeňská hudba eviduje její společné vystoupení s Eternal Fire a Punk Floid dne 3. 6. 2011 v Divadle pod lampou v Plzni; archiv obsahuje také další koncerty kapely na Tachovsku a v Plzeňském kraji.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Vipýchaná fčela – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=30",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí punkrockovou kapelu z Boru u Tachova, Bandzone profil a koncert 3. 6. 2011 s Eternal Fire a Punk Floid v Plzni."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
