@@ -1,0 +1,157 @@
+{
+  "id": "b000043P",
+  "name": "Paradox",
+  "genres": [
+    "punk"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská punková skupina založená v lednu 1980. Jejími členy byli mimo jiné Peter „Koňýk“ Schredl a Jaroslav „Leďo“ Lederleitner. První veřejné vystoupení odehrála v březnu 1983; po posledním koncertu 3. dubna 1984 v Dome lodníkov se rozpadla a její členové založili Zónu A.",
+  "rok-od": 1980,
+  "rok-do": 1984,
+  "prvni koncert": "1983-03-19",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "História",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/historia.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik Paradoxu v lednu 1980, první veřejné vystoupení v březnu 1983, koncerty v letech 1983–1984, poslední koncert 3. 4. 1984 v Dome lodníkov a následný rozpad."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv obsahuje samostatnou sekci Paradox a chronologický seznam jeho koncertů v letech 1983–1984."
+    },
+    {
+      "id": "S3",
+      "title": "Britva mistra lazebníka – rozhovor se Zónou A",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/CLANKY/clanok21.html",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Potvrzuje založení Paradoxu v lednu 1980 a návaznost vzniku Zóny A na rozpad Paradoxu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
