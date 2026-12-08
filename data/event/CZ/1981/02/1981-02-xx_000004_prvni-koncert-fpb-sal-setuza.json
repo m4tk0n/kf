@@ -1,0 +1,129 @@
+{
+  "id": "000004",
+  "name": "První koncert F.P.B. – sál podniku Setuza",
+  "datum_od": "1981-02-xx",
+  "datum_do": "1981-02-xx",
+  "country": "CZ",
+  "city": "Ústí nad Labem",
+  "venue_id": "000003",
+  "band_ids": [
+    "000007"
+  ],
+  "tour_id": null,
+  "description": "První koncert skupiny F.P.B. se uskutečnil v únoru 1981 v sále podniku Setuza v Ústí nad Labem. Podle vzpomínky Miroslava Wanka nejprve vystoupila skupina Mikron; poté F.P.B. v rané dvojici Wanek–Růžička zahrála dvě skladby. Mikron je v této chvíli uveden jako součást programu, ale samostatný profil ani vazba účinkujícího zatím nejsou vytvořeny.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "F.P.B.",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/118-f-p-b/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Uvádí první koncert F.P.B. v únoru 1981 v Ústí nad Labem a cituje vzpomínku Miroslava Wanka."
+    },
+    {
+      "id": "S2",
+      "title": "Punk rock v Československu v období normalizácie",
+      "publisher": "Univerzita Palackého – Jakub Kročitý",
+      "url": "https://theses.cz/id/d3d0mo/Krocity_bakalarska_praca.pdf#page=46",
+      "accessed_at": "2026-12-08",
+      "type": "thesis",
+      "notes": "Str. 46 potvrzuje sál podniku Setuza v Ústí nad Labem; rok 1981, bez přesného měsíce."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1981-02",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Česká televize cituje vzpomínku Miroslava Wanka a uvádí únor 1981."
+    },
+    {
+      "date": "1981",
+      "precision": "year",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Diplomová práce potvrzuje rok 1981, ale neuvádí měsíc."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
