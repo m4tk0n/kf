@@ -1302,3 +1302,57 @@ Oficiální koncertní archiv MCH uvádí:
   - https://www.allaboutjazz.com/musicians/aki-takase
   - https://fsrecords.net/artists/aki-takase/
   - https://musicbase.net/cs/jazzperanto
+
+
+## Nový checkpoint – Zeměžluč a revize klubových archivů (1988–1989)
+
+Tento checkpoint rozšiřuje evidenci Zeměžluče jako samostatného účinkujícího. Dvě brněnské akce z dubna a května 1989 už byly v předchozí části výzkumu zachyceny v souvislosti s archivem Zóny A; zde se výslovně doplňuje Zeměžluč do billu, aby se při pozdějším skládání artist-event vazeb neztratila. Nejde o nové duplicitní eventy.
+
+### 17. 6. 1988 – Brno, klub Křenka: koncertní premiéra Zeměžluče
+- Zeměžluč odehrála první veřejný koncert 17. 6. 1988 v brněnské Křence společně se S.R.K. a Insanií.
+- Datum a společný bill potvrzuje retrospektivní biografie kapely na Bandzone a také tiskový text Full Moon z roku 2016; profil České televize potvrzuje premiéru v červnu 1988, ale neuvádí den.
+- Vést jako samostatný event se třemi účinkujícími; název klubu ponechat „Křenka“ (v některých zdrojích obecněji klub Křenová).
+- Zdroje:
+  - https://bandzone.cz/zemezluc?at=info&cd=1
+  - https://www.fullmoonzine.cz/zemezluc-a-resurgo-spolecne-na-turne/
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/
+
+### 16. 2. 1989 – Praha, Junior klub Na Chmelnici: Zeměžluč + Frontální porucha + „Mal. Náměstí“
+- Přepis dobového programu Junior klubu uvádí 16. 2. 1989 v 19:30 přesně tento bill: „Zeměžluč + Frontální porucha + Mal. Náměstí“.
+- Jde o event-level zpřesnění informace v profilu České televize, který vystoupení Zeměžluče na Chmelnici datuje pouze do února 1989.
+- Název třetího účinkujícího zachovat v původní zkrácené podobě „Mal. Náměstí“; nerozepisovat bez dalšího pramene.
+- Zdroje:
+  - https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=66
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/
+
+### 4. 4. 1989 – Brno, Klub mládeže Křenová: Zóna A + Zeměžluč + S.R.K.
+- Oficiální koncertní archiv Zóny A uvádí 4. 4. 1989, Brno, Klub mládeže Křenová, se Zeměžlučí a S.R.K. jako spoluúčinkujícími.
+- Retrospektivní vzpomínka účastníka popisuje společný koncert punkových/hardcore kapel v Křenové na začátku dubna 1989 a uvádí pořadí Zóna A, Zeměžluč, S.R.K. a Vzor 60.
+- Vzor 60 je doložen vzpomínkou, ale v krátkém výpisu oficiálního archivu Zóny A není uveden; bill zachovat s rozlišením zdrojů, nikoli sjednocovat bez poznámky.
+- Toto datum už bylo uvedeno v předchozím oddílu o českých koncertech Zóny A. Zde se pouze explicitně potvrzuje účast Zeměžluče.
+- Zdroje:
+  - https://www.zonaa.sk/koncerty.html
+  - https://www.punk.cz/index.asp?menu=623&pgf0=0&record=9896&tot0=120
+
+### 19. 5. 1989 – Brno-Tuřany: Zeměžluč + S.R.K. + Vzor 60 + Nicota a další
+- Oficiální archiv Zóny A uvádí 19. 5. 1989, Brno-Tuřany, a mezi spoluúčinkujícími Zeměžluč, S.R.K., Vzor 60 a Nicotu.
+- Report z koncertu „Brno – Tuřany – květen 1989“ uvádí širší bill Nicota, Velký Problém, Vzor 60, S.R.K., Zóna A a Zeměžluč a popisuje akci pořádanou klubem Křenová. Report neuvádí přesný den, proto datum 19. 5. přebírat z archivu Zóny A.
+- Kapelní biografie uvádí, že první demo Zeměžluče z března 1989 obsahovalo vedle studiových nahrávek také živé záznamy z Chmelnice a Tuřan. Tuřanský koncert z května 1989 je možným zdrojem tuřanského záznamu, ale bez kontroly nahrávky nelze tuto identifikaci považovat za prokázanou.
+- Toto datum už bylo uvedeno v předchozím oddílu o českých koncertech Zóny A. Zde se pouze explicitně potvrzuje účast Zeměžluče a doplňuje druhý pramen s bill-em.
+- Zdroje:
+  - https://www.zonaa.sk/koncerty.html
+  - https://www.punk.cz/index.asp?menu=3&record=10960
+  - https://bandzone.cz/zemezluc?at=info&cd=1
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/
+
+### Otevřené stopy Zeměžluče
+- Česká televize uvádí vystoupení Zeměžluče se slovenskými punkovými kapelami v Bratislavě v létě 1989, ale zatím není znám přesný den, klub ani úplný bill. Nezakládat přesný event bez dalšího pramene.
+- Stejný profil uvádí koncerty v Brně-Tuřanech, Okarci, Jihlavě a Svitavách, většinou s Vzorem 60; přesná data těchto akcí zůstávají otevřená.
+- Další dohledávání vést přes klub Křenová, dobové fanziny, plakáty a koncertní archivy Vzoru 60, S.R.K. a Zóny A.
+- Zdroj:
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/
+
+### Metodická poznámka k auditu klubů
+- Program Junior klubu Na Chmelnici z roku 1989 v akademické práci obsahuje tabulkový přepis jednotlivých akcí včetně data, času, názvu programu a návštěvnosti. Při dalším průchodu jej porovnávat s již uloženými eventy; tento checkpoint přidává konkrétní chybějící položku 16. 2. 1989 se Zeměžlučí, nikoli celý znovu opsaný program.
+- Zdroj programu:
+  - https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=66
