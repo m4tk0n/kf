@@ -1,0 +1,221 @@
+{
+  "id": "000233",
+  "name": "Mírový koncert Olofa Palmeho – Lochotín",
+  "datum_od": "1987-09-15",
+  "datum_do": "1987-09-15",
+  "country": "CZ",
+  "city": "Plzeň",
+  "venue_id": null,
+  "band_ids": [
+    "000095"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "H.R.B.",
+      "status": "performed",
+      "notes": "Místní bluegrassová skupina zahájila koncert; podle rekonstrukce Radka Diestlera odehrála přibližně dvacetiminutový blok."
+    },
+    {
+      "name": "Die Toten Hosen",
+      "band_id": "000095",
+      "status": "performed",
+      "notes": "Západoněmecká punková kapela; její vystoupení je doloženo také samostatným koncertním archivem."
+    },
+    {
+      "name": "No. 55",
+      "status": "performed",
+      "notes": "Východoněmecká skupina (v některých zdrojích zapsána jako NO 55); vystoupila po Die Toten Hosen."
+    },
+    {
+      "name": "Michal David & Allegro",
+      "status": "performed",
+      "notes": "Michal David vystoupil se skupinou Allegro; po dvou skladbách musel kvůli reakcím publika odejít z pódia."
+    },
+    {
+      "name": "Einstürzende Neubauten",
+      "status": "announced_cancelled",
+      "notes": "Byli ohlášeni v programu, ale podle archivního zdroje a koncertní chronologie jejich vystoupení zrušil policejní zásah; kapela byla vyhoštěna."
+    },
+    {
+      "name": "Haindling",
+      "status": "announced_unverified",
+      "notes": "Uváděni v plánovaném programu; dostupné zdroje neprokazují, že skutečně vystoupili."
+    },
+    {
+      "name": "Stromboli",
+      "status": "announced_unverified",
+      "notes": "Uváděni v plánovaném programu; skutečné vystoupení v průběhu přerušené akce není potvrzeno."
+    },
+    {
+      "name": "Dalibor Janda",
+      "status": "announced_unverified",
+      "notes": "Uváděn v plánovaném programu; skutečné vystoupení není v použitých zdrojích potvrzeno."
+    },
+    {
+      "name": "Miroslav Žbirka",
+      "status": "withdrawn_before_event",
+      "notes": "Podle rekonstrukce Radka Diestlera z programu před začátkem koncertu vypadl."
+    },
+    {
+      "name": "COP",
+      "status": "withdrawn_before_event",
+      "notes": "Plzeňská bluegrassová skupina podle rekonstrukce Radka Diestlera z programu před začátkem koncertu vypadla."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Festival v Lochotíně očima X. správy SNB",
+      "publisher": "Archiv bezpečnostních složek",
+      "url": "https://www.abscr.cz/archivalie/festival-v-lochotine-ocima-x-spravy-snb/",
+      "accessed_at": "2026-12-08",
+      "type": "official_archive",
+      "notes": "Potvrzuje datum 15. 9. 1987, místo Plzeň-Lochotín, účast Die Toten Hosen a plánované vystoupení Einstürzende Neubauten a Michala Davida s Allegro; popisuje policejní zásah."
+    },
+    {
+      "id": "S2",
+      "title": "Na takovou kulturu tady zvyklí nejsme",
+      "publisher": "Muzikus – Radek Diestler",
+      "url": "https://www.muzikus.cz/publicistika/Na-takovou-kulturu-tady-zvykli-nejsme-Mirovy-koncertu-Olofa-Palmeho-15-9-1987-Plzen-Lochotin~09~cervenec~2002/",
+      "accessed_at": "2026-12-08",
+      "type": "concert_reconstruction",
+      "notes": "Podrobná rekonstrukce průběhu a soupisu účinkujících: H.R.B., Die Toten Hosen, No.55 a Michal David; uvádí také změny před koncertem a další ohlášené účinkující."
+    },
+    {
+      "id": "S3",
+      "title": "Die Toten Hosen live in Pilsen, Amphitheater Lochotín am 15.09.1987",
+      "publisher": "Die Toten Hosen – DTH-DTA Archiv",
+      "url": "https://www.dth-dta.de/de/1982-1990/tour/ein-bunter-abend-fuer-eine-schwarze-republik/1987-09-15-pilsen-amphitheater-lochotin",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Koncertní archiv Die Toten Hosen potvrzuje skutečné vystoupení v Plzni 15. 9. 1987."
+    },
+    {
+      "id": "S4",
+      "title": "Die Toten Hosen Disco in Moskau",
+      "publisher": "Radio Prague International",
+      "url": "https://deutsch.radio.cz/node/8761464/o-poradu",
+      "accessed_at": "2026-12-08",
+      "type": "radio_history",
+      "notes": "Rekapituluje pořadí programu: bluegrassová skupina, Die Toten Hosen, NO 55, Michal David; uvádí plánované Einstürzende Neubauten, Haindling, Stromboli a Dalibora Jandu."
+    },
+    {
+      "id": "S5",
+      "title": "Historie amfiteátru",
+      "publisher": "Zoo Plzeň",
+      "url": "https://zooplzen.cz/o-nas/amfiteatr/historie-amfiteatru/",
+      "accessed_at": "2026-12-08",
+      "type": "official_venue_history",
+      "notes": "Potvrzuje Mírový koncert Olofa Palmeho v amfiteátru Lochotín dne 15. 9. 1987 a účast Die Toten Hosen, Einstürzende Neubauten, Stromboli a Michala Davida."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1987-09-15",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "notes": "Datum potvrzeno Archivem bezpečnostních složek, rekonstrukcí Radka Diestlera, archivem Die Toten Hosen a historií amfiteátru Zoo Plzeň."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S5"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
