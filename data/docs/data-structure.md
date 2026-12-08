@@ -4,11 +4,12 @@ Tento dokument zachycuje dosud schválená pravidla ukládání dat K&F. Cesty j
 
 ## Společná pravidla ID
 
-- Entity mají vlastní číselné řady: band/účinkující (`b`), event (`e`), venue (`v`) a tour (`t`).
-- ID má vždy přesně šest číslic.
-- `000000` je rezervováno pro ukázkový záznam (`example`).
-- První běžný záznam každé entity má ID `000001`.
-- ID je identifikátor entity; název souboru je pouze její čitelná část.
+- Entity mají vlastní prefixy a číselné řady: band/účinkující (`b`), event (`e`), venue (`v`) a tour (`t`).
+- Úplné ID má tvar `{prefix}{šestimístné pořadové číslo}{skupinový znak}`. Například `b000107#`.
+- Poslední znak je první znak názvu entity převedený na velké písmeno a normalizovaný bez diakritiky; pokud název začíná číslicí nebo jiným znakem mimo A–Z, použije se `#`.
+- `000000` je rezervováno pro ukázkový záznam (`example`); i ukázkové ID obsahuje prefix a skupinový znak, například `b000000E`.
+- První běžný záznam každé entity má pořadové číslo `000001`.
+- Úplné ID se ukládá jako řetězec a používá se beze změny v JSON, indexech, názvech souborů i ve všech vzájemných odkazech.
 
 ## Rozdělení údajů mezi JSON a MySQL
 
@@ -16,7 +17,7 @@ K&F používá kombinovaný model: **JSON obsahuje úplné informace o entitách
 
 Při návrhu JSON je nutné dodržovat tato pravidla:
 
-- **Stabilní identifikátory:** každá entita má vlastní jednoznačné ID. V JSON se ID ukládá jako řetězec přesně šesti číslic, aby zůstaly zachované úvodní nuly (například `"000001"`).
+- **Stabilní identifikátory:** každá entita má vlastní jednoznačné ID. V JSON se úplné ID ukládá jako řetězec ve tvaru prefix + šest číslic + skupinový znak (například `"b000001H"`).
 - **Jednoznačné vazby:** vztahy mezi entitami se zapisují pomocí ID, nikdy pouze pomocí názvu.
 - **Samostatné atributy:** každá informace má vlastní pojmenované pole. Neslučovat různé údaje do jednoho textu, pokud mají být samostatně zpracovatelné.
 - **Stabilní datové typy:** stejné pole má ve všech souborech stejný typ. Používat řetězce, čísla, boolean, `null` a JSON pole podle významu údaje.
@@ -45,7 +46,7 @@ Při vytváření nebo úpravě JSON struktury se musí rozlišovat, která pole
 
 ### Identifikátory při přenosu do MySQL
 
-JSON používá vlastní šestimístná textová ID. Aktuální SQL tabulky používají u hlavních entit celočíselná `AUTO_INCREMENT` ID. Převod proto musí mít jednoznačný způsob mapování JSON ID na databázová ID; nesmí se předpokládat, že jde automaticky o totožné identifikátory. Při importu je nutné zachovat možnost dohledat původní JSON záznam.
+JSON používá vlastní textová ID ve tvaru prefix + šestimístné pořadové číslo + skupinový znak. Aktuální SQL tabulky používají u hlavních entit celočíselná `AUTO_INCREMENT` ID. Převod proto musí mít jednoznačný způsob mapování JSON ID na databázová ID; nesmí se předpokládat, že jde automaticky o totožné identifikátory. Při importu je nutné zachovat možnost dohledat původní JSON záznam.
 
 Cílem je, aby MySQL obsahovala efektivní základní data pro chod aplikace a JSON zůstal úplným zdrojem detailních informací.
 
@@ -145,8 +146,8 @@ band/{iso2}/{skupina}/{id}_{nazev}.json
 Příklad:
 
 ```text
-band/CZ/S/000001_sps.json
-band/CZ/#/000002_111-pivni-perut.json
+band/CZ/S/b000001S_sps.json
+band/CZ/#/b000002#_111-pivni-perut.json
 ```
 
 ### Rozlišení kapel se stejným názvem
@@ -189,7 +190,7 @@ Používá stejná pravidla země, skupiny A–Z a skupiny `#` jako band.
 Příklad:
 
 ```text
-venue/CZ/O/000001_o2-arena.json
+venue/CZ/O/v000001O_o2-arena.json
 ```
 
 ## Event – akce
@@ -204,10 +205,10 @@ ID je povinné i při známém kompletním datu. Neznámé části data se zapis
 
 | Známá část data | Cesta |
 |---|---|
-| Rok, měsíc a den | `event/CZ/2026/05/2026-05-15_000001_nazev.json` |
-| Rok a měsíc | `event/CZ/2026/05/2026-05-xx_000001_nazev.json` |
-| Pouze rok | `event/CZ/2026/xx/2026-xx-xx_000001_nazev.json` |
-| Datum neznámé | `event/CZ/xxxx/xxxx-xx-xx_000001_nazev.json` |
+| Rok, měsíc a den | `event/CZ/2026/05/2026-05-15_e000001N_nazev.json` |
+| Rok a měsíc | `event/CZ/2026/05/2026-05-xx_e000001N_nazev.json` |
+| Pouze rok | `event/CZ/2026/xx/2026-xx-xx_e000001N_nazev.json` |
+| Datum neznámé | `event/CZ/xxxx/xxxx-xx-xx_e000001N_nazev.json` |
 
 ## Tour – turné
 
@@ -220,11 +221,11 @@ index/indext_{yyyy}.json
 ```
 
 Rok v názvu indexu je rok, kdy turné začalo. Každá položka indexu obsahuje:
-- ID turné,
+- úplné ID turné,
 - název turné,
-- seznam zastávek jako ID akcí (`event`).
+- seznam zastávek jako úplná ID akcí (`event`).
 
-Zastávky jsou tedy odkazy na event ID, nikoliv přímo na venue. Každá akce samostatně uchovává vazby na účinkující a místo konání.
+Zastávky jsou tedy odkazy na event úplná ID, nikoliv přímo na venue. Každá akce samostatně uchovává vazby na účinkující a místo konání.
 
 ## Indexy
 
@@ -234,7 +235,7 @@ Běžné položky indexů band, event a venue mají tvar:
 
 ```json
 {
-  "id": "000001",
+  "id": "b000001N",
   "nazev": "Název záznamu"
 }
 ```
@@ -243,9 +244,9 @@ Položka indexu turné navíc obsahuje zastávky jako seznam ID akcí:
 
 ```json
 {
-  "id": "000001",
+  "id": "t000001N",
   "nazev": "Název turné",
-  "zastavky": ["000101", "000102"]
+  "zastavky": ["e000101A", "e000102B"]
 }
 ```
 
