@@ -1,0 +1,130 @@
+{
+  "id": "b000037N",
+  "name": "No Use For A Name",
+  "genres": [
+    "punk rock",
+    "skate punk",
+    "melodic hardcore"
+  ],
+  "country": "US",
+  "city": "San Jose",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Americká punkrocková skupina ze San Jose v Kalifornii, založená v roce 1987. V Praze vystoupila 5. července 1992; koncertní databáze uvádí vystoupení společně s Rorschach a President Fetch. Zkratka názvu je NUFAN.",
+  "rok-od": 1987,
+  "rok-do": 2012,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "No Use For A Name – koncertní historie 1992",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/bands/no-use-for-a-name?year=1992",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Profil uvádí původ v San Jose, Kalifornii, vznik v roce 1987 a koncert v Praze 5. 7. 1992."
+    },
+    {
+      "id": "S2",
+      "title": "No Use For A Name – Praha 5. 7. 1992",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/venues/roxy-bc8bfbde-af26-48a6-8704-115e91a0a227?year=1992",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Uvádí No Use For A Name, Rorschach a President Fetch v Roxy v Praze 5. 7. 1992."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
