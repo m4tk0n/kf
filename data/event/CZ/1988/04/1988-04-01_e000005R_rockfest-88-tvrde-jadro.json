@@ -8,7 +8,9 @@
   "venue_id": "v000002P",
   "band_ids": [
     "b000001H",
-    "b000022Z"
+    "b000022Z",
+    "b000011V",
+    "b000013T"
   ],
   "tour_id": null,
   "date_claims": [
@@ -167,6 +169,18 @@
       "verified": true,
       "source_ids": [
         "S10"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
       ]
     }
   }
