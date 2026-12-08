@@ -1,0 +1,129 @@
+{
+  "id": "b000003A",
+  "name": "Antitma 16",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská školní punková skupina založená v říjnu 1978. První neoficiální koncert odehrála v červnu 1979; v listopadu 1979 vystoupila na 9. Pražských jazzových dnech. V roce 1980 se její další vývoj odklonil od punku a sestava se změnila.",
+  "rok-od": 1978,
+  "rok-do": 1980,
+  "prvni koncert": "1979-06",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Antitma 16",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5543",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil uvádí vznik, první koncert, Prahu a vystoupení na 9. Pražských jazzových dnech."
+    },
+    {
+      "id": "S2",
+      "title": "Kmeny 0 – Punk",
+      "publisher": "Punk.cz / Kmeny",
+      "url": "https://www.punk.cz/data/USR_120_NOVY/KMENY0_A_F_Punk.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "book_chapter",
+      "notes": "Historický kontext českého punku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
