@@ -1,0 +1,264 @@
+{
+  "id": "000023",
+  "name": "Koncert Dilemma In Cinema, Totální nasazení, Vipýchaná fčela a zakázanÝovoce",
+  "datum_od": "2012-03-24",
+  "datum_do": "2012-03-24",
+  "country": "CZ",
+  "city": "Stříbro",
+  "venue_id": "000010",
+  "band_ids": [
+    "000063",
+    "000064",
+    "000062",
+    "000065"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Dilemma In Cinema – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=2925",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí 24. 3. 2012 ve Stříbře, Rock Star, line-up Dilemma In Cinema, Totální nasazení, Vipýchaná fčela a zakázanÝovoce; začátek 20:00."
+    },
+    {
+      "id": "S2",
+      "title": "Totální nasazení – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=748",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Nezávisle uvádí stejný koncert 24. 3. 2012 ve Stříbře."
+    },
+    {
+      "id": "S3",
+      "title": "Vipýchaná fčela – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=30",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Nezávisle uvádí stejný koncert 24. 3. 2012 ve Stříbře."
+    },
+    {
+      "id": "S4",
+      "title": "zakázanÝovoce – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=1326",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Čtvrtý nezávislý záznam téhož koncertu 24. 3. 2012 v Rock Star ve Stříbře."
+    },
+    {
+      "id": "S5",
+      "title": "Rock Star (Stříbro) – archiv míst",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/mista.php?detail=171",
+      "accessed_at": "2026-12-08",
+      "type": "venue_archive",
+      "notes": "Potvrzuje klub Rock Star ve Stříbře a stejný koncert 24. 3. 2012."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/0/source_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    }
+  },
+  "date_claims": [
+    {
+      "date": "2012-03-24",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "notes": "Čtyři kapelové archivy a archiv místa shodně uvádějí datum, místo i line-up."
+    }
+  ]
+}
