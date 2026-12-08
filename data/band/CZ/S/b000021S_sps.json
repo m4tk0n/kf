@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková skupina Snížená pracovní schopnost (S.P.S.) vznikla v roce 1988. Její počátky souvisejí s metalovou skupinou Megawatt; zakládajícími členy byli Zdeněk Růžička a Jiří Šebek, sestavu doplnili bubeník Karel Zelenka a baskytarista Lukáš „Brouk“ Brouček. Kapelu postihovaly dobové restrikce proti nové vlně; na jaře 1989 absolvovala obvodní kolo Rockfestu, ale do hlavní soutěže nepostoupila kvůli nepřípustným textům. V roce 1989 pořídila demo Odplata (údaj z retrospektivní časové osy, dosud bez ověření fyzickým exemplářem). První album Jsme v hajzlu natočila v roce 1991. Kapela sama svůj styl označovala jako „bigbeat punk“.",
+  "description": "Pražská punková skupina Snížená pracovní schopnost (S.P.S.) vznikla v roce 1988. Její počátky souvisejí s metalovou skupinou Megawatt; zakládajícími členy byli Zdeněk Růžička a Jiří Šebek, sestavu doplnili bubeník Karel Zelenka a baskytarista Lukáš „Brouk“ Brouček. Kapelu postihovaly dobové restrikce proti nové vlně; na jaře 1989 absolvovala obvodní kolo Rockfestu, ale do hlavní soutěže nepostoupila kvůli nepřípustným textům. V roce 1989 pořídila demo Odplata, později doložené i reedicí na CDr v roce 2006. V roce 1990 nahrála pro kompilaci Epidemie tři skladby ve studiu Citron v Ostravě. Album Jsme v hajzlu bylo nahráno v prosinci 1991, ale vydáno až v roce 1992 na LP, MC a CD. Kapela sama svůj styl označovala jako „bigbeat punk“.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": "1988-11",
@@ -23,12 +23,27 @@
     {
       "rok": 1989,
       "nazev": "Odplata",
-      "nosic": "MC (demo; vydání Black Hand podle retrospektivní diskografické evidence, fyzický exemplář zatím neověřen)"
+      "nosic": "demo; původní MC (Black Hand); pozdější CDr reedice ANK, 2006"
     },
     {
-      "rok": 1991,
+      "rok": 1990,
+      "nazev": "Epidemie",
+      "nosic": "kompilační album; LP a MC, Multisonic; skladby S.P.S. Ruská, Svoboda, Máma"
+    },
+    {
+      "rok": 1992,
       "nazev": "Jsme v hajzlu",
-      "nosic": "album; vydavatel Globus"
+      "nosic": "LP, MC a CD, Globus International; nahráno v prosinci 1991, studio Ekop, Děčín"
+    },
+    {
+      "rok": 1993,
+      "nazev": "Podivný dědictví",
+      "nosic": "MC a CD, ANK; nahráno 26. 1.–5. 2. 1993, studio Citron, Ostrava"
+    },
+    {
+      "rok": 1995,
+      "nazev": "God save the President",
+      "nosic": "CD, ANK; nahráno ve studiu Lumeco, Praha"
     }
   ],
   "sources": [
@@ -67,6 +82,15 @@
       "accessed_at": "2026-12-09",
       "type": "band_timeline",
       "notes": "Retrospektivní kapelní timeline uvádí vznik v roce 1988, demo Odplata v roce 1989, účast na Rockfestu a pozdější album God Save the President (1995). Jde o doplňkový zdroj; u dema Odplata je vhodné dohledat fyzickou kazetu či dobový katalog."
+    },
+    {
+      "id": "S5",
+      "title": "S.P.S. – detailní encyklopedický profil a záznamy nahrávek",
+      "publisher": "Projekt Punk – Encyklopedie československé alternativní scény 1968–1993",
+      "url": "https://www.projektpunk.cz/online/SPS",
+      "accessed_at": "2026-12-09",
+      "type": "music_research_database",
+      "notes": "Detailní záznamy dochovaných nahrávek a jednotlivých vydání. Uvádí Odplata (1989/2006), Epidemie (1990, kompilace; LP a MC Multisonic; nahráno 28. 5.–8. 6. 1990 ve studiu Citron v Ostravě), Jsme v hajzlu (nahráno v prosinci 1991 ve studiu Ekop v Děčíně; LP/MC/CD Globus International 1992), Podivný dědictví (nahráno 26. 1.–5. 2. 1993 ve studiu Citron v Ostravě; MC/CD ANK 1993) a God save the President (nahráno 1995 v pražském studiu Lumeco; CD ANK 1995). Upozorňuje také na textový rozdíl u skladby Máma na albu Jsme v hajzlu: poslední verš první sloky byl vypuštěn; zdroj nedokáže rozhodnout, zda šlo o zásah vydavatele nebo autocenzuru."
     }
   ],
   "field_verification": {
@@ -127,7 +151,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -156,47 +181,50 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/diskografie/0/rok": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/diskografie/0/nazev": {
       "verified": true,
       "source_ids": [
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/diskografie/0/nosic": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/diskografie/1/rok": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S5"
       ]
     },
     "/diskografie/1/nazev": {
       "verified": true,
       "source_ids": [
-        "S3",
-        "S4"
+        "S5"
       ]
     },
     "/diskografie/1/nosic": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S5"
       ]
     },
     "/sources": {
@@ -205,7 +233,62 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
