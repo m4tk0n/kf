@@ -2937,3 +2937,50 @@ Aktualizováno: 2026-12-08.
 - Venue: 8 (ID 000001–000008)
 - Turné: 0
 - Čítače a indexy byly aktualizovány.
+
+
+## Importní dávka – punk.cz a mezinárodní koncertní vazby (2026-12-08)
+
+Tato část zachycuje zápisy provedené do aktuálního katalogu po kontrole skutečných souborů a čítačů v repozitáři. Starší počty a identifikátory uvedené výše jsou historické kontrolní body; aktuální autoritativní stav určují JSON soubory, indexy a `data/counters.json`.
+
+### Nově založené profily kapel
+
+- Antitma 16 — `b000003A`, Praha; vznik 1978, první neoficiální koncert červen 1979.
+- Energie G — `b000004E`, Praha; vznik 1979, konec 1981.
+- Extempore — `b000005E`, Praha; alternativní skupina s doloženým punkovým programem v únoru 1979. Zařazena jako související historická entita, nikoli jako čistě punková kapela.
+- The Ex — `b000006T`, Nizozemsko, Amsterdam; zahraniční post-punková skupina s doloženými koncerty v Brně a Křepicích v dubnu a květnu 1987.
+- F.P.B. — `b000007F`, Teplice; založena 1980, aktivní punková etapa do 1987.
+- Šanov 1 — `b000008S`, Teplice; založen 1987, první koncert listopad 1987.
+- MCH Band — `b000009M`, Praha; alternativní/experimentální skupina, zahrnuta kvůli doloženým společným akcím se Šanovem a zahraničním koncertům.
+- Trybuna Brudu — `b000010T`, Polsko, Raszyn; hardcore-punková skupina aktivní 1985–1990.
+
+### Nová místa konání
+
+- U Zábranských — `v000004U`, Praha, Karlín; sál hospody.
+- Stodola Blanky Šimoníčkové — `v000005S`, Křepice; místo koncertu The Ex 1. 5. 1987.
+
+### Nově založené koncertní záznamy
+
+- **23. 2. 1979 – Punkový program Extempore u Zábranských, Praha.** Přesný den a místo uvádí Kmeny 0.
+- **Listopad 1979 – 9. Pražské jazzové dny.** Doložena účast Antitmy 16 a Energie G; přesný den a konkrétní sál nejsou známy.
+- **13.–17. 8. 1985 – Jarocin, Polsko.** F.P.B. vystoupili na festivalu; den jejich konkrétního setu není doložen. Datum v eventu představuje rozsah festivalu.
+- **30. 4. 1987 – The Ex, Brno.** Zapsáno jako event `e000011K` na základě oficiálního koncertního archivu The Ex. Archivní zápis místa „Ks Sezepka“ není spolehlivě identifikován; `venue_id` zůstává `null`. Nezaměňovat automaticky za klub Šelepka.
+- **1. 5. 1987 – The Ex, Křepice.** Potvrzeno svědectvím a archivními popisky Paměti národa i oficiálním koncertním archivem The Ex; místo ve stodole Blanky Šimoníčkové.
+- **Duben 1988 – MCH Band, Varšava.** Tajné vystoupení s francouzsko-nizozemskou skupinou Encore + Grande; přesný den a venue neznámé.
+- **23. 9. 1989 – Trybuna Brudu, Orlová.** Dobový fanzin popisuje polskou kapelu jako první vystupující na neoficiálním koncertě v zahradě; přesná adresa ani totožnost zahrady nejsou známy. Další místní kapely budou přidávány až po ověření jejich identity a skutečné účasti.
+- **5. 11. 1989 – Festival nezávislé československé kultury, Wrocław, Polsko.** Oficiální archiv MCH Bandu dokládá společné vystoupení MCH Bandu a Šanova 1.
+- **2. 12. 1989 – Permutant ’89, Kodaň, Dánsko.** Oficiální archiv MCH Bandu uvádí první západní vystoupení skupiny v prostoru Den Gra Hall v Christianii.
+
+### Zahraniční koncertní stopy, zatím bez samostatného eventu
+
+- F.P.B. odehráli několik koncertů ve východním Berlíně; ČT Bigbít neuvádí přesná data ani kluby. Zatím evidováno pouze jako výzkumná stopa.
+- Šanov 1 vystoupil v polském Zhořelci a Berlíně. ČT Bigbít potvrzuje města, ale ne data; jednotlivé eventy zatím nebyly vytvořeny.
+- U dalších zahraničních koncertů českých a slovenských kapel je nutné dohledávat konkrétní data a místa, zejména přes oficiální koncertní archivy, fanziny a dobové programy.
+
+### Stav aktuálního katalogu po dávce
+
+- Kapely: 10 (`b000001H` až `b000010T`; číselná řada obsahuje také zahraniční kapely).
+- Eventy: 16 (`e000001V` až `e000016P`).
+- Venue: 5.
+- Turné: 0.
+- Čítače a indexy byly aktualizovány. U všech nových eventů jsou zachovány zdroje, přesnost datace a neověřené údaje; ID v JSON, názvech souborů a indexech používají úplný formát včetně prefixu a koncového skupinového znaku.
