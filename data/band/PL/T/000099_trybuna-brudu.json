@@ -1,0 +1,117 @@
+{
+  "id": "000099",
+  "name": "Trybuna Brudu",
+  "genres": [
+    "punk",
+    "hardcore punk"
+  ],
+  "country": "PL",
+  "city": "Raszyn",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Polská punková a hardcorepunková skupina z Raszyna u Varšavy, aktivní přibližně v letech 1986–1990. Vznikla z kapely Agonia. V Československu vystoupila 23. září 1989 na neoficiální akci v Orlové; její vystoupení je doloženo dobovým reportem v samizdatovém časopise Mašurkovské podzemné.",
+  "rok-od": 1986,
+  "rok-do": 1990,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Trybuna Brudu (Trybuna B., T. Brudu)",
+      "publisher": "Uliczny Opryszek",
+      "url": "https://www.ulicznyopryszek.pl/opryszek/readarticle.php?article_id=64",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí vznik Trybuny Brudu po Agonii v roce 1986 a její působení do roku 1990."
+    },
+    {
+      "id": "S2",
+      "title": "Kiedyś to grali! #156 – Agonia / Trybuna Brudu",
+      "publisher": "Punkowa Strona",
+      "url": "https://punkowastrona.wordpress.com/2023/02/15/kiedys-to-grali-156-agonia-trybuna-brudu/",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Doplňuje původ kapely v Raszyně, přechod od Agonie k Trybuně Brudu a stylové zařazení mezi punk a hardcore punk."
+    },
+    {
+      "id": "S3",
+      "title": "Orlová 1989 – místo koncertu policejní fraška",
+      "publisher": "Mašurkovské podzemné 7/89 – Scriptum",
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=53",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source",
+      "notes": "Dobový report z 23. 9. 1989 popisuje vystoupení polské punkové skupiny Trybuna Brudu v Orlové."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
