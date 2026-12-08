@@ -14,10 +14,10 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Teplická punková skupina F.P.B. (Fourth Price Band, Čtvrtá cenová skupina) vznikla v prosinci 1980 kolem Miroslava Wanka a Petra Růžičky. V první sestavě hráli Miroslav Wanek, Romek Hanzlík a Milan Nový. První koncert se konal v únoru 1981 v sále podniku Setuza v Ústí nad Labem; po skupině Mikron zde F.P.B. zahrála dvě skladby. V roce 1985 kapela vystoupila mimo jiné na Punkovém parníku a ve Staré Lysé. Wanek a Hanzlík odešli v roce 1986 k Už jsme doma; Wanek ještě odehrál s F.P.B. první Rockfest v Praze v roce 1986 a po něm oznámil definitivní odchod. Následně manažer Petr Růžička doplnil sestavu kolem Milana Nového o Radovana Uhlíře a Kamila Krůtu. Tato podoba F.P.B. pokračovala do roku 1987, kdy kapela skončila. Personálně a organizačně je F.P.B. důležitá pro vznik Šanov 1: Petr Růžička se po konci F.P.B. začal věnovat Šanovu 1 a přivedl do něj Radovana Uhlíře. Koncertní archiv S.A.S. dokládá, že název F.P.B. byl znovu uveden v line-upu akce v Plzni-Božkově 25. 5. 2019; zatím není ověřeno, zda šlo o původní sestavu, reunion nebo tribute projekt.",
+  "description": "Punková a alternativní skupina F.P.B. (Fourth Price Band, Čtvrtá cenová skupina) vznikla podle vzpomínky Miroslava Wanka v Dubí na podzim 1979; jiné přehledy kladou vznik do roku 1980. První koncert první sestavy se podle Wanka konal na podzim 1980 v sále podniku Setuza v Ústí nad Labem, kde před F.P.B. zahrál Mikron. ČT Bigbít naproti tomu uvádí únor 1981; datum prvního koncertu je proto v databázi vedeno jako rozporné. Hlavní sestavu nejplodnějšího období tvořili Miroslav Wanek (baskytara, zpěv), Romek Hanzlík (kytara) a Milan Nový (bicí). V červenci 1985 Wanek začal spolupracovat s Už jsme doma nejprve jako host, poté několik měsíců působil v obou skupinách současně. Definitivně F.P.B. opustil po dalším koncertu ve Staré Lysé, po období společného vystupování včetně Rockfestu. Milan Nový a manažer Petr Růžička následně pokračovali pod názvem F.P.B. s novými hudebníky; zdroje se rozcházejí v dataci konce této pozdější sestavy (1987 versus po roce 1990/1991). Část hudebníků přešla do Šanov 1. Koncertní archiv S.A.S. uvádí F.P.B. také v line-upu akce v Plzni-Božkově 25. 5. 2019; totožnost tehdejšího projektu s původní sestavou není ověřena.",
   "rok-od": 1980,
   "rok-do": 1987,
-  "prvni koncert": "1981-02-xx",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -84,6 +84,15 @@
       "accessed_at": "2026-12-08",
       "type": "academic_study",
       "notes": "Popisuje odchod Wanka a Hanzlíka k Už jsme doma v roce 1986, následné doplnění F.P.B. o Radka Uhlíře a Kamila Krůtu a pokračování skupiny do roku 1987."
+    },
+    {
+      "id": "S9",
+      "title": "Míra Wanek z Už jsme doma: Z Teplic přes Bohnice až do tajných studií The Residents",
+      "publisher": "Headliner",
+      "url": "https://news.headliner.cz/novinky/serial-divny-lidi-mira-wanek-vydrzim-dal-s-uz-jsme-doma",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Rozhovor z 29. 10. 2023 s Miroslavem Wankem: F.P.B. podle něj vznikli na podzim 1979 v Dubí, první koncert první sestavy proběhl na podzim 1980 v Setuze; popisuje sestavu s Petrem Kurandou a Romkem Hanzlíkem, rozkol v roce 1985, Wanekovo souběžné působení v obou kapelách a definitivní odchod po koncertu ve Staré Lysé."
     }
   ],
   "field_verification": {
@@ -155,7 +164,8 @@
         "S2",
         "S3",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -163,7 +173,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S9"
       ]
     },
     "/rok-do": {
@@ -174,9 +185,10 @@
       ]
     },
     "/prvni koncert": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S9"
       ]
     },
     "/email": {
@@ -220,7 +232,8 @@
         "S4",
         "S5",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     }
   }
