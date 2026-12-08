@@ -36,7 +36,7 @@
       "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf#page=9",
       "accessed_at": "2026-12-08",
       "type": "contemporary_samizdat_fanzine",
-      "notes": "Dobový report popisuje koncert Kosa z nosa, Mladých rozletů a Lord Alex. Lord Alex označuje jako skupinu, která již veřejně hrála třikrát, a zmiňuje tři debutující kapely. Samotný text v dostupném výňatku Pokrytce nejmenuje; jejich účast potvrzuje pozdější historie Lord Alex. Tištěné datum 30.8.86 je v rozporu s uvedeným úterým a kontextem čísla z roku 1988."
+      "notes": "Dobový report výslovně jmenuje Kosa z nosa, Mladé rozlety, Lord Alex a následně Pokrytce; popisuje jejich vystoupení po několika přídavcích Lord Alex. Tištěné datum 30.8.86 je v rozporu s uvedeným úterým a kontextem čísla z roku 1988. Samotný report neuvádí název klubu ani výslovně rok koncertu."
     },
     {
       "id": "S3",
@@ -152,6 +152,15 @@
     "/diskografie": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
   }
 }
