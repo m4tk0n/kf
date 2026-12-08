@@ -7,7 +7,8 @@
   "city": null,
   "venue_id": null,
   "band_ids": [
-    "b000012P"
+    "b000012P",
+    "b000011V"
   ],
   "tour_id": null,
   "sources": [
@@ -28,6 +29,15 @@
       "accessed_at": "2026-12-08",
       "type": "article",
       "notes": "Uvádí přesné datum 11. srpna 1984 a místo České Meziříčí; jiné historické přehledy uvádějí Velké Meziříčí, proto město v katalogu zůstává nevyplněné."
+    },
+    {
+      "id": "S3",
+      "title": "Plexis – koncertní přehled",
+      "publisher": "Plexis (oficiální archiv)",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí 11. 8. 1984 České Meziříčí – první koncert Plexis a mezi účinkujícími také Visací zámek."
     }
   ],
   "date_claims": [
@@ -136,6 +146,12 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
