@@ -1,0 +1,82 @@
+{
+  "id": "v000005S",
+  "name": "Stodola Blanky Šimoníčkové",
+  "country": "CZ",
+  "city": "Křepice",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Stodola v Křepicích u Brna, kde 1. května 1987 vystoupila nizozemská skupina The Ex.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ivan Bačina – archivní fotografie a popisky",
+      "publisher": "Paměť národa",
+      "url": "https://www.pametnaroda.cz/en/bacina-ivan-1964?clipId=310840",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Paměť národa uvádí koncert The Ex ve stodole Blanky Šimoníčkové v Křepicích 1. května 1987."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
