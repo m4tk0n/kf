@@ -8,7 +8,8 @@
   "venue_id": "v000055Z",
   "band_ids": [
     "b000022Z",
-    "b000045L"
+    "b000045L",
+    "b000047M"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +21,24 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1989-10-06, Praha, Žofín. Akce Punkeden; hosté Tři sestry, Plexis, Telex, Lord Alex, Spray a další."
+    },
+    {
+      "id": "S2",
+      "title": "Historie 1988–1992",
+      "publisher": "Našrot – oficiální historie kapely",
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "V části říjen 1989 uvádí Mladé rozlety mezi kapelami vystupujícími na Punkedenu na pražském Žofíně."
+    },
+    {
+      "id": "S3",
+      "title": "ROCKNOVINY 10/89 o Punkedenu (Praha – Žofín)",
+      "publisher": "Našrot – archiv dobového tisku",
+      "url": "https://www.nasrot.cz/tisk/rocknoviny-10-89-o-punkedenu-%28praha-zofin/s30n83.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_press_review",
+      "notes": "Reprodukuje dobovou recenzi Rocknovin 10/89, která výslovně popisuje vystoupení Mladých rozletů na Punkedenu."
     }
   ],
   "date_claims": [
@@ -125,6 +144,13 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
       ]
     }
   }
