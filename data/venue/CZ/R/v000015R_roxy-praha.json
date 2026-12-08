@@ -1,0 +1,82 @@
+{
+  "id": "v000015R",
+  "name": "Roxy",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Pražský klub Roxy, kde jsou doložena vystoupení Fugazi 13. června 1992 a Sick of It All, Graveyard Rodeo a Black Train Jack 16. srpna 1993.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Prague – flyers and concert history",
+      "publisher": "ShowSpace",
+      "url": "https://www.showspace.org/locations/prague-cz",
+      "accessed_at": "2026-12-08",
+      "type": "concert_flyer_archive",
+      "notes": "Archiv plakátů uvádí Fugazi v Roxy 13. 6. 1992 a Sick of It All, Graveyard Rodeo a Black Train Jack v Roxy 16. 8. 1993."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
