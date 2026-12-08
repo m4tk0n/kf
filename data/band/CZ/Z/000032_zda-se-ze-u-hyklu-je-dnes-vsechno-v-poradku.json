@@ -54,8 +54,11 @@
       "source_ids": []
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/city": {
       "verified": false,
