@@ -2747,7 +2747,7 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 ### Potvrzené koncerty a stav v K&F
 - **17. 6. 1988 – Brno, klub Křenka/Křenová: Zeměžluč + S.R.K. + Insania.**
   - Bandzone (kapelní profil) uvádí přesný den a lineup; Full Moon v roce 2016 potvrzuje stejnou premiéru a spoluúčinkující. Česká televize nezávisle potvrzuje koncertní premiéru v červnu 1988, avšak bez dne.
-  - V katalogu kapely Zeměžluč je zatím pouze pole prvni koncert s hodnotou 1988-06-xx; v eventové struktuře se samostatný event 17. 6. 1988 při vyhledání podle data nenašel. Jde o kandidáta k založení eventu, nikoli o nový neznámý koncertní nález.
+  - Event **000329** pro 17. 6. 1988 byl 8. 12. 2026 založen v katalogu: Zeměžluč (000073) + Czechcore S.R.K. (000077) + Insania (000106), venue Klub Křenová (000014). Přesný den a trojici kapel uvádí profil Zeměžluče na Bandzone a obdobný text Full Moon; ČT nezávisle potvrzuje červen 1988 a klub na Křenové. Pořadí vystoupení zdroje neuvádějí, proto se pořadí ID v band_ids nepovažuje za pořadí setů. Současně byl založen samostatný profil Insanie 000106.
   - Název místa kolísá mezi „Křenka“ (kapelní zdroje) a „klub Křenová“ (ČT a lokální historické zdroje). Pravděpodobně jde o stejný klub; ponechat zdrojové názvy a propojit na venue Křenová až po kontrole adresy a historického označení.
   - Zdroje:
     - https://bandzone.cz/zemezluc?at=info&cd=1
@@ -2789,7 +2789,7 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
     - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1990/02/1990-02-20_000057_punkovy-koncert-brno-turany.json
 
 ### Závěr auditu Zeměžluče
-- Z dosud dohledaných koncertů jsou nejdůležitější dvě chybějící eventové položky: **17. 6. 1988 Křenka** a **16. 2. 1989 Na Chmelnici**.
+- Z dosud dohledaných koncertů zůstává jako chybějící eventová položka **16. 2. 1989 Na Chmelnici**; koncert 17. 6. 1988 Křenka je již v katalogu jako event 000329.
 - Akce 4. 4. 1989 Křenová, 19. 5. 1989 Tuřany a 20. 2. 1990 Tuřany již v katalogu jsou; nepřidávat je znovu.
 - Další místa uváděná v retrospektivních profilech (Okarec, Jihlava, Svitavy a Bratislava v létě 1989) zůstávají otevřenými stopami bez přesného dne a/nebo konkrétního venue. Pokračovat přes lokální kroniky, plakáty a dobový tisk; nepřevádět obecné zmínky na přesné eventy.
 
@@ -2824,3 +2824,9 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
   - Brno: https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1987/04/1987-04-30_000231_koncert-the-ex-brno.json
   - Křepice: https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1987/05/1987-05-01_000232_koncert-the-ex-krepice.json
 - Studie: https://static1.squarespace.com/static/5dc16a2df6c374073f137e27/t/5dd6a031a8c5393bf2aba454/1574346802692/PUNK%2B2.2_2_Lohman.pdf
+
+
+### Zápis do katalogu – 17. 6. 1988 Křenka
+- Vytvořen event: https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1988/06/1988-06-17_000329_koncert-zemezluc-s-r-k-insania-brno-krenka.json
+- Vytvořen profil kapely Insania: https://github.com/m4tk0n/kf/blob/main/data/band/CZ/I/000106_insania.json
+- Aktualizovány indexy `indexb_CZ_I.json`, `indexe_CZ_1988-06.json` a čítače `data/counters.json`. Čítače byly před opravou zastaralé (41 kapel, 15 eventů, 3 venue), zatímco aktuální strom obsahoval ID až 000105, 000328 a 000031; po zápisu nyní odpovídají nejvyšším přiděleným ID.
