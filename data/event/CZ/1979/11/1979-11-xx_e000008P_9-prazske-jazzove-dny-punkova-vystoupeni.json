@@ -1,0 +1,143 @@
+{
+  "id": "e000008P",
+  "name": "9. Pražské jazzové dny – punková vystoupení",
+  "datum_od": "1979-11-xx",
+  "datum_do": "1979-11-xx",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": null,
+  "band_ids": [
+    "b000003A",
+    "b000004E"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Antitma 16",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5543",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil potvrzuje vystoupení Antitmy 16 na 9. Pražských jazzových dnech v listopadu 1979."
+    },
+    {
+      "id": "S2",
+      "title": "Energie G",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5540",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil potvrzuje vystoupení Energie G na 9. Pražských jazzových dnech v listopadu 1979."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1979-11",
+      "precision": "month",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Oba profily uvádějí 9. Pražské jazzové dny v listopadu 1979; přesný den a konkrétní sál nejsou v těchto pramenech uvedeny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
