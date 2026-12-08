@@ -7,7 +7,8 @@
   "city": "Praha",
   "venue_id": null,
   "band_ids": [
-    "000069"
+    "000069",
+    "000090"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
       "notes": "Koncertní přehled Plexis uvádí vystoupení v daném termínu a místě. Přesnost data a identifikace místa odpovídají údajům uvedeným v archivu; neuvedené údaje zůstávají prázdné."
+    },
+    {
+      "id": "S2",
+      "title": "Odohrané koncerty – koncertní archív Zóna A",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "band_concert_archive",
+      "notes": "Uvádí v červnu 1985 koncert v pražské Na Rokosce s účastí Problému 5."
     }
   ],
   "date_claims": [
@@ -73,13 +83,15 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -116,6 +128,12 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
