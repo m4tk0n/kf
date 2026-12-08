@@ -12,10 +12,10 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Jihlavská punková skupina založená na sklonku roku 1985 Petrem „Biafrou“ Štěpánem (zpěv, kytara), Pavlem „Nacim“ Štěpánem (bicí) a Leošem „Kosťou“ Kosteleckým (baskytara). Vznikla po rozpadu místních kapel Admirál Bob a Sidol. Ještě před ustavením názvu HNF proběhlo v září 1985 krátké předpremiérové vystoupení pod názvem Vylízaný palice; první koncerty pod názvem HNF následovaly podle České televize v listopadu 1985. První program se jmenoval Na barikádách z popelnic a kombinoval punk s novou vlnou. Kapela se stala jedním z nejvýraznějších představitelů československého punku druhé poloviny osmdesátých let.",
+  "description": "Jihlavská punková skupina založená na sklonku roku 1985 Petrem „Biafrou“ Štěpánem (zpěv, kytara), Pavlem „Nacim“ Štěpánem (bicí) a Leošem „Kosťou“ Kosteleckým (baskytara). Vznikla po rozpadu místních kapel Admirál Bob a Sidol. Ještě před ustavením názvu HNF proběhlo v září 1985 krátké předpremiérové vystoupení pod názvem Vylízaný palice; první doložený koncert pod názvem HNF se uskutečnil 2. 11. 1985 na přehlídce punkových skupin ve Zborné u Jihlavy. První program se jmenoval Na barikádách z popelnic a kombinoval punk s novou vlnou. Kapela se stala jedním z nejvýraznějších představitelů československého punku druhé poloviny osmdesátých let. Před ustavením názvu HNF vystoupila trojice v září 1985 jednorázově pod názvem Vylízaný palice; tento koncertně doložený název je v katalogu veden samostatně jako související záznam.",
   "rok-od": 1985,
   "rok-do": 1988,
-  "prvni koncert": "1985-11-xx",
+  "prvni koncert": "1985-11-02",
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -46,6 +46,24 @@
       "accessed_at": "2026-12-08",
       "type": "artist_database",
       "notes": "Potvrzuje jihlavský původ, období, členy a nahrávky."
+    },
+    {
+      "id": "S4",
+      "title": "Když jsem hrál střepem z flašky, máničky utíkaly, vypráví legenda punku",
+      "publisher": "iDNES.cz",
+      "url": "https://www.idnes.cz/jihlava/zpravy/pribeh-punkera-petra-stepana-z-doby-hrdinu-nove-fronty-v-jihlave.A150910_2190582_jihlava-zpravy_mv",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Uvádí premiéru HNF 2. 11. 1985 na přehlídce punkových skupin ve Zborné."
+    },
+    {
+      "id": "S5",
+      "title": "Pavel Štěpán (1967)",
+      "publisher": "Paměť národa",
+      "url": "https://www.memoryofnations.eu/cs/stepan-pavel-20170216-0",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Vzpomínka na vznik Vylízaných palic pro jednorázový festival v Henčově v roce 1985 a následný vznik HNF."
     }
   ],
   "field_verification": {
@@ -93,8 +111,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -117,8 +135,7 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S4"
       ]
     },
     "/email": {
