@@ -1,0 +1,82 @@
+{
+  "id": "v000008P",
+  "name": "Pivovarská restaurace Vratislavice",
+  "country": "CZ",
+  "city": "Vratislavice nad Nisou",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Pivovarská restaurace ve Vratislavicích nad Nisou, kde se v zimě 1990 uskutečnilo první vystoupení obnovené sestavy Huberta Macháně.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pivovarská restaurace Vratislavice",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10721",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil Huberta Macháně uvádí první vystoupení obnovené sestavy v zimě 1990 v pivovarské restauraci ve Vratislavicích."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
