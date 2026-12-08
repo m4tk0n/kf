@@ -1,0 +1,155 @@
+{
+  "id": "000012",
+  "name": "Hudební festival v Henčově",
+  "datum_od": "1985-xx-xx",
+  "datum_do": "1985-xx-xx",
+  "country": "CZ",
+  "city": "Henčov",
+  "venue_id": null,
+  "band_ids": [
+    "000015"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Závodnička 5",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/3978-zavodnicka-5/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Profil výslovně uvádí, že koncertní premiéra Závodničky 5 proběhla v roce 1985 na akci v Henčově u Jihlavy."
+    },
+    {
+      "id": "S2",
+      "title": "Pavel Štěpán – životopis",
+      "publisher": "Příběhy našich sousedů / Post Bellum",
+      "url": "https://www.pribehynasichsousedu.cz/media/Pavel-%C5%A0t%C4%9Bp%C3%A1n-%C5%BEivotopis.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Uvádí hudební festival v Henčově v létě 1985 a souvislost mezi plánovaným vystoupením Sidolu a narychlo sestavenými Vylízaný palice. Nepotvrzuje přesný den ani kompletní lineup."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1985",
+      "precision": "year",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "ČT uvádí rok 1985; vzpomínkový životopis Pavla Štěpána akci zasazuje do léta 1985. Přesný den a měsíc zůstávají neznámé."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
