@@ -3107,3 +3107,24 @@ Oficiální koncertní archiv Zóny A potvrzuje tyto zahraniční koncerty:
 - Venue: 22.
 - Turné: 0.
 - Aktualizovány čítače a indexy pro kapely, koncerty i místa.
+
+
+## Importní dávka – další koncerty Zóny A v ČR (2026-12-08)
+
+Z oficiálního koncertního archivu Zóny A byly doplněny další čtyři konkrétní domácí koncerty s přesným datem a venue:
+
+- **14. 1. 1990 – Excentrici z poschodí 0, Lucerna, Praha.** Zóna A a Plexis; archiv uvádí také Svatého Vincenta.
+- **19. 4. 1990 – Akce Punk, Lucerna, Praha.** Zóna A, Tři sestry, Šanov 1, Plexis a Slobodná Európa.
+- **1. 4. 1989 – Rockfest, Palác kultury, Praha.** Zóna A; archiv uvádí také BLaS, ChVM a Vidiek.
+- **23. 2. 1992 – Drop-In, Lucerna, Praha.** Zóna A a Plexis; archiv uvádí také Jim Čerta.
+
+Toto je pouze začátek převodu kompletního koncertního seznamu Zóny A. Další záznamy z let 1989–1992 v ČR a SR jsou v oficiálním archivu uvedeny s přesnými daty a budou převáděny postupně.
+
+### Aktuální kontrolní stav repozitáře po čtvrté dávce
+
+- Kapely: 42.
+- Eventy: 71.
+- Venue: 22.
+- Indexové JSON soubory: 94.
+- Kontrola cest a identifikátorů: všechny entity mají úplné ID ve tvaru prefix + šest číslic + koncový skupinový znak; ID jsou jedinečná.
+- Čítače v `data/counters.json` odpovídají počtu skutečných souborů.
