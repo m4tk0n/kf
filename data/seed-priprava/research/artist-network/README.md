@@ -1356,3 +1356,73 @@ Tento checkpoint rozšiřuje evidenci Zeměžluče jako samostatného účinkuj�
 - Program Junior klubu Na Chmelnici z roku 1989 v akademické práci obsahuje tabulkový přepis jednotlivých akcí včetně data, času, názvu programu a návštěvnosti. Při dalším průchodu jej porovnávat s již uloženými eventy; tento checkpoint přidává konkrétní chybějící položku 16. 2. 1989 se Zeměžlučí, nikoli celý znovu opsaný program.
 - Zdroj programu:
   - https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=66
+
+
+## Nový checkpoint – Našrot: undergroundové koncerty 1988–1989
+
+### 1988 – první koncertní okruh Našrotu
+Vlastní chronologie Našrotu a profil České televize umožňují doplnit několik dosud nezachycených koncertních událostí. Přesné dny většinou uvedeny nejsou; evidovat proto pouze měsíc/rok a nepřevádět je na fiktivní přesná data.
+
+- **Květen 1988 – Hrádek (lokalizace sporná: u Hořic / u Nechanic): první vystoupení Našrotu.**
+  - Vlastní chronologie Našrotu popisuje undergroundovou akci v „Hrádku u Hořic“, na níž trio vystoupilo pod názvem Našrot a hrálo také skladby z repertoáru Křečových žil.
+  - Česká televize označuje první koncert jako akci v „Hrádku u Nechanic“.
+  - Zachovat rozpor v lokalizaci; nepředpokládat bez dalšího pramene, že obě formulace znamenají totéž místo.
+  - Zdroje:
+    - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+    - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2610-nasrot/
+    - https://www.nasrot.cz/tisk/nasrot-o-bubenika-nasrotu-mela-zajem-i-legendarni-skotska-hcpunkova-kapela-the-exploited-rozhovor-pro-havlickobrodsky-denik-vysocina-kveten-2016/s31n254.aspx
+
+- **Září 1988 – Osvračín u Plzně, mlýn manželů Chnápkových: Našrot + Šanov + Divize T.**
+  - Vlastní chronologie označuje tuto akci za druhé vystoupení Našrotu a uvádí příležitost 30. narozenin fotografa Štěpána Stejskala.
+  - Přesný den není uveden; podle vzpomínky šlo o nepovedený koncert Našrotu, zatímco večeru kraloval Šanov.
+  - Zdroje:
+    - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+    - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2610-nasrot/
+
+- **Září 1988 – Zborná u Jihlavy: Našrot + Helmutova stříkačka + Závodnička 5.**
+  - Vlastní chronologie Našrotu popisuje další undergroundový koncert ve Zborné a označuje jej za velmi dobrý.
+  - Přesný den ani konkrétní objekt/venue zatím neznámé.
+  - Zdroj:
+    - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+
+- **Říjen 1988 – Praha, punkový parník: Našrot + Tři sestry + Wanastowi Vjecy + Plexis.**
+  - Vlastní chronologie Našrotu potvrzuje vystoupení na pražském punkovém parníku a uvádí společný bill.
+  - Kapelní rozhovor z roku 2016 nezávisle potvrzuje, že punkový parník v říjnu 1988 byl pro Našrot zásadní akcí.
+  - Přesný den, loď a nástupní/přístavní místo zatím neověřeny; nezaměňovat s jinými pozdějšími „punkovými parníky“.
+  - Zdroje:
+    - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+    - https://www.nasrot.cz/tisk/nasrot-o-bubenika-nasrotu-mela-zajem-i-legendarni-skotska-hcpunkova-kapela-the-exploited-rozhovor-pro-havlickobrodsky-denik-vysocina-kveten-2016/s31n254.aspx
+    - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2610-nasrot/
+
+- **Listopad 1988 – Mírovka u Havlíčkova Brodu, zábava BIA 29: Našrot.**
+  - Vlastní chronologie uvádí koncert přerušený po šesti skladbách pořadateli; na pódiu poté nastoupil Babalet.
+  - Přesný den není uveden.
+  - Zdroj:
+    - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+
+- **Prosinec 1988 – Hrádek u Hořic: Našrot + Divize T + Záře + Odstup + Oskar Band + Druhá verze + Rozmazané děti + Taťka vepřová pečínka + Odpad.**
+  - Vlastní chronologie označuje koncert jako úspěšnou undergroundovou akci; přesný den není uveden.
+  - Lokalizaci ponechat přesně podle vlastního zdroje, odděleně od květnové položky „Hrádek u Hořic / Hrádek u Nechanic“.
+  - Zdroj:
+    - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+
+- **Prosinec 1988 – Praha, hotel Tichý: Našrot + Plexis + Psí vojáci + Divize T + Tři sestry + Wanastowi Vjecy + S.P.S. + Orlík.**
+  - Vlastní chronologie uvádí, že Našrot zahajoval podzemní koncert osmi hardcore/punk kapel.
+  - U části billu je v samotné chronologii nejistota (u některých názvů jsou otazníky); výše uvedený seznam je přepis položek, nikoli nezávisle ověřený kompletní program.
+  - Přesný den není uveden.
+  - Zdroj:
+    - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+
+### 1989 – doplnění a korekce
+- **Květen 1989 – Chotěnice:** Našrot potvrzuje vlastní chronologií úspěšný koncert na undergroundové akci; tato událost už je v K&F evidována v oddílu „Independent Chotěnice 1989 cross-checks“. Nový záznam nevytvářet. Chronologie navíc potvrzuje měsíc květen a uvádí další účinkující jako příklady.
+- **Květen 1989 – pravděpodobně Mokrovousy u Dohalic:** Našrot uvádí druhý koncert ve východních Čechách, „asi Mokrovousy u Dohalic“, s Fabrikou a Kafrůněk Bandem. Lokalizace je výslovně nejistá; evidovat pouze jako otevřený event lead, nikoli potvrzený přesný venue.
+- **6. 10. 1989 – Praha, Žofín, Punkeden:** Našrot ve vlastní chronologii potvrzuje účast na festivalu v říjnu 1989; přesné datum 6. 10. a místo Žofín jsou doloženy archivem Zóny A, kde je již tento event v K&F uveden. Doplnit Našrot mezi účinkující, ale nevytvářet duplicitní event.
+- Zdroje:
+  - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2610-nasrot/
+  - https://www.zonaa.sk/koncerty.html
+
+### Metodická poznámka
+- Vlastní chronologie Našrotu je mimořádně cenný retrospektivní pramen pro podzemní koncerty, ale často používá pouze měsíc/rok, přibližnou lokalizaci nebo nejistý bill. Zachovat přesně tuto míru jistoty.
+- U květnového prvního koncertu je rozpor Hrádek u Hořic versus Hrádek u Nechanic; nevybírat jednu variantu bez dalšího důkazu.
+- V K&F již existuje Chotěnice 1989 a Punkeden 6. 10. 1989. Tyto položky pouze rozšířit o Našrot jako účinkujícího, nevytvářet nové duplicitní eventy.
