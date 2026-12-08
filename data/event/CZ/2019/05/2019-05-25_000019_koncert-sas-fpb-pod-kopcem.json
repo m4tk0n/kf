@@ -1,0 +1,182 @@
+{
+  "id": "000019",
+  "name": "Koncert S.A.S. s F.P.B. a dalšími kapelami",
+  "datum_od": "2019-05-25",
+  "datum_do": "2019-05-25",
+  "country": "CZ",
+  "city": "Plzeň",
+  "venue_id": "000004",
+  "band_ids": [
+    "000056",
+    "000049",
+    "000051",
+    "000055",
+    "000057"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "S.A.S. – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "V sekci Odehrané koncerty uvádí 25. 5. 2019 v Plzni-Božkově, Pod kopcem, line-up F.P.B., Gauneři, S.A.S., Šanov 1 a Telex Tribute; začátek v 18:00. Archiv dokládá uvedení názvu F.P.B., nikoli identitu konkrétní sestavy."
+    },
+    {
+      "id": "S2",
+      "title": "Hospoda Pod Kopcem – archiv míst",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/mista.php?detail=58",
+      "accessed_at": "2026-12-08",
+      "type": "venue_archive",
+      "notes": "Archiv místa Pod kopcem v Plzni-Božkově uvádí akci 25. 5. 2019."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  },
+  "date_claims": [
+    {
+      "date": "2019-05-25",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "S.A.S. archive gives 25. 5. 2019 and venue archive independently confirms the event at Pod kopcem."
+    }
+  ]
+}
