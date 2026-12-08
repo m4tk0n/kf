@@ -22,6 +22,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
       "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město a místo akce; v sestavě jsou uvedeny další kapely. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi. Zóna A není v tomto záznamu evidována jako punková kapela."
+    },
+    {
+      "id": "S2",
+      "title": "Šanov – Live Praha",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Sanov/15-Live-Praha",
+      "accessed_at": "2026-12-08",
+      "type": "concert_recording_archive",
+      "notes": "Potvrzuje živou nahrávku Šanov 1 z pražské Lucerny v roce 1990; přesné datum není na stránce nahrávky uvedeno. Zóna A uvádí 19. dubna 1990 v Lucerně akci Akce Punk, takže spojení těchto dvou záznamů je pravděpodobné, nikoli definitivně potvrzené."
     }
   ],
   "date_claims": [
@@ -82,7 +91,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
