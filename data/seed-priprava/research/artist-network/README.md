@@ -2723,3 +2723,20 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
   - https://www.allmusic.com/artist/the-cute-lepers-mn0000996269
   - https://www.nothgardofficial.com/about
   - https://www.metal-archives.com/bands/Nothgard/3540325606
+
+
+## Revize uloženého venue – Sál podniku Setuza, Ústí nad Labem (F.P.B.)
+
+- V katalogu již existuje venue „Sál podniku Setuza“ a související event F.P.B. jako první koncert kapely. Další samostatné koncerty v tomto sále se v provedeném vyhledávání nepodařilo doložit.
+- **Nejlepší pracovní datace: únor 1981, bez přesného dne.**
+  - Česká televize v profilu F.P.B. výslovně uvádí první koncert v únoru 1981 a cituje vzpomínku Miroslava Wanka z fanzinu Rinsing Stage (1996).
+  - Paměť národa má samostatný audiovizuální záznam nazvaný „První koncert F.P.B. v ústecké Setuze“; Wanek v něm popisuje průběh vystoupení, ale dostupný textový přepis neuvádí přesný den.
+  - Bakalářská práce Jakuba Kročitého (UPOL, 2023) potvrzuje první koncert v roce 1981 v sále Setuzy, opět bez přesného dne.
+  - Článek Headliner uvádí alternativní vzpomínkovou dataci „podzim 1980“. Ta je v rozporu s únorem 1981 a také s datací založení F.P.B. v prosinci 1980 v profilu České televize.
+- Pro K&F proto nepoužívat konkrétní den; doporučená datace eventu je 1981-02 (měsíc přesný podle Wanekovy vzpomínky citované ČT), s poznámkou o alternativním údaji „podzim 1980“ z Headlineru.
+- První koncertní bill podle Wanekovy vzpomínky: nejprve Mikron (sedm skladeb), poté F.P.B. v rané dvojici Miroslav Wanek + Petr Růžička; na pódiu se účastnil i bubeník Milan Nový z Mikronu. Nepřepisovat Mikron automaticky jako samostatnou předkapelu bez poznámky, že šlo o společný první koncertní večer.
+- Zdroje:
+  - https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/118-f-p-b/
+  - https://www.pametnaroda.cz/cs/wanek-miroslav-1962?clipId=58325
+  - https://theses.cz/id/d3d0mo/Krocity_bakalarska_praca.pdf#page=46
+  - https://www.headliner.cz/novinky/rozhovor-miroslav-wanek-uz-jsme-doma
