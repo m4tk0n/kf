@@ -100,6 +100,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_website",
       "notes": "Oficiální web skupiny."
+    },
+    {
+      "id": "S7",
+      "title": "Davová Psychóza – Svet žaluje, katalog PH 185",
+      "publisher": "Papagájův Hlasatel Records (PHR)",
+      "url": "https://phr.cz/davova-psychoza-svet-zaluje.htm",
+      "accessed_at": "2026-12-09",
+      "type": "official_label_catalogue",
+      "notes": "Oficiální katalog vydavatele uvádí katalogové číslo PH 185 a výslovně označuje nahrávku Svet žaluje jako nahrávku z roku 1993; stránka obsahuje úplný 18skladbový tracklist a potvrzuje pozdější vinylovou reedici. To podporuje rok 1993 jako rok původního vydání, zatímco Musicbase uvádí prosinec 1992. Bez původního obalu či výrobního dokumentu není jasné, zda údaj Musicbase označuje dokončení nahrávky nebo odlišný release date."
     }
   ],
   "field_verification": {
@@ -189,7 +198,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -235,28 +245,33 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/diskografie/1/rok": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S1",
         "S4",
-        "S5"
+        "S5",
+        "S7"
       ]
     },
     "/diskografie/1/nazev": {
       "verified": true,
       "source_ids": [
         "S4",
-        "S5"
+        "S5",
+        "S7"
       ]
     },
     "/diskografie/1/nosic": {
       "verified": false,
       "source_ids": [
         "S4",
-        "S5"
+        "S5",
+        "S7"
       ]
     },
     "/diskografie/0/rok": {
