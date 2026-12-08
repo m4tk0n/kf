@@ -1,0 +1,134 @@
+{
+  "id": "b000010T",
+  "name": "Trybuna Brudu",
+  "genres": [
+    "hardcore punk",
+    "punk"
+  ],
+  "country": "PL",
+  "city": "Raszyn",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Polská hardcore-punková skupina vzniklá v roce 1985 v Raszyně u Varšavy z kapely Agonia. V září 1989 vystoupila na neoficiálním koncertě v Orlové; její činnost skončila kolem roku 1990.",
+  "rok-od": 1985,
+  "rok-do": 1990,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Trybuna Brudu – PGNM",
+      "publisher": "Jimmy Jazz Records",
+      "url": "https://www.jimmyjazz.pl/product-pol-10777-PGNM-LP-czarny-winyl.html",
+      "accessed_at": "2026-12-08",
+      "type": "label_catalog",
+      "notes": "Uvádí vznik v roce 1985 v Raszyně, sestavu, hardcore-punkový styl a přibližně pětiletou aktivitu."
+    },
+    {
+      "id": "S2",
+      "title": "Trybuna Brudu",
+      "publisher": "Alternatywna Polska",
+      "url": "https://alternatywnapolska.pl/index.php/trybuna-brudu",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí vznik z Agonie v roce 1985 v Raszyně a činnost do roku 1990."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
