@@ -1,0 +1,89 @@
+{
+  "id": "000018",
+  "name": "Klub Rozlet",
+  "country": "SK",
+  "city": "Bratislava",
+  "address": {
+    "street": "Námestie hraničiarov",
+    "number": null
+  },
+  "description": "Bratislavský klub v Petržalce na Námestí hraničiarov, který hostil koncerty alternativní a punkové scény konce 80. let. V listopadu 1989 zde vystoupila Kosa z nosa; koncertní nahrávka Lord Alex nese název Live Rozlet a datum 23. února 1990.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Boris Ondreička: Časť našich pedagógov prežívala extrémny strach...",
+      "publisher": "Denník N",
+      "url": "https://dennikn.sk/2106052/boris-ondrejcka-cast-nasich-pedagogov-prezivala-extremny-strach-ze-ich-budeme-vesat-za-usami-mali-strasne-veci/",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Identifikuje klub Rozlet na dětském hřišti na Náměstí hraničiarov v Bratislavě a dokládá koncert Kosa z nosa 17. listopadu 1989."
+    },
+    {
+      "id": "S2",
+      "title": "Lord Alex – Live Rozlet 23.2.1990",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/lord-alex",
+      "accessed_at": "2026-12-08",
+      "type": "music_archive",
+      "notes": "Dokládá existenci živé kazety Lord Alex s názvem Live Rozlet 23.2.1990; lokalizace k bratislavskému klubu Rozlet je založena na názvu nahrávky a kontextu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
