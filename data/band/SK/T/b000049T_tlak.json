@@ -1,0 +1,142 @@
+{
+  "id": "b000049T",
+  "name": "Tlak",
+  "genres": [
+    "punk",
+    "new punk"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská new punková kapela založená na jaře 1984. Na podzim 1984 odehrála první koncerty a vystupovala mimo jiné v Osvetové besedě Lamač. V roce 1985 odešel po neshodách kytarista, který následně působil v Problému 5; začátkem roku 1986 odešel bubeník a po dalších personálních změnách kapela kolem roku 1988 zanikla. Dochoval se živý záznam z Lamače z roku 1984, jeho přesný původní nosič a status vydání nejsou doloženy.",
+  "rok-od": 1984,
+  "rok-do": 1988,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1984,
+      "nazev": "Live 1984 (Lamač)",
+      "nosic": "MC / živá nahrávka; dochovaná kopie, oficiální vydání nepotvrzeno"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "História slovenského punku",
+      "publisher": "Punk Not Dead – História Punku",
+      "url": "https://punknotdead.estranky.sk/clanky/historia-punku/historia-slovenskeho-punku.html",
+      "accessed_at": "2026-12-08",
+      "type": "scene_history",
+      "notes": "Uvádí vznik TLAKu na jaře 1984, první koncert na podzim 1984, odchod kytaristy v roce 1985 do Problému 5, odchod bubeníka začátkem 1986 a zánik kolem roku 1988."
+    },
+    {
+      "id": "S2",
+      "title": "TLAK – live 1984",
+      "publisher": "Muzika-Komunika",
+      "url": "https://muzika-komunika.blogspot.com/2010/03/tlak-live-1984.html",
+      "accessed_at": "2026-12-08",
+      "type": "audio_archive_blog",
+      "notes": "Zveřejněn živý záznam z Lamače z roku 1984; autor uvádí, že kapela hrála jen několik koncertů a po odchodu člena se tento přidal k Problému 5. Není doloženo, zda jde o původní kazetové vydání nebo pozdější kopii."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Tlak jako hosta na koncertech 1984-10-09 a 1985-02-05 v Osvetovej besede Lamač, Bratislava."
+    },
+    {
+      "id": "S4",
+      "title": "Trváme na budúcnosti",
+      "publisher": ".týždeň",
+      "url": "https://www.tyzden.sk/casopis/4439/trvame-na-buducnosti/",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Rozhovor s pamětníkem popisuje pořadí bratislavských kapel; Tlak vznikl přibližně rok po Problému 5."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
