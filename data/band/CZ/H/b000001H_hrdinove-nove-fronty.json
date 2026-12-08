@@ -58,6 +58,11 @@
       "rok": 2021,
       "nazev": "Když se bombardéry vracejí",
       "nosic": "album"
+    },
+    {
+      "rok": 2015,
+      "nazev": "Válečný území",
+      "nosic": "LP – barevná vinylová reedice, PHR Records, katalog PH 187"
     }
   ],
   "sources": [
@@ -123,6 +128,24 @@
       "accessed_at": "2026-12-08",
       "type": "zine",
       "notes": "Dobová reportáž z Rock-bilance ’88 v Lucerně; text uvádí HNF jako účinkující a jejich poslední koncert."
+    },
+    {
+      "id": "S9",
+      "title": "Schrott Magazin – digitalizovaný archiv jihlavského fanzinu",
+      "publisher": "Scriptum – archiv samizdatových a nezávislých periodik",
+      "url": "https://scriptum.cz/cs/periodika/schrott",
+      "accessed_at": "2026-12-08",
+      "type": "digitized_contemporary_fanzine_archive",
+      "notes": "Scriptum popisuje Schrott Magazin jako jihlavský hudební a kulturní fanzin vydávaný v letech 1987–1988 okruhem autorů kolem Biafry. Věnoval se punku, zejména HNF, a alternativní scéně. Zpřístupňuje OCR/PDF položky „Punk HNF“, „Punk magazin“, „Co nového u hrdinů“, „K jihlavské situaci“, „Reportáž“ a další. Jde o primární dobový materiál; jednotlivé texty je třeba citovat podle konkrétního čísla/strany, nikoli pouze podle souhrnné katalogové stránky."
+    },
+    {
+      "id": "S10",
+      "title": "Hrdinové Nové Fronty – Válečný území, katalog PH 187",
+      "publisher": "Papagájův Hlasatel Records (PHR)",
+      "url": "https://phr.cz/hnf.htm",
+      "accessed_at": "2026-12-08",
+      "type": "official_label_catalogue",
+      "notes": "Oficiální katalog labelu uvádí katalogové číslo PH 187, výběrové LP Válečný území a jeho pozdější barevnou vinylovou reedici s rozšířeným bookletem a dosud nezveřejněnými fotografiemi Štěpána Stejskala. Stránka uvádí, že HNF hráli v letech 1985–1988, a obsahuje úplný třináctiskladbový tracklist. Text „nyní vychází“ na stránce copyright 2015 ukazuje na reedici kolem roku 2015, nikoli na původní vydání LP z roku 1991."
     }
   ],
   "field_verification": {
@@ -228,8 +251,10 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2",
-        "S4"
+        "S9",
+        "S10"
       ]
     },
     "/diskografie/0/rok": {
@@ -341,21 +366,21 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S4"
+        "S10"
       ]
     },
     "/diskografie/5/nazev": {
       "verified": true,
       "source_ids": [
         "S2",
-        "S4"
+        "S10"
       ]
     },
     "/diskografie/5/nosic": {
       "verified": true,
       "source_ids": [
         "S2",
-        "S4"
+        "S10"
       ]
     },
     "/diskografie/6/rok": {
@@ -402,7 +427,35 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
     }
   }
 }
