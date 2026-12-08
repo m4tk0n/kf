@@ -1,0 +1,216 @@
+{
+  "id": "000022",
+  "name": "Koncert Eternal Fire, Punk Floid a Vipýchané fčely",
+  "datum_od": "2011-06-03",
+  "datum_do": "2011-06-03",
+  "country": "CZ",
+  "city": "Plzeň",
+  "venue_id": "000009",
+  "band_ids": [
+    "000061",
+    "000059",
+    "000062"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punk Floid – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=686",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí 3. 6. 2011, Plzeň, Divadlo pod lampou, line-up Eternal Fire, Punk Floid, Unnamed punk project a Vipýchaná fčela; začátek 21:00."
+    },
+    {
+      "id": "S2",
+      "title": "Eternal Fire – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=850",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Nezávisle uvádí stejný koncert 3. 6. 2011 v Divadle pod lampou s Eternal Fire, Punk Floid, Unnamed punk project a Vipýchanou fčelou."
+    },
+    {
+      "id": "S3",
+      "title": "Vipýchaná fčela – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=30",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Třetí nezávislý záznam téhož koncertu 3. 6. 2011 v Divadle pod lampou."
+    },
+    {
+      "id": "S4",
+      "title": "Divadlo pod lampou – O nás",
+      "publisher": "Divadlo pod lampou",
+      "url": "https://podlampou.cz/about/",
+      "accessed_at": "2026-12-08",
+      "type": "official_venue_history",
+      "notes": "Potvrzuje identitu a adresu místa Havířská 11, Plzeň."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
+  },
+  "date_claims": [
+    {
+      "date": "2011-06-03",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Tři kapelové archivy uvádějí stejné datum, místo a line-up. Unnamed punk project je v pramenech pouze anonymní označení, proto nemá vlastní band_id."
+    }
+  ]
+}
