@@ -7,7 +7,8 @@
   "city": "Henčov",
   "venue_id": null,
   "band_ids": [
-    "000015"
+    "000015",
+    "000012"
   ],
   "tour_id": null,
   "sources": [
@@ -27,7 +28,7 @@
       "url": "https://www.pribehynasichsousedu.cz/media/Pavel-%C5%A0t%C4%9Bp%C3%A1n-%C5%BEivotopis.pdf",
       "accessed_at": "2026-12-08",
       "type": "oral_history",
-      "notes": "Uvádí hudební festival v Henčově v létě 1985 a souvislost mezi plánovaným vystoupením Sidolu a narychlo sestavenými Vylízaný palice. Nepotvrzuje přesný den ani kompletní lineup."
+      "notes": "Vzpomínkový životopis Pavla Štěpána popisuje festival v Henčově v létě 1985: původně se počítalo s vystoupením Sidolu, ale kvůli nepřítomnosti Bedřicha Musila se narychlo sestavila jednorázová skupina Vylízaný palice (bratři Štěpánovi a Leoš Kostelecký), která v Henčově zahrála asi deset vlastních skladeb. Sidol tedy na této akci podle svědectví nevystoupil; Vylízaný palice byly náhradou. Svědectví se lokalizací a počtem vystoupení dostává do napětí s dobovou reportáží z Pečiček 1. 9. 1985 a retrospektivním tvrzením Fobiazine o jediném koncertu Vylízaných palic; není zatím jisté, zda jde o dvě akce, nebo o nepřesnou vzpomínkovou lokalizaci."
     }
   ],
   "date_claims": [
@@ -84,7 +85,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -148,6 +150,12 @@
       "verified": true,
       "source_ids": [
         "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
         "S2"
       ]
     }
