@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela Gauneři je doložena jako skutečně vystupující na festivalu Úmrtí Sida fest v hospodě Pod Kopcem v Plzni-Božkově dne 3. února 2018. Dobová reportáž uvádí její původ v Plzeň a žánr rock'n'roll, trash. V reportáži je uveden rok vzniku 1996.",
+  "description": "Kapela Gauneři je doložena jako skutečně vystupující na festivalu Úmrtí Sida fest v hospodě Pod Kopcem v Plzni-Božkově dne 3. února 2018. Dobová reportáž uvádí její původ v Plzeň a žánr rock'n'roll, trash. V reportáži je uveden rok vzniku 1996. Koncertní archiv S.A.S. uvádí Gaunery také v line-upu akce 25. 5. 2019 v Pod kopcem v Plzni-Božkově.",
   "rok-od": 1996,
   "rok-do": null,
   "prvni koncert": null,
@@ -29,6 +29,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_review",
       "notes": "Reportáž potvrzuje skutečné vystoupení Gauneři na festivalu Úmrtí Sida fest v Plzni-Božkově dne 3. 2. 2018; uvádí také původ kapely, žánr a rok založení 1996."
+    },
+    {
+      "id": "S2",
+      "title": "S.A.S. – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí Gaunery v line-upu akce 25. 5. 2019 v Plzni-Božkově."
     }
   ],
   "field_verification": {
@@ -83,7 +92,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
