@@ -1,0 +1,145 @@
+{
+  "id": "e000009P",
+  "name": "Punkový program Extempore u Zábranských",
+  "datum_od": "1979-02-23",
+  "datum_do": "1979-02-23",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000004U",
+  "band_ids": [
+    "b000005E"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kmeny 0 – Punk",
+      "publisher": "Punk.cz / Kmeny",
+      "url": "https://www.punk.cz/data/USR_120_NOVY/KMENY0_A_F_Punk.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "book_chapter",
+      "notes": "Uvádí datum 23. února 1979, sál hospody U Zábranských v pražském Karlíně a punkový program Extempore."
+    },
+    {
+      "id": "S2",
+      "title": "Historie Česko-Slovenského punku",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&pgf0=0&record=5705&tot0=44",
+      "accessed_at": "2026-12-08",
+      "type": "article",
+      "notes": "Potvrzuje uvedení punkového programu Extempore v únoru 1979 u Zábranských."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1979-02-23",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Přesné datum a místo uvádí historický přehled Kmeny 0; Punk.cz potvrzuje měsíc a místo."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
