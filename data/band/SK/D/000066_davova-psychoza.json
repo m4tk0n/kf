@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punková kapela z Bratislavy, založená v roce 1987. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladé rozlety. Některé texty neprošly tehdejším schvalováním kulturní komisí. Poslední koncert před listopadem 1989 odehrála na internátu Mladá garda společně s polskou skupinou Armia. V říjnu 1989 nahrála první demo ve studiu Opus; podle dostupného profilu nebylo tehdy oficiálně vydáno.",
+  "description": "Slovenská punková kapela z Bratislavy, založená v roce 1987 z bývalých členů skupin KOTA 22 a DITURVIT. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladé rozlety. Některé texty neprošly tehdejším schvalováním kulturní komisí. Poslední koncert před listopadem 1989 odehrála na internátu Mladá garda společně s polskou skupinou Armia. V říjnu 1989 nahrála první demo ve studiu Opus; podle dostupného profilu nebylo tehdy oficiálně vydáno.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-08",
       "type": "news_profile",
       "notes": "Potvrzuje vznik Davové psychózy v roce 1987 v Bratislavě, první koncert v létě 1988 v Muko klubu a vystoupení s Armia na Mladej garde jako poslední koncert za komunismu."
+    },
+    {
+      "id": "S3",
+      "title": "Davová psychóza",
+      "publisher": "CS MUSIC",
+      "url": "https://csmusic.sk/skup-141-davova-psychoza",
+      "accessed_at": "2026-12-08",
+      "type": "artist_profile",
+      "notes": "Uvádí vznik v Bratislavě z bývalých členů KOTA 22 a DITURVIT a potvrzuje první koncert v Muko klubu v létě 1988."
     }
   ],
   "field_verification": {
@@ -97,7 +106,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
