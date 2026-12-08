@@ -1588,3 +1588,58 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
   - https://www.u4tm.com/band-discographies/c.html
 - Gulf of the Farallones – americká divadelní skupina:
   - https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98
+
+
+## Identifikace zahraničních účinkujících z auditu Chmelnice 1989
+
+### 2. 11. 1989 – Nasycen + Kirsche und Co.
+- Oficiální klubový archiv uvádí „Kirsche und Co.“; diplomová práce má variantu „Kirche und Co.“. Vlastní web kapely používá stylizaci **Kirsche & Co.**
+- Jde o německou rockovou skupinu z oblasti Erfurtu / Durynska. Její vlastní historie popisuje vznik pod názvem Kirsche & Co. v roce 1987 po odchodu Andrease „Kirsche“ Kirchnera a Klause Müllera von Baczko z kapely Pasch.
+- Pro event z 2. 11. 1989 použít normalizaci Kirsche & Co. a zachovat variantu „Kirsche und Co.“ jako zdrojový zápis. Nepoužívat „Kirche“ jako normalizovaný název.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29690?event=31683&hc_index=6&no=98
+  - https://kirsche-co.de/band/geschichte/
+  - https://kirsche-co.de/band/
+  - https://www.deutsche-mugge.de/geschichte/zeitzeuge/895-die-blues-szene-in-der-ddr-erinnerungen.html
+
+### The Blech – německá kapela (Konfrontace I a II, 1989)
+- Oficiální klubový program označuje The Blech jako /DE; vlastní web skupiny uvádí, že ji roku 1985 založili Hubl Greiner a Rupert Volz.
+- Tím je německý původ účinkujícího potvrzen nezávisle na samotném programu. Zachovat přesný název The Blech, nikoli zaměňovat s jinými kapelami „Blech“.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98
+  - https://www.the-blech.com/about/
+  - https://www.the-blech.com/deutsch/
+
+### Copernicus – sólový avantgardní performer, označení PL/US
+- Oficiální klubový program u Konfrontace I (17. 6. 1989) i „day after“ (18. 6. 1989) uvádí Copernicus /PL/US.
+- Dobový samizdat *Za 2 piva* v reportáži o koncertu 17. 6. 1989 uvádí Copernicus (USA). Vlastní biografický materiál umělce jej identifikuje jako Josepha Smalkowského, newyorského performera pracujícího na pomezí mluveného slova, poezie a hudby; další dobový polský článek jej popisuje jako tvůrce polského původu žijícího v New Yorku.
+- Nezjednodušovat označení PL/US na jedinou zemi: jde o umělce se spojitostí s Polskem i USA, zatímco dobový report koncertu jej řadí jako USA.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98
+  - https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_60_ocr.pdf#page=15
+  - https://copernicusonline.net/press2.html
+
+### 11. 6. 1989 – Opozicia /PL → Opozycja (Polsko)
+- Klubový program píše „Opozicia /PL“. Pravděpodobná normalizace je polská kapela Opozycja z Wodzisławi Śląského, založená v roce 1984, pohybující se mezi punk rockem, post-punkem a alternativním rockem.
+- Identifikace je podpořena biografickými přehledy a polským tiskem; v eventu zachovat přesný programový zápis „Opozicia“ a normalizovaný název „Opozycja“.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98
+  - https://www.xn--meb.pisz.pl/Opozycja_%28zesp%C3%B3%C5%82_muzyczny%29
+  - https://www.infomusic.pl/artykul/41572%2Copozycja-powrocila-po-18-latach
+  - https://sbc.org.pl/Content/71497/PDF/71497.pdf#page=7
+
+### 1. 12. 1989 – The Crime Gang Bang (Itálie)
+- Klubový program potvrzuje společný koncert s Do řady! dne 1. 12. 1989. Profil Do řady! popisuje následné turné Stage Diving 89 s italskou skupinou The Crime Gang Bang; diskografický přehled ji lokalizuje do Ligurie v Itálii.
+- Zapsat jako italskou kapelu, ale nevytvářet automaticky samostatný event pro celé turné bez přesných dat a míst.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29690?event=31683&hc_index=6&no=98
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2672-do-rady/
+  - https://www.u4tm.com/band-discographies/c.html
+
+### 25. 6. 1989 – Bush Beater (programový údaj Dánsko, identita zatím otevřená)
+- Přepis archivního programu označuje Bush Beater jako „Dánsko“, oficiální archiv Junior klubu uvádí pouze název.
+- Existuje dánský vinylový záznam singlu Bush Beater z roku 1989, ale samotná existence dánského vydání ještě nedokazuje, že jde o totožný soubor z pražského koncertu. Zatím ponechat národnost jako údaj dobového programu a identitu jako otevřenou.
+- Zdroje:
+  - https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=70
+  - https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98
+  - https://www.tradera.com/da/item/210812/755548768/-dansk-sj%C3%A6lden-1989-bush-beater-shirley-capetown-7-single-vinyl-reggae
