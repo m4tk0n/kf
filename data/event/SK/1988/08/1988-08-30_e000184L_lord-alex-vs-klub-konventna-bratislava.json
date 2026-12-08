@@ -7,8 +7,9 @@
   "city": "Bratislava",
   "venue_id": "v000076V",
   "band_ids": [
-    "b000045L",
-    "b000047M"
+    "b000053K",
+    "b000047M",
+    "b000045L"
   ],
   "tour_id": null,
   "sources": [
@@ -119,14 +120,16 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S5"
       ]
     },
     "/tour_id": {
@@ -166,9 +169,6 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3",
         "S4",
         "S5"
       ]
@@ -176,8 +176,9 @@
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
+        "S1",
+        "S2",
         "S3",
-        "S4",
         "S5"
       ]
     },
