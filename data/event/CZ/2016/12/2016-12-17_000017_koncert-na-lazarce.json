@@ -1,0 +1,165 @@
+{
+  "id": "000017",
+  "name": "Koncert na Lazarce",
+  "datum_od": "2016-12-17",
+  "datum_do": "2016-12-17",
+  "country": "CZ",
+  "city": "Pankrác u Nýřan",
+  "venue_id": "000005",
+  "band_ids": [
+    "000042",
+    "000051",
+    "000054",
+    "000055",
+    "000053"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "S.A.S. – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "V sekci Odehrané koncerty uvádí dne 17. 12. 2016 v Pankráci u Nýřan, Na Lazarce, sestavu Čertůf punk, S.A.S., Stamp Out System, Šanov 1 a T.B.N.; začátek ve 20:00."
+    },
+    {
+      "id": "S2",
+      "title": "Čertůf punk – profil a historie",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/certufpunk?at=info",
+      "accessed_at": "2026-12-08",
+      "type": "artist_profile",
+      "notes": "Zmiňuje jinou plánovanou akci 17. 12. 2016 v Lesnici, kterou kapela zrušila. Protože archiv S.A.S. uvádí tentýž den jiné místo (Na Lazarce, Pankrác u Nýřan), jsou tyto dvě akce vedeny odděleně; záznam S1 se týká Pankráce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "date_claims": [
+    {
+      "date": "2016-12-17",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Archiv odehraných koncertů S.A.S. uvádí přesné datum 17. 12. 2016."
+    }
+  ]
+}
