@@ -2076,3 +2076,115 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 - Bez ladu a skladu – oficiální historie:
   - https://www.bezladuaskladu.sk/
   - https://www.czechmusic.net/band.php?id=315-Bez-ladu-a-skladu&lang=CZ
+
+
+## Klubový audit – Junior klub Na Chmelnici, kompletní program 1985
+
+### Rozsah
+- Prošel jsem oficiální archiv Junior klubu pro rok 1985. Níže jsou hudební koncertní položky; názvy zachovávají archivní zápis, včetně neověřených nebo zkrácených názvů.
+- **16. 3. 1985** je v K&F již evidována samostatná akce MCH Band + Vladimír Mišík v Hlubočkách. Zdejší koncert Moped + Krásné nové stroje v Praze je odlišný event téhož dne, neslučovat.
+- Některé položky jsou v archivu uvedeny jako cyklus, premiéra nebo křest; zachovat programový kontext.
+- Zahraniční divadelní soubory a performance držet odděleně od hudebních koncertů.
+
+### Nově vytěžené koncertní položky
+
+**Leden 1985**
+- 6. 1. 19:30 – Precedens.
+- 18. 1. 19:30 – Plíhal + Nohavica.
+- 24. 1. 19:30 – Hana a Petr Ulrychovi: Javory.
+- 26. 1. 17:30 a 20:00 – Hudba Praha.
+- 27. 1. 19:30 – Omnibus + Bufet.
+- 31. 1. 19:30 – Marsyas.
+
+**Únor 1985**
+- 7. 2. 19:30 – Bluesberry.
+- 10. 2. 19:30 – 380 m.n.m. + Ivan Hlas a Nahlas.
+- 13. 2. 19:30 – Durman + Posejpal + Kodym.
+- 23. 2. 19:30 – Jižní pól: premiéra nové pražské kapely.
+- 24. 2. 17:30 a 20:00 – Společenství Bédy Foltýna + Hudba Praha.
+
+**Březen 1985**
+- 1. 3. 19:30 – Dybbuk.
+- 2. 3. 19:30 – HOKR.
+- 3. 3. 17:30 a 20:00 – Máma Bubo.
+- 6. 3. 19:30 – Babalet.
+- 16. 3. 17:00 a 20:00 – Moped + Krásné nové stroje (Praha; odlišné od MCH Band + Vladimír Mišík v Hlubočkách téhož dne).
+- 17. 3. 19:30 – Garáž.
+- 28. 3. 19:30 – Marsyas.
+
+**Duben 1985**
+- 20. 4. 18:30 – Krásné nové stroje.
+- 21. 4. 18:30 – Hudba Praha + Krausberry.
+- 27. 4. 18:30 – Dybbuk + Nahoru po schodišti dolů band.
+- 28. 4. 18:30 – Precedens.
+
+**Květen 1985**
+- 4. 5. 18:30 – Máma Bubo.
+- 7. 5. 18:30 – Václav Koubek.
+- 10. 5. 18:30 – Milé tváře.
+- 11. 5. 18:30 – V noci + Portrét + Honem + Šumák.
+- 16. 5. 18:30 – Moped + STP.
+- 18. 5. 18:30 – Hudba Praha.
+
+**Červen 1985**
+- 9. 6. 18:30 – Vítkovo kvarteto.
+- 10. 6. 18:30 – Blues Union.
+- 11. 6. 18:30 – Precedens.
+- 12. 6. 18:30 – Marsyas.
+- 13. 6. 18:30 – Hudba Praha.
+- 14. 6. 18:30 – Iva Bittová + Václav Koubek.
+
+**Září 1985**
+- 16. 9. 18:30 – Precedens.
+- 17. 9. 18:30 – Nahoru po schodišti dolů band.
+- 18. 9. 18:30 – Bluesberry.
+- 19. 9. 18:30 – Hudba Praha + Krausberry.
+- 20. 9. 18:30 – Blues Union.
+- 22. 9. 18:30 – Babalet.
+- 23. 9. 18:30 – Durman.
+- 25. 9. 18:30 – STP + V noci.
+- 26. 9. 16:00 a 19:00 – F.P.B. + V3S.
+- 28. 9. 18:30 – Garáž + Matěj Čech + Veselí filištínští.
+- 29. 9. 19:30 – Máma Bubo.
+
+**Říjen 1985**
+- 6. 10. 19:30 – První liga + Halo-halo.
+- 8. 10. 19:30 – V noci + Marlene + E.A.P. rock.
+- 10. 10. 19:30 – Yo Yo Band.
+- 20. 10. 19:30 – Hudba Praha.
+
+**Listopad 1985**
+- 2. 11. 19:30 – Babalet.
+- 3. 11. 19:30 – Máma Bubo.
+- 5. 11. 19:30 – Ivan Hlas a Nahlas + Krausberry.
+- 7. 11. 19:30 – Krásné nové stroje + Chodská lidová.
+- 10. 11. 19:30 – Hudba Praha.
+- 11. 11. 19:30 – Jan Burian: Posezení s Janem (večer s písničkářem a klavíristou).
+- 27. 11. 19:30 – Bossanova.
+- 30. 11. 19:30 – Hogo fogo + Radio.
+
+**Prosinec 1985**
+- 1. 12. 19:30 – Milé tváře + Parament + Fišpanka.
+- 3. 12. 19:30 – Bluesberry + Jazzinky.
+- 4. 12. 17:30 a 20:00 – Vladimír Mišík + Jan Spálený.
+- 6. 12. 19:30 – Iva Bittová.
+- 11. 12. 19:30 – Precedens.
+- 14. 12. 19:30 – Hudba Praha + Krausberry.
+- 15. 12. 19:30 – Omnibus + Chodská lidová.
+- 16. 12. 19:30 – Mírně řečeno.
+- 17. 12. 19:30 – Urfaust + Jan Hedl + Michal Ambrož.
+
+### Nehudební zahraniční vystoupení – oddělená větev 1985
+- **26.–27. 3. 1985 – Teatr 77, Lodž /PL: Clowni**, několik představení v Junior klubu; divadelní hostování, nikoli hudební koncert.
+- **17.–19. 10. 1985 – Compagnia Teatro Paravento /CH: Perpetuum Teatrobile**, divadelní představení; mimo hudební koncertní eventy.
+
+### Identifikační poznámky
+- **Jižní pól** je v programu 23. 2. 1985 označen jako „premiéra nové pražské kapely“; jde o cenný primární pramen pro rané koncertní působení.
+- **F.P.B.** zachovat jako původní zkratku a propojit s normalizovaným názvem F.P.B. až podle kapelních pramenů.
+- **STP** z 16. 5. a 25. 9. 1985 ponechat v původním zápisu; souvislost s pozdějším „Soubor Tradičního Popu“ zůstává pravděpodobná, ne automatická.
+- **380 m.n.m., Společenství Bédy Foltýna, HOKR, Moped, 380 m.n.m., První liga, Halo-halo, V noci, Portrét, Honem, Šumák, Parament, Fišpanka, Mírně řečeno, Urfaust** a další nejednoznačné názvy zachovat přesně podle programu a ověřovat jednotlivě.
+- U položek „Objev rocku“ bez jmen kapel nevytvářet spekulativní bill.
+
+### Zdroje klubového auditu 1985
+- Oficiální archiv Junior klubu – program 1985:
+  - https://www.palacakropolis.cz/work/29698?hc_index=10&no=98
