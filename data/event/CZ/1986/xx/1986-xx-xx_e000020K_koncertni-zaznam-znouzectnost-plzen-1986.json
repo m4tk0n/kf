@@ -1,0 +1,122 @@
+{
+  "id": "e000020K",
+  "name": "Koncertní záznam Znouzectnost – Plzeň",
+  "datum_od": "1986-xx-xx",
+  "datum_do": "1986-xx-xx",
+  "country": "CZ",
+  "city": "Plzeň",
+  "venue_id": null,
+  "band_ids": [
+    "b000014Z"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Znouzectnost",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Znouzectnost",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Rejstřík dochovaných nahrávek uvádí živý záznam Live Plzeň z roku 1986."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1986",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Dochovaný živý záznam je datován pouze rokem 1986; přesný den a venue nejsou uvedeny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
