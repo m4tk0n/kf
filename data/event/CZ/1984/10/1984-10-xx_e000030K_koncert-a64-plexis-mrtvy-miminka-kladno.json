@@ -1,0 +1,133 @@
+{
+  "id": "e000030K",
+  "name": "Koncert A 64, Plexis a Mrtvých miminek v Kladně",
+  "datum_od": "1984-10-xx",
+  "datum_do": "1984-10-xx",
+  "country": "CZ",
+  "city": "Kladno",
+  "venue_id": null,
+  "band_ids": [
+    "b000018A",
+    "b000012P",
+    "b000017M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "A 64",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/3-a-64/",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí závěrečný koncert A 64 v Kladně na podzim 1984."
+    },
+    {
+      "id": "S2",
+      "title": "Mrtvý miminka",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2666-mrtvy-miminka",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí koncert v Kladně v říjnu 1984 společně s Plexis."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1984-10",
+      "precision": "month",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "ČT uvádí říjen 1984; přesný den a klub nejsou známy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
