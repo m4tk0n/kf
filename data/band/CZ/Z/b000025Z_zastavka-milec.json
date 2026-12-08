@@ -1,0 +1,130 @@
+{
+  "id": "b000025Z",
+  "name": "Zastávka Mileč",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Plzeň",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Plzeňská punková skupina působící přibližně v letech 1983–1984; patřila k předchůdcům Znouzectnosti. Její účast je doložena na punkové svatbě ve Slunečné u České Lípy v září 1984.",
+  "rok-od": 1983,
+  "rok-do": 1984,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Plzeň a okolí",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/clanky/184-plzen-a-okoli/",
+      "accessed_at": "2026-12-08",
+      "type": "regional_history_article",
+      "notes": "Uvádí Zastávku Mileč jako dvousezónní plzeňskou punkovou skupinu z roku 1983 a její vazbu na pozdější Znouzectnost."
+    },
+    {
+      "id": "S2",
+      "title": "Plexis – koncertní přehled",
+      "publisher": "Plexis (archiv)",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí účast Zastávky Mileč na punkové svatbě ve Slunečné v září 1984 společně s Plexis a Mrtvými miminky."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
