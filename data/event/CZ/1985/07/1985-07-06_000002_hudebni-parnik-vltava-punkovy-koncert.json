@@ -9,10 +9,11 @@
   "band_ids": [
     "000007",
     "000009",
-    "000010"
+    "000010",
+    "000013"
   ],
   "tour_id": null,
-  "description": "Koncert na pražském Hudebním parníku Vltava. Zdroje uvádějí účast F.P.B., Plexis a Už jsme doma; archivní koncertní přehled uvádí také Jogurt BB, jehož identitu a samostatný profil je třeba ještě ověřit. Přesné místo nástupu a identifikace plavidla nejsou v pramenech upřesněny.",
+  "description": "Koncert na pražském Hudebním parníku Vltava. Vystoupily F.P.B., Plexis, Už jsme doma a Jogurt BB; poslední skupina zahrála tři skladby. Přesné místo nástupu a evidenční identifikace plavidla nejsou v pramenech upřesněny.",
   "sources": [
     {
       "id": "S1",
@@ -48,8 +49,7 @@
       "precision": "day",
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S2"
       ],
       "notes": "Přesné datum uvedeno v historickém přehledu koncertů."
     }
@@ -71,16 +71,14 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/country": {
@@ -120,12 +118,19 @@
       "source_ids": []
     },
     "/description": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/date_claims": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/band_ids/0": {
       "verified": true,
@@ -139,16 +144,20 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
