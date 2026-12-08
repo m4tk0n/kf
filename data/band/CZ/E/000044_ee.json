@@ -1,0 +1,145 @@
+{
+  "id": "000044",
+  "name": "E!E",
+  "genres": [
+    "punk",
+    "punk rock'n'roll"
+  ],
+  "country": "CZ",
+  "city": "Příbram",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela E!E je doložena jako skutečně vystupující na festivalu Úmrtí Sida fest v hospodě Pod Kopcem v Plzni-Božkově dne 3. února 2018. Dobová reportáž uvádí její původ v Příbram a žánr punk, punk rock'n'roll. V reportáži je uveden rok vzniku 1987.",
+  "rok-od": 1987,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkový mejdan v hospodě Pod Kopcem v Plzni 3. 2. 2018",
+      "publisher": "Luděk Blovský",
+      "url": "https://ludek.blovsky.cz/punkovy-mejdan-v-hospode-pod-kopcem-v-plzni-3-2-2018",
+      "accessed_at": "2026-12-08",
+      "type": "concert_review",
+      "notes": "Reportáž potvrzuje skutečné vystoupení E!E na festivalu Úmrtí Sida fest v Plzni-Božkově dne 3. 2. 2018; uvádí také původ kapely, žánr a rok založení 1987."
+    },
+    {
+      "id": "S2",
+      "title": "E!E (Hudební kroužek E!E, É-éčka)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2677-e-e-hudebni-krouzek-e-e-e-ecka",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Historie příbramské punkové kapely od roku 1987; původ a vliv kapely Bon Pari."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
