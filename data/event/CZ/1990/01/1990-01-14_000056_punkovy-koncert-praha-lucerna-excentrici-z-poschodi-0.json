@@ -19,7 +19,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
-      "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město a místo akce; v sestavě jsou uvedeny další kapely. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi. Zóna A není v tomto záznamu evidována jako punková kapela."
+      "notes": "Oficiální koncertní archiv Zóny A uvádí datum, město, místo konání a další skupiny označené znakem + nebo uvedené v hranaté závorce. Seznam s výpustkou není úplný."
     }
   ],
   "date_claims": [
@@ -120,6 +120,32 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Plexis",
+      "band_id": "000069",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Svatý Vincent",
+      "country": "CZ",
+      "status": "performed_reported",
+      "notes": "Jméno uvedené v koncertním archivu Zóny A; další identifikace a zbytek programu nejsou v seznamu rozepsány."
+    }
+  ]
 }
