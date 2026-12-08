@@ -1,0 +1,103 @@
+{
+  "id": "000011",
+  "name": "F.P.B. – koncert v Ostrově nad Ohří (cca 1983)",
+  "datum_od": "1983-xx-xx",
+  "datum_do": "1983-xx-xx",
+  "country": "CZ",
+  "city": "Ostrov nad Ohří",
+  "venue_id": null,
+  "band_ids": [
+    "000007"
+  ],
+  "tour_id": null,
+  "description": "Koncert F.P.B. v Ostrově nad Ohří, z něhož se zachovaly fotografie a krátký němý osmimilimetrový filmový záznam. Česká televize datuje vystoupení pouze přibližně do roku 1983 (s otazníkem); přesný den ani místo konání nejsou doloženy.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "F.P.B.",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/118-f-p-b/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Uvádí fotografie a krátký němý 8mm záznam z koncertu F.P.B. v Ostrově nad Ohří, datovaný přibližně rokem 1983."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1983",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datace zdroje je výslovně nejistá (1983?)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
