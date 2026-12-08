@@ -1,0 +1,84 @@
+{
+  "id": "000008",
+  "name": "Neutral",
+  "country": "CZ",
+  "city": "Plzeň",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Plzeňský hudební klub. Plzeňská hudba eviduje odehraný koncert S.P.S. a Punk Floid dne 12. 3. 2011; archiv místa uvádí stejnou akci a další koncerty.",
+  "urls": {
+    "web": "http://www.neutralclub.cz/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Neutral (Plzeň) – archiv míst",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/mista.php?detail=24",
+      "accessed_at": "2026-12-08",
+      "type": "venue_archive",
+      "notes": "Uvádí Neutral jako plzeňský klub a koncert 12. 3. 2011 se S.P.S. a Punk Floid."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
