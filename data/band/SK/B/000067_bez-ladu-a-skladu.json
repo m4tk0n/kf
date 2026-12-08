@@ -1,0 +1,172 @@
+{
+  "id": "000067",
+  "name": "Bez ladu a skladu",
+  "genres": [
+    "alternative rock",
+    "new wave",
+    "punk"
+  ],
+  "country": "SK",
+  "city": "Trenčín",
+  "urls": {
+    "web": "https://www.bezladuaskladu.sk/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská alternativní skupina z Trenčína založená v roce 1985. Zakládající sestavu tvořili Peter Kaščák, Richard Rybníček, Martin Beďaťš, Rastislav Kubica a třináctiletý Michal Kaščák. První významné vystoupení v roce 1986 absolvovala společně s CHVM a skupinou E; téhož roku se představila na pražském Rockfestu. Mezi významné koncerty patřil festival Čertovo kolo v letech 1987 a 1988 a vystoupení v Lipnici v roce 1988 po projevu Václava Havla.",
+  "rok-od": 1985,
+  "rok-do": 1997,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Oficiální historie a členové",
+      "publisher": "Bez ladu a skladu",
+      "url": "https://www.bezladuaskladu.sk/",
+      "accessed_at": "2026-12-08",
+      "type": "official_artist_bio",
+      "notes": "Uvádí vznik v Trenčíně roku 1985, zakládající členy, koncerty 1986 s CHVM a skupinou E, Rockfest 86 a festivaly 1987–1988."
+    },
+    {
+      "id": "S2",
+      "title": "Bez ladu a skladu a iné Kaščákoviny",
+      "publisher": "Hudobný život 7–8/2004",
+      "url": "https://xn--h-toa.hc.sk/2004/hz_07_08_2004.pdf#page=53",
+      "accessed_at": "2026-12-08",
+      "type": "magazine_article",
+      "notes": "Popisuje vznik kapely, původní sestavu a první vystoupení na trenčianské svatbě; první regulérní koncert proběhl na přehlídce Gymplrock 85."
+    },
+    {
+      "id": "S3",
+      "title": "Bez ladu a skladu oslávia 35 rokov koncertmi v Česku a na Slovensku",
+      "publisher": "TASR / teraz.sk",
+      "url": "https://www.teraz.sk/kultura/bez-ladu-a-skladu-oslavia-35-rokov-konc/493601-clanok.html",
+      "accessed_at": "2026-12-08",
+      "type": "news_profile",
+      "notes": "Potvrzuje vznik v roce 1985 v Trenčíně, Rockfest 86, festivaly Čertovo kolo 87/88, Lipnici 88 a konec první etapy v roce 1997."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
