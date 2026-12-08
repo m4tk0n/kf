@@ -1,0 +1,139 @@
+{
+  "id": "e000011K",
+  "name": "Koncert The Ex v Brně",
+  "datum_od": "1987-04-30",
+  "datum_do": "1987-04-30",
+  "country": "CZ",
+  "city": "Brno",
+  "venue_id": "v000006K",
+  "band_ids": [
+    "b000006T"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Ex – Concerts Archive 1987",
+      "publisher": "The Ex (official website)",
+      "url": "https://theex.nl/concerts-archive.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv kapely uvádí 30/04/1987, Brno (Czechoslovakia), KS Sezepka."
+    },
+    {
+      "id": "S2",
+      "title": "Brno Concert History",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/locations/brno-czech-republic?page=66",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Nezávislý pomocný záznam potvrzuje datum 30. dubna 1987, The Ex, KS Sezepka a Brno."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1987-04-30",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Oficiální koncertní archiv The Ex uvádí přesné datum, město a místo; Concert Archives záznam nezávisle potvrzuje."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
