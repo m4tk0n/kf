@@ -950,3 +950,122 @@ Oficiální koncertní archiv MCH uvádí:
 ### Metodická poznámka
 - Klubový historický program Paláce Akropolis je retrospektivní archivní pramen, nikoli automaticky dobový plakát. U akcí s další dobovou oporou (např. Konfrontace 17. 6. 1989) je třeba tuto nezávislou evidenci uvést odděleně.
 - U zahraničních cest UJD, Šanova 1 a Psích vojáků jsou v této dávce některé údaje pouze zeměpisnými/časovými leady. Nezakládat z nich přesně datované koncerty bez dalšího pramene.
+
+
+## Nový checkpoint – Junior klub Na Chmelnici: zahraniční účinkující 1988–1992
+
+### 15. 10. 1988 – Praha, Junior klub Na Chmelnici: Group 180 (Maďarsko)
+- Historický program Junior klubu uvádí **15. 10. 1988** dvě vystoupení, v 18:00 a 20:30, maďarského souboru **Group 180 /HU**.
+- Identitu souboru potvrzuje Budapest Music Center: 180-as Csoport, maďarský ansámbl založený roku 1979. Projekt Unearthing the Music jej popisuje jako maďarské těleso nové hudby aktivní 1978–1990, zaměřené na soudobou hudbu a minimalismus.
+- V katalogu vést jeden koncertní event s dvěma programovými časy, pokud se nepodaří doložit, že šlo o dva samostatné koncerty; v poznámce zachovat oba časy z programu.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=7&loc_index=1&no=98&prp=29698
+  - https://info.bmc.hu/en/ensembles/196-180-as-csoport-group-180
+  - https://unearthingthemusic.eu/posts/180-csoport-group-180/
+
+### 7. 11. 1990 – Praha, Junior klub Na Chmelnici: Trespassers (Nizozemsko)
+- Historický program Junior klubu uvádí **7. 11. 1990, 19:30 – Trespassers (Holandsko)**.
+- S vysokou pravděpodobností jde o nizozemskou skupinu **Trespassers W**, vedenou Cor Goutem; nizozemská diskografie dokládá aktivitu skupiny a její vydání v roce 1989, dobová/retrospektivní diskografická dokumentace ji identifikuje jako nizozemskou skupinu.
+- Proto ponechat zdrojový název „Trespassers“ a normalizaci „Trespassers W“ označit jako pravděpodobnou, nikoli jistou, dokud nebude nalezen plakát či report z pražského koncertu.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=35259&hc_index=5&no=98
+  - https://www.nldiscografie.nl/trespassers-w
+  - https://www.rytrut.com/trespassers-w-lintegrale-de-cor-gout/discographie-complete-trespassers-w/aimez-vous-trespassers-w/
+
+### 12. 11. 1990 – Praha, Junior klub Na Chmelnici: Blurt (Velká Británie)
+- Program Junior klubu uvádí **12. 11. 1990, 19:30 – Garáž + Blurt**.
+- Blurt je skupina kolem Teda Miltona; archiv/biografické materiály Teda Miltona dokládají britský původ projektu. Koncert je zahraniční účast britské kapely na československé akci a společný bill s Garáží.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=35259&hc_index=5&no=98
+  - https://www.tedmilton.net/discography/blurtblurt.html
+  - https://www.tedmilton.net/press/nme-1985-1.html
+
+### 18. a 19. 11. 1990 – Praha, Junior klub Na Chmelnici: Tone Dogs (USA)
+- Program uvádí **18. 11. 1990 – Tone Dogs** a **19. 11. 1990 – E + Tone Dogs + Iva Bittová**.
+- Zakladatelka Tone Dogs Amy Denio ve své oficiální biografii uvádí, že kapelu založila v roce 1987 a působila v ní do roku 1991; její vlastní profil uvádí základnu ve státě Washington, USA.
+- Oba dny evidovat jako samostatné eventy. Druhý den výslovně zachovat společný bill s E a Ivou Bittovou.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=35259&hc_index=5&no=98
+  - https://amydenio.bandcamp.com/
+  - https://amydenio.me/spoot-music/
+
+### 7. 12. 1990 – Praha, Junior klub Na Chmelnici: Flor de Mal (Itálie)
+- Program uvádí **7. 12. 1990, 19:30 – Flor de mal (Italie)**.
+- Další záznam Concert Archives uvádí pro 9. 12. 1990 v JK Chmelnice Flor De Mal / Herbst in Peking. To je rozpor v datu a billu: klubový program uvádí Flor de Mal 7. 12., uživatelská koncertní databáze 9. 12. společně s Herbst in Peking. Zatím jde o dva odlišné kandidátní záznamy, nikoli o důvod přepsat datum v klubovém programu.
+- Italský tisk z roku 1991 popisuje Flor de Mal jako trio z Catanie na Sicílii. Tím je italská identita kapely nezávisle podpořena.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=35259&hc_index=5&no=98
+  - https://www.concertarchives.org/bands/flor-de-mal
+  - https://archivio.unita.news/assets/main/1991/12/20/page_027.pdf
+
+### 15. 12. 1990 – Praha, Junior klub Na Chmelnici: Kwartet Jorgi (Polsko)
+- Program uvádí **15. 12. 1990, 19:30 – Irena a Vojtěch Havlovi + Kwartet Jorgi (PLR)**.
+- Kwartet Jorgi je polský folk/ethno soubor založený v Poznani roku 1982; potvrzuje to polský veřejnoprávní rozhlas Polskie Radio a kulturní instituce v Krakově.
+- Vystoupení je tedy doloženým československým koncertem polského souboru, který sdílel večer s Irenou a Vojtěchem Havlovými.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=35259&hc_index=5&no=98
+  - https://www.polskieradio.pl/377/7388/artykul/2679011,kwartet-jorgi
+  - https://www.kultura.krakow.pl/muzyka/93-kwartet-jorgi
+
+### 28. 3. 1991 – Praha, Junior klub Na Chmelnici: Boys Are Back in Town (Dánsko) + Hudba Praha
+- Program uvádí **28. 3. 1991, 19:30 – Hudba Praha + Boys Are Back in Town (Dánsko)**.
+- Klubový program je konkrétní eventový doklad. Zatím nebyla nalezena nezávislá dánská kapelní historie ani dobový report; název a původ ponechat přesně podle programu.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=4&no=98
+  - https://www.zizkovsobe.cz/work/51783?hc_index=4&no=98&page_id=29690
+
+### 29. 3. 1991 – Praha, Junior klub Na Chmelnici: Bonunks (Švédsko)
+- Program uvádí **29. 3. 1991, 19:30 – Bonunks (Švédsko)**.
+- Přepis názvu „Bonunks“ je neobvyklý a při cíleném hledání nebyl spolehlivě identifikován. Zachovat přesný zdrojový zápis a národnostní označení programu; nepřevádět na domnělý název kapely.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=4&no=98
+  - https://www.zizkovsobe.cz/work/51783?hc_index=4&no=98&page_id=29690
+- Priorita: dohledat švédský tisk, plakát, kapelní archiv a ověřit, zda „Bonunks“ není OCR či typografická chyba.
+
+### 4. 4. 1991 – Praha, Junior klub Na Chmelnici: Point Zero – Stephen Buchanan (USA) + Ken Yamazaki (Japonsko)
+- Program uvádí **4. 4. 1991, 19:30 – Point Zero: Stephen Buchanan (USA) + Ken Yamazaki (JAP)**.
+- Předchozí večer 3. 4. 1991 je uveden samostatně Stephen Buchanan: „Metal Eater“, multimediální představení žáka Mina Tanaky. Nezaměňovat tyto dvě položky: 3. 4. je Buchananův samostatný multimediální projekt, 4. 4. program Point Zero s Buchananem a japonským hudebníkem Kenem Yamazakim.
+- Biografické materiály k Yamazakimu uvádějí jeho práci se Stephenem Buchananem v elektronickém/jazzovém projektu Digital Cream od roku 1989. To podporuje vazbu obou hudebníků, ale nikoli automaticky přesnou sestavu Point Zero.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=4&no=98
+  - https://www.yohmei.com/wp-content/uploads/2013/02/Remembrances.pdf
+  - https://jazz.com/encyclopedia/yamazaki-ken-atsumi
+
+### 29. 11. 1991 – Praha, Junior klub Na Chmelnici: Andy White + Caroline Trettine (GB)
+- Program uvádí **29. 11. 1991, 19:30 – Andy White + Caroline Trettine /GB**.
+- Andy White je severoirský písničkář z Belfastu; Caroline Trettine je anglická hudebnice a zpěvačka, působila mimo jiné v The Blue Aeroplanes.
+- Označení „/GB“ je programová národnostní kategorie; zachovat zdrojový zápis a v osobních záznamech evidovat Andyho Whitea jako Northern Irish / UK a Caroline Trettine jako English / UK.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=4&no=98
+  - https://www.musicbrainz.org/artist/81968af2-449d-441c-ac12-e47d59ed69d3
+  - https://carolinetrettine.bandcamp.com/
+  - https://entities.oclc.org/worldcat/entity/E39PBJdRxWqkFvKMc43hYvppT3.html
+
+### 5. 5. 1992 – Praha, Junior klub Na Chmelnici: Trespassers W (Nizozemsko)
+- Program uvádí **5. 5. 1992, 19:30 – Trespassers W (Holandsko)**.
+- To je přesnější potvrzení, že skupina Trespassers W skutečně vystoupila v Praze; návazně lze identitu s položkou „Trespassers (Holandsko)“ z 7. 11. 1990 považovat za pravděpodobnější, stále však ne zcela uzavřenou.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=37300&hc_index=3&no=98
+  - https://www.nldiscografie.nl/trespassers-w
+
+### 16. 4. 1992 – Praha, Junior klub Na Chmelnici: Boys Are Back in Town
+- Program uvádí **16. 4. 1992, 19:30 – Boys Are Back in Town**.
+- Koncert Archives identifikuje kapelu jako „Boys are Back in Town – Rock Band from Denmark“ a eviduje stejný den a venue. To poskytuje doplňující potvrzení dánské identity skupiny.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=37300&hc_index=3&no=98
+  - https://www.concertarchives.org/venues/jk-chmelnice
+
+### 1. 9. 1992 – Praha, Junior klub Na Chmelnici: Garbitskjeng (Nizozemsko)
+- Program uvádí **1. 9. 1992, 19:30 – Garbitskjeng (Holandsko)**.
+- Přesný název kapely je neobvyklý; zachovat zdrojový zápis, bez normalizace. Zatím pouze retrospektivní program Junior klubu, bez nezávislého potvrzení.
+- Zdroj: https://www.palacakropolis.cz/work/29698?event=37300&hc_index=3&no=98
+- Priorita: hledat nizozemské alternativní hudební archivy, dobové plakáty a varianty pravopisu.
+
+### Neuzavřené a v této dávce nezapsané položky
+- **18.–20. 10. 1988 – Teatr 77, Lodž (Polsko):** několik vystoupení polského divadelního souboru v Junior klubu. Je to relevantní přeshraniční kulturní hostování, ale nikoli hudební koncert; zatím mimo koncertní eventy K&F.
+- **8.–13. 10. 1988 – Min Tanaka:** japonský tanečník/performance umělec; archiv uvádí opakované pražské performance. Nezařazovat jako koncert kapely.
+- **17. 6. 1990 – Andy White: The Custer:** klubový program uvádí koncert, ale přesná identita „The Custer“ a vztah k Andymu Whiteovi vyžadují další ověření. Andy White je známý severoirský písničkář; nepřisuzovat mu bez důkazu The Custer jako stálou doprovodnou skupinu.
+- **4. 5. 1990 – Tandem Tinta Blu:** položka programu bez uvedení země původu; další nalezené zmínky se týkají hudebně-divadelního tria, ale nedokládají národnost ani totožnost pražského vystupujícího souboru. Zatím neklasifikovat jako zahraniční kapelu.
+- **1991 – Freeway Jam, 11. 4.:** původ kapely a identita akce nebyly ověřeny; neklasifikovat jako zahraniční bez dalšího pramene.
+- **1991 – Bonunks:** název je přesně převzat z programu; původ kapely je v programu označen jako švédský, ale identita zůstává neověřená.
+- **1992 – Boys Are Back in Town:** zahraniční identita dánské kapely je podpořena Concert Archives; program Junior klubu z roku 1992 sám zemi neuvádí.
