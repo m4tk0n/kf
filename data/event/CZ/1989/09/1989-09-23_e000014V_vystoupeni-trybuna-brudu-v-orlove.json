@@ -1,0 +1,162 @@
+{
+  "id": "e000014V",
+  "name": "Vystoupení Trybuna Brudu v Orlové",
+  "datum_od": "1989-09-23",
+  "datum_do": "1989-09-23",
+  "country": "CZ",
+  "city": "Orlová",
+  "venue_id": null,
+  "band_ids": [
+    "b000010T"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Orlová 1989 – místo koncertu policejní fraška",
+      "publisher": "Mašurkovské podzemné 7/89",
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source_fanzine",
+      "notes": "Dobová reportáž uvádí datum 23. 9. 1989, Orlovou, venkovní zahradu a Trybuna Brudu jako první kapelu programu; koncert rozehnala policie."
+    },
+    {
+      "id": "S2",
+      "title": "Kmeny 0 – Punk",
+      "publisher": "Punk.cz / Kmeny",
+      "url": "https://www.punk.cz/data/USR_120_NOVY/KMENY0_A_F_Punk.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "book_chapter",
+      "notes": "Historický přehled uvádí Trybuna Brudu jako polskou punkovou kapelu, která vystoupila na neoficiální akci v Orlové."
+    },
+    {
+      "id": "S3",
+      "title": "Trybuna Brudu – PGNM",
+      "publisher": "Jimmy Jazz Records",
+      "url": "https://www.jimmyjazz.pl/product-pol-10777-PGNM-LP-czarny-winyl.html",
+      "accessed_at": "2026-12-08",
+      "type": "label_catalog",
+      "notes": "Potvrzuje původ kapely v Polsku, hardcore-punkový žánr a období činnosti."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1989-09-23",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Dobový fanzin uvádí přesné datum, město, venkovní zahradu a Trybuna Brudu jako první kapelu. Přesná adresa a totožnost hostitelské zahrady nejsou známy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
