@@ -1,0 +1,220 @@
+{
+  "id": "000021",
+  "name": "Koncert S.P.S. a Punk Floid v klubu Neutral",
+  "datum_od": "2011-03-12",
+  "datum_do": "2011-03-12",
+  "country": "CZ",
+  "city": "Plzeň",
+  "venue_id": "000008",
+  "band_ids": [
+    "000052",
+    "000059"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "SPS – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=750",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí dne 12. 3. 2011 v Plzni, Neutral, kapely Bobr chutná 2x, Punk Floid a SPS; poznámka v archivu označuje akci otazníkem jako možný křest CD Útěk z reality."
+    },
+    {
+      "id": "S2",
+      "title": "Punk Floid – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=686",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí stejný koncert 12. 3. 2011 v Plzni, Neutral, s Punk Floid a SPS; Bobr chutná 2x zde v line-upu není."
+    },
+    {
+      "id": "S3",
+      "title": "SPS vyjedou na klubové turné s novou deskou a Punk Floid",
+      "publisher": "iREPORT",
+      "url": "https://www.ireport.cz/clanky/news/9664-sps-vyjedou-na-klubove-turne-s-novou-deskou-a-punk-floid",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_tour_announcement",
+      "notes": "Dobový tiskový text uvádí 12. 3. 2011 Plzeň, klub Neutrál, S.P.S. + Punk Floid. Výslovný křest alba se podle tohoto zdroje konal až 25. 3. 2011 v pražském Rock Café. Bobr chutná 2x uvádí u jiných zastávek turné, nikoli u Plzně."
+    },
+    {
+      "id": "S4",
+      "title": "Neutral (Plzeň) – archiv míst",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/mista.php?detail=24",
+      "accessed_at": "2026-12-08",
+      "type": "venue_archive",
+      "notes": "Potvrzuje Neutral v Plzni a koncert 12. 3. 2011 od 20:00."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    }
+  },
+  "date_claims": [
+    {
+      "date": "2011-03-12",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Datum a místo potvrzují archiv SPS, archiv Punk Floid, dobový tiskový text a archiv klubu. Bobr chutná 2x je uveden pouze v jednom z archivů, jeho účast není potvrzena; označení akce jako křtu CD je v archivu s otazníkem a dobový tisk uvádí křest 25. 3. v Praze."
+    }
+  ]
+}
