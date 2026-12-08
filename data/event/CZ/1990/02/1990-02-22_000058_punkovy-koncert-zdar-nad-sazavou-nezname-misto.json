@@ -7,7 +7,8 @@
   "city": "Žďár nad Sázavou",
   "venue_id": null,
   "band_ids": [
-    "000074"
+    "000074",
+    "000081"
   ],
   "tour_id": null,
   "sources": [
@@ -113,6 +114,12 @@
       ]
     },
     "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1"
