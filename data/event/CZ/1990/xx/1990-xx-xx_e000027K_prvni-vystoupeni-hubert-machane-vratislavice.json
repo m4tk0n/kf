@@ -1,0 +1,100 @@
+{
+  "id": "e000027K",
+  "name": "První vystoupení obnoveného Huberta Macháně ve Vratislavicích",
+  "datum_od": "1990-xx-xx",
+  "datum_do": "1990-xx-xx",
+  "country": "CZ",
+  "city": "Vratislavice nad Nisou",
+  "venue_id": "v000008P",
+  "band_ids": [
+    "b000024H"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hubert Macháně",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10721",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil uvádí první vystoupení obnovené sestavy v zimě 1990 v pivovarské restauraci ve Vratislavicích."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1990",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Zdroj uvádí zimu 1990, bez přesného dne a měsíce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
