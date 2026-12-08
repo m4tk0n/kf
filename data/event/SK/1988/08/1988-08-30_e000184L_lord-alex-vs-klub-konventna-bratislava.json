@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_history",
       "notes": "Uvádí premiérový koncert Mladých rozletů v srpnu 1988 ve VŠ klubu Konventná společně s Lord Alex."
+    },
+    {
+      "id": "S5",
+      "title": "Voknoviny č. 10 – 21. srpna 1988, „P. Inflagranti volá Bratislava“",
+      "publisher": "Vokno / Voknoviny",
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_samizdat_fanzine",
+      "notes": "Dobový report na s. 9 popisuje společnou akci Kosa z nosa, Mladé rozlety, Lord Alex a Pokrytci v malém klubu v centru Bratislavy. Tisk uvádí „30.8.86“, ale zároveň úterý; 30.8.1988 byl úterý a číslo Voknovin je datováno 21.8.1988. Akademická práce samostatně uvádí 30.8.1988."
     }
   ],
   "date_claims": [
@@ -160,14 +169,26 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S3",
-        "S4"
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     }
   }
