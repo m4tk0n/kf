@@ -1,0 +1,98 @@
+{
+  "id": "e000039K",
+  "name": "Koncertní záznam Šanov 1 – Osvračín 1988",
+  "datum_od": "1988-xx-xx",
+  "datum_do": "1988-xx-xx",
+  "country": "CZ",
+  "city": "Osvračín",
+  "venue_id": null,
+  "band_ids": [
+    "b000008S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Šanov – Live Osvračín 1988",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Sanov",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Rejstřík dochovaných nahrávek uvádí Live Osvračín z roku 1988."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Projekt Punk uvádí dochovaný živý záznam pouze s rokem; přesný den a venue nejsou doloženy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
