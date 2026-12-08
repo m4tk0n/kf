@@ -572,3 +572,24 @@ The study states that these bands, like Nico and other touring musicians, were p
 44. Identify the tour dates and exact Modrý pavilon location for Laughing Clowns and The Go-Betweens from Australian band itineraries, manager correspondence, Miloš Čuřík's archive and Czech participant testimony.
 45. Determine whether the two Modrý pavilon performances occurred on separate dates or as part of a shared event; do not assume they shared a bill.
 46. Search the archives of Rough Trade and other connected labels for further foreign acts whose spontaneous Prague concerts were arranged through Miloš Čuřík.
+
+
+## Zóna A – additional early-history and international-tour evidence
+
+### Prague debut outside Bratislava – June 1985 (date and venue unresolved)
+- Zóna A's official retrospective history states: “Jún: Prvý koncert mimo Bratislavy - v Prahe.”
+- This establishes a Prague performance in June 1985 as the band's first concert outside Bratislava.
+- Exact day, venue, promoter, lineup and co-performers are not given. Do not invent a date or venue, and do not merge this with later Prague concerts.
+- Status: first-party retrospective evidence for a held concert at month/city precision; event identity remains incomplete.
+- Source: Zóna A official history: https://www.zonaa.sk/historia.html
+
+### Jarocin Festival, Poland – 1986 (attempted participation, not a held event)
+- Zóna A's official history says the band was selected/expected to participate in the Jarocin festival, but the State Security (StB) prevented the trip by confiscating the members' passports.
+- This is evidence of a thwarted international booking/travel attempt, not evidence that Zóna A performed in Jarocin. Do not create a completed concert event or performer link for the festival.
+- The band's history also states that it had no concerts from July 1985 until August 1986 because attempts to perform were repeatedly blocked.
+- Status: documented attempted foreign festival appearance; explicitly not performed.
+- Source: Zóna A official history: https://www.zonaa.sk/historia.html
+
+### Research implications
+- Search Czech and Slovak contemporary press, venue histories and participant recollections for the June 1985 Prague debut; preserve the month-only date until a stronger source appears.
+- Search Jarocin festival programmes and Polish archives for the 1986 invitation/selection, while keeping the band's account of passport confiscation attributed to its own retrospective history.
