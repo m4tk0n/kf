@@ -1,0 +1,241 @@
+{
+  "id": "b000046D",
+  "name": "Davová psychóza",
+  "genres": [
+    "punk",
+    "hardcore punk"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": "https://davovapsychoza.sk/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/davovapsychozaofficial",
+    "spotify": null
+  },
+  "description": "Bratislavská punková skupina založená na podzim 1987 hudebníky z kapel Kota 22 a Ditruvit. V původní sestavě působili Martin Šebeň, Marcel Duchoň, Roman „Klinec“ Hlobeň a od roku 1988 zpěvák Ján Kassa. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladými rozlety. V roce 1991 vydala debutové album Antropofóbia; později se její tvorba posunula k hardcore punku.",
+  "rok-od": 1987,
+  "rok-do": null,
+  "prvni koncert": "1988-xx-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1991,
+      "nazev": "Antropofóbia",
+      "nosic": "album"
+    },
+    {
+      "rok": 1993,
+      "nazev": "Svet žaluje",
+      "nosic": "album"
+    },
+    {
+      "rok": 1998,
+      "nazev": "Kríza vedomia",
+      "nosic": "album"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Nakŕmte prežratých",
+      "nosic": "album"
+    },
+    {
+      "rok": 2019,
+      "nazev": "Emancipácia",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Davová psychóza",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=174-Davova-psychoza&lang=CZ",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Uvádí slovenskou punkovou skupinu z Bratislavy, vznik v roce 1987, původní členy a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Davová psychóza",
+      "publisher": "Kultura.cz",
+      "url": "https://www.kultura.cz/profile/19529-davova-psychoza",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Historie uvádí první koncert v létě 1988 v bratislavském Muko klubu společně s Lord Alex a Mladými rozlety; popisuje dobové schvalování textů a zákaz některých skladeb."
+    },
+    {
+      "id": "S3",
+      "title": "Davová psychóza",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/davova-psychoza",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Potvrzuje vznik na podzim 1987 v Bratislavě, vazby na Kota 22 a Ditruvit, příchod zpěváka Jána Kassy na začátku 1988 a první vystoupení v létě 1988 v Muko klubu."
+    },
+    {
+      "id": "S4",
+      "title": "Davová psychóza – historie",
+      "publisher": "CS MUSIC",
+      "url": "https://csmusic.sk/skup-141-davova-psychoza",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí první koncert v létě 1988 v Muko klubu s Lord Alex a Mladými rozlety; dále základní historii kapely."
+    },
+    {
+      "id": "S5",
+      "title": "Davová psychóza – diskografie a členové",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=174-Davova-psychoza&lang=CZ",
+      "accessed_at": "2026-12-08",
+      "type": "discography_database",
+      "notes": "Uvádí alba Antropofóbia (1991), Svet žaluje (1993), Kríza vedomia (1998), Nakŕmte prežratých (2004) a Emancipácia (2019)."
+    },
+    {
+      "id": "S6",
+      "title": "Davová psychóza – oficiální web",
+      "publisher": "Davová psychóza",
+      "url": "https://davovapsychoza.sk/",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_website",
+      "notes": "Oficiální web skupiny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    }
+  }
+}
