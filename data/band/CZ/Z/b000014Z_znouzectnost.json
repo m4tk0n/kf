@@ -1,0 +1,129 @@
+{
+  "id": "b000014Z",
+  "name": "Znouzectnost",
+  "genres": [
+    "punk",
+    "punk rock",
+    "alternativní rock"
+  ],
+  "country": "CZ",
+  "city": "Plzeň",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Plzeňská punkrocková a alternativní skupina vzniklá v roce 1986. V katalogu Projekt Punk jsou doloženy živé záznamy z Plzně (1986), Dasnice, Dýšiny a Prahy (1988) i další koncertní nahrávky do roku 1993.",
+  "rok-od": 1986,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Znouzectnost",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5526",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil kapely v seznamu Punk.cz."
+    },
+    {
+      "id": "S2",
+      "title": "Znouzectnost",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Znouzectnost",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Uvádí vznik v roce 1986 v Plzni a dochované živé záznamy z Plzně 1986, Dasnice 1988, Dýšiny 1988, Prahy 1988 a dalších míst do roku 1993."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
