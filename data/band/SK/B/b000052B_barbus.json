@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina založená v roce 1986. Sestavu tvořili Maroš „Veslo“ Veselský (zpěv), Miko/Mikko „Mikko“ Šimboch (bicí), Erik „Erino“ Dritomský (kytara) a Robo „Šeňo“ Schönhauser (basa). Kapela odehrála podle retrospektivního zdroje dva koncerty a pořídila jediné demo Prvé vydanie. První vystoupení se uskutečnilo v září 1987 v garáži v Jurajovom dvore společně s Krach. Druhé vystoupení proběhlo v září 1987 v Horském parku v rámci nelegální veřejné zkoušky Zóny A; Barbus jako jediná kapela odehrál celý set před policejním zásahem. V listopadu 1987 se Barbus rozpadl. Veslo a Mikko následně navázali na činnost v projektu, z něhož vznikl Lord Alex.",
+  "description": "Bratislavská punková skupina založená v roce 1986. Základní sestavu tvořili Erik „Erino“ Dritomský (kytara), Miro/Miko „Mikko“ Šimboch (bicí), Maroš „Veslo“ Veselský (zpěv) a Robo „Šeňo“ Schönhauser (basa). Retrospektivní zdroje uvádějí pouze dvě koncertní vystoupení a jediné demo Prvé vydanie (1987). První vystoupení se konalo v září 1987 v garáži v Jurajovom dvore společně s Krach a Šikmou plochou (podle databáze slovenského punku); druhé proběhlo v září 1987 v Horském parku v rámci veřejné zkoušky Zóny A. Podle Veslovy vzpomínky Barbus odehrál celý set a Krach dvě skladby, zatímco oficiální chronologie Zóny A uvádí, že zahrát stihly Barbus a Krach. Odborná studie Miroslava Michely uvádí v souvislosti se zásahem také Barbus a Tlak; rozdíl v identifikaci účinkujících ponecháváme otevřený. Po rozpadu v roce 1987 se část členů propojila s hudebníky z Krachu v projektu Lord Alex.",
   "rok-od": 1986,
   "rok-do": 1987,
   "prvni koncert": "1987-09-xx",
@@ -52,7 +52,7 @@
       "url": "https://www.zonaa.sk/historia.html",
       "accessed_at": "2026-12-08",
       "type": "official_band_history",
-      "notes": "Oficiální chronologie uvádí září 1987, nelegální veřejnou zkoušku v Horském parku a policejní zásah; jako kapely, které stihly zahrát, jmenuje Barbus a Krach."
+      "notes": "Oficiální chronologie Zóny A uvádí září 1987, nelegální veřejnou zkoušku v Horském parku a policejní zásah; jako skupiny, které stihly zahrát, jmenuje Barbus a Krach."
     },
     {
       "id": "S4",
@@ -97,7 +97,25 @@
       "url": "https://www.sav.sk/journals/uploads/03122129michela%20a.pdf",
       "accessed_at": "2026-12-08",
       "type": "academic_study",
-      "notes": "Odborný kontext policejního zásahu v Horském parku a represí vůči bratislavské punkové scéně. V textu se vyskytují rozdílné formulace ohledně toho, které kapely byly na akci avizovány a které skutečně vystoupily."
+      "notes": "Odborný kontext policejního zásahu v Horském parku a represí vůči bratislavské punkové scéně. V popisu konkrétní akce uvádí Barbus a Tlak, což se liší od chronologie Zóny A a vzpomínky Vesla, které uvádějí Barbus a Krach."
+    },
+    {
+      "id": "S9",
+      "title": "Pank zo slovenských garáži – Zóna A (chronologie)",
+      "publisher": "Peter „Koňýk“ Schredl / Zóna A",
+      "url": "https://rock-music.estranky.cz/clanky/pank-zo-slovenskych-garazi-/shhdhistoria.html",
+      "accessed_at": "2026-12-08",
+      "type": "first_person_band_chronology",
+      "notes": "Chronologie Zóny A uvádí v září 1987 policejní zásah při ilegální veřejné zkoušce v Horském parku; zahrát stihly pouze Barbus (Mikko za bicími) a Krach (Lump na kytaru). Je to v rozporu s odbornou studií, která v popisu události uvádí Barbus a Tlak."
+    },
+    {
+      "id": "S10",
+      "title": "Archivní pomůcky ABS – vysvětlení rozsahu a limitů vyhledávače",
+      "publisher": "Archiv bezpečnostních složek",
+      "url": "https://www.abscr.cz/archivni-pomucky/",
+      "accessed_at": "2026-12-08",
+      "type": "archival_research_finding_aid",
+      "notes": "Metodický zdroj pro další pátrání: zveřejněné registrační a archivní protokoly jsou pouze orientační jmenný rejstřík; absence výsledku neprokazuje absenci spisu a nalezený záznam sám nepotvrzuje dochování fyzického spisu. Pro slovenské krajské správy odkazuje ABS na evidenční podklady ÚPN."
     }
   ],
   "field_verification": {
@@ -140,8 +158,11 @@
         "S1",
         "S2",
         "S3",
+        "S4",
         "S5",
-        "S6"
+        "S6",
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -202,7 +223,9 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9",
+        "S10"
       ]
     }
   }
