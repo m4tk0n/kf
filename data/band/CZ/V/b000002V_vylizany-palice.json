@@ -1,0 +1,143 @@
+{
+  "id": "b000002V",
+  "name": "Vylízaný palice",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Jihlava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Krátkodobé jednorázové vystoupení tria Petra Štěpána, Pavla Štěpána a Leoše Kosteleckého v září 1985, ještě před přijetím názvu Hrdinové nové fronty. Podle vzpomínky Pavla Štěpána vystoupila skupina na festivalu v Henčově. Jde o koncertně doložený název, proto je veden odděleně od pozdější kapely Hrdinové nové fronty.",
+  "rok-od": 1985,
+  "rok-do": 1985,
+  "prvni koncert": "1985-09-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S4",
+      "title": "XIII. STOLETÍ – 15 LET BRATRSTVA VLKODLAKA – část 1.",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/2438/xiii--stoleti--15-let-bratrstva-vlkodlaka---cast-1-/",
+      "accessed_at": "2026-12-08",
+      "type": "article",
+      "notes": "Historie HNF a doložení jednorázového vystoupení pod názvem Vylízaný palice v září 1985."
+    },
+    {
+      "id": "S5",
+      "title": "Pavel Štěpán (1967)",
+      "publisher": "Paměť národa / Post Bellum",
+      "url": "https://www.memoryofnations.eu/cs/stepan-pavel-20170216-0",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Vzpomínka Pavla Štěpána na vznik Vylízaných palic a vystoupení na festivalu v Henčově."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
