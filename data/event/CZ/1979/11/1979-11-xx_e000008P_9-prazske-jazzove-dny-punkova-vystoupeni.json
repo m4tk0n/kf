@@ -1,8 +1,8 @@
 {
   "id": "e000008P",
   "name": "9. Pražské jazzové dny – punková vystoupení",
-  "datum_od": "1979-11-xx",
-  "datum_do": "1979-11-xx",
+  "datum_od": "1979-11-02",
+  "datum_do": "1979-11-04",
   "country": "CZ",
   "city": "Praha",
   "venue_id": null,
@@ -29,6 +29,24 @@
       "accessed_at": "2026-12-08",
       "type": "band_profile",
       "notes": "Profil potvrzuje vystoupení Energie G na 9. Pražských jazzových dnech v listopadu 1979."
+    },
+    {
+      "id": "S3",
+      "title": "9. Pražské jazzové dny",
+      "publisher": "Jazzová sekce",
+      "url": "https://jazzova-sekce.cz/9-prazske-jazzove-dny/",
+      "accessed_at": "2026-12-09",
+      "type": "organizer_programme_and_event_archive",
+      "notes": "Retrospektivní program pořadatele uvádí 9. PJD ve dnech 2.–4. 11. 1979 a konkrétně Antitmu 16 v neděli 4. 11. 1979 v 10.00 na Folimance. Zároveň rozepisuje další programové bloky a místa festivalu."
+    },
+    {
+      "id": "S4",
+      "title": "Jazzová sekce – digitální archiv programů Pražských jazzových dnů",
+      "publisher": "Scriptum – archiv samizdatových a nezávislých periodik",
+      "url": "https://scriptum.cz/cs/periodika/jazzova-sekce",
+      "accessed_at": "2026-12-09",
+      "type": "digitized_contemporary_program_archive",
+      "notes": "Scriptum zpřístupňuje OCR dobových programů 9. PJD pro 2., 3. a 4. listopadu 1979 a dokument „scéna alternativní hudby“. Katalog dokládá dostupnost primárních dobových programů; pro konkrétní údaj o Antitmĕ je v tomto záznamu přesná položka ověřena také retrospektivním programem pořadatele."
     }
   ],
   "date_claims": [
@@ -40,6 +58,22 @@
         "S2"
       ],
       "notes": "Oba profily uvádějí 9. Pražské jazzové dny v listopadu 1979; přesný den a konkrétní sál nejsou v těchto pramenech uvedeny."
+    },
+    {
+      "date": "1979-11-02",
+      "precision": "day",
+      "source_ids": [
+        "S3"
+      ],
+      "notes": "Začátek 9. Pražských jazzových dnů podle archivu pořadatele; festival probíhal 2.–4. 11. 1979."
+    },
+    {
+      "date": "1979-11-04",
+      "precision": "day",
+      "source_ids": [
+        "S3"
+      ],
+      "notes": "Konkrétní vystoupení Antitmy 16. je v programu zařazeno na neděli 4. 11. 1979."
     }
   ],
   "field_verification": {
@@ -60,15 +94,13 @@
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/country": {
@@ -144,6 +176,108 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/2/date": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/2/precision": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/2/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/0/band_id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/0/time": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/0/venue": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
-  }
+  },
+  "performances": [
+    {
+      "band_id": "b000003A",
+      "date": "1979-11-04",
+      "time": "10:00",
+      "venue": "Folimanka",
+      "notes": "Program 9. PJD uvádí Antitmu 16. v nedělním dopoledním bloku."
+    }
+  ]
 }
