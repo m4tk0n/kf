@@ -553,3 +553,22 @@ The band's own concert archive provides exact dates and venues for multiple Czec
 41. Obtain the original programme for the Wrocław Festival of Independent Czech and Slovak Culture (3–5 November 1989); verify exact stages, times and full Czech/Slovak participant list, including MCH Band and Šanov 1.
 42. Cross-check Zóna A's 1989 Czech tour dates against contemporary flyers, local press and venue archives; use the official band archive as a reliable first-party retrospective baseline, not as the only source where independent evidence can be found.
 43. Expand the Slovak-to-Czech touring branch to Ex Tip, Davová psychóza, Lord Alex, Problém 5 and other Slovak punk/new-wave acts named in the Zóna A concert archive.
+
+
+## Additional foreign bands in Prague – Modrý pavilon, dates not yet identified
+
+Hana Zimmerhaklová's study, based on an October 2008 oral-history interview with organizer Miloš Čuřík, explicitly names two additional foreign acts whose illegal concerts he organized at the Modrý pavilon in Prague 4:
+- Laughing Clowns (Australia; post-punk / experimental rock).
+- The Go-Betweens (Australia; indie rock / post-punk).
+
+The study states that these bands, like Nico and other touring musicians, were passing through Czechoslovakia as part of tours and that the concerts were arranged spontaneously. It does not give dates, exact days, or a more precise venue address in the relevant passage. The Modrý pavilon should therefore be treated as the venue name used by the source, not yet as a fully identified building/address.
+- Status: confirmed that Čuřík organized illegal concerts by both acts at Modrý pavilon; event-level dates and exact address unresolved. Keep as two undated event leads, not date-specific event records.
+- Primary evidence base: Zimmerhaklová's published study and its cited oral-history interview with Miloš Čuřík (COH, October 2008); footnote 44 also cites Josef Vlček's overview of alternative music scenes.
+- Sources:
+  - Zimmerhaklová, “Nico, legenda hudebního undergroundu…”, Soudobé dějiny 18/3 (2011), pp. 421–424: https://www.sd.usd.cas.cz/pdfs/sod/2011/03/06.pdf
+  - Academia full text: https://www.academia.edu/112504750/Nico_legenda_hudebn%C3%ADho_undergroundu_v_Brn%C4%9B_a_Praze_Ke_koncertov%C3%A1n%C3%AD_zahrani%C4%8Dn%C3%ADch_hudebn%C3%ADk%C5%AF_v_komunistick%C3%A9m_%C4%8Ceskoslovensku
+
+## Additional next research actions
+44. Identify the tour dates and exact Modrý pavilon location for Laughing Clowns and The Go-Betweens from Australian band itineraries, manager correspondence, Miloš Čuřík's archive and Czech participant testimony.
+45. Determine whether the two Modrý pavilon performances occurred on separate dates or as part of a shared event; do not assume they shared a bill.
+46. Search the archives of Rough Trade and other connected labels for further foreign acts whose spontaneous Prague concerts were arranged through Miloš Čuřík.
