@@ -1,0 +1,114 @@
+{
+  "id": "000088",
+  "name": "U.K. Subs",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "GB",
+  "city": "London",
+  "urls": {
+    "web": "https://www.uksubs.co.uk/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Britská punkrocková skupina založená v Londýně roku 1976 zpěvákem Charliem Harperem. Patřila k výrazným představitelům druhé vlny britského punku a od konce 70. let intenzivně koncertovala v Evropě. V únoru 1991 vystoupila ve vídeňském Rockhausu na koncertě se Zónou A.",
+  "rok-od": 1976,
+  "rok-do": null,
+  "prvni koncert": "1976-xx-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Another Kind of Blues",
+      "year": 1979
+    },
+    {
+      "title": "Brand New Age",
+      "year": 1980
+    },
+    {
+      "title": "Endangered Species",
+      "year": 1982
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "U.K. Subs – official website",
+      "publisher": "U.K. Subs",
+      "url": "https://www.uksubs.co.uk/",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Potvrzuje existenci kapely, frontmana Charlieho Harpera a historii britské punkové skupiny."
+    },
+    {
+      "id": "S2",
+      "title": "U.K. Subs",
+      "publisher": "AllMusic",
+      "url": "https://www.allmusic.com/artist/uk-subs-mn0000177612/biography",
+      "accessed_at": "2026-12-08",
+      "type": "music_database",
+      "notes": "Popisuje vznik v Londýně roku 1976 a zařazení do britského punku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
