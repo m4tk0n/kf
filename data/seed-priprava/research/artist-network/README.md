@@ -1643,3 +1643,162 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
   - https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=70
   - https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98
   - https://www.tradera.com/da/item/210812/755548768/-dansk-sj%C3%A6lden-1989-bush-beater-shirley-capetown-7-single-vinyl-reggae
+
+
+## Klubový audit – Junior klub Na Chmelnici, kompletní program 1988
+
+### Rozsah a pravidla auditu
+- Prošel jsem přímo oficiální archiv Junior klubu pro rok 1988, včetně samostatné lokace Sál hotelu Tichý. Níže jsou nově vytěžené hudební koncertní položky; názvy zachovávají podobu programu.
+- Položka **15. 10. 1988 – Group 180 /HU** už má samostatný výzkumný oddíl v předchozí části README; nevytvářet druhý event.
+- Datum **23. 4. 1988** je v K&F již použito pro samostatnou akci v Jihlavě. Zde uvedený pražský koncert Hudba Praha + Krásné nové stroje je jiný event, nikoli duplicita.
+- Datum **30. 1. 1988** se v K&F vyskytuje u soukromé akce „Horečka sobotní noci“ ve východních Čechách. Pražský koncert Hudba Praha + Milé tváře je samostatný event.
+- U dvou časů téhož programu ponechat oba časy v jednom eventu, pokud archiv neukazuje jiný bill.
+
+### Nově vytěžené koncertní položky
+
+**Leden 1988**
+- 12. 1. 19:30 – Garáž + Sluníčko.
+- 13. 1. 19:30 – Laura a její tygři.
+- 14. 1. 19:30 – Michaelův strýček + Nic.
+- 16. 1. 19:30 – Krásné nové stroje.
+- 20. 1. 19:30 – Jižní pól + Janda.
+- 21. 1. 19:30 – Avocado.
+- 22. 1. 19:30 – Omnibus + Ratataplán.
+- 24. 1. 19:30 – Dybbuk + Psí vojáci.
+- 30. 1. 19:30 – Hudba Praha + Milé tváře.
+- 31. 1. 19:30 – Krausberry.
+
+**Únor 1988**
+- 4. 2. 19:30 – Yo Yo Band.
+- 9. 2. 19:30 – Už jsme doma.
+- 10. 2. 19:30 – Pavel Dobeš + Miloš Dvořáček.
+- 11. 2. 19:30 – Pavel Richter Band.
+- 14. 2. 19:30 – Dunaj (pražská premiéra).
+- 15. 2. 19:30 – Propolis.
+- 19. 2. 19:30 – Původní Bureš + Hudba Praha.
+- 20. 2. 19:30 – Krásné nové stroje + Bez ladu a skladu (Slovensko, Trenčín).
+- 21. 2. 19:30 – Hogo + Dux.
+- 22. 2. 19:30 – Garáž + Nic.
+- 23. 2. 19:30 – P.V.O. (Psí vojáci) + Kokrment.
+- 24. 2. 19:30 – Vítkovo kvarteto + Tycho.
+- 27. 2. 19:30 – Pedál + Krausberry.
+- 29. 2. 19:30 – Precedens.
+
+**Březen 1988**
+- 10. 3. 19:30 – Mercedes + Omnibus.
+- 11. 3. 19:30 – Hudba Praha + Nic.
+- 12. 3. 19:30 – V.Z. (Visací zámek).
+- 13. 3. 19:30 – Abraxas + Zoo.
+- 17. 3. 19:30 – Garáž + Panika.
+- 18. 3. 19:30 – Ivan Hlas a Nahlas.
+- 19. 3. 18:00 a 20:30 – P.V.O. (Psí vojáci) + Ženy.
+- 20. 3. 18:00 a 20:30 – Vladimír Mišík & Etc…
+- 23. 3. 19:30 – Křtiny na Chmelnici / nové desky Pantonu: Bluesberry.
+- 24. 3. 19:30 – Vitouš trio + Pavel Richter.
+- 27. 3. 19:00 – Křtiny na Chmelnici / nové desky Pantonu: Laura a její tygři.
+- 28. 3. 19:30 – Křtiny na Chmelnici / nové desky Pantonu: Krausberry.
+- 29. 3. 16:30 a 19:30 – Křtiny na Chmelnici / nové desky Pantonu: Z kopce.
+- 30. 3. 19:30 – Helena Arnetová + Framus 5.
+- 31. 3. 19:30 – Křtiny na Chmelnici / nové desky Pantonu: Krásné nové stroje.
+
+**Duben 1988**
+- 18. 4. 18:30 – Garáž + Panika.
+- 20. 4. 18:30 – Krausberry.
+- 21. 4. 18:30 – Vitouš trio + Pavel Richter.
+- 22. 4. 17:00 a 20:00 – Majklův strýček.
+- 23. 4. 18:30 – Hudba Praha + Krásné nové stroje (Praha; odlišné od již evidované akce v Jihlavě téhož dne).
+- 26. 4. 18:30 – Č.p. 87 + Panika.
+- 27. 4. 18:30 – Nic + Lyka.
+- 30. 4. 18:30 – Už jsme doma.
+
+**Květen 1988**
+- 3. 5. 17:00 a 19:30 – Dunaj.
+- 7. 5. 18:30 – Marlene.
+- 10. 5. 18:30 – Durman + Posejpal.
+- 12. 5. 18:30 – P.V.O. (Psí vojáci).
+- 14. 5. 18:30 – Máma Bubo.
+- 15. 5. 18:30 – Hudba Praha + Masomlejn.
+- 25. 5. 18:30 – Vitouš trio.
+
+**Červen 1988**
+- 1. 6. 17:00 a 19:30 – Pavel Dobeš.
+- 6. 6. 18:30 – Garáž + Panika.
+- 8. 6. 19:30 – Mandragora.
+- 10. 6. 16:30 a 19:30 – Ivan Hlas a Nahlas.
+- 12. 6. 18:30 – Dvouletá fáma.
+- 15. 6. 18:30 – Marsyas: dotočná nové LP desky.
+- 16. 6. 18:30 – Krásné nové stroje + Už jsme doma.
+- 17. 6. 17:00 a 19:30 – Iva Bittová + Pavel Fajt: Dunaj.
+- 20. 6. 17:00 a 19:30 – Z kopce + Ženy + Ošklid + Strašidla.
+- 21. 6. 18:30 – Křtiny na Chmelnici / nové desky Pantonu: Betula Pendula + Jan Burian.
+- 22. 6. 18:30 – Krausberry + Původní Bureš.
+- 23. 6. 18:30 – Hudba Praha + Lucie + Milé tváře.
+- 24. 6. 17:00 a 19:30 – Krásné nové stroje + P.V.O. (Psí vojáci).
+- 27. 6. 18:30 – Vítkovo kvarteto + Hlahol + Č.p. 87.
+- 28. 6. 18:30 – Garáž + Pedál + Půlnoc.
+
+**Září 1988**
+- 19. 9. 18:30 – Garáž + EAP.
+- 22. 9. 17:00 a 19:30 – Křtiny na Chmelnici / nové desky Pantonu: Vladimír Merta + Dobrá úroda.
+- 23. 9. 18:30 – Hudba Praha + Echt!
+- 24. 9. 18:30 – P.V.O. (Psí vojáci) + Krásné nové stroje.
+- 26. 9. 19:30 – Křtiny na Chmelnici / nové desky Pantonu: Jablkoň.
+- 27. 9. 19:30 – Křtiny na Chmelnici / nové desky Pantonu: Ivan Hlas a Nahlas.
+- 29. 9. 18:00 a 20:30 – Vladimír Mišík & Etc… + Visací zámek + Panika.
+- 30. 9. 18:00 a 20:30 – Křtiny na Chmelnici / nové desky Pantonu: Jaromír Nohavica.
+
+**Říjen 1988**
+- 1. 10. 19:30 – Hudba Praha + Vltava + Ženy.
+- 3. 10. 19:30 – Kokrment + Půlnoc.
+- 6. 10. 19:30 – Dr. Max.
+- 10. 10. 19:30 – Hudba Praha + Psí vojáci + Anna a já.
+- 15. 10. 18:00 a 20:30 – Group 180 /HU; tento event už je uložen v samostatném oddílu a nesmí se zdvojit.
+- 31. 10. 17:00 a 19:30 – Precedens.
+
+**Listopad 1988**
+- 1. 11. 19:30 – Psí vojáci + Původní Bureš + Hogo.
+- 2. 11. 18:00 a 20:30 – Vladimír Mišík & Etc… + Dunaj.
+- 9. 11. 18:00 a 20:30 – English Lesson + Kartágo (identita English Lesson zatím nevyřešena).
+- 10. 11. 19:30 – Progres Organization.
+- 15. 11. 19:30 – Relaxace.
+- 16. 11. 18:00 a 20:30 – Visací zámek + Pedál.
+- 19. 11. 18:00 a 20:30 – Laura a její tygři.
+- 26. 11. 19:30 – Hudba Praha.
+- 27. 11. 19:30 – Nic + Máma Bubo.
+- 29. 11. 19:30 – Dvouletá fáma.
+- 30. 11. 19:30 – Krausberry.
+
+**Prosinec 1988**
+- 1. 12. 18:00 a 20:30 – Žlutý pes.
+- 11. 12. 19:30 – Hudba Praha + V2 + qkk.
+- 18. 12. 19:30 – Krásné nové stroje.
+- 20. 12. 19:30 – Oldřich Janota.
+- 22. 12. 19:30 – Babalet.
+
+### Identifikační a metodické poznámky
+- **Bez ladu a skladu:** oficiální archivní program z 20. 2. 1988 potvrzuje pražský koncert; oficiální web kapely i slovenské hudební zdroje potvrzují, že jde o slovenskou skupinu z Trenčína založenou roku 1985.
+- **P.V.O. / Psí vojáci:** P.V.O. znamená „Psí vojáci osobně“ a byla to krycí/programová podoba Psích vojáků v době, kdy mohli veřejně vystupovat pouze pod zkratkou. V eventech zachovat zdrojový zápis P.V.O., normalizovat účinkující jako Psí vojáci a evidovat P.V.O. jako alias.
+- **V.Z.** z 12. 3. 1988 je programová zkratka pro Visací zámek; zachovat původní zkratku v poznámce.
+- **„Bossanova: premiéra“ 29. 6. 1988** – archivní položka nemá dostatečně jasné označení, zda jde o hudební koncert, divadelní nebo jiný projekt; ponechat jako neklasifikovaný kulturní event lead, ne automaticky koncert.
+- **„Křtiny na Chmelnici / nové desky Pantonu“** jsou klubové hudební akce s uvedenými účinkujícími; v datech zachovat i název cyklu jako kontext/pořadatele, ne jako další kapelu.
+- Dvě vystoupení v jednom dni jsou v archivu uváděna jako opakování stejného programu; bez dalšího důkazu je neštěpit na dvě různé produkce.
+
+### Zahraniční a nehudební hostování – oddělená větev 1988
+- **20. 2. 1988 – Bez ladu a skladu /SK**: hudební koncert, zahrnout do koncertní databáze.
+- **8.–13. 10. 1988 – Min Tanaka /JP**, opakované taneční/performance vystoupení; nejde o hudební koncert.
+- **17.–22. 10. 1988 – Teatr 77, Lodž /PL**, divadelní vystoupení; odděleně od koncertů.
+- **26.–28. 5. 1988 – Martha Cristina Binetti /AR: EIKIA – solo tanz**, taneční/performance projekt; nejde o hudební koncert.
+- **11.–13. 11. 1988 – Scena Plastyczna KUL /PL: Vlhkost**, divadelní/performance akce v Barikádovně; mimo hudební koncertní eventy.
+- Záznamy Min Tanaky, Teatru 77, Martha Cristina Binetti a Scena Plastyczna KUL evidovat jen v odděleném typu performance/theatre, nikoli jako kapely.
+
+### Zdroje klubového auditu 1988
+- Oficiální archiv Junior klubu – program 1988:
+  - https://www.palacakropolis.cz/work/29698?hc_index=7&loc_index=1&no=98&prp=29698
+  - https://www.palacakropolis.cz/work/29698?hc_index=7&loc_index=2&no=98&prp=29698
+- Bez ladu a skladu – oficiální historie:
+  - https://www.bezladuaskladu.sk/
+  - https://www.czechmusic.net/band.php?id=315-Bez-ladu-a-skladu&lang=CZ
+- P.V.O. / Psí vojáci – identita a dobové označení:
+  - https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2693-psi-vojaci/
+  - https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002130&task=record.record_detail
+  - https://www.ustrcr.cz/vyroci-uz-deset-let-nam-tu-chybi-filip-topol/
