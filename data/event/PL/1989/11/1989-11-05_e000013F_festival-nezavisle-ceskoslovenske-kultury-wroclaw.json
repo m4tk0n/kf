@@ -1,0 +1,177 @@
+{
+  "id": "e000013F",
+  "name": "Festival nezávislé československé kultury – MCH Band a Šanov 1",
+  "datum_od": "1989-11-05",
+  "datum_do": "1989-11-05",
+  "country": "PL",
+  "city": "Wrocław",
+  "venue_id": null,
+  "band_ids": [
+    "b000009M",
+    "b000008S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MCH Band – archiv koncertů",
+      "publisher": "MCH Band (oficiální archiv)",
+      "url": "https://www.mchband.cz/mcharchiv.htm",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Archivní popisek fotografie uvádí MCH Band a Šanov na festivalu ve Wrocławi dne 5. 11. 1989."
+    },
+    {
+      "id": "S2",
+      "title": "MCH Band",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2992-mch-band/",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Potvrzuje, že MCH Band proklouzl do Wrocławi a společně se Šanovem vystoupil na festivalu solidarity československé a polské kultury v roce 1989."
+    },
+    {
+      "id": "S3",
+      "title": "Šanov 1",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2616-sanov-1/",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Profil potvrzuje zahraniční festivalové vystoupení Šanova ve Wrocławi v listopadu 1989."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1989-11-05",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Oficiální archiv MCH Bandu uvádí přesný den a oba interprety; ČT Bigbít nezávisle potvrzuje společné vystoupení MCH Bandu a Šanova na festivalu ve Wrocławi."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
