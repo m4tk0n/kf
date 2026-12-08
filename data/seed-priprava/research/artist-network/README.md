@@ -1069,3 +1069,81 @@ Oficiální koncertní archiv MCH uvádí:
 - **1991 – Freeway Jam, 11. 4.:** původ kapely a identita akce nebyly ověřeny; neklasifikovat jako zahraniční bez dalšího pramene.
 - **1991 – Bonunks:** název je přesně převzat z programu; původ kapely je v programu označen jako švédský, ale identita zůstává neověřená.
 - **1992 – Boys Are Back in Town:** zahraniční identita dánské kapely je podpořena Concert Archives; program Junior klubu z roku 1992 sám zemi neuvádí.
+
+
+## Nový checkpoint – další zahraniční koncerty v Junior klubu, 1991–1993
+
+### 23. 9. 1991 – Praha, Junior klub Na Chmelnici: Hudba Praha + N.O.M. (SSSR)
+- Program Junior klubu uvádí **23. 9. 1991, 19:30 – Hudba Praha + N.O.M. (SSSR)**.
+- N.O.M. je sovětská/ruská experimentální rocková skupina z Leningradu (dnešní Petrohrad), založená v druhé polovině 80. let. Identitu a sovětský původ potvrzují biografické profily kapely a hudební databáze; pro datum a pražské místo je zatím zdrojem klubový archiv.
+- V katalogu zachovat zdrojový název N.O.M. a historické označení země „SSSR“; v normalizované identitě kapely lze uvést Rusko/SSSR s poznámkou, že v roce 1991 šlo o SSSR.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=4&no=98
+  - https://music.apple.com/us/artist/%D0%BD%D0%BE%D0%BC/1442014766
+  - https://www.a38.hu/en/artist/nom
+
+### 24. 10. 1991 – Praha, Junior klub Na Chmelnici: Arhus Amts Big Band (Dánsko)
+- Program uvádí **24. 10. 1991, 19:30 – Arhus Amts Big Band**.
+- Název odkazuje na Aarhus Amt v Dánsku; dohledané materiály o bigbandu z Aarhusu potvrzují existenci „Aarhus Amts BigBand“ jako dánského tělesa, ale zatím chybí přesnější historická stránka k pražskému turné a původnímu obsazení.
+- Zachovat původní pravopis „Arhus Amts Big Band“ z programu; normalizovat na „Aarhus Amts BigBand“ pouze jako pravděpodobnou pravopisnou variantu.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=36681&hc_index=4&no=98
+  - https://www.allformusic.fr/etta-cameron/videos
+- Otevřené: původní program dánského tělesa z roku 1991, pořadatel a sestava.
+
+### 10. 11. 1991 – Praha, Junior klub Na Chmelnici: Spirit of Soma (SRN)
+- Program uvádí **10. 11. 1991, 19:30 – Spirit of Soma (SRN)**.
+- Německé hudební a archivní zdroje identifikují Spirit of Soma jako kapelu z oblasti Krefeld–Düsseldorf / Krefeld, jejíž album *Black Trees* vyšlo v roce 1989.
+- Jde o konkrétní pražský koncert německé skupiny; národnostní označení „SRN“ je dobová zkratka programu.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=36681&hc_index=4&no=98
+  - https://www.krefeld.de/c1257cbd001f275f/files/40_110.pdf/%24file/40_110.pdf?openelement=
+  - https://www.musik-sammler.de/artist/spirit-of-soma/
+
+### 26. 10. 1991 – Praha, Junior klub Na Chmelnici: Johan Glaw (Německo)
+- Program uvádí **26. 10. 1991, 18:00 – Johan Glaw (Německo)**.
+- Zatím není jasné, zda šlo o hudebníka, performera či jiný typ vystoupení; proto neklasifikovat automaticky jako koncert kapely. Zapsat jako zahraniční kulturní event/lead a dále ověřovat.
+- Zdroj: https://www.palacakropolis.cz/work/29698?event=36681&hc_index=4&no=98
+
+### 2. 9. 1993 – Praha, Junior klub Na Chmelnici: Ramonas (Nizozemsko) + Support Lesbiens
+- Program uvádí **2. 9. 1993, 19:30 – Ramonas (Holandsko) + Support Lesbiens**.
+- Nizozemský dobový tisk z roku 1994 popisuje Ramona’s jako čtyřčlennou ženskou punkrockovou skupinu z Rotterdamu, aktivní od roku 1987, která koncertovala také v Česku jako předkapela Support Lesbiens a Babes in Toyland. Jde o nezávislé potvrzení identity skupiny, jejího původu a české koncertní aktivity.
+- Zachovat přesný klubový zápis „ramonas“; normalizovaná podoba „Ramona’s“.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?hc_index=2&no=98
+  - https://www.oudvorden.nl/ifile/Contact/CVO06-03-02-1994.pdf#page=12
+  - https://www.uvh.nl/uvh.nl/up/ZyhszmbKklB_Ego_1994_3_Maart.pdf#page=11
+  - https://worldradiohistory.com/UK/Music-and-Media/90s/1994/MM-1994-01-08.pdf#page=10
+
+### Upřesnění identifikace: Trespassers (1990) = pravděpodobně Trespassers W
+- Klubový program Junior klubu z 7. 11. 1990 uvádí „Trespassers (Holandsko)“.
+- Program z 5. 5. 1992 uvádí již výslovně „Trespassers W (Holandsko)“.
+- Nizozemské diskografické zdroje potvrzují existenci skupiny Trespassers W a její aktivitu v daném období. Je tedy silná pravděpodobnost, že obě položky označují tutéž skupinu; dokud nebude nalezen plakát z roku 1990, ponechat normalizaci jako „pravděpodobně Trespassers W“.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29698?event=35259&hc_index=5&no=98
+  - https://www.palacakropolis.cz/work/29698?event=37300&hc_index=3&no=98
+  - https://www.nldiscografie.nl/trespassers-w
+
+### Doplnění širšího seznamu 1991 – ověřené země, ale neuzavřené identity
+- **28. 3. 1991 – Boys Are Back in Town (Dánsko)** + Hudba Praha.
+- **29. 3. 1991 – Bonunks (Švédsko)**, jméno nejisté, ale zemi výslovně uvádí klubový program.
+- **4. 4. 1991 – Point Zero**, Stephen Buchanan (USA) + Ken Yamazaki (Japonsko).
+- **29. 11. 1991 – Andy White + Caroline Trettine (GB)**.
+- Tyto události jsou podrobně rozepsány v předchozím checkpointu; zde se pouze potvrzuje, že kompletní program roku 1991 obsahuje několik různých národních scén a že je třeba identitu účinkujících posuzovat zvlášť od zdrojového národnostního štítku.
+
+### Neuzavřené hudební stopy z programů 1990–1992
+- **17. 6. 1990 – Andy White: The Custer**, Praha, Junior klub. Andy White je severoirský písničkář, ale identita „The Custer“ a vztah k němu nejsou objasněny.
+- **4. 5. 1990 – Tandem Tinta Blu**, Praha, Junior klub. Zatím není prokázána národnost konkrétního hosta.
+- **11. 4. 1991 – Freeway Jam + Dux**, Praha, Junior klub. Původ a identita Freeway Jam neověřeny.
+- **1. 9. 1992 – Garbitskjeng (Holandsko)**, Praha, Junior klub. Přesný název a identita skupiny zatím neověřeny.
+- **24. 10. 1991 – Arhus Amts Big Band** a **10. 11. 1991 – Spirit of Soma** byly nyní doplněny výše jako konkrétní eventy; u prvního je normalizace pravopisu nejistá, u druhého je německý původ podpořen regionálním archivem.
+
+### Zahraniční divadelní/performance akce – oddělit od hudebních koncertů
+- Program Chmelnice z roku 1989 obsahuje několik zahraničních hostování:
+  - **21.–22. 4. 1989 – Divadlo Székéné Színház, Budapešť: Elektra**.
+  - **29.–30. 4., 2. 5. a 9. 5. 1989 – Margo Lee Sherman (USA): 2 × Beckett**.
+  - **4. 5. 1989 – Divadlo Székéné Színház (HU): Rozvzpomínání**.
+  - **22.–23. 5. 1989 – Teatr 77, Lodž (Polsko): Proměna**.
+  - **24.–25. 5. 1989 – Molecular Theatre (Japonsko): Dopisy – Téma Kafka**.
+- Nejde o hudební koncerty, a proto je nezahrnovat do koncertního event datasetu bez samostatného typu performance/theatre; zachovat jako relevantní přeshraniční kulturní události.
+- Zdroj: https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98
