@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Teplická punková kapela založená v roce 1987. V září 1987 ji jako náhradu za končící F.P.B. vybral manažer Petr Růžička. Zakládající sestavu tvořili Pavel Báča, Pavel Kyselka, Petr „Biafra“ Čermák a Karel Kalousek. První koncert odehráli v listopadu 1987 na Strahovských kolejích. Kapela má personální vazby na F.P.B. Koncertní archiv S.A.S. uvádí Šanov 1 také v line-upu akce v Pod kopcem v Plzni-Božkově dne 25. 5. 2019. Česká televize dále potvrzuje, že kapela koncertovala také v polském Zhořelci a v Berlíně; přesná data těchto zahraničních vystoupení zatím nejsou doložena. V květnu 1990 vystoupila také v Záhřebu v prostoru SKUC Pauk. Dne 17. listopadu 1989 vystoupila v polském Zhořelci (Zgorzelec). Předtím se účastnila Festivalu nezávislé československé kultury ve Vratislavi.",
+  "description": "Teplická punková kapela založená v roce 1987. V září 1987 ji jako náhradu za končící F.P.B. vybral manažer Petr Růžička. Zakládající sestavu tvořili Pavel Báča, Pavel Kyselka, Petr „Biafra“ Čermák a Karel Kalousek. První koncert odehráli v listopadu 1987 na Strahovských kolejích. Kapela má personální vazby na F.P.B. Koncertní archiv S.A.S. uvádí Šanov 1 také v line-upu akce v Pod kopcem v Plzni-Božkově dne 25. 5. 2019. Česká televize potvrzuje také koncerty v polském Zhořelci a v Berlíně; svědectví bubeníka Milana Pištěka datuje vystoupení ve Zhořelci na 17. listopadu 1989, zatímco přesné datum berlínského koncertu není doloženo. V květnu 1990 vystoupila také v Záhřebu v prostoru SKUC Pauk. Dne 17. listopadu 1989 vystoupila v polském Zhořelci (Zgorzelec). Předtím se účastnila Festivalu nezávislé československé kultury ve Vratislavi.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -48,7 +48,7 @@
       "notes": "Doplňuje sestavy a personální návaznosti na F.P.B., Už jsme doma a další skupiny."
     },
     {
-      "id": "S3",
+      "id": "S4",
       "title": "S.A.S. – archiv odehraných koncertů",
       "publisher": "Plzeňská hudba",
       "url": "https://plzenskahudba.cz/kapely.php?detail=65",
@@ -57,7 +57,7 @@
       "notes": "Uvádí Šanov 1 v line-upu akce 25. 5. 2019 v Plzni-Božkově."
     },
     {
-      "id": "S4",
+      "id": "S5",
       "title": "Šanov 1",
       "publisher": "Česká televize – Bigbít",
       "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2616-sanov-1",
@@ -66,7 +66,7 @@
       "notes": "Potvrzuje koncerty Šanova 1 v polském Zhořelci a v Berlíně; přesné termíny a programy jednotlivých akcí zdroj neuvádí."
     },
     {
-      "id": "S5",
+      "id": "S6",
       "title": "Šanov – dochované nahrávky",
       "publisher": "Projekt Punk – encyklopedie československé alternativní scény",
       "url": "https://www.projektpunk.cz/online/Sanov",
@@ -75,7 +75,7 @@
       "notes": "Uvádí dochovanou živou nahrávku Live Záhřeb (1990); katalogový záznam koncertu v databázi jej spojuje s 5. 5. 1990 a SKUC Pauk."
     },
     {
-      "id": "S6",
+      "id": "S7",
       "title": "Milan Pištěk (1956)",
       "publisher": "Paměť národa – Post Bellum",
       "url": "https://www.pametnaroda.cz/cs/pistek-milan-20220601",
@@ -145,8 +145,9 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S4",
-        "S6"
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -193,7 +194,8 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     }
   }
