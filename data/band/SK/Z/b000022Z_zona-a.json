@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-08",
       "type": "music_research_database",
       "notes": "Uvádí aktivitu od roku 1984 v Bratislavě a živé záznamy z Bratislavy 1984 a 1985, Prahy 1988 a Teplic 1993."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní archiv obsahuje detailní chronologii vystoupení, včetně zahraničních koncertů v Itálii, Švýcarsku a Rakousku v letech 1990–1991."
     }
   ],
   "field_verification": {
@@ -96,7 +105,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
