@@ -1,0 +1,131 @@
+{
+  "id": "b000008S",
+  "name": "Šanov 1",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Teplice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Teplická punková skupina založená v roce 1987. První koncert odehrála v listopadu 1987 na Strahovských kolejích. ČT Bigbít dokládá také koncerty v polském Zhořelci a Berlíně a účast na festivalu nezávislé československé kultury ve Wrocławi v listopadu 1989.",
+  "rok-od": 1987,
+  "rok-do": null,
+  "prvni koncert": "1987-11",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Šanov 1",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2616-sanov-1/",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí vznik, Teplice, první koncert v listopadu 1987 na Strahově, zahraniční koncerty v Zhořelci a Berlíně a účast ve Wrocławi v roce 1989."
+    },
+    {
+      "id": "S2",
+      "title": "Šanov 1",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&pgf0=0&record=5532&tot0=76",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí založení v roce 1987, styl punk a město Teplice."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
