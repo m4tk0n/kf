@@ -1,0 +1,170 @@
+{
+  "id": "b000067E",
+  "name": "E!E",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Příbram",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Příbramská punkrocková kapela založená koncem roku 1987. Vznik místní punkové party výrazně ovlivnilo vystupování novovlnné skupiny Bon Pari. Koncertní premiéra proběhla v lednu 1988 v příbramské hospodě U Podařilů. V dobových vzpomínkách členové zdůrazňovali, že se považují spíše za partu než za klasickou kapelu.",
+  "rok-od": 1987,
+  "rok-do": null,
+  "prvni koncert": "1988-01",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "E!E (Hudební kroužek E!E, É-éčka)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2677-e-e-hudebni-krouzek-e-e-e-ecka",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Historie od roku 1987, Příbram, vliv Bon Pari a rané okolnosti vzniku."
+    },
+    {
+      "id": "S2",
+      "title": "E!E",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&pgf0=100&record=5074&tot0=426",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí sestavu, vznik 1987 a první koncert v hospodě U Podařilů v roce 1988."
+    },
+    {
+      "id": "S3",
+      "title": "Jedeme na první koncert E!E – leden 1988",
+      "publisher": "Punk.cz – Fotky za komančů",
+      "url": "https://www.punk.cz/index.asp?menu=1852&pgf0=20&tot0=41",
+      "accessed_at": "2026-12-09",
+      "type": "concert_memory",
+      "notes": "Koncertní premiéra v lednu 1988 v příbramské hospodě U Podařilů."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/field_verification": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
