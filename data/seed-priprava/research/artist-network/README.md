@@ -745,3 +745,59 @@ The study states that these bands, like Nico and other touring musicians, were p
 - Kapelní stránka „bandy“ uvádí sestavu MCH Bandu pro období **1990 – červen 1994**: Mikoláš Chadima, Vladimír Helebrant, Hynek Schneider a Martin Schneider.
 - Toto je obecné období členství, nikoli automaticky potvrzená sestava pro jednotlivé koncerty v Budapešti, Berlíně, Grazu, Zvolenu či Piešťanech.
 - Zdroj: https://www.mchband.cz/bandy.htm
+
+
+## Rozšířené pátrání – MCH Band a projekty Mikoláše Chadimy, 1990–1994
+
+### Korekce: Východočeský Woodstock 1990 – přesné datum
+- Předchozí poznámka vycházela z Voknovin 22/1990, které avizují „Český Woodstock“ v areálu autocampu Rozkoš u České Skalice v termínu 29. 6.–1. 7. 1990 a uvádějí MCH Band mezi účinkujícími.
+- Oficiální koncertní archiv MCH zpřesňuje konkrétní účast kapely na **29. 6. 1990**, „Východočeský Woodstok“, Letní kino – Rekreační středisko Rozkoš, Česká Skalice.
+- Pro katalog je vhodné vytvořit event na 29. 6. 1990; třídenní rozsah je trvání festivalu, nikoli doložené třídenní vystupování MCH Bandu.
+- Dobová pozvánka dokládá plánovaný program, archiv kapely uvádí konkrétní den účasti. Nezávislý report po akci / fotografie MCH z tohoto ročníku zatím chybí.
+- Zdroje:
+  - https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1990_22_ocr.pdf#page=4
+  - https://www.mchband.cz/archiv_koncerty.html
+
+### 19. 5. 1990 Zvolen vs. Piešťany a druhý zvolenský záznam
+- Voknoviny 17/1990 (dobový program) avizují 19. 5. 1990 od 16:00 sportovní halu ve Zvolenu a mezi účinkujícími výslovně MCH Band, Šanov, Garáž, Bez ladu a skladu a další.
+- Oficiální archiv MCH uvádí 19. 5. 1990 Městské divadlo, Piešťany.
+- Tentýž archiv uvádí samostatně **26. 6. 1990 – Mestské divadlo, Zvolen**. Tím se potvrzuje, že Zvolen v červnu 1990 je v koncertní chronologii kapely, ale nijak to samo neřeší avizovaný květnový koncert.
+- Možné scénáře pro 19. 5.: MCH mohl odehrát Zvolen i Piešťany v jednom dni; jedna akce mohla být změněna/zrušena; nebo je chybný jeden ze záznamů. Zatím žádný scénář nepotvrzen. Zachovat dva květnové kandidáty a samostatný červnový záznam Zvolen.
+- Zdroje:
+  - https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1990_17_ocr.pdf#page=4
+  - https://www.mchband.cz/archiv_koncerty.html
+- Priorita: hledat regionální tisk Zvolen/Piešťany, plakát a případně jízdní/produkční itinerář.
+
+### 11. a 13. 6. 1993 – Antverpy, Starý přístav: MCH & Pavel Fajt
+- Koncertní archiv MCH uvádí dvě samostatné akce v rámci Antverp – Evropského města kultury:
+  - **11. 6. 1993 – MCH & Pavel Fajt**, Starý přístav, Antverpy.
+  - **13. 6. 1993 – MCH & Pavel Fajt + Iva Bittová & Alan Vitouš**, Starý přístav, Antverpy.
+- Nejde o koncerty MCH Bandu v jeho běžné sestavě; evidovat jako projekt/duo MCH & Pavel Fajt, druhý den se samostatně uvedenými hosty Ivou Bittovou a Alanem Vitoušem.
+- Supraphonline retrospektivně potvrzuje, že spolupráce Chadimy a Fajta vzešla z improvizačního setkání v Antverpách počátkem 90. let, ale neuvádí tato konkrétní data. Event-level datum a místo zatím stojí na archivu MCH.
+- Zdroje:
+  - https://www.mchband.cz/archiv_koncerty.html
+  - https://www.supraphonline.cz/album/709760-pruhledni-lide/lp?trackId=6531134
+- Otevřené: program Antwerp 1993 – European Capital of Culture, místní tisk, archiv přístavu a fotografie.
+
+### 17., 20. a 21. 5. 1994 – Finsko: Týden české alternativní kultury
+- Koncertní archiv MCH uvádí tři konkrétní zahraniční termíny v rámci „Týdne české alternativní kultury v Helsinkách“:
+  - **17. 5. 1994 – Rock klub, Tampere**.
+  - **20. 5. 1994 – Savoy Teatteri, Helsinky**.
+  - **21. 5. 1994 – Espan Lavalla, Helsinky**.
+- Archiv je zapisuje v části chronologie MCH & Pavel Fajt; u položek 17.–21. 5. je ale třeba ověřit, zda vystupoval MCH Band, duo MCH & Pavel Fajt, nebo širší česká delegace. Samotný název festivalové řady není dostatečný k přiřazení konkrétní sestavy.
+- Uvádět jako tři oddělené eventy s performer/project label „MCH“ (zdrojový zápis) a nevnucovat MCH Band, dokud nebude ověřena sestava.
+- Zatím pouze retrospektivní archiv MCH; hledat finský program, kulturní instituty, Savoy Teatteri archiv a lokální tisk.
+- Zdroj: https://www.mchband.cz/archiv_koncerty.html
+
+### Širší zahraniční geografický rozsah MCH Bandu – pouze rámcový údaj
+- ČT Bigbít uvádí, že MCH Band v 90. letech koncertoval mimo jiné v Dánsku, Německu, Maďarsku, Finsku, Polsku, Rusku, Estonsku, Lotyšsku a Nizozemsku.
+- MusicBase obdobně shrnuje zahraniční turné v těchto zemích. Tyto seznamy jsou důležité jako vodítko pro další pátrání, ale nejsou event-level evidencí a nelze z nich vytvářet jednotlivé koncerty bez data a místa.
+- Zdroje:
+  - https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2992-mch-band/
+  - https://musicbase.net/mch-band
+
+### Další ověřovací stopa – 28. 1. 1990, Underground Wedding
+- Voknoviny 5/1990 obsahují dobovou reportáž z akce Underground Wedding v Kulturním domě kovoprůmyslu v Praze dne **28. 1. 1990**. MCH Band zde zahajoval program; text hodnotí vystoupení a uvádí, že na závěr zahrál „Papírovej svět“ od DG 307.
+- Koncertní archiv MCH uvádí 28. 1. 1990 „Svatba Fr. Stárka“, Praha. Jde o nezávislé dobové potvrzení, které doplňuje identifikaci akce a konkrétní programový detail.
+- Zdroj: https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1990_05_ocr.pdf#page=1
+- Tento bod je domácí, ale dokládá metodický přínos systematického procházení dobového samizdatu vedle kapelních archivů.
