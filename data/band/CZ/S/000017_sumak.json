@@ -1,0 +1,134 @@
+{
+  "id": "000017",
+  "name": "Šumák",
+  "genres": [],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební skupina, která vystoupila společně s Plexis na dvojkoncertu v Junior klubu Na Chmelnici v Praze dne 13. 12. 1984. Dochované prameny potvrzují její účast na obou programových slotech zimního klubového festivalu, ale zatím neposkytují spolehlivé údaje o místě původu, stylu, sestavě ani období existence. V retrospektivním svědectví Petra Hoška je popsána negativní reakce části publika na její vystoupení.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": "1984-12-13",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Plexis P.M. 1984–85",
+      "publisher": "DWD.cz",
+      "url": "https://www.dwd.cz/article/plexis-p-m-1984-85",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Potvrzuje vystoupení Šumáku s Plexis na dvojkoncertu v Junior klubu Na Chmelnici 13. 12. 1984."
+    },
+    {
+      "id": "S2",
+      "title": "1981–1995 Junior klub",
+      "publisher": "Palác Akropolis – archiv",
+      "url": "https://www.palacakropolis.cz/work/35382?hc_index=11&no=98",
+      "accessed_at": "2026-12-08",
+      "type": "venue_archive",
+      "notes": "Potvrzuje koncertní program Šumák + Plexis 13. 12. 1984 v 17:00 a 20:00."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
