@@ -1,0 +1,138 @@
+{
+  "id": "000141",
+  "name": "Poslední koncert Lord Alex – Albrecht",
+  "datum_od": "1990-04-xx",
+  "datum_do": "1990-04-xx",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "000019",
+  "band_ids": [
+    "000078"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lord Alex – O kapele",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/lordalex?at=info&vc=1",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí, že Lord Alex se rozpadli po koncertu v Albrechtu v dubnu 1990."
+    },
+    {
+      "id": "S2",
+      "title": "Lord Alex: Krvavý Odchod",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/krvavy-odchod",
+      "accessed_at": "2026-12-08",
+      "type": "music_archive",
+      "notes": "Potvrzuje živou nahrávku pořízenou v Albrechtu v Bratislavě roku 1990."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1990-04",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Bandzone uvádí duben 1990 jako měsíc posledního koncertu a rozpadu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
