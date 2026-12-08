@@ -19,7 +19,62 @@
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1986,
+      "nazev": "Rytmická mládež se baví (RM003)",
+      "nosic": "MC C60, kompilační kazeta; obsahuje Radegast",
+      "vydavatel": "Rytmická mládež"
+    },
+    {
+      "rok": "1986–1987",
+      "nazev": "Klee / Punk Company (RM004)",
+      "nosic": "MC C90, kompilační kazeta; Radegast uveden jako hardcore",
+      "vydavatel": "Rytmická mládež"
+    },
+    {
+      "rok": 1986,
+      "nazev": "Demo 86",
+      "nosic": "demo; později zahrnuto do kompilace Demos 86/89 (LP reedice 2021)",
+      "vydavatel": null
+    },
+    {
+      "rok": 1989,
+      "nazev": "Demo 2",
+      "nosic": "demo; později zahrnuto do kompilace Demos 86/89 (LP reedice 2021)",
+      "vydavatel": "Rytmická mládež (podle CzechMusic)"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Live in Rockfest '88",
+      "nosic": "MC, živá nahrávka",
+      "vydavatel": "Rytmická mládež"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Nikomu nevěř (Studio + Live)",
+      "nosic": "MC, studiové a živé nahrávky",
+      "vydavatel": "Second Front And Alter Tapes"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Radegast + Skimmed Live",
+      "nosic": "MC, split živá nahrávka",
+      "vydavatel": "Barák Records"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Otrávená generace",
+      "nosic": "album; původní formát zatím neověřen",
+      "vydavatel": "Radegast (vlastní náklad dle sekundárních pramenů)"
+    },
+    {
+      "rok": 2021,
+      "nazev": "Demos 86/89",
+      "nosic": "LP, kompilace/reedice dvou dem",
+      "vydavatel": "Papagájův hlasatel Records"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -38,6 +93,42 @@
       "accessed_at": "2026-12-08",
       "type": "band_profile",
       "notes": "Potvrzuje punk/hardcore žánr, Havířov a aktivitu od roku 1981."
+    },
+    {
+      "id": "S3",
+      "title": "Radegast – profil a historie kapely",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2637-radegast",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Profil uvádí vývoj sestav, koncerty ve Valmezu, Havířově a Staré Lysé po roce 1985, návrat kapely v roce 1987, úspěšné koncerty v Pardubicích, Havířově a Brně, postup do celostátního Rockfestu 1988 a další nahrávky do roku 1989. Jde o retrospektivní encyklopedický zdroj."
+    },
+    {
+      "id": "S4",
+      "title": "Radegast – diskografie",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=1937-Radegast",
+      "accessed_at": "2026-12-09",
+      "type": "music_database",
+      "notes": "Uvádí Demo/Rytmická mládež 1986, Demo 2/Rytmická mládež 1989, Nikomu nevěř (Studio + Live) 1990, Radegast + Skimmed Live 1991, Otrávená generace 1992 a kompilaci Demos 86/89 (PHR 2021). Sekundární databáze; formát a vydavatele je nutné ověřovat podle katalogů a fyzických nosičů."
+    },
+    {
+      "id": "S5",
+      "title": "Radegast – Otrávená generace",
+      "publisher": "Papagájův hlasatel Records",
+      "url": "https://phr.cz/radegast-otravena-generace/",
+      "accessed_at": "2026-12-09",
+      "type": "label_catalogue_and_retrospective",
+      "notes": "Vydavatelský katalog popisuje historii kapely, formování kolem roku 1984, koncertní období a reedici dem 86/89 v roce 2021. Je to retrospektivní vydavatelský text; nikoli dobový doklad."
+    },
+    {
+      "id": "S6",
+      "title": "Rytmická mládež – katalog kazet, Šot 11–12/1989, s. 36",
+      "publisher": "Šot, digitalizace Scriptum",
+      "url": "https://files.scriptum.cz/scriptum/sot/sot_1989_11-12_ocr.pdf#page=36",
+      "accessed_at": "2026-12-09",
+      "type": "contemporary_fanzine_and_tape_catalogue",
+      "notes": "Dobový katalog uvádí RM003 Rytmická mládež se baví (C60, 1986) s Radogastem a RM004 Klee/Punk Company (C90, 1986/1987), kde je Radegast označen jako hardcore. OCR píše jméno místy „Radogast“; identifikace s Radegastem vychází z kontextu katalogu a související historie. Přesný tracklist katalog neuvádí."
     }
   ],
   "field_verification": {
@@ -96,20 +187,25 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/prvni koncert": {
@@ -125,8 +221,245 @@
       "source_ids": []
     },
     "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S6",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S6",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S6",
+        "S4"
+      ]
+    },
+    "/diskografie/0/vydavatel": {
+      "verified": true,
+      "source_ids": [
+        "S6",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/1/vydavatel": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/vydavatel": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/3/vydavatel": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/vydavatel": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/5/vydavatel": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/6/vydavatel": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/vydavatel": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/vydavatel": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
     }
   }
 }
