@@ -1,6 +1,6 @@
 {
   "id": "000126",
-  "name": "Šanov 1 – Zagreb – SKUC Pauk",
+  "name": "Kontravizija 1990 – Zagreb – SKUC Pauk",
   "datum_od": "1990-05-05",
   "datum_do": "1990-05-05",
   "country": "HR",
@@ -18,7 +18,16 @@
       "url": "https://www.projektpunk.cz/online/Sanov",
       "accessed_at": "2026-12-08",
       "type": "concert_recording_archive",
-      "notes": "Projekt Punk uvádí dochovanou živou nahrávku Šanov 1 Live Záhřeb (1990); katalogový záznam spojuje vystoupení s datem 5. 5. 1990 a prostorem SKUC Pauk v Záhřebu."
+      "notes": "Projekt Punk uvádí dochovanou živou nahrávku Šanov 1 Live Záhřeb (1990). Retrospektiva tehdejšího dramaturga SKUC Pauk potvrzuje Kontraviziji 5. 5. 1990 v prostoru Pauk a identifikuje Šanov mezi účinkujícími."
+    },
+    {
+      "id": "S2",
+      "title": "Kontravizija – Zagreb 1990",
+      "publisher": "Stražarni Lopov – Dubravko Jagatić",
+      "url": "https://strazarni-lopov.blogspot.com/2014/11/kontravizija-zagreb-1990.html",
+      "accessed_at": "2026-12-08",
+      "type": "organizer_retrospective",
+      "notes": "Dubravko Jagatić, tehdejší redaktor koncertního programu SKUC Pauk a spoluorganizátor, vzpomíná na Kontraviziji 5. 5. 1990. Uvádí 14 účinkujících a jmenuje Walkingseeds, Šanov, Pirati, Arhangel, SCH, Disciplina Kičme, Haustor, Sexa, Diesel, Studeni Studeni a Generali; obrazový popisek navíc jmenuje Lidiju Bajuk. Dochováno je tedy 12 jmen, nikoli kompletní seznam všech 14 účinkujících."
     }
   ],
   "date_claims": [
@@ -39,7 +48,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
@@ -85,7 +95,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -121,7 +132,7 @@
     "/lineup": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     }
   },
@@ -131,6 +142,65 @@
       "band_id": "000055",
       "country": "CZ",
       "status": "performed"
+    },
+    {
+      "name": "Lidija Bajuk",
+      "country": "HR",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Diesel",
+      "country": "HR",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Walking Seeds",
+      "country": "GB",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Pirati",
+      "country": "CS",
+      "status": "performed_reported",
+      "notes": "Československá skupina uvedená organizátorem; přesná identita zatím neurčena."
+    },
+    {
+      "name": "Arhangel",
+      "country": "MK",
+      "status": "performed_reported",
+      "notes": "Skupina z tehdejší Jugoslávie, původem ze Skopje."
+    },
+    {
+      "name": "SCH",
+      "country": "BA",
+      "status": "performed_reported",
+      "notes": "Skupina ze Sarajeva; historicky tehdejší Jugoslávie."
+    },
+    {
+      "name": "Disciplina Kičme",
+      "country": "RS",
+      "status": "performed_reported",
+      "notes": "Skupina z Bělehradu; historicky tehdejší Jugoslávie."
+    },
+    {
+      "name": "Haustor",
+      "country": "HR",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Sexa",
+      "country": "HR",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Studeni Studeni",
+      "country": "HR",
+      "status": "performed_reported"
+    },
+    {
+      "name": "Generali",
+      "country": "HR",
+      "status": "performed_reported"
     }
   ]
 }
