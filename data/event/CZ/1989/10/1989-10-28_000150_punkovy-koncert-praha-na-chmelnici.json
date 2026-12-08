@@ -1,6 +1,6 @@
 {
   "id": "000150",
-  "name": "Punkový koncert – Praha – Na Chmelnici",
+  "name": "Koncert Zóna A + Ex Tip – Praha – Na Chmelnici",
   "datum_od": "1989-10-28",
   "datum_do": "1989-10-28",
   "country": "CZ",
@@ -19,7 +19,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
-      "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město, místo a další účinkující. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi."
+      "notes": "Oficiální archiv odehraných koncertů Zóny A uvádí 28. 10. 1989 v pražské Chmelnici koncert Zóny A a jako spoluúčinkující Ex Tip."
     }
   ],
   "date_claims": [
@@ -118,6 +118,26 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Ex Tip",
+      "band_id": "000081",
+      "country": "SK",
+      "status": "performed"
+    }
+  ]
 }
