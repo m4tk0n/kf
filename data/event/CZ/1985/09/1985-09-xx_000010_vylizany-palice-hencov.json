@@ -1,0 +1,144 @@
+{
+  "id": "000010",
+  "name": "Punkový festival v Henčově – Vylízaný palice",
+  "datum_od": "1985-09-xx",
+  "datum_do": "1985-09-xx",
+  "country": "CZ",
+  "city": "Henčov (Jihlava)",
+  "venue_id": null,
+  "band_ids": [
+    "000014"
+  ],
+  "tour_id": null,
+  "description": "Jednorázové vystoupení tria Vylízaný palice, které tvořili Petr Štěpán, Pavel Štěpán a Leoš Kostelecký. Vystoupení se uskutečnilo na punkovém festivalu v Henčově; přesný areál ani den nejsou doloženy. Česká televize a retrospektivní historie uvádějí září 1985, zatímco orální historie Pavla Štěpána mluví o letním festivalu v Henčově.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Uvádí předpremiérové vystoupení pod názvem Vylízaný palice v září 1985."
+    },
+    {
+      "id": "S2",
+      "title": "XIII. STOLETÍ – 15 let bratrstva vlkodlaka",
+      "publisher": "Fobia zine",
+      "url": "https://www.fobiazine.net/article/2438/xiii--stoleti--15-let-bratrstva-vlkodlaka---cast-1-/",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Uvádí jediné vystoupení Vylízaných palic v září 1985."
+    },
+    {
+      "id": "S3",
+      "title": "Pavel Štěpán (1967)",
+      "publisher": "Paměť národa",
+      "url": "https://www.memoryofnations.eu/cs/stepan-pavel-20170216-0",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Popisuje vznik sestavy a jednorázové vystoupení na festivalu v Henčově v létě 1985; přesný den neuvádí."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1985-09",
+      "precision": "month",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Dva retrospektivní zdroje uvádějí září 1985."
+    },
+    {
+      "date": "1985",
+      "precision": "year",
+      "source_ids": [
+        "S3"
+      ],
+      "notes": "Pavel Štěpán ve vzpomínce uvádí letní festival v Henčově, bez přesného měsíce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
