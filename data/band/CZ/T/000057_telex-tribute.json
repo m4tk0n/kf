@@ -1,16 +1,18 @@
 {
   "id": "000057",
   "name": "Telex Tribute",
-  "genres": [],
+  "genres": [
+    "punk"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Strakonice",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Název Telex Tribute je uveden jako účinkující v koncertním archivu S.A.S. u akce 25. 5. 2019 v Plzni-Božkově. Zatím není ověřeno, zda šlo o tribute projekt navázaný na původní strakonickou punkovou kapelu Telex, nebo o jiný stejnojmenný projekt; tyto entity proto nejsou sloučeny.",
+  "description": "Projekt Telex Tribute je podle Plzeňské hudby punková skupina ze Strakonic. Koncertní archiv jej uvádí v line-upu akce 25. 5. 2019 v Pod kopcem v Plzni-Božkově. Přestože název odkazuje na strakonickou punkovou kapelu Telex, zatím není doloženo, zda jde o projekt tvořený bývalými členy Telexu; proto je veden odděleně.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_archive",
       "notes": "Uvádí název Telex Tribute mezi účinkujícími na akci 25. 5. 2019 v Plzni-Božkově."
+    },
+    {
+      "id": "S2",
+      "title": "Telex Tribute – profil kapely",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=8419",
+      "accessed_at": "2026-12-08",
+      "type": "music_database",
+      "notes": "Uvádí Telex Tribute jako punkovou kapelu ze Strakonic a potvrzuje její účast na akci 25. 5. 2019 v Pod kopcem."
     }
   ],
   "field_verification": {
@@ -40,16 +51,22 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls": {
       "verified": true,
@@ -74,7 +91,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -100,6 +118,12 @@
     "/diskografie": {
       "verified": false,
       "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
   }
 }
