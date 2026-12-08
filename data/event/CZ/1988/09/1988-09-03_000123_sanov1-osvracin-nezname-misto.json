@@ -1,13 +1,14 @@
 {
   "id": "000123",
-  "name": "Šanov 1 – Osvračín",
+  "name": "Koncert Šanov 1 + Našrot + Divize T – Osvračín",
   "datum_od": "1988-09-03",
   "datum_do": "1988-09-03",
   "country": "CZ",
   "city": "Osvračín",
   "venue_id": null,
   "band_ids": [
-    "000055"
+    "000055",
+    "000103"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_recording_archive",
       "notes": "Projekt Punk identifikuje dochovanou živou nahrávku Šanov 1 a uvádí datum a místo jejího pořízení."
+    },
+    {
+      "id": "S2",
+      "title": "Historie 1988–1992",
+      "publisher": "Našrot – oficiální web",
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Kapelní retrospektiva označuje akci za druhé vystoupení Našrotu, konané na mlýně manželů Chnápkových v Osvračíně u Plzně k 30. narozeninám fotografa Štěpána Stejskala. Uvádí, že večeru kraloval Šanov a vystoupila také Divize T."
     }
   ],
   "date_claims": [
@@ -39,7 +49,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
@@ -73,7 +84,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -85,7 +97,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -117,6 +130,34 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Šanov 1",
+      "band_id": "000055",
+      "country": "CZ",
+      "status": "performed",
+      "notes": "Na koncertě podle vzpomínky Našrotu kraloval Šanov."
+    },
+    {
+      "name": "Našrot",
+      "band_id": "000103",
+      "country": "CZ",
+      "status": "performed",
+      "notes": "Kapela zde odehrála své druhé vystoupení; podle vlastní retrospektivy šlo o velmi nepovedený výkon."
+    },
+    {
+      "name": "Divize T",
+      "country": "CZ",
+      "status": "performed_reported"
+    }
+  ]
 }
