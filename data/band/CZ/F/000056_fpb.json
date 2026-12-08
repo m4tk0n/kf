@@ -10,7 +10,7 @@
   "city": "Teplice",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/fpb",
     "facebook": null,
     "spotify": null
   },
@@ -57,6 +57,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_archive",
       "notes": "Uvádí F.P.B. v line-upu akce 25. 5. 2019 v Plzni-Božkově; identita vystupujícího projektu zatím není ověřena jako původní sestava F.P.B."
+    },
+    {
+      "id": "S5",
+      "title": "FPB punk-alternative / Teplice",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/fpb",
+      "accessed_at": "2026-12-08",
+      "type": "artist_profile",
+      "notes": "Profil uvádí FPB punk-alternative z Teplic a odkazuje na vydání 3CD Kniha přání a stížností z roku 2008."
     }
   ],
   "field_verification": {
@@ -99,15 +108,19 @@
     },
     "/urls": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S5"
+      ]
     },
     "/urls/web": {
       "verified": false,
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -123,7 +136,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
