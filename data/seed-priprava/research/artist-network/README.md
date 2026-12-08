@@ -2792,3 +2792,22 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 - Z dosud dohledaných koncertů jsou nejdůležitější dvě chybějící eventové položky: **17. 6. 1988 Křenka** a **16. 2. 1989 Na Chmelnici**.
 - Akce 4. 4. 1989 Křenová, 19. 5. 1989 Tuřany a 20. 2. 1990 Tuřany již v katalogu jsou; nepřidávat je znovu.
 - Další místa uváděná v retrospektivních profilech (Okarec, Jihlava, Svitavy a Bratislava v létě 1989) zůstávají otevřenými stopami bez přesného dne a/nebo konkrétního venue. Pokračovat přes lokální kroniky, plakáty a dobový tisk; nepřevádět obecné zmínky na přesné eventy.
+
+
+## Navazující kontrola brněnské scény – S.R.K. a Vzor 60 (1988–1989)
+
+### S.R.K. – první koncertní období
+- Dobový fanzin **S.O.T. 1989/07**, strana 19, v OCR přepisu uvádí, že S.R.K. odehrála svůj první koncert v brněnském klubu Křenová v červnu 1988. OCR je místy poškozené, proto z tohoto pramene nepřebírat přesný den.
+- Zeměžluč má doloženou koncertní premiéru 17. 6. 1988 v Křence společně se S.R.K. a Insanií. Je možné, že jde o tentýž první koncert S.R.K., ale dostupný text fanzinu neuvádí den a spojení obou tvrzení není definitivně prokázáno.
+- Pracovní závěr: S.R.K. – první koncert v Křenové, červen 1988; potenciální shoda s akcí Zeměžluč + Insania 17. 6. 1988, nikoli jistota.
+- Zdroj:
+  - https://files.scriptum.cz/scriptum/sot/sot_1989_07_ocr.pdf#page=19
+  - https://bandzone.cz/zemezluc?at=info&cd=1
+
+### Vzor 60 – dva nedatované koncerty na podzim 1989
+- Česká televize v profilu Vzoru 60 uvádí, že po odchodu Martina Mařáka a Module do Francie přijal Barmy na podzim 1989 dva bývalé členy S.R.K. – Karla „Edu“ Floriána a Jiřího „Koseho“ Suchého – a v této sestavě Vzor 60 odehrál ještě **dva koncerty: Brno-Křenová a Jihlava**.
+- Přesné dny ani další účinkující zdroj neuvádí. Vést jako dvě samostatné časově neurčené eventové stopy, nikoli jako přesná data.
+- Tato pozdní sestava Vzoru 60 je personálně důležitá pro historii Zeměžluče: Eda Florián následně přešel do Zeměžluče. Nezaměňovat ji s původní sestavou Vzoru 60, jejíž poslední koncert v původním obsazení je na Křenové spojován s akcí začátkem dubna 1989.
+- Zdroje:
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2680-vzor-60/
+  - https://pisnicky-akordy.cz/vzor-60
