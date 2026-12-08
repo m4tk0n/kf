@@ -5,7 +5,7 @@
   "datum_do": "1987-04-30",
   "country": "CZ",
   "city": "Brno",
-  "venue_id": null,
+  "venue_id": "v000047S",
   "band_ids": [
     "b000006T"
   ],
@@ -18,7 +18,7 @@
       "url": "https://theex.nl/concerts-archive.html",
       "accessed_at": "2026-12-08",
       "type": "official_concert_archive",
-      "notes": "Oficiální archiv kapely uvádí 30/04/1987, Brno (Czechoslovakia), s doslovným zápisem místa „Ks Sezepka“. Toto označení zatím není bezpečně identifikováno jako konkrétní venue."
+      "notes": "Oficiální archiv uvádí 30/04/1987, Brno (Czechoslovakia), s doslovným zápisem místa „Ks Sezepka“. Podle upřesnění jde o Šelepku na Šelepově ulici v Brně."
     },
     {
       "id": "S2",
@@ -27,7 +27,7 @@
       "url": "https://www.concertarchives.org/locations/brno-czech-republic?page=66",
       "accessed_at": "2026-12-08",
       "type": "concert_database",
-      "notes": "Nezávislý pomocný záznam potvrzuje datum 30. dubna 1987, The Ex, KS Sezepka a Brno."
+      "notes": "Nezávislý pomocný záznam potvrzuje datum 30. dubna 1987, The Ex, KS Sezepka a Brno; místo je identifikováno jako Šelepka na Šelepově ulici."
     }
   ],
   "date_claims": [
@@ -79,8 +79,11 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/band_ids": {
       "verified": true,
