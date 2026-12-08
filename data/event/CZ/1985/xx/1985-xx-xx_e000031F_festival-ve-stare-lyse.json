@@ -1,0 +1,169 @@
+{
+  "id": "e000031F",
+  "name": "Festival ve Staré Lysé",
+  "datum_od": "1985-xx-xx",
+  "datum_do": "1985-xx-xx",
+  "country": "CZ",
+  "city": "Stará Lysá",
+  "venue_id": null,
+  "band_ids": [
+    "b000007F",
+    "b000012P",
+    "b000017M",
+    "b000019R"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PLEXIS P.M. – Live 1985",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/13368/plexis-p-m-live-1985",
+      "accessed_at": "2026-12-08",
+      "type": "music_zine_review",
+      "notes": "Uvádí festival ve Staré Lysé dne 4. 10. 1985 a kapely Plexis P.M., F.P.B., Mrtvý miminka a Radegast."
+    },
+    {
+      "id": "S2",
+      "title": "Plexis – koncertní přehled",
+      "publisher": "Plexis (archiv)",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Starou Lysou 7. 9. 1985 a F.P.B. a Radegast; v tomto přehledu není uveden den říjnového koncertu."
+    },
+    {
+      "id": "S3",
+      "title": "Mrtvý miminka",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2666-mrtvy-miminka",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "ČT uvádí festival ve Staré Lysé v létě 1985, bez přesného dne."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1985-10-04",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Fobiazine datuje akci na 4. 10. 1985."
+    },
+    {
+      "date": "1985-09-07",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Oficiální koncertní přehled Plexis uvádí 7. 9. 1985."
+    },
+    {
+      "date": "1985",
+      "precision": "year",
+      "source_ids": [
+        "S3"
+      ],
+      "notes": "ČT Bigbít uvádí pouze léto 1985."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
