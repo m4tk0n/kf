@@ -1,0 +1,129 @@
+{
+  "id": "000140",
+  "name": "Davová psychóza + Armia – Mladá Garda",
+  "datum_od": "1989-xx-xx",
+  "datum_do": "1989-xx-xx",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": null,
+  "band_ids": [
+    "000066",
+    "000080"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Davová psychóza",
+      "publisher": "Kultura.cz",
+      "url": "https://www.kultura.cz/profile/19529-davova-psychoza",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí poslední koncert Davové psychózy z období před listopadem 1989 na Mladé Gardě společně s polskou skupinou Armia. Přesný den ani měsíc nejsou uvedeny."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1989",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Zdroj pouze vymezuje koncert jako poslední před listopadem 1989; přesnější datum není doloženo."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
