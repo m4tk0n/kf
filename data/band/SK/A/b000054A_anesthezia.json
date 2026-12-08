@@ -1,0 +1,142 @@
+{
+  "id": "b000054A",
+  "name": "Anesthézia",
+  "genres": [
+    "hardcore punk",
+    "heavy metal"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská hardcore/metalová skupina aktivní nejpozději v roce 1989. Dobová recenze v In Flagranti č. 11 (1989) hodnotí její koncertní vystoupení a popisuje směs hardcoru, punku a vlivů AC/DC. Historie Lord Alex uvádí, že její bubeník Mikko (Miro Šimboch) v Anestezii působil od ledna do léta 1989. Přesné město, úplná sestava, doba vzniku a diskografie zatím nejsou spolehlivě doloženy; dobový fanzin používá pravopis Anesthézia, pozdější přehled Anestezia.",
+  "rok-od": 1989,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "IN FLAGRANTI zin č. 11 – Horiaca Bratislava",
+      "publisher": "Muzika-Komunika, digitalizace dobového fanzinu",
+      "url": "https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-11.html",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_fanzine_digital_republication",
+      "notes": "Popis čísla uvádí recenze koncertů punkových kapel uskutečněných během roku 1989 a výslovně recenzi Anesthézie; charakterizuje její směs hardcoru, punku a vlivů AC/DC. Konkrétní datum, místo a sestava v dostupném popisu uvedeny nejsou."
+    },
+    {
+      "id": "S2",
+      "title": "Lord Alex – história kapely",
+      "publisher": "CS Music",
+      "url": "https://csmusic.cz/skup-1103-lord-alex",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Chronologie Lord Alex uvádí, že Mikko (Miro Šimboch) hrál od ledna 1989 v hc/metalové Anestezii a v létě 1989 z ní odešel. Zdroj nedokládá kompletní sestavu ani přesné město Anestezie."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
