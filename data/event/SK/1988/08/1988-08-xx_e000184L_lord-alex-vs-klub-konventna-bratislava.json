@@ -1,13 +1,14 @@
 {
   "id": "e000184L",
-  "name": "První vystoupení Lord Alex – VŠ klub, Bratislava",
-  "datum_od": "1988-08-xx",
-  "datum_do": "1988-08-xx",
+  "name": "První vystoupení Lord Alex a Mladých rozletů – VŠ klub Konventná, Bratislava",
+  "datum_od": "1988-08-30",
+  "datum_do": "1988-08-30",
   "country": "SK",
   "city": "Bratislava",
   "venue_id": "v000076V",
   "band_ids": [
-    "b000045L"
+    "b000045L",
+    "b000047M"
   ],
   "tour_id": null,
   "sources": [
@@ -28,17 +29,34 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_biography",
       "notes": "Kapelní historie potvrzuje srpen 1988, VŠ Klub na Konventné a první vystoupení pod názvem Lord Alex."
+    },
+    {
+      "id": "S3",
+      "title": "Historie punkerství a skinheadství v Československu z politologického a ideologického hlediska v průběhu času s ohledem na světový vývoj",
+      "publisher": "Univerzita Jana Evangelisty Purkyně – diplomová práce Radka Rákose",
+      "url": "https://portal.ujep.cz/StagPortletsJSR168/PagesDispatcherServlet?pp_destElement=%23ssSouboryStudentuDivId_167&pp_locale=en&pp_nameSpace=G233937&pp_page=souboryStudentuDownloadPage&pp_portlet=souboryStudentuPagesPortlet&pp_reqType=render&soubidno=69430",
+      "accessed_at": "2026-12-08",
+      "type": "academic_thesis",
+      "notes": "Na s. 63 uvádí premiéru Mladých rozletů a Lord Alex dne 30.8.1988 ve VŠ klubu Konventná; odkazuje na Filipa Fuchse, Kytary a řev, s. 144."
+    },
+    {
+      "id": "S4",
+      "title": "Mladé rozlety – Bratislava",
+      "publisher": "Databáza slovenského punku / Archív slovenskej punkovej scény",
+      "url": "https://www.databazapunku.sk/kapela/mlade-rozlety/",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí premiérový koncert Mladých rozletů v srpnu 1988 ve VŠ klubu Konventná společně s Lord Alex."
     }
   ],
   "date_claims": [
     {
-      "date": "1988-08-xx",
-      "precision": "month",
+      "date": "1988-08-30",
+      "precision": "day",
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ],
-      "notes": "Oba historické zdroje uvádějí pouze měsíc srpen 1988; přesný den není doložen."
+      "notes": "Diplomová práce na s. 63 uvádí přesný den premiéry obou kapel a odkazuje na knihu Filipa Fuchse Kytary a řev, s. 144."
     }
   ],
   "field_verification": {
@@ -50,21 +68,21 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/country": {
@@ -109,36 +127,47 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
       ]
     }
   }
