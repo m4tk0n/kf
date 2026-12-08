@@ -1,0 +1,128 @@
+{
+  "id": "b000032T",
+  "name": "The Offspring",
+  "genres": [
+    "punk rock",
+    "skate punk",
+    "pop punk"
+  ],
+  "country": "US",
+  "city": "Garden Grove",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Americká punkrocková skupina z Garden Grove v Kalifornii, založená v roce 1984. V Praze vystoupila 19. července 1993 v prostoru Basement společně s NOFX a Econochrist.",
+  "rok-od": 1984,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Offspring",
+      "publisher": "AllMusic",
+      "url": "https://www.allmusic.com/artist/the-offspring-p26810",
+      "accessed_at": "2026-12-08",
+      "type": "artist_biography",
+      "notes": "Uvádí vznik v Garden Grove v roce 1984 a punk/pop-punkové žánrové zařazení."
+    },
+    {
+      "id": "S2",
+      "title": "Prague – flyers and concert history",
+      "publisher": "ShowSpace",
+      "url": "https://www.showspace.org/locations/prague-cz",
+      "accessed_at": "2026-12-08",
+      "type": "concert_flyer_archive",
+      "notes": "Uvádí The Offspring v Praze 19. července 1993 společně s NOFX a Econochrist."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
