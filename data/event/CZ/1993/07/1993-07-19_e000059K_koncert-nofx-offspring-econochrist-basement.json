@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_flyer_archive",
       "notes": "Archiv plakátů uvádí NOFX, The Offspring a Econochrist v prostoru Basement dne 19. 7. 1993."
+    },
+    {
+      "id": "S2",
+      "title": "NOFX / The Offspring – Praha 19. 7. 1993",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/concerts/nofx--6264194",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Concert Archives potvrzuje datum 19. 7. 1993, Basement Bar, Praha a NOFX s The Offspring; ShowSpace dokládá také Econochrist."
     }
   ],
   "date_claims": [
@@ -28,7 +37,8 @@
       "date": "1993-07-19",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
       "notes": "Archiv plakátu uvádí přesný den, místo a všechny tři interprety."
     }
