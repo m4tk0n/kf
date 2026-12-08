@@ -19,7 +19,28 @@
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1993,
+      "nazev": "Demo (bez názvu)",
+      "nosic": "demo (původní fyzický nosič nezjištěn)"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Hryzni",
+      "nosic": "singl (původní fyzický nosič nezjištěn; digitální MP3 dostupná v katalogu vydavatelství)"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Nech mi nehovoria",
+      "nosic": "singl / společná nahrávka (původní fyzický nosič nezjištěn; digitální MP3 dostupná v katalogu vydavatelství)"
+    },
+    {
+      "rok": 1997,
+      "nazev": "4 SK",
+      "nosic": "CD (kompilační album; účast kapely)"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -65,6 +86,33 @@
       "accessed_at": "2026-12-08",
       "type": "press_article",
       "notes": "Zpráva z 14. října 2010 uvádí, že skupina koncertuje nepravidelně od roku 1987, postupně přidala folkové písničkářství a hip-hopové prvky; v té době ještě neměla vydané album."
+    },
+    {
+      "id": "S6",
+      "title": "KOSA Z NOSA – nahrávky z/recordings from Radio Ragtime, 1993",
+      "publisher": "Muzika-Komunika",
+      "url": "https://muzika-komunika.blogspot.com/2010/03/kosa-z-nosa-nahravky-zrecordings-from.html",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_and_recording_archive",
+      "notes": "Článek uvádí, že Kosa z nosa nahrála první demo v roce 1993 a v témže roce hrávala v Rádiu Ragtime. Popisuje rovněž záznamy z vysílání Radia Ragtime, ale neuvádí oficiální název dema ani původní fyzický nosič."
+    },
+    {
+      "id": "S7",
+      "title": "Download – Kosa z nosa: Hryzni; Nech mi nehovoria",
+      "publisher": "Gregor Agency",
+      "url": "https://www.gregoragency.sk/download/",
+      "accessed_at": "2026-12-08",
+      "type": "label_catalog",
+      "notes": "Katalog vydavatelství uvádí Hryzni jako singl z roku 1997 a Nech mi nehovoria jako singl z roku 1997 v podání Kosa z nosa, Burlase, Živých kvetov a Kladiva. Nabízí MP3 ke stažení; původní fyzický nosič není určen."
+    },
+    {
+      "id": "S8",
+      "title": "Kosa Z Nosa – discography / compilation appearances",
+      "publisher": "MusicBase",
+      "url": "https://musicbase.net/kosa-z-nosa",
+      "accessed_at": "2026-12-08",
+      "type": "discography_database",
+      "notes": "Katalog uvádí účast Kosa z nosa na kompilaci 4 SK (1997, CD). Zobrazuje také Compilation Of New Slovak Rock Groups Part Three (1996, CD), Punk Rock Made In Slovakia (2000, CD) a Bažant Pohoda 2009 (2009, CD); tyto další položky zatím nejsou přidány do diskografie, dokud nebude ověřeno konkrétní zařazení kapely."
     }
   ],
   "field_verification": {
@@ -167,8 +215,97 @@
       "source_ids": []
     },
     "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S6",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ]
     }
   }
 }
