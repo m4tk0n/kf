@@ -1,0 +1,133 @@
+{
+  "id": "e000029K",
+  "name": "Koncert na punkové svatbě ve Slunečné",
+  "datum_od": "1984-09-xx",
+  "datum_do": "1984-09-xx",
+  "country": "CZ",
+  "city": "Slunečná u České Lípy",
+  "venue_id": null,
+  "band_ids": [
+    "b000012P",
+    "b000017M",
+    "b000025Z"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mrtvý miminka",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2666-mrtvy-miminka",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí vystoupení Mrtvých miminek na punkové svatbě ve Slunečné v září 1984 společně s Plexis a Zastávkou Mileč."
+    },
+    {
+      "id": "S2",
+      "title": "Plexis – koncertní přehled",
+      "publisher": "Plexis (archiv)",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí koncert ve Slunečné v září 1984 a sestavu účinkujících: Zastávka Mileč a Mrtvý miminka."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1984-09",
+      "precision": "month",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Oba zdroje uvádějí září 1984; přesný den a areál nejsou známy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
