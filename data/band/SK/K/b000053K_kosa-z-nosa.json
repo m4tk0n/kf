@@ -1,0 +1,152 @@
+{
+  "id": "b000053K",
+  "name": "Kosa z nosa",
+  "genres": [
+    "punk rock",
+    "alternative rock"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská skupina založená přibližně v roce 1987. V počátcích se orientovala na punk rock; dobový report ve Voknovinách č. 10 dokládá její vystoupení 30. srpna 1988 na společné akci v malém klubu v centru Bratislavy. Později se její hudební projev posouval k alternativnímu rocku a autorským písním.",
+  "rok-od": 1987,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "21. srpna 88 – P. Inflagranti volá Bratislava",
+      "publisher": "Vokno / Voknoviny, č. 10",
+      "url": "https://www.vons.cz/data/pdf/voknoviny/voknoviny_10.pdf#page=9",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_samizdat_fanzine",
+      "notes": "Dobový report na s. 9 popisuje vystoupení Kosa z nosa na společné akci s Mladými rozlety, Lord Alex a Pokrytci v malém klubu v centru Bratislavy. Tisk uvádí „30.8.86“, ale zároveň úterý; 30.8.1988 byl úterý a číslo Voknovin je datováno 21.8.1988. Přesný rok 1988 podporuje další chronologie a kontext, původní chybný tiskový údaj je zachován."
+    },
+    {
+      "id": "S2",
+      "title": "Kosa z nosa – profil kapely",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/kosa-z-nosa/",
+      "accessed_at": "2026-12-08",
+      "type": "band_biography",
+      "notes": "Uvádí Bratislavu, veřejné vystupování od roku 1987, rané zaměření na punk rock, změnu sestavy v roce 1990 a další činnost kapely."
+    },
+    {
+      "id": "S3",
+      "title": "Musíš nájsť ostrovy",
+      "publisher": ".týždeň – rozhovor s Borisem Ondreičkou",
+      "url": "https://www.tyzden.sk/casopis/10603/musis-najst-ostrovy/",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_interview",
+      "notes": "Boris Ondreička vzpomíná na vznik Kosa z nosa přibližně v roce 1987 a na začátky s Braňem Špačkem; rozhovor upřesňuje, že kapela se později odklonila od čistě punkového zařazení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
