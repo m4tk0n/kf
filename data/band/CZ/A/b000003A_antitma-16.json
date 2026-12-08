@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská školní punková skupina založená v říjnu 1978. První neoficiální koncert odehrála v červnu 1979; v listopadu 1979 vystoupila na 9. Pražských jazzových dnech. V roce 1980 se její další vývoj odklonil od punku a sestava se změnila; přesný rok ukončení činnosti punkové etapy není doložen.",
+  "description": "Pražská školní punková skupina založená v říjnu 1978. První neoficiální koncert odehrála v červnu 1979. Dobový program 9. Pražských jazzových dnů potvrzuje vystoupení Antitmy 16. v neděli 4. listopadu 1979 v 10.00 na Folimance. V roce 1980 se její další vývoj odklonil od punku a sestava se změnila; přesný rok ukončení činnosti punkové etapy není doložen.",
   "rok-od": 1978,
   "rok-do": null,
   "prvni koncert": "1979-06",
@@ -55,6 +55,15 @@
       "accessed_at": "2026-12-09",
       "type": "digitized_contemporary_program_archive",
       "notes": "Katalog Scriptum zpřístupňuje OCR programy 9. Pražských jazzových dnů z 2., 3. a 4. listopadu 1979 a samostatný dokument „scéna alternativní hudby“. Jde o dobové programové prameny vhodné ke kontrole vystoupení Antitmy 16; v tomto kole byla ověřena existence digitalizovaných programů, nikoli ještě konkrétní položka kapely v OCR textu."
+    },
+    {
+      "id": "S5",
+      "title": "9. Pražské jazzové dny – program",
+      "publisher": "Jazzová sekce",
+      "url": "https://jazzova-sekce.cz/9-prazske-jazzove-dny/",
+      "accessed_at": "2026-12-09",
+      "type": "organizer_programme_and_event_archive",
+      "notes": "Archivní přehled pořadatele uvádí 9. PJD ve dnech 2.–4. 11. 1979. Výslovně řadí Antitmu 16 do nedělního programu 4. 11. 1979 v 10.00 na Folimance. Jde o přesný programový údaj pořadatele; stránka je retrospektivní přepis programu, nikoli sken původního tištěného letáku."
     }
   ],
   "field_verification": {
@@ -111,7 +120,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -152,7 +162,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     }
   }
