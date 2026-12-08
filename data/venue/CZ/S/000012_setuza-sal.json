@@ -1,0 +1,80 @@
+{
+  "id": "000012",
+  "name": "Sál podniku Setuza",
+  "country": "CZ",
+  "city": "Ústí nad Labem",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Sál podniku Setuza v Ústí nad Labem, kde se v únoru 1981 konalo první vystoupení skupiny F.P.B. po sedmi skladbách skupiny Mikron.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "F.P.B. – Československo",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/118-f-p-b/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Vzpomínka Miroslava Wanka lokalizuje první koncert F.P.B. do Ústí nad Labem, do sálu podniku Setuza, v únoru 1981."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
