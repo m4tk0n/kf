@@ -1802,3 +1802,151 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
   - https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2693-psi-vojaci/
   - https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002130&task=record.record_detail
   - https://www.ustrcr.cz/vyroci-uz-deset-let-nam-tu-chybi-filip-topol/
+
+
+## Klubový audit – Junior klub Na Chmelnici a sál hotelu Tichý, 1987
+
+### Rozsah
+- Prošel jsem oficiální archiv Junior klubu pro rok 1987 a samostatnou lokaci Sál hotelu Tichý.
+- Níže jsou nové hudební koncertní položky z programu; ponechávám původní názvy, včetně zkratek a nejasných názvů, které zatím nejsou bezpečně identifikovány.
+- **6. 4. 1987 – Aki Takase + Jana Koubková** už má samostatný event v dřívějším oddílu README; zde jej neopakuji.
+- **30. 4. 1987 – The Ex, Brno** je jiný event mimo Chmelnici a zůstává samostatně evidován.
+- U dvou časů téhož programu zachovat oba časy v jednom eventu, pokud archiv neukazuje jiný bill.
+
+### Junior klub – koncertní program
+
+**Leden 1987**
+- 11. 1. 19:30 – Hudba Praha + ZOO.
+- 12. 1. 19:30 – Kokrment + STP.
+- 15. 1. 19:30 – Trop band + Garáž.
+- 16. 1. 19:30 – Marlene.
+- 17. 1. 17:00 a 20:00 – F.P.B.
+- 18. 1. 19:30 – Vltava + Dybbuk.
+- 20. 1. 19:30 – Krásné nové stroje + Nic.
+- 21. 1. 19:30 – Psí vojáci.
+- 22. 1. 19:30 – E.A.P. + Precedens.
+- 24. 1. 17:00 a 20:00 – Pro pocit jistoty + Drama a píseň.
+
+**Únor 1987**
+- 1. 2. 17:00 a 20:00 – Vladimír Mišík & Etc…
+- 10. 2. 17:00 a 20:00 – Sál hotelu Tichý: Garáž + Krásné nové stroje + PPU – **úředně zrušený koncert**.
+- 11. 2. 17:00 a 20:00 – Sál hotelu Tichý: Garáž + Krásné nové stroje + PPU – **úředně zrušený koncert**.
+- 12. 2. 19:30 – Drama a píseň + Hudba Praha.
+- 13. 2. 19:30 – Vltava + Dybbuk.
+- 19. 2. 19:30 – Ivan Hlas a Nahlas.
+- 20. 2. 19:30 – AG Flek.
+- 21. 2. 19:30 – Precedens.
+- 22. 2. 17:00 a 20:00 – Tango.
+
+**Březen 1987**
+- 4. 3. 19:30 – Almužna.
+- 5. 3. 19:30 – E.A.P. + Nahoru po schodišti dolů band + Zebra.
+- 6. 3. 19:30 – Dona + Laura a její tygři.
+- 7. 3. 17:00 a 20:00 – Babalet.
+- 8. 3. 19:30 – Genese + Odyssea.
+- 9. 3. 19:30 – Krásné nové stroje + Nic.
+- 10. 3. 19:30 – Vitouš trio.
+- 11. 3. 19:30 – Iva Bittová.
+- 13. 3. 19:30 – Vltava + Dybbuk.
+- 14. 3. 19:30 – Hudba Praha + Krausberry.
+
+**Duben 1987**
+- 4. 4. 18:30 – Roxana + ZOO + Omnibus.
+- 5. 4. 18:30 – Jižní pól.
+- 7. 4. 18:30 – Sedmé nebe + Skumroza.
+- 13. 4. 18:30 – Krásné nové stroje + J.S.V.
+- 15. 4. 18:30 – Hudba Praha + Zebra.
+- 16. 4. 18:30 – Matěj Čech + Garáž.
+- 22. 4. 18:30 – Vitouš trio.
+- 29. 4. 18:30 – Autíčko.
+- 30. 4. 18:30 – Yo Yo Band.
+
+**Květen 1987**
+- 7. 5. 18:30 – STP + Garáž.
+- 10. 5. 16:00 a 19:00 – F.P.B.
+- 11. 5. 19:30 – Kokrment.
+- 12. 5. 18:30 – Hudba Praha + Nic.
+- 13. 5. 18:30 – Vítkovo kvarteto + Rodinný podnik.
+- 14. 5. 18:30 – Vitouš trio.
+- 21. 5. 18:30 – Bára Basiková + Precedens.
+- 22. 5. 18:30 – Krásné nové stroje + Němý bobeš.
+- 23. 5. 16:00 a 19:00 – Už jsme doma.
+- 25. 5. 18:30 – Dybbuk + Kokrment.
+- 27. 5. 19:30 – Omnibus + Dona.
+- 29. 5. 18:30 – Jan Burian + Daniel Fikejz („neobvyklé hudební setkání“).
+
+**Červen 1987**
+- 1. 6. 18:30 – Almužna.
+- 2. 6. 18:30 – Dormozvon.
+- 3. 6. 18:30 – Marsyas.
+- 4. 6. 18:30 – Krausberry.
+- 8. 6. 18:30 – Hrom do toho.
+- 9. 6. 16:30 a 19:30 – Vladimír Mišík & Etc…
+- 15. 6. 18:30 – Bossanova (žánrová/identifikační nejistota; zatím ponechat jako archivní event lead).
+- 16. 6. 18:30 – Michal Prokop + Framus 5.
+- 17. 6. 18:30 – Garáž + Kokrment.
+- 22. 6. 18:30 – Ženy + Vltava.
+- 23. 6. 18:30 – Krásné nové stroje + Němý bobeš.
+- 24. 6. 18:30 – Hudba Praha + Nic.
+
+**Září 1987**
+- 17. 9. 18:30 – Garáž + Kokrment.
+- 22. 9. 18:30 – Š.O.U.
+- 24. 9. 18:30 – Hudba Praha + Pedál.
+- 26. 9. 18:30 – Petr Skoumal: křest nového alba; hosté Jan Burian + Vladimír Mišík & Etc…
+- 29. 9. 19:30 – Precedens.
+- 30. 9. 19:30 – Vitouš trio.
+
+**Říjen 1987**
+- 1. 10. 19:30 – Krausberry + Panika.
+- 3. 10. 19:30 – Krásné nové stroje + Psí vojáci.
+- 14. 10. 19:30 – Iva Bittová + Pavel Fajt.
+- 17. 10. 19:30 – Garáž + Kokrment.
+- 18. 10. 17:00 a 20:00 – Vladimír Mišík & Etc…
+- 26. 10. 19:30 – Vitouš trio + Pavel Richter.
+- 31. 10. 19:30 – Hudba Praha + Původní Bureš + Nic.
+
+**Listopad 1987**
+- 6. 11. 19:30 – Jižní pól + Tichá dohoda.
+- 7. 11. 19:30 – Hever.
+- 13. 11. 19:30 – Dybbuk + Psí vojáci.
+- 14. 11. 19:30 – Krásné nové stroje + Ženy.
+- 15. 11. 17:30 a 20:00 – F.P.B.: premiéra.
+- 17. 11. 19:30 – Vitouš trio + Pavel Richter.
+- 20. 11. 19:30 – Laura a její tygři.
+- 28. 11. 19:30 – Durman + Posejpal.
+- 29. 11. 19:30 – Máma Bubo: premiéra.
+- 30. 11. 19:30 – Precedens: premiéra.
+
+**Prosinec 1987**
+- 1. 12. 19:30 – Garáž + Kokrment.
+- 2. 12. 19:30 – Garáž + Nic.
+- 11. 12. 19:30 – Laura a její tygři.
+- 12. 12. 19:30 – Hudba Praha + Krásné nové stroje.
+- 13. 12. 19:30 – P.V.O. (Psí vojáci) + Panika.
+- 18. 12. 17:00 a 20:00 – Vladimír Mišík & Etc… + Ženy.
+- 21. 12. 19:30 – Vitouš trio + Pavel Richter.
+
+### Zrušený koncert – sál hotelu Tichý, 10.–11. 2. 1987
+- Oficiální archiv uvádí čtyři plánované sloty: 10. 2. v 17:00 a 20:00 a 11. 2. v 17:00 a 20:00.
+- Bill je v archivu zapsán jako „Garáž + Krásné nové stroje + PPU“.
+- U všech čtyř položek je výslovná poznámka „koncert úředně zrušen“.
+- V katalogu nesmí být veden jako uskutečněný koncert. Pokud K&F bude evidovat i neuskutečněné události, vytvořit event se statusem cancelled a čtyřmi plánovanými časy; jinak jej ponechat pouze jako zrušený event lead.
+- „PPU“ ponechat v přepisu; identifikace jako Plastic People of the Universe je velmi pravděpodobná, ale archivní záznam sám používá jen zkratku.
+
+### Nehudební zahraniční vystoupení – oddělená větev 1987
+- 11. 6. – Divadlo Pragok /SE: Láska a antiláska.
+- 12.–13. 10. – Min Tanaka /JP: Vítr skrze mech; dvě vystoupení denně 12. a 13. 10. (18:00 a 21:00), taneční/performance, nikoli hudební koncert.
+- 15.–16. 10. – Theatre Székéné Színház, Budapešť /HU: Sen noci svatojánské.
+- 20.–22. 10. – Compagnia Teatro Paravento /CH: Perpetuum Teatrobile.
+- 27.–28. 10. – Bread & Puppet Theatre: dvě představení denně (19:00 a 22:00), divadelní soubor.
+- Tyto položky držet v samostatné větvi theatre/performance, ne jako hudební kapely.
+
+### Zdroje klubového auditu 1987
+- Oficiální archiv Junior klubu:
+  - https://www.palacakropolis.cz/work/29698?hc_index=8&no=98
+- Oficiální archiv – samostatný sál hotelu Tichý:
+  - https://www.palacakropolis.cz/work/29698?hc_index=8&loc_index=1&no=98&prp=29698
+- P.V.O. / Psí vojáci – vysvětlení dobového krycího názvu:
+  - https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2693-psi-vojaci/
+  - https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002130&task=record.record_detail
