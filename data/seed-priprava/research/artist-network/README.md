@@ -2984,3 +2984,64 @@ Tato část zachycuje zápisy provedené do aktuálního katalogu po kontrole sk
 - Venue: 5.
 - Turné: 0.
 - Čítače a indexy byly aktualizovány. U všech nových eventů jsou zachovány zdroje, přesnost datace a neověřené údaje; ID v JSON, názvech souborů a indexech používají úplný formát včetně prefixu a koncového skupinového znaku.
+
+
+## Importní dávka – další historické kapely a koncerty (2026-12-08)
+
+### Nové kapely
+
+- Visací zámek — `b000011V`, Praha; první koncert prosinec 1982, klub 007 Strahov.
+- Plexis — `b000012P`, Praha; první koncert 11. 8. 1984, přesná obec sporná (České vs. Velké Meziříčí).
+- Tři sestry — `b000013T`, Praha; koncertní premiéra červen 1985.
+- Znouzectnost — `b000014Z`, Plzeň; doložené živé záznamy 1986–1993.
+- Z ničeho nic — `b000015Z`, Strakonice; první koncert 4. 5. 1990.
+- Telex — `b000016T`, Strakonice; živé záznamy 1989. Počátek a konec období pod názvem Telex se v pramenech rozcházejí, časové hranice proto zůstávají nevyplněné.
+- Mrtvý miminka — `b000017M`, Praha; sezónní punková kapela 1984–1985.
+- A 64 — `b000018A`, Praha; aktivita listopad 1983–listopad 1984.
+- Radegast — `b000019R`, Havířov; punk/hardcore 1981–1993.
+- IQ:60 — `b000020I`, Havířov; období 1981–1984 a 1987–1988.
+- S.P.S. — `b000021S`, Praha; vznik 1988, první veřejný koncert listopad 1988 v Liberci.
+- Zóna A — `b000022Z`, Bratislava; premiéra červenec 1984 v Lamači.
+- Slobodná Európa — `b000023S`, Bratislava; vznik koncem roku 1989.
+- Hubert Macháně — `b000024H`, Liberec; dvě období činnosti, první polovina 80. let a 1989–1992.
+- Zastávka Mileč — `b000025Z`, Plzeň; raná plzeňská punková skupina 1983–1984.
+
+### Nová místa
+
+- Klub 007 Strahov — `v000006K`, Praha.
+- Sokolovna Strakonice — `v000007S`, Strakonice.
+- Pivovarská restaurace Vratislavice — `v000008P`, Vratislavice nad Nisou.
+- Hospoda Růžový palouček — `v000009R`, Liberec.
+
+### Nové koncerty
+
+- **Prosinec 1982 – první koncert Visacího zámku, klub 007 Strahov, Praha.**
+- **11. 8. 1984 – festival v Meziříčí, koncertní premiéra Plexis.** Město zůstává nevyplněné kvůli rozporu České/Velké Meziříčí. Oficiální archiv Plexis uvádí také Visací zámek.
+- **Červen 1985 – koncertní premiéra Tří sester.** Přesný den a místo nejsou doloženy.
+- **1986 – Live Plzeň, Znouzectnost.**
+- **1988 – Live Dasnice, Plzeň žije – Live in Dýšina a Live Praha, Znouzectnost.** Záznamy jsou datovány pouze rokem.
+- **4. 5. 1990 – koncertní premiéra Z ničeho nic, Sokolovna Strakonice.**
+- **1989 – Live České Budějovice a Live Praha, Telex.** Dochované záznamy neuvádějí přesný den.
+- **Září 1984 – punková svatba ve Slunečné u České Lípy:** Plexis, Mrtvý miminka a Zastávka Mileč.
+- **Říjen 1984 – Kladno:** A 64, Plexis a Mrtvý miminka; přesný den a klub nejsou známy.
+- **Stará Lysá 1985:** F.P.B., Plexis, Mrtvý miminka a Radegast. Datum je sporné: Fobiazine uvádí 4. 10. 1985, oficiální přehled Plexis 7. 9. 1985 a ČT Bigbít pouze léto 1985. Event má proto nevyplněné kanonické datum a všechny tři datové nároky jsou uloženy samostatně.
+- **Listopad 1988 – první veřejný koncert S.P.S., Liberec.** Přesný den a hospoda nejsou známy.
+- **Červenec 1984 – koncertní premiéra Zóny A, Lamač, Bratislava.**
+- **Zima 1990 – první vystoupení obnoveného Huberta Macháně, pivovarská restaurace ve Vratislavicích.**
+- **Červen 1992 – poslední koncert Huberta Macháně, Růžový palouček, Liberec.**
+- **1990 – Live Božtětice, Slobodná Európa.**
+- **1985 – Live Bratislava, Zóna A; 1988 – Live Praha, Zóna A; 1993 – Live Teplice, Zóna A.** Záznamy jsou datovány pouze rokem.
+
+### Poznámky k přesnosti
+
+- Stará Lysá: datum 7. 9. 1985 z oficiálního přehledu Plexis je v rozporu s retrospektivním zdrojem Fobiazine, který uvádí 4. 10. 1985. Není dovoleno vybrat jednu variantu bez dalšího dokladu.
+- Meziříčí: název obce u prvního koncertu Plexis zůstává sporný; město ani venue proto nejsou v eventu vyplněny.
+- Živé nahrávky Projekt Punk jsou evidovány jako koncertní záznamy s přesností pouze na rok; nejde o domyšlená data jednotlivých koncertů.
+
+### Aktuální stav katalogu po druhé dávce
+
+- Kapely: 25.
+- Eventy: 37.
+- Venue: 9.
+- Turné: 0.
+- Čítače a příslušné indexy byly aktualizovány.
