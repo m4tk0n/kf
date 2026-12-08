@@ -34,7 +34,7 @@
       "url": "https://www.databazapunku.sk/kapela/krach/",
       "accessed_at": "2026-12-08",
       "type": "band_history",
-      "notes": "Podrobná historie kapely; informace poskytl Lump Čupe. Uvádí vznik kolem 1985–1986, sestavu, demo Naša vec (1987), koncerty, policejní zásah v Horském parku a rozpad po odchodu Riga na vojnu."
+      "notes": "Podrobná historie kapely; informace poskytl Lump Čupe. Uvádí vznik kolem 1985–1986, sestavu, demo Naša vec (1987), koncerty, policejní zásah v Horském parku a rozpad po odchodu Riga na vojnu. Databáza uvádí založení kolem 1985–1986; bakalářská práce S8 klade vznik Krachu do roku 1984."
     },
     {
       "id": "S2",
@@ -80,6 +80,24 @@
       "accessed_at": "2026-12-08",
       "type": "first_person_band_chronology",
       "notes": "Chronologie Zóny A uvádí, že při policejním zásahu v Horském parku v září 1987 stihly zahrát Barbus (Mikko za bicími) a Krach (Lump na kytaru)."
+    },
+    {
+      "id": "S7",
+      "title": "K holiči do Bratislavy – vzpomínka na Horský park",
+      "publisher": "Punk.cz; text připisovaný samizdatovým Voknovinám",
+      "url": "https://www.punk.cz/index.asp?pgf0=2520&tot0=2559",
+      "accessed_at": "2026-12-08",
+      "type": "samizdat_republication",
+      "notes": "Reprodukce vzpomínkového textu „K holiči do Bratislavy“ uvádí přesné datum zásahu v Horském parku 27. 9. 1987 a 34 zadržených; jako kapely akce jmenuje Krach a Barbus. Přesné datum pochází ze sekundární reprodukce, originál samizdatu je třeba dohledat."
+    },
+    {
+      "id": "S8",
+      "title": "Punk rock v Československu v období normalizácie – bakalářská práce",
+      "publisher": "Univerzita Jana Evangelisty Purkyně",
+      "url": "https://portal.ujep.cz/StagPortletsJSR168/PagesDispatcherServlet?pp_destElement=%23ssSouboryStudentuDivId_167&pp_locale=en&pp_nameSpace=G233937&pp_page=souboryStudentuDownloadPage&pp_portlet=souboryStudentuPagesPortlet&pp_reqType=render&soubidno=69430",
+      "accessed_at": "2026-12-08",
+      "type": "academic_thesis",
+      "notes": "Sekundární akademická práce uvádí Barbus a Krach jako dvě mladé kapely na akci Horský park v září 1987 a popisuje následné spojení členů do společné formace. Práce uvádí vznik Krachu v roce 1984, zatímco Databáza slovenského punku uvádí založení kolem 1985–1986; rozdíl je evidován jako rozpor."
     }
   ],
   "field_verification": {
@@ -122,13 +140,16 @@
         "S2",
         "S3",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S8"
       ]
     },
     "/rok-do": {
@@ -175,7 +196,9 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8"
       ]
     }
   }
