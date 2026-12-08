@@ -7,18 +7,19 @@
   "city": "Bratislava",
   "venue_id": "000025",
   "band_ids": [
+    "000092",
     "000090"
   ],
   "tour_id": null,
   "sources": [
     {
       "id": "S1",
-      "title": "Odohrané koncerty a História Zóny A",
+      "title": "Odohrané koncerty",
       "publisher": "Zóna A – oficiální web",
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
-      "type": "band_concert_archive",
-      "notes": "Archiv koncertů Zóny A a oficiální historie Paradoxu uvádějí datum, místo a související účinkující. Do band_ids jsou zapsány pouze samostatně ověřené punkové skupiny."
+      "type": "official_concert_archive",
+      "notes": "Archiv Zóny A uvádí konkrétní datum, místo a hostující kapelu Problém 5 nebo Tlak."
     }
   ],
   "date_claims": [
@@ -115,6 +116,12 @@
       ]
     },
     "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1"
