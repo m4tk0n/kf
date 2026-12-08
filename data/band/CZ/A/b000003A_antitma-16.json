@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-08",
       "type": "music_encyclopedia",
       "notes": "Nezávislý institucionální profil potvrzuje vznik v říjnu 1978, první neoficiální koncert v červnu 1979, vystoupení na 9. Pražských jazzových dnech v listopadu 1979 a změnu sestavy i stylu v roce 1980. Uvádí, že pozdější sestava zkoušela přibližně rok, snad bez jediného koncertu, a rozešla se; do roku 1989 nejsou známy žádné zvukové nahrávky. ČT tak podporuje rozlišení rané punkové etapy a pozdější hardrockově improvizační fáze."
+    },
+    {
+      "id": "S4",
+      "title": "Jazzová sekce – archiv programů Pražských jazzových dnů",
+      "publisher": "Scriptum – archiv samizdatových a nezávislých periodik",
+      "url": "https://scriptum.cz/cs/periodika/jazzova-sekce",
+      "accessed_at": "2026-12-09",
+      "type": "digitized_contemporary_program_archive",
+      "notes": "Katalog Scriptum zpřístupňuje OCR programy 9. Pražských jazzových dnů z 2., 3. a 4. listopadu 1979 a samostatný dokument „scéna alternativní hudby“. Jde o dobové programové prameny vhodné ke kontrole vystoupení Antitmy 16; v tomto kole byla ověřena existence digitalizovaných programů, nikoli ještě konkrétní položka kapely v OCR textu."
     }
   ],
   "field_verification": {
@@ -135,6 +144,15 @@
       "verified": true,
       "source_ids": [
         "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
