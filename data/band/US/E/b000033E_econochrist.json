@@ -1,0 +1,129 @@
+{
+  "id": "b000033E",
+  "name": "Econochrist",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "US",
+  "city": "Little Rock",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Americká politická hardcore-punková skupina původem z Little Rocku v Arkansasu, později působící v kalifornském Oaklandu. Aktivní byla v letech 1988–1993. V Praze vystoupila 19. července 1993 s NOFX a The Offspring.",
+  "rok-od": 1988,
+  "rok-do": 1993,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Econochrist",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/90-leta/punk-hardcore/clanky/117-hardcore-fuzujici-vznik-crossoveru/",
+      "accessed_at": "2026-12-08",
+      "type": "article",
+      "notes": "Uvádí původ v Arkansasu, přestěhování do Kalifornie, hardcore-punkový styl a rozpad v roce 1993."
+    },
+    {
+      "id": "S2",
+      "title": "Econochrist",
+      "publisher": "ShowSpace",
+      "url": "https://www.showspace.org/artists/econochrist",
+      "accessed_at": "2026-12-08",
+      "type": "concert_flyer_archive",
+      "notes": "Archiv koncertních plakátů dokládá působení Econochrist v letech 1989–1993."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
