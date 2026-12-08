@@ -1950,3 +1950,129 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 - P.V.O. / Psí vojáci – vysvětlení dobového krycího názvu:
   - https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2693-psi-vojaci/
   - https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002130&task=record.record_detail
+
+
+## Klubový audit – Junior klub Na Chmelnici, kompletní program 1986
+
+### Rozsah
+- Prošel jsem oficiální archiv Junior klubu pro rok 1986. Program obsahuje rozsáhlou květnovou hudební přehlídku a desítky dalších klubových koncertů.
+- Níže uvádím hudební položky; názvy zachovávají zápis archivu. Varianty a zkratky nepřevádět na normalizované názvy bez poznámky.
+- Samostatný „Sál hotelu Tichý“ v roce 1986 obsahuje v dostupném programu divadelní vystoupení Divadla na provázku, nikoli hudební koncerty; nepatří do koncertního seznamu.
+- Archivní časy dvou opakování téhož programu ponechat společně v jednom eventu, pokud nejsou doloženy odlišné bills.
+
+### Nově vytěžené koncertní položky
+
+**Leden 1986**
+- 8. 1. 19:30 – Krmelec č. 1.
+- 9. 1. 19:30 – V2.
+- 10. 1. 19:30 – STP.
+- 11. 1. 17:00 a 20:00 – Garáž + E.
+- 12. 1. 19:30 – Anna a já + Babalet.
+- 23. 1. 19:30 – Blues Union.
+- 25. 1. 17:00 a 20:00 – Krásné nové stroje + Babalet.
+- 26. 1. 17:00 – Hudba Praha + Kabaret; 20:00 – Precedens.
+- 30. 1. 19:30 – Dybbuk.
+
+**Únor 1986**
+- 1. 2. 19:30 – Iva Bittová.
+- 12. 2. 19:30 – Ivan Hlas.
+- 15. 2. 19:30 – Pasáž + Oliver.
+- 16. 2. 19:30 – Veselí filištínští + Marlene.
+- 19. 2. 19:30 – Relaxace.
+- 20. 2. 19:30 – Babalet.
+- 21. 2. 19:30 – Kraussbery (archivní pravopis; pravděpodobně Krausberry).
+- 22. 2. 17:00 a 20:00 – V2 + Fišpanka.
+- 23. 2. 19:30 – Chodská lidová.
+- 25. 2. 19:30 – Bosannova (archivní pravopis; identita/projekt nevyřešen).
+
+**Březen 1986**
+- 1. 3. 19:30 – Krásné nové stroje + Garáž.
+- 4. 3. 19:30 – Kompot.
+- 9. 3. 19:30 – Hudba Praha + Franta mast.
+- 11. 3. 19:30 – Jůza + Pavlovský.
+- 13. 3. 19:30 – STP.
+- 24. 3. 19:30 – Jan Burian: Posezení s Janem (večer s písničkářem a klavíristou).
+- 26. 3. 19:30 – Objev rocku: Torzo + Hogo fogo.
+
+**Duben 1986**
+- 14. 4. 18:30 – Halogen + Rockautomat.
+- 18. 4. 18:30 – STP + Diskrétní skok + Marlene.
+- 19. 4. 18:30 – E.A.P. + Krásné nové stroje.
+- 20. 4. 18:30 – Hudba Praha.
+- 22. 4. 18:30 – Iva Bittová.
+- 24. 4. 18:30 – Kraussbery (archivní varianta názvu).
+- 27. 4. 16:00 a 19:00 – Bon pari.
+- 30. 4. 18:30 – Objev rocku (bez účinkujících v archivním výpisu; event lead, nikoli domyšlený bill).
+
+**Květen 1986 – Květná hudební přehlídka**
+- 14. 5. 19:30 – Krausberry.
+- 15. 5. 19:30 – Krásné nové stroje.
+- 16. 5. 19:30 – Jůza + Pavlovský + Kodym.
+- 17. 5. 17:00 a 20:00 – Bez ladu a skladu (Slovensko, Trenčín).
+- 18. 5. 17:00 a 20:00 – F.P.B.
+- 19. 5. 19:30 – Precedens.
+- 20. 5. 19:30 – Hudba Praha.
+- 21. 5. 19:30 – Kokrment.
+- 22. 5. 19:30 – Babalet.
+- 23. 5. 19:30 – Bon pari.
+- 24. 5. 19:30 – Garáž.
+- 25. 5. 19:30 – Bossanova.
+- 26. 5. 19:30 – Laura a její tygři.
+- 27. 5. 19:30 – Ivan Hlas: Nahlas.
+- 28. 5. 19:30 – Iva Bittová.
+- 29. 5. 19:30 – Yo Yo Band.
+- 30. 5. 19:30 – Relaxace.
+- 31. 5. 17:00 a 20:00 – Visací zámek + E.
+
+**Září 1986**
+- 22. 9. 18:30 – Bossanova.
+- 23. 9. 18:30 – Babalet.
+- 25. 9. 18:30 – Laura a její tygři.
+- 27. 9. 16:00 a 19:00 – Bon pari.
+- 28. 9. 19:30 – Ivan Hlas a Nahlas.
+- 29. 9. 19:30 – Kokrment + Omnibus.
+- 30. 9. 19:30 – Precedens.
+
+**Říjen 1986**
+- 1. 10. 19:30 – Kraussbery + Hlava B.
+- 2. 10. 19:30 – Hudba Praha + Dona.
+- 3. 10. 19:30 – Soubor Tradičního Popu + Marlene.
+- 4. 10. 17:00 a 20:00 – VZ (pravděpodobně Visací zámek; zachovat původní zkratku).
+- 8. 10. 19:30 – Garáž + Krásné nové stroje: předpremiéra.
+- 9. 10. 19:30 – Garáž + Krásné nové stroje: premiéra.
+- 11. 10. 17:00 a 20:00 – Bez ladu a skladu + E + další (další účinkující v programu neurčeni).
+- 12. 10. 17:00 a 20:00 – F.P.B.
+
+**Listopad 1986**
+- 1. 11. 19:30 – Babalet.
+- 3. 11. 19:30 – Marlene.
+- 8. 11. 18:00 – K Kvarteto.
+- 9. 11. 17:00 a 20:00 – Nic + Drama + Píseň + Krásné nové stroje.
+- 10. 11. 19:30 – E.A.P. + Diskrétní skok + Omnibus.
+- 17. 11. 19:30 – Dybbuk + Vltava + Trumf.
+- 18. 11. 19:30 – Jůza a Pavlovský + Ženy.
+- 20. 11. 19:30 – Yo Yo Band.
+- 22. 11. 19:30 – Romen.
+- 25. 11. 19:30 – Dr. Max.
+
+**Prosinec 1986**
+- 8. 12. 19:30 – Jůza a Pavlovský.
+- 16. 12. 19:30 – Dona + Laura a její tygři.
+
+### Identifikační poznámky
+- **Bez ladu a skladu**: koncerty 17. 5. a 11. 10. 1986 potvrzují vystupování slovenské trenčínské kapely v pražském Junior klubu. U 11. 10. archiv uvádí „+ další ...“, další účinkující zatím neidentifikovat.
+- **STP / Soubor Tradičního Popu**: archiv v lednu a březnu uvádí zkratku STP, zatímco 3. 10. 1986 plný název Soubor Tradičního Popu. Pravděpodobně jde o stejný soubor; propojit jako alias až po ověření.
+- **VZ** 4. 10. 1986 je pravděpodobně Visací zámek, ale v eventu zachovat zdrojový zápis a označit normalizaci jako pravděpodobnou.
+- **Kraussbery / Kraussbery** jsou archivní pravopisné varianty názvu Krausberry; ponechat zdrojový tvar v poznámce.
+- **Bosannova**, **Bon pari**, **Krmelec č. 1**, **V2**, **Fišpanka**, **Romen**, **K Kvarteto**, **Hlava B** a **Hogo fogo** zatím neztotožňovat s jinými podobně pojmenovanými projekty bez dalšího pramene.
+- **Květná hudební přehlídka** je název programového cyklu, nikoli další účinkující; každý den má vlastní bill a vlastní event.
+- „Objev rocku“ 30. 4. 1986 nemá v archivním výpisu konkrétní účinkující; nepřidávat spekulativní kapely.
+
+### Zdroje klubového auditu 1986
+- Oficiální archiv Junior klubu – program 1986:
+  - https://www.palacakropolis.cz/work/29698?hc_index=9&no=98
+- Samostatná lokace Sál hotelu Tichý – program 1.–10. 2. 1986 (v dostupném výpisu divadelní program Divadla na provázku):
+  - https://www.palacakropolis.cz/work/29698?hc_index=9&loc_index=1&no=98&prp=29698
+- Bez ladu a skladu – oficiální historie:
+  - https://www.bezladuaskladu.sk/
+  - https://www.czechmusic.net/band.php?id=315-Bez-ladu-a-skladu&lang=CZ
