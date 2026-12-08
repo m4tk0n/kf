@@ -419,3 +419,43 @@ The previous Event P entry followed the 2011 Zimmerhaklová study's statement th
 31. Check Elliott Sharp's own archive, Daniel Waldner's recording notes and the original *(T)here* sleeve scan to determine the exact Prague/Brno recording sequence.
 32. Verify This Heat's exact April 1982 date and whether “Junior Club” and “Na Chmelnici” refer to the same named venue or an institutional/club distinction; look for Jazz Section bulletins, contemporary flyers and participant accounts.
 33. Search for event-specific evidence for the other international groups listed in the Jazz Section network, including Art Bears, Go-Betweens, Laughing Clowns and Elliott Sharp's V-Effect collaboration.
+
+
+## New exact programme evidence: Art Bears and Fred Frith / Chris Cutler, Prague 1979
+
+### Event S – Fred Frith & Chris Cutler, Prague, 25 May 1979
+- Performers: Fred Frith (guitar) and Chris Cutler (drums), duo performance; both were central members of the British Rock in Opposition group Art Bears.
+- Date: 1979-05-25.
+- Festival: 8th Prague Jazz Days (8. Pražské jazzové dny), 23–27 May 1979.
+- Venue: Lucerna, Prague.
+- The official 8th PJD programme lists the duo at Lucerna on Friday 25 May, alongside Kvartet Milana Svobody and ETC / Vladimír Mišík. Česká televize's Bigbít retrospective independently describes the duo's performance at the festival.
+- Status: confirmed held event with exact date, venue and performers. Keep it separate from the full Art Bears performance the following day.
+- Sources:
+  - Jazzová sekce, official retrospective programme: https://jazzova-sekce.cz/8-prazske-jazzove-dny/
+  - Česká televize, Bigbít, 8th Prague Jazz Days: https://www.ceskatelevize.cz/specialy/bigbit/70-leta/progressive-rock/clanky/191-prazske-jazzove-dny/
+
+### Event T – Art Bears, Prague, 26 May 1979
+- Band: Art Bears (United Kingdom; avant-garde / Rock in Opposition).
+- Date: 1979-05-26.
+- Festival: 8th Prague Jazz Days.
+- Venue: Lucerna, Prague.
+- The official festival programme lists Art Bears in the Lucerna programme on Saturday 26 May, alongside F.O.K., Nouzový úlet and Classic Rock'n'roll Band. The official programme supplement includes English and Czech lyrics from the albums *Hopes and Fears* and *Winter Songs*, prepared for the Lucerna concert.
+- Setlist.fm and Concert Archives also list 26 May 1979 at Lucerna, but these are secondary/user-generated records; the Jazzová sekce programme is the primary event source.
+- Status: confirmed held event with exact date, venue and act.
+- Sources:
+  - Jazzová sekce, official 8th PJD programme: https://jazzova-sekce.cz/8-prazske-jazzove-dny/
+  - Scriptum archive, Jazzová sekce programme scans and OCR: https://scriptum.cz/cs/periodika/jazzova-sekce
+  - Česká televize, Bigbít, 8th PJD: https://www.ceskatelevize.cz/specialy/bigbit/70-leta/progressive-rock/clanky/191-prazske-jazzove-dny/
+  - Setlist.fm (secondary cross-check): https://www.setlist.fm/setlists/art-bears-2bd67016.html
+
+### Context: cancelled 10th Prague Jazz Days, September 1980
+- The 10th PJD were planned for September 1980 but cancelled by the authorities. Art Bears, This Heat, Art Zoyd and Etron Fou Leloublan were among the planned international acts.
+- This is not a held concert record for those acts. Keep the cancelled festival as a separate planned/cancelled event, not as evidence that the listed groups performed in Czechoslovakia in 1980.
+- Sources:
+  - ČT Bigbít, Prague Jazz Days: https://www.ceskatelevize.cz/specialy/bigbit/70-leta/progressive-rock/clanky/191-prazske-jazzove-dny/
+  - Academic overview: https://database.unearthingthemusic.eu/The_Impact_of_Chris_Cutler_and_Rock_in_Opposition_on_Czech_Rock_Music_in_the_Communist_Era
+
+## Further next research actions
+34. Obtain scans of the original daily programme sheets for 8th PJD from Scriptum; compare each programme with the retrospective Jazzová sekce page and capture any additional foreign performers or session details.
+35. Check whether the 1979 Art Bears performance and the Fred Frith / Chris Cutler duo should have distinct event records but shared performer and festival links (yes: separate event dates; shared festival context).
+36. Continue extracting the full international guest list of 8th PJD and distinguish scheduled artists from those explicitly listed as performing in daily programmes.
