@@ -5,7 +5,7 @@
   "datum_do": "1992-02-23",
   "country": "CZ",
   "city": "Praha",
-  "venue_id": null,
+  "venue_id": "000003",
   "band_ids": [
     "000069"
   ],
@@ -76,8 +76,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
