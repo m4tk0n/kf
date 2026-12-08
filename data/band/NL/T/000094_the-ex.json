@@ -1,0 +1,113 @@
+{
+  "id": "000094",
+  "name": "The Ex",
+  "genres": [
+    "punk",
+    "post-punk",
+    "experimental rock"
+  ],
+  "country": "NL",
+  "city": "Amsterdam",
+  "urls": {
+    "web": "https://theex.nl/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Nizozemská punková a experimentální skupina z Amsterdamu, založená roku 1979. V osmdesátých letech koncertovala také ve střední a východní Evropě. V Československu odehrála doložená vystoupení v Brně 30. dubna 1987 a v Křepicích u Brna 1. května 1987.",
+  "rok-od": 1979,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Ex: History",
+      "publisher": "The Ex",
+      "url": "https://theex.nl/history.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Oficiální historie nizozemské skupiny The Ex."
+    },
+    {
+      "id": "S2",
+      "title": "The Ex: Concerts Archive",
+      "publisher": "The Ex",
+      "url": "https://theex.nl/concerts-archive.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Oficiální koncertní archiv uvádí 30. 4. 1987 Brno – Ks Sezepka a 1. 5. 1987 Krèpice – Krèpice 165."
+    },
+    {
+      "id": "S3",
+      "title": "Ivan Bačina – fotografie a svědectví",
+      "publisher": "Paměť národa",
+      "url": "https://www.pametnaroda.cz/cs/bacina-ivan-1964",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_archive",
+      "notes": "Fotografické popisky potvrzují koncert nizozemské punkové kapely The Ex ve stodole u Blanky Šimoníčkové v Křepicích 1. 5. 1987; uvádějí, že šlo zřejmě o první koncert zahraniční punkové kapely v socialistickém Československu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
