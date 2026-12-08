@@ -21,7 +21,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
-      "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město, místo a další účinkující. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi."
+      "notes": "Oficiální archiv Zóny A uvádí datum, město, místo a společnou akci s dalšími účinkujícími."
     },
     {
       "id": "S2",
@@ -30,7 +30,7 @@
       "url": "https://www.punk.cz/index.asp?menu=623&pgf0=0&record=9896&tot0=120",
       "accessed_at": "2026-12-08",
       "type": "concert_report",
-      "notes": "Potvrzuje společnou akci začátkem dubna 1989 v klubu Křenová v pořadí Zóna A, Zeměžluč, S.R.K. a Vzor 60."
+      "notes": "Potvrzuje společnou akci začátkem dubna 1989 v klubu Křenová a výslovně uvádí pořadí vystupujících: Zóna A, Zeměžluč, S.R.K. a Vzor 60."
     }
   ],
   "date_claims": [
@@ -88,7 +88,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
@@ -145,6 +146,16 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
