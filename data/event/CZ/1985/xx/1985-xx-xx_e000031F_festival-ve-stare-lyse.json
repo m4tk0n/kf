@@ -72,17 +72,10 @@
       "date": "1985",
       "precision": "year",
       "source_ids": [
-        "S3"
-      ],
-      "notes": "ČT Bigbít uvádí pouze léto 1985."
-    },
-    {
-      "date": "1985-summer",
-      "precision": "season",
-      "source_ids": [
+        "S3",
         "S4"
       ],
-      "notes": "Paměť národa / Seznam Zprávy řadí festival ve Staré Lysé do sledu událostí léta 1985, po punkovém parníku 6.7.1985; článek neuvádí přesný den ani měsíc. Tím neřeší rozpor mezi 7.9. a 4.10.1985."
+      "notes": "ČT Bigbít uvádí pouze léto 1985; Paměť národa / Seznam Zprávy rovněž klade festival do roku 1985, po punkovém parníku 6.7.1985. Žádný z těchto zdrojů neuvádí přesný den ani měsíc. Rozpor mezi 7.9. a 4.10.1985 zůstává nevyřešen."
     }
   ],
   "field_verification": {
@@ -188,6 +181,82 @@
       "source_ids": [
         "S1",
         "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/2/date": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/2/precision": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/2/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/2/notes": {
+      "verified": true,
+      "source_ids": [
         "S3",
         "S4"
       ]
