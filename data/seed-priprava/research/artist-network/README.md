@@ -279,3 +279,70 @@ Additional references:
 
 ## Follow-up research action
 21. Locate and inspect the full Polí5 text “Bejvávalo – The Ex na Moravě 1987”; determine whether it names Šelepka or adds any Brno-specific first-person evidence. Also seek a period document for the official 1987 name “Kulturní středisko Brno-sever, klub Šelepova”.
+
+
+## New foreign-act event records: Brno and Prague, 1984–1988
+
+### Event M – Pedestrians, Prague, 5 or 6 May 1984 (date unresolved)
+- Act: Pedestrians, a British-American group/project including David Thomas (Pere Ubu) and Chris Cutler.
+- Place: student dormitories Koleje Vltava, Prague; the event was organized as an internal club event to avoid formal permission procedures.
+- Date: Vojtěch Lindaur's retrospective testimony, quoted in Hana Zimmerhaklová's study, says “pátýho nebo šestýho května” (5 or 6 May); the year is 1984 from the study's context. Do not select one day without further evidence.
+- Organizer chain: Ivo Pospíšil (Garáž) approached Vojtěch Lindaur; Lindaur chose Koleje Vltava rather than the official Opatov cultural centre.
+- The study notes that two students were later expelled from the university because of the concert. Chris Cutler had previously performed legally in Czechoslovakia as part of Prague Jazz Days; this 1984 appearance was a separate, unofficial event.
+- Status: event and venue strongly supported by scholarly study drawing on oral-history interview; exact day unresolved.
+- Source: Hana Zimmerhaklová, “Nico, legenda hudebního undergroundu, v Brně a Praze. Ke koncertování zahraničních hudebníků v komunistickém Československu”, Soudobé dějiny 18/3 (2011), pp. 414–436; see article text and footnotes.
+  https://sd.usd.cas.cz/artkey/sod-201103-0006_nico-a-music-underground-legend-in-brno-and-prague-concerts-by-foreign-musicians-in-communist-czechoslovakia.php
+  https://www.academia.edu/104495062/Nico_a_Music_Underground_Legend_in_Brno_and_Prague_Concerts_by_Foreign_Musicians_in_Communist_Czechoslovakia
+
+### Event N – Nico and The Faction, Brno-Kníničky, 3 October 1985
+- Performer: Nico with her backing group The Faction (international touring lineup).
+- Date: 1985-10-03.
+- Place: dance hall of a pub in Brno-Kníničky. A 2012 release article identifies the pub in Kníničky; the scholarly study describes it as a village pub hall on Brno's outskirts.
+- Organizers: Lenka Zogatová and Miloš Čuřík, with support from the Brno III District Arts and Education Centre (Obvodní kulturní a výchovné středisko Brno III).
+- The event was deliberately disguised as a performance by a Jihlava band whose singer unfortunately sang in English. Contemporary recording from the concert was later released as “Nico v Brně”.
+- Status: confirmed held event; scholarly study, organizer recollections and surviving audio release provide mutually reinforcing evidence.
+- Sources:
+  - Zimmerhaklová, 2011, Soudobé dějiny: https://sd.usd.cas.cz/artkey/sod-201103-0006_nico-a-music-underground-legend-in-brno-and-prague-concerts-by-foreign-musicians-in-communist-czechoslovakia.php
+  - Proti šedi, 20 March 2012, release of “Nico v Brně”: https://archiv.protisedi.cz/article/vysla-deska-nico-v-brne-byvala-zpevacka-velvet-underground-v-roce-1985-na-ilegalnim-koncerte
+  - iDNES, interview/history with Lenka Zogatová: https://www.idnes.cz/brno/zpravy/je-z-jihlavy-a-zpiva-anglicky-kryla-koncert-nico-v-brne-lenka-zogatova.A100223_1340382_brno_trr
+  - setlist.fm entry (secondary user-generated setlist; use only as a lead, not primary evidence): https://www.setlist.fm/setlist/nico/1985/pub-kniniky-brno-czechia-3b944cc8.html
+
+### Event O – Hector Zazou, Brno-Kníničky, date unresolved (1980s)
+- Performer: Hector Zazou (French experimental / jazz-rock musician).
+- Place: pub hall in Kníničky, Brno; the scholarly article says the secret performance took place in the same pub hall as the Nico concert.
+- Date: not established; do not assume 1985 or a date near the Nico concert.
+- Organizer context: Lenka Zogatová's underground concert activity in Brno.
+- Status: scholarly source explicitly confirms a secret performance in Kníničky but provides no precise date in the accessible text.
+- Source: Zimmerhaklová, “Nico, legenda hudebního undergroundu…”, Soudobé dějiny 18/3 (2011), article PDF, discussion of Zogatová's other secret foreign-artist concerts.
+  https://www.sd.usd.cas.cz/pdfs/sod/2011/03/06.pdf
+
+### Event P – Swans, Brno, September 1988
+- Band: Swans (New York, USA; experimental/noise rock).
+- Date: September 1988; exact day not yet established.
+- Place: club of the Obvodní kulturní a výchovné středisko in Šelepova Street, Brno (Šelepka). The scholarly article's PDF identifies the organizer as Obvodní kulturní a výchovné středisko Brno V; other retrospective reporting refers to the OKVS club at Šelepka / Šelepova.
+- Organizer: Lenka Zogatová, who arranged one of her last clandestine foreign-band productions there.
+- Status: confirmed month, city, venue street and band by scholarly study based on oral-history interview; exact day and precise official venue styling remain open.
+- Important relevance: this independently confirms a foreign underground act at the Šelepova/Šelepka club in 1988, but it does not by itself prove the The Ex concert took place there in April 1987.
+- Sources:
+  - Zimmerhaklová, article PDF: https://www.sd.usd.cas.cz/pdfs/sod/2011/03/06.pdf
+  - iDNES, 16 August 2010, interview with Lenka Zogatová / history of Brno underground concerts: https://www.idnes.cz/brno/zpravy/je-z-jihlavy-a-zpiva-anglicky-kryla-koncert-nico-v-brne-lenka-zogatova.A100223_1340382_brno_trr
+
+## Source assessment and implications for Šelepka
+- The Polí5 first-person text by Blanka Šimoníčková, “Bejvávalo – The Ex na Moravě 1987”, explicitly recounts only the Křepice concert on 1 May 1987. It describes the approach from Benedikt (Prague / Střední Evropa / Hermakout), the failed or doubtful Prague arrangement, the arrival from Poland, the barn, approximate attendance of 300 and the performance. It does not mention the Brno concert on 30 April or Šelepka.
+  https://www.polipet.cz/zapisnik/bejvavalo-the-ex-na-morave-1987/
+- Therefore this article is valuable independent Czech-side testimony for Křepice, but it is not evidence for the Brno/Šelepka show.
+- The scholarly study independently establishes that Lenka Zogatová used the Šelepova/Šelepka OKVS club for the Swans concert in September 1988. This confirms that the venue was used for clandestine foreign alternative/punk performances in that period. It makes the proposed 1987 The Ex venue identification contextually plausible, but it does not establish that particular event.
+- Keep The Ex Brno entry as “Ks Sezepka” in source transcription, with “Šelepka / Kulturní středisko Brno-sever, klub Šelepova” as a high-confidence but still inferred normalization until a source specific to 30 April 1987 is found.
+
+## New source record
+- Hana Zimmerhaklová, “Nico, legenda hudebního undergroundu, v Brně a Praze. Ke koncertování zahraničních hudebníků v komunistickém Československu”, Soudobé dějiny 18/3 (2011), pp. 414–436. The study covers Nico's Brno and Prague appearances, Pedestrians at Koleje Vltava, Hector Zazou in Kníničky, and Swans at Šelepova in September 1988. It draws on StB records and oral-history interviews.
+  https://sd.usd.cas.cz/artkey/sod-201103-0006_nico-a-music-underground-legend-in-brno-and-prague-concerts-by-foreign-musicians-in-communist-czechoslovakia.php
+- Blanka Šimoníčková, “Bejvávalo – The Ex na Moravě 1987”, first-person account of the Křepice concert on 1 May 1987.
+  https://www.polipet.cz/zapisnik/bejvavalo-the-ex-na-morave-1987/
+
+## Additional next research actions
+22. Find primary or participant sources for the exact Pedestrians day at Koleje Vltava and identify all members of the touring lineup.
+23. Check the original recording and release documentation for Nico in Brno; identify the complete Nico / The Faction personnel and preserve the pub venue's historical name if found.
+24. Narrow the date of Hector Zazou's Kníničky performance and identify the exact event organizer/venue record.
+25. Find the exact September 1988 date and original documentation for Swans at Šelepka; compare the official naming of the venue/OKVS district in period sources.
+26. Continue searching for foreign acts in Slovakia and Czech lands beyond these Brno/Prague cases, and connect each verified event to local organizers, supporting acts and venue histories.
