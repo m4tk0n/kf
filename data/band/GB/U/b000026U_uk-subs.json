@@ -1,0 +1,128 @@
+{
+  "id": "b000026U",
+  "name": "UK Subs",
+  "genres": [
+    "punk",
+    "street punk",
+    "hardcore punk"
+  ],
+  "country": "GB",
+  "city": "London",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Anglická punková skupina založená v Londýně v roce 1976, vedená zpěvákem Charliem Harperem. V Praze vystoupila 27. února 1991 v KD Eden a v Bratislavě 24. února 1992 v klubu Bez.",
+  "rok-od": 1976,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "U.K. Subs",
+      "publisher": "AllMusic",
+      "url": "https://www.allmusic.com/artist/uk-subs-mn0000184267",
+      "accessed_at": "2026-12-08",
+      "type": "artist_biography",
+      "notes": "Uvádí založení v roce 1976 v Londýně a punkové/Oi! zařazení."
+    },
+    {
+      "id": "S2",
+      "title": "UK Subs – koncert 27. 2. 1991",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/concerts/uk-subs-5be2a767-7d89-48bc-b4bb-bbee3ae79ec0",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Uvádí koncert 27. února 1991 v KD Eden, Praha."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
