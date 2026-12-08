@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Příbramská punková skupina E!E (původně Hudební kroužek E.E., též H.K.E.E.) vznikla na podzim 1987. K jejímu vzniku inspirovala místní novovlnná skupina Bon Pari; zakládající sestavu tvořili Robert „Kyseláč“ Kyselo (bicí), Vilda Řapek (baskytara, zpěv), Petr „Bakča“ Bakalerov (kytara, zpěv) a Miroslav „Berger“ Bergerstein (akordeon, zpěv). V roce 1988 odešli Řapek a Bergerstein na vojnu; sestava se proměnila a Bořek Řehoř přešel od baskytary ke zpěvu, baskytaru převzal Petr Mottl. První koncert se odehrál v příbramské hospodě U Podařilů, avšak prameny se rozcházejí v dataci: ČT Bigbít uvádí leden 1988, zatímco iREPORT a další pozdější přehledy léto 1988. Přesný měsíc proto zůstává neuzavřený. V roce 1988 vzniklo také první demo Obyčejní poserové. Kapela následně několikrát vystupovala společně se S.P.S.; ČT Bigbít výslovně uvádí, že S.P.S. po svém prvním koncertu hrála několik dalších koncertů převážně s příbramskými E!E.",
+  "description": "Příbramská punková skupina E!E (původně Hudební kroužek E.E., též H.K.E.E.) vznikla na podzim 1987. K jejímu vzniku inspirovala místní novovlnná skupina Bon Pari; zakládající sestavu tvořili Robert „Kyseláč“ Kyselo (bicí), Vilda Řapek (baskytara, zpěv), Petr „Bakča“ Bakalerov (kytara, zpěv) a Miroslav „Berger“ Bergerstein (akordeon, zpěv). V roce 1988 odešli Řapek a Bergerstein na vojnu; sestava se proměnila a Bořek Řehoř přešel od baskytary ke zpěvu, baskytaru převzal Petr Mottl. Rozhovor s členy E!E z roku 1990 rozlišuje první vystoupení, které se mělo odehrát někde za Pískem, a první větší koncert v sále U Podařilů v Příbrami. ČT Bigbít označuje U Podařilů za koncertní premiéru a uvádí leden 1988; iREPORT a další pozdější zdroje kladou první koncert v této hospodě do léta 1988. Datace i přesné rozlišení prvního vystoupení a prvního většího koncertu proto zůstávají sporné. V říjnu 1988 vzniklo demo Obyčejní poserové. Kapela následně několikrát vystupovala společně se S.P.S.; ČT Bigbít výslovně uvádí, že S.P.S. po svém prvním koncertu hrála několik dalších koncertů převážně s příbramskými E!E.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -92,6 +92,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_history",
       "notes": "Sekundární přehled původní sestavy, prvního koncertu v létě 1988 a personálních změn."
+    },
+    {
+      "id": "S9",
+      "title": "Rozhovor: E!E – OBYČEJNÍ POSEROVÉ (květen 1990)",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=1111&record=9500",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Rozhovor s členy kapely rozlišuje první vystoupení někde za Pískem a první větší koncert v sále U Podařilů v Příbrami; větší koncert se měl konat asi po půl roce hraní."
     }
   ],
   "field_verification": {
@@ -152,12 +161,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3",
-        "S4",
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -211,7 +219,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     }
   }
