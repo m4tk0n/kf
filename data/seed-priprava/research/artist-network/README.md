@@ -2316,3 +2316,226 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
   - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/
   - https://www.punk.cz/index.asp?menu=623&record=8562
   - https://www.zonaa.sk/koncerty.html
+
+
+## Audit plzeňských venue – Neutral a Watt Music Club (2010–2025)
+
+### Pramen a metodika
+- Vytěženy archivní seznamy odehraných koncertů Plzeňská hudba pro venue Neutral a Watt Music Club. Web výslovně uvádí, že pouze informuje o akcích a není jejich pořadatelem; jde tedy o sekundární koncertní archiv, nikoli pořadatelský primární pramen.
+- Již uložené eventy se neopakují: **12. 3. 2011 – Neutral: Bobr chutná 2x + Punk Floid + SPS** (event 000021) a **18. 12. 2010 – Watt: Compromysh + E!E + S.A.S.** (event 000020). Ostatní níže uvedené položky zatím v eventové struktuře K&F nebyly nalezeny.
+- Zápisy názvů kapel přebírat přesně z archivu; neznámé nebo nejednoznačné názvy neidentifikovat podle podobnosti.
+
+### Neutral, Plzeň – nově nalezené eventy
+- 23. 7. 2010 21:00 – Jak Jako? + Retro + The Undercovers.
+- 21. 8. 2010 21:00 – Aneurysm + Drumstix + Unnamed punk project.
+- 11. 9. 2010 19:00 – Amores Perros + Komínová Tématika + Onkel Karl + The Jokers.
+- 16. 10. 2010 20:00 – Selfish Son + The Other Side + Zkrat.
+- 21. 10. 2010 21:00 – Photolab.
+- 27. 10. 2010 21:00 – Madebythefire + Owls Are Not What They Seem.
+- 28. 10. 2010 21:00 – Hmota + HPB + Sunstroke + The Undercovers.
+- 26. 11. 2010 20:00 – Assassins + Demöralyzér + Němá barikáda + Punto D'Onore.
+- 11. 12. 2010 20:00 – ATD + Genetická chyba + Kohout plaší smrt + Sex Deviants + SPZ 06-05.
+- 18. 3. 2011 20:00 – Barrel + Demöralyzér + Fear Of Extinction + Jonestown + Malignant Tumour.
+- 2. 4. 2011 19:00 – Komínová Tématika + Provokace bez legrace + S.V.Z. + The Jokers.
+- 16. 4. 2011 21:00 – Owls Are Not What They Seem + Palahniuk + Remek.
+- 6. 5. 2011 19:00 – Drugsmokkel + Kezus Krijst + Oběti doby + P.S. + S.A.S.
+- 13. 5. 2011 21:00 – Different D.I.S.C.O.
+- 20. 5. 2011 21:00 – Balamuta + Hackdown + Heart Attack.
+- 4. 6. 2011 21:00 – Frajara Putika.
+- 10. 6. 2011 21:00 – Magma Hotel + Scream of the Lambs.
+- 18. 6. 2011 21:00 – Gang Sinatra + Ocean Avenue.
+- 2. 7. 2011 19:00 – Bug'n'Dub + Fejfarova Hippie Show (Pilsen ragga karneval).
+- 3. 7. 2011 20:00 – Naiada + Oak + Theme of Laura.
+- 9. 7. 2011 19:30 – Anime Torment + At8onthepingpongtable + Escape From Sickness + Something Like.
+- 16. 7. 2011 21:00 – Nothing + Themptiness.
+- 29. 7. 2011 21:00 – Barrel + Scorched Earth.
+- 30. 7. 2011 20:00 – A Million Miles + The Snuff.
+- 4. 8. 2011 19:00 – Up Against It + Zoufale sexy.
+- 6. 8. 2011 19:00 – Uganda + Základní nedostatek.
+- 26. 8. 2011 19:00 – Le Bain de Maid + Noisy Whores.
+- 2. 9. 2011 21:00 – Malomocnost prázdnoty + S.A.S. + Tagada Jones.
+- 9. 9. 2011 21:00 – Different D.I.S.C.O.
+- 17. 9. 2011 21:00 – Million $ + Seven Surreal.
+- 7. 10. 2011 21:00 – Znouzectnost.
+- 22. 10. 2011 20:00 – Bijolit + Conoped.
+- 29. 10. 2011 20:00 – Epik Fajl + Fishing Strip.
+- 3. 11. 2011 20:00 – Zajíc Company.
+- 16. 11. 2011 21:00 – Pod stolem + Skavare.
+- 18. 11. 2011 20:00 – Demöralyzér + Lahar + Thalidomide + Themptiness.
+- 3. 12. 2011 20:30 – Cirguz + Nežfaleš + The Jokers.
+- 9. 12. 2011 21:00 – Barrel + Gattaca + Palahniuk.
+- 7. 1. 2012 21:00 – Fear Of Extinction + Malignant Tumour + Mörkhimmel.
+- 20. 8. 2013 20:00 – Eat Me Fresh + efco. + Minute of Fame + The Seeker.
+
+### Watt Music Club, Plzeň – nově nalezené eventy
+
+**2010**
+- 24. 7. 21:00 – Aneurysm + Onkel Karl + Unnamed punk project.
+- 19. 8. 21:00 – Cityk + Karel Kunrt + LRU.
+- 21. 8. 21:00 – Avidity for... + Bit-A-Nail + Kecka a Pecka na Planetě Fantazie.
+- 4. 9. 21:00 – Gabra a harmonikář + Magic Mushroom + Papa Noël.
+- 15. 9. 21:00 – Disharmonici + Ráďa Smráďa and The Gang + Siláž.
+- 16. 9. 21:00 – Dirty Blondes + Vivien's Shadow.
+- 18. 9. 21:00 – Já ještě nevim + Red Baron Band + Silent Session.
+- 22. 9. 21:00 – Bayer + Demöralyzér + The Average.
+- 23. 9. 20:30 – Creyden + Strangemind.
+- 25. 9. 21:00 – Buster Nixon + The End of Colours (The Doors revival).
+- 27. 9. 18:00 – Maxipes Fík + Ocho Ríos + Treska; křest CD Maxipes Fík.
+- 2. 10. 21:00 – Jedubaby + Výborná věc.
+- 9. 10. 21:00 – Kombajn + Mimo Realitu + Underfloor.
+- 13. 10. 21:00 – Bros'n'Beasts + Goodfellas.
+- 20. 10. 21:00 – Portall + Shatter.
+- 23. 10. 21:00 – Palice.
+- 28. 10. 20:30 – Creyden + Paheyl + The Delivery.
+- 30. 10. 20:00 – Born in Pripyat + Elementary + Heart Attack.
+- 10. 11. 20:00 – Coldfeet + Holden + Wanted.
+- 13. 11. 21:00 – Make No Sense + Treska.
+- 17. 11. 21:00 – Low Life Loretta + Ruptur.
+- 24. 11. 21:00 – S.A.S. + SPS (SPS Unplugged).
+- 27. 11. 21:00 – Metallica revival Beroun + Plektrum.
+- 30. 11. 19:00 – Done and Gone + The Picturebooks.
+- 1. 12. 21:00 – DNS + Numb.
+- 4. 12. 21:00 – Gibbet + Maelström.
+- 7. 12. 19:00 – Moodshake + Starfire + The Rubbish + To be Delirious.
+- 8. 12. 20:00 – Abused + No Reply + Wanted.
+- 13. 12. 21:00 – Diagnoza Exitus + Sticx (křest promo CD).
+- 15. 12. 21:00 – 4Spirits + The Guest.
+- 16. 12. 21:00 – Footnote + Tribal Theory + Vejprask + Y?.
+- 25. 12. 21:00 – Palice.
+
+**2011**
+- 8. 1. 21:00 – Dr. Finger + The Jokers + The Undercovers.
+- 19. 1. 21:00 – Cheeseboutique + Punk-Pao + The Contact.
+- 22. 1. 20:00 – Coward + Chrochtátor + Martyrium Christi + Promises.
+- 26. 1. 21:00 – Hostee + Numb.
+- 29. 1. 21:00 – Adolpho + Infuzze + P.V.A. + Taras Bullba.
+- 5. 2. 21:00 – Kaste Opp + Smiles + Space Farmers.
+- 12. 2. 20:30 – Avidity for... + Creyden + Greymon.
+- 16. 2. 20:00 – Sticx + TraiTor + Treska.
+- 19. 2. 20:00 – Blue Zebra 3 + Limity + Paheyl.
+- 26. 2. 20:00 – Hmota + Oberkörperfrei + Sunstroke.
+- 1. 3. 19:00 – Blue Spirit Bazaar + Starfire + To be Delirious.
+- 9. 3. 21:00 – Rage Against The Machine revival + Red Hot Chili Peppers revival Prague.
+- 16. 3. 21:00 – Adam Bomb + Reverends.
+- 17. 3. 20:00 – G-Bod + Sunset Strip.
+- 24. 3. 20:30 – Cruel + Strangemind.
+- 26. 3. 21:00 – Idiot Princip + The Contact + Žádnej strach.
+- 2. 4. 21:00 – Buster Nixon + High Five.
+- 3. 4. 21:00 – Hmota + Pellethead.
+- 7. 4. 21:00 – Airbag + Error 55 + Velký Voči.
+- 9. 4. 20:30 – Creyden + Mortal Destiny + Rimortis.
+- 13. 4. 20:00 – Kapišto + Underfloor + Wanted.
+- 16. 4. 20:00 – Heart Attack + OSA Killers + Shatter + Streetmachine.
+- 20. 4. 20:30 – Faces are Fiction + Gang Sinatra.
+- 21. 4. 20:30 – Chimaera + Rentgen.
+- 23. 4. 20:00 – A bude hůř + Delusion + Košutka Hills + Oběti doby + P.V.A. + Zputnik + Žádnej strach.
+- 30. 4. 21:00 – Projekt s Víčky.
+- 4. 5. 20:00 – Diagnoza Exitus + Rise Of The Fallen.
+- 7. 5. 20:00 – Alter In Mind + Gate of Illusions + Last Crusader + Satan Claus.
+- 14. 5. 20:00 – Ch:ai + Rise Of The Fallen + Votchi.
+- 21. 5. 21:00 – Punto D'Onore.
+- 25. 5. 20:00 – Rage of Revenge + Sunstroke + The Average.
+- 28. 5. 21:00 – Invitation + Project'76 + Screaming Silent.
+- 2. 6. 20:00 – Cirguz + Košutka Hills + Náhradní díly (lidí) + The Cute Lepers.
+- 9. 6. 20:30 – Abused + NeoSound.
+- 15. 6. 20:30 – Disharmonici + Petr Mach.
+- 18. 6. 21:00 – Jerguš Oravec trio.
+- 20. 8. 21:00 – The Jokers + Way to.
+- 10. 9. 19:00 – Cruadalach + Ghost in the Shell + Interitus.
+- 19. 9. 21:00 – Y?.
+- 21. 9. 21:00 – Sticx.
+- 24. 9. 20:00 – Provokace bez legrace + S.A.S. + Spínací špendlík + Šanov 1.
+- 28. 9. 20:00 – Airbag + Aneurysm + Old Yellow Bricks + Velký Voči.
+- 5. 10. 20:30 – Diagnoza Exitus + Sticx.
+- 20. 10. 20:00 – Numb + Way to.
+- 22. 10. 21:00 – Compromysh + SP-25.
+- 26. 10. 20:00 – Alter In Mind + Mordotua + Neuromist + Presidents of Noise.
+- 27. 10. 21:00 – New York Wannabees.
+- 29. 10. 21:00 – Amnesia + Invitation + Sunstroke.
+- 2. 11. 20:00 – Adam Bomb + Roxor.
+- 5. 11. 20:30 – Creyden + Zvlášňý škola.
+- 12. 11. 21:00 – Chuan Pedro Rodriges + In Public Ill + Siláž.
+- 16. 11. 21:00 – THR + Underfloor.
+- 19. 11. 21:00 – Košutka Hills + Mimo-tO.
+- 26. 11. 21:00 – Dymytry + Hand Grenade + Search and Destroy.
+- 30. 11. 20:00 – DNS + Epik Fajl + Ray Skiplin + The Delivery.
+- 10. 12. 20:00 – Exotoxin + Hellocaustor + Hovado + Inborned Lycanthropy + Martyrium Christi.
+- 25. 12. 21:00 – Ocho Ríos.
+
+**2012**
+- 7. 1. 20:30 – P.V.A. + Vyčůrat a spát + Zputnik.
+- 4. 2. 21:00 – Bloodline + Zubathaa.
+- 8. 2. 20:00 – Another Fake Heroes + Bikkinyshop + Streetfighters.
+- 11. 2. 21:00 – Eine Kleine Bang Bang + Never Left Behind + Otherparts.
+- 15. 2. 21:00 – Nástroj Snahy + SEM-pón.
+- 18. 2. 20:00 – Underfloor.
+- 10. 3. 21:00 – Inborned Lycanthropy + Light of Dark + Martyrium Christi + Neron.
+- 14. 3. 20:00 – Adult Misery (AM) + Diagnoza Exitus + Sticx.
+- 22. 3. 18:30 – Aktarum + Nothgard + Odraedir + Panychida + Prarod.
+- 14. 4. 20:00 – Apple Juice + Plexis + SPS.
+- 21. 4. 20:00 – Avidity for... + Concrete + D.N.A.
+- 28. 4. 20:00 – Inseminační stanice + P.V.A. + Siláž + Sociální teror.
+- 5. 5. 20:00 – El Gaučo + Ocho Ríos.
+- 9. 5. 20:00 – Exots + Filip Koryta + Gang Sinatra.
+- 26. 5. 20:00 – Helios.
+- 27. 6. 21:00 – Chimaera + Strip Dolls + Worx.
+- 8. 9. 20:00 – Eine Kleine Bang Bang + Macheta + Otherparts + Suburban Terrorist.
+- 29. 9. 21:00 – Ortel.
+- 10. 10. 20:00 – Airbag + Old Yellow Bricks.
+- 13. 10. 20:00 – Animal Hate + Blasphemer + Deflorace + Dissection Corpse + Kill The Pain.
+- 27. 10. 21:00 – Definitivní Ententýk + El Gaučo.
+- 3. 11. 20:00 – Picture Imperfect + Streetfighters.
+- 13. 11. 20:00 – Diagnoza Exitus + Jokers + The Remedy Leech.
+- 14. 11. 20:00 – Electric Avenue + Nástroj Snahy + SEM-pón.
+- 17. 11. 21:00 – Ortel.
+- 21. 11. 21:00 – Ocho Ríos + Rastafidli Orkestra.
+- 24. 11. 21:00 – Destroyself + Faces are Fiction + JZD.
+
+**2013–2025**
+- 20. 4. 2013 21:00 – Ortel.
+- 27. 4. 2013 21:00 – Nežfaleš + SPS (25 let SPS).
+- 3. 5. 2013 21:00 – Geront Day + Ixtab.
+- 18. 5. 2013 21:00 – Ortel.
+- 23. 10. 2015 21:00 – Víla Análka.
+- 12. 12. 2015 20:30 – Avidity for... + Strangemind + Way to.
+- 23. 1. 2016 21:00 – Fiasko + Haxna.
+- 25. 10. 2019 20:00 – E!E + SPS.
+- 1. 11. 2019 20:00 – Absolut Deafers + Anteater + Hand Grenade.
+- 13. 12. 2019 21:00 – Sodoma Gomora.
+- 17. 7. 2020 21:00 – Sodoma Gomora.
+- 30. 10. 2021 21:00 – Sodoma Gomora.
+- 26. 3. 2022 21:00 – Sodoma Gomora.
+- 17. 4. 2022 21:00 – Sifon.
+- 27. 10. 2022 21:00 – Sodoma Gomora.
+- 19. 11. 2022 20:00 – Garage Rattlesnakes + Gauneři + Green Monster.
+- 17. 12. 2022 20:00 – Geronimo + Middledark + United Corpses + V.P.O.ho.
+- 21. 1. 2023 20:00 – Bad Liars + Black Spring + Yaxetopeesche.
+- 21. 4. 2023 20:00 – Sodoma Gomora.
+- 12. 4. 2025 18:00 – Stellaris + Stercore + The Dropp.
+
+### Zahraniční účinkující k samostatnému ověření
+- **Neutral, 6. 5. 2011:** Drugsmokkel + Kezus Krijst. Názvy naznačují nizozemské projekty a archiv kapely Drugsmokkel uvádí nizozemská vystoupení, ale přesnou identifikaci obou účinkujících pro plzeňský koncert ještě ověřit.
+- **Neutral, 2. 9. 2011:** Tagada Jones – francouzská hardcore-punková kapela.
+- **Watt, 16. 3. 2011 a 2. 11. 2011:** Adam Bomb – americký kytarista Adam Brenner.
+- **Watt, 3. 4. 2011:** Pellethead – zahraniční účinkující; zemi původu zatím neuzavírat.
+- **Watt, 2. 6. 2011:** The Cute Lepers – americká punk/pop-punková kapela ze Seattlu.
+- **Watt, 22. 3. 2012:** Nothgard – německá melodic-death-metalová skupina z Deggendorfu.
+- **Watt, 30. 11. 2010:** The Picturebooks – německá rocková skupina; propojit jako zahraniční účast na plzeňském koncertě až po ověření konkrétní sestavy.
+- Další potenciálně zahraniční projekty (např. Punto D'Onore, Chuan Pedro Rodriges, Ocho Ríos) ponechat jako otevřené identity, dokud nebude ověřena konkrétní kapela a země.
+
+### Zdroje
+- Neutral – koncertní archiv:
+  - https://plzenskahudba.cz/mista.php?detail=24
+- Watt Music Club – koncertní archiv:
+  - https://plzenskahudba.cz/mista.php?detail=28
+- S.A.S. – koncertní archiv, doplňkový pramen pro Neutral a Watt:
+  - https://plzenskahudba.cz/kapely.php?detail=65
+- Adam Bomb – oficiální biografie:
+  - https://www.adambomb.com/
+- The Cute Lepers – biografie:
+  - https://www.allmusic.com/artist/the-cute-lepers-mn0000996269
+- Tagada Jones – biografie:
+  - https://www.muzikum.eu/en/tagada-jones/biography
+- Nothgard – oficiální biografie:
+  - https://www.nothgardofficial.com/about
+- Plzeňská hudba výslovně uvádí, že je informačním archivem, nikoli pořadatelem; u jednotlivých koncertů dále hledat plakáty a dobové potvrzení, pokud je potřeba zvýšit jistotu.
