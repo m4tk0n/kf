@@ -1,0 +1,108 @@
+{
+  "id": "000086",
+  "name": "Do řady!",
+  "genres": [
+    "punk",
+    "punk rock",
+    "oi!",
+    "skunx"
+  ],
+  "country": "CZ",
+  "city": "Bílina",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punková skupina vzniklá v létě 1987 na ose Bílina–Praha kolem Vladimíra Volmana, Jakuba Znamenáčka, Jana Kyselky a Petra „Sida“ Hoška. Hudebně se pohybovala mezi melodickým punkem 77, oi! a vlastním stylem označovaným jako skunx. V říjnu 1989 vystoupila na festivalu Punk Eden na pražském Žofíně a následně absolvovala turné Stage Diving 89 s italskými The Crime Gang Bang.",
+  "rok-od": 1987,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Studio Katowice",
+      "year": 1988
+    },
+    {
+      "title": "Join the Army!?",
+      "year": 1991
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Do řady!",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2672-do-rady",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Potvrzuje punkový žánr, vznik v létě 1987, původní sestavu, koncertní činnost a účast na Punk Edenu 1989."
+    },
+    {
+      "id": "S2",
+      "title": "Do řady!",
+      "publisher": "BackstageHub",
+      "url": "https://backstagehub.cz/e/do-rady",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Doplňuje historii kapely, styl punk rock a návaznost na scénu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
