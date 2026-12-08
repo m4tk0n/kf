@@ -1,0 +1,195 @@
+{
+  "id": "000107",
+  "name": "Frontální porucha",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Archivní program Junior klubu Na Chmelnici uvádí Frontální poruchu 16. 2. 1989 společně se Zeměžlučí a 6. 3. 1989 společně s Něco co hýbe ušima a Hlavou dolů. Identita, původ a žánr skupiny zatím nejsou doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "1981–1995 Junior Klub – archiv programu",
+      "publisher": "Palác Akropolis – archiv Junior klubu Na Chmelnici",
+      "url": "https://www.palacakropolis.cz/work/29690?event=31683&hc_index=6&no=98",
+      "accessed_at": "2026-12-08",
+      "type": "venue_archive",
+      "notes": "Archivní program Junior klubu Na Chmelnici uvádí Frontální poruchu 16. 2. 1989 společně se Zeměžlučí a 6. 3. 1989 společně s Něco co hýbe ušima a Hlavou dolů. Identita, původ a žánr skupiny zatím nejsou doloženy."
+    },
+    {
+      "id": "S2",
+      "title": "1981–1995 Junior Klub – archiv programu",
+      "publisher": "Palác Akropolis – archiv Junior klubu Na Chmelnici",
+      "url": "https://www.palacakropolis.cz/work/29690?event=31724&hc_index=6&no=98",
+      "accessed_at": "2026-12-08",
+      "type": "venue_archive",
+      "notes": "Archivní program Junior klubu Na Chmelnici uvádí Frontální poruchu 16. 2. 1989 společně se Zeměžlučí a 6. 3. 1989 společně s Něco co hýbe ušima a Hlavou dolů. Identita, původ a žánr skupiny zatím nejsou doloženy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
