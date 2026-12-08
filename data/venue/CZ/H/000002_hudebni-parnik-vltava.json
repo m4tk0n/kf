@@ -1,0 +1,81 @@
+{
+  "id": "000002",
+  "name": "Hudební parník Vltava",
+  "country": "CZ",
+  "city": "Praha",
+  "address": null,
+  "description": "Osobní parník Vltava využitý pro punkový koncertní program 6. 7. 1985. Dobové a retrospektivní zdroje označují akci jako Hudební parník Vltava nebo punkový parník; přesné evidenční označení plavidla ani nástupní místo nejsou v použitých pramenech specifikovány.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Plexis P.M. 1984–85",
+      "publisher": "DWD.cz",
+      "url": "https://www.dwd.cz/article/plexis-p-m-1984-85",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Uvádí Hudební parník Vltava v Praze dne 6. 7. 1985."
+    },
+    {
+      "id": "S2",
+      "title": "Už jsme doma – Historie",
+      "publisher": "Už jsme doma",
+      "url": "https://uzjsmedoma.com/historie/",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Potvrzuje koncertní premiéru Už jsme doma na punkovém parníku na Vltavě v létě 1985."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
