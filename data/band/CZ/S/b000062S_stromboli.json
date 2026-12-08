@@ -6,7 +6,7 @@
     "jazz rock"
   ],
   "country": "CZ",
-  "city": "Praha",
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
@@ -91,13 +91,8 @@
       ]
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3",
-        "S5",
-        "S6"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls": {
       "verified": false,
