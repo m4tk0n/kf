@@ -2830,3 +2830,53 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 - Vytvořen event: https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1988/06/1988-06-17_000329_koncert-zemezluc-s-r-k-insania-brno-krenka.json
 - Vytvořen profil kapely Insania: https://github.com/m4tk0n/kf/blob/main/data/band/CZ/I/000106_insania.json
 - Aktualizovány indexy `indexb_CZ_I.json`, `indexe_CZ_1988-06.json` a čítače `data/counters.json`. Čítače byly před opravou zastaralé (41 kapel, 15 eventů, 3 venue), zatímco aktuální strom obsahoval ID až 000105, 000328 a 000031; po zápisu nyní odpovídají nejvyšším přiděleným ID.
+
+
+## Koncertní větev: F.P.B., HNF a propojená punková scéna (1981–1985)
+
+Aktualizováno: 2026-12-08. Záznamy byly průběžně přeneseny do katalogu JSON, indexů a čítačů.
+
+### Nově založené profily kapel
+- F.P.B. — `000007`, Teplice; vznik 1980, aktivní do 1987.
+- Hrdinové nové fronty (HNF) — `000008`, Jihlava; vznik 1985. První doložený koncert pod názvem HNF 2. 11. 1985 ve Zborné.
+- Plexis — `000009`, Praha; první koncert 1984, rané období také pod označením Plexis P.M.
+- Už jsme doma — `000010`, Teplice; koncertní premiéra na parníku Vltava 6. 7. 1985.
+- Mrtvý miminka — `000011`, Praha; sezónní punková kapela 1984–1985.
+- Radegast — `000012`, Havířov; punková skupina od roku 1981, první doložená koncertní etapa 1985.
+- Jogurt BB — `000013`; undergroundová skupina od roku 1984, doložené vystoupení na parníku Vltava.
+- Vylízaný palice — `000014`, Jihlava; jednorázová sestava z roku 1985, samostatný profil kvůli koncertnímu vystoupení pod tímto názvem.
+
+### Nově založené eventy
+- **Únor 1981 – Ústí nad Labem, sál podniku Setuza:** první koncert F.P.B. podle profilu ČT Bigbít; diplomová práce UPOL potvrzuje sál Setuzy a rok 1981, bez měsíce. Wanekova vzpomínka uvádí, že před F.P.B. zahrál Mikron sedm skladeb. Přesná identita a samostatný profil Mikronu zůstávají k doplnění.
+- **Rok 1983 – Praha, Kulturní dům Opatov:** koncert F.P.B. jako souboru ZUČ, doložený dizertací Pavly Jonssonové, bez přesného dne.
+- **Rok 1983 – Ostrov nad Ohří:** koncert F.P.B. doložený fotografiemi a krátkým němým 8mm záznamem; ČT uvádí dataci „1983?“.
+- **Rok 1984 – Gong, Praha:** koncert F.P.B. doložený živou nahrávkou „Live v Gongu“ (1984). Přesný den neznámý; identifikace historického sálu Gong s dnešním Divadlem Gong ve Vysočanech je pracovní, proto je venue označeno jako nejisté.
+- **6. 7. 1985 – Praha, Hudební parník Vltava:** F.P.B., Plexis, Už jsme doma a Jogurt BB. Už jsme doma zde absolvovali koncertní premiéru; Jogurt BB zahrál tři skladby. Hluchý telefon byl na oficiální pozvánce, ale podle vzpomínek na místě nevystoupil.
+- **13.–17. 8. 1985 – Jarocin, Polsko:** účast F.P.B. na festivalu Jarocin 1985 potvrzena ČT; konkrétní den vystoupení není znám, proto je evidován rozsah festivalu, nikoli domnělý den.
+- **Rok 1985 – Praha, Kulturní dům Opatov:** filmově zachycené vystoupení F.P.B. použité v dokumentu Hudba 85; přesný den není doložen.
+- **7. 9. 1985 – Stará Lysá:** punkový festival s F.P.B., Plexis, Mrtvými miminky a Radegastem. Akci ukončil příjezd policejních složek; F.P.B. následně přišli o povolení k vystupování. Přesný areál není znám.
+- **Září 1985 – Henčov u Jihlavy:** jediné vystoupení Vylízaných palic, sestavy Petra Štěpána, Pavla Štěpána a Leoše Kosteleckého. ČT a retrospektivní historie uvádějí září; orální historie Pavla Štěpána popisuje letní festival v Henčově. Přesný den a areál nejsou známy.
+- **2. 11. 1985 – Zborná u Jihlavy:** koncertní premiéra HNF na přehlídce punkových skupin; přesné datum potvrzuje iDNES rozhovor s Petrem Štěpánem. Konkrétní sál ani další účinkující nejsou doloženi.
+
+### Nová venue
+- Sál podniku Setuza, Ústí nad Labem — venue `000003`; přesná adresa neznámá.
+- Kulturní dům Opatov, Praha — venue `000004`; současná adresa Opatovská 1754/14.
+- Gong, Praha — venue `000005`; historické ztotožnění se současným Divadlem Gong zůstává pracovní.
+- Hudební parník Vltava — venue `000002`; nástupní místo a přesná identifikace plavidla nejsou doloženy.
+
+### Otevřené otázky a další výzkum
+- Rozpor v dataci a místě prvního vystoupení F.P.B.: ČT Bigbít a práce Jakuba Kročitého uvádějí únor 1981 / Ústí nad Labem / Setuza; dizertace Pavly Jonssonové popisuje první společné vystoupení v restauraci Chaloupka v Dubí v rámci patafyzického sympozia. Prověřit, zda jde o dvě odlišné rané akce, nebo o rozpor v retrospektivních vzpomínkách. Zatím neduplikovat event.
+- Mikron zahrál před F.P.B. sedm skladeb na prvním koncertním večeru; ověřit, zda šlo o samostatný koncertní projekt a dohledat sestavu.
+- U F.P.B. dohledat přesná data pražských koncertů v Chmelnici, na Strahově, v Opatově a v Gongu; dostupné prameny zatím často uvádějí pouze rok nebo název živé nahrávky.
+- U HNF dohledat další koncerty v Jihlavě a okolí z listopadu a prosince 1985.
+- U parníku doplnit historickou identifikaci kotviště a ověřit přesný název lodi; u festivalu Stará Lysá dohledat areál.
+- Jogurt BB: doplnit členy a místo původu; zatím není bezpečně doloženo.
+- U všech koncertů s pouze roční nebo měsíční datací zachovat neznámou přesnost; nevymýšlet přesný den.
+
+### Stav katalogu po této dávce
+- Kapely: 14 (ID 000001–000014)
+- Eventy: 11 (ID 000001–000011)
+- Venue: 5 (ID 000001–000005)
+- Turné: 0
+- Čítače jsou aktualizovány v `data/counters.json`.
+- Nové indexy band/event/venue byly vytvořeny nebo aktualizovány; konkrétní JSON záznamy jsou v příslušných adresářích `data/band`, `data/event` a `data/venue`.
