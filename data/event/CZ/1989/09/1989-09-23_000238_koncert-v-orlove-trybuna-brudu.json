@@ -1,0 +1,184 @@
+{
+  "id": "000238",
+  "name": "Neoficiální koncert v Orlové – Trybuna Brudu",
+  "datum_od": "1989-09-23",
+  "datum_do": "1989-09-23",
+  "country": "CZ",
+  "city": "Orlová",
+  "venue_id": null,
+  "band_ids": [
+    "000099"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Trybuna Brudu",
+      "band_id": "000099",
+      "country": "PL",
+      "status": "performed",
+      "notes": "Polská punková kapela zahájila hudební program a odehrála svůj set."
+    },
+    {
+      "name": "Mrtvá děvče",
+      "country": "CZ",
+      "status": "performed_partial",
+      "notes": "Podle dobového reportu zahájila vystoupení po soutěži Miss underground, ale po několika skladbách byla akce přerušena policejním zásahem. Kmeny 0 zmiňují jako jedinou kapelu, která stihla vystoupit, pouze Trybuna Brudu; rozdíl může souviset s krátkým přerušeným setem."
+    },
+    {
+      "name": "Posádková hudba",
+      "country": "CZ",
+      "status": "arrived_not_performed",
+      "notes": "Dobový report uvádí, že kapela přijela zahrát; její vystoupení před policejním ukončením akce nedokládá."
+    },
+    {
+      "name": "Umrový háj",
+      "country": "CZ",
+      "status": "arrived_not_performed",
+      "notes": "Dobový report uvádí, že kapela přijela zahrát; její vystoupení před policejním ukončením akce nedokládá."
+    },
+    {
+      "name": "Klec",
+      "country": "CZ",
+      "status": "arrived_not_performed",
+      "notes": "Dobový report uvádí, že kapela přijela zahrát; její vystoupení před policejním ukončením akce nedokládá."
+    },
+    {
+      "name": "Piráti klidných vod",
+      "country": "CZ",
+      "status": "arrived_not_performed",
+      "notes": "Dobový report uvádí, že kapela přijela zahrát; její vystoupení před policejním ukončením akce nedokládá."
+    },
+    {
+      "name": "Přesstitz",
+      "country": "CZ",
+      "status": "arrived_not_performed",
+      "notes": "Dobový report uvádí, že kapela přijela zahrát; její vystoupení před policejním ukončením akce nedokládá."
+    },
+    {
+      "name": "Elektrická svině",
+      "country": "CZ",
+      "status": "on_the_way_not_performed",
+      "notes": "Podle dobového reportu byla kapela na cestě do Orlové; není doloženo, že dorazila."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Orlová 1989 – místo koncertu policejní fraška",
+      "publisher": "Mašurkovské podzemné 7/89 – Scriptum",
+      "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf#page=53",
+      "accessed_at": "2026-12-08",
+      "type": "primary_source",
+      "notes": "Dobové svědectví popisuje akci 23. 9. 1989, její přesun na zahradu po odvolání pronájmu sálu, vystoupení Trybuny Brudu, následné částečné vystoupení Mrtvá děvče a příjezd dalších kapel. Policie akci přerušila."
+    },
+    {
+      "id": "S2",
+      "title": "Punk: Provokace v totalitním státě",
+      "publisher": "iDNES.cz – kapitola z knihy Kmeny 0",
+      "url": "https://www.idnes.cz/kultura/literatura/kmeny-kapitola-punk.A131216_140523_literatura_vdr",
+      "accessed_at": "2026-12-08",
+      "type": "secondary_source",
+      "notes": "Uvádí, že 23. 9. 1989 v Orlové stihla vystoupit jediná kapela – varšavská Trybuna Brudu. Tento stručnější popis se liší od dobového svědectví, které zmiňuje také několik skladeb Mrtvá děvče."
+    },
+    {
+      "id": "S3",
+      "title": "Trybuna Brudu (Trybuna B., T. Brudu)",
+      "publisher": "Uliczny Opryszek",
+      "url": "https://www.ulicznyopryszek.pl/opryszek/readarticle.php?article_id=64",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Potvrzuje polský původ a punkové zařazení kapely Trybuna Brudu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1989-09-23",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Dobový report uvádí sobotu 23. září 1989; datum potvrzuje i pozdější historická kapitola Kmeny 0."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
