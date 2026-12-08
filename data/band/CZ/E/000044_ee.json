@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela E!E je doložena jako skutečně vystupující na festivalu Úmrtí Sida fest v hospodě Pod Kopcem v Plzni-Božkově dne 3. února 2018. Dobová reportáž uvádí její původ v Příbram a žánr punk, punk rock'n'roll. V reportáži je uveden rok vzniku 1987. Další společné vystoupení s S.A.S. a S.P.S. je doloženo v Domažlicích 22. 10. 2010. Další doložený společný koncert s Compromysh a S.A.S. se konal 18. 12. 2010 ve Watt Music Clubu v Plzni.",
+  "description": "Příbramská punková skupina E!E (původně Hudební kroužek E.E., též H.K.E.E.) vznikla na podzim 1987. K jejímu vzniku inspirovala místní novovlnná skupina Bon Pari; zakládající sestavu tvořili Robert „Kyseláč“ Kyselo (bicí), Vilda Řapek (baskytara, zpěv), Petr „Bakča“ Bakalerov (kytara, zpěv) a Miroslav „Berger“ Bergerstein (akordeon, zpěv). V roce 1988 odešli Řapek a Bergerstein na vojnu; sestava se proměnila a Bořek Řehoř přešel od baskytary ke zpěvu, baskytaru převzal Petr Mottl. První koncert se odehrál v příbramské hospodě U Podařilů, avšak prameny se rozcházejí v dataci: ČT Bigbít uvádí leden 1988, zatímco iREPORT a další pozdější přehledy léto 1988. Přesný měsíc proto zůstává neuzavřený. V roce 1988 vzniklo také první demo Obyčejní poserové. Kapela následně několikrát vystupovala společně se S.P.S.; ČT Bigbít výslovně uvádí, že S.P.S. po svém prvním koncertu hrála několik dalších koncertů převážně s příbramskými E!E.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -56,6 +56,42 @@
       "accessed_at": "2026-12-08",
       "type": "concert_archive",
       "notes": "Uvádí odehraný koncert Compromysh, E!E a S.A.S. dne 18. 12. 2010 ve Watt Music Clubu v Plzni."
+    },
+    {
+      "id": "S5",
+      "title": "E!E (Hudební kroužek E!E, É-éčka)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2677-e-e-hudebni-krouzek-e-e-e-ecka",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Podrobná historie kapely, původní sestava, vznik na podzim 1987, koncertní premiéra v lednu 1988 v hospodě U Podařilů a personální změny."
+    },
+    {
+      "id": "S6",
+      "title": "E!E",
+      "publisher": "iREPORT",
+      "url": "https://www.ireport.cz/fotoreporty/clanky/redaktori-ireport/clanky/interpreti/clanky/interpreti/14796-ee",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí původní sestavu, první koncert v létě 1988 v hospodě U Podařilů, první kazetu Obyčejní poserové a změny sestavy; datace prvního koncertu se rozchází s ČT Bigbít."
+    },
+    {
+      "id": "S7",
+      "title": "Rozhovor s Bořkem Řehořem",
+      "publisher": "Příbram.cz",
+      "url": "https://www.pribram.cz/clanek/chtel-bych-napsat-pameti-ale-ja-si-vlastne-nic-nepamatuju-quot/11186/",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Rozhovor se zpěvákem Bořkem Řehořem o vzniku kapely, původním názvu H.K.E.E., hudebním kroužku v Zetoru a přípravě prvního dema."
+    },
+    {
+      "id": "S8",
+      "title": "E!E – Český punk a hardcore",
+      "publisher": "Český punk a hardcore",
+      "url": "https://punk.divocina.org/ee/",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Sekundární přehled původní sestavy, prvního koncertu v létě 1988 a personálních změn."
     }
   ],
   "field_verification": {
@@ -117,7 +153,11 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
@@ -159,6 +199,19 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     }
   }
