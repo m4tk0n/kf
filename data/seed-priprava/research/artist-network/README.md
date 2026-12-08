@@ -2880,3 +2880,20 @@ Aktualizováno: 2026-12-08. Záznamy byly průběžně přeneseny do katalogu JS
 - Turné: 0
 - Čítače jsou aktualizovány v `data/counters.json`.
 - Nové indexy band/event/venue byly vytvořeny nebo aktualizovány; konkrétní JSON záznamy jsou v příslušných adresářích `data/band`, `data/event` a `data/venue`.
+
+
+### Dodatečné upřesnění rané historie F.P.B. – Dubí a Mikron (28. 3. 1981)
+- Nově dohledaný článek Skupiny XXVI „Pako – patafyzika v Teplicích a její historie“ uvádí, že **28. 3. 1981** se v restauraci **Chaloupka v Dubí** konal seminář prvního patafyzického kolegia a po programu vystoupila F.P.B.
+- Dizertace Pavly Jonssonové (UK, 2013, kapitola o Miroslavu Wankovi) popisuje první společné vystoupení rané F.P.B. s kapelou **Mikron** v Chaloupce v Dubí. Mikron měl odehrát sedm vlastních skladeb, poté vystoupili Wanek a Růžička jako F.P.B.; po koncertě většina členů Mikronu odešla, Milan Nový zůstal.
+- V katalogu proto vznikl samostatný event **1981-03-28**, venue Restaurace Chaloupka a kapelní profil Mikron (ID 000015). V eventu je zachováno pořadí Mikron → F.P.B.
+- Tím vzniká důležitá otázka k dosud evidovanému koncertu v sále podniku Setuza: ČT Bigbít uvádí únor 1981 / Ústí nad Labem; práce Jakuba Kročitého potvrzuje Setuzu a rok 1981; rozhovor Headlineru s Miroslavem Wankem uvádí podzim 1980. Zatím tyto prameny neslučovat s koncertem v Chaloupce; může jít o více raných vystoupení nebo o rozporné vzpomínky. V eventu Setuza jsou zachovány jednotlivé datovací nároky a rozpor.
+- Zdroje:
+  - https://www.xxvi.cz/index.php/novinky/pako-patafyzika-v-teplicich-a-jeji-historie
+  - https://dspace.cuni.cz/bitstream/handle/20.500.11956/52883/140027781.pdf?isAllowed=y&sequence=1#page=82
+  - https://news.headliner.cz/novinky/serial-divny-lidi-mira-wanek-vydrzim-dal-s-uz-jsme-doma
+
+### Aktualizovaný stav katalogu po doplnění Mikronu a Dubí
+- Kapely: 15 (ID 000001–000015)
+- Eventy: 12 (ID 000001–000012)
+- Venue: 6 (ID 000001–000006)
+- Čítače a příslušné indexy jsou aktualizovány.
