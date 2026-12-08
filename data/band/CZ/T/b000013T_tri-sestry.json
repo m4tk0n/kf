@@ -1,0 +1,131 @@
+{
+  "id": "b000013T",
+  "name": "Tři sestry",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punkrocková skupina založená na jaře 1985. Koncertní premiéru odehrála v červnu 1985 na večírku k dvacátým narozeninám jednoho ze zakládajících členů. V roce 1987 absolvovala chmelové turné a v roce 1988 výrazně uspěla na Rockfestu.",
+  "rok-od": 1985,
+  "rok-do": null,
+  "prvni koncert": "1985-06",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tři sestry",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5075",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí vznik na jaře 1985, původní sestavu, koncertní premiéru v červnu 1985, chmelové turné 1987 a Rockfest 1988."
+    },
+    {
+      "id": "S2",
+      "title": "Tři sestry",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Tri-sestry",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Uvádí aktivitu od roku 1985 a původ v Praze; eviduje živé záznamy koncertů 1988–1991."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
