@@ -40,6 +40,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_profile",
       "notes": "ČT uvádí festival ve Staré Lysé v létě 1985, bez přesného dne."
+    },
+    {
+      "id": "S4",
+      "title": "Ukradl razítko, podplatil kapitána. V roce 1985 proběhl v Praze punkový koncert",
+      "publisher": "Seznam Zprávy / Paměť národa",
+      "url": "https://www.seznamzpravy.cz/clanek/magazin-historie-udelame-koncert-na-parniku-pankaci-si-v-roce-1985-zahrali-v-centru-prahy-319286",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_and_archival_research",
+      "notes": "Retrospektivní rekonstrukce uvádí, že festival ve Staré Lysé následoval po pražském punkovém parníku v létě 1985 a že po festivalu F.P.B. přišli o možnost legálně vystupovat. Nepřináší přesné datum festivalu; nerozhoduje mezi daty 7.9. a 4.10.1985."
     }
   ],
   "date_claims": [
@@ -66,6 +75,14 @@
         "S3"
       ],
       "notes": "ČT Bigbít uvádí pouze léto 1985."
+    },
+    {
+      "date": "1985-summer",
+      "precision": "season",
+      "source_ids": [
+        "S4"
+      ],
+      "notes": "Paměť národa / Seznam Zprávy řadí festival ve Staré Lysé do sledu událostí léta 1985, po punkovém parníku 6.7.1985; článek neuvádí přesný den ani měsíc. Tím neřeší rozpor mezi 7.9. a 4.10.1985."
     }
   ],
   "field_verification": {
@@ -130,7 +147,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/band_ids/0": {
@@ -163,6 +181,15 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
