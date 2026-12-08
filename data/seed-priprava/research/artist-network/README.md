@@ -86,3 +86,50 @@ Accessed: 2026-12-08.
 
 ## Data handling
 This is a research checkpoint only. Do not create or alter catalogue JSON, IDs, counters, indexes, or production data under this research-mode instruction. Record new evidence here as research findings and unresolved leads.
+
+
+## Foreign punk bands performing in Czechoslovakia before 1989
+
+### Event F – The Ex, Brno, 30 April 1987 (archive-only lead)
+- Band: The Ex (Netherlands; punk/post-punk).
+- Date and city: 1987-04-30, Brno.
+- Venue string in The Ex's own concert archive: “Ks Sezepka”. Preserve this literal transcription; its intended venue name and identity are unresolved. Do not silently normalize it to “Šelepka” or another venue.
+- Evidence: The Ex official concert archive lists this date, city and venue string. A second concert-history listing repeats the entry, but it may derive from the same underlying archive and is not independent corroboration.
+- Status: strong band-archive lead, but seek contemporary Czech evidence before treating the Brno show and venue as fully corroborated.
+- Source: https://theex.nl/concerts-archive.html
+
+### Event G – The Ex, Křepice, 1 May 1987
+- Band: The Ex (Netherlands; punk/post-punk).
+- Date: 1987-05-01.
+- Place: Křepice near Brno; barn at Blanka Šimoníčková's farmstead. The concert archive gives the venue/address string “Křepice 165”.
+- Status: confirmed held event. Memory of Nations documents the concert and identifies the barn; a contemporaneous underground periodical reprint in Mašurkovské podzemí 13/1992 says The Ex played in Křepice on 1 May 1987 and attributes the account to Protější chodník 2 (October 1987). The Ex's own archive independently lists the show.
+- Band members named in the periodical account: Terry (lead guitar), G.W. Sok (rhythm guitar/vocals), John (vocals/guitar), Luc (bass), Katrin (drums). Verify spellings against the band's official historical sources before adding person records.
+- The event is described as a stop on the band's Eastern European journey after it could not obtain permission for an official performance.
+- Sources:
+  - https://www.pametnaroda.cz/cs/bacina-ivan-20240430-0
+  - https://theex.nl/concerts-archive.html
+  - https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1992_13_ocr.pdf
+
+### Event H – Trybuna Brudu, Orlová, 23 September 1989
+- Band: Trybuna Brudu (Poland; punk/hardcore punk).
+- Date: 1989-09-23 (Saturday).
+- Place: Orlová, outdoor garden/private property; exact street address and property identity not established.
+- Context: private birthday gathering. The local authority's culture department withdrew its earlier promise to rent a hall at the last minute, so the concert moved to a garden.
+- The contemporary report says Trybuna Brudu was the first band to play. Other listed Czech/Czechoslovak acts expected or present: Posádková hudba; Umrový háj; Klec; Piráti klidných vod; Přesstitz; Elektrická svině (on the way); Mrtvá děvče (began after a Miss Underground contest but could not finish before police intervention).
+- The contemporary report identifies Trybuna Brudu as Polish and explicitly describes its music as punk. The event was broken up by police; the report records the intervention and the end of the concert.
+- Strongest source: Mašurkovské podzemí 7/89, section “Orlová 1989 – místo koncertu policejní fraška”; it gives the date, town, garden setting, opening act and remaining programme.
+- Independent contextual source: the Kmeny 0 punk chapter says Trybuna Brudu at Orlová was the second and last example of a foreign punk band at an unofficial pre-1989 concert in Czechoslovakia, after The Ex in Křepice.
+- Band identity/genre source: Jimmy Jazz Records' release notes describe Trybuna Brudu as a Polish hardcore-punk band formed in 1985.
+- Sources:
+  - https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf
+  - https://www.idnes.cz/kultura/literatura/kmeny-kapitola-punk.A131216_140523_literatura_vdr
+  - https://www.youtube.com/watch?v=u8nJZRCRoks
+
+### Scope note
+The claim that The Ex and Trybuna Brudu were the only foreign punk bands at unofficial concerts in Czechoslovakia before 1989 comes from the Kmeny 0 chapter. Treat it as a source-specific historical claim, not an absolute conclusion about every official or private concert. The Ex's Brno archive entry is additional to the Křepice appearance and remains less independently verified.
+
+## Additional next research actions
+7. Resolve the venue string “Ks Sezepka” for The Ex's Brno entry and find contemporary corroboration of the 30 April show.
+8. Investigate whether the 30 April Brno and 1 May Křepice The Ex performances can be connected to local Czech bands, organizers, venues and other events on the tour.
+9. Research the 23 September 1989 Orlová gathering as a multi-band event; identify the garden/property and verify each local act, especially Elektrická svině and Mrtvá děvče.
+10. Continue the foreign-band branch beyond the two cited examples, while keeping the “only two” statement attributed to its source and searching for official concerts, festivals and other documented appearances separately.
