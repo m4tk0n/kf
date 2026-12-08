@@ -801,3 +801,62 @@ The study states that these bands, like Nico and other touring musicians, were p
 - Koncertní archiv MCH uvádí 28. 1. 1990 „Svatba Fr. Stárka“, Praha. Jde o nezávislé dobové potvrzení, které doplňuje identifikaci akce a konkrétní programový detail.
 - Zdroj: https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1990_05_ocr.pdf#page=1
 - Tento bod je domácí, ale dokládá metodický přínos systematického procházení dobového samizdatu vedle kapelních archivů.
+
+
+## Rozšířené pátrání – MCH Band: Baltic Tour, Sibiř a Nizozemsko 2001
+
+### Czech Rock On The Road – Baltic Tour, 27. 4.–7. 5. 2001
+Oficiální koncertní archiv MCH uvádí následující posloupnost:
+- **27. 4. 2001 – Riga, Lotyšsko**, klub Nautilus.
+- **28. 4. 2001 – Tallinn, Estonsko**, Von Krahli Theater.
+- **29. 4. 2001 – Moskva, Rusko**, Projekt O.G.I.; další položka téhož dne „Restauracia“.
+- **30. 4. 2001 – Sankt-Petěrburg, Rusko**, Moloko.
+- **1. 5. 2001 – Sankt-Petěrburg, Rusko**, Spartak.
+- **2. 5. 2001 – Vilkaviškis, Litva**, městské kino (archivní zápis „Wilkawiskis“).
+- **3. 5. 2001 – Gdańsk, Polsko**, Rock klub.
+- **4. 5. 2001 – Włocławek, Polsko**, Rock Pub.
+- **5. 5. 2001 – Katowice, Polsko**, Scena Gugalander.
+- **6. 5. 2001 – Krotoszyn, Polsko**, Krysztof.
+- **7. 5. 2001 – Poznań, Polsko**, Studio Miles.
+- Archiv následně uvádí 10. 5. 2001 Ostravu (návratový koncert, nikoli zahraniční event).
+- Kapelní fotoarchiv samostatně potvrzuje společné vystoupení **MCH Band, Už jsme doma a Echt na Rudém náměstí v Moskvě 29. 4. 2001**.
+- Rozhovor Mikoláše Chadimy pro litevský portál Ore.lt výslovně potvrzuje, že kapely MCH Band, Už jsme doma a Echt hrály poprvé v Litvě (Vilkaviškis), Lotyšsku (Riga) a Estonsku (Tallinn) právě na tomto turné; Chadima popisuje koncert ve Vilkaviškisu v místním kině. To je nezávislé svědectví účastníka a významné potvrzení tří pobaltských zastávek i společného turné.
+- Zdroje:
+  - https://www.mchband.cz/archiv_koncerty.html
+  - https://www.mchband.cz/mcharchiv.htm
+  - https://www.ore.lt/2018/05/mikolas-chadima-muzikantas-be-paso
+- Nezávislé potvrzení Moskvy, Petrohradu a polských zastávek zatím chybí; prozatím je vést jako položky oficiálního archivu, ne jako nezávisle ověřené eventy.
+- „Projekt O.G.I.“ a „Restauracia“ v Moskvě 29. 4. mohou být dvě různá místa/koncertní části téhož dne; bez dalšího pramene je neslučovat ani neinterpretovat jako dva plnohodnotné koncerty.
+
+### 17. a 19. 8. 2001 – Novosibirsk, Sibiř: festival Raznaja Muzika
+- Oficiální koncertní archiv uvádí:
+  - **17. 8. 2001 – Open Air Festival „Raznaja Muzika“, Novosibirsk**.
+  - **17. 8. 2001 večer – Irish Pub, Novosibirsk**.
+  - **19. 8. 2001 – Open Air Festival „Raznaja Muzika“, Novosibirsk**.
+- Fotoarchiv MCH potvrzuje účast MCH Bandu na festivalu Raznaja Muzika v Novosibirsku dne 17. 8. 2001; fotografie z pódia a účastnická karta jsou označeny jako materiál Mikoláše Chadimy.
+- Dva festivalové termíny a večerní Irish Pub evidovat jako tři samostatné eventy podle archivního itineráře, ale pouze 17. 8. má zatím přímou fotografickou podporu v dostupném fotoarchivu.
+- Zdroje:
+  - https://www.mchband.cz/archiv_koncerty.html
+  - https://www.mchband.cz/mcharchiv.htm
+- Nezávislý místní novinový program či festivalový archiv zatím nenalezen.
+
+### Eurotour – Nizozemsko, podzim 2001
+Oficiální koncertní archiv MCH uvádí:
+- **31. 10. 2001 – Rotterdam**, klub Worm.
+- **01.10.2001 – Nijmegen**, klub Doornroosje (takto doslova zapsáno ve zdroji).
+- **2. 11. 2001 – Tilburg**, klub Paradox (zdrojový pravopis „Tillburg“).
+- **4. 11. 2001 – Amsterdam**, venue neuvedeno.
+- Chronologie obsahuje zjevnou datovou anomálii: položka Nijmegen je zapsána jako 01.10.2001, tedy před rotterdamským koncertem 31.10.2001, ale mezi 31.10. a 2.11. by logicky zapadala jako 1.11.2001. **Neopravovat automaticky**; pro katalog ponechat zdrojový zápis a přidat hypotézu 1.11.2001 jako neověřenou.
+- Zdroje:
+  - https://www.mchband.cz/archiv_koncerty.html
+- Nezávislé potvrzení klubovými archivy Doornroosje, Worm, Paradox a místním tiskem zůstává otevřené.
+
+### 2002 – Paříž: fotografická stopa, datum pouze měsíc/rok
+- Fotoarchiv MCH obsahuje fotografii „MCH Band před Notre Dame – Paris červen 2002“ a také fotografii kapely na cestě do Paříže s popiskem „Červen 2001“. Rozpor v dataci cestovní fotografie může být chybou popisku nebo může zachycovat jinou cestu; neslučovat bez důkazu.
+- Pařížský pobyt/vystoupení MCH Bandu v červnu 2002 je doložen fotografickým popiskem, ale přesný den, venue, pořadatel a konkrétní koncert nejsou v dostupném záznamu uvedeny.
+- Zdroj: https://www.mchband.cz/mcharchiv.htm
+- V katalogu zatím pouze jako neurčená event lead (Paris, June 2002), nikoli jako přesně datovaný koncert.
+
+### Metodická poznámka k mezinárodní chronologii
+- MCH Band / Mikoláš Chadima používal v různých obdobích několik projektových identit: MCH Band, MCH, MCH & Pavel Fajt, hostování s J. J. Neduhou / The Rock & Jokes Extempore Band. Každý zahraniční event musí nést skutečný projekt/performer label uvedený ve zdroji; nelze všechny koncerty Chadimy automaticky přiřadit MCH Bandu.
+- Koncertní archiv je retrospektivní primární kapelní evidence, fotoarchiv poskytuje event-specific vizuální oporu pro vybrané akce a rozhovor účastníka může nezávisle potvrdit trasu; tyto typy důkazů se v poznámkách rozlišují.
