@@ -699,3 +699,49 @@ The study states that these bands, like Nico and other touring musicians, were p
   - https://www.mchband.cz/historie.htm
   - https://tvare-vzdoru.vaclavhavel.cz/cs/profil/21/mikolas-chadima
 - Přesný den a lineup jsou zatím primárně doloženy vlastním fotoarchivem kapely; nezávislý dánský program či dobový tisk nebyl nalezen.
+
+
+## Nový checkpoint – MCH Band: zahraniční koncerty 1990 a slovenská stopa
+
+### Wrocław 5. 11. 1989 vs. Plzeň 15. 11. 1989 – kontrola zdánlivého rozporu
+- Při kontrole řádkování oficiálního koncertního archivu MCH se ukázalo, že nejde o dva konkurenční termíny wrocławského koncertu.
+- Záznam zní v posloupnosti: **5. 11. 1989 – Festival Solidarnoszi Czeskoslow.-Polskiej, sál Vysoké školy uměleckoprůmyslové, Wrocław, Polsko; 15. 11. 1989 – přehlídka rockových skupin, Plzeň.**
+- Fotoarchiv MCH výslovně popisuje fotografii „MCH Band a Šanov s Adamem Michnikem – 5.11.1989. Wroclaw“; profil Mikoláše Chadimy na Tvářích vzdoru také potvrzuje 5. listopad 1989 ve Wrocławi.
+- Původní interpretace jako rozporu 5. vs. 15. listopadu se tedy ruší. Jde o dva různé koncerty v různých městech.
+- Zdroje:
+  - https://www.mchband.cz/archiv_koncerty.html
+  - https://www.mchband.cz/mcharchiv.htm
+  - https://tvare-vzdoru.vaclavhavel.cz/cs/profil/21/mikolas-chadima
+
+### 22. 3. 1990 – Budapešť, Petőfi Csarnok: Festival Karot
+- Oficiální koncertní archiv MCH uvádí MCH Band na festivalu „Karot“ dne **22. 3. 1990**, místo zapsáno jako „Petefi Czarnok Hall“, Budapest.
+- Normalizovaná podoba názvu místa je pravděpodobně **Petőfi Csarnok**; zachovat původní zápis archivu jako zdrojovou variantu.
+- Zatím pouze kapelní retrospektivní koncertní archiv; nezávislý maďarský program, dobový tisk ani plakát nebyl nalezen. Evidovat jako doložený archivní údaj s nízkou nezávislou verifikací.
+- Zdroj: https://www.mchband.cz/archiv_koncerty.html
+
+### 22. 4. 1990 – Berlín: kongres k výročí masakru na náměstí Nebeského klidu
+- Oficiální koncertní archiv MCH uvádí vystoupení na „Kongresu k výročí masakru čínských studentů na náměstí Tien An Men“ dne **22. 4. 1990**, Berlín.
+- Přesný název kongresu, pořadatel, budova a lineup nejsou v archivu uvedeny.
+- Zatím pouze retrospektivní kapelní archiv; nezávislé německé potvrzení je otevřené.
+- Zdroj: https://www.mchband.cz/archiv_koncerty.html
+
+### 28. 5. 1990 – Graz, Jazz klub
+- Oficiální koncertní archiv MCH uvádí MCH Band v **Jazz klubu, Graz**, dne **28. 5. 1990**.
+- Přesný název klubu, pořadatel, spoluúčinkující a event-specific sestava nejsou uvedeny.
+- Zatím pouze kapelní retrospektivní archiv; hledat rakouský klubový program či dobový tisk.
+- Zdroj: https://www.mchband.cz/archiv_koncerty.html
+
+### 19. 5. 1990 – Zvolen, sportovní hala: dobová programová stopa
+- Voknoviny 17/1990 (datace čísla 8. 5. 1990) obsahují programovou pozvánku: **19. 5. 1990, Zvolen, sportovní hala, 16:00**, „Druhý ročník přehlídky rockové hudby všech směrů“.
+- Uvedení účinkující: Z kopce, Šanov, MCH Band, Kuličky, Garáž, Aku-Aku, Bez ladu a skladu.
+- Jde o dobový tiskový doklad plánovaného koncertu MCH Bandu na Slovensku, nikoli zatím nezvratný důkaz, že kapela skutečně vystoupila.
+- Důležitá kolize: oficiální koncertní archiv MCH uvádí na stejné datum **19. 5. 1990 Městské divadlo, Piešťany**. Nelze zatím rozhodnout, zda šlo o dva koncerty téhož dne (Zvolen od 16:00 a následně Piešťany), chybu v jednom z archivů, nebo změnu programu. Nezlučovat; evidovat dva kandidátní eventy se společným datem a výslovným konfliktem místa.
+- Zdroje:
+  - Voknoviny 17/1990, strana s programem: https://files.scriptum.cz/scriptum/voknoviny/voknoviny_1990_17_ocr.pdf
+  - Oficiální koncertní archiv MCH: https://www.mchband.cz/archiv_koncerty.html
+- Další ověření: hledat originální plakát/pozvánku ve Zvolenu, dobovou zprávu o přehlídce a ověřit, zda MCH Band 19. 5. odehrál i Piešťany.
+
+### Personální kontext MCH Bandu v roce 1990
+- Kapelní stránka „bandy“ uvádí sestavu MCH Bandu pro období **1990 – červen 1994**: Mikoláš Chadima, Vladimír Helebrant, Hynek Schneider a Martin Schneider.
+- Toto je obecné období členství, nikoli automaticky potvrzená sestava pro jednotlivé koncerty v Budapešti, Berlíně, Grazu, Zvolenu či Piešťanech.
+- Zdroj: https://www.mchband.cz/bandy.htm
