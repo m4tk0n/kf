@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Teplická punková skupina F.P.B. (Fourth Price Band, Čtvrtá cenová skupina) vznikla v prosinci 1980 kolem Miroslava Wanka a Petra Růžičky. V první sestavě hráli Miroslav Wanek, Jaromír Hanzlík a Milan Nový. Po odchodu Wanka se kapela proměnila v rychlejší punkovou sestavu s Radovanem Uhlířem a Kamilem Krůtou; během přibližně osmi měsíců odehrála kolem čtyřiceti koncertů. V roce 1987 se rozpadla. Personálně a organizačně je důležitá pro vznik Šanov 1: manažer Petr Růžička se po konci F.P.B. začal věnovat Šanovu 1 a přivedl do něj Radovana Uhlíře. Koncertní archiv S.A.S. dokládá, že název F.P.B. byl znovu uveden v line-upu akce v Plzni-Božkově 25. 5. 2019; zatím není ověřeno, zda šlo o původní sestavu, reunion nebo tribute projekt. První koncert F.P.B. se podle vzpomínky Miroslava Wanka konal v únoru 1981 v Ústí nad Labem v podniku Setuza, po vystoupení Mikronu. Dne 6. 7. 1985 vystoupila na pražském punkovém parníku společně s Už jsme doma a Plexis.",
+  "description": "Teplická punková skupina F.P.B. (Fourth Price Band, Čtvrtá cenová skupina) vznikla v prosinci 1980 kolem Miroslava Wanka a Petra Růžičky. V první sestavě hráli Miroslav Wanek, Romek Hanzlík a Milan Nový. První koncert se konal v únoru 1981 v sále podniku Setuza v Ústí nad Labem; po skupině Mikron zde F.P.B. zahrála dvě skladby. V roce 1985 kapela vystoupila mimo jiné na Punkovém parníku a ve Staré Lysé. Wanek a Hanzlík odešli v roce 1986 k Už jsme doma; Wanek ještě odehrál s F.P.B. první Rockfest v Praze v roce 1986 a po něm oznámil definitivní odchod. Následně manažer Petr Růžička doplnil sestavu kolem Milana Nového o Radovana Uhlíře a Kamila Krůtu. Tato podoba F.P.B. pokračovala do roku 1987, kdy kapela skončila. Personálně a organizačně je F.P.B. důležitá pro vznik Šanov 1: Petr Růžička se po konci F.P.B. začal věnovat Šanovu 1 a přivedl do něj Radovana Uhlíře. Koncertní archiv S.A.S. dokládá, že název F.P.B. byl znovu uveden v line-upu akce v Plzni-Božkově 25. 5. 2019; zatím není ověřeno, zda šlo o původní sestavu, reunion nebo tribute projekt.",
   "rok-od": 1980,
   "rok-do": 1987,
   "prvni koncert": "1981-02-xx",
@@ -75,6 +75,15 @@
       "accessed_at": "2026-12-08",
       "type": "oral_history_article",
       "notes": "Potvrzuje skutečné vystoupení F.P.B. na punkovém parníku 6. 7. 1985."
+    },
+    {
+      "id": "S8",
+      "title": "Mýty české hudební alternativy osmdesátých let",
+      "publisher": "Univerzita Karlova – disertační práce",
+      "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/52883/140027781.pdf?isAllowed=y&sequence=1#page=83",
+      "accessed_at": "2026-12-08",
+      "type": "academic_study",
+      "notes": "Popisuje odchod Wanka a Hanzlíka k Už jsme doma v roce 1986, následné doplnění F.P.B. o Radka Uhlíře a Kamila Krůtu a pokračování skupiny do roku 1987."
     }
   ],
   "field_verification": {
@@ -145,9 +154,8 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5",
-        "S7"
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
@@ -201,6 +209,18 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S7",
+        "S8"
       ]
     }
   }
