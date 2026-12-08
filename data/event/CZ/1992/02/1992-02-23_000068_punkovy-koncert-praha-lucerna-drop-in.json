@@ -149,6 +149,32 @@
         "S1",
         "S3"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Plexis",
+      "band_id": "000069",
+      "country": "CZ",
+      "status": "performed"
+    },
+    {
+      "name": "Jim Čert",
+      "country": "CZ",
+      "status": "performed_reported",
+      "notes": "Hostující jméno uvedené v koncertním archivu Zóny A; další program je ve zdroji naznačen třemi tečkami a není úplný."
+    }
+  ]
 }
