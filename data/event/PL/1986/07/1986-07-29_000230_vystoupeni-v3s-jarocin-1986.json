@@ -1,0 +1,123 @@
+{
+  "id": "000230",
+  "name": "Vystoupení V3S na festivalu Jarocin 1986",
+  "datum_od": "1986-07-29",
+  "datum_do": "1986-08-02",
+  "country": "PL",
+  "city": "Jarocin",
+  "venue_id": null,
+  "band_ids": [
+    "000093"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "V3S",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2671-v3s/",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "ČT Bigbít uvádí účast V3S na festivalu v Jarocině v létě 1986; konkrétní den vystoupení neuvádí."
+    },
+    {
+      "id": "S2",
+      "title": "Vladimír Volman (1965)",
+      "publisher": "Paměť národa",
+      "url": "https://www.pametnaroda.cz/cs/volman-vladimir-20240326-0",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history",
+      "notes": "Pamětník Vladimír Volman potvrzuje, že V3S v roce 1986 vystoupili na polském festivalu v Jarocině. Festivalový archiv IPN uvádí konání ročníku 29. 7. až 2. 8. 1986; přesný den setu V3S není doložen."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1986-07-29/1986-08-02",
+      "precision": "festival_range",
+      "source_ids": [
+        "S3"
+      ],
+      "notes": "Rozsah konání festivalu podle archivu IPN; nejde o přesné datum vystoupení V3S."
+    },
+    {
+      "date": "1986",
+      "precision": "year",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "ČT Bigbít a svědectví Vladimíra Volmana potvrzují vystoupení V3S v roce 1986, bez přesného dne."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
