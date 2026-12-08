@@ -1,0 +1,124 @@
+{
+  "id": "000089",
+  "name": "Paradox",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská punková skupina založená v lednu 1980 Peterem Schredlem (Koňýk) a Jaroslavem Lederleitnerem (Leďo). Po několika letech zkoušení odehrála první veřejné vystoupení v březnu 1983 v rámci obvodní přehlídky amatérských skupin v Kamelu v Karlově Vsi; první samostatný koncert následoval v květnu 1983 v Osvetové besedě v Lamači. Skupina odehrála několik koncertů, poslední 3. dubna 1984 v Domě lodníků. Z jejího personálního a repertoárového základu vznikla v roce 1984 Zóna A.",
+  "rok-od": 1980,
+  "rok-do": 1984,
+  "prvni koncert": "1983-03-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "História Zóny A",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/historia.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Popisuje vznik Paradoxu v roce 1980, první veřejné vystoupení v březnu 1983 v Kamelu, první skutečný koncert v květnu 1983 v Lamači a poslední koncert 3. dubna 1984 v Domě lodníků."
+    },
+    {
+      "id": "S2",
+      "title": "ZE ŽIVOTA PUNKU – 9. díl: Klec se otevírá",
+      "publisher": "iREPORT",
+      "url": "https://www.ireport.cz/clanky/punk/10026-ze-zivota-punku-11dil-pod-tatrou-sa-blyska",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Koňýk uvádí založení Paradoxu v lednu 1980 a první koncert v roce 1983."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Rock v Československu v období normalizácie",
+      "publisher": "Univerzita Palackého v Olomouci",
+      "url": "https://ler.letras.up.pt/uploads/ficheiros/14045.pdf#page=6",
+      "accessed_at": "2026-12-08",
+      "type": "academic_study",
+      "notes": "Označuje Paradox za první oficiální a veřejnou punkovou kapelu/akci na Slovensku v roce 1983."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
