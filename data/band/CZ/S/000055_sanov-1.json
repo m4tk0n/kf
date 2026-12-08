@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Teplická punková kapela založená v roce 1987. V září 1987 ji jako náhradu za končící F.P.B. vybral manažer Petr Růžička. Zakládající sestavu tvořili Pavel Báča, Pavel Kyselka, Petr „Biafra“ Čermák a Karel Kalousek. První koncert odehráli v listopadu 1987 na Strahovských kolejích. Kapela má personální vazby na F.P.B. Koncertní archiv S.A.S. uvádí Šanov 1 také v line-upu akce v Pod kopcem v Plzni-Božkově dne 25. 5. 2019.",
+  "description": "Teplická punková kapela založená v roce 1987. V září 1987 ji jako náhradu za končící F.P.B. vybral manažer Petr Růžička. Zakládající sestavu tvořili Pavel Báča, Pavel Kyselka, Petr „Biafra“ Čermák a Karel Kalousek. První koncert odehráli v listopadu 1987 na Strahovských kolejích. Kapela má personální vazby na F.P.B. Koncertní archiv S.A.S. uvádí Šanov 1 také v line-upu akce v Pod kopcem v Plzni-Božkově dne 25. 5. 2019. Česká televize dále potvrzuje, že kapela koncertovala také v polském Zhořelci a v Berlíně; přesná data těchto zahraničních vystoupení zatím nejsou doložena.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -55,6 +55,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_archive",
       "notes": "Uvádí Šanov 1 v line-upu akce 25. 5. 2019 v Plzni-Božkově."
+    },
+    {
+      "id": "S4",
+      "title": "Šanov 1",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2616-sanov-1",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Potvrzuje koncerty Šanova 1 v polském Zhořelci a v Berlíně; přesné termíny a programy jednotlivých akcí zdroj neuvádí."
     }
   ],
   "field_verification": {
@@ -117,10 +126,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2",
         "S3",
-        "S3"
+        "S4"
       ]
     },
     "/rok-od": {
@@ -157,6 +165,15 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
