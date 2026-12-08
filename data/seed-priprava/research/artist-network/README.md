@@ -1438,3 +1438,153 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
   - https://plexis.ic.cz/koncerty.htm
   - https://www.nasrot.cz/page/historie-1988-1992/s43.aspx
   - https://www.nasrot.cz/tisk/nasrot-o-bubenika-nasrotu-mela-zajem-i-legendarni-skotska-hcpunkova-kapela-the-exploited-rozhovor-pro-havlickobrodsky-denik-vysocina-kveten-2016/s31n254.aspx
+
+
+## Klubový audit – Junior klub Na Chmelnici, kompletní program 1989
+
+### Rozsah a pramenná hierarchie
+- Provedena revize ročního programu 1989 v oficiálním archivu Junior klubu na webu Paláce Akropolis. Jde o přímý klubový archiv s daty, časy, názvy programů a samostatnými položkami pro další prostory (ZS Slavie Praha, STAN u Viktorky, Valdštejnská zahrada).
+- Kontrolním pramenem je přepis archivního programu v diplomové práci Radka Rákose, s. 66–72. Při rozporu má přednost přesnější zápis oficiálního klubového archivu; rozdíly ale zůstávají zaznamenány.
+- Níže uvedené koncertní položky jsou nové event-level stopy z ročního programu, které je třeba přenést do event/artist vazeb K&F po kontrole duplicit. Dvě samostatné produkce v jednom dni (např. odpolední a večerní koncert) zachovat jako jeden event se dvěma časy, pokud je zdroj uvádí jako opakování téhož programu.
+- Divadelní a výstavní položky nejsou zahrnuty do hudebního koncertního seznamu.
+
+### Nově vytěžené koncertní položky
+
+**Leden 1989**
+- 7. 1. 19:30 – Půlnoc + Továrna.
+- 8. 1. 19:30 – Garáž + Tři sestry.
+- 13. 1. 19:30 – Psí vojáci.
+- 17. 1. 19:30 – Krásné nové stroje + Nic.
+- 20. 1. 19:30 – Hudba Praha + Echt!
+- 29. 1. 19:30 – Marlene + Kokrment + Továrna + Vpřed + Orlík.
+
+**Únor 1989**
+- 4. a 5. 2. 19:30 – Pták noh: soutěžní přehlídka mladých folkových talentů a udílení cen; účinkující jednotlivci zatím neidentifikováni.
+- 7. 2. 18:00 a 20:30 – Oceán.
+- 8. 2. 19:30 – Tři sestry + Půlnoc.
+- 9. 2. 19:30 – Továrna + Půlnoc.
+- 10. 2. 19:30 – Továrna + Psí vojáci.
+- 11. 2. 19:30 – David (Koller) a Lucie + Jižní pól.
+- 12. 2. 19:30 – Hudba Praha + Sluníčko + Berunka.
+- 14. 2. 19:30 – Hlavou dolů + Něco co hýbe ušima.
+- 15. 2. 19:30 – Helmutova stříkačka + Nadporučík obchvat + Výkřiky břich.
+- 16. 2. 19:30 – Zeměžluč + Frontální porucha + Malinovského Náměstí. Zeměžluč už má samostatný oddíl; tento audit doplňuje plný název třetího účinkujícího podle oficiálního archivu.
+- 17. 2. 19:30 – E + Hrozně.
+- 23. 2. 19:30 – Synkopy.
+- 25. 2. 19:30 – Krásné nové stroje + Kuličky.
+- 26. 2. 18:00 a 20:30 – Vladimír Mišík & Etc… + Panika.
+- 28. 2. 18:00 a 20:30 – Precedens.
+
+**Březen 1989**
+- 2. 3. 19:30 – Šanov.
+- 6. 3. 19:30 – Něco co hýbe ušima + Frontální porucha + Hlavou dolů.
+- 7. 3. 19:30 – Helmutova stříkačka + U nových tradic + Franta jetel.
+- 8. 3. 19:30 – Malinovského náměstí + Nadporučík obchvat + Manželská šlechta.
+- 9. 3. 19:30 – Hrozně + E + Výkřiky břich.
+- 10. 3. 19:30 – Psí vojáci + Tři sestry + Půl tváře.
+- 13. 3. 19:30 – Vitouš trio.
+- 14. 3. 19:30 – Jižní pól + Egypt.
+- 15. 3. 19:30 – Máma Bubo.
+- 16. 3. 19:30 – Etal + Visací zámek.
+- 18. 3. 19:30 – Vltava + Ženy.
+- 19. 3. 19:30 – Hudba Praha + Jasná qáva + qkk.
+- 21. 3. 19:30 – Cimbálová muzika Pernica.
+- 28. 3. 17:00 a 19:30 – Krásné nové stroje + host (host neidentifikován).
+- 29. 3. 16:00 a 18:30 – R.T.C.
+- 30. 3. 18:30 – Nic + Půlnoc.
+
+**Duben 1989**
+- 4. 4. 18:30 – Israel + Babalet. „Israel“ je s vysokou pravděpodobností polská varšavská reggae skupina Izrael (založena 1983). Diplomová práce přepisuje název jako „Israel Cultura“, ale oficiální klubový archiv uvádí pouze „Israel“; neprokázat variantu Cultura jako součást názvu.
+- 5. 4. 18:30 – Ivan Hlas a Nahlas.
+- 8. 4. 18:30 – Zvláštní vydání. Diplomová práce navíc uvádí Původní Bureš, oficiální archiv však jen Zvláštní vydání; druhého účinkujícího zatím nepotvrzovat.
+- 9. 4. 18:30 – Psí vojáci + Vltava; viz níže uvedený rozpor s přepisem P.V.O. + Vltava.
+- 20. 4. 18:30 – Marlene + Tata boys.
+- 23. 4. 18:30 – Hudba Praha + Zóna A.
+- 25. 4. 17:00 a 19:30 – Aku + Frantův skok + Šanov.
+
+**Květen 1989**
+- 12. 5. 18:30 – Pavel Richter Band.
+- 13. 5. 18:30 – Pták noh: soutěžní přehlídka mladých folkových talentů a udílení cen.
+- 15. 5. 18:30 – Marlene + Kokrmend + Lyra.
+- 16. 5. 18:30 – Hokaido živě.
+- 28. 5. 18:30 – Vladimír Merta.
+- 29. 5. 18:30 – Vojtěch Havel + Tony Ackerman + přátelé; archivní popis uvádí poslední koncert před Havelovým návratem do USA.
+- 30. 5. 18:30 – Psí vojáci + Vltava; viz níže uvedený rozpor s přepisem P.V.O. + Vltava.
+
+**Červen 1989**
+- 1. 6. 18:30 – Pavel Richter Band.
+- 5. 6. 18:30 – Garáž + Bezmocné sny (v archivu zkráceno „B.sny“).
+- 6. 6. 18:30 – Půlnoc + Vltava.
+- 7. 6. 17:00 a 19:30 – Dunaj + E.
+- 8. 6. 17:30 – Psí vojáci.
+- 11. 6. 18:30 – Rozmazané děti + Opozicia /PL. Jde o polskou skupinu Opozycja z Wodzisławi Śląského; zachovat původní archivní zápis „Opozicia“ a normalizaci vést jako pravděpodobnou až vysoce pravděpodobnou.
+- 14. 6. 18:30 – Zvláštní vydání + Původní Bureš.
+- 17. 6. 18:30 – Konfrontace I: Garáž + The Blech /DE + Půlnoc + Copernicus /PL/US, ZS Slavie Praha. Tento event již K&F eviduje; doplnit/zkontrolovat úplný bill a archivní národnostní označení, nevytvářet duplicitu.
+- 18. 6. 18:30 – Konfrontace I: day after… The Blech /DE + Copernicus /PL/US, Junior klub Na Chmelnici. Jde o samostatný koncert den po akci v hale Slavie, nikoli o pokračování téhož eventu na stejném místě.
+- 25. 6. 18:30 – Bush Beater + Yo Yo Band. Přepis diplomové práce označuje Bush Beater jako dánský soubor; oficiální klubový archiv zemi neuvádí. Původ ponechat jako zdrojovou informaci čekající na nezávislé potvrzení.
+
+**Září 1989 – oddělená performance, nikoli hudební koncert**
+- 4. 9. 18:30 – Valdštejnská zahrada: Gulf of the Farallones, projekt „Sochy lidského jednání“. Oficiální archiv výslovně popisuje prezentaci americké divadelní skupiny ze San Franciska. Evidovat v oddělené větvi divadelních/performance událostí, nikoli jako koncert kapely.
+
+**Říjen 1989**
+- 18. 10. 19:30 – Psí vojáci + Nic.
+- 19. 10. 19:30 – Garáž + Bezmocné sny.
+- 20. 10. 17:30 a 20:30 – Hudba Praha + Z kopce.
+- 28. 10. 17:00 a 20:30 – Zóna A + Extip. Tento koncert už je v K&F evidován; nezdvojovat.
+- 29. 10. 16:30 a 20:00 – promítání/záznam Konfrontace I z června 1989 (Garáž + The Blech + Půlnoc + Copernicus). Nejde o nový živý koncert, ale o projekci záznamu.
+
+**Listopad 1989**
+- 1. 11. 19:30 – Zvláštní vydání (koncert: Jan Burian, L. Kandl, V. Matoušek, J. Charypar).
+- 2. 11. 19:30 – Nasycen + Kirsche und Co. Zachovat pravopis „Kirsche“ podle oficiálního archivu; přepis diplomové práce má variantu „Kirche“.
+- 3. 11. 17:30 a 20:30 – Majklův strýček + Do řady.
+- 4. 11. 19:30 – Hokr, koncert k 10. výročí založení skupiny.
+- 5. 11. 17:30 a 20:30 – Mňága a žďorp + Masomlejn.
+- 22. 11. 19:00 – Toyen + Echt! + Egypt.
+- 23. 11. 18:30 – „69“ + P.V.O. (v archivu popsáno jako ex Psí vojáci) + Vltava.
+- 24. 11. 19:30 – Garáž.
+- 25. 11. 17:30 a 20:30 – Vladimír Mišík & Etc… + Hudba Praha.
+- 28. 11. 19:30 – Konfrontace 2: The Blech + Blurt + Dunaj.
+- 29. 11. 18:00 a 20:30 – Konfrontace 2: The Blech + Blurt + Dunaj.
+- 30. 11. 18:00 a 20:30 – Žlutý pes.
+
+**Prosinec 1989**
+- 1. 12. 17:30 a 20:30 – Do řady + The Crime Gang Bang. The Crime Gang Bang je italská skupina; propojit s turné Do řady! Stage Diving 89.
+- 15. 12. 17:30 a 20:30 – Psí vojáci + Vltava.
+- 16. 12. 19:30 – Do kotle + Hudba Praha + OPN.
+- 17. 12. 19:30 – Vladimír Mišík + Etc… + Panika.
+- 18. 12. 17:30 a 20:30 – Iva Bittová.
+- 19. 12. 19:30 – Dunaj + E.
+- 20. 12. 19:30 – Vltava + Psí vojáci.
+- 21. 12. 19:30 – Zvláštní vydání (Jan Burian, L. Kandl, V. Matoušek, J. Charypar).
+- 22. 12. 19:30 – Alan a Miroslav Vitoušovi.
+
+### Pramenné rozpory a opravy přepisu
+- **16. 2. 1989:** starší přepis diplomové práce zkracuje třetí jméno na „Mal. Náměstí“; oficiální klubový archiv uvádí plně „Malinovského Náměstí“. V K&F používat plný archivní zápis.
+- **10. 2. 1989:** oficiální archiv uvádí Továrna + Psí vojáci, zatímco tabulka diplomové práce chybně uvádí Továrna + Půlnoc. Preferovat oficiální archiv.
+- **19. 3. 1989:** oficiální archiv uvádí Hudba Praha + Jasná qáva + qkk; diplomová práce má neúplný/nečitelný přepis.
+- **28. 3. 1989:** oficiální archiv uvádí 17:00 a 19:30, nikoli 18:00 a 20:30 v přepisu.
+- **4. 4. 1989:** oficiální archiv uvádí „Israel + Babalet“; diplomová práce uvádí „Israel Cultura + Babalet“. Polský původ kapely Izrael je doložen polskými kulturními zdroji, ale „Cultura“ nepřebírat jako součást názvu.
+- **8. 4. 1989:** oficiální archiv uvádí Zvláštní vydání, přepis práce navíc Původní Bureš. Zatím neřešit bez dalšího pramene.
+- **9. 4. a 30. 5. 1989:** oficiální klubový archiv uvádí Psí vojáci + Vltava, zatímco diplomová práce uvádí P.V.O. + Vltava. Protože oficiální archiv v listopadu výslovně rozlišuje „P.V.O.: ex Psí vojáci“, nejde o bezpečně zaměnitelné názvy. Zapsat obě varianty s rozporem a dále ověřovat.
+- **17. 6. 1989:** Konfrontace I v hale ZS Slavie je odlišná od koncertu „day after“ 18. 6. v Junior klubu.
+- **29. 10. 1989:** jde o promítání červnového záznamu, nikoli o nový živý koncert.
+- **4. 9. 1989:** Gulf of the Farallones je divadelní/performance projekt ze San Franciska, ne hudební kapela.
+
+### Zdroje klubového auditu
+- Oficiální archiv Junior klubu, program 1989:
+  - https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98
+  - https://www.palacakropolis.cz/work/29690?event=31683&hc_index=6&no=98
+  - https://www.palacakropolis.cz/work/29690?event=31724&hc_index=6&no=98
+- Akademický přepis archivního programu:
+  - https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=66
+- Izrael – polská reggae skupina:
+  - https://culture.pl/en/artist/izrael
+  - https://www.bibliotekapiosenki.pl/zespoly/Izrael
+- Opozycja – polská skupina z Wodzisławi Śląského:
+  - https://www.xn--meb.pisz.pl/Opozycja_%28zesp%C3%B3%C5%82_muzyczny%29
+  - https://www.infomusic.pl/artykul/41572%2Copozycja-powrocila-po-18-latach
+- The Crime Gang Bang – italský původ:
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2672-do-rady/
+  - https://www.u4tm.com/band-discographies/c.html
+- Gulf of the Farallones – americká divadelní skupina:
+  - https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98
