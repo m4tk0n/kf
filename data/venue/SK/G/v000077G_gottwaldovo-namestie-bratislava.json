@@ -1,0 +1,104 @@
+{
+  "id": "v000077G",
+  "name": "Gottwaldovo námestie (dnešní Námestie slobody)",
+  "country": "SK",
+  "city": "Bratislava",
+  "address": {
+    "street": "Námestie slobody",
+    "number": null
+  },
+  "description": "Veřejné náměstí v Bratislavě, které se v době socialistického režimu nazývalo Gottwaldovo námestie; po roce 1989 bylo přejmenováno na Námestie slobody.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mladé rozlety – Bratislava",
+      "publisher": "Databáza slovenského punku / Archív slovenskej punkovej scény",
+      "url": "https://www.databazapunku.sk/kapela/mlade-rozlety/",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí vystoupení Mladých rozletů na Gottwaldově náměstí v Bratislavě při příležitosti výročí SNP v roce 1989."
+    },
+    {
+      "id": "S2",
+      "title": "Námestie slobody",
+      "publisher": "Metropolitný inštitút Bratislavy",
+      "url": "https://mib.sk/projekt/namestie-slobody/",
+      "accessed_at": "2026-12-08",
+      "type": "institutional_history",
+      "notes": "Potvrzuje, že se náměstí za socialismu jmenovalo Gottwaldovo námestie a po roce 1989 bylo přejmenováno na Námestie slobody."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
