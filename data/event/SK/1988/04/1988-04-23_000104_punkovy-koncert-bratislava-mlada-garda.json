@@ -7,7 +7,8 @@
   "city": "Bratislava",
   "venue_id": null,
   "band_ids": [
-    "000034"
+    "000034",
+    "000075"
   ],
   "tour_id": null,
   "sources": [
@@ -113,6 +114,12 @@
       ]
     },
     "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1"
