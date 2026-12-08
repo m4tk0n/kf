@@ -504,3 +504,52 @@ The previous Event P entry followed the 2011 Zimmerhaklová study's statement th
 37. Identify the exact Horní Počernice club used for the 12 April 1982 Mögel / Commando M. Pigg event; recover the full “aj.” lineup from Jazzová sekce papers, participant testimony or Swedish band archives.
 38. Locate the original Elliott Sharp / DYSKO ŠOW *5 ticket shown in the Aukro listing at readable resolution; verify the text, date, venue, setlist and provenance with the seller or archive before promoting it to confirmed evidence.
 39. Check Swedish band archives and contemporary correspondence for Mögel and Commando M. Pigg's April 1982 Czechoslovakia trip, including whether either group performed elsewhere during the visit.
+
+
+## Czechoslovak acts abroad – MCH Band in Poland, 1988–1989
+
+### Event W – MCH Band + Encore Plus Grande, Warsaw, 11 April 1988
+- Czechoslovak performer: MCH Band (Czechoslovakia; experimental / alternative).
+- Foreign co-performer: Encore + Grande, identified by MCH Band's own archive as a French-Dutch ensemble (F, NL).
+- Date: 1988-04-11.
+- Venue: Klub Remont, Warsaw, Poland.
+- MCH Band's official concert archive lists “Koncert se skupinou Encore+Grande (F, NL). Klub Remont. Warszawa. 11.04.1988.”
+- The band's official history/archive has a photograph captioned “Warszawa – 11. duben 1988” and identifies the touring lineup: Mikoláš Chadima, Antonín Korb, Sáva/Sláva Simon and Vladimír Helebrant; Tomáš Křivánek is identified as tour manager.
+- Česká televize's Bigbít profile independently confirms that MCH Band secretly played in Warsaw in April 1988 with the French-Dutch ensemble Encore + Grande.
+- Status: confirmed held cross-border concert with exact date, city, venue and lineup, supported by the band's own archive and independent ČT profile.
+- Sources:
+  - MCH Band official concert archive: https://www.mchband.cz/archiv_koncerty.html
+  - MCH Band official history / archival photo caption: https://www.mchband.cz/bandy.htm
+  - Česká televize, Bigbít – MCH Band: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2992-mch-band/
+
+### Event X – MCH Band and Šanov 1, Wrocław, 5 November 1989
+- Czechoslovak performers: MCH Band and Šanov 1.
+- Date: 1989-11-05.
+- Festival: Festival Niezależnej Kultury Czeskiej i Słowackiej (Festival of Independent Czech and Slovak Culture), Wrocław, Poland, 3–5 November 1989.
+- Venue: festival venue in Wrocław; exact building/stage not specified in the MCH Band archive excerpt.
+- MCH Band's official archive caption identifies “MCH Band a Šanov s Adamem Michnikem – 5.11.1989. Wroclaw.” The ČT Bigbít MCH Band profile independently confirms that MCH Band and Šanov played at the Festival of Polish-Czechoslovak Solidarity in Wrocław in 1989.
+- Status: confirmed participation on 5 November 1989; exact venue and complete running order remain open.
+- Sources:
+  - MCH Band official photo archive: https://www.mchband.cz/mcharchiv.htm
+  - Česká televize, Bigbít – MCH Band: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2992-mch-band/
+
+## Slovak punk band Zóna A – documented Czech concerts in 1989
+
+The band's own concert archive provides exact dates and venues for multiple Czech appearances. These are useful as event records and as a separate Slovak-to-Czech touring branch:
+- 1989-04-04 – Brno, Klub mládeže Křenová; with Zeměžluč.
+- 1989-05-19 – Brno-Tuřany; with Zeměžluč, S.R.K., Vzor 60 and Nicota (as listed in the band's archive).
+- 1989-06-10 – Ostrava, Želák; with Majklův strýček, Buřinky and Piráti klidných vod.
+- 1989-08-26 – Prague, PKO JF / Rockquell; with Plexis, Ex Tip, Šanov, XIII. století and MCH Band.
+- 1989-09-02 – Rožnov pod Radhoštěm, amphitheatre; with Garáž, Masomlejn and Klec.
+- 1989-10-06 – Prague, Žofín, Punkeden; with Tři sestry, Plexis, Telex, Lord Alex and Spray.
+- 1989-10-28 – Prague, Chmelnice; with Ex Tip.
+- 1989-12-10 – Prague, Sportovní hala, “Koncert pro všechny slušný lidi”; with Arakain, Tři sestry, Plexis, PVO, Hudba Praha and others.
+- These are transcribed from the band's official concert archive. The archive is a first-party retrospective source; where exact venue names or supporting-act spellings are unusual, preserve the original listing and seek posters/independent corroboration.
+- Source: Zóna A official concert archive: https://www.zonaa.sk/koncerty.html
+- Band identity/context: CzechMusic database identifies Zóna A as a Bratislava-founded Slovak punk band active from 1984: https://www.czechmusic.net/band.php?id=734-Zona-A
+
+## Updated next research actions
+40. Find Polish press, festival programmes or venue records for MCH Band's 11 April 1988 show at Klub Remont; identify Encore + Grande's full personnel and other dates on the same tour.
+41. Obtain the original programme for the Wrocław Festival of Independent Czech and Slovak Culture (3–5 November 1989); verify exact stages, times and full Czech/Slovak participant list, including MCH Band and Šanov 1.
+42. Cross-check Zóna A's 1989 Czech tour dates against contemporary flyers, local press and venue archives; use the official band archive as a reliable first-party retrospective baseline, not as the only source where independent evidence can be found.
+43. Expand the Slovak-to-Czech touring branch to Ex Tip, Davová psychóza, Lord Alex, Problém 5 and other Slovak punk/new-wave acts named in the Zóna A concert archive.
