@@ -6,24 +6,24 @@
     "punk rock"
   ],
   "country": "SK",
-  "city": "Bratislava",
+  "city": "Devínska Nová Ves (Bratislava)",
   "urls": {
     "web": null,
     "bandzone": "https://bandzone.cz/spray",
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková kapela z Devínskej Novej Vsi. Její předchůdce vznikl v roce 1983 pod názvy Gips a Napalm; v roce 1984 se skupina přejmenovala na Spray. Původní sestava odehrála koncertní debut v roce 1985 v bratislavském B-klubu a v roce 1986 vystoupila s Kotou 22 v Lamači. Po odchodu baskytaristy na vojnu a rozpadu původní sestavy vznikla od roku 1988 nová sestava; od roku 1989 Spray aktivně koncertoval na Slovensku i v Čechách. Dobový tisk jej v říjnu 1989 uvádí mezi bratislavskými kapelami na Punkedenu na pražském Žofíně.",
+  "description": "Slovenská punková kapela spojovaná s Devínskou Novou Vsou (Bratislava). Podle archivních profilů její předchůdce působil od roku 1983 pod názvy Gips a Napalm; od roku 1984 používal název Spray. Dochovalo se demo z roku 1988. Profil kapely odkazující na knihu Punk Not Dead uvádí jeden koncert v roce 1986, následnou pauzu, personální změny a obnovení činnosti začátkem roku 1989. V říjnu 1989 je Spray doložen v dobovém tisku jako jedna z bratislavských kapel na Punkedenu na pražském Žofíně. Pozor na možnou záměnu s jinou skupinou Spray z Malacek, kterou sekundární přehled popisuje jako kapelu se stylem 77; totožnost zatím není ověřena.",
   "rok-od": 1983,
   "rok-do": null,
-  "prvni koncert": "1985-xx-xx",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [
     {
       "rok": 1988,
       "nazev": "Demo 1988",
-      "nosic": "MC demo"
+      "nosic": "MC demo (dochovaná archivní nahrávka; původní kazeta není fyzicky ověřena)"
     }
   ],
   "sources": [
@@ -62,6 +62,33 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí Spray mezi hostujícími kapelami na Punkedenu 6.10.1989 na pražském Žofíně."
+    },
+    {
+      "id": "S5",
+      "title": "Rozhovor s Konykom",
+      "publisher": "OZ Different",
+      "url": "https://ozdifferent.ozdifferent.sk/2011/10/26/rozhovor-s-konykom/",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_interview",
+      "notes": "Pamětník řadí Spray mezi slovenské kapely, které se objevovaly přibližně od roku 1985; uvádí širší časové zařazení, nikoli přesný vznik ani konkrétní koncert."
+    },
+    {
+      "id": "S6",
+      "title": "Spray – punková kapela z Malaciek, style 77",
+      "publisher": "Sekundární přehled slovenského punku (PDF reprodukce textu)",
+      "url": "https://cz.doczz.net/doc/10347/ve-form%C3%A1tu-pdf",
+      "accessed_at": "2026-12-08",
+      "type": "secondary_scene_history",
+      "notes": "Text zmiňuje Spray z Malacek a označení style 77. Není zatím prokázáno, zda jde o stejnou kapelu jako Spray z Devínskej Novej Vsi; evidovat jako možnou jmenovcovou kapelu, neslučovat bez dalšího pramene."
+    },
+    {
+      "id": "S7",
+      "title": "Spray – album / playlist",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/spray?at=albums&np=1&vc=1",
+      "accessed_at": "2026-12-08",
+      "type": "band_audio_catalogue",
+      "notes": "Profil obsahuje položky označené „Spray 1984“ a pozdější alba Žiadne ilúzie (1997) a Rozchodím to! (2006). Protože profil současné kapely obsahuje i novější tvorbu, položky s rokem 1984 nelze bez ověření obalu, sestavy a původního nosiče automaticky považovat za vydání historické punkové sestavy."
     }
   ],
   "field_verification": {
@@ -109,7 +136,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S5"
       ]
     },
     "/urls": {
@@ -142,7 +170,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -157,7 +187,7 @@
       "source_ids": []
     },
     "/prvni koncert": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1"
       ]
@@ -188,7 +218,10 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     }
   }
