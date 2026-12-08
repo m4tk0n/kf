@@ -1,0 +1,124 @@
+{
+  "id": "000169",
+  "name": "Punkový koncert – Bratislava – Muko klub Družba",
+  "datum_od": "1983-12-xx",
+  "datum_do": "1983-12-xx",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "000015",
+  "band_ids": [
+    "000089"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "História Zóny A",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/historia.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Autorská historie Koňýka uvádí v říjnu 1983 vystoupení v PKO, v prosinci samostatný koncert v Muko klubu a další koncert v Lamači; v březnu 1984 vystoupení na Obvodní přehlídce amatérských skupin v PKO."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1983-12",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oficiální historie Zóny A určuje pouze měsíc vystoupení; přesný den neuvádí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
