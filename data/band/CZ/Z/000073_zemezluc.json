@@ -1,0 +1,119 @@
+{
+  "id": "000073",
+  "name": "Zeměžluč",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": "https://www.zemezluc.net/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská punková kapela založená roku 1986. Zakládajícími členy byli Pavel „Šoty“ Zachoval, Roman Kubík a Tomáš Bělka; začátkem února 1987 se připojil bubeník Martin „Malcev“ Maleček. Koncertní premiéru odehrála v červnu 1988 v klubu Křenová v Brně, již bez Kubíka. V prvních letech vystupovala na podzemních i oficiálních akcích zejména v Brně a okolí, často společně s kapelami Vzor 60 a dalšími brněnskými punkovými skupinami.",
+  "rok-od": 1986,
+  "rok-do": null,
+  "prvni koncert": "1988-06-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zeměžluč",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Potvrzuje punkový žánr, koncertní premiéru v červnu 1988 v klubu Křenová, změnu sestavy a koncertní působení v Brně a okolí."
+    },
+    {
+      "id": "S2",
+      "title": "Zeměžluč",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=623&record=8562",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Doplňuje zakládající členy, vznik v roce 1986, příchod Martina Malečka a první koncertní období."
+    },
+    {
+      "id": "S3",
+      "title": "Zeměžluč",
+      "publisher": "CSMUSIC",
+      "url": "https://www.csmusic.cz/interpret_modern.php?s_id=554",
+      "accessed_at": "2026-12-08",
+      "type": "music_database",
+      "notes": "Potvrzuje brněnský původ, punkový žánr a první koncert 17. června 1988 v klubu Křenka."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
