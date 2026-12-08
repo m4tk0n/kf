@@ -1,0 +1,139 @@
+{
+  "id": "000068",
+  "name": "Už jsme doma",
+  "genres": [
+    "alternative rock",
+    "punk",
+    "avant-garde"
+  ],
+  "country": "CZ",
+  "city": "Teplice",
+  "urls": {
+    "web": "https://www.uzjsmedoma.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká alternativní skupina spojená s teplickou scénou. Na punkovém parníku 6. 7. 1985 vystoupila v původní sestavě Jindřich Dolanský, Milan Nový, Jiří Solar, Jiří Závodský, Petr Keřka a Julius Horváth. Podle pamětnického článku šlo prakticky o její první koncert. Miroslav Wanek z F.P.B. právě zde poprvé viděl její vystoupení a později do Už jsme doma přešel.",
+  "rok-od": 1985,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkový parník 6. července 1985",
+      "publisher": "Paměť národa",
+      "url": "https://magazin.pametnaroda.cz/pribehy/umelci/udelame-koncert-na-parniku-40letodslavneho-punkoveho-parniku-1985-2025",
+      "accessed_at": "2026-12-08",
+      "type": "oral_history_article",
+      "notes": "Uvádí prakticky první koncert Už jsme doma na parníku 6. 7. 1985 a původní šestičlennou sestavu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
