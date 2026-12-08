@@ -2539,3 +2539,149 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
 - Nothgard – oficiální biografie:
   - https://www.nothgardofficial.com/about
 - Plzeňská hudba výslovně uvádí, že je informačním archivem, nikoli pořadatelem; u jednotlivých koncertů dále hledat plakáty a dobové potvrzení, pokud je potřeba zvýšit jistotu.
+
+
+## Audit plzeňských venue – Rock Star, Sport Bar Patriot a Na Lazarce (2010–2020)
+
+### Pramen
+- Zdrojem jsou místní koncertní archivy Plzeňská hudba a samostatný koncertní přehled kapely S.A.S. Web Plzeňská hudba výslovně upozorňuje, že akce pouze eviduje a není jejich pořadatelem; položky proto mají status sekundární event-level evidence.
+- Již existující eventy se neopakují: **Rock Star 24. 3. 2012** (event 000023), **Sport Bar Patriot 22. 10. 2010** (E!E + S.A.S. + SPS) a **Na Lazarce 17. 12. 2016** (event 000017). Ostatní položky níže zatím v eventové struktuře nebyly nalezeny.
+
+### Rock Star, Stříbro – nově nalezené koncerty
+
+**2010**
+- 24. 7. 20:00 – Pornografic girl + Ragulin gang + Revolever + Rocka Rolla + SPZ 06-05.
+- 6. 8. 20:00 – MikeyBand.
+- 20. 8. 21:00 – Bit-A-Nail + Canaima.
+- 11. 9. 20:00 – Genetická chyba + Radikální Výraz + S.A.S. + Soukromey pozemek.
+- 18. 9. 21:00 – Pornografic girl + The Contact.
+- 25. 9. 20:00 – Baba Hed.
+- 2. 10. 17:00 – Baba Hed + Bit-A-Nail + Ragulin gang + Rocka Rolla.
+- 16. 10. 21:00 – Revolever.
+- 23. 10. 20:00 – Ape Town + Avidity for... + Bit-A-Nail + Y?.
+- 29. 10. 21:00 – Abused + BroumBand + Martyrium Christi.
+- 13. 11. 20:00 – Mastaba + Revolever.
+- 20. 11. 20:00 – Chuť + Pillow Fight + Without Happy Yesterday + Y?.
+- 27. 11. 20:00 – Heart Attack + No-Quest + TraiTor + Unnamed punk project.
+- 4. 12. 20:00 – Bit-A-Nail + Concrete + Kecka a Pecka na Planetě Fantazie + Skavare (2 roky Bit-A-Nail).
+- 11. 12. 20:00 – Grande Tete + Ocho Ríos + Skavare.
+- 31. 12. 20:00 – Ragulin gang.
+
+**2011**
+- 21. 1. 20:00 – Ape Town + Skavare + Wan Men Sonk.
+- 5. 2. 20:00 – Bunch Up + Kool-Aid + Solitudes.
+- 11. 2. 20:00 – Starý psi.
+- 19. 2. 20:00 – Keep Panic + Memphis + Pornografic girl.
+- 25. 2. 20:00 – Bída band (10 let kapely).
+- 26. 2. 20:00 – Bit-A-Nail + Creyden + Y?.
+- 5. 3. 20:00 – Ragulin gang + Rocka Rolla.
+- 11. 3. 20:00 – Neserm!tu + Pornografic girl + Positive Mind + Project'76 + The Critters + Vipýchaná fčela.
+- 12. 3. 20:00 – Avidity for... + Gate of Illusions + TraiTor.
+- 18. 3. 21:00 – Funus band + Keep Panic + Paheyl.
+- 25. 3. 20:00 – Gang Sinatra + Last Crackers + The Contact.
+- 26. 3. 20:30 – Jedubaby + Rocka Rolla.
+- 1. 4. 20:00 – Pillow Fight + Pornografic girl + The Roads.
+- 8. 4. 20:00 – Skavare + Underfloor.
+- 22. 4. 20:00 – Chrochtátor + Neurotic Machinery + Paraschutist + Securitate.
+- 23. 4. 18:00 – Kecka a Pecka na Planetě Fantazie + Mastnej flek + Rocka Rolla + SPZ 06-05 + Y?.
+- 29. 4. 19:00 – Animal Hate + Bit-A-Nail + Heart Attack + Interitus.
+- 7. 5. 20:00 – Calwerra + Divoký kníry + High Five (premiéra Divokých knírů).
+- 13. 5. 19:00 – BroumBand + S.A.S. + The Average + Treska + zakázanÝovoce.
+- 14. 5. 20:00 – Ape Town + Bit-A-Nail + Rocka Rolla.
+- 20. 5. 20:00 – Adult Misery (AM) + Epik Fajl + Keep Panic.
+- 27. 5. 20:00 – Last Crackers + NiceLand + Pillow Fight + Pornografic girl (1. narozeniny klubu).
+- 28. 5. 20:00 – Divoký kníry + FiHa + The Contact.
+- 10. 6. 18:30 – Abused + Coward + Ragulin gang + Y?.
+- 17. 6. 20:00 – A Banquet + Substance.
+- 15. 7. 20:00 – archivní položka bez uvedeného lineupu; ponechat jako event lead, bill neznámý.
+- 22. 7. 20:00 – Odyssea forever.
+- 13. 8. 21:00 – archivní položka bez uvedeného lineupu; event lead.
+- 9. 9. 20:00 – Divoký kníry + Y? (unplugged).
+- 10. 9. 20:00 – Ex-Experiment Karla Kopejtka.
+- 17. 9. 21:00 – Odyssea forever + Ragulin gang.
+- 24. 9. 19:30 – Bit-A-Nail + Dymytry + Heart Attack.
+- 30. 9. 20:00 – Ape Town + High Five + Wan Men Sonk.
+- 1. 10. 20:00 – Epik Fajl + Faces are Fiction + Last Crackers.
+- 8. 10. 21:00 – Regenerace + Rocka Rolla.
+- 14. 10. 20:00 – Kapišto + Skavare + Y?.
+- 21. 10. 20:00 – Bit-A-Nail + Creyden + Gate of Illusions.
+- 29. 10. 19:00 – Los Pedofilos + Podfuck + SPZ 06-05.
+- 12. 11. 18:00 – Apple Juice + Falešný obvinění + Neserm!tu + Pilsner Oiquell + Plexis + S.A.S. + SPZ 06-05.
+- 18. 11. 21:00 – Mastnej flek.
+- 26. 11. 20:30 – Genetická chyba + Vipýchaná fčela + Zputnik.
+- 3. 12. 20:00 – Bára Zemanová & Band + Bit-A-Nail + Coward + Reasons.
+- 9. 12. 21:00 – Bonebroke + Pillow Fight.
+- 17. 12. 21:00 – Friday + Y?.
+
+**2012**
+- 11. 2. 20:00 – BroumBand + Friday + The Aprill + Y?.
+- 18. 2. 19:00 – Ragulin gang + Rocka Rolla + Skavare.
+- 25. 2. 20:00 – Call Tracy + Odklon + SPZ 06-05 + The Road to Happiness.
+- 17. 3. 20:00 – Bída band.
+- 24. 3. 20:00 – Dilemma In Cinema + Totální nasazení + Vipýchaná fčela + zakázanÝovoce (již uložený event 000023, neopakovat).
+- 31. 3. 21:00 – Extra Band revival.
+- 7. 4. 20:00 – Coda + MayDay.
+- 14. 4. 20:00 – Blackmailers + Hovado + Promises.
+- 20. 4. 20:00 – Abused + Concrete + NeoSound + Otherparts.
+- 21. 4. 21:00 – Faces are Fiction + Last Crackers + Monroe.
+- 27. 4. 20:00 – Bit-A-Nail + Coward + Interloud (20 let Coward, křest CD).
+- 5. 5. 18:00 – Genetická chyba + Košutka Hills + Oběti doby + Provokace bez legrace + S.V.Z. + SPZ 06-05 (benefiční koncert pro Dášenku).
+- 19. 5. 21:30 – Grande Tete + Y?.
+- 26. 5. 20:00 – A.F.T. Masive sound.
+- 2. 6. 20:00 – MayDay + Revolever + Rocka Rolla (2. narozeniny klubu).
+- 23. 6. 21:00 – Ortel.
+- 28. 7. 20:00 – Last Crackers + The Aprill.
+- 8. 9. 20:00 – Bit-A-Nail + Mastnej flek + Ragulin gang.
+- 15. 9. 21:00 – Extra Band revival.
+- 22. 9. 21:00 – Aneurysm + Fox Tail Rockets + The Aprill.
+- 28. 9. 21:00 – Coda.
+- 29. 9. 20:30 – Rimortis.
+- 6. 10. 21:00 – Bára Zemanová & Band + Bit-A-Nail + Y?.
+- 13. 10. 21:00 – Anakonda Benda.
+- 2. 11. 20:00 – At8onthepingpongtable + Birds & Wolves + Last Crackers + This Night Draws The End.
+- 10. 11. 19:30 – Dementor + Fortis Natura + Hetzer + Neron.
+
+### Festivaly v Rock Star, Stříbro
+- 28.–29. 8. 2010 – 12. Divočák fest.
+- 19.–20. 11. 2010 – Anti komunist fest II.
+- 27.–28. 8. 2011 – Divočák fest 13.
+- 19.–20. 10. 2012 – Divočák fest 14.
+- 17.–18. 11. 2012 – Jsme v hajzlu fest vol. 2.
+- Festivaly evidovat jako samostatné eventy/series podle skutečné struktury programu; neplést s jednotlivými klubovými koncerty.
+
+### Sport Bar Patriot, Domažlice
+- 8. 10. 2010 20:30 – 4Spirits + Aneurysm + Minute of Fame + TraiTor.
+- 22. 10. 2010 21:00 – E!E + S.A.S. + SPS; tento event již v K&F existuje, neopakovat.
+
+### Na Lazarce, Nýřany – koncerty z archivu S.A.S.
+- 26. 3. 2011 19:00 – Bijolit + Košutka Hills + Neparkovat vjezd + Oběti doby + S.A.S. + UHO 13 (10 let S.A.S.).
+- 10. 9. 2011 21:00 – Neparkovat vjezd + Oběti doby + S.A.S.
+- 19. 11. 2011 19:00 – Bijolit + Oběti doby + S.A.S. + UHO 13.
+- 17. 12. 2011 20:00 – Oběti doby + S.A.S. + Sociální teror + Trest smrti.
+- 17. 2. 2012 20:00 – 3:2 pro MH + Já ještě nevim + Oběti doby + S.A.S.
+- 18. 5. 2012 20:00 – Glejt + Nothing To Me + Oběti doby + S.A.S. + S.N.A.D.
+- 21. 9. 2012 20:00 – Bijolit + Inseminační stanice + Neparkovat vjezd + Oběti doby + S.A.S. + S.V.Z.
+- 23. 11. 2012 20:00 – Oběti doby + Qýchodu + S.A.S. + Vision Days.
+- 23. 9. 2017 20:00 – Cela pro Klárku + Košutka Hills + S.A.S. + T.B.N. + Zatrest.
+- 24. 11. 2017 19:00 – Flaška visočini + Presumpce neviny + S.A.S. + Stone Leek + Zputnik.
+- 19. 5. 2018 17:00 – Plesnivý fazole + Presumpce neviny + S.A.S. + Zaseklý stroje + Zreslej řetěs.
+- 17. 12. 2016 20:00 – Čertůf punk + S.A.S. + Stamp Out System + Šanov 1 + T.B.N.; event 000017 již existuje, neopakovat.
+- Pozor na podobné položky z téhož archivu v lokalitě Pankrác u Nýřan – hostinec: nejde o venue Na Lazarce a neslučovat je.
+
+### Zahraniční identity k ověření
+- **Tagada Jones** – Francie; 2. 9. 2011 Neutral.
+- **Adam Bomb** – USA; 16. 3. a 2. 11. 2011 Watt.
+- **The Cute Lepers** – USA (Seattle); 2. 6. 2011 Watt.
+- **Nothgard** – Německo; 22. 3. 2012 Watt.
+- **The Picturebooks** – německá rocková skupina; 30. 11. 2010 Watt.
+- **Drugsmokkel + Kezus Krijst** – pravděpodobně nizozemské punkové skupiny; přesnou identitu obou účinkujících ověřit před definitivní normalizací.
+- **Pellethead** – 3. 4. 2011 Watt; identita a stát původu zatím neuzavřeny.
+
+### Zdroje
+- Rock Star, Stříbro – koncertní archiv:
+  - https://plzenskahudba.cz/mista.php?detail=171
+- Sport Bar Patriot, Domažlice – koncertní archiv:
+  - https://plzenskahudba.cz/mista.php?detail=593
+- S.A.S. – koncertní archiv s položkami Na Lazarce:
+  - https://plzenskahudba.cz/kapely.php?detail=65
+- Plzeňská hudba výslovně uvádí, že není pořadatelem akcí; archiv je sekundární zdroj a u vybraných eventů je třeba dohledat plakáty, kapelní archivy nebo pořadatelské záznamy.
