@@ -1,0 +1,120 @@
+{
+  "id": "000134",
+  "name": "První vystoupení E!E – okolí Písku (přesná lokalita neznámá)",
+  "datum_od": "1988-xx-xx",
+  "datum_do": "1988-xx-xx",
+  "country": "CZ",
+  "venue_id": null,
+  "band_ids": [
+    "000044"
+  ],
+  "tour_id": null,
+  "city": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Rozhovor: E!E – OBYČEJNÍ POSEROVÉ (květen 1990)",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=1111&record=9500",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Členové E!E uvádějí, že jejich úplně první vystoupení se konalo někde za Pískem. Přesné místo ani datum rozhovor neuvádí."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Rok 1988 je odvozen z přibližného odstupu asi půl roku od vzniku kapely na podzim 1987; přesné datum není doloženo."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
