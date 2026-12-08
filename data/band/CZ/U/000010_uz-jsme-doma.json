@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-08",
       "type": "encyclopedia_entry",
       "notes": "Vznik z A.S.P., spoluzakladatelé a koncertní premiéra na punkovém parníku na Vltavě v létě 1985; pozdější příchod Miroslava Wanka a Romka Hanzlíka."
+    },
+    {
+      "id": "S3",
+      "title": "Plexis P.M. 1984–85",
+      "publisher": "DWD.cz",
+      "url": "https://www.dwd.cz/article/plexis-p-m-1984-85",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Uvádí přesné datum Hudebního parníku Vltava 6. 7. 1985; v kombinaci s oficiální historií UJD potvrzuje datum koncertní premiéry."
     }
   ],
   "field_verification": {
@@ -82,7 +91,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -103,7 +113,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/email": {
