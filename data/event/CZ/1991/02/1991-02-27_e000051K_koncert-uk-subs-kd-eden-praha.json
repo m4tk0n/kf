@@ -1,0 +1,124 @@
+{
+  "id": "e000051K",
+  "name": "Koncert UK Subs – KD Eden, Praha",
+  "datum_od": "1991-02-27",
+  "datum_do": "1991-02-27",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000010K",
+  "band_ids": [
+    "b000026U"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "UK Subs – Praha 27. 2. 1991",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/concerts/uk-subs-5be2a767-7d89-48bc-b4bb-bbee3ae79ec0",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Záznam uvádí UK Subs, datum 27. 2. 1991, KD Eden a Prahu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1991-02-27",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Záznam uvádí přesný den a venue."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
