@@ -16,7 +16,7 @@
   "description": "Slovenská punková kapela z Bratislavy, založená v roce 1987 z bývalých členů skupin KOTA 22 a DITURVIT. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladé rozlety. Některé texty neprošly tehdejším schvalováním kulturní komisí. Poslední koncert před listopadem 1989 odehrála na internátu Mladá garda společně s polskou skupinou Armia. V říjnu 1989 nahrála první demo ve studiu Opus; podle dostupného profilu nebylo tehdy oficiálně vydáno.",
   "rok-od": 1987,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "1988-xx-xx",
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -47,6 +47,24 @@
       "accessed_at": "2026-12-08",
       "type": "artist_profile",
       "notes": "Uvádí vznik v Bratislavě z bývalých členů KOTA 22 a DITURVIT a potvrzuje první koncert v Muko klubu v létě 1988."
+    },
+    {
+      "id": "S4",
+      "title": "Lord Alex – Bratislava",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapela/lord-alex/",
+      "accessed_at": "2026-12-08",
+      "type": "punk_scene_archive",
+      "notes": "Dokládá, že Lord Alex působil na bratislavské punkové scéně v době prvního koncertu Davové psychózy."
+    },
+    {
+      "id": "S5",
+      "title": "Mladé rozlety – Bratislava",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapela/mlade-rozlety/",
+      "accessed_at": "2026-12-08",
+      "type": "punk_scene_archive",
+      "notes": "Dokládá souběžnou koncertní činnost Mladých rozletů v Bratislavě v roce 1988."
     }
   ],
   "field_verification": {
@@ -122,8 +140,10 @@
       "source_ids": []
     },
     "/prvni koncert": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/email": {
       "verified": false,
@@ -148,6 +168,16 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     }
   }
