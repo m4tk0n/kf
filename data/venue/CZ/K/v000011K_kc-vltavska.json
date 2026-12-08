@@ -1,0 +1,82 @@
+{
+  "id": "v000011K",
+  "name": "KC Vltavská",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Kulturní centrum Vltavská v Praze, kde 4. června 1991 vystoupili The Exploited.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "KC Vltavská – koncertní historie 1991",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/venues/kc-vltavska?year=1991",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Záznam uvádí The Exploited v KC Vltavská dne 4. 6. 1991."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
