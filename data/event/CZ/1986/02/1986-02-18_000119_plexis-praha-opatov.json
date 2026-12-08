@@ -5,7 +5,7 @@
   "datum_do": "1986-02-18",
   "country": "CZ",
   "city": "Praha",
-  "venue_id": null,
+  "venue_id": "000013",
   "band_ids": [
     "000069",
     "000068"
@@ -68,8 +68,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
