@@ -1,0 +1,285 @@
+{
+  "id": "b000044E",
+  "name": "Extip",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": "https://extipofficial.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská punková skupina navazující na formaci Tip, jejíž počátky sahají do roku 1979. Pod názvem Ex-Tip začala v roce 1981 koncertovat s vlastním repertoárem a patřila k prvním koncertně aktivním punkovým kapelám na Slovensku. Projekt Punk uvádí období činnosti 1981–1985 a obnovení v roce 1988. Mezi významné členy patřili Miki Mikuška, Sveťo Korbeľ a Ozi; Korbeľ a Ozi později působili v Zóně A.",
+  "rok-od": 1981,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1983,
+      "nazev": "Demo",
+      "nosic": "MC (demo)"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Praha Live",
+      "nosic": "MC (live)"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Pekný, škaredý deň",
+      "nosic": "album"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Demo",
+      "nosic": "MC (demo)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Extip",
+      "publisher": "Projekt Punk – Encyklopedie československé alternativní scény 1968–1993",
+      "url": "https://www.projektpunk.cz/online/Extip",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Uvádí Bratislavu, období 1981–1985 a 1988–dosud a doložené nahrávky."
+    },
+    {
+      "id": "S2",
+      "title": "Nová stará doba s Ex-tipem",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=11343",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Rozhovor s Miki Mikuškou; popisuje bratislavský punkový Ex-Tip a jeho historii."
+    },
+    {
+      "id": "S3",
+      "title": "ZÓNA A",
+      "publisher": "Zóna A (official website)",
+      "url": "https://zonaa.sk/CLANKY/clanok24.html",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Peter Schredl uvádí ExTip jako první kapelu, která podle jeho vzpomínky odehrála punkový koncert v Bratislavě, přibližně v roce 1981; zmiňuje bývalé členy Ex Tip v Zóně A."
+    },
+    {
+      "id": "S4",
+      "title": "Extip Official",
+      "publisher": "Extip",
+      "url": "https://extipofficial.com/",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_website",
+      "notes": "Oficiální web kapely; uvádí historii počátků jako Tip v roce 1979, přejmenování na Ex-Tip v roce 1981 a vlastní repertoár."
+    },
+    {
+      "id": "S5",
+      "title": "Sveťo Korbeľ: Sme generácia, ktorá schytala drogy naplno...",
+      "publisher": "Denník N",
+      "url": "https://dennikn.sk/947016/sveto-korbel-keby-som-dnes-nemal-spievat-o-vsetkom-cim-uz-nezijem-nespievam-takmer-nic/",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Sveťo Korbeľ popisuje styl Ex-Tipu a původ skladby, kterou hráli s Ex-Tipem od roku 1981."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
