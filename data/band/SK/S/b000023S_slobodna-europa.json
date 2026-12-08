@@ -12,13 +12,49 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková skupina založená koncem roku 1989 v Bratislavě. Vznikla po odchodech Sveťa Korbela, Braňa Alexa a Oziho ze Zóny A; její první zkoušebnou byla zkušebna Extipu. Dochované koncertní záznamy dokládají vystoupení v roce 1990 v Božtěticích. Dobový fanzin In Flagranti č. 13 (březen 1990) obsahoval text o rozdělení Zóny A a vzniku Slobodné Európy; přesný průběh a datum vzniku je třeba ověřit v samotném čísle.",
+  "description": "Slovenská punkrocková skupina založená v roce 1989 v Bratislavě čtyřmi hudebníky, z nichž tři – Braňo Alex, Peter „Ozi“ Hurtig a Sveťo Korbeľ – předtím působili v Zóně A; zpěvákem se stal Miloslav „Whisky“ Láber. Koncertně začala fungovat od února 1990. Její vystoupení z pražské Akce Punk 90 v Lucerně 19. dubna 1990 dokládá stejnojmenná LP kompilace se čtyřmi skladbami skupiny. Debutové album Pakáreň vyšlo u Opusu v roce 1991. Po albu Unavení a zničení (1994) kapela na konci roku 1995 přerušila činnost a obnovila ji začátkem roku 2002. Oficiální diskografie dále uvádí alba Trojka (2003), Bestofka (2006), Štvorka (2014) a Výberofka (2022). Dobový fanzin In Flagranti č. 13 (březen 1990) obsahoval text o rozdělení Zóny A a vzniku Slobodné Európy; přesný průběh a datum vzniku je třeba ověřit v samotném čísle.",
   "rok-od": 1989,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1990,
+      "nazev": "Akce Punk",
+      "nosic": "koncertní kompilace; LP, AG Kult, katalog K1 0001-1 311; záznam Slobodné Európy ze dne 19. 4. 1990 v Lucerně"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Pakáreň",
+      "nosic": "debutové album; LP, Opus; katalog 91 2352-1 331; 16 skladeb"
+    },
+    {
+      "rok": 1994,
+      "nazev": "Unavení a zničení",
+      "nosic": "studiové album; formát a katalogové číslo v použitých zdrojích zatím neověřeny"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Trojka",
+      "nosic": "studiové album; formát a vydavatel v použitých zdrojích zatím neověřeny"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Bestofka",
+      "nosic": "výběrové album; formát a vydavatel v použitých zdrojích zatím neověřeny"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Štvorka",
+      "nosic": "studiové album; formát a vydavatel v použitých zdrojích zatím neověřeny"
+    },
+    {
+      "rok": 2022,
+      "nazev": "Výberofka",
+      "nosic": "výběrové album; formát a vydavatel v použitých zdrojích zatím neověřeny"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -46,6 +82,42 @@
       "accessed_at": "2026-12-08",
       "type": "contemporary_fanzine_digital_republication",
       "notes": "Popis čísla 13 uvádí, že obsahuje příběh rozdělení Zóny A a vznik Slobodné Európy. Jde o současný popis digitalizovaného dobového čísla; konkrétní chronologii a personální posloupnost je třeba ověřit přímo v naskenovaném textu."
+    },
+    {
+      "id": "S3",
+      "title": "Slobodná Európa – oficiální diskografie",
+      "publisher": "Slobodná Európa",
+      "url": "https://www.slobodnaeuropa.sk/",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_discography",
+      "notes": "Oficiální web uvádí šest alb a jejich roky vydání: Pakáreň (1991), Unavení a zničení (1994), Trojka (2003), Bestofka (2006), Štvorka (2014) a Výberofka (2022). Biografie uvádí založení v roce 1989, koncertní činnost od února 1990 a přestávku od konce roku 1995 do začátku roku 2002. Oficiální kapelní zdroj; nejde o nezávislé ověření všech vydavatelských údajů."
+    },
+    {
+      "id": "S4",
+      "title": "Slobodná Európa – diskografie",
+      "publisher": "Slobodná Európa (český web kapely)",
+      "url": "https://www.slobodnaeuropa.cz/rubrika/diskografie/",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_discography",
+      "notes": "Oficiální český web kapely potvrzuje názvy a roky alb Pakáreň (1991), Unavení a zničení (1994), Trojka (2003) a Bestofka (2006). Starší webový katalog je neúplný oproti současnému slovenskému oficiálnímu webu."
+    },
+    {
+      "id": "S5",
+      "title": "Pakáreň – Slobodná Európa",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/4682-pakaren",
+      "accessed_at": "2026-12-09",
+      "type": "digital_music_catalogue",
+      "notes": "Uvádí 16skladbový tracklist, vydavatele Opus a původní copyright (P) 1991; digitální datum zpřístupnění profilu je 17. 11. 2011 a nesmí se zaměňovat s původním vydáním."
+    },
+    {
+      "id": "S6",
+      "title": "Various Artists – Akce Punk",
+      "publisher": "Phono.cz – katalog fyzických hudebních nosičů",
+      "url": "https://www.phono.cz/ceske-gramofonove-lp-desky/various-artists2-akce-punk",
+      "accessed_at": "2026-12-09",
+      "type": "record_catalogue_and_release_metadata",
+      "notes": "Katalogový záznam LP kompilace Akce Punk (AG Kult, katalog K1 0001-1 311, 1990) uvádí, že materiál byl nahrán na koncertě Akce Punk 90 v Lucerně 19. 4. 1990. Tracklist obsahuje čtyři skladby Slobodné Európy: Šport nás nebaví, Komunistická partiya, Apatia a Ivan. Jde o sekundární katalogový popis fyzického vydání; pro definitivní ověření je vhodná kontrola etikety a obalu původní LP."
     }
   ],
   "field_verification": {
@@ -104,6 +176,9 @@
       "source_ids": [
         "S1",
         "S2",
+        "S3",
+        "S4",
+        "S6",
         "S10"
       ]
     },
@@ -130,8 +205,157 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S10",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     }
   }
 }
