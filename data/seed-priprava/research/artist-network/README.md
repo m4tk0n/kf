@@ -860,3 +860,93 @@ Oficiální koncertní archiv MCH uvádí:
 ### Metodická poznámka k mezinárodní chronologii
 - MCH Band / Mikoláš Chadima používal v různých obdobích několik projektových identit: MCH Band, MCH, MCH & Pavel Fajt, hostování s J. J. Neduhou / The Rock & Jokes Extempore Band. Každý zahraniční event musí nést skutečný projekt/performer label uvedený ve zdroji; nelze všechny koncerty Chadimy automaticky přiřadit MCH Bandu.
 - Koncertní archiv je retrospektivní primární kapelní evidence, fotoarchiv poskytuje event-specific vizuální oporu pro vybrané akce a rozhovor účastníka může nezávisle potvrdit trasu; tyto typy důkazů se v poznámkách rozlišují.
+
+
+## Nový checkpoint – Praha 1989: Konfrontace, zahraniční kapely a přesnější zahraniční stopy CZ/SK skupin
+
+### 11. 6. 1989 – Junior klub Na Chmelnici, Praha: Rozmazané děti + Opozicia (Polsko)
+- Historický program Junior klubu uvádí 11. 6. 1989 v 18:30 koncert Rozmazaných dětí a polské skupiny Opozicia (v programu psáno „Opozicia /PL“).
+- Jde o konkrétní československé vystoupení zahraniční kapely a zároveň o spoluúčinkování domácí skupiny.
+- Zatím jde o retrospektivně zveřejněný klubový program, nikoli o dobovou fotografii nebo report po koncertě. Ověřit dobový plakát, fanzin a polské prameny; ověřit také, zda „Opozicia“ je přesný dobový název, nebo přepis/variantní zápis jména slovenské či polské skupiny.
+- Zdroj: https://www.palacakropolis.cz/work/29698?hc_index=6&no=98
+
+### 17. 6. 1989 – Praha, zimní stadion Slavia IPS: Konfrontace I
+- Oficiální historický program Junior klubu uvádí **17. 6. 1989, 18:30, ZS Slavia Praha**:
+  - Garáž (ČSSR)
+  - The Blech (NSR)
+  - Půlnoc (ČSSR)
+  - Copernicus (PL/US – takto označeno v programu).
+- Program výslovně popisuje akci jako první koncert z řady klubových a halových koncertů připravovaných Junior klubem s účastí zahraničních umělců.
+- Dobový samizdat *Za 2 piva* 1989/60 obsahuje reportáž, která potvrzuje konání akce 17. června v hale Zimního stadionu Slavie IPS a účast Půlnoci, Garáže, The Blech (NSR) a Copernicus (USA). Rozdíl v národnostním označení Copernicus (program PL/US vs. reportáž USA) ponechat jako pramenný rozpor, nikoli sjednocovat.
+- Další event-specific doklad: vydání Půlnoc – Kniha noci uvádí nahrávky „Konfrontace“ z 17. 6. 1989; tím se potvrzuje, že Půlnoc na akci skutečně hrála.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/29690?event=31683&hc_index=6&no=98
+  - https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1989_60_ocr.pdf#page=15
+  - https://www.guerilla.cz/?id=82&s=cd
+- Poznámka: samizdatová reportáž je dobový nezávislý pramen. V jejím textu jsou podrobně líčeny organizační problémy a nebezpečné tlačení davu před vstupem; tyto okolnosti nemění potvrzení účasti kapel.
+
+### 18. 6. 1989 – Praha, Junior klub Na Chmelnici: Konfrontace I – day after
+- Oficiální historický program Junior klubu uvádí 18. 6. 1989 v 18:30 pokračování akce „Konfrontace I – day after“ s kapelami **The Blech (NSR) a Copernicus (PL/US)**.
+- Jde o samostatnou událost následující den po halové akci 17. 6.; neslučovat oba dny do jednoho eventu.
+- Zatím klubový retrospektivní program; samostatný dobový report nebo fotografie konkrétně z 18. 6. nebyly dohledány.
+- Zdroj: https://www.palacakropolis.cz/work/29690?event=31683&hc_index=6&no=98
+
+### 28. 11. 1989 – Praha, Junior klub Na Chmelnici: Konfrontace 2
+- Historický program Junior klubu uvádí **28. 11. 1989, 19:30**, koncert „Konfrontace 2“: **The Blech + Blurt + Dunaj**.
+- Archiv koncertní historie Dunaje rovněž uvádí 28. 11. 1989 „The Blech / Blurt / Dunaj Konfrontace 2/1“ v JK Chmelnice.
+- Zatím jsou k dispozici dva retrospektivní eventové záznamy; nezávislý dobový plakát či report konkrétního večera zůstává cílem dalšího pátrání.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/35382?hc_index=6&no=98
+  - https://www.concertarchives.org/bands/dunaj
+
+### 29. 11. 1989 – Praha, Junior klub Na Chmelnici: Konfrontace 2
+- Druhý samostatný koncert stejné trojice **The Blech + Blurt + Dunaj**, v programu 29. 11. 1989 v 18:00 a 20:30.
+- Koncertní historie Dunaje eviduje 29. 11. položku „Konfrontace 2/2“ v JK Chmelnice.
+- Dva časové sloty téhož dne nepovažovat automaticky za dvě samostatné události; jde zatím o jeden event se dvěma programovými časy.
+- Zdroje:
+  - https://www.palacakropolis.cz/work/35382?hc_index=6&no=98
+  - https://www.concertarchives.org/bands/dunaj
+
+### Zahraniční vystoupení F.P.B. – Jarocin 1985
+- Česká televize v encyklopedii Bigbít uvádí, že teplické trio F.P.B. (Miroslav Wanek, Milan Nový, Romek Hanzlík) vyjelo v roce **1985 ilegálně na festival do polského Jarocina** a hrálo před publikem přes osm tisíc lidí.
+- Dobový festivalový rozsah Jarocin ’85 byl 13.–17. 8. 1985; akademická polská studie potvrzuje termín festivalu, ale neuvádí konkrétní den vystoupení F.P.B.
+- Pro K&F zatím evidovat jako event s datovým rozsahem festivalu 13.–17. 8. 1985 a neznámým dnem vystoupení; nevymýšlet přesný den.
+- Zdroje:
+  - https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/118-f-p-b/
+  - https://czasopisma.ujd.edu.pl/index.php/EM/pl/article/download/570/472/895
+  - https://www.wbc.poznan.pl/Content/332827/PDF/Segregator31.pdf
+
+### F.P.B. – další zahraniční koncertní stopa ve východním Berlíně
+- ČT Bigbít uvádí, že pozdější sestava F.P.B. s Radovanem Uhlířem a Kamilem Krůtou odehrála během osmi měsíců přibližně čtyřicet koncertů a několikrát vystoupila ve východním Berlíně.
+- Konkrétní data, místa a názvy klubů nejsou uvedeny. Zatím pouze výzkumná stopa, nikoli eventy.
+- Zdroj: https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/118-f-p-b/
+
+### Už jsme doma – první zahraniční koncerty 1990 a další evropské země
+- V rozhovoru s manažerem a bývalým kytaristou Romekem Hanzlíkem (UNI, 11/2010) je výslovně uvedeno, že Už jsme doma začali jezdit do Německa v roce **1990**; první zahraniční výjezd UJD tvořily **tři koncerty někde kolem Erfurtu**.
+- Hanzlík uvádí, že se později záběr rozšířil z Německa také do Francie, Nizozemska a Švýcarska.
+- Radio Prague International v rozhovoru s Miroslavem Wankem potvrzuje první zahraniční turné do Německa a pozdější rozšíření na Nizozemsko, Belgii, Francii, Itálii a Rakousko; rozhovor ale neurčuje jednotlivé termíny a místa.
+- Tyto údaje nejsou event-level data. Založit výzkumné leady „UJD – první tři koncerty kolem Erfurtu, 1990“ a „UJD – evropské turné, země bez jednotlivých dat“; nevytvářet jednotlivé koncerty bez další evidence.
+- Zdroje:
+  - https://www.magazinuni.cz/hudba/25-let-uz-jsme-doma/
+  - https://deutsch.radio.cz/zu-hause-der-welt-uz-jsme-doma-wuerden-gern-mehr-durch-deutschland-touren-8858610
+
+### Šanov 1 – zahraniční koncerty 1987–1989
+- ČT Bigbít potvrzuje, že Šanov 1 odehrál zahraniční koncerty v **polském Zhořelci (Zgorzelec)** a **Berlíně**; profil kapely dále uvádí festivalové účasti v Berlíně a Polsku a vystoupení na listopadovém setkání československé nezávislé kultury ve Wrocławi v roce 1989.
+- Wrocławská akce je konkrétně časově ukotvena na listopad 1989; souvislost s festivalem nezávislé československé kultury a MCH Bandem je doložena i samostatnými prameny. Zhořelec a berlínské koncerty zatím bez přesného data.
+- Zdroje:
+  - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2616-sanov-1
+  - https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2616-sanov-1/
+
+### Psí vojáci – zahraniční koncerty od roku 1990
+- Retrospektivní chronologie na Rockboardu uvádí, že Psí vojáci začali v roce **1990** koncertovat v zahraničí: Budapešť, Vídeň, Delft (Nizozemsko), Belgie a Francie.
+- V roce **1991** uvádí také Linz (Rakousko) a Berlín (Německo); v roce **1992** Budapešť a Vídeň.
+- Rozhovor s Filipem Topolem publikovaný na nizozemském kulturním webu Donau potvrzuje, že v roce 1990 Psí vojáci vystoupili v Delftu v rámci společného výjezdu přibližně patnácti lidí z různých kapel, kteří hráli na několika místech.
+- Konkrétní datum a venue v Delftu nejsou v rozhovoru uvedeny. Jde o nezávislé účastnické potvrzení města a roku, ne o přesný event.
+- Zdroje:
+  - https://rockboard.cz/profil.php?gid=1873
+  - https://www.donaustroom.eu/innerlijk-ben-ik-altijd-vrij-geweest/
+- Další výzkum: dohledat nizozemský pořadatelský archiv výjezdu do Delftu, účastnické kapely a místa; dále ověřit maďarské, rakouské, belgické a francouzské termíny.
+
+### Metodická poznámka
+- Klubový historický program Paláce Akropolis je retrospektivní archivní pramen, nikoli automaticky dobový plakát. U akcí s další dobovou oporou (např. Konfrontace 17. 6. 1989) je třeba tuto nezávislou evidenci uvést odděleně.
+- U zahraničních cest UJD, Šanova 1 a Psích vojáků jsou v této dávce některé údaje pouze zeměpisnými/časovými leady. Nezakládat z nich přesně datované koncerty bez dalšího pramene.
