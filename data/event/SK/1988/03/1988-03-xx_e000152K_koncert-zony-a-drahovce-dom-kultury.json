@@ -7,7 +7,8 @@
   "city": "Drahovce",
   "venue_id": "v000069D",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000045L"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1988-03-xx, Drahovce, Dom kultúry. Archiv uvádí pouze březen 1988; hosté Krach, Bez ladu a skladu, Slniečko a Karpatské chrbáty."
+    },
+    {
+      "id": "S2",
+      "title": "Lord Alex – bio a historie",
+      "publisher": "Bandzone – Lord Alex",
+      "url": "https://bandzone.cz/lordalex?at=info&vc=1",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_biography",
+      "notes": "Kapelní historie uvádí první koncert této sestavy v březnu 1988 v Drahovcích ještě bez názvu; na plakátech byla formace uvedena jako „Veslo a jeho strieľajúce traky“. Později z ní vznikl Lord Alex."
     }
   ],
   "date_claims": [
@@ -118,6 +128,12 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
