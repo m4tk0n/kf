@@ -5,7 +5,7 @@
   "datum_do": "1992-05-01",
   "country": "SK",
   "city": "Bratislava",
-  "venue_id": null,
+  "venue_id": "v000035A",
   "band_ids": [
     "b000022Z"
   ],
@@ -69,8 +69,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
