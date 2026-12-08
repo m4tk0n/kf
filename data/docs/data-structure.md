@@ -6,7 +6,8 @@ Tento dokument zachycuje dosud schválená pravidla ukládání dat K&F. Cesty j
 
 - Entity mají vlastní prefixy a číselné řady: band/účinkující (`b`), event (`e`), venue (`v`) a tour (`t`).
 - Úplné ID má tvar `{prefix}{šestimístné pořadové číslo}{skupinový znak}`. Například `b000107#`.
-- Poslední znak je první znak názvu entity převedený na velké písmeno a normalizovaný bez diakritiky; pokud název začíná číslicí nebo jiným znakem mimo A–Z, použije se `#`.
+- Poslední znak je první znak názvu entity převedený na velké písmeno a normalizovaný bez diakritiky; pokud název začíná číslicí nebo jiným znakem mimo A–Z, použije se `#`. Toto pravidlo platí pro band, event, venue i tour.
+- Příklady: kapela Hrdinové nové fronty `b000001H`, akce začínající slovem Premiéra `e000001P`, místo Lucerna `v000001L`, turné začínající slovem Rock `t000001R`.
 - `000000` je rezervováno pro ukázkový záznam (`example`); i ukázkové ID obsahuje prefix a skupinový znak, například `b000000E`.
 - První běžný záznam každé entity má pořadové číslo `000001`.
 - Úplné ID se ukládá jako řetězec a používá se beze změny v JSON, indexech, názvech souborů i ve všech vzájemných odkazech.
@@ -231,7 +232,7 @@ Zastávky jsou tedy odkazy na event úplná ID, nikoliv přímo na venue. Každ�
 
 Indexové soubory jsou v adresáři `index/`. Obsahují pouze identifikátor a název záznamu; cestu k datovému JSON souboru lze odvodit z pravidel dané entity.
 
-Běžné položky indexů band, event a venue mají tvar:
+Položky indexů band, event a venue mají stejnou strukturu; hodnota `id` vždy obsahuje správný prefix entity a skupinový znak:
 
 ```json
 {
