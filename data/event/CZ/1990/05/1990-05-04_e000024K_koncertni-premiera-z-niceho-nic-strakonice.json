@@ -1,0 +1,124 @@
+{
+  "id": "e000024K",
+  "name": "Koncertní premiéra Z ničeho nic ve Strakonicích",
+  "datum_od": "1990-05-04",
+  "datum_do": "1990-05-04",
+  "country": "CZ",
+  "city": "Strakonice",
+  "venue_id": "v000007S",
+  "band_ids": [
+    "b000015Z"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Z ničeho nic",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5513",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí první koncert 4. května 1990 ve strakonické Sokolovně, jako předkapela blatenské formace Faust."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1990-05-04",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Profil uvádí přesné datum, město, venue i premiérové vystoupení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
