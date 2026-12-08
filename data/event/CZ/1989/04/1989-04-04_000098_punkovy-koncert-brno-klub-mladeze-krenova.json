@@ -7,7 +7,9 @@
   "city": "Brno",
   "venue_id": null,
   "band_ids": [
-    "000073"
+    "000073",
+    "000076",
+    "000077"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
       "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město, místo a další účinkující. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi."
+    },
+    {
+      "id": "S2",
+      "title": "Klub Křenová, komunistická totalita live",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=623&pgf0=0&record=9896&tot0=120",
+      "accessed_at": "2026-12-08",
+      "type": "concert_report",
+      "notes": "Potvrzuje společnou akci začátkem dubna 1989 v klubu Křenová v pořadí Zóna A, Zeměžluč, S.R.K. a Vzor 60."
     }
   ],
   "date_claims": [
@@ -73,13 +84,15 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -116,6 +129,18 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
