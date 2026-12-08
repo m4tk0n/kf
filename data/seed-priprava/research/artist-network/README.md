@@ -622,3 +622,47 @@ The study states that these bands, like Nico and other touring musicians, were p
 - A separate academic thesis describes the earlier Jazz and Rock Centre Na Rokosce as operating in 1973–1977 and documents its earlier association with dramaturg Miloš Čuřík. This raises a venue-identity question: the 1985 “Klub Na Rokosce” may refer to a later venue or successor use of the name, and should not automatically be merged with the 1970s centre or with the Modrý pavilon.
 - Keep the venue string as “Klub Na Rokosce” / “Na Rokosce” according to each source; do not infer a street address or institutional continuity without further evidence.
 - Context source: https://dspace.cuni.cz/bitstream/handle/20.500.11956/39630/130001531.pdf?sequence=1#page=33
+
+
+## MCH Band / 198Four Well?! – expanded 1985 event-level evidence
+
+### Event Z – MCH Band and Vladimír Mišík's band, Hlubočky, 16 March 1985
+- Date: 1985-03-16.
+- Venue: canteen of the Moravia national enterprise (závodní jídelna n. p. Moravia), Hlubočky near Olomouc.
+- Performers: MCH Band / 198Four Well?! and Vladimír Mišík with his band. Do not normalize the latter to Etc... without a source naming that group for this specific date.
+- Vlastimil Marek's retrospective account, reproduced in *UNI*, states that MCH Band played the first half and Vladimír Mišík with his band followed. It describes a few hundred attendees and the unusual shared bill.
+- The MCH Band official archive independently lists the date and venue.
+- Status: confirmed held event with two acts, exact date and venue; Mišík's backing-band identity remains unresolved.
+- Sources:
+  - https://www.magazinuni.cz/hudba/profily-hudba/vlastimil-marek-1981-1987/
+  - https://www.mchband.cz/archiv_koncerty.html
+
+### Event AA – MCH Band as “Pražský host” with Prostor, Tišnov, 6 April 1985
+- Date: 1985-04-06.
+- Venue: Jazz klub Tišnov.
+- Performer: MCH Band / 198Four Well?!, advertised under the cover name “Pražský host”.
+- Co-performer / event host: Prostor.
+- The MCH Band official archive and the *UNI* retrospective give the exact date and venue. Tišnov local press (2010 and 2021 retrospectives) explains that the poster advertised the group as “Pražský host” because naming MCH Band openly risked cancellation; the 2021 account explicitly identifies the event as a Prostor concert with “Pražský host” on the poster.
+- Status: confirmed event; the cover-name mechanism and Prostor association are supported by local retrospective reporting. Locate the original poster if possible.
+- Sources:
+  - https://www.mchband.cz/archiv_koncerty.html
+  - https://www.magazinuni.cz/hudba/eseje-hudba/mch-band-1984-1985/
+  - https://tisnovskenoviny.cz/wp-content/uploads/2022/10/tn_2010_20.pdf#page=4
+  - https://tisnovskenoviny.cz/wp-content/uploads/2021/04/TN11web.pdf#page=28
+
+### Event AB – MCH Band / 198Four Well?!, Chvaletice, 8 June 1985
+- Date: 1985-06-08.
+- Venue: Letní divadlo (summer theatre), Chvaletice.
+- Occasion: final performance / “derniéra” of the 198Four Well?! programme.
+- MCH Band's official concert archive and the *UNI* retrospective independently give date, venue and the fact that this was the programme's final performance.
+- The band's photo archive caption identifies the lineup in a photograph from the event as Jindřich Biskup, Pavel Turnovský, Mikoláš Chadima and Vlasta Marek. Treat this as a photo-captioned lineup; confirm whether it represents the complete performing lineup.
+- Status: confirmed event; lineup supported by the band's own photo archive.
+- Sources:
+  - https://www.mchband.cz/archiv_koncerty.html
+  - https://www.magazinuni.cz/hudba/eseje-hudba/mch-band-1984-1985/
+  - https://www.mchband.cz/mcharchiv.htm
+
+### Cross-event note – 198Four Well?! personnel and aliases
+- Česká televize's Bigbít profile identifies the programme's core quartet as Mikoláš Chadima, Jindřich “Bizon” Biskup, Martin Klapper and Vlasta Marek; it also explains that the group was known among fans as Alfred Startka and used multiple cover titles.
+- For the Chvaletice photo, Pavel Turnovský appears in the caption instead of Martin Klapper. Do not force a single fixed lineup across all 1985 dates; personnel changed and the event-specific photograph is the stronger evidence for that particular date.
+- Source: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2992-mch-band/
