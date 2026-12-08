@@ -1,0 +1,145 @@
+{
+  "id": "e000184L",
+  "name": "První vystoupení Lord Alex – VŠ klub, Bratislava",
+  "datum_od": "1988-08-xx",
+  "datum_do": "1988-08-xx",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "v000076V",
+  "band_ids": [
+    "b000045L"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lord Alex – Bratislava",
+      "publisher": "Databáza slovenského punku / Archív slovenskej punkovej scény",
+      "url": "https://www.databazapunku.sk/kapela/lord-alex/",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí první oficiální vystoupení Lord Alex pod tímto názvem v srpnu 1988 ve VŠ klubu na Konventní ulici v Bratislavě."
+    },
+    {
+      "id": "S2",
+      "title": "Lord Alex – bio a historie",
+      "publisher": "Bandzone – Lord Alex",
+      "url": "https://bandzone.cz/lordalex?at=info&vc=1",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_biography",
+      "notes": "Kapelní historie potvrzuje srpen 1988, VŠ Klub na Konventné a první vystoupení pod názvem Lord Alex."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988-08-xx",
+      "precision": "month",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Oba historické zdroje uvádějí pouze měsíc srpen 1988; přesný den není doložen."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
