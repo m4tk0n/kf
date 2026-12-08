@@ -2740,3 +2740,55 @@ Vlastní chronologie Našrotu a profil České televize umožňují doplnit něk
   - https://www.pametnaroda.cz/cs/wanek-miroslav-1962?clipId=58325
   - https://theses.cz/id/d3d0mo/Krocity_bakalarska_praca.pdf#page=46
   - https://www.headliner.cz/novinky/rozhovor-miroslav-wanek-uz-jsme-doma
+
+
+## Zeměžluč – kontrola převodu potvrzených koncertů do event katalogu (1988–1990)
+
+### Potvrzené koncerty a stav v K&F
+- **17. 6. 1988 – Brno, klub Křenka/Křenová: Zeměžluč + S.R.K. + Insania.**
+  - Bandzone (kapelní profil) uvádí přesný den a lineup; Full Moon v roce 2016 potvrzuje stejnou premiéru a spoluúčinkující. Česká televize nezávisle potvrzuje koncertní premiéru v červnu 1988, avšak bez dne.
+  - V katalogu kapely Zeměžluč je zatím pouze pole prvni koncert s hodnotou 1988-06-xx; v eventové struktuře se samostatný event 17. 6. 1988 při vyhledání podle data nenašel. Jde o kandidáta k založení eventu, nikoli o nový neznámý koncertní nález.
+  - Název místa kolísá mezi „Křenka“ (kapelní zdroje) a „klub Křenová“ (ČT a lokální historické zdroje). Pravděpodobně jde o stejný klub; ponechat zdrojové názvy a propojit na venue Křenová až po kontrole adresy a historického označení.
+  - Zdroje:
+    - https://bandzone.cz/zemezluc?at=info&cd=1
+    - https://www.fullmoonzine.cz/zemezluc-a-resurgo-spolecne-na-turne/
+    - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/
+    - https://portal.ujep.cz/StagPortletsJSR168/PagesDispatcherServlet?pp_destElement=%23ssSouboryStudentuDivId_167&pp_locale=en&pp_nameSpace=G233937&pp_page=souboryStudentuDownloadPage&pp_portlet=souboryStudentuPagesPortlet&soubidno=69430#page=62
+
+- **16. 2. 1989 – Praha, Junior klub Na Chmelnici, 19:30: Zeměžluč + Frontální porucha + „Mal. Náměstí“.**
+  - Přesný den, čas a program uvádí přepis ročního programu Junior klubu Na Chmelnici v bakalářské práci o klubu, tabulka na s. 66 (číslovaný programový záznam 33).
+  - Česká televize uvádí vystoupení Zeměžluče na Chmelnici pouze v únoru 1989; programový přepis tak poskytuje přesnější event-level dataci.
+  - Zachovat archivní podobu „Mal. Náměstí“; může jít o zkrácený nebo chybně přepsaný název, ale bez plakátu nebo dalšího pramene jej nerozepisovat.
+  - V eventové struktuře K&F nebyl při hledání podle data 1989-02-16 nalezen samostatný event. Vytvořit jej při katalogové revizi.
+  - Zdroje:
+    - https://dspace.cuni.cz/bitstream/handle/20.500.11956/103363/130241864.pdf?isAllowed=y&sequence=4#page=66
+    - https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/
+
+- **4. 4. 1989 – Brno, Klub mládeže Křenová: Zóna A + Zeměžluč + S.R.K. + Vzor 60.**
+  - Event 000098 již existuje s přesným datem, venue_id 000014 a účinkujícími. Punk.cz popisuje pořadí vystoupení Zóna A, Zeměžluč, S.R.K. a Vzor 60; oficiální archiv Zóny A dokládá datum a místo.
+  - Nezakládat duplicitu. Upozornění: v eventovém JSON je v band_ids čtveřice skupin, ale pole lineup není vyplněno; při další katalogové revizi doplnit pořadí, pokud schéma a zdroje dovolí.
+  - Zdroje:
+    - https://www.zonaa.sk/koncerty.html
+    - https://www.punk.cz/index.asp?menu=623&pgf0=0&record=9896&tot0=120
+    - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1989/04/1989-04-04_000098_punkovy-koncert-brno-klub-mladeze-krenova.json
+
+- **19. 5. 1989 – Brno-Tuřany: Zóna A + Zeměžluč + S.R.K. + Vzor 60 + Nicota (a další dle dobového reportu).**
+  - Event 000099 již existuje. Oficiální archiv Zóny A uvádí Zeměžluč, S.R.K., Vzor 60 a Nicotu; report Punk.cz doplňuje širší lineup včetně Velkého Problému.
+  - Nezakládat duplicitu. Event má venue_id null; přesné místo v rámci Tuřan zatím není určeno.
+  - Zdroje:
+    - https://www.zonaa.sk/koncerty.html
+    - https://www.punk.cz/index.asp?menu=3&record=10960
+    - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1989/05/1989-05-19_000099_punkovy-koncert-brno-turany.json
+
+- **20. 2. 1990 – Brno-Tuřany: Zóna A + Pidžama Porno + Zeměžluč + Ex Tip.**
+  - Event 000057 již existuje s přesným datem a lineupem. Je to další doložený koncert Zeměžluče, který doplňuje sledování jejího koncertního působení po roce 1989.
+  - Event má venue_id null; v archivu Zóny A je místo uvedeno pouze jako Brno-Tuřany.
+  - Zdroje:
+    - https://www.zonaa.sk/koncerty.html
+    - https://pidzamaporno.pl/press/
+    - https://github.com/m4tk0n/kf/blob/main/data/event/CZ/1990/02/1990-02-20_000057_punkovy-koncert-brno-turany.json
+
+### Závěr auditu Zeměžluče
+- Z dosud dohledaných koncertů jsou nejdůležitější dvě chybějící eventové položky: **17. 6. 1988 Křenka** a **16. 2. 1989 Na Chmelnici**.
+- Akce 4. 4. 1989 Křenová, 19. 5. 1989 Tuřany a 20. 2. 1990 Tuřany již v katalogu jsou; nepřidávat je znovu.
+- Další místa uváděná v retrospektivních profilech (Okarec, Jihlava, Svitavy a Bratislava v létě 1989) zůstávají otevřenými stopami bez přesného dne a/nebo konkrétního venue. Pokračovat přes lokální kroniky, plakáty a dobový tisk; nepřevádět obecné zmínky na přesné eventy.
