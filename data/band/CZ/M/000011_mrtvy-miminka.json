@@ -1,0 +1,139 @@
+{
+  "id": "000011",
+  "name": "Mrtvý miminka",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská sezónní punková skupina působící v letech 1984–1985, kterou vedl zpěvák Jan Peterka. Dalšími členy byli Dan Materna (kytara), Jiří Mužák (baskytara) a Petr Tůma (bicí). Kapela hrála tvrdší punk inspirovaný mimo jiné UK Subs a Exploited, převážně převzaté skladby s českými texty. První koncert se uskutečnil na punkové svatbě ve Slunečné u České Lípy v září 1984. Posledním krátkým vystoupením byl punkový festival ve Staré Lysé v létě 1985.",
+  "rok-od": 1984,
+  "rok-do": 1985,
+  "prvni koncert": "1984-09-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mrtvý miminka",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2666-mrtvy-miminka",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Pražská punková skupina 1984–1985, sestava, první koncert ve Slunečné v září 1984 a poslední krátké vystoupení na festivalu ve Staré Lysé v létě 1985."
+    },
+    {
+      "id": "S2",
+      "title": "KDE BUDOU HRÁT – koncertní přehled Plexis",
+      "publisher": "Plexis (archivní web)",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Historický koncertní seznam uvádí Mrtvý miminka na akcích v roce 1984 a lineup festivalu ve Staré Lysé v roce 1985."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
