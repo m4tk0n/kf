@@ -44,6 +44,11 @@
       "rok": 1995,
       "nazev": "God save the President",
       "nosic": "CD, ANK; nahráno ve studiu Lumeco, Praha"
+    },
+    {
+      "rok": "1989–1990",
+      "nazev": "Stále stejné oběti – All The Same Victims",
+      "nosic": "sampler / kompilační nahrávka; formát nosiče a vydavatel v použitém zdroji neuvedeny; skladby S.P.S. Vraťte nám a Mafie"
     }
   ],
   "sources": [
@@ -91,6 +96,15 @@
       "accessed_at": "2026-12-09",
       "type": "music_research_database",
       "notes": "Detailní záznamy dochovaných nahrávek a jednotlivých vydání. Uvádí Odplata (1989/2006), Epidemie (1990, kompilace; LP a MC Multisonic; nahráno 28. 5.–8. 6. 1990 ve studiu Citron v Ostravě), Jsme v hajzlu (nahráno v prosinci 1991 ve studiu Ekop v Děčíně; LP/MC/CD Globus International 1992), Podivný dědictví (nahráno 26. 1.–5. 2. 1993 ve studiu Citron v Ostravě; MC/CD ANK 1993) a God save the President (nahráno 1995 v pražském studiu Lumeco; CD ANK 1995). Upozorňuje také na textový rozdíl u skladby Máma na albu Jsme v hajzlu: poslední verš první sloky byl vypuštěn; zdroj nedokáže rozhodnout, zda šlo o zásah vydavatele nebo autocenzuru."
+    },
+    {
+      "id": "S6",
+      "title": "S.P.S. (Snížená pracovní schopnost)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2674-s-p-s-snizena-pracovni-schopnost/",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia_and_audio_archive",
+      "notes": "Profil uvádí, že se zachovalo demo Odplata (1989, Black Hand) a sampler Stále stejné oběti – All The Same Victims (1989–1990) se skladbami S.P.S. Vraťte nám a Mafie. Dokládá existenci a časové zařazení sampleru i konkrétní skladby, nikoli jeho fyzický formát, vydavatele nebo přesný rok vydání."
     }
   ],
   "field_verification": {
@@ -152,7 +166,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -185,7 +200,8 @@
       "source_ids": [
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/0/rok": {
@@ -234,7 +250,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/2/rok": {
@@ -289,6 +306,24 @@
       "verified": true,
       "source_ids": [
         "S5"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S6"
       ]
     }
   }
