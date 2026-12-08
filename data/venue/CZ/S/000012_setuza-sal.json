@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Sál podniku Setuza v Ústí nad Labem, kde se v únoru 1981 konalo první vystoupení skupiny F.P.B. po sedmi skladbách skupiny Mikron.",
+  "description": "Sál podniku Setuza v Ústí nad Labem, kde se odehrál první koncert F.P.B. za účasti skupiny Mikron. Datum prvního vystoupení F.P.B. je sporné: Miroslav Wanek vzpomíná na podzim 1980, zatímco ČT Bigbít uvádí únor 1981.",
   "urls": {
     "web": null,
     "facebook": null
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "encyclopedia",
       "notes": "Vzpomínka Miroslava Wanka lokalizuje první koncert F.P.B. do Ústí nad Labem, do sálu podniku Setuza, v únoru 1981."
+    },
+    {
+      "id": "S2",
+      "title": "Míra Wanek z Už jsme doma: Z Teplic přes Bohnice až do tajných studií The Residents",
+      "publisher": "Headliner",
+      "url": "https://news.headliner.cz/novinky/serial-divny-lidi-mira-wanek-vydrzim-dal-s-uz-jsme-doma",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Wanek lokalizuje první koncert F.P.B. do Setuzy v Ústí nad Labem na podzim 1980, v rozporu s únorem 1981 uváděným ČT Bigbít."
     }
   ],
   "field_verification": {
@@ -53,7 +62,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls": {
@@ -75,6 +85,13 @@
     "/urls/facebook": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   }
 }
