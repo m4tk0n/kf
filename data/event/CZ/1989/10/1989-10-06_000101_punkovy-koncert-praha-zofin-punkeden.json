@@ -9,7 +9,8 @@
   "band_ids": [
     "000034",
     "000069",
-    "000055"
+    "000055",
+    "000078"
   ],
   "tour_id": null,
   "sources": [
@@ -30,6 +31,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_recording_archive",
       "notes": "Potvrzuje, že Šanov 1 vystoupil 6. října 1989 v pražském Žofíně; jde o stejnou akci jako Punkeden uvedený v archivu Zóny A."
+    },
+    {
+      "id": "S3",
+      "title": "Lord Alex – Bratislava",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapela/lord-alex/",
+      "accessed_at": "2026-12-08",
+      "type": "punk_scene_archive",
+      "notes": "Potvrzuje účast Lord Alex na festivalu Punk Eden v Praze v říjnu 1989."
     }
   ],
   "date_claims": [
@@ -85,14 +95,16 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims": {
@@ -141,6 +153,12 @@
       "verified": true,
       "source_ids": [
         "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
