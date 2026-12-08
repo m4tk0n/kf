@@ -18,7 +18,7 @@
       "url": "https://www.projektpunk.cz/online/Sanov",
       "accessed_at": "2026-12-08",
       "type": "concert_recording_archive",
-      "notes": "Projekt Punk identifikuje dochovanou živou nahrávku Šanov 1 a uvádí datum a místo jejího pořízení."
+      "notes": "Projekt Punk uvádí dochovanou živou nahrávku Šanov 1 Live Záhřeb (1990); katalogový záznam spojuje vystoupení s datem 5. 5. 1990 a prostorem SKUC Pauk v Záhřebu."
     }
   ],
   "date_claims": [
@@ -117,6 +117,20 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Šanov 1",
+      "band_id": "000055",
+      "country": "CZ",
+      "status": "performed"
+    }
+  ]
 }
