@@ -13,9 +13,9 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková skupina. Na punkovém parníku 6. 7. 1985 vystoupila v Praze s F.P.B. a Už jsme doma; článek Paměti národa uvádí účast Plexis s Petrem Hoškem.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Pražská punková skupina založená v roce 1984 kolem Petra „Sida“ Hoška. První sestavu tvořili Petr Hošek, Áda Vitáček, Marek Sibřina a Martin Bíňovec. Na punkovém parníku 6. 7. 1985 vystoupila v Praze s F.P.B. a Už jsme doma; s Plexis tehdy vystoupila také hostující zpěvačka Jitka Asterová.",
+  "rok-od": 1984,
+  "rok-do": 2002,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
@@ -29,6 +29,15 @@
       "accessed_at": "2026-12-08",
       "type": "oral_history_article",
       "notes": "Potvrzuje vystoupení Plexis na punkovém parníku 6. 7. 1985 a zmiňuje Petra Hoška."
+    },
+    {
+      "id": "S2",
+      "title": "Plexis",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2665-plexis",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Uvádí vznik v Praze roku 1984, původní sestavu, první koncert v srpnu 1984 v Českém Meziříčí a vystoupení na Hudebním parníku Vltava v červenci 1985."
     }
   ],
   "field_verification": {
@@ -45,7 +54,7 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
@@ -83,16 +92,21 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/rok-do": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -113,13 +127,13 @@
     "/genres/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/genres/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     }
   }
