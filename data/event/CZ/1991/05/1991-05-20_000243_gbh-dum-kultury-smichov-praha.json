@@ -1,0 +1,132 @@
+{
+  "id": "000243",
+  "name": "G.B.H. – Dům kultury Smíchov",
+  "datum_od": "1991-05-20",
+  "datum_do": "1991-05-20",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": null,
+  "band_ids": [
+    "000102"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "G.B.H.",
+      "band_id": "000102",
+      "country": "GB",
+      "status": "performed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "G.B.H. gigography",
+      "publisher": "Metallipromo",
+      "url": "https://metallipromo.com/gbh.html",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí koncert G.B.H. 20. 5. 1991 v Domě kultury Smíchov v Praze."
+    },
+    {
+      "id": "S2",
+      "title": "Domu Kultury Smíchov – Concert Setlists",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/venue/domu-kultury-smichov-prague-czechia-43d40bdf.html",
+      "accessed_at": "2026-12-08",
+      "type": "venue_concert_archive",
+      "notes": "Uvádí G.B.H. v Domě kultury Smíchov v Praze dne 20. 5. 1991."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1991-05-20",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum potvrzují dva nezávislé koncertní archivy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
