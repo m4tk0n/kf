@@ -1,0 +1,118 @@
+{
+  "id": "000009",
+  "name": "Divadlo pod lampou",
+  "country": "CZ",
+  "city": "Plzeň",
+  "address": {
+    "street": "Havířská",
+    "number": "11"
+  },
+  "description": "Plzeňský hudební klub založený v roce 1990 jako prostor pro nekomerční kulturní aktivity a živou hudbu. Plzeňská hudba eviduje odehraný koncert Eternal Fire, Punk Floid a Vipýchané fčely dne 3. 6. 2011.",
+  "urls": {
+    "web": "https://podlampou.cz/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Divadlo pod lampou – O nás",
+      "publisher": "Divadlo pod lampou",
+      "url": "https://podlampou.cz/about/",
+      "accessed_at": "2026-12-08",
+      "type": "official_venue_history",
+      "notes": "Uvádí adresu Havířská 11, Plzeň a vznik hudebního klubu v roce 1990."
+    },
+    {
+      "id": "S2",
+      "title": "Divadlo pod lampou",
+      "publisher": "Kulturní Plzeň",
+      "url": "https://kultura.plzen.eu/kulturni-infrastruktura/objekty-a-zarizeni/divadlo-pod-lampou/",
+      "accessed_at": "2026-12-08",
+      "type": "official_venue_profile",
+      "notes": "Potvrzuje adresu Havířská 11 a využití jako hudebního klubu."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Floid – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=686",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí koncert Eternal Fire, Punk Floid, Unnamed punk project a Vipýchaná fčela 3. 6. 2011 v Divadle pod lampou."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
