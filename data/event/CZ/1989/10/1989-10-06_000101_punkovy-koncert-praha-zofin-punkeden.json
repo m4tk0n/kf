@@ -1,6 +1,6 @@
 {
   "id": "000101",
-  "name": "Punkový koncert – Praha – Žofín – Punkeden",
+  "name": "Punkedén 89 – punkový a hardcore festival na Žofíně",
   "datum_od": "1989-10-06",
   "datum_do": "1989-10-06",
   "country": "CZ",
@@ -11,7 +11,9 @@
     "000069",
     "000055",
     "000078",
-    "000086"
+    "000086",
+    "000092",
+    "000079"
   ],
   "tour_id": null,
   "sources": [
@@ -41,6 +43,24 @@
       "accessed_at": "2026-12-08",
       "type": "punk_scene_archive",
       "notes": "Potvrzuje účast Lord Alex na festivalu Punk Eden v Praze v říjnu 1989."
+    },
+    {
+      "id": "S4",
+      "title": "Historie 1988–1992",
+      "publisher": "Našrot – oficiální web",
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí, že na Punkedénu v říjnu 1989 na Žofíně vystoupilo dvanáct HC a punkových skupin: Našrot, Michael's Uncle, Plexis, Tři sestry, Kritická situace, Šanov 1, Telex, Do řady!, Modrý tanky, Zóna A, Lord Alex a Mladé rozlety."
+    },
+    {
+      "id": "S5",
+      "title": "Magazín Melodie 1/90 o Punkedenu",
+      "publisher": "Našrot – archiv dobového tisku",
+      "url": "https://www.nasrot.cz/tisk/magazin-melodie-%281-90-o-punkedenu-%28praha-zofin-6-10-1989/s30n84.aspx",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_press",
+      "notes": "Dobová reportáž z Punkedenu popisuje pořadí vystoupení a potvrzuje účast SPS, Kritické situace, Do řady! a Našrot; popisuje jejich skutečná vystoupení."
     }
   ],
   "date_claims": [
@@ -61,7 +81,9 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S4",
+        "S5"
       ]
     },
     "/datum_od": {
@@ -97,7 +119,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources": {
@@ -105,7 +128,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/date_claims": {
@@ -167,6 +192,75 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Našrot",
+      "status": "performed",
+      "notes": "Historický přehled kapely uvádí Našrot mezi dvanácti vystupujícími skupinami."
+    },
+    {
+      "name": "Michael's Uncle",
+      "status": "performed",
+      "notes": "Uvedeni v soupisu vystupujících kapel."
+    },
+    {
+      "name": "Plexis",
+      "band_id": "000069",
+      "status": "performed"
+    },
+    {
+      "name": "Tři sestry",
+      "band_id": "000034",
+      "status": "performed"
+    },
+    {
+      "name": "Kritická situace",
+      "status": "performed",
+      "notes": "Uvedeni v soupisu vystupujících kapel."
+    },
+    {
+      "name": "Šanov 1",
+      "band_id": "000055",
+      "status": "performed"
+    },
+    {
+      "name": "Telex",
+      "status": "performed",
+      "notes": "Uvedeni v soupisu vystupujících kapel; existující profil Telex tribute nebyl automaticky přiřazen."
+    },
+    {
+      "name": "Do řady!",
+      "band_id": "000086",
+      "status": "performed"
+    },
+    {
+      "name": "Modrý tanky",
+      "status": "performed",
+      "notes": "Uvedeni v soupisu vystupujících kapel."
+    },
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "status": "performed"
+    },
+    {
+      "name": "Lord Alex",
+      "band_id": "000078",
+      "status": "performed"
+    },
+    {
+      "name": "Mladé rozlety",
+      "band_id": "000079",
+      "status": "performed"
+    }
+  ]
 }
