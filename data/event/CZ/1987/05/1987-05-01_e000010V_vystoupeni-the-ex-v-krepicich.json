@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-08",
       "type": "oral_history",
       "notes": "Popisky archivu svědka identifikují The Ex, stodolu v Křepicích a datum 1. května 1987."
+    },
+    {
+      "id": "S2",
+      "title": "The Ex – Concerts Archive 1987",
+      "publisher": "The Ex (official website)",
+      "url": "https://theex.nl/concerts-archive.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv kapely uvádí 01/05/1987, Krèpice (Czechoslovakia), venue/address string Krèpice 165."
     }
   ],
   "date_claims": [
@@ -26,7 +35,8 @@
       "date": "1987-05-01",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
       "notes": "Datum, místo i interpret jsou uvedeny v popiscích archivních fotografií a svědectví pamětníka."
     }
@@ -41,43 +51,50 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -86,7 +103,10 @@
     },
     "/band_ids/0": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/date_claims": {
       "verified": true,
