@@ -1,0 +1,116 @@
+{
+  "id": "000092",
+  "name": "Zóna A",
+  "genres": [
+    "punk",
+    "punk rock",
+    "oi!"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": "https://www.zonaa.sk/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská punková skupina založená v květnu 1984 Peterem Schredlem (Koňýk) a Jaroslavem Lederleitnerem (Leďo) spolu s bývalými členy Ex Tipu. Základ repertoáru tvořilo deset skladeb Paradoxu a tři skladby Ex Tipu. V roce 1993 absolvovala třináctidenní turné po Česku a Slovensku společně se S.P.S.; během roku vystoupila také na dalších koncertech v Česku, na Slovensku, v Rakousku a Slovinsku.",
+  "rok-od": 1984,
+  "rok-do": null,
+  "prvni koncert": "1984-07-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Potopa",
+      "year": 1990
+    },
+    {
+      "title": "Nie je to tak zlé",
+      "year": 1993
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "História Zóny A",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/historia.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Autorem historie je zpěvák Koňýk. Uvádí vznik skupiny v květnu 1984, první koncert v Lamači v červenci 1984, první mimobratislavský koncert v Praze v červnu 1985, roční zákaz koncertování od července 1985 do srpna 1986 a další vývoj."
+    },
+    {
+      "id": "S2",
+      "title": "Odohrané koncerty",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Archiv uvádí konkrétní odehrané koncerty Zóny A včetně turné po Česku a Slovensku v březnu 1993 a dalších vystoupení v letech 1993 a dříve."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
