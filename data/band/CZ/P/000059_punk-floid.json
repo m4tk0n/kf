@@ -13,7 +13,7 @@
     "facebook": "https://www.facebook.com/punkfloidofficial",
     "spotify": null
   },
-  "description": "Punkrocková kapela ze Zábřehu na Moravě, vzniklá na přelomu let 1999 a 2000. Hraje melodický punk rock s vlivy starší britské i novější americké školy. Podle vlastního profilu odehrála přes 800 koncertů. Koncertní archiv Plzeňské hudby dokládá společné vystoupení se S.P.S. dne 12. 3. 2011 v klubu Neutral v Plzni.",
+  "description": "Punkrocková kapela ze Zábřehu na Moravě, vzniklá na přelomu let 1999 a 2000. Hraje melodický punk rock s vlivy starší britské i novější americké školy. Podle vlastního profilu odehrála přes 800 koncertů. Koncertní archiv Plzeňské hudby dokládá společné vystoupení se S.P.S. dne 12. 3. 2011 v klubu Neutral v Plzni. Dne 3. 6. 2011 vystoupila v Divadle pod lampou v Plzni s Eternal Fire a Vipýchanou fčelou.",
   "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_archive",
       "notes": "Uvádí odehraný koncert 12. 3. 2011 v Plzni, Neutral, společně s Bobr chutná 2x a SPS; další společné koncerty s kapelami z punkové scény."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Floid – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=686",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí 3. 6. 2011 v Divadle pod lampou line-up Eternal Fire, Punk Floid, Unnamed punk project a Vipýchaná fčela."
     }
   ],
   "field_verification": {
@@ -117,7 +126,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
