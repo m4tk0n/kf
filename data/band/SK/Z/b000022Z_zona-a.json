@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina založená v roce 1984 Peterem Schredlem a Jaroslavem Lederleitnerem. Plánovaný koncert v červnu 1984 zakázal Národní výbor; premiéru kapela odehrála v červenci 1984 v Lamači. Do roku 1993 jsou doloženy živé záznamy z Bratislavy, Prahy a Teplic. Peter Schredl zároveň vydával samizdatový fanzin In Flagranti (1987–1991); jeho číslo 6 z října 1987 obsahovalo reportáž z policejního zásahu v Horském parku. ÚPN uvádí, že jej ŠtB od roku 1987 evidovala jako prověřovanou osobu (SPEVÁK) a od srpna 1988 jako tajného spolupracovníka (LANO); registrační protokol uvádí kategorie prověřovaná osoba, důvěrník a agent. Přesný obsah a okolnosti spolupráce je nutné ověřit v dochovaném svazku.",
+  "description": "Bratislavská punková skupina založená v roce 1984 Peterem Schredlem a Jaroslavem Lederleitnerem. Plánovaný koncert v červnu 1984 zakázal Národní výbor; premiéru kapela odehrála v červenci 1984 v Lamači. Do roku 1993 jsou doloženy živé záznamy z Bratislavy, Prahy a Teplic. Peter Schredl zároveň vydával samizdatový fanzin In Flagranti (1987–1991); jeho číslo 6 z října 1987 obsahovalo reportáž z policejního zásahu v Horském parku. ÚPN eviduje Petera Schredla v registračních protokolech ŠtB Bratislava pod č. 37405, s krycími jmény SPEVÁK a LANO; souhrnná evidence uvádí kategorie prověřovaná osoba, důvěrník a agent. Institucionální studie ÚPN popisuje změnu evidence v srpnu 1988. Samotný registrační protokol neprokazuje obsah konkrétní činnosti; ten je nutné ověřit v dochovaném svazku. Fanzin In Flagranti č. 15 z března 1991 obsahoval rodokmen Zóny A a č. 11 recenze koncertů z roku 1989.",
   "rok-od": 1984,
   "rok-do": null,
   "prvni koncert": "1984-07",
@@ -83,6 +83,24 @@
       "type": "archival_register_database",
       "notes": "Výsledek vyhledávání pro příjmení Schrédl uvádí Petera Schrédla, datum narození 18. 7. 1961, krycí jména Spevák a Lano, kategorie „preverovaná osoba, dôverník, agent“, registrační číslo 37405, série II, kraj Bratislava. Registrační protokol je evidenční pomůcka: sám o sobě neobsahuje obsah svazku, konkrétní úkoly, rozsah předávání informací ani okolnosti případného podpisu závazku. Kategorie agenta je v legendě ÚPN řazena mezi kategorie vědomých spolupracovníků; pro historické hodnocení je nutné prostudovat archivní svazek a dokumenty.",
       "id": "S7"
+    },
+    {
+      "id": "S8",
+      "title": "In Flagranti ziny – digitalizovaná čísla 1–16",
+      "publisher": "Muzika-Komunika, archiv fanzinu",
+      "url": "https://muzika-komunika.blogspot.com/2010/08/",
+      "accessed_at": "2026-12-08",
+      "type": "fanzine_scan_catalog",
+      "notes": "Archivní přehled zpřístupňuje skeny jednotlivých čísel In Flagranti. Uvádí č. 3 (červen 1987), č. 4 (červenec 1987), č. 5 (září 1987), č. 6 (reportáž o zrušeném koncertu Zóny A, Barbusu, Krachu a Tlaku v Horském parku), č. 8 (leden 1988), č. 11 (recenze koncertů punkových kapel z roku 1989), č. 12, 13, 14 a 15 (březen 1991; obsahuje rodokmeny Zóny A a Ex-Tipu) a č. 16, které vyšlo osm let po č. 15. Jde o popis digitalizátora, nikoli náhradu kontroly každé stránky originálu."
+    },
+    {
+      "id": "S9",
+      "title": "Registrační protokol ŠtB Bratislava, série II, strana 78 – Peter Schrédl, č. 37405",
+      "publisher": "Ústav pamäti národa (ÚPN), registrační protokoly",
+      "url": "https://www.upn.gov.sk/projekty/regpro/zobraz/?kniha=85&strana=78&typ=kraj&zaznam=79336",
+      "accessed_at": "2026-12-08",
+      "type": "archival_register_record",
+      "notes": "Konkrétní strana registračního protokolu KS ZNB – Správa ŠtB Bratislava, série II. Kniha je vedena od 22. 5. 1987 do 14. 1. 1988, registrační čísla 36591–37650; vyhledaná osoba Schrédl Peter, č. 37405. Zobrazený sken strany obsahuje rukopisné údaje a dodatečné poznámky, jejichž úplný přepis a chronologii nelze bezpečně určit pouze z webového náhledu. Kategorizace v souhrnném vyhledávání ÚPN uvádí preverovaná osoba, dôverník, agent; konkrétní záznam je nutné odborně přečíst a porovnat s dochovaným svazkem. Samotný registrační protokol nedokládá obsah schůzek ani konkrétní předávané informace."
     }
   ],
   "field_verification": {
@@ -146,7 +164,9 @@
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
