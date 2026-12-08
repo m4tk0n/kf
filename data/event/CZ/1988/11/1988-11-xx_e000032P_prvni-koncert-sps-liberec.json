@@ -1,0 +1,98 @@
+{
+  "id": "e000032P",
+  "name": "První koncert S.P.S. v Liberci",
+  "datum_od": "1988-11-xx",
+  "datum_do": "1988-11-xx",
+  "country": "CZ",
+  "city": "Liberec",
+  "venue_id": null,
+  "band_ids": [
+    "b000021S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "S.P.S. (Snížená pracovní schopnost)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2674-s-p-s-snizena-pracovni-schopnost/",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí první veřejný koncert S.P.S. v listopadu 1988 v liberecké hospodě."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988-11",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesný den a název hospody nejsou uvedeny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
