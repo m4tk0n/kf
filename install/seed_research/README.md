@@ -1,4 +1,4 @@
-> **ZMĚNA REŽIMU (2026-12-05):** Výzkum nyní probíhá pouze jako mapování a ověřování vazeb. Katalogové zápisy, profily, JSON, ID, indexy, čítače a status se nepoužívají. Zachovávají se pouze metodické dokumenty. Výsledky vazeb se vedou v samostatném Markdownovém výzkumném registru, odděleně od katalogu. Při každém návratu nejprve ověř poslední pracovní krok, otevřené úkoly a neuzavřené vazby; nic neoznačuj za dokončené bez kontroly.
+> **AKTUÁLNÍ POSTUP (2026-12-08):** Výzkum se vede přímo do katalogu K&F. Každý dostatečně ověřený nález se bez odkladu zapíše nebo opraví v příslušném katalogovém JSON, navazujícím indexu a čítači. Markdownový výzkumný registr je pouze doplněk. Již správně ověřené a uložené záznamy se znovu neduplikují. Starší pokyn z 5. 12. 2026 o výzkumu bez katalogových zápisů je překonán novějším výslovným pokynem uživatele.
 
 # K&F – metodika rekurzivního koncertního výzkumu
 
@@ -8,12 +8,13 @@ Tento soubor je vstupním bodem pro výzkumnou práci. Závazná pravidla jsou u
 
 Před zahájením práce načti v tomto pořadí:
 
-1. `data/seed-priprava/README.md` – struktura katalogu, JSON schémata, ID, indexy, čítače, source záznamy a pravidla zápisu.
-2. `data/seed-priprava/RESEARCH.md` – rozsah výzkumu, ověřování zdrojů, rekurze, deduplikace a dokončování větví.
-3. `data/seed-priprava/status.json` – aktuální souhrnný stav, čítače a další krok.
-4. `data/seed-priprava/research/artist-network/README.md` – checkpoint aktivní větve, její kořen, dokončené kroky, otevřené otázky a přesné pokračování.
+1. `data/seed-priprava/research/PRAVIDLA_ZPRACOVANI_NALEZU.md` – závazný postup pro okamžité zpracování nálezů a kontrolu zápisů.
+2. `data/seed-priprava/research/artist-network/README.md` – checkpoint aktivní výzkumné větve, otevřené otázky a dosavadní výsledky.
+3. `data/_example/` – aktuální příklady katalogových JSON.
+4. `data/index/` a `data/counters.json` – indexy a čítače; jejich hodnoty vždy ověř proti skutečnému stromu souborů.
+5. Odpovídající existující soubory v `data/band/`, `data/event/`, `data/venue/` a `data/tour/` – schéma a stav záznamů, které se mají vytvořit nebo opravit.
 
-Pokud se dokumenty dostanou do rozporu, datovou strukturu určuje `data/seed-priprava/README.md`, výzkumnou metodiku `data/seed-priprava/RESEARCH.md` a aktuální postup checkpoint v `data/seed-priprava/research/artist-network/README.md`. Výslovný novější pokyn uživatele má přednost.
+Některé dříve odkazované soubory `data/seed-priprava/README.md`, `RESEARCH.md` a `status.json` v aktuálním repozitáři nejsou; nepředpokládej jejich existenci. Výslovný novější pokyn uživatele má přednost před staršími instrukcemi v metodických souborech.
 
 ## Rozsah a hloubka
 
@@ -27,10 +28,11 @@ Pokud se dokumenty dostanou do rozporu, datovou strukturu určuje `data/seed-pri
 
 ## Zápis a bezpečnost
 
-- Všechny pracovní výsledky ukládej výhradně do `data/seed-priprava/` podle jeho aktuální README a příkladů v `json/_examples/`.
-- Před přidělením ID načti aktuální `counters.json`, relevantní indexy a existující profily.
+- Každý dostatečně ověřený nález ihned zapiš do správného katalogového JSON v `data/band/`, `data/event/`, `data/venue/` nebo `data/tour/`. Výzkumné Markdown nikdy nenahrazuje katalogový záznam.
+- Před přidělením ID načti aktuální `data/counters.json`, relevantní indexy, existující profily a celý Git strom; čítače mohou být zastaralé. ID přiděluj nad nejvyšším skutečně použitým ID příslušného typu a čítače následně srovnej.
+- V jedné konzistentní dávce vytvoř nebo aktualizuj entity, source záznamy, indexy a čítače. Po každém zápisu znovu načti soubor a ověř skutečně uložený obsah.
 - Vazby vyjadřuj výhradně šestimístnými ID podle aktuálních JSON schémat. Nepřidávej pole `key` ani jeho varianty.
-- Aktualizuj profily, source záznamy, indexy a čítače v jedné konzistentní dávce; `status.json` aktualizuj až po ověření dávky.
-- Nic nemaž ani nepřepisuj jen kvůli nejistotě nebo možné duplicitě. Nejprve ověř identitu a zachovej důkazy.
-- **Neprováděj produkční import, synchronizaci ani mazání produkčních dat.**
+- Pokud záznam již existuje a je správně ověřen, přeskoč zápis a nevytvářej duplicitu. Pokud je neúplný, oprav původní soubor.
+- Nejisté nebo rozporné údaje ponech jako neověřené stopy; nevyplňuj je odhadem.
+- **Neprováděj produkční import, synchronizaci ani mazání produkčních dat.** Zápis katalogových JSON do tohoto repozitáře není totéž co produkční import.
 
