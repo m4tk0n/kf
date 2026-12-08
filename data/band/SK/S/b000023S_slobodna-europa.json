@@ -1,0 +1,127 @@
+{
+  "id": "b000023S",
+  "name": "Slobodná Európa",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková skupina založená koncem roku 1989 v Bratislavě. Vznikla po odchodech Sveťa Korbela, Braňa Alexa a Oziho ze Zóny A; její první zkoušebnou byla zkušebna Extipu. Dochované koncertní záznamy dokládají vystoupení v roce 1990 v Božtěticích.",
+  "rok-od": 1989,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Slobodná Európa – biografia",
+      "publisher": "Oficiální web kapely",
+      "url": "https://www.slobodnaeuropa.sk/",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_biography",
+      "notes": "Uvádí založení koncem roku 1989, Bratislavu a souvislost se Zónou A a Extipem."
+    },
+    {
+      "id": "S2",
+      "title": "Slobodná Európa",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Slobodna-Europa",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Záznamy skladeb a živých nahrávek dokládají koncertní materiál včetně Live Božtětice 1990."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
