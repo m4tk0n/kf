@@ -20,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_history",
       "notes": "Uvádí poslední koncert Davové psychózy z období před listopadem 1989 na Mladé Gardě společně s polskou skupinou Armia. Přesný den ani měsíc nejsou uvedeny."
+    },
+    {
+      "id": "S2",
+      "title": "Punková legenda podporí kampaň proti ťažbe uránu",
+      "publisher": "ECONNECT",
+      "url": "https://nno.ecn.cz/index.stm?apc=zkzx1-2211090&x=2195022",
+      "accessed_at": "2026-12-08",
+      "type": "band_history_interview",
+      "notes": "Potvrzuje, že poslední koncert Davové psychózy před pádem komunistického režimu se konal na internátu Mladá Garda společně s polskou punkovou skupinou Armia."
     }
   ],
   "date_claims": [
@@ -94,7 +103,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -126,6 +136,27 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Davová psychóza",
+      "band_id": "000066",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Armia",
+      "band_id": "000080",
+      "country": "PL",
+      "status": "performed"
+    }
+  ]
 }
