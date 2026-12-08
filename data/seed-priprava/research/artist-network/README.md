@@ -601,3 +601,24 @@ The study states that these bands, like Nico and other touring musicians, were p
 - This refines the earlier June 1985 Prague-debut note; it does not establish a more precise date.
 - Evidence remains first-party retrospective (official band concert archive and history); contemporary independent corroboration is still desirable.
 - Source: https://www.zonaa.sk/koncerty.html
+
+
+## Na Rokosce, Prague – venue-context cross-check and MCH Band event, 1985
+
+### Event Y – MCH Band / “198Four Well?!”, Prague, 25 April 1985
+- Performer: MCH Band, using the programme name “198Four Well?!” (the group's contemporary/retrospective naming varied; its archive also uses the alias “Alfred Startka” for this period).
+- Date: 1985-04-25.
+- Venue: Klub Na Rokosce, Prague.
+- MCH Band's official concert archive lists the date and venue. The retrospective essay in *UNI* independently places the band's performance at the Prague club Na Rokosce on 25 April 1985 and names it among the stops of the 198Four Well?! programme.
+- Personnel for the wider 1985 programme included Mikoláš Chadima, Jindřich “Bizon” Biskup, Martin Klapper and Vlasta Marek; verify the exact personnel on this particular date before assigning a definitive event lineup.
+- Status: confirmed date/city/venue at the band's archive plus independent retrospective confirmation.
+- Sources:
+  - https://www.mchband.cz/archiv_koncerty.html
+  - https://www.magazinuni.cz/hudba/eseje-hudba/mch-band-1984-1985/
+
+### Venue identity caution – “Na Rokosce”
+- Zóna A's official archive lists its June 1985 Prague concert at “Na Rokosce”, with Problém 5.
+- MCH Band's archive and the *UNI* retrospective independently list a Klub Na Rokosce concert on 25 April 1985.
+- A separate academic thesis describes the earlier Jazz and Rock Centre Na Rokosce as operating in 1973–1977 and documents its earlier association with dramaturg Miloš Čuřík. This raises a venue-identity question: the 1985 “Klub Na Rokosce” may refer to a later venue or successor use of the name, and should not automatically be merged with the 1970s centre or with the Modrý pavilon.
+- Keep the venue string as “Klub Na Rokosce” / “Na Rokosce” according to each source; do not infer a street address or institutional continuity without further evidence.
+- Context source: https://dspace.cuni.cz/bitstream/handle/20.500.11956/39630/130001531.pdf?sequence=1#page=33
