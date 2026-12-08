@@ -1,0 +1,126 @@
+{
+  "id": "b000028M",
+  "name": "MDC",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "US",
+  "city": "Austin",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Americká hardcore-punková skupina založená v Austinu v Texasu v roce 1981. V Praze vystoupila 5. července 1992 v klubu 007 Strahov.",
+  "rok-od": 1981,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MDC – EPK",
+      "publisher": "MDC Punk Official",
+      "url": "https://www.mdcpunkofficial.com/epk",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_biography",
+      "notes": "Uvádí vznik v Austinu v roce 1981, americký původ a hardcore-punkový styl."
+    },
+    {
+      "id": "S2",
+      "title": "Prague – flyers and concert history",
+      "publisher": "ShowSpace",
+      "url": "https://www.showspace.org/locations/prague-cz",
+      "accessed_at": "2026-12-08",
+      "type": "concert_flyer_archive",
+      "notes": "Uvádí MDC, Nufan a President Fetch v klubu 007 dne 5. července 1992."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
