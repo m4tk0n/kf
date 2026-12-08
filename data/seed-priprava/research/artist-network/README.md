@@ -133,3 +133,20 @@ The claim that The Ex and Trybuna Brudu were the only foreign punk bands at unof
 8. Investigate whether the 30 April Brno and 1 May Křepice The Ex performances can be connected to local Czech bands, organizers, venues and other events on the tour.
 9. Research the 23 September 1989 Orlová gathering as a multi-band event; identify the garden/property and verify each local act, especially Elektrická svině and Mrtvá děvče.
 10. Continue the foreign-band branch beyond the two cited examples, while keeping the “only two” statement attributed to its source and searching for official concerts, festivals and other documented appearances separately.
+
+
+## Follow-up identities from the Orlová 1989 event
+
+- Posádková hudba Marného Slávy: distinct Vsetín underground group, active from 1985; ČT Bigbít confirms its unofficial-concert network and personnel. This supports the event participant identity; retain the shortened contemporary report name “Posádková hudba” as an alias/short form pending source comparison.
+  https://www.ceskatelevize.cz/specialy/bigbit/kapely/2647-posadkova-hudba-marneho-slavy/
+- Elektrická svině: Olomouc underground group formed in 1980 from the original Elektrická svině and Super Brutal Rock. ČT Bigbít profile confirms the group and its activity at underground events, including its appearances in Bratislava and Chotěnice in 1989. Mašurkovské podzemné 7/89 lists it as on the way to the Orlová event; do not mark it as having performed there unless another source confirms arrival.
+  https://www.ceskatelevize.cz/specialy/bigbit/kapely/2871-elektricka-svine/
+- Piráti klidných vod: the Voknoviny-like contemporary Orlová report transcription reads “Piráti klidných vod”; the 1989 report OCR also appears to read that form, while a later academic account transcribes “Piráti kladných vod”. Projekt Punk lists “Piráti klidných vod” among punk-era bands. Treat the spelling as unresolved but preserve both source variants in notes.
+  https://www.projektpunk.cz/online/rejstrik-kapel-kapitoly
+- “Umrový háj” in the Mašurkovské podzemné OCR and “Urnový ráj” in the later academic transcription appear to be a name-reading discrepancy. Keep the two forms unresolved until checking the printed page image or a band-specific source.
+- “Mrtvá děvče” is explicitly described as beginning a set at the Orlová event before the police intervention. Its identity and spelling still need independent verification.
+
+## New research leads
+- The academic thesis “Kapitoly z undergroundu na severní Moravě” independently summarizes the Orlová gathering and its bands; it transcribes “Urnový ráj” and “Piráti kladných vod”, demonstrating that OCR/name variants need checking against the original.
+  https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf
+- The official ČT Bigbít profile for Elektrická svině states that it played in Bratislava and at Chotěnice in 1989. Those are new event leads to investigate separately; no dates or venues are added here without checking the underlying article.
