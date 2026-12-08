@@ -1,0 +1,122 @@
+{
+  "id": "000111",
+  "name": "Plexis – Praha – 007 Strahov",
+  "datum_od": "1985-05-xx",
+  "datum_do": "1985-05-xx",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": null,
+  "band_ids": [
+    "000069"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "KDE BUDOU HRÁT – koncertní přehled Plexis",
+      "publisher": "Plexis",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-08",
+      "type": "band_concert_archive",
+      "notes": "Koncertní přehled Plexis uvádí vystoupení v daném termínu a místě. Přesnost data a identifikace místa odpovídají údajům uvedeným v archivu; neuvedené údaje zůstávají prázdné."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1985-05",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum je převzato z koncertního přehledu Plexis v uvedené přesnosti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
