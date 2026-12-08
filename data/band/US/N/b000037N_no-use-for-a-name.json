@@ -16,7 +16,7 @@
   },
   "description": "Americká punkrocková skupina ze San Jose v Kalifornii, založená v roce 1987. V Praze vystoupila 5. července 1992; koncertní databáze uvádí vystoupení společně s Rorschach a President Fetch. Zkratka názvu je NUFAN.",
   "rok-od": 1987,
-  "rok-do": 2012,
+  "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
@@ -105,10 +105,8 @@
       ]
     },
     "/rok-do": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/prvni koncert": {
       "verified": false,
