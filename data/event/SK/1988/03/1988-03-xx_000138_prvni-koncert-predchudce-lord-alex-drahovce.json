@@ -1,13 +1,15 @@
 {
   "id": "000138",
-  "name": "První koncert předchůdce Lord Alex – Drahovce",
+  "name": "Koncert v Drahovcích – předchůdce Lord Alex a Zóna A",
   "datum_od": "1988-03-xx",
   "datum_do": "1988-03-xx",
   "country": "SK",
   "city": "Drahovce",
   "venue_id": null,
   "band_ids": [
-    "000078"
+    "000078",
+    "000092",
+    "000067"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "punk_scene_archive",
       "notes": "Uvádí první koncert nového projektu v březnu 1988 v Drahovcích ještě bez názvu; na plakátech stálo „Veslo a jeho strieľajúce traky“. Skupina vystoupila po boku Zóny A, Bez ladu a skladu, Karpatských chrbátů, Slniečka a dalších."
+    },
+    {
+      "id": "S2",
+      "title": "Odohrané koncerty",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Archiv uvádí v březnu 1988 vystoupení v Drahovcích s Krach, Bez ladu a skladu, Slniečko a Karpatskými chrbátmi. Shoda měsíce a místa s již evidovaným vystoupením předchůdce Lord Alex naznačuje, že jde o tutéž akci; toto propojení je třeba dále ověřit."
     }
   ],
   "date_claims": [
@@ -39,7 +50,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
@@ -73,7 +85,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -85,7 +98,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -116,6 +130,18 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
