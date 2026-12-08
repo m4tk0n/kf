@@ -1,0 +1,160 @@
+{
+  "id": "b000051K",
+  "name": "Krach",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská punková skupina založená Lumpem Čupem přibližně v letech 1985–1986. Původně zkoušela v sestavě kamarádů v sklepní zkušebně na Lackovej 5; ustálené jádro tvořili Kiko (bicí) a Lump (kytara), později Peter Guláš (zpěv) a Rigo (basa). Kiko odešel v době příprav dema; před odchodem s kapelou nahrál čtyři skladby. Následně za bicí usedl Fero Borbély. V roce 1987 kapela vydala demo Naša vec. První koncert odehrála v garáži s Barbus a Šikmou plochou; na dalším vystoupení v Horském parku v rámci akce prezentované jako veřejná zkouška Zóny A zasáhla policie. Po odchodu Riga na vojnu se Krach rozpadl. Část hudebníků navázala na činnost v Lord Alex.",
+  "rok-od": 1985,
+  "rok-do": 1987,
+  "prvni koncert": "1987-xx-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1987,
+      "nazev": "Naša vec",
+      "nosic": "MC (demo)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Krach – Bratislava",
+      "publisher": "Databáza slovenského punku / Archív slovenskej punkovej scény",
+      "url": "https://www.databazapunku.sk/kapela/krach/",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Podrobná historie kapely; informace poskytl Lump Čupe. Uvádí vznik kolem 1985–1986, sestavu, demo Naša vec (1987), koncerty, policejní zásah v Horském parku a rozpad po odchodu Riga na vojnu."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – história",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/historia.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Chronologie Zóny A popisuje zářijovou akci 1987 v Horském parku jako ilegální veřejnou zkoušku, kterou rozehnala policie; uvádí, že zahrát stihly pouze Barbus a Krach byl přerušen zásahem."
+    },
+    {
+      "id": "S3",
+      "title": "Britva majstra lazebníka – história Zóny A",
+      "publisher": "Zóna A",
+      "url": "https://www.zonaa.sk/CLANKY/IMG/CL021/clanok21.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history_pdf",
+      "notes": "PDF reprodukuje chronologii Zóny A včetně události v Horském parku v září 1987 a účasti Barbus a Krachu."
+    },
+    {
+      "id": "S4",
+      "title": "Punkrockové Slovensko",
+      "publisher": "Miroslav Michela, História 5/2017",
+      "url": "https://www.sav.sk/journals/uploads/03122129michela%20a.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "academic_study",
+      "notes": "Odborný kontext bratislavské punkové scény první poloviny 80. let; Krach uvádí mezi tehdejšími bratislavskými kapelami, ale neposkytuje detailní kapelní chronologii."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
