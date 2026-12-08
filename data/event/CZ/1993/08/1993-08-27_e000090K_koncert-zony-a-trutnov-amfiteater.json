@@ -5,7 +5,7 @@
   "datum_do": "1993-08-27",
   "country": "CZ",
   "city": "Trutnov",
-  "venue_id": null,
+  "venue_id": "v000041A",
   "band_ids": [
     "b000022Z"
   ],
@@ -69,8 +69,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
