@@ -1,0 +1,122 @@
+{
+  "id": "e000016P",
+  "name": "Permutant ’89 – první západní vystoupení MCH Bandu",
+  "datum_od": "1989-12-02",
+  "datum_do": "1989-12-02",
+  "country": "DK",
+  "city": "Kodaň",
+  "venue_id": null,
+  "band_ids": [
+    "b000009M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MCH Band – archiv koncertů",
+      "publisher": "MCH Band (oficiální archiv)",
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv uvádí 2. 12. 1989 festival Permutant ’89 a první vystoupení MCH Bandu na Západě v Den Gra Hall, Christiania, Kodaň."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1989-12-02",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oficiální archiv uvádí přesný den a festival; název prostoru je v archivu zapsán jako Den Gra Hall."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
