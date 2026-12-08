@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela S.A.S. je doložena jako skutečně vystupující na festivalu Úmrtí Sida fest v hospodě Pod Kopcem v Plzni-Božkově dne 3. února 2018. Dobová reportáž uvádí její původ v Nýřany a žánr punk, punk rock. V reportáži je uveden rok vzniku 1993. Koncertní archiv Plzeňské hudby navíc dokládá společné vystoupení s E!E a S.P.S. v Domažlicích 22. 10. 2010 a s Čertůf punk, T.B.N., Stamp Out System a Šanov 1 v Pankráci u Nýřan 17. 12. 2016.",
+  "description": "Kapela S.A.S. je doložena jako skutečně vystupující na festivalu Úmrtí Sida fest v hospodě Pod Kopcem v Plzni-Božkově dne 3. února 2018. Dobová reportáž uvádí její původ v Nýřany a žánr punk, punk rock. V reportáži je uveden rok vzniku 1993. Koncertní archiv Plzeňské hudby navíc dokládá společné vystoupení s E!E a S.P.S. v Domažlicích 22. 10. 2010 a s Čertůf punk, T.B.N., Stamp Out System a Šanov 1 v Pankráci u Nýřan 17. 12. 2016. Archiv dále uvádí 25. 5. 2019 v Pod kopcem v Plzni-Božkově společnou akci s F.P.B., Gaunery, Šanov 1 a Telex Tribute; u názvu F.P.B. není ověřeno, zda šlo o původní sestavu nebo tribute projekt.",
   "rok-od": 1993,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_archive",
       "notes": "Rozsáhlý archiv skutečně odehraných koncertů; dokládá propojení S.A.S. s E!E a S.P.S. v roce 2010 a s Čertůf punk, T.B.N., Stamp Out System a Šanov 1 v roce 2016."
+    },
+    {
+      "id": "S3",
+      "title": "S.A.S. – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Uvádí 25. 5. 2019 v Pod kopcem v Plzni-Božkově line-up F.P.B., Gauneři, S.A.S., Šanov 1 a Telex Tribute."
     }
   ],
   "field_verification": {
@@ -93,7 +102,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
