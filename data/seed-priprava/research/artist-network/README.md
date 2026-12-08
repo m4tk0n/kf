@@ -241,3 +241,15 @@ Accessed: 2026-12-08.
 16. Identify the exact Bratislava Castle club/venue and narrow the mid-1980s date for Elektrická svině using Slovak underground archives, local press, photos or participant testimony.
 17. Find the original Chotěnice 1989 video/photo source and identify the property, exact date, complete running order and any additional Czech/Slovak acts.
 18. Cross-check the Chotěnice participants (Odstup, Oscar Band, Záře, Adaptér, Našrot, Elektrická svině) against their own histories and other independent records; preserve “partial lineup” status until the full programme is established.
+
+
+## Independent Chotěnice 1989 cross-checks
+- Oscar Band's ČT Bigbít profile independently states that the band recorded material around Hradec Králové and Pardubice, including Chotěnice, and that video from the 1989 Chotěnice concert survives in Lumír “Zilvar” Sokol's archive. This independently supports Oscar Band's connection to the Chotěnice event and its video documentation.
+  https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2735-oscar-band/
+- Záře's ČT Bigbít profile also confirms surviving photographs and video from its Chotěnice 1989 concert, independently supporting Záře's participation.
+  https://www.ceskatelevize.cz/specialy/bigbit/kapely/2700-zare/
+- These independent band profiles reinforce the event-level evidence, but do not establish the exact date, precise property or full running order.
+
+## Additional next research actions
+19. Compare the Chotěnice footage/photo archives attributed to Lumír “Zilvar” Sokol and P. Hrabalik; determine whether the different profiles refer to the same recording and whether footage contains date/location clues or visible stage announcements.
+20. Search Oscar Band and Záře histories for the other Chotěnice participants and for further cross-linked events in 1988–1989.
