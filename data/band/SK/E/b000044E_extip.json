@@ -31,8 +31,13 @@
       "nosic": "MC (demo + live záznam)"
     },
     {
+      "rok": 1990,
+      "nazev": "Punk's not dead",
+      "nosic": "kompilace (původní fyzický nosič zatím neurčen; doložena skladba Nikde nikto a Ryby)"
+    },
+    {
       "rok": 1991,
-      "nazev": "Pekný, škaredý deň",
+      "nazev": "Extip (známé také jako Pekný, škaredý deň)",
       "nosic": "LP"
     },
     {
@@ -43,7 +48,7 @@
     {
       "rok": 2001,
       "nazev": "Kraken",
-      "nosic": "CD (reedice debutového alba s bonusovými skladbami)"
+      "nosic": "CD (reedice debutového alba s bonusovými skladbami; výběr/kompilace)"
     },
     {
       "rok": 2008,
@@ -52,8 +57,8 @@
     },
     {
       "rok": 2017,
-      "nazev": "Pekný, škaredý deň",
-      "nosic": "LP (reedice)"
+      "nazev": "Extip (Pekný, škaredý deň)",
+      "nosic": "LP (vinylová reedice debutového alba; PHR Records)"
     }
   ],
   "sources": [
@@ -164,6 +169,24 @@
       "accessed_at": "2026-12-08",
       "type": "music_catalog",
       "notes": "Katalogové zařazení debutu EXTIP jako rockového alba z roku 1991; uvádí také digitální katalogová vydání Live Praha Chmelnice 1989, Kraken 2001 a Nová Stará Doba 2008."
+    },
+    {
+      "id": "S13",
+      "title": "EXTIP – Extip",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/10520/extip-extip",
+      "accessed_at": "2026-12-08",
+      "type": "music_review",
+      "notes": "Recenze reedice z 23.12.2017 potvrzuje původní eponymní album Extip z roku 1991, neoficiální označení Pekný, škaredý deň podle názvů stran desky, reedici Kraken z roku 2001 a vinylovou reedici debutu v roce 2017 u PHR Records."
+    },
+    {
+      "id": "S14",
+      "title": "Extip – oficiální profil a diskografie",
+      "publisher": "Bandzone – Extip",
+      "url": "https://bandzone.cz/extip",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_profile",
+      "notes": "Oficiální profil kapely označuje vydání z roku 1991 jako LP Pekný škaredý deň a v roce 2017 oznamuje turné s kompletním prvním albem; podporuje identifikaci názvu alba a jeho reedici/obnovení zájmu v roce 2017."
     }
   ],
   "field_verification": {
@@ -287,7 +310,9 @@
         "S9",
         "S10",
         "S11",
-        "S12"
+        "S12",
+        "S13",
+        "S14"
       ]
     },
     "/diskografie/0/rok": {
@@ -335,49 +360,55 @@
     "/diskografie/2/rok": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S9",
-        "S10",
-        "S11",
-        "S12"
+        "S1",
+        "S13"
       ]
     },
     "/diskografie/2/nazev": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S9",
-        "S10",
-        "S11",
-        "S12"
+        "S1",
+        "S13"
       ]
     },
     "/diskografie/2/nosic": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S9",
-        "S10",
-        "S11",
-        "S12"
+        "S1",
+        "S13"
       ]
     },
     "/diskografie/3/rok": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S10",
+        "S11",
+        "S13",
+        "S14"
       ]
     },
     "/diskografie/3/nazev": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S10",
+        "S11",
+        "S13",
+        "S14"
       ]
     },
     "/diskografie/3/nosic": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S10",
+        "S11",
+        "S13",
+        "S14"
       ]
     },
     "/sources": {
@@ -394,31 +425,27 @@
         "S9",
         "S10",
         "S11",
-        "S12"
+        "S12",
+        "S13",
+        "S14"
       ]
     },
     "/diskografie/4/rok": {
       "verified": true,
       "source_ids": [
-        "S10",
-        "S11",
-        "S12"
+        "S1"
       ]
     },
     "/diskografie/4/nazev": {
       "verified": true,
       "source_ids": [
-        "S10",
-        "S11",
-        "S12"
+        "S1"
       ]
     },
     "/diskografie/4/nosic": {
       "verified": true,
       "source_ids": [
-        "S10",
-        "S11",
-        "S12"
+        "S1"
       ]
     },
     "/diskografie/5/rok": {
@@ -426,7 +453,7 @@
       "source_ids": [
         "S10",
         "S11",
-        "S12"
+        "S13"
       ]
     },
     "/diskografie/5/nazev": {
@@ -434,7 +461,7 @@
       "source_ids": [
         "S10",
         "S11",
-        "S12"
+        "S13"
       ]
     },
     "/diskografie/5/nosic": {
@@ -442,7 +469,7 @@
       "source_ids": [
         "S10",
         "S11",
-        "S12"
+        "S13"
       ]
     },
     "/diskografie/6/rok": {
@@ -464,6 +491,24 @@
       "source_ids": [
         "S10",
         "S11"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S13"
       ]
     }
   }
