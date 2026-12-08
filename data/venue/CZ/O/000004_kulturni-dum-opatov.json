@@ -1,0 +1,103 @@
+{
+  "id": "000004",
+  "name": "Kulturní dům Opatov",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": "Opatovská",
+    "number": "1754/14"
+  },
+  "description": "Kulturní dům Opatov na Jižním Městě, významné pražské kulturní a koncertní místo 80. let. Česká televize popisuje zahájení jeho kulturní činnosti kolem roku 1982 a pozdější klubovou dramaturgii. Současná adresa objektu je Opatovská 1754/14, Praha 11.",
+  "urls": {
+    "facebook": null,
+    "web": "https://www.mlp.cz/pobocky/opatov/"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Opatov",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/clanky/174-opatov/",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Historie kulturního střediska Opatov a jeho role v pražské klubové scéně 80. let."
+    },
+    {
+      "id": "S2",
+      "title": "40 let od otevření Opatova",
+      "publisher": "Městská knihovna v Praze",
+      "url": "https://www.mlp.cz/cz/40-let-od-otevreni-opatova",
+      "accessed_at": "2026-12-08",
+      "type": "institutional_history",
+      "notes": "Potvrzuje Kulturní dům Opatov, Praha 11 a současnou adresu Opatovská 1754/14."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
