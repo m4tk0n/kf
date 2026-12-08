@@ -1,0 +1,102 @@
+{
+  "id": "000101",
+  "name": "The Toy Dolls",
+  "genres": [
+    "punk",
+    "punk rock",
+    "oi"
+  ],
+  "country": "GB",
+  "city": "Sunderland",
+  "urls": {
+    "web": "https://www.toydolls.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Britská punkrocková skupina ze Sunderlandu, založená roku 1979. Je známá melodickým, rychlým punkem, humornými texty a výraznou kytarovou hrou Michaela „Olgy“ Algara. V Praze vystoupila 15. dubna 1991 v KD Eden.",
+  "rok-od": 1979,
+  "rok-do": null,
+  "prvni koncert": "1979-10-20",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Toy Dolls: Artist Spotlight",
+      "publisher": "Sennheiser",
+      "url": "https://www.sennheiser.com/en-de/artists/the-toy-dolls",
+      "accessed_at": "2026-12-08",
+      "type": "artist_profile",
+      "notes": "Uvádí vznik kapely roku 1979 v Sunderlandu a první koncert 20. 10. 1979."
+    },
+    {
+      "id": "S2",
+      "title": "The Toy Dolls at KD Eden Prague – setlist and concert timeline",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlist/the-toy-dolls/1991/kd-eden-prague-czechia-6bfac62e.html",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Potvrzuje koncert v KD Eden v Praze 15. 4. 1991 a časovou návaznost na evropské turné."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
