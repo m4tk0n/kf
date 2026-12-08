@@ -2897,3 +2897,43 @@ Aktualizováno: 2026-12-08. Záznamy byly průběžně přeneseny do katalogu JS
 - Eventy: 12 (ID 000001–000012)
 - Venue: 6 (ID 000001–000006)
 - Čítače a příslušné indexy jsou aktualizovány.
+
+
+## Rozšíření koncertní větve Plexis / OZW / západočeský punk (1984–1985)
+
+Aktualizováno: 2026-12-08.
+
+### Nové kapely
+- OZW (Onkel Zbynda's Winterrock) — ID `000016`, Praha; novovlnná skupina Zdeňka Lorenze, charakteristická maskovanými vystoupeními.
+- Šumák — ID `000017`; doložené vystoupení s Plexis na Chmelnici 13. 12. 1984, další biografické údaje zatím chybí.
+- A 64 — ID `000018`, Praha; punková skupina 1983–1984.
+- Zastávka Mileč — ID `000019`, Plzeň; punková skupina 1983–1984, předchůdce části sestavy Znouzectnosti.
+
+### Nová místa
+- Junior klub Na Chmelnici — venue ID `000007`, historická adresa Koněvova 219, Praha 3.
+- Klub 007 Strahov — venue ID `000008`, Praha; přesná historická adresa/číslo bloku není v použitých pramenech ověřeno.
+
+### Nově zapsané koncerty
+- **11. 8. 1984 – letní festival, Meziříčí:** první koncert Plexis P.M. Zdroje se rozcházejí v názvu místa (České Meziříčí vs. Velké Meziříčí); event zachovává tuto nejistotu a přesný areál není určen. Na festivalu hrály také další skupiny včetně Visacího zámku, Rio a Frou Frou; jejich vazby je třeba doplnit.
+- **Září 1984 – punková svatba ve Slunečné u České Lípy:** Plexis, Mrtvý miminka a Zastávka Mileč; přesný den a areál nejsou známy.
+- **Říjen 1984 – Kladno:** koncertní akce v okruhu A 64, Plexis a Mrtvých miminek; přesný den a klub vyžadují další ověření.
+- **13. 12. 1984 – Junior klub Na Chmelnici, Praha:** dvojkoncert Šumák + Plexis, programové sloty 17:00 a 20:00. V katalogu je jeden event se dvěma sloty, nikoli dva eventy.
+- **16. 2. 1985 – Ostrov nad Ohří:** koncert Plexis, přesný den doložen koncertním archivem kapely.
+- **26. 3. 1985 – klub Motorlet, Praha:** živé vystoupení OZW zachycené na soukromé kazetě Live Motorlet. Adresa klubu zatím není určena.
+- **Březen 1985 – Písnice:** svatební koncert Plexis s několika heavy metalovými skupinami; jejich názvy a přesný den nejsou doloženy.
+- **Květen 1985 – Klub 007 Strahov, Praha:** Plexis + OZW; přesný den není doložen.
+
+### Otevřené body
+- Doplnit účinkující festivalu 11. 8. 1984 v Meziříčí (Visací zámek, Rio, Frou Frou a další) a vyřešit rozpor České vs. Velké Meziříčí.
+- Dohledat úplnou historii a sestavu Šumáku; zatím je znám jen koncertní doklad z Chmelnice.
+- Doplnit přesné datum a klub koncertu Plexis v Kladně v říjnu 1984 a místo svatby v Písnici v březnu 1985.
+- Identifikovat historický klub Motorlet a jeho adresu.
+- Zkontrolovat, zda koncert Plexis + OZW v květnu 1985 na 007 měl přesné datum nebo plakát.
+- Dále dohledávat koncerty F.P.B. a HNF, zejména regionální akce s přesným datem, venue a kompletními line-upy.
+
+### Katalog po rozšíření
+- Kapely: 19 (ID 000001–000019)
+- Eventy: 20 (ID 000001–000020)
+- Venue: 8 (ID 000001–000008)
+- Turné: 0
+- Čítače a indexy byly aktualizovány.
