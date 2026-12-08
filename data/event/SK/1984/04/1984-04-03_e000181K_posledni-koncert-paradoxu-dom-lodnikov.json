@@ -1,0 +1,155 @@
+{
+  "id": "e000181K",
+  "name": "Poslední koncert Paradoxu – Dom lodníkov",
+  "datum_od": "1984-04-03",
+  "datum_do": "1984-04-03",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "v000074D",
+  "band_ids": [
+    "b000043P"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_concert_archive",
+      "notes": "Samostatná sekce Paradox uvádí 1984-04-03, Bratislava, Dom lodníkov."
+    },
+    {
+      "id": "S2",
+      "title": "História",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/historia.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Historie Paradoxu uvádí jeho koncertní činnost v roce 1983 a 1984; pro poslední koncert potvrzuje datum 3. 4. 1984 v Dome lodníkov."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1984-04-03",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oficiální historie výslovně označuje tento koncert za poslední vystoupení Paradoxu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
