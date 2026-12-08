@@ -13,7 +13,8 @@
     "000078",
     "000086",
     "000092",
-    "000079"
+    "000079",
+    "000052"
   ],
   "tour_id": null,
   "sources": [
@@ -120,7 +121,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/sources": {
@@ -202,6 +204,12 @@
     }
   },
   "lineup": [
+    {
+      "name": "SPS (Snížená pracovní schopnost)",
+      "band_id": "000052",
+      "status": "performed",
+      "notes": "Dobová reportáž Melodie uvádí SPS jako kapelu, která koncert zahájila; retrospektivní seznam Našrotu je v soupisu dvanácti skupin nezmiňuje."
+    },
     {
       "name": "Našrot",
       "status": "performed",
