@@ -1,0 +1,82 @@
+{
+  "id": "v000010K",
+  "name": "KD Eden",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Kulturní dům Eden v Praze, kde 27. února 1991 vystoupili UK Subs.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "UK Subs – Praha 27. 2. 1991",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/concerts/uk-subs-5be2a767-7d89-48bc-b4bb-bbee3ae79ec0",
+      "accessed_at": "2026-12-08",
+      "type": "concert_database",
+      "notes": "Záznam uvádí KD Eden, Praha a datum 27. 2. 1991."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
