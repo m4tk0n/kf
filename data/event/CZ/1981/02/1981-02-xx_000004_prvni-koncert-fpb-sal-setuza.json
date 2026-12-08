@@ -10,7 +10,7 @@
     "000007"
   ],
   "tour_id": null,
-  "description": "První koncert skupiny F.P.B. se uskutečnil v únoru 1981 v sále podniku Setuza v Ústí nad Labem. Podle vzpomínky Miroslava Wanka nejprve vystoupila skupina Mikron; poté F.P.B. v rané dvojici Wanek–Růžička zahrála dvě skladby. Mikron je v této chvíli uveden jako součást programu, ale samostatný profil ani vazba účinkujícího zatím nejsou vytvořeny.",
+  "description": "Česká televize uvádí první koncert F.P.B. v únoru 1981 v Ústí nad Labem; diplomová práce UPOL jej lokalizuje do sálu podniku Setuza. Miroslav Wanek ve vzpomínce popisuje, že před F.P.B. zahrál Mikron sedm skladeb. Datace prvního vystoupení v Setuze není zcela jednotná: rozhovor Headlineru uvádí podzim 1980. Vedle toho existuje samostatně doložené společné vystoupení rané F.P.B. a Mikronu v restauraci Chaloupka v Dubí dne 28. 3. 1981; není zatím prokázáno, zda šlo o odlišnou akci nebo zda se některé vzpomínky vztahují k témuž ranému koncertu.",
   "sources": [
     {
       "id": "S1",
@@ -29,6 +29,33 @@
       "accessed_at": "2026-12-08",
       "type": "thesis",
       "notes": "Str. 46 potvrzuje sál podniku Setuza v Ústí nad Labem; rok 1981, bez přesného měsíce."
+    },
+    {
+      "id": "S3",
+      "title": "Míra Wanek z Už jsme doma: Z Teplic přes Bohnice až do tajných studií The Residents",
+      "publisher": "Headliner",
+      "url": "https://news.headliner.cz/novinky/serial-divny-lidi-mira-wanek-vydrzim-dal-s-uz-jsme-doma",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Wanek v rozhovoru uvádí první koncert rané sestavy F.P.B. v ústecké Setuze na podzim 1980, což je v rozporu s únorem 1981 v profilu ČT."
+    },
+    {
+      "id": "S4",
+      "title": "Pako – patafyzika v Teplicích a její historie",
+      "publisher": "Skupina XXVI",
+      "url": "https://www.xxvi.cz/index.php/novinky/pako-patafyzika-v-teplicich-a-jeji-historie",
+      "accessed_at": "2026-12-08",
+      "type": "historical_article",
+      "notes": "Dokládá samostatné vystoupení F.P.B. po prvním patafyzickém kolegiu v restauraci Chaloupka v Dubí dne 28. 3. 1981."
+    },
+    {
+      "id": "S5",
+      "title": "Mýty české hudební alternativy osmdesátých let",
+      "publisher": "Univerzita Karlova – Pavla Jonssonová",
+      "url": "https://dspace.cuni.cz/bitstream/handle/20.500.11956/52883/140027781.pdf?isAllowed=y&sequence=1#page=82",
+      "accessed_at": "2026-12-08",
+      "type": "dissertation",
+      "notes": "Popisuje první společné vystoupení rané F.P.B. a Mikronu v restauraci Chaloupka v Dubí; zůstává otevřené, zda šlo o jiný koncert než Setuza."
     }
   ],
   "date_claims": [
@@ -47,6 +74,14 @@
         "S2"
       ],
       "notes": "Diplomová práce potvrzuje rok 1981, ale neuvádí měsíc."
+    },
+    {
+      "date": "1980",
+      "precision": "year",
+      "source_ids": [
+        "S3"
+      ],
+      "notes": "Rozhovor s Miroslavem Wankem uvádí podzim 1980; v rozporu s únorem 1981 v ČT."
     }
   ],
   "field_verification": {
@@ -62,15 +97,19 @@
       ]
     },
     "/datum_od": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/datum_do": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/country": {
@@ -115,14 +154,18 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     }
   }
