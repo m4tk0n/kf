@@ -1,0 +1,106 @@
+{
+  "id": "v000076V",
+  "name": "VŠ klub Konventná",
+  "country": "SK",
+  "city": "Bratislava",
+  "address": {
+    "street": "Konventná",
+    "number": null
+  },
+  "description": "Vysokoškolský klub na Konventnej ulici v Bratislavě; přesné číslo popisné nebylo v použitých pramenech ověřeno.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lord Alex – Bratislava",
+      "publisher": "Databáza slovenského punku / Archív slovenskej punkovej scény",
+      "url": "https://www.databazapunku.sk/kapela/lord-alex/",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí první vystoupení Lord Alex v srpnu 1988 ve VŠ klubu na Konventní ulici v Bratislavě."
+    },
+    {
+      "id": "S2",
+      "title": "Lord Alex – bio a historie",
+      "publisher": "Bandzone – Lord Alex",
+      "url": "https://bandzone.cz/lordalex?at=info&vc=1",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_biography",
+      "notes": "Kapelní historie potvrzuje první vystoupení pod názvem Lord Alex v srpnu 1988 ve VŠ klubu na Konventné."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
