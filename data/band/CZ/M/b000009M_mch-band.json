@@ -1,0 +1,127 @@
+{
+  "id": "b000009M",
+  "name": "MCH Band",
+  "genres": [
+    "alternativní rock",
+    "experimentální rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská alternativní a experimentální skupina Mikoláše Chadimy, aktivní od roku 1982. V dubnu 1988 vystoupila tajně ve Varšavě s francouzsko-nizozemskou skupinou Encore + Grande; 5. listopadu 1989 hrála na Festivalu nezávislé československé kultury ve Wrocławi společně se Šanovem 1.",
+  "rok-od": 1982,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MCH Band",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2992-mch-band/",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Uvádí vznik v roce 1982 v Praze, tajný koncert ve Varšavě v dubnu 1988 a vystoupení s Šanovem ve Wrocławi v listopadu 1989."
+    },
+    {
+      "id": "S2",
+      "title": "MCH Band – archiv koncertů",
+      "publisher": "MCH Band (oficiální archiv)",
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv uvádí 5. 11. 1989 festival ve Wrocławi a 2. 12. 1989 festival Permutant v Kodani."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
