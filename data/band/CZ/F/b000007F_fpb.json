@@ -13,13 +13,79 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Teplická punková skupina založená v prosinci 1980 Miroslavem Wankem a Petrem Růžičkou. První sestava navázala na hudebníky skupiny Mikron. V roce 1985 vystoupilo trio Wanek–Nový–Hanzlík na festivalu Jarocin v Polsku. Po odchodu Wanka a Hanzlíka pokračovala od roku 1986 odlišná sestava s Radovanem Uhlířem a Kamilem Krůtou; skupina se rozpadla v roce 1987.",
+  "description": "Teplická punková a alternativní skupina založená v prosinci 1980 Miroslavem Wankem a Petrem Růžičkou. První vystoupení pod názvem F.P.B. odehrála v únoru 1981 v Ústí nad Labem. Po počáteční proměnlivé sestavě se ustálilo trio Miroslav Wanek (zpěv, baskytara), Milan Nový (bicí) a Romek Hanzlík (kytara); v letech 1982–1983 se sestava rozšířila mimo jiné o Pavla Keřku, Iva Dolanského a zpěvačky Ilmu Maršíčkovou a Marii Červinkovou. Po odchodu Wanka a Hanzlíka k Už jsme doma v roce 1986 pokračovala odlišná sestava s Radovanem Uhlířem a Kamilem Krůtou, kterou Wanek zpětně označoval jako „Nové F.P.B.“. Česká televize datuje rozpad do roku 1987; jiné databáze uvádějí činnost do roku 1991, což souvisí také s pozdějším vydáním studiových nahrávek. Název je zkratkou českého označení Čtvrtá cenová skupina; anglické rozvedení se v pramenech objevuje ve variantách Fourth Price Band a Fourth Prize Band.",
   "rok-od": 1980,
   "rok-do": 1987,
-  "prvni koncert": null,
+  "prvni koncert": "1981-02, Ústí nad Labem",
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1984,
+      "nazev": "Live v Gongu (též Live Praha Gong 14.12.1984)",
+      "nosic": "MC (živá nahrávka; datum 14. 12. 1984 uvádí katalogová varianta názvu)"
+    },
+    {
+      "rok": 1985,
+      "nazev": "Opatov – live",
+      "nosic": "MC (živá nahrávka)"
+    },
+    {
+      "rok": 1987,
+      "nazev": "Early Years",
+      "nosic": "MC (album; nahrávky pravděpodobně z let 1982–1983)"
+    },
+    {
+      "rok": 1987,
+      "nazev": "Jedem v punku jako v tanku / Brnění v hlavě",
+      "nosic": "MC (sestřih živých nahrávek z Gongu 1984, Opatova 1985 a Brna 1987; v katalogu Musicbase označeno jako neoficiální vydání)"
+    },
+    {
+      "rok": 1987,
+      "nazev": "Rockfest 1987",
+      "nosic": "MC (živá nahrávka)"
+    },
+    {
+      "rok": 1987,
+      "nazev": "1984 The Third",
+      "nosic": "zahraniční kompilace (Francie; obsahuje skladbu Egoista; fyzický nosič v použitém zdroji neurčen)"
+    },
+    {
+      "rok": 1987,
+      "nazev": "Razie",
+      "nosic": "kompilace českých punkových kapel (fyzický nosič v použitém zdroji neurčen)"
+    },
+    {
+      "rok": 1987,
+      "nazev": "Hrubý punkový hláska",
+      "nosic": "kompilace české alternativní scény, vydala Ukrutnost (fyzický nosič v použitém zdroji neurčen)"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Czechoslovakia (Ten Czechoslovak Years 78–88)",
+      "nosic": "zahraniční kompilace vydaná v Memphisu, USA (fyzický nosič v použitém zdroji neurčen)"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Kdo z koho, ten z toho",
+      "nosic": "LP (studiové album; N.A.R. Records, katalog NA 0002-1311)"
+    },
+    {
+      "rok": 1991,
+      "nazev": "FPB Live",
+      "nosic": "SP/EP (NAR; katalog CzechMusic jej eviduje jako samostatné vydání; souvislost s živými bonusy na LP/dvojalbu je třeba ještě ověřit)"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Kniha přání a stížností",
+      "nosic": "3CD (retrospektivní kompilace; 58 nahrávek, z toho 17 studiových z alba Kdo z koho, ten z toho)"
+    },
+    {
+      "rok": 2021,
+      "nazev": "Rockfest Live 1986",
+      "nosic": "LP (archivní živé album; Papagájův Hlasatel Records)"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -38,6 +104,60 @@
       "accessed_at": "2026-12-08",
       "type": "band_profile",
       "notes": "Uvádí počátky v Teplicích v prosinci 1980, sestavy a koncertní činnost."
+    },
+    {
+      "id": "S3",
+      "title": "F.P.B.",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/118-f-p-b/",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "Podrobný profil: založení v prosinci 1980, první koncert v únoru 1981 v Ústí nad Labem, personální vývoj, Rockfest 1986 a 1987, rozpad, dochované nahrávky a kompilace. ČT vymezuje činnost 1980–1987."
+    },
+    {
+      "id": "S4",
+      "title": "F.P.B.",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=206-F-P-B&lang=CZ",
+      "accessed_at": "2026-12-08",
+      "type": "music_reference",
+      "notes": "Uvádí období 1980–1991, sestavu a vydání Kdo z koho, ten z toho (NAR 1991), FPB Live (NAR 1991) a kompilaci Kniha přání a stížností (2008); časové vymezení se rozchází s profilem ČT."
+    },
+    {
+      "id": "S5",
+      "title": "F.P.B.",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/f-p-b",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Diskografický přehled uvádí mimo jiné Early Years (1987), Jedem v punku jako v tanku / Brnění v hlavě (1987), živé kazety, Rockfest 1986/1987, Kdo z koho, ten z toho (1991), Kniha přání a stížností (2008) a Rockfest Live 1986 (2021). Některé kazetové položky jsou neoficiální nebo samovydané."
+    },
+    {
+      "id": "S6",
+      "title": "Kdo Z Koho, Ten Toho",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/kdo-z-koho-ten-toho",
+      "accessed_at": "2026-12-08",
+      "type": "release_catalog",
+      "notes": "Dokládá vinylové vydání N.A.R. Records, katalog NA 0002-1311, a uvádí tracklist včetně živé části označené F.P.B. – Live."
+    },
+    {
+      "id": "S7",
+      "title": "Kniha přání a stížností – retrospektivní trojalbum",
+      "publisher": "Kulturní klub, digitalizované číslo 11–12/2008",
+      "url": "https://files.scriptum.cz/scriptum/kulturni-klub/kulturni-klub_2008_11-12_ocr.pdf#page=20",
+      "accessed_at": "2026-12-08",
+      "type": "contemporary_music_press",
+      "notes": "Dobový článek k vydání 3CD uvádí, že Miroslav Wanek shromáždil 58 nahrávek, z nichž 17 bylo studiových a pocházelo z LP Kdo z koho ten toho; zbytek tvořily dobové nahrávky různé kvality."
+    },
+    {
+      "id": "S8",
+      "title": "F.P.B.: Kniha Přání A Stížností",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/kniha-prani-a-stiznosti",
+      "accessed_at": "2026-12-08",
+      "type": "release_catalog",
+      "notes": "Katalog 3CD Malarie Records (2008), potvrzuje tři disky, personální obsazení původní sestavy a technické údaje vydání."
     }
   ],
   "field_verification": {
@@ -96,7 +216,10 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -113,8 +236,10 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/email": {
       "verified": false,
@@ -125,8 +250,321 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/11/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/12/rok": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/12/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/12/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ]
     }
   }
 }
