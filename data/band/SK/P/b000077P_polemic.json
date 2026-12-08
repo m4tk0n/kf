@@ -1,0 +1,171 @@
+{
+  "id": "b000077P",
+  "name": "Polemic",
+  "genres": [
+    "ska",
+    "ska-punk",
+    "reggae"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská slovenská ska skupina založená v roce 1988 partou ska nadšenců. V raném období koncertovala především v Bratislavě a okolí a pořizovala první demo nahrávky. V roce 1993 absolvovala první zahraniční koncerty; v roce 1994 prošla výraznou personální obměnou. Žánrově jde především o ska/reggae, do databáze punkové scény je zařazena kvůli vazbám na ska-punkovou scénu.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Polemic – kapela",
+      "publisher": "Oficiální web Polemic",
+      "url": "https://www.polemic.sk/kapela/",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Oficiální chronologie: vznik party ska nadšenců v roce 1988, rané koncerty v Bratislavě a okolí a demo nahrávky."
+    },
+    {
+      "id": "S2",
+      "title": "Polemic",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10821",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí vznik 1988, Bratislavu, ska-reggae styl, první koncerty a rané demo nahrávky."
+    },
+    {
+      "id": "S3",
+      "title": "Historie kapely Polemic",
+      "publisher": "Polemic.cz",
+      "url": "https://www.polemic.cz/historie-kapely-polemic/",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Doplňková historie prvních koncertů, dem a zahraničního působení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/field_verification": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
