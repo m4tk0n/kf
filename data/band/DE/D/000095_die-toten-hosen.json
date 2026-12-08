@@ -1,0 +1,100 @@
+{
+  "id": "000095",
+  "name": "Die Toten Hosen",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "DE",
+  "city": "Düsseldorf",
+  "urls": {
+    "web": "https://www.dth.de/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá punkrocková skupina z Düsseldorfu, založená roku 1982. Patří k nejvýznamnějším západoněmeckým punkovým kapelám. Dne 15. září 1987 vystoupila na Mírovém koncertu Olofa Palmeho v plzeňském amfiteátru Lochotín; koncert skončil policejním zásahem.",
+  "rok-od": 1982,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Die Toten Hosen live in Pilsen, Amphitheater Lochotín am 15.09.1987",
+      "publisher": "Die Toten Hosen – DTH-DTA Archiv",
+      "url": "https://www.dth-dta.de/de/1982-1990/tour/ein-bunter-abend-fuer-eine-schwarze-republik/1987-09-15-pilsen-amphitheater-lochotin",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Archiv kapely uvádí koncert 15. 9. 1987 v amfiteátru Lochotín v Plzni."
+    },
+    {
+      "id": "S2",
+      "title": "Festival v Lochotíně očima X. správy SNB",
+      "publisher": "Archiv bezpečnostních složek",
+      "url": "https://www.abscr.cz/archivalie/festival-v-lochotine-ocima-x-spravy-snb/",
+      "accessed_at": "2026-12-08",
+      "type": "official_archive",
+      "notes": "ABS označuje Die Toten Hosen jako západoněmeckou punkrockovou skupinu a popisuje jejich vystoupení v Plzni 15. 9. 1987."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
