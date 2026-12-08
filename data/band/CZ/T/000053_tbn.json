@@ -1,0 +1,153 @@
+{
+  "id": "000053",
+  "name": "T.B.N.",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Nýřany",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Nýřanská punková kapela T.B.N. (To Bych Neřešil), podle reportáže z roku 2026 vzniklá v roce 2008. Je propojena se S.A.S. společnými členy a koncertní činností.",
+  "rok-od": 2008,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "T.B.N. – doložená účast na koncertě 17. 12. 2016",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=65",
+      "accessed_at": "2026-12-08",
+      "type": "concert_archive",
+      "notes": "Koncertní archiv S.A.S. uvádí kapelu v seznamu odehraného koncertu 17. 12. 2016 v Pankráci u Nýřan."
+    },
+    {
+      "id": "S2",
+      "title": "Vyvrhell fest na Božkově přilákal početnou návštěvu 7. 2. 2026",
+      "publisher": "Luděk Blovský",
+      "url": "https://ludek.blovsky.cz/vyvrhell-fest-na-bozkove-prilakal-pocetnou-navstevu-7-2-2026",
+      "accessed_at": "2026-12-08",
+      "type": "concert_review",
+      "notes": "Uvádí T.B.N. jako nýřanskou punkovou kapelu a rok vzniku 2008."
+    },
+    {
+      "id": "S3",
+      "title": "T.B.N. – kapelový profil",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=4931",
+      "accessed_at": "2026-12-08",
+      "type": "music_database",
+      "notes": "Uvádí punkový styl, Nýřany a seznam odehraných koncertů včetně společných akcí se S.A.S."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
