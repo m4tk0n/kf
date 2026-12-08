@@ -1,0 +1,105 @@
+{
+  "id": "000004",
+  "name": "Hospoda Pod Kopcem",
+  "country": "CZ",
+  "city": "Plzeň",
+  "address": {
+    "street": "Božkovské náměstí",
+    "number": "18"
+  },
+  "description": "Koncertní hospoda v plzeňské části Božkov. Dne 3.–4. února 2018 se zde konal festival Úmrtí Sida fest; dobová reportáž potvrzuje skutečná vystoupení deseti kapel včetně Čertůf punk.",
+  "urls": {
+    "facebook": "https://www.facebook.com/pages/Hospoda-Pod-Kopcem-Bozkov/149559705128483",
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ÚMRTI SIDA FEST",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/koncert/450909-plzen-pod-kopcem-umrti-sida-fest",
+      "accessed_at": "2026-12-08",
+      "type": "event_listing",
+      "notes": "Uvádí místo konání Pod kopcem, Božkovské náměstí 18, Plzeň."
+    },
+    {
+      "id": "S2",
+      "title": "Hospoda Pod Kopcem",
+      "publisher": "PlzeňskéKapely.cz",
+      "url": "https://www.plzenskekapely.cz/pl/kluby/hospoda-pod-kopcem",
+      "accessed_at": "2026-12-08",
+      "type": "venue_directory",
+      "notes": "Profil klubu v Božkově; uvádí adresu Božkovské náměstí 18, Plzeň."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
