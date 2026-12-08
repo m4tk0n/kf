@@ -1,0 +1,84 @@
+{
+  "id": "000002",
+  "name": "Palác kultury",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Pražský kulturní a kongresový objekt. HNF zde vystoupili 1. dubna 1988 v Malém sále v rámci programu Tvrdé jádro na Rockfestu ’88.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S6",
+      "title": "Každodenní život v Protektorátu a normalizaci – plakát Rockfest ’88",
+      "publisher": "Ústav pro studium totalitních režimů",
+      "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "archival_document",
+      "notes": "Reprodukce programu Rockfestu ’88; 1. dubna 1988, Malý sál, program Tvrdé jádro, mezi účinkujícími HNF."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
