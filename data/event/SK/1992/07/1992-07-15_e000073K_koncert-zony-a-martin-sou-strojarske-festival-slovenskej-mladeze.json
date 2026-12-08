@@ -7,7 +7,8 @@
   "city": "Martin",
   "venue_id": null,
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000044E"
   ],
   "tour_id": null,
   "sources": [
@@ -113,6 +114,12 @@
       ]
     },
     "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1"
