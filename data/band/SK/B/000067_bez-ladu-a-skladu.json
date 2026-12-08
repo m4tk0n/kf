@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská alternativní skupina z Trenčína založená v roce 1985. Zakládající sestavu tvořili Peter Kaščák, Richard Rybníček, Martin Beďaťš, Rastislav Kubica a třináctiletý Michal Kaščák. První významné vystoupení v roce 1986 absolvovala společně s CHVM a skupinou E; téhož roku se představila na pražském Rockfestu. Mezi významné koncerty patřil festival Čertovo kolo v letech 1987 a 1988 a vystoupení v Lipnici v roce 1988 po projevu Václava Havla.",
+  "description": "Slovenská alternativní skupina z Trenčína založená v roce 1985. První vystoupení proběhlo na svatbě v červnu 1985; první regulérní koncert odehrála na přehlídce Gympelrock '85. V březnu 1986 následoval první velký koncert společně s Chórem vážskych muzikantov (CHVM) a skupinou E Brno ve vysokoškolském klubu PRIMAF; poté se otevřela cesta na pražský Rockfest 86. Zakládající sestavu tvořili Peter Kaščák, Richard Rybníček, Martin Beďaťš, Rastislav Kubica a třináctiletý Michal Kaščák. Mezi významné koncerty patřily festivaly Čertovo kolo 1987 a 1988 a vystoupení v Lipnici v roce 1988 po projevu Václava Havla.",
   "rok-od": 1985,
   "rok-do": 1997,
   "prvni koncert": null,
@@ -48,6 +48,24 @@
       "accessed_at": "2026-12-08",
       "type": "news_profile",
       "notes": "Potvrzuje vznik v roce 1985 v Trenčíně, Rockfest 86, festivaly Čertovo kolo 87/88, Lipnici 88 a konec první etapy v roce 1997."
+    },
+    {
+      "id": "S4",
+      "title": "História – CHVM",
+      "publisher": "Chór vážskych muzikantov",
+      "url": "https://www.chvm.sk/chvm-2/historia/",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Uvádí společný koncert CHVM, Bez ladu a skladu a E Brno v březnu 1986 ve vysokoškolském klubu PRIMAF; označuje jej za první velký koncert BLAS."
+    },
+    {
+      "id": "S5",
+      "title": "Bez ladu a skladu – interview",
+      "publisher": "Unearthing the Music",
+      "url": "https://unearthingthemusic.eu/posts/bez-ladu-a-skladu-interview/",
+      "accessed_at": "2026-12-08",
+      "type": "interview",
+      "notes": "Michal Kaščák vzpomíná, že kapela odehrála první tři koncerty neoficiálně, poté ji CHVM vzalo do Bratislavy; šestým koncertem byl Rockfest v Praze."
     }
   ],
   "field_verification": {
@@ -115,7 +133,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
