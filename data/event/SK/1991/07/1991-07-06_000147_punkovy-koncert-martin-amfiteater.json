@@ -19,7 +19,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "band_concert_archive",
-      "notes": "Archiv odehraných koncertů Zóny A uvádí datum, město, místo a další účinkující. Do band_ids jsou zapsány pouze skupiny s ověřeným punkovým profilem v databázi."
+      "notes": "Oficiální koncertní archiv Zóny A uvádí datum, město, místo konání a další skupiny v hranaté závorce."
     }
   ],
   "date_claims": [
@@ -118,6 +118,32 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "lineup": [
+    {
+      "name": "Zóna A",
+      "band_id": "000092",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Ex Tip",
+      "band_id": "000081",
+      "country": "SK",
+      "status": "performed"
+    },
+    {
+      "name": "Hasiaci prístroj",
+      "country": "SK",
+      "status": "performed_reported",
+      "notes": "Další skupina uvedená v koncertním archivu Zóny A; samostatný profil zatím není přiřazen."
+    }
+  ]
 }
