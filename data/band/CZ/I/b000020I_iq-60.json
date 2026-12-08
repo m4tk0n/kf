@@ -13,13 +13,26 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Havířovská punková skupina působící v letech 1981–1984 a znovu 1987–1988. V první sestavě odehrála jediný koncert v blíže neurčeném sklepním prostoru klubu mladých v Havířově; později obnovila činnost s novou sestavou.",
+  "description": "Havířovská punková skupina působící v letech 1981–1984 a znovu 1987–1988. První sestava odehrála jediný koncert v blíže neurčeném sklepním prostoru klubu mladých v Havířově. Obnovená sestava debutovala v prosinci 1982 na akci Létorocky na VŠD v Žilině společně s Krachem a Třírychlostním Pepíčkem; v roce 1983 následovaly koncerty v Ostravě-Radvanicích, Hnojníku a Třanovicích. V létě 1983 vzniklo domácí demo, jehož záznam byl později nabízen v katalogu Rytmické mládeže jako součást kazety RM009.",
   "rok-od": 1981,
   "rok-do": 1988,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1983,
+      "nazev": "Demo (domácí nahrávka)",
+      "nosic": "demo; nahráno v létě 1983, později zařazeno do MC RM009 (C90, 1989)",
+      "vydavatel": null
+    },
+    {
+      "rok": 1989,
+      "nazev": "Rytmická mládež – RM009 (výběr)",
+      "nosic": "MC C90; katalog uvádí nahrávku IQ:60 z roku 1983",
+      "vydavatel": "Rytmická mládež"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -29,6 +42,24 @@
       "accessed_at": "2026-12-08",
       "type": "band_profile",
       "notes": "Uvádí dvě období činnosti 1981–1984 a 1987–1988, Havířov, první sestavu a jediný koncert první sestavy v klubu mladých."
+    },
+    {
+      "id": "S2",
+      "title": "Rytmická mládež – katalog kazet, Šot 11–12/1989, s. 36",
+      "publisher": "Šot, digitalizace Scriptum",
+      "url": "https://files.scriptum.cz/scriptum/sot/sot_1989_11-12_ocr.pdf#page=36",
+      "accessed_at": "2026-12-09",
+      "type": "contemporary_fanzine_and_tape_catalogue",
+      "notes": "Dobový katalog Rytmické mládeže uvádí u položky RM009 (C90, 1989) IQ:60 – nahrávka z roku 1983, punk rock. Jde o přímý doklad existence nahrávky z roku 1983 a jejího zařazení do kazetového katalogu v roce 1989; neprokazuje, že původní nahrávka vznikla či byla poprvé vydána právě na kazetě RM009."
+    },
+    {
+      "id": "S3",
+      "title": "IQ:60 – profil a historie kapely",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2684-iq-60/",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí první sestavu, obnovení s členy P.O.K., žánrové označení punk&roll, repertoár asi třiceti skladeb, premiéru obnovené sestavy na Létorocky v Žilině v prosinci 1982, koncerty v roce 1983 v Ostravě-Radvanicích, Hnojníku a Třanovicích a domácí demo natočené v létě 1983 Jiřím Prokšem. Profil rovněž popisuje pozdější přestávku."
     }
   ],
   "field_verification": {
@@ -83,19 +114,23 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/rok-do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/prvni koncert": {
@@ -111,8 +146,58 @@
       "source_ids": []
     },
     "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/vydavatel": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/vydavatel": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
   }
 }
