@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká alternativní skupina spojená s teplickou scénou. Na punkovém parníku 6. 7. 1985 vystoupila v původní sestavě Jindřich Dolanský, Milan Nový, Jiří Solar, Jiří Závodský, Petr Keřka a Julius Horváth. Podle pamětnického článku šlo prakticky o její první koncert. Miroslav Wanek z F.P.B. právě zde poprvé viděl její vystoupení a později do Už jsme doma přešel.",
+  "description": "Teplická alternativní skupina založená roku 1985 nezávisle na F.P.B.; podle ČT Bigbít vznikla z kapely A.S.P., která působila přibližně v letech 1984–1985. První koncertní vystoupení absolvovala 6. 7. 1985 na Punkovém parníku v původní sestavě. Po zhruba půl roce se k ní připojili Miroslav Wanek a Romek Hanzlík z F.P.B.; po odchodu čtyř členů původní sestavy zůstali Jindřich Dolanský a Julius Horváth a ustavila se dlouhodobá čtyřčlenná sestava Wanek, Hanzlík, Dolanský a Horváth. Milan Nový, spoluzakladatel skupiny a původně saxofonista, se v roce 1988 vrátil na bicí; v roce 1989 emigroval a nahradil jej Pavel Pavlíček. Pavel Keřka později převzal baskytaru po Wanekovi.",
   "rok-od": 1985,
   "rok-do": null,
   "prvni koncert": null,
@@ -30,6 +30,33 @@
       "accessed_at": "2026-12-08",
       "type": "oral_history_article",
       "notes": "Uvádí prakticky první koncert Už jsme doma na parníku 6. 7. 1985 a původní šestičlennou sestavu."
+    },
+    {
+      "id": "S2",
+      "title": "Už jsme doma",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/svet/kapely/2617-uz-jsme-doma/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Podrobná historie vzniku z A.S.P., prvního vystoupení na punkovém parníku, personálního přeskupení, sestavy a změn v letech 1988–1989."
+    },
+    {
+      "id": "S3",
+      "title": "Historie",
+      "publisher": "Už jsme doma – oficiální web",
+      "url": "https://uzjsmedoma.com/historie/",
+      "accessed_at": "2026-12-08",
+      "type": "official_band_history",
+      "notes": "Potvrzuje vznik v Teplicích roku 1985 a příchod Miroslava Wanka a Romka Hanzlíka přibližně po půl roce."
+    },
+    {
+      "id": "S4",
+      "title": "Už jsme doma",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=348-Uz-jsme-doma",
+      "accessed_at": "2026-12-08",
+      "type": "music_database",
+      "notes": "Doplňující přehled původní sestavy a personálních období; sekundární databázový zdroj."
     }
   ],
   "field_verification": {
@@ -88,7 +115,10 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -133,6 +163,15 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
