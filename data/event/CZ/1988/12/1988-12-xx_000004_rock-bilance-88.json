@@ -1,8 +1,8 @@
 {
   "id": "000004",
   "name": "Rock Bilance 88",
-  "datum_od": "1988-12-xx",
-  "datum_do": "1988-12-xx",
+  "datum_od": "1988-12-04",
+  "datum_do": "1988-12-04",
   "country": "CZ",
   "city": "Praha",
   "venue_id": "000003",
@@ -26,6 +26,14 @@
         "S3"
       ],
       "notes": "Concert Archives uvádí Rock Bilance '88 v Lucerně dne 4. prosince 1988. Jde o sekundární koncertní databázi, proto přesný den ponecháváme jako neověřené tvrzení."
+    },
+    {
+      "date": "1988-12-04",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Koncertní archiv Zóny A uvádí 4. 12. 1988 v pražské Lucerně akci Rockbilance a HNF jako účinkující."
     }
   ],
   "sources": [
@@ -55,6 +63,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_database",
       "notes": "Databázový záznam uvádí Rock Bilance '88 v Lucerně dne 4. prosince 1988; přesný den je zatím neověřený."
+    },
+    {
+      "id": "S2",
+      "title": "Odohrané koncerty – koncertní archív Zóna A",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-08",
+      "type": "band_concert_archive",
+      "notes": "Uvádí 4. 12. 1988 Praha, Lucerna – Rockbilance [HNF, Majklův strýček]."
     }
   ],
   "field_verification": {
@@ -69,15 +86,17 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
@@ -118,7 +137,8 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0/date": {
@@ -179,6 +199,13 @@
       "verified": true,
       "source_ids": [
         "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
