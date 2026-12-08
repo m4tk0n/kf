@@ -666,3 +666,36 @@ The study states that these bands, like Nico and other touring musicians, were p
 - Česká televize's Bigbít profile identifies the programme's core quartet as Mikoláš Chadima, Jindřich “Bizon” Biskup, Martin Klapper and Vlasta Marek; it also explains that the group was known among fans as Alfred Startka and used multiple cover titles.
 - For the Chvaletice photo, Pavel Turnovský appears in the caption instead of Martin Klapper. Do not force a single fixed lineup across all 1985 dates; personnel changed and the event-specific photograph is the stronger evidence for that particular date.
 - Source: https://www.ceskatelevize.cz/specialy/bigbit/kapely/2992-mch-band/
+
+
+## Nový checkpoint – MCH Band: Tišnov 1985, Vídeň 1989 a Kodaň 1989
+
+### 6. 4. 1985 – Tišnov, Jazz klub: doplnění konkrétní sestavy
+- MCH Band / program „198Four Well?!“ vystoupil pod krycím označením „Pražský host“ na koncertě skupiny Prostor.
+- Text ve *UNI* (esej o MCH Bandu 1984–1985) výslovně doplňuje, že si na tomto koncertě zahrál také **Martin Klapper**, který právě přijel z Dánska; jeho divoký zpěv je zachycen na nahrávce „Vylezl do třetího patra“.
+- Tím je Martin Klapper doložen pro tento konkrétní večer, nikoli pouze jako obecný člen sestavy programu.
+- Tišnovské noviny 2021 potvrzují krycí označení „Pražský host“ a souvislost s koncertem skupiny Prostor. Akademická studie Ondřeje Daniela doplňuje širší kontext tišnovského Jazz klubu a konspirativního názvu.
+- Zdroje:
+  - https://www.magazinuni.cz/hudba/eseje-hudba/mch-band-1984-1985/
+  - https://tisnovskenoviny.cz/wp-content/uploads/2021/04/TN11web.pdf#page=28
+  - https://reference-global.com/article/10.2478/jnmlp-2023-0011?tab=article
+- Poznámka: tento nález zpřesňuje event-specific personální záznam. Nevyvozovat, že Klapper byl jediným hostujícím hudebníkem; zdroj uvádí jeho účast.
+
+### 8. 4. 1989 – Vídeň, restaurace Nachtazyl / Nachtasyl
+- Oficiální koncertní archiv MCH uvádí koncert „Ex Extempore Chiefs Jamm Session“ dne **8. dubna 1989** v restauraci **Nachtazyl, Wien**.
+- Archiv specifikuje sestavu: J. J. Neduha (kytara, zpěv), Mikoláš Chadima (kytara, saxofony, zpěv), Vasil Schneider (flétna, tenor saxofon) a neidentifikovaný hráč na klávesy („??“).
+- Název podniku je v archivu zapsán jako „Nachtazyl“; varianta „Nachtasyl“ se objevuje v jiných zápisech/užití názvu. Zachovat původní podobu zdroje a normalizaci vést jako variantu, dokud nebude ověřena dobovým vídeňským pramenem.
+- Jde o vystoupení československých hudebníků v zahraničí, ale ne o standardní koncert MCH Bandu jako celku: evidovat pod projektem/seskupením Ex Extempore Chiefs.
+- Zdroj (oficiální archiv kapely): https://www.mchband.cz/archiv_koncerty.html
+- Nezávislé dobové potvrzení, identita klávesisty a přesná podoba názvu restaurace zůstávají otevřené.
+
+### 2. 12. 1989 – Kodaň, Den Gra Hall – Kristiania: zpřesnění mezinárodního debutu
+- Fotoarchiv MCH uvádí přesné datum **2. 12. 1989**, festival **Permutant ’89 – Festival for performance, eksperimentalmusik og video**, místo **Den Gra Hall – Kristiania, Kobenhaven**.
+- Uvedená sestava: Mikoláš Chadima, Hynek Schneider, Sláva Simon a Vladimír Helebrant.
+- Oficiální koncertní archiv kapely uvádí položku „02.12.1989 – Permutant ’89“ a navazující specifikaci místa Den Gra Hall – Kristiania, Kobenhaven, Denmark. Fotoarchiv navíc explicitně spojuje datum 2. 12. s kodanským vystoupením. Historie MCH a profil Mikoláše Chadimy na projektu Tváře vzdoru nezávisle potvrzují, že šlo o první vystoupení MCH Bandu na Západě v prosinci 1989, avšak bez přesného dne a sestavy.
+- Zdroje:
+  - https://www.mchband.cz/mcharchiv.htm
+  - https://www.mchband.cz/archiv_koncerty.html
+  - https://www.mchband.cz/historie.htm
+  - https://tvare-vzdoru.vaclavhavel.cz/cs/profil/21/mikolas-chadima
+- Přesný den a lineup jsou zatím primárně doloženy vlastním fotoarchivem kapely; nezávislý dánský program či dobový tisk nebyl nalezen.
