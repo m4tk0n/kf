@@ -1,0 +1,97 @@
+{
+  "id": "v000001L",
+  "name": "Lucerna",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Pražský koncertní prostor; v prosinci 1988 zde HNF vystoupili na akci Rock bilance 88.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hrdinové nové fronty (HNF)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2662-hrdinove-nove-fronty-hnf/",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia",
+      "notes": "Vznik, sestava, první koncerty, premiéry programů, Rockfest 1988, Rock bilance 88 a poslední koncert v Ostravě."
+    },
+    {
+      "id": "S8",
+      "title": "Za 2 piva, č. 64 – Rock-bilance ’88 v Lucerně",
+      "publisher": "Scriptum – archiv samizdatových a nezávislých periodik",
+      "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1988_64_ocr.pdf",
+      "accessed_at": "2026-12-08",
+      "type": "zine",
+      "notes": "Dobová reportáž z Rock-bilance ’88 v Lucerně; text uvádí HNF jako účinkující a jejich poslední koncert."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S8"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S8"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S8"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S8"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
