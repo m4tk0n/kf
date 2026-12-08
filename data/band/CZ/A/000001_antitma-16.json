@@ -1,0 +1,148 @@
+{
+  "id": "000001",
+  "name": "Antitma 16",
+  "genres": [
+    "punk",
+    "hard rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská školní skupina založená v říjnu 1978 třemi spolužáky Tomášem Archlebem (bicí), Oldřichem Sládkem (baskytara) a Karlem Jančákem (kytara). První neoficiální koncert odehrála v červnu 1979 na oslavě ukončení docházky na základní školu. Po personálních změnách vystoupila 4. 11. 1979 na 9. Pražských jazzových dnech v sestavě Karel Jančák (kytara), Ivan Mikloš (bicí), Jan Bokor (baskytara, zpěv) a Jaroslav Mareš (zpěv, kytara); v repertoáru byly mimo jiné skladby Smrček, Hrbáč a Něco. Po tomto vystoupení se členové rozešli v názorech na další hudební směřování. V roce 1980 pokračovala Antitma 16 v nové sestavě Karel Jančák (kytara), Jan Matouš (bicí), Luděk Adámek (baskytara) a Pavel Kománek (kytara), tentokrát převážně instrumentálním hard rockem s prostorem pro improvizaci, inspirovaným mimo jiné skupinou Zikkurat. Tato sestava přibližně rok zkoušela, ale podle dostupných pramenů již nevystoupila, a následně se rozešla. Kapela je uváděna jako neaktivní od roku 1981. Nahrávky skupiny nejsou doloženy.",
+  "rok-od": 1978,
+  "rok-do": 1981,
+  "prvni koncert": "1979-06-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Antitma 16",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/75-antitma-16",
+      "accessed_at": "2026-12-08",
+      "type": "encyclopedia_entry",
+      "notes": "Založení, období 1978–1981, Praha, zakladatelé, sestavy, hudební vývoj, vystoupení na 9. PJD, skladby a informace o nedoložených nahrávkách."
+    },
+    {
+      "id": "S2",
+      "title": "Antitma 16",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5543",
+      "accessed_at": "2026-12-08",
+      "type": "band_database",
+      "notes": "Potvrzuje rok založení, punkový styl, první koncert v červnu 1979, neaktivní stav, město Praha a historické sestavy."
+    },
+    {
+      "id": "S3",
+      "title": "9. Pražské jazzové dny",
+      "publisher": "Jazzová sekce",
+      "url": "https://jazzova-sekce.cz/9-prazske-jazzove-dny/",
+      "accessed_at": "2026-12-08",
+      "type": "event_program",
+      "notes": "Dobový program potvrzuje vystoupení Antitmy 16 v neděli 4. 11. 1979 od 10 hodin v sále Folimanka."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
