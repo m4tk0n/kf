@@ -1,0 +1,134 @@
+{
+  "id": "e000186V",
+  "name": "Vystoupení Mladých rozletů při výročí SNP – Gottwaldovo náměstí, Bratislava",
+  "datum_od": "1989-xx-xx",
+  "datum_do": "1989-xx-xx",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "v000077G",
+  "band_ids": [
+    "b000047M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mladé rozlety – Bratislava",
+      "publisher": "Databáza slovenského punku / Archív slovenskej punkovej scény",
+      "url": "https://www.databazapunku.sk/kapela/mlade-rozlety/",
+      "accessed_at": "2026-12-08",
+      "type": "band_history",
+      "notes": "Uvádí, že Mladé rozlety v roce 1989 vystoupily na bratislavském Gottwaldově náměstí při příležitosti výročí SNP. Peter Deák v citované vzpomínce popisuje akci, kostýmy kapely a přibližnou návštěvnost; přesné datum není uvedeno."
+    },
+    {
+      "id": "S2",
+      "title": "Námestie slobody",
+      "publisher": "Metropolitný inštitút Bratislavy",
+      "url": "https://mib.sk/projekt/namestie-slobody/",
+      "accessed_at": "2026-12-08",
+      "type": "institutional_history",
+      "notes": "Potvrzuje historický název Gottwaldovo námestie a jeho přejmenování na Námestie slobody po roce 1989."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1989-xx-xx",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Databáza slovenského punku řadí vystoupení při výročí SNP do roku 1989; přesný den ani měsíc neuvádí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
