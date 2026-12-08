@@ -1,0 +1,126 @@
+{
+  "id": "b000029A",
+  "name": "Agnostic Front",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "US",
+  "city": "New York",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Americká hardcore-punková skupina založená v New Yorku v roce 1980. V Praze vystoupila 8. února 1993 v klubu U Zoufalců společně s Madball.",
+  "rok-od": 1980,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Agnostic Front – biography",
+      "publisher": "AllMusic",
+      "url": "https://www.allmusic.com/artist/mn0000931105",
+      "accessed_at": "2026-12-08",
+      "type": "artist_biography",
+      "notes": "Uvádí vznik v New Yorku v roce 1980 a zařazení k newyorskému hardcore punku."
+    },
+    {
+      "id": "S2",
+      "title": "Prague – flyers and concert history",
+      "publisher": "ShowSpace",
+      "url": "https://www.showspace.org/locations/prague-cz",
+      "accessed_at": "2026-12-08",
+      "type": "concert_flyer_archive",
+      "notes": "Uvádí Agnostic Front a Madball v klubu U Zoufalců 8. února 1993."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
