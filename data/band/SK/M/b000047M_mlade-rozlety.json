@@ -31,9 +31,14 @@
       "nosic": "MC (demo)"
     },
     {
+      "rok": 1990,
+      "nazev": "Live",
+      "nosic": "živá nahrávka (typ fyzického nosiče nezjištěn)"
+    },
+    {
       "rok": 2001,
       "nazev": "Live in Elam",
-      "nosic": "MC (live)"
+      "nosic": "živá nahrávka / vydání; Databáza slovenského punku uvádí 2001, Last.fm 2003"
     }
   ],
   "sources": [
@@ -53,7 +58,7 @@
       "url": "https://www.projektpunk.cz/online/Mlade-rozlety",
       "accessed_at": "2026-12-08",
       "type": "music_research_database",
-      "notes": "Potvrzuje období 1987–1990 v Bratislavě a dochované nahrávky Düsseldorf (1988), MR II (1989) a Live (1990); uvádí také zaznamenané skladby."
+      "notes": "Potvrzuje období 1987–1990 v Bratislavě a dochované nahrávky Düsseldorf (1988), MR II (1989) a Live (1990); uvádí také zaznamenané skladby. Samostatná stránka nahrávky potvrzuje také Live (1990), živě pořízenou pětiskladbovou nahrávku; fyzický nosič není určen."
     },
     {
       "id": "S3",
@@ -99,6 +104,24 @@
       "accessed_at": "2026-12-08",
       "type": "contemporary_samizdat_fanzine",
       "notes": "Dobový report z Bratislavy popisuje společnou akci Kosa z nosa, Mladé rozlety, Lord Alex a Pokrytci. Tištěný údaj je „30.8.86“, ale uvedený den týdne (úterý), datum vydání čísla (21.8.1988) a nezávislé akademické určení události ukazují na 30.8.1988; původní chybný tiskový údaj je zachován v poznámce, nikoli převzat jako datum."
+    },
+    {
+      "id": "S8",
+      "title": "Mladé rozlety – Live (1990)",
+      "publisher": "ProjektPunk – Encyklopedie československé alternativní scény",
+      "url": "https://www.projektpunk.cz/online/Mlade-rozlety/3-Live",
+      "accessed_at": "2026-12-08",
+      "type": "music_research_database",
+      "notes": "Eviduje samostatnou živou nahrávku Live, nahranou živě v roce 1990, s pěti skladbami a obsazením Peter Deák, Peter Guláš a Martin Števko. Databáze neurčuje fyzický nosič."
+    },
+    {
+      "id": "S9",
+      "title": "Mladé rozlety – diskografie",
+      "publisher": "Last.fm",
+      "url": "https://www.last.fm/music/Mlad%C3%A9%20rozlety",
+      "accessed_at": "2026-12-08",
+      "type": "music_discography_database",
+      "notes": "Uvádí Düsseldorf (1988), MR II (1989) a Live in Elam (2003). Rok Live in Elam se rozchází s Databázou slovenského punku, která uvádí 2001."
     }
   ],
   "field_verification": {
@@ -214,70 +237,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/0/rok": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/0/nazev": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/0/nosic": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/1/rok": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/1/nazev": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/1/nosic": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/2/rok": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/2/nazev": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/2/nosic": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
+        "S2",
+        "S8",
+        "S9"
       ]
     },
     "/sources": {
@@ -289,7 +251,99 @@
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S9"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S9"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S9"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S9"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S9"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S9"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S8"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S8"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S8"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S9"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S9"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S9"
       ]
     }
   }
