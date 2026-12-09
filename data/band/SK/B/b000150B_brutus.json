@@ -1,7 +1,10 @@
 {
   "id": "b000150B",
   "name": "Brutus",
-  "genres": [],
+  "genres": [
+    "ska",
+    "rocksteady"
+  ],
   "country": "SK",
   "city": "Bratislava",
   "urls": {
@@ -10,8 +13,8 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími na bratislavské akci v roce 1983. Identita, přesná sestava, žánr, období činnosti a diskografie zatím nebyly nezávisle ověřeny. Profil je založen jako minimální koncertně doložený záznam; nelze jej bez dalších pramenů ztotožňovat s jinými skupinami stejného nebo podobného názvu.",
-  "rok-od": null,
+  "description": "Bratislavská skupina doložená v koncertním archivu Zóny A při vystoupeních v roce 1983 a 1984. Pamětnický rozhovor ji řadí mezi rané bratislavské kapely ska/rocksteady, uvádí vznik v roce 1982 a skladbu Strýčko Sam. Nejde o českou skupinu Brutus; jde o samostatný slovenský záznam.",
+  "rok-od": 1982,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -26,6 +29,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Oficiální chronologický koncertní archiv uvádí skupinu Brutus mezi účinkujícími na koncertě v Bratislavě v roce 1983."
+    },
+    {
+      "id": "S2",
+      "title": "Rozhovor – Joe67",
+      "publisher": "Pork pie-ezin",
+      "url": "https://pork-pie-ezin.blogspot.com/2019/07/",
+      "accessed_at": "2026-12-09",
+      "type": "oral_history_interview",
+      "notes": "Rozhovor o bratislavské ska scéně uvádí Brutus jako kapelu z roku 1982, zmiňuje skladbu Strýčko Sam a její podíl na formování místní komunity ska/rocksteady."
     }
   ],
   "field_verification": {
@@ -40,8 +52,10 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/country": {
       "verified": true,
@@ -62,12 +76,15 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -90,8 +107,11 @@
       "source_ids": []
     },
     "/sources": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/field_verification": {
       "verified": false,
