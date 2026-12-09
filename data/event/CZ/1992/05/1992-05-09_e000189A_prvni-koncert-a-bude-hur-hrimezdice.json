@@ -1,0 +1,148 @@
+{
+  "id": "e000189A",
+  "name": "První koncert A bude hůř – hostinec U Drobečka, Hříměždice",
+  "datum_od": "1992-05-09",
+  "datum_do": "1992-05-09",
+  "country": "CZ",
+  "city": "Hříměždice",
+  "venue_id": null,
+  "band_ids": [
+    "b000073A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie",
+      "publisher": "A bude hůř – oficiální web",
+      "url": "https://abudehur.com/historie.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Uvádí první koncert 9. 5. 1992 v hostinci U Drobečka, sestavu, přibližný čas 20:00–24:00 a další podrobnosti."
+    },
+    {
+      "id": "S2",
+      "title": "A Bude hůř",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5099",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Nezávisle opakuje datum prvního koncertu 9. 5. 1992 a historický text o vzniku kapely."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1992-05-09",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Shodné datum prvního koncertu v oficiální historii kapely a na Punk.cz."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
