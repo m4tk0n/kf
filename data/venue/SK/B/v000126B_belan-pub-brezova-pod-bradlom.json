@@ -1,0 +1,86 @@
+{
+  "id": "v000126B",
+  "name": "Belan pub",
+  "country": "SK",
+  "city": "Brezová pod Bradlom",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Podnik uvedený v koncertním archivu PUNKGEN jako místo festivalu Punkáči deťom 1.–2. 8. 2008. Přesná adresa a další identifikační údaje nejsou ověřeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí místa konání koncertů Načo Názov roku 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
