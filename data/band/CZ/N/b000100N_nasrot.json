@@ -1,0 +1,391 @@
+{
+  "id": "b000100N",
+  "name": "Našrot",
+  "genres": [
+    "hardcore punk",
+    "hardcore crossover"
+  ],
+  "country": "CZ",
+  "city": "Havlíčkův Brod",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Havlíčkobrodská hardcore-crossoverová skupina založená v březnu 1988 Petrem „Hrabošem“ Hrabalikem, Jiřím „Marthou“ Dvořákem a Josefem „Jouzou“ Bártou. Na podzim 1989 vystoupila na festivalu Punkeden na pražském Žofíně. Kapela sama se nehlásila k punku jako žánrové identitě; její hudba vycházela z hardcore, punku a undergroundu a bývala označována jako pub-core. Mezi další členy a spolupracovníky patřili Tomáš „Ceemek“ Hájek a hostující hráči na dechové a smyčcové nástroje.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1989,
+      "nazev": "Totálně našrot",
+      "nosic": "MC demo"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Nepříčet CS core ’88/’89",
+      "nosic": "MC sampler; 3 skladby"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Always The Same Victims",
+      "nosic": "MC sampler; 3 skladby"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Punk’n’oi – Rebélie!",
+      "nosic": "LP/MC sampler; 3 skladby"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Destructive Tour",
+      "nosic": "LP/CD/MC"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Punk & hardcore – Live Hlízov 16.3.1991",
+      "nosic": "MC sampler"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Live In Prague",
+      "nosic": "MC demo"
+    },
+    {
+      "rok": 1993,
+      "nazev": "Brain Investigator",
+      "nosic": "CD/MC"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Stručná historie času – Našrot",
+      "publisher": "Našrot – oficiální web",
+      "url": "https://www.nasrot.cz/page/strucna-historie-casu/s40.aspx",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik, členy, styl, diskografii a vystoupení na Punkedenu 1989."
+    },
+    {
+      "id": "S2",
+      "title": "Našrot",
+      "publisher": "Český hudební slovník",
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002555&task=record.record_detail",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Potvrzuje hardcore-crossoverové zařazení, založení 1988 a Havlíčkův Brod."
+    },
+    {
+      "id": "S3",
+      "title": "Našrot – Kapely",
+      "publisher": "Česká televize, Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2610-nasrot/",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Uvádí sestavu a účast na Punkedenu; cituje dobovou recenzi a vyjádření kapely, že se nehlásila k punku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
