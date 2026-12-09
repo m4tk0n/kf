@@ -1,0 +1,92 @@
+{
+  "id": "v000107S",
+  "name": "Hudební klub Stoun",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "address": {
+    "street": "Jiřího z Poděbrad",
+    "number": "3109"
+  },
+  "description": "Hudební klub Stoun; městský zpravodaj uvádí adresu Jiřího z Poděbrad 3109 a program koncertu Načo Názov 1. 5. 2009.",
+  "urls": {
+    "facebook": null,
+    "web": "https://www.stoun.cz/"
+  },
+  "sources": [
+    {
+      "id": "S58",
+      "title": "Zpravodaj Rady města Frýdku-Místku – duben 2009, program klubu Stoun",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-4-2009.pdf#page=15",
+      "accessed_at": "2026-12-09",
+      "type": "venue_program",
+      "notes": "Městský zpravodaj uvádí program Hudebního klubu Stoun na 1. 5. 2009: Punkrock Night, Madfalls, NSOS, Criminal Colecti-on a Načo Názov (SK). Uvádí adresu Jiřího z Poděbrad 3109 a začátek koncertů ve 21:00."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    }
+  }
+}
