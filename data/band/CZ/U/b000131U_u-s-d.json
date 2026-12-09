@@ -3,7 +3,7 @@
   "name": "Ú.S.D.",
   "genres": [],
   "country": "CZ",
-  "city": "Ústí nad Labem",
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
@@ -50,10 +50,8 @@
       ]
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls": {
       "verified": false,
