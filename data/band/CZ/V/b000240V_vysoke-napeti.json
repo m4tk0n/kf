@@ -1,0 +1,130 @@
+{
+  "id": "b000240V",
+  "name": "Vysoké Napětí",
+  "genres": [
+    "ska punk"
+  ],
+  "country": "CZ",
+  "city": "Vsetín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká kapela z Vsetína. Vlastní koncertní archiv uvádí její účast na koncertě s Načo Názov a Odpad 26. 12. 2009 v Púchově.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S57",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncert Načo Názov 26. 12. 2009 v Púchově, XXX club, společně s Ilegality, Odpad, Vysoké Napětí a Fight4life."
+    },
+    {
+      "id": "S59",
+      "title": "Vysoké Napětí – koncertní archiv",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-09",
+      "type": "band_concert_archive",
+      "notes": "Vlastní archiv kapely uvádí koncert 26. 12. 2009 v Púchově společně s Načo Názov a Odpad; kontaktní část uvádí Vsetín, Česká republika."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S57",
+        "S59"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S57",
+        "S59"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S57",
+        "S59"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S57",
+        "S59"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S57",
+        "S59"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S57",
+        "S59"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S57",
+        "S59"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S57",
+        "S59"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S57",
+        "S59"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S57",
+        "S59"
+      ]
+    }
+  }
+}
