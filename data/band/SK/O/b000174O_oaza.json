@@ -2,8 +2,8 @@
   "id": "b000174O",
   "name": "Oáza",
   "genres": [],
-  "country": "SK",
-  "city": "Nitra",
+  "country": null,
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
@@ -13,7 +13,7 @@
   "description": "Hudební skupina uvedená v koncertních přehledech na akcích v Nitře 14. 5. 1992 (tělocvična ŠD PF) a 6. 2. 1993 (Domino). Přesná identita, žánr, sestava a diskografie nejsou zatím ověřeny. Pozor na jmenovkyni: senická pop-rocková kapela Oáza vznikla až v roce 2005; není důkaz, že jde o stejnou skupinu.",
   "rok-od": null,
   "rok-do": null,
-  "prvni koncert": "1992-05-14",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -130,16 +130,12 @@
       "source_ids": []
     },
     "/country": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/description": {
       "verified": true,
@@ -149,10 +145,8 @@
       ]
     },
     "/prvni koncert": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/sources": {
       "verified": true,
