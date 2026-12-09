@@ -1,7 +1,12 @@
 {
   "id": "b000158C",
   "name": "Čenkovej deti",
-  "genres": [],
+  "genres": [
+    "hard rock",
+    "rock",
+    "rock'n'roll",
+    "blues"
+  ],
   "country": "SK",
   "city": "Bratislava",
   "urls": {
@@ -10,8 +15,8 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími na bratislavské akci v roce 1983. Identita, přesná sestava, žánr, období činnosti a diskografie zatím nebyly nezávisle ověřeny. Profil je založen jako minimální koncertně doložený záznam; nelze jej bez dalších pramenů ztotožňovat s jinými skupinami stejného nebo podobného názvu.",
-  "rok-od": null,
+  "description": "Bratislavská rocková skupina založená na začátku 80. let, koncertně doložená v srpnu 1983 na Partizánskej lúke. Podle rozhovoru s Peci Uherčíkem se její hudba pohybuje mezi melodickou písňovou tvorbou, blues a rock'n'rollem; další zdroj ji řadí k hard rocku. Základními osobnostmi sestavy byli zpěvák a kytarista Braňo Jehlár a klávesista Peťo Dobrota. Po dlouhé přestávce skupina znovu nahrála část starších skladeb.",
+  "rok-od": 1983,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -26,6 +31,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Oficiální chronologický koncertní archiv uvádí skupinu Čenkovej deti mezi účinkujícími na koncertě v Bratislavě v roce 1983."
+    },
+    {
+      "id": "S2",
+      "title": "Peci Uherčík: Začínal som na lavičkách v Ružinove",
+      "publisher": "Ružinovské ECHO",
+      "url": "https://www.ruzinovskeecho.sk/node/1502",
+      "accessed_at": "2026-12-09",
+      "type": "oral_history_interview",
+      "notes": "Rozhovor s členem kapely uvádí počátky skupiny v 80. letech, bratislavské kořeny členů, hudební charakter a základní členy Braňa Jehlára a Peťa Dobrotu."
     }
   ],
   "field_verification": {
@@ -40,8 +54,10 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/country": {
       "verified": true,
@@ -62,12 +78,15 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -90,8 +109,11 @@
       "source_ids": []
     },
     "/sources": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/field_verification": {
       "verified": false,
