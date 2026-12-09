@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská undergroundová skupina z Trenčína založená roku 1980. V dubnu 1989 vystoupila na Rockfestu v pražském Paláci kultury; její oficiální historie uvádí, že spolu s Vidiekom, BLaS, Zónou A, Dežem Ursínym a Mariánem Vargou zastupovala slovenskou scénu. Skupina se v průběhu osmdesátých let vyvíjela od undergroundového rocku k širšímu alternativnímu zvuku.",
+  "description": "Slovenská undergroundová skupina z Trenčína založená roku 1980. V dubnu 1989 vystoupila na Rockfestu v pražském Paláci kultury; její oficiální historie uvádí, že spolu s Vidiekom, BLaS, Zónou A, Dežem Ursínym a Mariánem Vargou zastupovala slovenskou scénu. Skupina se v průběhu osmdesátých let vyvíjela od undergroundového rocku k širšímu alternativnímu zvuku. Odborná studie Miroslava Michely (2017) řadí CHVM mezi trenčínské představitele slovenské alternativní/postpunkové scény a uvádí, že Ľuboš Džurík od roku 1985 vydával kazety alternativních kapel pod značkou Fukkavica Records a připravil dvě čísla samizdatu CHVM Informátor. Jde o doklad vydavatelské a dokumentační činnosti okolo skupiny; přesné tituly kazet je nutné dohledávat samostatně.",
   "rok-od": 1980,
   "rok-do": null,
   "prvni koncert": null,
@@ -49,6 +49,15 @@
       "accessed_at": "2026-12-09",
       "type": "festival_history",
       "notes": "Potvrzuje vznik v roce 1980 v Trenčíně a historii skupiny."
+    },
+    {
+      "id": "S3",
+      "title": "Punkrockové Slovensko / Punk rock in Slovakia",
+      "publisher": "Miroslav Michela, História 5/2017, s. 39–43",
+      "url": "https://www.sav.sk/journals/uploads/03122129michela%20a.pdf",
+      "accessed_at": "2026-12-09",
+      "type": "peer_reviewed_historical_article",
+      "notes": "Odborná studie uvádí CHVM jako trenčínskou alternativní/postpunkovou skupinu a zmiňuje, že Ľuboš Džurík od roku 1985 vydával kazety alternativních kapel pod značkou Fukkavica Records a připravil také dvě čísla kapelového samizdatu CHVM Informátor. Studie dále zasazuje CHVM do kontextu slovenské scény mimo Bratislavu. Nejde o doklad konkrétního koncertu ani úplnou diskografii."
     }
   ],
   "field_verification": {
@@ -108,7 +117,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -145,7 +155,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/diskografie/0/rok": {
