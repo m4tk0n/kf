@@ -708,6 +708,15 @@
       "accessed_at": "2026-12-09",
       "type": "label_interview",
       "notes": "Datovaný rozhovor s vydavatelem Hiraxem. Přímé potvrzení tří vydání Načo Názov v roce 2004: HRX 033 Komu že je lepšie... (CD/MC), HRX 034 Krok od zániku (CD/MC), HRX 035 Proti vetru (CD/MC). Duplicitní bibliografický záznam S41 je zachován; S43 přidává přesné datum publikace a rozlišuje anketu jako primární vydavatelský rozhovor."
+    },
+    {
+      "id": "S44",
+      "title": "Databázové pole pro přímý odkaz na logo kapely",
+      "publisher": "K&F interní datový standard",
+      "url": null,
+      "accessed_at": "2026-12-09",
+      "type": "schema_note",
+      "notes": "Pole band.url_logo je určeno pro přímou URL obrazového souboru loga. Zatím nebyl doložen konkrétní odkaz."
     }
   ],
   "field_verification": {
@@ -816,7 +825,7 @@
     },
     "/url_logo": {
       "verified": false,
-      "source_ids": []
+      "notes": "Přímý odkaz na obrazový soubor loga kapely; doplnit až po nalezení a ověření."
     },
     "/diskografie": {
       "verified": true,
@@ -1025,7 +1034,8 @@
         "S40",
         "S41",
         "S42",
-        "S43"
+        "S43",
+        "S44"
       ]
     },
     "/field_verification": {
