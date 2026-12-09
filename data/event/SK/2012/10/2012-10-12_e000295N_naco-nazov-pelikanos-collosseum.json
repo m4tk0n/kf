@@ -1,0 +1,110 @@
+{
+  "id": "e000295N",
+  "name": "Načo Názov / the Pelikanos – Collosseum, Košice",
+  "datum_od": "2012-10-12",
+  "datum_do": "2012-10-12",
+  "country": "SK",
+  "city": "Košice",
+  "venue_id": "v000105C",
+  "band_ids": [
+    "b000069N",
+    "b000301P"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S73",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 12. 10. 2012 v košickém Collosseu Načo Názov a the Pelikanos; 20. 10. 2012 ve 21:00 v Bar baru v Topoľčanech Rozpor, Načo Názov a Macumba; 16. 11. 2012 v klubu Bombura v Brezně Načo Názov, Rhodesian, Saprohyte a Godnoise. U koncertu 16. 11. archiv uvádí benefiční účel pro útulek Tuláčik."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2012-10-12",
+      "precision": "day",
+      "source_ids": [
+        "S73"
+      ],
+      "notes": "PUNKGEN uvádí Načo Názov a the Pelikanos; akce je spojena s křtem CD kapely Pelikanos."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    }
+  }
+}

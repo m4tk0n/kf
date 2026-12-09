@@ -970,6 +970,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 22. 3. 2013 v Diwadlu v Prievidzi Načo Názov, Jediná Možnosť, Barney Gumble a Proti srsti; Wynston Smyth je přeškrtnutý a akci nelze považovat za účinkování této kapely. Dále 1. 6. 2013 v pivárni Šestka v Púchově uvádí Načo Názov, Odpal, Pre Rum, the Pelicanos a Kačakura."
+    },
+    {
+      "id": "S73",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 12. 10. 2012 v košickém Collosseu Načo Názov a the Pelikanos; 20. 10. 2012 ve 21:00 v Bar baru v Topoľčanech Rozpor, Načo Názov a Macumba; 16. 11. 2012 v klubu Bombura v Brezně Načo Názov, Rhodesian, Saprohyte a Godnoise. U koncertu 16. 11. archiv uvádí benefiční účel pro útulek Tuláčik."
     }
   ],
   "field_verification": {
@@ -2717,6 +2726,54 @@
       ],
       "url_plakat": null,
       "event_id": "e000294N"
+    },
+    {
+      "datum": "2012-10-12",
+      "misto": "Collosseum, Košice, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "the Pelikanos"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí křest CD kapely Pelikanos; čas koncertu není uveden.",
+      "source_ids": [
+        "S73"
+      ],
+      "url_plakat": null,
+      "event_id": "e000295N"
+    },
+    {
+      "datum": "2012-10-20",
+      "misto": "Bar bar, Topoľčany, Slovensko",
+      "ucinkujici": [
+        "Rozpor",
+        "Načo Názov",
+        "Macumba"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí začátek ve 21:00.",
+      "source_ids": [
+        "S73"
+      ],
+      "url_plakat": null,
+      "event_id": "e000296N"
+    },
+    {
+      "datum": "2012-11-16",
+      "misto": "Bombura, Brezno, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Rhodesian",
+        "Saprohyte",
+        "Godnoise"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "Benefiční koncert na útulek Tuláčik.",
+      "source_ids": [
+        "S73"
+      ],
+      "url_plakat": null,
+      "event_id": "e000297N"
     }
   ],
   "kompilace": [
