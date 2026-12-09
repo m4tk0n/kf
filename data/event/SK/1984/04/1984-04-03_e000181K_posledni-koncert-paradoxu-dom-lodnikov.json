@@ -7,7 +7,9 @@
   "city": "Bratislava",
   "venue_id": "v000074D",
   "band_ids": [
-    "b000043P"
+    "b000043P",
+    "b000147A",
+    "b000149N"
   ],
   "tour_id": null,
   "sources": [
@@ -28,6 +30,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_history",
       "notes": "Historie Paradoxu uvádí jeho koncertní činnost v roce 1983 a 1984; pro poslední koncert potvrzuje datum 3. 4. 1984 v Dome lodníkov."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty (chronologický přehled)",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Obecný chronologický seznam Zóny A uvádí jako další účinkující Acylpirin a No a čo."
     }
   ],
   "date_claims": [
@@ -88,7 +99,7 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/0": {
@@ -106,7 +117,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims": {
@@ -149,6 +161,18 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
