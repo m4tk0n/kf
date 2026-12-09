@@ -1,0 +1,126 @@
+{
+  "id": "e000194A",
+  "name": "A bude hůř – koncert v RC Hrob",
+  "datum_od": "1998-06-19",
+  "datum_do": "1998-06-19",
+  "country": "CZ",
+  "city": "Hrob",
+  "venue_id": null,
+  "band_ids": [
+    "b000073A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Odehrané koncerty: 1997–2000",
+      "publisher": "Terra Ignota",
+      "url": "https://www.terraignota.cz/koncerty/odehrane-koncerty-1997-2000/",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Seznam vystoupení uvádí 19. 6. 1998 v RC Hrob koncert Terra Ignota s A bude hůř."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1998-06-19",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Terra Ignota uvádí A bude hůř jako účinkující na koncertě 19. 6. 1998 v RC Hrob."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
