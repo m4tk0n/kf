@@ -9,7 +9,10 @@
   "band_ids": [
     "b000022Z",
     "b000045L",
-    "b000051K"
+    "b000051K",
+    "b000119B",
+    "b000140S",
+    "b000142K"
   ],
   "tour_id": null,
   "sources": [
@@ -18,9 +21,9 @@
       "title": "Zóna A – koncerty",
       "publisher": "Zóna A (official website)",
       "url": "https://www.zonaa.sk/koncerty.html",
-      "accessed_at": "2026-12-08",
+      "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
-      "notes": "Oficiální archiv Zóny A uvádí 1988-03-xx, Drahovce, Dom kultúry. Archiv uvádí pouze březen 1988; hosté Krach, Bez ladu a skladu, Slniečko a Karpatské chrbáty. Archiv jako hosta uvádí také Krach; kapelní databáze však popisuje rozpad Krachu po událostech roku 1987. Tato chronologická nesrovnalost zůstává otevřená a Krach je zde uveden pouze jako archivem připsaný účastník."
+      "notes": "Oficiální archiv Zóny A uvádí 1988-03-xx, Drahovce, Dom kultúry; jako hosty uvádí Krach, Bez ladu a skladu, Slniečko a Karpatské chrbáty. Záznam obsahuje také Lord Alex podle druhého pramene. Chronologická nesrovnalost u Krachu (jeho rozpad je jinde kladen do roku 1987) zůstává otevřená; kapelu ponecháváme jako archivem připsaného účastníka."
     },
     {
       "id": "S2",
@@ -139,6 +142,24 @@
       ]
     },
     "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/5": {
       "verified": true,
       "source_ids": [
         "S1"
