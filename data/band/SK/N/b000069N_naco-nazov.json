@@ -951,7 +951,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2013",
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
-      "notes": "Archiv uvádí 23. 3. 2013 v klubu Kaktus v Banské Bystrici Načo Názov, Proti srsti a Nad Vecou. Dále 28. 3. 2013 ve Smerru v Žilině Načo Názov, Pelikanos a Odpal Prerum; a 20. 4. 2013 v bratislavském Randalu Načo Názov, Odpal a Prerum. Zrušený koncert v Košicích 15. 3. 2013 je v archivu výslovně označen jako zrušený a není zahrnut mezi odehrané akce."
+      "notes": "Archiv uvádí 23. 3. 2013 v klubu Kaktus v Banské Bystrici Načo Názov, Proti srsti a Nad Vecou. Dále 28. 3. 2013 ve Smerru v Žilině Načo Názov, Pelikanos a Odpal Prerum; a 20. 4. 2013 v bratislavském Randalu Načo Názov, Odpal a Prerum. Zrušený koncert v Košicích 15. 3. 2013 je v archivu výslovně označen jako zrušený a není zahrnut mezi odehrané akce. Dne 20. 4. 2013 v bratislavském Randalu archiv uvádí zvlášť položky ODPAL a PRERUM; proto je nelze bez dalšího důkazu ztotožnit s jedinou kapelou „Odpal Prerum“ z řádku 28. 3. 2013."
     }
   ],
   "field_verification": {
@@ -1352,9 +1352,10 @@
         "S55",
         "S68",
         "S70",
+        "S70",
         "S70"
       ],
-      "notes": "Koncertní databáze se průběžně rozšiřuje; doplněny koncerty z 23. a 28. 3. 2013."
+      "notes": "Koncertní databáze se průběžně rozšiřuje; doplněny koncerty z 23. 3., 28. 3. a 20. 4. 2013."
     },
     "/kompilace": {
       "verified": false,
@@ -2630,6 +2631,22 @@
       ],
       "url_plakat": null,
       "event_id": "e000290N"
+    },
+    {
+      "datum": "2013-04-20",
+      "misto": "Randal Club, Bratislava, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Odpal",
+        "Prerum"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí ODPAL a PRERUM jako dvě samostatné položky.",
+      "source_ids": [
+        "S70"
+      ],
+      "url_plakat": null,
+      "event_id": "e000291N"
     }
   ],
   "kompilace": [
