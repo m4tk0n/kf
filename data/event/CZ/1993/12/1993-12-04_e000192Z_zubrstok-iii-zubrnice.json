@@ -1,0 +1,157 @@
+{
+  "id": "e000192Z",
+  "name": "Zubrštok III – hostinec U Králíčků, Zubrnice",
+  "datum_od": "1993-12-04",
+  "datum_do": "1993-12-04",
+  "country": "CZ",
+  "city": "Zubrnice",
+  "venue_id": null,
+  "band_ids": [
+    "b000065#",
+    "b000081T"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "4 Promile",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5541",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Historie uvádí první koncert 4 Promile dne 6. 1. 1990 společně s Thonax a Kabátem. Místo konání ani profily spoluúčinkujících zde nejsou doloženy."
+    },
+    {
+      "id": "S2",
+      "title": "Odehrané koncerty – Led Sezelim",
+      "publisher": "Led Sezelim – kronika kapely",
+      "url": "https://ledsezelim.estranky.cz/clanky/koncerty-odehrane.html",
+      "accessed_at": "2026-12-09",
+      "type": "band_chronicle",
+      "notes": "Uvádí festival Zubrštok III dne 4. 12. 1993 v hostinci U Králíčků v Zubrnicích; mezi účinkujícími jsou 4 Promile, Tei Purinui, Rollnamol, R.P.T.B., Křivej kabel, Ješitný Jolan, Sólový projekt a Do šašku!."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1993-12-04",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Zdroje uvádějí širší line-up. V databázových band_ids jsou zatím propojeny 4 Promile a Tei Purinui; další účinkující jsou uvedeni ve zdrojovém popisu a čekají na identifikaci/profil."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
