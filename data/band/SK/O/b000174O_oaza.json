@@ -1,0 +1,165 @@
+{
+  "id": "b000174O",
+  "name": "Oáza",
+  "genres": [],
+  "country": "SK",
+  "city": "Nitra",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební skupina uvedená v koncertních přehledech na akcích v Nitře 14. 5. 1992 (tělocvična ŠD PF) a 6. 2. 1993 (Domino). Přesná identita, žánr, sestava a diskografie nejsou zatím ověřeny. Pozor na jmenovkyni: senická pop-rocková kapela Oáza vznikla až v roce 2005; není důkaz, že jde o stejnou skupinu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": "1992-05-14",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Archív DIY fanzinov – koncertní přehled",
+      "publisher": "Archív DIY fanzinov",
+      "url": "https://ziny-archiv.blogspot.com/2016/08/archiv_24.html",
+      "accessed_at": "2026-12-09",
+      "type": "fanzine_derived_concert_index",
+      "notes": "Přehled koncertů na stránce Archív DIY fanzinov uvádí Oáza dne 14. 5. 1992 a 6. 2. 1993 v Nitře.. Jde o sekundární koncertní rejstřík sestavený z historických fanzinových materiálů; přesné původní číslo/plakát pro tuto položku nebylo v tomto kroku nezávisle přečteno."
+    },
+    {
+      "id": "S2",
+      "title": "Oáza – historie kapely (Senica)",
+      "publisher": "Bandzone.cz / Oáza",
+      "url": "https://bandzone.cz/oaza?at=info",
+      "accessed_at": "2026-12-09",
+      "type": "same_name_disambiguation",
+      "notes": "Dokládá odlišnou senickou pop-rockovou kapelu Oáza založenou v roce 2005; tento záznam slouží pouze k vyloučení automatického sloučení jmenovkyň."
+    }
+  ],
+  "field_verification": {
+    "/urls/web": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
