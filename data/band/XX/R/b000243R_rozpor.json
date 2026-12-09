@@ -1,0 +1,109 @@
+{
+  "id": "b000243R",
+  "name": "Rozpor",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující s Načo Názov 2. 5. 2009 v Košicích. Samostatná identita, země původu, město, žánr a sestava zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S57",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncert Načo Názov 2. 5. 2009 v Košicích a další akce v roce 2009."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    }
+  }
+}
