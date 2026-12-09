@@ -1,0 +1,136 @@
+{
+  "id": "e000258K",
+  "name": "Koncert Načo Názov – Collosseum",
+  "datum_od": "2009-05-02",
+  "datum_do": "2009-05-02",
+  "country": "SK",
+  "city": "Košice",
+  "venue_id": "v000105C",
+  "band_ids": [
+    "b000069N",
+    "b000243R"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S57",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncert Načo Názov 2. 5. 2009 v Košicích a další akce v roce 2009."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-05-02",
+      "precision": "day",
+      "source_ids": [
+        "S57"
+      ],
+      "notes": "PUNKGEN uvádí Rozpor a Načo Názov v Collosseu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    }
+  }
+}
