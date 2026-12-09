@@ -10,7 +10,8 @@
     "b000008S",
     "b000013T",
     "b000022Z",
-    "b000109A"
+    "b000109A",
+    "b000145R"
   ],
   "tour_id": null,
   "sources": [
@@ -22,6 +23,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1989-02-19, Lázně Bohdaneč. Ozvěny Rockfestu; hosté Tři sestry, Šanov a Aku-Aku. Archiv neuvádí konkrétní místo."
+    },
+    {
+      "id": "S2",
+      "title": "Oldřich Bašta (1958)",
+      "publisher": "Paměť národa",
+      "url": "https://www.pametnaroda.cz/cs/basta-oldrich-1958",
+      "accessed_at": "2026-12-09",
+      "type": "oral_history_archive",
+      "notes": "Archivní fotografie má popisek Rozmazané děti, Bohdaneč – Sokolovna, 19. 2. 1989, což dokládá koncertní vystoupení."
     }
   ],
   "date_claims": [
@@ -78,7 +88,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -137,6 +148,12 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
