@@ -139,7 +139,7 @@
       "nazev": "Zlatá stredná cesta",
       "nosic": "CD/MC",
       "vydavatelstvi": "PHR Records",
-      "datum_vydani": "2005-01-01",
+      "datum_vydani": "2005-06-01",
       "skladby": [
         "Kto z koho?",
         "Slovensko hľadá supershit",
@@ -160,18 +160,72 @@
       ],
       "source_ids": [
         "S6",
-        "S21"
-      ]
+        "S21",
+        "S25"
+      ],
+      "stopaz": "43:49",
+      "poznamka": "Bandcamp label page uses 1. 1. 2005; Supraphonline artist discography lists 1. 6. 2005. Exact original release date requires physical-label confirmation."
     },
     {
       "rok": 2009,
       "nazev": "Fucking Lies!",
-      "nosic": "CD"
+      "nosic": "CD",
+      "vydavatelstvi": "PHR Records",
+      "katalogove_cislo": "PH917",
+      "datum_vydani": "2009-10-01",
+      "stopaz": "40:16",
+      "skladby": [
+        "Fucking Lies...",
+        "Roky života",
+        "Proti vetru II",
+        "Shit Heads",
+        "Kto je vlastne krypel",
+        "Hip Hop Generation",
+        "Neďaleko od Trenčína",
+        "Reality Show",
+        "Vadí-nevadí",
+        "Komunistov syn",
+        "To chce potlesk!",
+        "Krásna ilúzia",
+        "Oddaní poddaní",
+        "Utekám preč"
+      ],
+      "source_ids": [
+        "S7",
+        "S18",
+        "S24"
+      ]
     },
     {
       "rok": 2017,
       "nazev": "Old School Punk Rock",
-      "nosic": "CD"
+      "nosic": "CD",
+      "vydavatelstvi": "PHR Records",
+      "katalogove_cislo": "PH918",
+      "datum_vydani": "2017-08-31",
+      "stopaz": "42:40",
+      "skladby": [
+        "Do sudov",
+        "Buď si sám pán",
+        "Maškarný ples",
+        "Božie mlyny",
+        "Mamuty",
+        "Svet sa topí v krvi",
+        "Môžem jebať",
+        "Nemám čas",
+        "Hola hou",
+        "No Problem",
+        "Mám svoj svet",
+        "Slušný človek",
+        "Plné - prázdne",
+        "Tri dubové kyje"
+      ],
+      "poznamka": "13 nových skladeb a jedna upravená a nově nahraná starší skladba.",
+      "source_ids": [
+        "S10",
+        "S12",
+        "S23"
+      ]
     },
     {
       "rok": 2026,
@@ -377,6 +431,42 @@
       "accessed_at": "2026-12-09",
       "type": "release_catalog",
       "notes": "Potvrzuje katalogové číslo PH914, vydání 1. 12. 1999, 21 skladeb, stopáž 51:19 a dostupnost digitálního bookletu."
+    },
+    {
+      "id": "S23",
+      "title": "Old School Punk Rock – album",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/555391-old-school-punk-rock/flac",
+      "accessed_at": "2026-12-09",
+      "type": "release_catalog",
+      "notes": "Potvrzuje datum 31. 8. 2017, PHR Records, katalogové číslo PH918, 14 skladeb, stopáž 42:40 a dostupnost předního/zadního obalu a digitálního bookletu. Vydavatel uvádí 13 nových skladeb a jednu nově nahranou starší."
+    },
+    {
+      "id": "S24",
+      "title": "Fucking Lies! – album",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/555284-fucking-lies",
+      "accessed_at": "2026-12-09",
+      "type": "release_catalog",
+      "notes": "Potvrzuje vydání 1. 10. 2009, PHR Records, katalogové číslo PH917, 14 skladeb, stopáž 40:16 a digitální booklet."
+    },
+    {
+      "id": "S25",
+      "title": "Roman Mekýš Chovanček – diskografie autorských alb",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/umelec/518643-roman-mekys-chovancek",
+      "accessed_at": "2026-12-09",
+      "type": "artist_catalog",
+      "notes": "Katalog uvádí Zlatá stredná cesta s datem 1. 6. 2005 a stopáží 43:49; tím vzniká rozpor s Bandcampem, který uvádí 1. 1. 2005."
+    },
+    {
+      "id": "S26",
+      "title": "Načo Názov – koncerty a profil",
+      "publisher": "LiveMusic.sk",
+      "url": "https://www.livemusic.sk/skupina/nao-nzov",
+      "accessed_at": "2026-12-09",
+      "type": "concert_profile",
+      "notes": "Další koncertní profil; aktuálně neuvádí plánované koncerty. Je třeba dohledat historické položky v archivu."
     }
   ],
   "field_verification": {
@@ -502,7 +592,10 @@
         "S17",
         "S20",
         "S21",
-        "S22"
+        "S22",
+        "S23",
+        "S24",
+        "S25"
       ]
     },
     "/diskografie/0/rok": {
@@ -670,7 +763,11 @@
         "S19",
         "S20",
         "S21",
-        "S22"
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26"
       ]
     },
     "/field_verification": {
