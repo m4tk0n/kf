@@ -1,0 +1,193 @@
+{
+  "id": "b000167D",
+  "name": "Diturvit",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Nitra",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/diturvit",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková skupina z Nitry, založená v roce 1984. První sestava: Klinec (kytara), Miki (basa), Rici (bicí) a Tono (zpěv). V roce 1985 se sestava změnila spojením části členů Diturvitu a Antitalentu; v nové sestavě hráli Stinky (kytara), Rici (basa), Emilio (bicí) a Tono (zpěv). Kapela působila do roku 1989. Dochoval se živý záznam Live Nitra z roku 1985; přesné datum, místo konání ani původní fyzický nosič nejsou doloženy.",
+  "rok-od": 1984,
+  "rok-do": 1989,
+  "prvni koncert": "1985-xx-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1985,
+      "nazev": "Live Nitra",
+      "nosic": "živá nahrávka (typ L; původní nosič nedoložen)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Diturvit",
+      "publisher": "Projekt Punk – Encyklopedie československé alternativní scény 1968–1993",
+      "url": "https://www.projektpunk.cz/online/Diturvit",
+      "accessed_at": "2026-12-09",
+      "type": "music_research_database",
+      "notes": "Profil uvádí působení 1984–1989 v Nitře a dochovanou živou nahrávku Live Nitra z roku 1985 včetně šesti zaznamenaných skladeb. Jde o doklad koncertního vystoupení, nikoli přesného dne nebo místa."
+    },
+    {
+      "id": "S2",
+      "title": "DITURVIT – historie kapely",
+      "publisher": "Bandzone.cz / Diturvit",
+      "url": "https://bandzone.cz/diturvit",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_profile",
+      "notes": "Uvádí vznik v roce 1984 v Nitře, původní sestavu Klinec, Miki, Rici a Tono, změnu sestavy v roce 1985 a ukončení činnosti v roce 1989."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
