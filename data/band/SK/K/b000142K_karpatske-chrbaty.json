@@ -22,6 +22,11 @@
   "url_logo": null,
   "diskografie": [
     {
+      "rok": 1988,
+      "nazev": "Čo je ale tó? To je ale čo?",
+      "nosic": "MC (demo)"
+    },
+    {
       "rok": 1992,
       "nazev": "Karpatské chrbáty",
       "nosic": "LP"
@@ -35,7 +40,7 @@
       "url": "https://www.chvm.sk/karpatske-chrbaty/",
       "accessed_at": "2026-12-09",
       "type": "band_history",
-      "notes": "Uvádí vznik předchůdce Harmasan/Veget v roce 1982 ve Vrbovém, přejmenování Vegetu na Karpatské chrbáty v roce 1986 a sestavu zakladatelů."
+      "notes": "Uvádí vznik předchůdce Harmasan/Veget v roce 1982 ve Vrbovém, přejmenování Vegetu na Karpatské chrbáty v roce 1986 a sestavu zakladatelů. Zdroj zároveň uvádí demo Čo je ale tó? To je ale čo? šířené kolem roku 1988 prostřednictvím Fukkavica records."
     },
     {
       "id": "S2",
@@ -125,25 +130,26 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S3"
       ]
     },
     "/diskografie/0/rok": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S1"
       ]
     },
     "/diskografie/0/nazev": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S1"
       ]
     },
     "/diskografie/0/nosic": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S1"
       ]
     },
     "/sources": {
@@ -153,6 +159,24 @@
         "S2",
         "S3",
         "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
