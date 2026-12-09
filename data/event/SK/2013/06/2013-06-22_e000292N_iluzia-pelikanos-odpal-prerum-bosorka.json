@@ -1,0 +1,148 @@
+{
+  "id": "e000292N",
+  "name": "Ilúzia / Pelikanos / Odpal / Prerum – Bosorka, Banská Bystrica",
+  "datum_od": "2013-06-22",
+  "datum_do": "2013-06-22",
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "venue_id": "v000128B",
+  "band_ids": [
+    "b000247I",
+    "b000301P",
+    "b000303O",
+    "b000304P"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S71",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 22. 6. 2013 v Banské Bystrici v klubu Bosorka kapely Ilúzia, Pelikanos, Odpal a Prerum. Záznam je samostatný od koncertu 28. 3. 2013 ve Smerru, kde je uveden jediný nerozdělený zápis „ODPAL PRERUM“."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2013-06-22",
+      "precision": "day",
+      "source_ids": [
+        "S71"
+      ],
+      "notes": "PUNKGEN uvádí v sobotu 22. 6. 2013 v Bosorce v Banské Bystrici Ilúziu, Pelikanos, Odpal a Prerum."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    }
+  }
+}

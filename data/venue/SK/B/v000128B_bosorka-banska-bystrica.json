@@ -1,0 +1,70 @@
+{
+  "id": "v000128B",
+  "name": "Bosorka",
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Koncertní prostor uvedený v archivu PUNKGEN jako místo koncertu 22. 6. 2013. Přesná adresa a další identifikační údaje nejsou zatím ověřeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S71",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 22. 6. 2013 v Banské Bystrici v klubu Bosorka kapely Ilúzia, Pelikanos, Odpal a Prerum. Záznam je samostatný od koncertu 28. 3. 2013 ve Smerru, kde je uveden jediný nerozdělený zápis „ODPAL PRERUM“."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S71"
+      ]
+    }
+  }
+}
