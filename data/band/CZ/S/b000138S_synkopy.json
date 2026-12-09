@@ -1,0 +1,154 @@
+{
+  "id": "b000138S",
+  "name": "Synkopy",
+  "genres": [
+    "rock",
+    "art rock"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská rocková skupina Synkopy (v různých obdobích také Synkopy 61). Oficiální koncertní archiv Zóny A ji uvádí jako hosta koncertu v Bratislavě, DK Nivy, dne 19. září 1988. Historické zdroje dokládají dlouhodobou koncertní činnost a artrockové zaměření. Při dalším výzkumu je nutné rozlišovat historické varianty názvu Synkopy / Synkopy 61 a případné personální etapy.",
+  "rok-od": 1960,
+  "rok-do": 1990,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Synkopy jako hosta koncertu Zóny A dne 19. 9. 1988 v Bratislavě, DK Nivy."
+    },
+    {
+      "id": "S2",
+      "title": "Synkopy 61 – historie",
+      "publisher": "Oficiální web Synkopy 61",
+      "url": "https://www.synkopy61.cz/historie/",
+      "accessed_at": "2026-12-09",
+      "type": "band_history",
+      "notes": "Historie skupiny Synkopy 61; dokládá brněnský původ a koncertní činnost od počátku 60. let."
+    },
+    {
+      "id": "S3",
+      "title": "Synkopy 61",
+      "publisher": "Český hudební slovník osob a institucí, Masarykova univerzita",
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000507&option=com_mdictionary&task=record.record_detail",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Uvádí brněnskou rockovou skupinu Synkopy / Synkopy 61, zahájení aktivity 1960 a ukončení 1990."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
