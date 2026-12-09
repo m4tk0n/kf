@@ -1,0 +1,146 @@
+{
+  "id": "b000085L",
+  "name": "Led Sezelim",
+  "genres": [
+    "rock"
+  ],
+  "country": "CZ",
+  "city": "Děčín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Děčínská rocková skupina založená 18. května 1993 Martinem Zíkou, Richardem Musilem a Miloslavem Klimentem; v létě 1993 se připojil bubeník Jan Gorej. Původní pracovní název byl Těleso ponořené do kapaliny. První koncert pod názvem Led Sezelim odehrála 28. října 1993 v Harold Clubu v Děčíně; vystoupila také na Zubrštoku III dne 4. prosince 1993. Prameny uvádějí na plakátu pro první koncert chybnou podobu LET SEZZELIM.",
+  "rok-od": 1993,
+  "rok-do": null,
+  "prvni koncert": "1993-10-28",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Den po dni (z kroniky kapely) – 1993–1995",
+      "publisher": "Led Sezelim – kronika kapely",
+      "url": "https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/",
+      "accessed_at": "2026-12-09",
+      "type": "personal_band_chronicle",
+      "notes": "Kronika uvádí účast kapely na regionálních koncertech a festivalech v roce 1993; u kapel, kde chybí další historické údaje, dokládá alespoň existenci a koncertní vystoupení. Děčínská rocková skupina založená 18. května 1993 Martinem Zíkou, Richardem Musilem a Miloslavem Klimentem; v létě 1993 se připojil bubeník Jan Gorej. Původní pracovní název byl Těleso ponořené do kapaliny. První koncert pod názvem Led Sezelim odehrála 28. října 1993 v Harold Clubu v Děčíně; vystoupila také na Zubrštoku III dne 4. prosince 1993. Prameny uvádějí na plakátu pro první koncert chybnou podobu LET SEZZELIM."
+    },
+    {
+      "id": "S2",
+      "title": "Rozhovor s kapelou LED SEZELIM",
+      "publisher": "Rockpalace.cz",
+      "url": "https://www.rockpalace.cz/rozhovory/rozhovor-s-kapelou-led-sezelim",
+      "accessed_at": "2026-12-09",
+      "type": "band_interview",
+      "notes": "Potvrzuje vznik kapely 18. 5. 1993, původní sestavu, rockové zařazení a historii."
+    },
+    {
+      "title": "Koncerty odehrané – Led Sezelim",
+      "publisher": "Led Sezelim – koncertní kronika",
+      "url": "https://ledsezelim.estranky.cz/clanky/koncerty-odehrane.html",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Seznam uvádí kapelu mezi účinkujícími na konkrétní akci v roce 1993.",
+      "id": "S3"
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
