@@ -7,7 +7,9 @@
   "city": "Děčín",
   "venue_id": null,
   "band_ids": [
-    "b000065#"
+    "b000065#",
+    "b000098T",
+    "b000099K"
   ],
   "tour_id": null,
   "sources": [
@@ -117,6 +119,18 @@
       ]
     },
     "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S1"
