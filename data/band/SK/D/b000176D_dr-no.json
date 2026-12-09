@@ -13,7 +13,7 @@
   "description": "Účinkující uvedený pod názvem „Dr. No“ na koncertě v Nitře, tělocvična ŠD PF, 14. 5. 1992. Zatím nejsou ověřeny město původu, žánr, sestava, přesný název ani diskografie. Profil je minimální identifikační záznam; neslučovat s jinými skupinami stejného jména bez dalšího pramene.",
   "rok-od": null,
   "rok-do": null,
-  "prvni koncert": "1992-05-14",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -102,10 +102,8 @@
       ]
     },
     "/prvni koncert": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/sources": {
       "verified": true,
