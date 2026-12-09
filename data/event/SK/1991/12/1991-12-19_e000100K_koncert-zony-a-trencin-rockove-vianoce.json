@@ -7,7 +7,10 @@
   "city": "Trenčín",
   "venue_id": null,
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000047M",
+    "b000119B",
+    "b000142K"
   ],
   "tour_id": null,
   "sources": [
@@ -16,9 +19,9 @@
       "title": "Zóna A – koncerty",
       "publisher": "Zóna A (official website)",
       "url": "https://www.zonaa.sk/koncerty.html",
-      "accessed_at": "2026-12-08",
+      "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
-      "notes": "Oficiální archiv uvádí 1991-12-19, Trenčín, Rockové Vianoce; Zóna A; další uvedení účinkující: Bez ladu a skladu, Mladé rozlety, Karpatské chrbáty."
+      "notes": "Oficiální archiv Zóny A uvádí 1991-12-19, Trenčín, Rockové Vianoce; účinkující: Zóna A, Bez ladu a skladu, Mladé rozlety a Karpatské chrbáty."
     }
   ],
   "date_claims": [
@@ -119,6 +122,24 @@
     "/tour_id": {
       "verified": false,
       "source_ids": []
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   }
 }
