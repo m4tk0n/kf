@@ -943,6 +943,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_poster",
       "notes": "Dobový plakát uvádí 7. 5. 2011 od 16:00 v M-Klubu (bývalá Alpia), Na Ladovni, Martin. Na programu jsou D-formácia, Načo Názov, Odpad, Falešný obvinění, Speichelbroiss, Konflikt, Vision Days, Spínací špendlík, Fatal Error, Dr. Pako a S.R.O. Plakát přímo potvrzuje datum, místo, začátek i úplný zveřejněný program; samostatný event a vazby na profily účinkujících vyžadují doplnění identit kapel a venue."
+    },
+    {
+      "id": "S70",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 23. 3. 2013 v klubu Kaktus v Banské Bystrici Načo Názov, Proti srsti a Nad Vecou. Dále 28. 3. 2013 ve Smerru v Žilině Načo Názov, Pelikanos a Odpal Prerum; a 20. 4. 2013 v bratislavském Randalu Načo Názov, Odpal a Prerum. Zrušený koncert v Košicích 15. 3. 2013 je v archivu výslovně označen jako zrušený a není zahrnut mezi odehrané akce."
     }
   ],
   "field_verification": {
@@ -1341,9 +1350,10 @@
         "S53",
         "S54",
         "S55",
-        "S68"
+        "S68",
+        "S70"
       ],
-      "notes": "Koncertní databáze se průběžně rozšiřuje; nový záznam z 4. 6. 2011 je doložen archivem PUNKGEN."
+      "notes": "Koncertní databáze se průběžně rozšiřuje; doplněn program z 23. 3. 2013 v Kaktusu."
     },
     "/kompilace": {
       "verified": false,
@@ -2587,6 +2597,22 @@
       ],
       "url_plakat": null,
       "event_id": "e000288K"
+    },
+    {
+      "datum": "2013-03-23",
+      "misto": "Kaktus, Banská Bystrica, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Proti srsti",
+        "Nad Vecou"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí koncert v klubu Kaktus. Čas není uveden.",
+      "source_ids": [
+        "S70"
+      ],
+      "url_plakat": null,
+      "event_id": "e000289N"
     }
   ],
   "kompilace": [
