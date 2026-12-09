@@ -1,0 +1,141 @@
+{
+  "id": "e000276K",
+  "name": "Koncert Načo Názov – RC Naozzay",
+  "datum_od": "2006-08-11",
+  "datum_do": "2006-08-11",
+  "country": "SK",
+  "city": "Nitra",
+  "venue_id": "v000117N",
+  "band_ids": [
+    "b000069N",
+    "b000221S",
+    "b000269N"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 11. 8. 2006 koncert Načo názov, S.N.T.! a NPK v RC Naozzay v Nitře a 9. 12. 2006 koncert Načo názov, Sitňan a Karneval v Hurbanově, U Aničky."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2006-08-11",
+      "precision": "day",
+      "source_ids": [
+        "S35"
+      ],
+      "notes": "PUNKGEN uvádí Načo názov, SNT! a NPK v RC Naozzay."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    }
+  }
+}
