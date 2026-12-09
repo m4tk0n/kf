@@ -248,10 +248,11 @@
         "S6",
         "S21",
         "S25",
-        "S46R"
+        "S46R",
+        "S79"
       ],
       "stopaz": "43:49",
-      "poznamka": "Supraphonline uvádí datum 1. 6. 2005, katalogové číslo PH058 a 16 skladeb. Vydavatelský Bandcamp uvádí 1. 1. 2005; datum proto evidujeme podle katalogu Supraphonline s poznámkou o rozporu. Dobová/sekundární recenze SkinRead uvádí formát CD, 16 skladeb a společné vydavatelské označení „Hirax Records + Papagáj“; současný katalog PHR/Bandcamp uvádí PHR. Rozsah a přesná role obou vydavatelských značek zůstávají k ověření podle fyzického nosiče a bookletu.",
+      "poznamka": "Supraphonline uvádí datum 1. 6. 2005, katalogové číslo PH058 a 16 skladeb. Vydavatelský Bandcamp uvádí 1. 1. 2005; datum proto evidujeme podle katalogu Supraphonline s poznámkou o rozporu. Dobová/sekundární recenze SkinRead uvádí formát CD, 16 skladeb a společné vydavatelské označení „Hirax Records + Papagáj“; současný katalog PHR/Bandcamp uvádí PHR. Rozsah a přesná role obou vydavatelských značek zůstávají k ověření podle fyzického nosiče a bookletu. Bandcamp vydavatelského profilu Papagájův hlasatel Records uvádí zveřejnění 1. 1. 2005 a zveřejňuje shodný šestnáctipoložkový tracklist; jde o další datum vydání, které se rozchází s katalogovým datem Supraphonline 1. 6. 2005.",
       "katalogove_cislo": "PH058"
     },
     {
@@ -319,7 +320,12 @@
     {
       "rok": 2026,
       "nazev": "Hokejová",
-      "nosic": "digitální singl"
+      "nosic": "digitální singl",
+      "datum_vydani": "2026-08-15",
+      "source_ids": [
+        "S78"
+      ],
+      "poznamka": "Apple Music uvádí digitální singl Hokejová jako vydaný 15. 8. 2026, jednu skladbu, délku přibližně 3 minuty a ℗ 2026 Načo Názov."
     }
   ],
   "sources": [
@@ -1015,6 +1021,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 24. 2. 2018 od 16:00 v Hale Bodus v Havlíčkově Brodě program Purgen, High Society, Rozpor, Načo Názov, Rúbanisko, N.V.Ú., Do Řady!, P.S., Čertůf Punk, Just War, RV-4, Zputnik a T.D.O. Dobový plakát XII. Punk Fest potvrzuje datum, čas, místo a program. Přímý soubor plakátu: https://punkgen.sk/plagaty/punkfest12.jpg."
+    },
+    {
+      "id": "S78",
+      "title": "Hokejová – Single",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/hokejov%C3%A1-single/6800244190",
+      "accessed_at": "2026-12-09",
+      "type": "digital_release_catalog",
+      "notes": "Apple Music uvádí Načo názov, žánr Punk, datum vydání 15. 8. 2026, jednu skladbu, délku přibližně 3 minuty a ℗ 2026 Načo Názov."
+    },
+    {
+      "id": "S79",
+      "title": "Zlatá stredná cesta – vydavatelská stránka a tracklist",
+      "publisher": "Papagájův hlasatel Records / Bandcamp",
+      "url": "https://papagajuvhlasatelrecords.bandcamp.com/album/zlat-stredn-cesta",
+      "accessed_at": "2026-12-09",
+      "type": "label_catalog",
+      "notes": "Vydavatelský Bandcamp uvádí zveřejnění 1. 1. 2005 a zveřejňuje 16 skladeb v pořadí. Datum se rozchází se Supraphonline, který uvádí 1. 6. 2005; přesné datum původního fyzického vydání zůstává k ověření podle nosiče a bookletu."
     }
   ],
   "field_verification": {
@@ -1144,8 +1168,11 @@
         "S32",
         "S33",
         "S41",
-        "S46R"
-      ]
+        "S46R",
+        "S78",
+        "S79"
+      ],
+      "notes": " Doplněn digitální singl Hokejová podle Apple Music a další vydavatelský údaj k dataci Zlaté středné cesty z Bandcampu; rozpor v datu zachován."
     },
     "/diskografie/0/rok": {
       "verified": true,
