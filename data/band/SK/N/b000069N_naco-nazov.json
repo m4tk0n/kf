@@ -1415,10 +1415,12 @@
         "S55",
         "S68",
         "S70",
-        "S70",
-        "S70"
+        "S56",
+        "S60",
+        "S61",
+        "S69"
       ],
-      "notes": "Koncertní databáze se průběžně rozšiřuje; doplněny koncerty z 23. 3., 28. 3. a 20. 4. 2013."
+      "notes": "Koncertní databáze se průběžně rozšiřuje; doplněny archivní položky z PUNKGEN 2005–2011 včetně jednotlivých koncertů a vícedenních festivalů. U festivalů bez rozpisu dnů je zachováno pouze datum začátku intervalu a výslovná poznámka o neznámém dni vystoupení."
     },
     "/kompilace": {
       "verified": false,
@@ -1450,9 +1452,10 @@
     "/koncerty/*/url_plakat": {
       "verified": true,
       "source_ids": [
-        "S46"
+        "S46",
+        "S69"
       ],
-      "notes": "Odkaz na plakát je doložen pro Night Punk 3. 9. 2022; ostatní koncerty zůstávají null."
+      "notes": "Přímé plakátové odkazy jsou doloženy pro Night Punk 3. 9. 2022 (S46) a Kanál Party X v M-klubu v Martině 7. 5. 2011 (S69); ostatní koncerty zatím nemají připojenou přímou URL plakátu."
     }
   },
   "koncerty": [
