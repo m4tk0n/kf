@@ -1,0 +1,179 @@
+{
+  "id": "b000081T",
+  "name": "Tei Purinui",
+  "genres": [
+    "rock",
+    "punkové a alternativní vlivy"
+  ],
+  "country": "CZ",
+  "city": "Děčín",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/teipurinui",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Děčínská rocková skupina vzniklá na začátku roku 1993 na troskách punkové kapely 4 Promile. Tvůrčími tahouny byli Michal Pauli (baskytara) a Tomáš „Bilbo“ Haňka (kytara); sestavu doplnili Pepinno Pech (bicí), Milan Suchánek (saxofon, zobcová flétna, vokály a kytara) a Jirka „Komár“ Jeřábek (zpěv). Do konce roku 1993 odehrála tři doložené koncerty: 18. září ve Starém Šachově, 28. října v Harold Clubu v Děčíně a 4. prosince na festivalu Zubrštok III v Zubrnicích. Poslední vystoupení se uskutečnilo 1. ledna 1994 v děčínském rockovém klubu Karabach společně s obnovenými 4 Promile. Po odchodu Pauliho a Haňky kapela zanikla.",
+  "rok-od": 1993,
+  "rok-do": 1994,
+  "prvni koncert": "1993-09-18",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1993,
+      "nazev": "Live in KOKOS",
+      "nosic": "živá nahrávka / digitální vydání; původní nosič neověřen"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tei Purinui",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/teipurinui",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Vznik na začátku roku 1993, vazba na 4 Promile, sestava, koncerty v roce 1993 a poslední společný koncert s 4 Promile 1. 1. 1994; uvádí živou nahrávku Live in KOKOS."
+    },
+    {
+      "id": "S2",
+      "title": "Odehrané koncerty – Led Sezelim",
+      "publisher": "Led Sezelim – oficiální kronika",
+      "url": "https://ledsezelim.estranky.cz/clanky/koncerty-odehrane.html",
+      "accessed_at": "2026-12-09",
+      "type": "band_chronicle",
+      "notes": "Potvrzuje účast Tei Purinui a 4 Promile na festivalu Zubrštok III dne 4. 12. 1993 v Zubrnicích a uvádí další účinkující."
+    },
+    {
+      "id": "S3",
+      "title": "4 Promile",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5541",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Vzpomínka Michala Pauliho popisuje společný poslední koncert 4 Promile a Tei Purinui 1. 1. 1994 v novém rockáči Karabach v Děčíně a následný konec činnosti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
