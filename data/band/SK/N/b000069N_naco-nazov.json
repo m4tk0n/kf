@@ -247,10 +247,11 @@
       "source_ids": [
         "S6",
         "S21",
-        "S25"
+        "S25",
+        "S46R"
       ],
       "stopaz": "43:49",
-      "poznamka": "Supraphonline uvádí datum 1. 6. 2005, katalogové číslo PH058 a 16 skladeb. Vydavatelský Bandcamp uvádí 1. 1. 2005; datum proto evidujeme podle katalogu Supraphonline s poznámkou o rozporu.",
+      "poznamka": "Supraphonline uvádí datum 1. 6. 2005, katalogové číslo PH058 a 16 skladeb. Vydavatelský Bandcamp uvádí 1. 1. 2005; datum proto evidujeme podle katalogu Supraphonline s poznámkou o rozporu. Dobová/sekundární recenze SkinRead uvádí formát CD, 16 skladeb a společné vydavatelské označení „Hirax Records + Papagáj“; současný katalog PHR/Bandcamp uvádí PHR. Rozsah a přesná role obou vydavatelských značek zůstávají k ověření podle fyzického nosiče a bookletu.",
       "katalogove_cislo": "PH058"
     },
     {
@@ -717,6 +718,33 @@
       "accessed_at": "2026-12-09",
       "type": "schema_note",
       "notes": "Pole band.url_logo je určeno pro přímou URL obrazového souboru loga. Zatím nebyl doložen konkrétní odkaz."
+    },
+    {
+      "id": "S45",
+      "title": "Night Punk – archiv události",
+      "publisher": "Darkzin.cz",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/night-punk/",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Záznam uvádí akci 3. 9. 2022 od 18:30 v klubu Mír, náměstí Míru 765, Uherské Hradiště, Česko; účinkující Hlavní Jistič, VPV a Načo Názov; vstupné 150 Kč. Samostatný plakát dohledán na https://www.darkzin.cz/data_4/7503normal.jpg."
+    },
+    {
+      "id": "S46",
+      "title": "Night Punk – plakát akce",
+      "publisher": "Darkzin.cz",
+      "url": "https://www.darkzin.cz/data_4/7503normal.jpg",
+      "accessed_at": "2026-12-09",
+      "type": "event_poster",
+      "notes": "Přímá URL obrazového souboru plakátu Night Punk 3. 9. 2022 v klubu Mír, Uherské Hradiště. Na plakátu je uvedena Načo Názov a další účinkující. Odkaz patří do event.url_plakat, nikoli do band.url_logo."
+    },
+    {
+      "id": "S46R",
+      "title": "Recenze Načo Názov – Zlatá stredná cesta",
+      "publisher": "SkinRead",
+      "url": "https://red.skinhead.cz/recenze/recenze.htm",
+      "accessed_at": "2026-12-09",
+      "type": "album_review",
+      "notes": "Recenze uvádí CD, 16 skladeb, žánr Hard Punk, zemi Slovensko a label „Hirax Records + Papagáj“. Chválí booklet s anglickými překlady textů. Záznam je sekundárním dokladem ko-vydavatelského kreditu; přesné rozdělení rolí je nutné ověřit na nosiči."
     }
   ],
   "field_verification": {
@@ -845,7 +873,8 @@
         "S31",
         "S32",
         "S33",
-        "S41"
+        "S41",
+        "S46R"
       ]
     },
     "/diskografie/0/rok": {
@@ -1035,7 +1064,10 @@
         "S41",
         "S42",
         "S43",
-        "S44"
+        "S44",
+        "S45",
+        "S46",
+        "S46R"
       ]
     },
     "/field_verification": {
@@ -1088,7 +1120,9 @@
       "source_ids": [
         "S35",
         "S36",
-        "S37"
+        "S37",
+        "S45",
+        "S46"
       ]
     },
     "/kompilace": {
@@ -1119,8 +1153,11 @@
       ]
     },
     "/koncerty/*/url_plakat": {
-      "verified": false,
-      "notes": "Plakát konkrétní akce; přímá URL obrazového souboru patří výhradně k event."
+      "verified": true,
+      "source_ids": [
+        "S46"
+      ],
+      "notes": "Odkaz na plakát je doložen pro Night Punk 3. 9. 2022; ostatní koncerty zůstávají null."
     }
   },
   "koncerty": [
@@ -1174,6 +1211,22 @@
         "S37"
       ],
       "url_plakat": null
+    },
+    {
+      "datum": "2022-09-03",
+      "misto": "Klub Mír, náměstí Míru 765, Uherské Hradiště, Česko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Hlavní Jistič",
+        "VPV"
+      ],
+      "stav": "archivní záznam akce s dohledaným plakátem",
+      "poznamka": "Darkzin uvádí začátek v 18:30 a vstupné 150 Kč. Plakát potvrzuje účast Načo Názov. Grafika plakátu uvádí i text Braig Punk – Ostrožská Nová Ves; není zřejmé, zda jde o dalšího účinkujícího, nebo popis Hlavního Jističe, proto není přidán do seznamu kapel.",
+      "source_ids": [
+        "S45",
+        "S46"
+      ],
+      "url_plakat": "https://www.darkzin.cz/data_4/7503normal.jpg"
     }
   ],
   "kompilace": [
