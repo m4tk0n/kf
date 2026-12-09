@@ -1,0 +1,184 @@
+{
+  "id": "b000084T",
+  "name": "Tupá parta",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Jablonec nad Nisou",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Jablonecká punková kapela vzniklá na konci 80. let. Odborná práce Technické univerzity v Liberci ji výslovně charakterizuje jako punkový soubor. Původní sestavu tvořili Michal Plachta (zpěv), Pavel Kubín (baskytara), Martin Drapák (bicí) a Dan Šimek (kytara). Později v kapele působili bubeníci Petr Kodym a Ivo Geisler a baskytaristé Jan Strouhal a Martin Plachta. Kapela hrála mimo jiné v pražském Bunkru, jihlavském pivovaru Ježek, pražském klubu Borat, žateckém Banánu, na jabloneckém Výstavišti a na festivalech v Trutnově a Častolovicích. Mezi doložené nahrávky patří živý záznam „Tady není Německo“, pořízený v hospodě U Dubu v Pulečném. V září 1993 vystoupila na festivalu ŠAHUN ’93 ve Starém Šachově společně s regionálními kapelami.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": null,
+      "nazev": "Tady není Německo",
+      "nosic": "živá nahrávka; nosič a rok vydání neověřeny"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hudební soubory na Jablonecku po roce 1989 – Tupá parta",
+      "publisher": "Technická univerzita v Liberci, bakalářská/diplomová práce v univerzitním repozitáři",
+      "url": "https://dspace.tul.cz/server/api/core/bitstreams/043b6b12-f8ef-4920-98b1-b5a625574261/content#page=100",
+      "accessed_at": "2026-12-09",
+      "type": "academic_thesis",
+      "notes": "Výslovně označuje Tupou partu za punkový soubor; uvádí vznik na konci 80. let, původní a pozdější členy, koncertní místa, festivaly a živou nahrávku Tady není Německo."
+    },
+    {
+      "id": "S2",
+      "title": "LED SEZELIM – Den po dni (z kroniky kapely), 1993–1995",
+      "publisher": "Led Sezelim – osobní kapelní kronika",
+      "url": "https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/",
+      "accessed_at": "2026-12-09",
+      "type": "personal_band_chronicle",
+      "notes": "Uvádí Tupou partu z Jablonce mezi účinkujícími festivalu ŠAHUN ’93 dne 18. 9. 1993 ve Starém Šachově; popisuje také její další spoluúčinkující."
+    },
+    {
+      "id": "S3",
+      "title": "Rejstřík kapel dle kapitoly",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/rejstrik-kapel-kapitoly",
+      "accessed_at": "2026-12-09",
+      "type": "punk_band_catalogue",
+      "notes": "Uvádí Tupou partu v kapitole Punk IV; jde o podpůrný katalogový doklad."
+    },
+    {
+      "id": "S4",
+      "title": "WYX – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/wyx",
+      "accessed_at": "2026-12-09",
+      "type": "related_band_profile",
+      "notes": "Současná skupina WYX uvádí Tupou partu mezi dřívějšími kapelami členů; slouží pouze jako doplňková personální stopa, nikoli jako hlavní žánrový doklad."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
