@@ -698,7 +698,16 @@
       "url": "https://www.radiorocksv.eu/index.php/2026/02/19/predstavujeme-skupina-picasso-blot/",
       "accessed_at": "2026-12-09",
       "type": "retrospective_interview",
-      "notes": "Retrospektivní článek z 19. 2. 2026 o Picasso Blot. Uvádí původní sestavu S.E.? jako Milan (kytara/zpěv), Kočo (basa), Peter (bicí); po odchodu Koča nastoupil Jozef, převzal basu a zpěv. První koncert S.E.? v prosinci 1994 v Záriečí, jen dvě skladby. Název Načo Názov měl navrhnout Milan; druhý koncert v květnu 1995 již pod názvem Načo Názov, přestože na plakátech údajně zůstalo „Ser na to“. Po rozpadu Načo Názov 1997 pokračovali bratři Panáčkovci v S.N.T.; v srpnu 1998 založili Ein Kessel Buntes, později přejmenovanou na Picasso Blot. Retrospektivní zdroj, některé údaje se liší od dřívějšího vyprávění kapely; vést jako rozpory, ne jako definitivní opravu."
+      "notes": "Retrospektivní článek z 19. 2. 2026 o Picasso Blot. Uvádí původní sestavu S.E.? jako Milan (kytara/zpěv), Kočo (basa), Peter (bicí); po odchodu Koča nastoupil Jozef, převzal basu a zpěv. První koncert S.E.? v prosinci 1994 v Záriečí, jen dvě skladby. Název Načo Názov měl navrhnout Milan; druhý koncert v květnu 1995 již pod názvem Načo Názov, přestože na plakátech údajně zůstalo „Ser na to“. Po rozpadu Načo Názov 1997 pokračovali bratři Panáčkovci v S.N.T.; v srpnu 1998 založili Ein Kessel Buntes, později přejmenovanou na Picasso Blot. Retrospektivní zdroj, některé údaje se liší od dřívějšího vyprávění kapely; vést jako rozpory, ne jako definitivní opravu. Důležitý rozpor: článek uvádí původní sestavu S.E.? Milan–Kočo–Peter a pozdější příchod Jozefa; GREGI.NET a Punk.cz naopak popisují Joskův vstup do již existující sestavy bratrů Panáčkových. Článek dále uvádí první koncert S.E.? v Záriečí v prosinci 1994 a druhý koncert Načo Názov v květnu 1995; druhý údaj zatím nemá nezávislé dobové potvrzení."
+    },
+    {
+      "id": "S43",
+      "title": "HIRAX RECORDS – anketa medzi slovenskými vydavateľmi (publikováno 28. 12. 2004)",
+      "publisher": "Fobia Zine",
+      "url": "https://www.fobiazine.net/article/694/hirax-records-anketa-medzi-slovenskymi-vydavatelmi",
+      "accessed_at": "2026-12-09",
+      "type": "label_interview",
+      "notes": "Datovaný rozhovor s vydavatelem Hiraxem. Přímé potvrzení tří vydání Načo Názov v roce 2004: HRX 033 Komu že je lepšie... (CD/MC), HRX 034 Krok od zániku (CD/MC), HRX 035 Proti vetru (CD/MC). Duplicitní bibliografický záznam S41 je zachován; S43 přidává přesné datum publikace a rozlišuje anketu jako primární vydavatelský rozhovor."
     }
   ],
   "field_verification": {
@@ -1015,7 +1024,8 @@
         "S39",
         "S40",
         "S41",
-        "S42"
+        "S42",
+        "S43"
       ]
     },
     "/field_verification": {
@@ -1076,6 +1086,26 @@
       "source_ids": [
         "S38",
         "S39"
+      ]
+    },
+    "/historie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S5",
+        "S8",
+        "S34",
+        "S42"
+      ]
+    },
+    "/rozpory": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S5",
+        "S34",
+        "S42"
       ]
     }
   },
@@ -1148,6 +1178,122 @@
         "S38",
         "S39"
       ]
+    }
+  ],
+  "historie": [
+    {
+      "datum": "1993-podzim",
+      "udalost": "Vznik Punkhard",
+      "obsazeni": [
+        "Josko",
+        "Bobor",
+        "Kuňo",
+        "Kuťafas"
+      ],
+      "source_ids": [
+        "S2",
+        "S34"
+      ],
+      "jistota": "dobře doloženo retrospektivními výpověďmi"
+    },
+    {
+      "datum": "1994-prosinec",
+      "udalost": "První koncert předchůdce S.E.? v Záriečí",
+      "obsazeni": [
+        "Milan Panáček",
+        "Peter Panáček",
+        "Kočo",
+        "Jozef/Josko Mišún"
+      ],
+      "source_ids": [
+        "S42"
+      ],
+      "jistota": "retrospektivní zdroj z roku 2026; podrobnosti o pořadí příchodu členů se rozcházejí s jinými prameny"
+    },
+    {
+      "datum": "1995-jaro",
+      "udalost": "Přejmenování na Načo Názov",
+      "source_ids": [
+        "S2",
+        "S4",
+        "S5",
+        "S8",
+        "S34",
+        "S42"
+      ],
+      "jistota": "potvrzeno více zdroji"
+    },
+    {
+      "datum": "1995-květen",
+      "udalost": "Druhý koncert podle retrospektivního článku již pod názvem Načo Názov; na plakátu údajně zůstalo Ser na to",
+      "source_ids": [
+        "S42"
+      ],
+      "jistota": "jediný dohledaný zdroj, nutno ověřit plakátem nebo dobovým reportem"
+    },
+    {
+      "datum": "1997-srpen",
+      "udalost": "Rozpad Načo Názov; bratři Panáčkovci pokračují v S.N.T.",
+      "source_ids": [
+        "S34",
+        "S42"
+      ],
+      "jistota": "retrospektivní prameny se shodují na období"
+    }
+  ],
+  "rozpory": [
+    {
+      "tema": "Původní sestava S.E.?",
+      "verze": [
+        {
+          "zdroj_ids": [
+            "S34",
+            "S2",
+            "S5"
+          ],
+          "popis": "Josko se na podzim 1994 připojil k již existující sestavě bratrů Milana a Petera Panáčkových; zdroj uvádí Joska na base a zpěvu."
+        },
+        {
+          "zdroj_ids": [
+            "S42"
+          ],
+          "popis": "Retrospektivní článek uvádí původní sestavu Milan (kytara/zpěv), Kočo (basa), Peter (bicí); po odchodu Koča nastoupil Jozef, převzal basu a zpěv."
+        }
+      ],
+      "stav": "nevyřešeno",
+      "poznamka": "Rozdíl může souviset s ranými zkouškami a proměnou sestavy před prvním koncertem v prosinci 1994. Nevybírat jednu verzi bez dalšího pramene."
+    },
+    {
+      "tema": "Název S.E.?",
+      "verze": [
+        {
+          "zdroj_ids": [
+            "S34",
+            "S2"
+          ],
+          "popis": "Stratená Existencia? / Startená existencia?"
+        },
+        {
+          "zdroj_ids": [
+            "S5"
+          ],
+          "popis": "Stratená Existencia?"
+        },
+        {
+          "zdroj_ids": [
+            "S42"
+          ],
+          "popis": "Stratená Existencia? (Lost Society?)"
+        },
+        {
+          "zdroj_ids": [
+            "S2"
+          ],
+          "popis": "V českém článku Punk.cz je uvedeno Smrtelná Existencia."
+        }
+      ],
+      "stav": "nevyřešeno",
+      "poznamka": "Zkratku S.E.? ponechat jako pracovní identifikaci; plné názvy jsou variantní a zdroje si odporují."
     }
   ]
 }
