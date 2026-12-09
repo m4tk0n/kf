@@ -9,7 +9,8 @@
   "band_ids": [
     "b000043P",
     "b000044E",
-    "b000155T"
+    "b000155T",
+    "b000150B"
   ],
   "tour_id": null,
   "sources": [
@@ -39,6 +40,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Chronologický přehled uvádí na akci 6. 10. 1983 v PKO také Tetra."
+    },
+    {
+      "id": "S4",
+      "title": "Zóna A – koncerty (chronologický přehled)",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Přehled uvádí na obvodní soutěži politické písně v PKO 6. 10. 1983 také Brutus."
     }
   ],
   "date_claims": [
@@ -100,7 +110,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/band_ids/0": {
@@ -119,7 +130,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/date_claims": {
@@ -174,6 +186,12 @@
       "verified": true,
       "source_ids": [
         "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
