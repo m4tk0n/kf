@@ -7,6 +7,9 @@
   "city": "Praha",
   "venue_id": "v000061P",
   "band_ids": [
+    "b000008S",
+    "b000009M",
+    "b000012P",
     "b000022Z",
     "b000044E"
   ],
@@ -19,7 +22,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
-      "notes": "Oficiální archiv uvádí 1989-08-26, Praha, PKO JF. Akce Rockquell; hosté Plexis, Ex Tip, Šanov a XIII. století, MCH Band."
+      "notes": "Oficiální archiv uvádí 1989-08-26, Praha, PKO JF. Akce Rockquell; hosté Plexis, Ex Tip, Šanov a XIII. století, MCH Band. Zdroj zároveň uvádí XIII. století, ale další nezávislé prameny kladou vznik stejnojmenné jihlavské skupiny až do roku 1990; totožnost účinkujícího z roku 1989 proto zůstává neověřená a kapela zatím není propojena profilem."
     }
   ],
   "date_claims": [
@@ -122,6 +125,30 @@
       ]
     },
     "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
       "verified": true,
       "source_ids": [
         "S1"
