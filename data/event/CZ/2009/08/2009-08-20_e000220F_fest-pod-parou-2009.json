@@ -19,16 +19,34 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S64",
+      "title": "Víkendový punkový festival v Moravské Třebové přivítá GBH, Damned i Skarface",
+      "publisher": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/kultura-vikendovy-punkovy-festival-v-moravske-trebove-privita-gbh-damned-i-skarface-40234551",
+      "accessed_at": "2026-12-09",
+      "type": "festival_program",
+      "notes": "Článek publikovaný 20. 8. 2009 uvádí sobotní program festivalu Pod Parou; Načo Názov mají podle programu vystoupit ve 23:45 dne 22. 8. 2009."
     }
   ],
   "date_claims": [
     {
       "date": "2009-08-20",
+      "precision": "range",
+      "source_ids": [
+        "S49",
+        "S64"
+      ],
+      "notes": "Festivaly.eu uvádí interval 20.–22. 8. 2009. Novinky.cz nezávisle potvrzují festivalový program a sobotní vystoupení Načo Názov."
+    },
+    {
+      "date": "2009-08-22",
       "precision": "day",
       "source_ids": [
-        "S49"
+        "S64"
       ],
-      "notes": "Festivaly.eu uvádí interval 20.–22. 8. 2009 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Novinky.cz uvádějí Načo Názov v sobotním programu 22. 8. 2009 ve 23:45; jde o doložený den a čas vystoupení kapely."
     }
   ],
   "field_verification": {
@@ -43,15 +61,17 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S64"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S64"
       ]
     },
     "/country": {
@@ -85,9 +105,10 @@
       ]
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S64"
       ]
     },
     "/band_ids/0": {
@@ -118,6 +139,30 @@
       "verified": true,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S64"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S64"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S64"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S64"
       ]
     }
   }
