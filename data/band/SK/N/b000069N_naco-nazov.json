@@ -925,6 +925,15 @@
       "accessed_at": "2026-12-09",
       "type": "archival_staff_register",
       "notes": "Pouze neověřená shoda jména: veřejný seznam uvádí Petera Panáčka, narozeného 18. 7. 1967, se službou na Správě ŠtB KS ZNB v Trnavě od 1. 4. do 31. 7. 1988 jako referenta. Zatím není doloženo, že jde o hudebníka Petera Panáčka z okruhu Načo Názov/Picasso Blot; záznam se s kapelou ani hudebníkem nespojuje. Nezaměňovat osoby a nepřipisovat členovi kapely službu bez dalšího identifikačního důkazu."
+    },
+    {
+      "id": "S68",
+      "title": "PUNKGEN – koncerty 2011",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2011",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv koncertů uvádí v sobotu 4. 6. 2011 v Púchově v Queens pubu kapely Extip a Načo názov. Záznam neuvádí čas ani další podrobnosti."
     }
   ],
   "field_verification": {
@@ -1321,9 +1330,10 @@
         "S52",
         "S53",
         "S54",
-        "S55"
+        "S55",
+        "S68"
       ],
-      "notes": "Koncertní databáze se průběžně rozšiřuje. PUNKGEN archiv 2010 přidal osm konkrétních programů; u festivalu Branišovice je den potvrzen, přesný čas vystoupení nikoli. Plakáty zatím nejsou přímými URL doloženy."
+      "notes": "Koncertní databáze se průběžně rozšiřuje; nový záznam z 4. 6. 2011 je doložen archivem PUNKGEN."
     },
     "/kompilace": {
       "verified": false,
@@ -2552,6 +2562,21 @@
       ],
       "url_plakat": null,
       "event_id": "e000287K"
+    },
+    {
+      "datum": "2011-06-04",
+      "misto": "Queens pub, Púchov, Slovensko",
+      "ucinkujici": [
+        "Extip",
+        "Načo Názov"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí Extip a Načo názov v Queens pubu. Čas koncertu není uveden.",
+      "source_ids": [
+        "S68"
+      ],
+      "url_plakat": null,
+      "event_id": "e000288K"
     }
   ],
   "kompilace": [
