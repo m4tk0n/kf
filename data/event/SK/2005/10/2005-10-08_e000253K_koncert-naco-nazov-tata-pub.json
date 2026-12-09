@@ -1,0 +1,143 @@
+{
+  "id": "e000253K",
+  "name": "Koncert Načo Názov – Tata pub",
+  "datum_od": "2005-10-08",
+  "datum_do": "2005-10-08",
+  "country": "SK",
+  "city": "Dolný Kubín",
+  "venue_id": "v000106T",
+  "band_ids": [
+    "b000069N",
+    "b000235P",
+    "b000187B"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S56",
+      "title": "PUNKGEN – koncerty 2005",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 16. 7. 2005 ve Zlatých Moravcích (Napoleon), 14. 9. 2005 v Košicích (Collosseum) a 8. 10. 2005 v Dolném Kubíně (Tata pub), včetně dalších účinkujících."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2005-10-08",
+      "precision": "day",
+      "source_ids": [
+        "S56"
+      ],
+      "notes": "PUNKGEN uvádí Načo Názov, Panta rei a Bačovu fujaru v Tata pubu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    }
+  }
+}
