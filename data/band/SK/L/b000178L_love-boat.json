@@ -1,0 +1,165 @@
+{
+  "id": "b000178L",
+  "name": "Love Boat",
+  "genres": [],
+  "country": "SK",
+  "city": "Nitra",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební skupina spojená s Domem dětí Domino v Nitře. Programový katalog města z roku 1992 uvádí, že skupina Love Boat působila v Domine již čtvrtým rokem a tvořili ji studenti nitrianských středních škol. Koncertní přehled ji uvádí 6. 2. 1993 na akci v Domine. Žánr, sestava a diskografie nejsou zatím doloženy; nelze předpokládat, že šlo o punkovou kapelu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": "1993-02-06",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Katalóg 1992 – súbory pri Dome detí Domino",
+      "publisher": "Dnarchivy.sk / programový katalog Nitry",
+      "url": "https://dnarchivy.sk/wp-content/uploads/katalog-1992.pdf#page=41",
+      "accessed_at": "2026-12-09",
+      "type": "contemporary_programme_catalogue",
+      "notes": "Uvádí hudební skupinu Love Boat při Domě dětí Domino v Nitře, aktivní již čtvrtým rokem, tvořenou studenty nitrianských středních škol."
+    },
+    {
+      "id": "S2",
+      "title": "Archív DIY fanzinov – koncertní přehled",
+      "publisher": "Archív DIY fanzinov",
+      "url": "https://ziny-archiv.blogspot.com/2016/08/archiv_24.html",
+      "accessed_at": "2026-12-09",
+      "type": "fanzine_derived_concert_index",
+      "notes": "Přehled Archívu DIY fanzinov uvádí Love Boat dne 6. 2. 1993 v Nitře, Domino.. Jde o sekundární koncertní rejstřík sestavený z historických fanzinových materiálů; původní číslo/plakát nebylo v tomto kroku nezávisle přečteno."
+    }
+  ],
+  "field_verification": {
+    "/urls/web": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
