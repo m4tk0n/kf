@@ -1,0 +1,126 @@
+{
+  "id": "e000191P",
+  "name": "První koncert 4 Promile – Děčín (s Thonax a Kabátem)",
+  "datum_od": "1990-01-06",
+  "datum_do": "1990-01-06",
+  "country": "CZ",
+  "city": "Děčín",
+  "venue_id": null,
+  "band_ids": [
+    "b000065#"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "4 Promile",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5541",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Historie uvádí první koncert 4 Promile dne 6. 1. 1990 společně s Thonax a Kabátem. Místo konání ani profily spoluúčinkujících zde nejsou doloženy."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1990-01-06",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Punk.cz uvádí 4 Promile, Thonax a Kabát jako účinkující; do band_ids je zatím zařazena pouze 4 Promile, protože pro ostatní účinkující není v databázi ověřená identita a profil."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
