@@ -1,0 +1,70 @@
+{
+  "id": "v000132J",
+  "name": "Jazz rock café",
+  "country": "SK",
+  "city": "Bardejov",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Koncertní prostor uvedený v archivu PUNKGEN jako místo koncertu 7. 4. 2012. Přesná adresa a další identifikační údaje nejsou zatím ověřeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S74",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 7. 4. 2012 v 19:30 v Jazz rock café v Bardejově Načo Názov, Kamufláž a Cliftons. Dále 8. 12. 2012 v 17:00 v Kocka rock pubu v Martině Odpad, Falešný Obvinění, Tri Groše, Načo Názov, Werglův Pjos, 50% Panna a Punktum."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    }
+  }
+}

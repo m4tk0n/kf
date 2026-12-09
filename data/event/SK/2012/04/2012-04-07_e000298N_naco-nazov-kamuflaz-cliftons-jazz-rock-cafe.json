@@ -1,0 +1,118 @@
+{
+  "id": "e000298N",
+  "name": "Načo Názov / Kamufláž / Cliftons – Jazz rock café, Bardejov",
+  "datum_od": "2012-04-07",
+  "datum_do": "2012-04-07",
+  "country": "SK",
+  "city": "Bardejov",
+  "venue_id": "v000132J",
+  "band_ids": [
+    "b000069N",
+    "b000311K",
+    "b000312C"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S74",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 7. 4. 2012 v 19:30 v Jazz rock café v Bardejově Načo Názov, Kamufláž a Cliftons. Dále 8. 12. 2012 v 17:00 v Kocka rock pubu v Martině Odpad, Falešný Obvinění, Tri Groše, Načo Názov, Werglův Pjos, 50% Panna a Punktum."
+    }
+  ],
+  "cas_zacatku": "19:30",
+  "date_claims": [
+    {
+      "date": "2012-04-07",
+      "precision": "day",
+      "source_ids": [
+        "S74"
+      ],
+      "notes": "PUNKGEN uvádí tři kapely a začátek v 19:30."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    }
+  }
+}
