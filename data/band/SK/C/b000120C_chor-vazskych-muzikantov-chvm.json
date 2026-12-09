@@ -1,0 +1,194 @@
+{
+  "id": "b000120C",
+  "name": "Chór vážskych muzikantov (CHVM)",
+  "genres": [
+    "underground",
+    "alternative rock"
+  ],
+  "country": "SK",
+  "city": "Trenčín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská undergroundová skupina z Trenčína založená roku 1980. V dubnu 1989 vystoupila na Rockfestu v pražském Paláci kultury; její oficiální historie uvádí, že spolu s Vidiekom, BLaS, Zónou A, Dežem Ursínym a Mariánem Vargou zastupovala slovenskou scénu. Skupina se v průběhu osmdesátých let vyvíjela od undergroundového rocku k širšímu alternativnímu zvuku.",
+  "rok-od": 1980,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1982,
+      "nazev": "Valná hromada",
+      "nosic": "živá nahrávka"
+    },
+    {
+      "rok": 1985,
+      "nazev": "Complete Works 1981–84",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "História",
+      "publisher": "CHVM – oficiální web",
+      "url": "https://www.chvm.sk/bio/historia/",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik, vývoj, sestavu a účast na Rockfestu Praha v dubnu 1989."
+    },
+    {
+      "id": "S2",
+      "title": "Pohoda 97: Chór vážskych muzikantov",
+      "publisher": "Pohoda Festival",
+      "url": "https://www.pohodafestival.sk/sk/novinky/pohoda-97-chor-vazskych-muzikantov",
+      "accessed_at": "2026-12-09",
+      "type": "festival_history",
+      "notes": "Potvrzuje vznik v roce 1980 v Trenčíně a historii skupiny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
