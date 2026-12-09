@@ -1,0 +1,246 @@
+{
+  "id": "b000134N",
+  "name": "N.V.Ú.",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Hradec Králové",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Královéhradecká punková skupina, jejíž název znamená Nepřichází v úvahu. Vystupovat pod názvem N.V.Ú. začala v roce 1988 po vývojových etapách Manichinace a Kmitací Adapter. V srpnu 1993 vystoupila na koncertě Zóny A v Trutnově společně s Garáží, SPS a Tichou dohodou. V letech 1990 a 1992 vydala dema Obchází mě dokola a Tak jsme došli…; v sestavě se vystřídali Štěpán „Makeba“ Málek, Pavel „Pafka“ Doležal, Aleš Vostřez, Jiří „Jyřýček“ Franc a další.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1988,
+      "nazev": "…že je magor",
+      "nosic": "demo; nahráno pod názvem Kmitací Adapter"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Obchází mě dokola",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Tak jsme došli…",
+      "nosic": "demo"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie skupiny N.V.Ú.",
+      "publisher": "Obscene Extreme Festival",
+      "url": "https://obsceneextreme.cz/cs/bands/detail/id/nvu/2019",
+      "accessed_at": "2026-12-09",
+      "type": "band_history",
+      "notes": "Popisuje vývoj od Manichinace přes Kmitací Adapter k N.V.Ú., sestavy a dema."
+    },
+    {
+      "id": "S2",
+      "title": "N.V.Ú.",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/nvu",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Potvrzuje původ v Hradci Králové a punkrockové zařazení."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí N.V.Ú. jako hosta koncertu v Trutnově 27. 8. 1993."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
