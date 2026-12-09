@@ -1,0 +1,279 @@
+{
+  "id": "b000162A",
+  "name": "Abraxas",
+  "genres": [
+    "rock",
+    "new wave",
+    "funk rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": "https://abraxas.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská česká rocková skupina založená v roce 1976 po rozpadu formace Abraam. V první polovině 80. let patřila k výrazným představitelům české nové vlny a postupně do své hudby začleňovala funkové prvky. Oficiální koncertní archiv Zóny A ji uvádí jako hosta koncertu v Bratislavě, Dom ROH, 21. 12. 1984. V této době kapela vydala album Manéž (1984); v sestavě působili Slávek Janda, Michal Ditrich, Luboš Nohavica, Jaroslav Trachta a Ladislav Sosna.",
+  "rok-od": 1976,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1982,
+      "nazev": "Box",
+      "nosic": "LP"
+    },
+    {
+      "rok": 1984,
+      "nazev": "Manéž",
+      "nosic": "LP"
+    },
+    {
+      "rok": 1985,
+      "nazev": "Midnight City",
+      "nosic": "LP"
+    },
+    {
+      "rok": 1986,
+      "nazev": "Šťastnej blázen",
+      "nosic": "LP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Abraxas – biografie",
+      "publisher": "Abraxas (oficiální web)",
+      "url": "https://abraxas.cz/biografie/",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Oficiální historie kapely uvádí vznik v roce 1976, Prahu, vývoj sestavy a album Manéž z roku 1984."
+    },
+    {
+      "id": "S2",
+      "title": "Abraxas",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/4-abraxas/",
+      "accessed_at": "2026-12-09",
+      "type": "broadcast_music_history",
+      "notes": "Historický profil potvrzuje pražský původ, vznik v roce 1976, vývoj sestavy a období české nové vlny."
+    },
+    {
+      "id": "S3",
+      "title": "Český hudební slovník – Abraxas",
+      "publisher": "Ústav hudební vědy FF MU",
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000409&option=com_mdictionary&task=record.record_detail",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Odborné heslo uvádí diskografii včetně Box (Panton 1982), Manéž (Panton 1984), Midnight City (Panton 1985) a Šťastnej blázen (Panton 1986)."
+    },
+    {
+      "id": "S4",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (oficiální koncertní archiv)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Abraxas jako hosta koncertu Zóny A dne 21. 12. 1984 v Bratislavě, Dom ROH."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
