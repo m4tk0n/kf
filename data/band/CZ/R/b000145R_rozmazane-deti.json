@@ -1,0 +1,197 @@
+{
+  "id": "b000145R",
+  "name": "Rozmazané děti",
+  "genres": [
+    "post-punk",
+    "industrial",
+    "minimal music"
+  ],
+  "country": "CZ",
+  "city": "Pardubice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pardubická postpunková skupina založená v létě 1987 hudebníky z regionálních undergroundových kapel. Její zvuk spojoval post-punk, minimalismus a industrial; při koncertech používala mimo jiné popelnice jako bicí nástroje a performer Milan Bača také jiskřící vrtačku s bruskou. Skupina byla výrazná zejména v roce 1989, kdy vyhrála krajské kolo Rockfestu a koncertovala také v Polsku. Pokračovala do první poloviny 90. let, činnost ukončila přibližně roku 1994.",
+  "rok-od": 1987,
+  "rok-do": 1994,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1990,
+      "nazev": "Jaro / Dětství",
+      "nosic": "SP"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Mexico Family",
+      "nosic": "LP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Rozmazané děti",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2611-rozmazane-deti/",
+      "accessed_at": "2026-12-09",
+      "type": "band_biography",
+      "notes": "Uvádí pardubický původ, vznik v létě 1987, sestavu, postpunkové/minimalistické/industriální zaměření, úspěchy v roce 1989 a aktivitu do přibližně roku 1994."
+    },
+    {
+      "id": "S2",
+      "title": "Rozmazané děti",
+      "publisher": "CzechMusic",
+      "url": "https://www.czechmusic.net/band.php?id=1966-Rozmazane-deti",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Potvrzuje aktivitu 1987–1994, Pardubice, postpunkové zaměření a album Mexico Family (Monitor, 1991)."
+    },
+    {
+      "id": "S3",
+      "title": "Historie české gotické hudební scény – I. díl",
+      "publisher": "Sanctuary.cz",
+      "url": "https://www.sanctuary.cz/1818-historie-ceske-goticke-hudebni-sceny-idil",
+      "accessed_at": "2026-12-09",
+      "type": "scene_history_article",
+      "notes": "Uvádí singl Jaro/Dětství vydaný u Cherry Red Records v roce 1990 a album Mexico Family (Monitor, 1991)."
+    },
+    {
+      "id": "S4",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Rozmazané děti mezi účinkujícími Ozvěn Rockfestu ve Svitavách v březnu 1989; přesný den není znám."
+    },
+    {
+      "id": "S5",
+      "title": "Oldřich Bašta (1958)",
+      "publisher": "Paměť národa",
+      "url": "https://www.pametnaroda.cz/cs/basta-oldrich-1958",
+      "accessed_at": "2026-12-09",
+      "type": "oral_history_archive",
+      "notes": "Archivní fotografie má popisek Rozmazané děti, Bohdaneč – Sokolovna, 19. 2. 1989."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
