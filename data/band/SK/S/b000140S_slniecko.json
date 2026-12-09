@@ -1,0 +1,132 @@
+{
+  "id": "b000140S",
+  "name": "Slniečko",
+  "genres": [],
+  "country": "SK",
+  "city": "Piešťany",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Neprofesionální hudební skupina z Piešťan. Městská kronika Piešťan uvádí, že první koncert odehrála 23. prosince 1983; oficiální koncertní archiv Zóny A ji zmiňuje jako hosta koncertu v piešťanském amfiteátru dne 25. června 1989. Profil zachycuje historickou skupinu Slniečko; případné pozdější personální a stylové proměny je třeba ověřovat samostatně.",
+  "rok-od": 1983,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Slniečko mezi účinkujícími koncertu 25. 6. 1989 v Piešťanech, Amfiteáter v parku."
+    },
+    {
+      "id": "S2",
+      "title": "Kronika mesta Piešťany 2006–2010",
+      "publisher": "Mesto Piešťany",
+      "url": "https://www.piestany.sk/e_download.php?file=data%2Feditor%2F189sk_11.pdf&original=Kronika_2006-2010.pdf#page=279",
+      "accessed_at": "2026-12-09",
+      "type": "municipal_chronicle",
+      "notes": "Záznam k 25. výročí skupiny uvádí, že piešťanská skupina Slniečko měla první koncert 23. 12. 1983; zmiňuje zakladatele Petra Remiše a Michala Urbana."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
