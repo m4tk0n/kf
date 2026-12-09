@@ -1,0 +1,134 @@
+{
+  "id": "e000288K",
+  "name": "Koncert Načo Názov + Extip – Queens pub, Púchov",
+  "datum_od": "2011-06-04",
+  "datum_do": "2011-06-04",
+  "country": "SK",
+  "city": "Púchov",
+  "venue_id": "v000120Q",
+  "band_ids": [
+    "b000044E",
+    "b000069N"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S68",
+      "title": "PUNKGEN – koncerty 2011",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2011",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv koncertů uvádí v sobotu 4. 6. 2011 v Púchově v Queens pubu kapely Extip a Načo názov. Záznam neuvádí čas ani další podrobnosti."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2011-06-04",
+      "precision": "day",
+      "source_ids": [
+        "S68"
+      ],
+      "notes": "PUNKGEN řadí koncert na sobotu 4. 6. 2011; místo Queens pub, Púchov; účinkují Extip a Načo Názov."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S68"
+      ]
+    }
+  }
+}
