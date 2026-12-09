@@ -1,0 +1,180 @@
+{
+  "id": "b000083J",
+  "name": "Ješitný Jolan",
+  "genres": [
+    "big-beat",
+    "rock"
+  ],
+  "country": "CZ",
+  "city": "Ústí nad Labem",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/jesitnyjolan",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rocková skupina z Ústí nad Labem, doložená v severočeské klubové a festivalové scéně na počátku 90. let. V sestavě uváděné na Bandzone hráli Ringo (zpěv, foukací harmonika), Mára (kytara, doprovodný zpěv), Mojmír (baskytara, foukací harmonika) a Srbi (bicí). Kronika kapely Led Sezelim uvádí, že Richard Musil působil v Ješitném Jolanu přibližně dva roky jako zpěvák, že skupina vystoupila 18. září 1993 na festivalu ŠAHUN ve Starém Šachově a 4. prosince 1993 na Zubrštoku III v Zubrnicích, kde měla odehrát svůj poslední koncert. V prosinci 1993 skupina pořídila jedinou studiovou nahrávku s 12 skladbami, audiokazetu Slepota; po jejím dokončení se definitivně rozpadla. Přesný rok založení a úplné personální obsazení v době koncertů zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": 1993,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1993,
+      "nazev": "Slepota",
+      "nosic": "audiokazeta (12 skladeb)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ješitný Jolan",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/jesitnyjolan",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí město Ústí nad Labem, žánrové zařazení Big-beat/Rock, sestavu Ringo, Mára, Mojmír a Srbi a text písně Rybí plíce."
+    },
+    {
+      "id": "S2",
+      "title": "Den po dni (z kroniky kapely) – 1993–1995",
+      "publisher": "Led Sezelim – oficiální kronika",
+      "url": "https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/",
+      "accessed_at": "2026-12-09",
+      "type": "band_chronicle",
+      "notes": "Uvádí Richarda Musila jako zpěváka Ješitného Jolanu přibližně dva roky, účast na ŠAHUN 18. 9. 1993 a Zubrštoku III 4. 12. 1993, prosincové nahrávání kazety Slepota s 12 skladbami a definitivní rozpad po nahrávání."
+    },
+    {
+      "id": "S3",
+      "title": "Odehrané koncerty – Led Sezelim",
+      "publisher": "Led Sezelim – koncertní kronika",
+      "url": "https://ledsezelim.estranky.cz/clanky/koncerty-odehrane.html",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Potvrzuje účast Ješitného Jolanu na Zubrštoku III 4. 12. 1993 a jeho zařazení mezi ústecké skupiny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
