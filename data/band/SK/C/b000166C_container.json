@@ -1,0 +1,190 @@
+{
+  "id": "b000166C",
+  "name": "Container",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Zlaté Moravce",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/container",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková kapela ze Zlatých Moravců, vzniklá v roce 1988 na základech skupiny Výfuk. Mezi zakládající členy patřili Punky (zpěv), Grco (kytara), Fabo (basa) a Čertik (bicí); sestava se později měnila. Retrospektivní článek uvádí první veřejné vystoupení v Banské Bystrici v roce 1989, zatímco vlastní historie kapely označuje za první oficiální koncert vystoupení 2. 2. 1990 v Banské Bystrici. Obě tvrzení ponecháváme odděleně: může jít o veřejné a následné oficiální vystoupení, ale toto rozlišení není nezávisle potvrzeno. Demo Blbé storočie bylo nahráno v roce 1993; původní nosič a datum vydání nejsou doloženy.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": "1989-xx-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1993,
+      "nazev": "Blbé storočie",
+      "nosic": "demo (nahráno 1993; původní nosič a vydání neověřeny)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Container – historie kapely",
+      "publisher": "Bandzone.cz / Container",
+      "url": "https://bandzone.cz/container?at=postList&mainTabs-postList-pg=8",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_biography",
+      "notes": "Kapelní retrospektiva uvádí vznik v letech 1988–1989, založení Punkym a Pecim, první oficiální koncert 2. 2. 1990 v Banské Bystrici se Šanovem a Ostrov P a demo Blbé storočie nahrané v roce 1993."
+    },
+    {
+      "id": "S2",
+      "title": "Opustil nás Punky z legendárnej kapely Container",
+      "publisher": "Nitrak.sk",
+      "url": "https://www.nitrak.sk/clanky/3498/vo-veku-55-rokov-zomrel-lubos-punky-spendel-spevak-kapely-container-zo-zlatych-moraviec",
+      "accessed_at": "2026-12-09",
+      "type": "regional_press_retrospective",
+      "notes": "Článek uvádí vznik Containeru v roce 1988 na základech Výfuku a první veřejný koncert v Banské Bystrici v roce 1989 se Šanovem, Hasiacím prístrojem, Znouzectností a Ostrov P. Rozpor s kapelním údajem o prvním oficiálním koncertu v únoru 1990 zůstává otevřený."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
