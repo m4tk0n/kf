@@ -1,0 +1,157 @@
+{
+  "id": "e000198Z",
+  "name": "Z ničeho nic – 35 let na scéně, host Bajadéra Joy – Ostrov 1415, Strakonice",
+  "datum_od": "2025-05-16",
+  "datum_do": "2025-05-16",
+  "country": "CZ",
+  "city": "Strakonice",
+  "venue_id": null,
+  "band_ids": [
+    "b000015Z",
+    "b000082B"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Z ničeho nic slaví 35 let na scéně a zvou na výroční koncert 16. května do Strakonic",
+      "publisher": "Písecký svět",
+      "url": "https://w.piseckysvet.cz/kultura/z-niceho-nic-slavi-35-let-na-scene-a-zvou-na-vyrocni-koncert",
+      "accessed_at": "2026-12-09",
+      "type": "concert_announcement",
+      "notes": "Uvádí výroční koncert Z ničeho nic dne 16. 5. 2025 v kulturním centru Ostrov 1415 ve Strakonicích a Bajadéru Joy jako hosta."
+    },
+    {
+      "id": "S2",
+      "title": "ZNIČEHO NIC + Bajadéra Joy",
+      "publisher": "Kalendárium Píseckem",
+      "url": "https://kalendarium.piseckem.cz/cs/akce/zniceho-nic-bajadera-joy/",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Potvrzuje datum 16. 5. 2025, místo Na ostrově 1415, Strakonice a časový rozpis vystoupení Bajadéra Joy a Z ničeho nic."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2025-05-16",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Výroční koncert Z ničeho nic s Bajadérou Joy jako hostem. Kalendárium uvádí pořadí a časy: Bajadéra Joy 19:30, Z ničeho nic 20:30."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
