@@ -1,0 +1,218 @@
+{
+  "id": "b000130P",
+  "name": "Priessnitz",
+  "genres": [
+    "rock",
+    "post-punk",
+    "gothic rock"
+  ],
+  "country": "CZ",
+  "city": "Jeseník",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Jesenická rocková skupina vzniklá roku 1989 přejmenováním punkové party Chlapi z práce. Ústřední autorskou dvojici tvoří zpěvák Jaromír Švejdík a kytarista Petr Kružík. V červnu 1993 vystoupila na 4. Českém Woodstocku ve Svojšicích jako host koncertu Zóny A. První sestavu doplňovali Libor Halíček (baskytara) a Ladislav Kolompár (bicí); jako host s kapelou hrával Jiří Vaculík.",
+  "rok-od": 1989,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1991,
+      "nazev": "Freiwaldau",
+      "nosic": "album; vydáno 1992"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Nebel",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Priessnitz – bio",
+      "publisher": "Priessnitz – oficiální web",
+      "url": "https://priessnitz.com/bio",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik, sestavu, vývoj a nahrávky."
+    },
+    {
+      "id": "S2",
+      "title": "Priessnitz",
+      "publisher": "Český hudební slovník",
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002168&task=record.record_detail",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Potvrzuje aktivitu od roku 1989, vznik z Chlapů z práce a sestavu."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Priessnitz mezi hosty 4. Českého Woodstocku ve Svojšicích 27. 6. 1993."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
