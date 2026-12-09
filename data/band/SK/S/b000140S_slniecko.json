@@ -1,7 +1,13 @@
 {
   "id": "b000140S",
   "name": "Slniečko",
-  "genres": [],
+  "genres": [
+    "folk rock",
+    "rock",
+    "folk",
+    "punk",
+    "world music"
+  ],
   "country": "SK",
   "city": "Piešťany",
   "urls": {
@@ -10,13 +16,24 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Neprofesionální hudební skupina z Piešťan. Městská kronika Piešťan uvádí, že první koncert odehrála 23. prosince 1983; oficiální koncertní archiv Zóny A ji zmiňuje jako hosta koncertu v piešťanském amfiteátru dne 25. června 1989. Profil zachycuje historickou skupinu Slniečko; případné pozdější personální a stylové proměny je třeba ověřovat samostatně.",
+  "description": "Piešťanská neprofesionální hudební skupina, jejíž počátky sahají k folkovému sdružení Bahno z roku 1983; v roce 1984 se z něj vyčlenilo Slniečko, které souběžně používalo také název Punto & Rybacé hlavy. Městská kronika uvádí první koncert Slniečka 23. prosince 1983. Skupina kombinuje folk, rock, punk a world music; v letech 1989–1992 vystupovala také s repertoárem zachyceným na nahrávkách Burgynová kampaň a Hudba pre ožralých slonov.",
   "rok-od": 1983,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "1983-12-23",
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1991,
+      "nazev": "Burgynová kampaň",
+      "nosic": "LP"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Hudba pre ožralých slonov",
+      "nosic": "LP"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -35,6 +52,24 @@
       "accessed_at": "2026-12-09",
       "type": "municipal_chronicle",
       "notes": "Záznam k 25. výročí skupiny uvádí, že piešťanská skupina Slniečko měla první koncert 23. 12. 1983; zmiňuje zakladatele Petra Remiše a Michala Urbana."
+    },
+    {
+      "id": "S3",
+      "title": "Skupina Slniečko alias Punto a Rybacé hlavy",
+      "publisher": "Piešťanské informačné centrum",
+      "url": "https://www.pic-piestany.sk/sluzby/firmy-a-institucie/detaily/?tx_kioscosmotron_pi1%5Bdetail%5D=pim_un_auth%2Ao832&type=98",
+      "accessed_at": "2026-12-09",
+      "type": "municipal_cultural_profile",
+      "notes": "Uvádí vznik folkového sdružení Bahno v Piešťanech roku 1983, vyčlenění Slniečka v roce 1984, souběžný název Punto & Rybacé hlavy a žánrové propojení rocku, folku, punku a world music."
+    },
+    {
+      "id": "S4",
+      "title": "Slniečko",
+      "publisher": "CzechMusic",
+      "url": "https://w.czechmusic.net/band.php?id=2005-Slniecko",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí slovenskou folkrockovou skupinu z Piešťan, sestavu a diskografii včetně alb Burgynová kampaň (1991) a Hudba pre ožralých slonov (1992)."
     }
   ],
   "field_verification": {
@@ -50,8 +85,11 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
     },
     "/country": {
       "verified": true,
@@ -89,7 +127,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -103,8 +143,10 @@
       "source_ids": []
     },
     "/prvni koncert": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/email": {
       "verified": false,
@@ -118,14 +160,72 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
