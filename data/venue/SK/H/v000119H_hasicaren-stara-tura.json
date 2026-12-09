@@ -1,0 +1,86 @@
+{
+  "id": "v000119H",
+  "name": "Hasičáreň",
+  "country": "SK",
+  "city": "Stará Turá",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Podnik nebo koncertní prostor uvedený v koncertním archivu PUNKGEN jako místo koncertu Načo Názov v roce 2009. Přesná adresa a další identifikační údaje nejsou ověřeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S62",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí místa koncertů Načo Názov ve Staré Turé, Púchově, Turzovce a Martině."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
