@@ -799,6 +799,24 @@
       "accessed_at": "2026-12-09",
       "type": "event_listing",
       "notes": "Archivní pozvánka uvádí 30. 4. 2010 od 19:00 v kulturním domě v Moravanech nad Váhom; Načo Názov, Začiatok Konca, Punkreas a Odpad."
+    },
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S55",
+      "title": "22.10.2010 Cisterna, Nekultúra, Načo Názov – report z Randal Clubu",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=239",
+      "accessed_at": "2026-12-09",
+      "type": "concert_report",
+      "notes": "Report publikovaný 12. 2. 2011 popisuje koncert v Bratislavě, Randal; autor potvrzuje účast kapel Cisterna, Nekultúra a Načo Názov."
     }
   ],
   "field_verification": {
@@ -1127,7 +1145,9 @@
         "S50",
         "S51",
         "S52",
-        "S53"
+        "S53",
+        "S54",
+        "S55"
       ]
     },
     "/field_verification": {
@@ -1188,9 +1208,11 @@
         "S50",
         "S51",
         "S52",
-        "S53"
+        "S53",
+        "S54",
+        "S55"
       ],
-      "notes": "Koncertní databáze se průběžně rozšiřuje. Některé festivalové záznamy jsou zatím doloženy sekundárním agregátorem a čekají na primární programy/plakáty; vícedenní festivaly mají datum zahájení intervalu."
+      "notes": "Koncertní databáze se průběžně rozšiřuje. PUNKGEN archiv 2010 přidal osm konkrétních programů; u festivalu Branišovice je den potvrzen, přesný čas vystoupení nikoli. Plakáty zatím nejsou přímými URL doloženy."
     },
     "/kompilace": {
       "verified": false,
@@ -1306,6 +1328,54 @@
       "url_plakat": null
     },
     {
+      "datum": "2010-01-23",
+      "misto": "Kultúrny dom, Beluša pri Púchove, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Debustrol",
+        "Suburban Terrorist",
+        "Flessless",
+        "Brainscan",
+        "Editor"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí začátek v 17:00 a vstupné 7 €. Vystoupení Načo Názov je uvedeno v programu.",
+      "source_ids": [
+        "S54"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2010-02-13",
+      "misto": "Barbar, Topoľčany, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Sixth Sense",
+        "Fight 4 Life"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí začátek ve 20:00 a vstupné 3,50 €.",
+      "source_ids": [
+        "S54"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2010-03-27",
+      "misto": "Smerr Pub, Žilina, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Zeměžluč",
+        "Potulný orchester"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí začátek v 19:00 a vstupné 4 €.",
+      "source_ids": [
+        "S54"
+      ],
+      "url_plakat": null
+    },
+    {
       "datum": "2010-04-30",
       "misto": "Kultúrny dom, Moravany nad Váhom, Slovensko",
       "ucinkujici": [
@@ -1318,6 +1388,36 @@
       "poznamka": "Pozvánka SIGI agency uvádí začátek v 19:00. Archivní záznam na Szene1.at uvádí v záhlaví 21:00, ale v textu pozvánky 19:00; jako začátek přebírám text pořadatele a časový rozpor zaznamenávám.",
       "source_ids": [
         "S53"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2010-05-22",
+      "misto": "Klub Dreváreň, Považská Bystrica, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Ilegality",
+        "Fight4life"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí začátek v 19:00 a vstupné 3,30 €.",
+      "source_ids": [
+        "S54"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2010-06-12",
+      "misto": "Bunker, Prešov, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Alerta",
+        "Deformácia"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí koncertní program, čas začátku ani vstupné nejsou uvedeny.",
+      "source_ids": [
+        "S54"
       ],
       "url_plakat": null
     },
@@ -1338,6 +1438,64 @@
       "poznamka": "Třetí ročník benefičního Ekofestu. Report uvádí účast všech kapel; samostatný čas vystoupení Načo Názov není uveden.",
       "source_ids": [
         "S52"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2010-07-24",
+      "misto": "Branišovice, Česko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Cyness",
+        "Pigsty",
+        "Davová psychóza",
+        "Mizar",
+        "X-Core",
+        "Čertůf punk",
+        "Ybca",
+        "Harmony Bay",
+        "Mr. Dynaboom",
+        "Idiots Parade",
+        "Cop de Fona",
+        "Portia",
+        "Sakumprásk"
+      ],
+      "stav": "archivní festivalový program",
+      "poznamka": "PUNKGEN uvádí Načo Názov v programu akce v Branišovicích. Čas 13:00 uvedený u sousední položky může patřit jiné akci; nepřiřazuji jej kapele.",
+      "source_ids": [
+        "S54"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2010-08-27",
+      "misto": "Kompas, Zlaté Moravce, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Pants of Fire",
+        "Vandali",
+        "Bačova fujara"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí začátek v 18:00 a vstupné 4,50/5,50 €.",
+      "source_ids": [
+        "S54"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2010-10-22",
+      "misto": "Randal Club, Bratislava, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Cisterna",
+        "Nekultúra"
+      ],
+      "stav": "koncert potvrzený archivem a reportem",
+      "poznamka": "PUNKGEN archiv označuje koncert jako poslední koncert Načo Názov; report potvrzuje účast Cisterna, Nekultúra a Načo Názov. V programu je rozdíl v zápisu Nekultúra/Nekultura.",
+      "source_ids": [
+        "S54",
+        "S55"
       ],
       "url_plakat": null
     },
