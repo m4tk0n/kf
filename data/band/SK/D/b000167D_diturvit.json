@@ -16,7 +16,7 @@
   "description": "Slovenská punkrocková skupina z Nitry, založená v roce 1984. První sestava: Klinec (kytara), Miki (basa), Rici (bicí) a Tono (zpěv). V roce 1985 se sestava změnila spojením části členů Diturvitu a Antitalentu; v nové sestavě hráli Stinky (kytara), Rici (basa), Emilio (bicí) a Tono (zpěv). Kapela působila do roku 1989. Dochoval se živý záznam Live Nitra z roku 1985; přesné datum, místo konání ani původní fyzický nosič nejsou doloženy.",
   "rok-od": 1984,
   "rok-do": 1989,
-  "prvni koncert": "1985-xx-xx",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [
@@ -139,10 +139,8 @@
       ]
     },
     "/prvni koncert": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/email": {
       "verified": false,
