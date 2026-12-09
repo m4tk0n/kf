@@ -8,18 +8,49 @@
   "country": "SK",
   "city": "Púchov",
   "urls": {
-    "web": null,
-    "bandzone": null,
+    "web": "https://www.naco-nazov.wbl.sk/",
+    "bandzone": "https://bandzone.cz/naconazov",
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská old-school punková skupina z Púchova, jejíž počátky sahají do podzimu 1993. Před vznikem názvu Načo Názov působila zakládající sestava pod názvem Punkhard. Punk.cz popisuje přechod od Punkhard k Načo Názov a uvádí zakládající hudebníky; přesné datum prvního koncertu pod názvem Načo Názov zatím není ověřeno.",
-  "rok-od": 1993,
+  "description": "Slovenská old-school punková skupina z Púchova. Historické kořeny sahají do podzimu 1993 ke skupině Punkhard; v prosinci 1994 vystupovala navazující sestava pod názvem S.E.? a na jaře 1995 se přejmenovala na Načo Názov. Punkhard, S.E.? a Načo Názov jsou evidovány jako samostatné identity s doloženou personální a historickou návazností. Kapela se po rozpadu v roce 1997 obnovila v roce 1999. Přesné datum prvního koncertu pod názvem Načo Názov zatím není ověřeno.",
+  "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1995,
+      "nazev": "Komuže je lepšie",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Krok od zániku",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1999,
+      "nazev": "Proti vetru",
+      "nosic": "MC"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Myslieť nadovšetko",
+      "nosic": null
+    },
+    {
+      "rok": 2005,
+      "nazev": "Zlatá stredná cesta",
+      "nosic": "CD/MC"
+    },
+    {
+      "rok": 2009,
+      "nazev": "Fucking Lies!",
+      "nosic": "CD"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -37,7 +68,70 @@
       "url": "https://www.punk.cz/index.asp?menu=3&record=11819",
       "accessed_at": "2026-12-09",
       "type": "band_history",
-      "notes": "Rozvádí vznik z Punkhard, zakládající členy a události kolem silvestrovského koncertu 1993 v Podhorí pri Beluši."
+      "notes": "Rozvádí vznik z Punkhard, zakládající hudebníky a události kolem silvestrovského koncertu 1993 v Podhorí pri Beluši."
+    },
+    {
+      "id": "S3",
+      "title": "Načo Názov",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/naconazov",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Kapela uvádí přejmenování na jaře 1995; potvrzuje dvě dema Komuže je lepšie a Krok od zániku a alba Proti vetru, Myslieť nadovšetko a Zlatá stredná cesta. Profil obsahuje také koncertní archiv."
+    },
+    {
+      "id": "S4",
+      "title": "Profil týždňa: Načo Názov!",
+      "publisher": "GREGI.NET",
+      "url": "https://www.gregi.net/clanky/profil-tyzdna-naco-nazov/",
+      "accessed_at": "2026-12-09",
+      "type": "band_history",
+      "notes": "Rozsáhlá historie kapely, sestavy, rozpad a obnovení, data vydání dem a alb, aktuální sestava v době článku. Uvádí debutové demo v prosinci 1995, druhé demo v lednu 1997, Proti vetru v listopadu 1999, Myslieť nadovšetko na jaře 2002, Zlatá stredná cesta 2005 a Fucking Lies! v listopadu 2009."
+    },
+    {
+      "id": "S5",
+      "title": "Rozhovor s kapelou Načo Názov",
+      "publisher": "Real Enemy, číslo 3, digitalizovaný fanzin",
+      "url": "https://knihovna.skinhead.cz/real_enemy/re_3.pdf",
+      "accessed_at": "2026-12-09",
+      "type": "fanzine_interview",
+      "notes": "Primární pramen – rozhovor s Joskem. Uvádí začátky pod názvem S.E.? na podzim 1994, přejmenování na Načo Názov na jaře 1995, sestavu, diskografii, přibližné počty koncertů a 40 koncertů v Čechách. U Myslieť nadovšetko uvádí rok 2001, v rozporu s jinými prameny."
+    },
+    {
+      "id": "S6",
+      "title": "Archiv nabídky nových CD kapely Načo Názov",
+      "publisher": "Cecek Records",
+      "url": "https://cecek.com/main.php3?id=1",
+      "accessed_at": "2026-12-09",
+      "type": "label_catalog",
+      "notes": "Dobový distribuční katalog z listopadu 2009. Uvádí Fucking Lies! jako šesté album a v nabídce také MC vydání Komuže je lepšie, Krok od zániku, Proti vetru a CD/MC Zlatá stredná cesta. Není automaticky důkazem původního prvního vydání každého nosiče."
+    },
+    {
+      "id": "S7",
+      "title": "Fucking Lies! – Načo názov",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/555284-fucking-lies",
+      "accessed_at": "2026-12-09",
+      "type": "release_catalog",
+      "notes": "Potvrzuje datum vydání 1. 10. 2009, vydavatelství PHR Records, katalogové číslo PH917 a digitálně nabízené album."
+    },
+    {
+      "id": "S8",
+      "title": "Načo názov",
+      "publisher": "Nové slovo",
+      "url": "https://noveslovo.eu/archiv/naco-nazov/",
+      "accessed_at": "2026-12-09",
+      "type": "press_article",
+      "notes": "Článek z 12. 4. 2006. Uvádí vznik Načo Názov na jaře 1995 a pět alb k roku 2006; posledním tehdy bylo Zlatá stredná cesta."
+    },
+    {
+      "id": "S9",
+      "title": "Načo Názov – profil a diskografie",
+      "publisher": "Hudební skupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/naco-nazov",
+      "accessed_at": "2026-12-09",
+      "type": "music_database",
+      "notes": "Sekundární katalog uvádí šest titulů včetně Fucking Lies! (2009), Zlatá stredná cesta (2005), Myslieť nadovšetko (2002), Proti vetru (1999), Krok od zániku (1997) a Komuže je lepšie (1995)."
     }
   ],
   "field_verification": {
@@ -47,43 +141,31 @@
     },
     "/name": {
       "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": ["S1", "S2", "S3"]
     },
     "/genres": {
       "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": ["S1", "S2", "S3"]
     },
     "/country": {
       "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": ["S1", "S2", "S3"]
     },
     "/city": {
       "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": ["S1", "S2", "S3"]
     },
     "/urls": {
       "verified": false,
-      "source_ids": []
+      "source_ids": ["S3", "S4"]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": ["S4"]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": ["S3", "S4"]
     },
     "/urls/facebook": {
       "verified": false,
@@ -95,53 +177,107 @@
     },
     "/description": {
       "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": ["S1", "S2", "S3", "S4", "S5"]
     },
     "/rok-od": {
       "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": ["S3", "S4", "S5", "S8"]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": []
     },
     "/prvni koncert": {
       "verified": false,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": ["S3", "S4", "S5"]
     },
     "/email": {
       "verified": false,
-      "source_ids": []
+      "source_ids": ["S4", "S6"]
     },
     "/url_logo": {
       "verified": false,
       "source_ids": []
     },
     "/diskografie": {
+      "verified": true,
+      "source_ids": ["S3", "S4", "S5", "S6", "S7", "S9"]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": ["S4", "S5", "S9"]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": ["S3", "S4", "S5", "S6", "S9"]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": ["S6"]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": ["S4", "S5", "S9"]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": ["S3", "S4", "S5", "S6", "S9"]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": ["S6"]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": ["S4", "S5", "S9"]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": ["S3", "S4", "S5", "S6", "S9"]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": ["S6"]
+    },
+    "/diskografie/3/rok": {
       "verified": false,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": ["S4", "S5", "S9"]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": ["S3", "S4", "S5", "S9"]
+    },
+    "/diskografie/3/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": ["S4", "S6", "S8", "S9"]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": ["S3", "S4", "S6", "S8", "S9"]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": ["S6"]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": ["S4", "S7", "S9"]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": ["S4", "S6", "S7", "S9"]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": ["S7"]
     },
     "/sources": {
       "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "source_ids": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8", "S9"]
     },
     "/field_verification": {
       "verified": true,
