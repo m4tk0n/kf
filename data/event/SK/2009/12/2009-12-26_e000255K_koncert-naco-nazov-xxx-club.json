@@ -1,0 +1,157 @@
+{
+  "id": "e000255K",
+  "name": "Koncert Načo Názov – XXX club",
+  "datum_od": "2009-12-26",
+  "datum_do": "2009-12-26",
+  "country": "SK",
+  "city": "Púchov",
+  "venue_id": "v000095X",
+  "band_ids": [
+    "b000069N",
+    "b000208I",
+    "b000213O",
+    "b000240V",
+    "b000201F"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S57",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncert Načo Názov 26. 12. 2009 v Púchově, XXX club, společně s Ilegality, Odpad, Vysoké Napětí a Fight4life."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-12-26",
+      "precision": "day",
+      "source_ids": [
+        "S57"
+      ],
+      "notes": "PUNKGEN uvádí Načo Názov, Ilegality, Odpad, Vysoké Napětí a Fight4life v XXX clubu. Archiv kapely Vysoké Napětí potvrzuje stejnou akci."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S57"
+      ]
+    }
+  }
+}
