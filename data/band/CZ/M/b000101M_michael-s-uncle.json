@@ -1,0 +1,194 @@
+{
+  "id": "b000101M",
+  "name": "Michael’s Uncle",
+  "genres": [
+    "hardcore punk",
+    "hardcore"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská hardcoreová skupina založená roku 1987. V původní sestavě působili Amrit Sen (zpěv), Petr Stanko (kytara, zpěv), Jarda Stuchlý (bicí), Ivan Klein (baskytara) a Karel Jančák (kytara). Později se v kapele objevili Petr Hošek a Jan „Johny“ Jukl. V roce 1990 vyšlo album The End of Dark Psychedelia; po personálních změnách se skupina kolem roku 1992 obnovila jako trio a na podzim 1993 nahrála album Ale my stále hledáme štěstí, ale nikdo z nás ještě není mrtev. V říjnu 1989 vystoupila na Punkedenu na pražském Žofíně.",
+  "rok-od": 1987,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1990,
+      "nazev": "The End of Dark Psychedelia",
+      "nosic": "LP"
+    },
+    {
+      "rok": 1993,
+      "nazev": "Ale my stále hledáme štěstí, ale nikdo z nás ještě není mrtev",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Michaels Uncle – HISTORIE + rozhovor",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10772",
+      "accessed_at": "2026-12-09",
+      "type": "band_history_interview",
+      "notes": "Uvádí vznik v roce 1987, sestavy, nahrávky a období činnosti."
+    },
+    {
+      "id": "S2",
+      "title": "Historie 1988–1992",
+      "publisher": "Našrot – oficiální web",
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Uvádí Michael’s Uncle mezi účinkujícími Punkedenu v říjnu 1989."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
