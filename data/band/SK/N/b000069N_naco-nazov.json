@@ -560,6 +560,33 @@
       "accessed_at": "2026-12-09",
       "type": "interview_profile",
       "notes": "Podrobná chronologie 1993–2009, Punkhard, S.E.?, koncertní a personální historie; podle kapely. Potvrzuje mj. rozpad koncem léta 1997, pokus o obnovu 1998, příchod Mekýše březen 1999, změny sestavy 2001–2004 a plán vydat páté album na jaře 2005."
+    },
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    },
+    {
+      "id": "S36",
+      "title": "Totální nasazení – archiv koncertů",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv kapely uvádí 13. 5. 2006 Púchov, XXX klub; společně s Načo Názov, Ilegality a S.N.T.!."
+    },
+    {
+      "id": "S37",
+      "title": "20.10.2006 Bariéra, Načo Názov, Ilegality, Zeměžluč; Púchov, XXL",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=66",
+      "accessed_at": "2026-12-09",
+      "type": "concert_report",
+      "notes": "Dobový report návštěvníka koncertu potvrzuje vystoupení Načo Názov 20. 10. 2006 v Púchově. V textu je klub označen jako XXX, nadpis reportu uvádí XXL. Zmiňuje také Joskův obchod Stopa."
     }
   ],
   "field_verification": {
@@ -867,7 +894,10 @@
         "S31",
         "S32",
         "S33",
-        "S34"
+        "S34",
+        "S35",
+        "S36",
+        "S37"
       ]
     },
     "/field_verification": {
@@ -914,6 +944,64 @@
         "S13",
         "S19"
       ]
+    },
+    "/koncerty": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S36",
+        "S37"
+      ]
     }
-  }
+  },
+  "koncerty": [
+    {
+      "datum": "2006-05-13",
+      "misto": "XXX klub, Púchov, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Ilegality",
+        "S.N.T.!"
+      ],
+      "stav": "archivní záznam programu",
+      "poznamka": "Datum a sestavu uvádí archiv koncertů kapely Totální nasazení. Samostatný report ani plakát zatím nenalezen.",
+      "source_ids": [
+        "S36"
+      ]
+    },
+    {
+      "datum": "2006-07-07",
+      "misto": "XXX, Púchov, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Picasso Blot",
+        "S.N.T.!",
+        "Recidiva",
+        "Fatal Error"
+      ],
+      "stav": "archivní záznam programu",
+      "poznamka": "PUNKGEN koncertní archiv uvádí datum, místo a sestavu.",
+      "source_ids": [
+        "S35"
+      ]
+    },
+    {
+      "datum": "2006-10-20",
+      "misto": "XXX klub, Púchov, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Picasso Blot",
+        "Bariéra",
+        "Zeměžluč",
+        "Scarto",
+        "Ilegality"
+      ],
+      "stav": "koncert doložen archivem a reportem",
+      "poznamka": "PUNKGEN koncertní archiv uvádí program; samostatný report návštěvníka potvrzuje vystoupení Načo Názov. Nadpis reportu uvádí Púchov, XXL, zatímco text reportu označuje klub jako XXX; ponecháno XXX klub dle koncertního archivu.",
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    }
+  ]
 }
