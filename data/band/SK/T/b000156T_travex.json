@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími na bratislavské akci v roce 1983. Identita, přesná sestava, žánr, období činnosti a diskografie zatím nebyly nezávisle ověřeny. Profil je založen jako minimální koncertně doložený záznam; nelze jej bez dalších pramenů ztotožňovat s jinými skupinami stejného nebo podobného názvu.",
+  "description": "Bratislavská punková skupina doložená koncertním archivem Zóny A při vystoupení v Osvetovej besede Lamač dne 20. 12. 1983. Retrospektivní svědectví Petera „Koňýka“ Schredla a profil Problému 5 uvádějí Travex jako raný název / předchůdčí etapu bratislavské kapely Problém 5 (b000050P). Zdroje se rozcházejí v roce vzniku: Bandzone uvádí 1982, Koňýk v rozhovoru 2011 uvádí začátek v roce 1983. Identita názvu Travex v koncertním záznamu 20. 12. 1983 s ranou etapou Problému 5 je podpořena více prameny; přesná chronologie přejmenování a koncertní premiéry zůstává otevřená. Nejde o pozdější stejnojmenný projekt.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Oficiální chronologický koncertní archiv uvádí skupinu Travex mezi účinkujícími na koncertě v Bratislavě v roce 1983."
+    },
+    {
+      "id": "S2",
+      "title": "Rozhovor s Konykom",
+      "publisher": "OZ Different",
+      "url": "https://ozdifferent.ozdifferent.sk/2011/10/26/rozhovor-s-konykom/",
+      "accessed_at": "2026-12-09",
+      "type": "oral_history_interview",
+      "notes": "Peter „Koňýk“ Schredl výslovně uvádí Travex (pozdější Problém 5) mezi bratislavskými kapelami; říká, že začali v roce 1983. To se liší od roku 1982 uváděného profilem Problému 5 na Bandzone."
     }
   ],
   "field_verification": {
@@ -62,7 +71,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -90,8 +100,11 @@
       "source_ids": []
     },
     "/sources": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/field_verification": {
       "verified": false,
