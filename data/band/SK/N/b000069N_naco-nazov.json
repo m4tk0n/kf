@@ -754,6 +754,33 @@
       "accessed_at": "2026-12-09",
       "type": "event_listing",
       "notes": "Archivní stránka pořadatele/prodejce uvádí 19. 12. 2025 od 18:00, Majestic Music Club, Bratislava; v časovém programu Načo Názov ve 23:25. Uvádí festival k 35. výročí Konfliktu a lineup včetně Zputnik, Hrubý Domáci Produkt, ZakázanÝovoce, Aurora, Konflikt a Fishing Strip."
+    },
+    {
+      "id": "S49",
+      "title": "Načo Názov – archiv uskutečněných koncertů (18 akcí)",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/interpreti/naco-nazov/2426/uskutocnene-akcie",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S50",
+      "title": "Punx & Summer 2023 – archiv akce a časový program",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punx-summer-2023/",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Konání 12. 8. 2023 v Modré Vopici, Praha; Načo Názov uvedeni mezi kapelami a časový program uvádí jejich vystoupení ve 20:00."
+    },
+    {
+      "id": "S51",
+      "title": "Načo Názov (SK) – Praha 2025",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/naco-nazov-sk-praha-2025/",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Akce 24. 10. 2025 v Modré Vopici, Praha; Načo Názov, Vysoké Napětí, Poslední Tažení a Výblitek; začátek 19:00, vstupné 300 Kč. Zdroj uvádí obsah aktuální k 22. 5. 2025."
     }
   ],
   "field_verification": {
@@ -1077,7 +1104,10 @@
         "S45",
         "S46",
         "S46R",
-        "S47"
+        "S47",
+        "S49",
+        "S50",
+        "S51"
       ]
     },
     "/field_verification": {
@@ -1126,15 +1156,19 @@
       ]
     },
     "/koncerty": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S35",
         "S36",
         "S37",
         "S45",
         "S46",
-        "S47"
-      ]
+        "S47",
+        "S49",
+        "S50",
+        "S51"
+      ],
+      "notes": "Databáze je průběžně doplňována. Festivaly.eu uvádí 18 akcí; vícedenní festivaly mají zatím datum zahájení festivalu, nikoli potvrzený den vystoupení. Nutné dohledat primární programy."
     },
     "/kompilace": {
       "verified": false,
@@ -1224,6 +1258,97 @@
       "url_plakat": null
     },
     {
+      "datum": "2007-08-17",
+      "misto": "areál Na Liščí stezce, Moravská Třebová, Česko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 17.–18. 8. 2007 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2009-08-20",
+      "misto": "areál Na Liščí stezce, Moravská Třebová, Česko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 20.–22. 8. 2009 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2017-07-07",
+      "misto": "Banská Bystrica-Šalková, Banská Bystrica, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 7.–9. 7. 2017 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2017-08-31",
+      "misto": "Farma Ryby, Opatovce, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 31. 8.–3. 9. 2017 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2018-02-24",
+      "misto": "Hala Bodus, Havlíčkův Brod, Česko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 24.–25. 2. 2018 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2018-04-20",
+      "misto": "Modrá Vopice, Praha, Česko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 20.–22. 4. 2018 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2022-08-24",
+      "misto": "Letiště Trenčín, Trenčín, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 24.–27. 8. 2022 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
       "datum": "2022-09-03",
       "misto": "Klub Mír, náměstí Míru 765, Uherské Hradiště, Česko",
       "ucinkujici": [
@@ -1238,6 +1363,162 @@
         "S46"
       ],
       "url_plakat": "https://www.darkzin.cz/data_4/7503normal.jpg"
+    },
+    {
+      "datum": "2023-02-18",
+      "misto": "Smer Klub 77, Žilina, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 18. 2. 2023 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2023-02-25",
+      "misto": "Klub Lúč, Trenčín, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 25. 2. 2023 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2023-04-15",
+      "misto": "Zkušebna Art Club, Frýdek-Místek, Česko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 15. 4. 2023 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2023-08-12",
+      "misto": "Modrá Vopice, Praha, Česko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "archivní záznam akce",
+      "poznamka": "Festivaly.eu uvádí interval 12. 8. 2023 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Darkzin uvádí Načo Názov v programu akce.",
+      "source_ids": [
+        "S50"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2023-08-23",
+      "misto": "Farma Ryby, Opatovce, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 23.–26. 8. 2023 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2024-04-20",
+      "misto": "Piano Club, Trenčín, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 20. 4. 2024 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2024-08-24",
+      "misto": "Futbalový štadión, Bošany, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 24. 8. 2024 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2024-08-29",
+      "misto": "Farma Ryby, Opatovce, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 29.–31. 8. 2024 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2024-10-12",
+      "misto": "KD Klobučan, Valašské Klobouky, Česko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 12. 10. 2024 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2025-08-28",
+      "misto": "Farma Ryby, Opatovce, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 28.–30. 8. 2025 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2025-09-13",
+      "misto": "Žalár, Bratislava, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 13. 9. 2025 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2025-10-24",
+      "misto": "Modrá Vopice, Praha, Česko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "archivní záznam akce",
+      "poznamka": "Festivaly.eu uvádí interval 24. 10. 2025 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Darkzin uvádí Načo Názov v programu akce.",
+      "source_ids": [
+        "S51"
+      ],
+      "url_plakat": null
     },
     {
       "datum": "2025-12-19",
@@ -1255,6 +1536,19 @@
       "poznamka": "TicketLIVE uvádí začátek v 18:00 (otevření 17:30) a vystoupení Načo Názov ve 23:25. Přesné pořadí dalších kapel je převzato z programu pořadatele. Přímý odkaz na plakát zatím nenalezen.",
       "source_ids": [
         "S47"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2026-02-28",
+      "misto": "Smer Klub 77, Žilina, Slovensko",
+      "ucinkujici": [
+        "Načo Názov"
+      ],
+      "stav": "sekundární archivní záznam – čeká na primární potvrzení",
+      "poznamka": "Festivaly.eu uvádí interval 28. 2. 2026 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
+      "source_ids": [
+        "S49"
       ],
       "url_plakat": null
     }
