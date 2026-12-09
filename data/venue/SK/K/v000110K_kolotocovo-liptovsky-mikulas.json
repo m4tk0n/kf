@@ -1,0 +1,92 @@
+{
+  "id": "v000110K",
+  "name": "Kolotočovo",
+  "country": "SK",
+  "city": "Liptovský Mikuláš",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Místo konání uvedené v koncertním archivu PUNKGEN pro koncert Načo Názov 17. 2. 2007.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S60",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 17. 2. 2007 v Kolotočovu, 31. 3. 2007 v RC Tartaros, 20. 4. 2007 v Mood baru ve Smolenicích a další akce v průběhu roku 2007."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    }
+  }
+}
