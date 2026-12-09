@@ -13,7 +13,7 @@
   "description": "Hudební skupina uvedená v koncertním přehledu 27. 9. 1993 v klubu Krt ve Vranově nad Topľou společně s Black Hearts a B.B.C. Původ, žánr, sestava a diskografie nejsou zatím ověřeny; profil je minimální záznam koncertně doloženého názvu a nesmí být slučován s jinými skupinami stejného jména bez dalšího pramene.",
   "rok-od": null,
   "rok-do": null,
-  "prvni koncert": "1993-09-27",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -102,10 +102,8 @@
       ]
     },
     "/prvni koncert": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/sources": {
       "verified": true,
