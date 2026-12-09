@@ -825,7 +825,7 @@
     },
     "/url_logo": {
       "verified": false,
-      "notes": "Přímý odkaz na obrazový soubor loga kapely; doplnit až po nalezení a ověření."
+      "notes": "Logo kapely; přímá URL obrazového souboru patří na úroveň band."
     },
     "/diskografie": {
       "verified": true,
@@ -1120,7 +1120,7 @@
     },
     "/koncerty/*/url_plakat": {
       "verified": false,
-      "notes": "Přímý odkaz na obrazový soubor plakátu dané akce; null znamená, že plakát zatím nebyl nalezen nebo ověřen."
+      "notes": "Plakát konkrétní akce; přímá URL obrazového souboru patří výhradně k event."
     }
   },
   "koncerty": [
