@@ -1,0 +1,155 @@
+{
+  "id": "e000275K",
+  "name": "Koncert Načo Názov – Lúč",
+  "datum_od": "2008-10-04",
+  "datum_do": "2008-10-04",
+  "country": "SK",
+  "city": "Trenčín",
+  "venue_id": "v000097K",
+  "band_ids": [
+    "b000069N",
+    "b000266N",
+    "b000250S",
+    "b000267P",
+    "b000268A"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncert Načo Názov 4. 10. 2008 v klubu Lúč v Trenčíně společně s Náhodným výskytem, Street Spirit, Peter Nať a Anonym kids."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-10-04",
+      "precision": "day",
+      "source_ids": [
+        "S61"
+      ],
+      "notes": "PUNKGEN uvádí Načo Názov, Náhodný výskyt, Street Spirit, Peter Nať a Anonym kids v klubu Lúč."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    }
+  }
+}
