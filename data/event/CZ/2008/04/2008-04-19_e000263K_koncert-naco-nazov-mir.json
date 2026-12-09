@@ -1,0 +1,157 @@
+{
+  "id": "e000263K",
+  "name": "Koncert Načo Názov – Mír",
+  "datum_od": "2008-04-19",
+  "datum_do": "2008-04-19",
+  "country": "CZ",
+  "city": "Uherské Hradiště",
+  "venue_id": "v000113M",
+  "band_ids": [
+    "b000069N",
+    "b000254H",
+    "b000072V",
+    "b000255T",
+    "b000256B"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-04-19",
+      "precision": "day",
+      "source_ids": [
+        "S61"
+      ],
+      "notes": "PUNKGEN uvádí Houba, Vision Days, Načo Názov, Tryskáči a Bačkůrky z Mechu v klubu Mír."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    }
+  }
+}
