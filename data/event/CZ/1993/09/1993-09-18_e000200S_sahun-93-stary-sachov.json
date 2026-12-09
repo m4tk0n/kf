@@ -1,0 +1,133 @@
+{
+  "id": "e000200S",
+  "name": "ŠAHUN ’93 – Šachovská hudební noc, Starý Šachov",
+  "datum_od": "1993-09-18",
+  "datum_do": "1993-09-18",
+  "country": "CZ",
+  "city": "Starý Šachov",
+  "venue_id": null,
+  "band_ids": [
+    "b000081T",
+    "b000083J"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "title": "Den po dni (z kroniky kapely) – 1993–1995",
+      "publisher": "Led Sezelim – oficiální kronika",
+      "url": "https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/",
+      "type": "band_chronicle",
+      "notes": "Kronika Led Sezelim uvádí přesné datum, místo a účinkující festivalu ŠAHUN '93 a minirockfestu v Harold Clubu Děčín; potvrzuje účast Tei Purinui a Ješitného Jolanu. Kronika uvádí také Lunch Beat, Starý dobrý cirkus, Fuck Off, Tupou partu a Velvet Canibals; v databázových vazbách jsou zatím pouze Tei Purinui a Ješitný Jolan.",
+      "id": "S1",
+      "accessed_at": "2026-12-09"
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1993-09-18",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Kronika uvádí také Lunch Beat, Starý dobrý cirkus, Fuck Off, Tupou partu a Velvet Canibals; v databázových vazbách jsou zatím pouze Tei Purinui a Ješitný Jolan."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
