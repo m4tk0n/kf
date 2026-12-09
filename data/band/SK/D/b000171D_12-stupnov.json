@@ -1,0 +1,166 @@
+{
+  "id": "b000171D",
+  "name": "12 stupňov",
+  "genres": [],
+  "country": "SK",
+  "city": "Prievidza",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební skupina z Prievidze, uvedená pod názvem 12 stupňov (v koncertních seznamech také 12°). Kapelní historie Horkýže Slíže ji jmenuje mezi účinkujícími na prvním koncertě skupiny v únoru 1993 v DK Ivánka pri Nitre. Další koncertní přehled ji uvádí na akci v Novákoch 9. 5. 1992. Žánr, sestava a diskografie nejsou zatím ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": "1992-05-09",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Horkýže Slíže – oficiální historie",
+      "publisher": "Horkýže Slíže",
+      "url": "https://hokryzeslize.webnode.sk/o-nas/",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Uvádí 12 stupňov z Prievidze jako účinkující na prvním koncertě Horkýže Slíže v únoru 1993."
+    },
+    {
+      "id": "S2",
+      "title": "Archív DIY fanzinov – koncertní přehled",
+      "publisher": "Archív DIY fanzinov",
+      "url": "https://ziny-archiv.blogspot.com/2016/08/archiv_24.html",
+      "accessed_at": "2026-12-09",
+      "type": "fanzine_derived_concert_index",
+      "notes": "Přehled koncertů na stránce Archív DIY fanzinov uvádí 12° dne 9. 5. 1992 v Novákoch a 12 stupňov dne 1. 2. 1993 v Nitře.. Jde o sekundární koncertní rejstřík sestavený z historických fanzinových materiálů; přesné původní číslo/plakát pro tuto položku nebylo v tomto kroku nezávisle přečteno."
+    }
+  ],
+  "field_verification": {
+    "/urls/web": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
