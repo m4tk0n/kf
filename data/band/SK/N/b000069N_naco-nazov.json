@@ -1117,6 +1117,10 @@
         "S34",
         "S42"
       ]
+    },
+    "/koncerty/*/url_plakat": {
+      "verified": false,
+      "notes": "Přímý odkaz na obrazový soubor plakátu dané akce; null znamená, že plakát zatím nebyl nalezen nebo ověřen."
     }
   },
   "koncerty": [
@@ -1132,7 +1136,8 @@
       "poznamka": "Datum a sestavu uvádí archiv koncertů kapely Totální nasazení. Samostatný report ani plakát zatím nenalezen.",
       "source_ids": [
         "S36"
-      ]
+      ],
+      "url_plakat": null
     },
     {
       "datum": "2006-07-07",
@@ -1148,7 +1153,8 @@
       "poznamka": "PUNKGEN koncertní archiv uvádí datum, místo a sestavu.",
       "source_ids": [
         "S35"
-      ]
+      ],
+      "url_plakat": null
     },
     {
       "datum": "2006-10-20",
@@ -1166,7 +1172,8 @@
       "source_ids": [
         "S35",
         "S37"
-      ]
+      ],
+      "url_plakat": null
     }
   ],
   "kompilace": [
