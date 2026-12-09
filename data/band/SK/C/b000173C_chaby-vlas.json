@@ -2,18 +2,18 @@
   "id": "b000173C",
   "name": "Chabý vlas",
   "genres": [],
-  "country": "SK",
-  "city": "Nitra",
+  "country": null,
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina doložená na nitrianské koncertní scéně v letech 1992–1993. Koncertní přehledy ji uvádějí 14. 5. 1992 v tělocvičně ŠD PF a 6. 2. 1993 v klubu Domino v Nitře. V roce 2019 byla uvedena také v programu vzpomínkového Nitránského Rock N Rollu 2. Žánr, sestava a diskografie nejsou zatím spolehlivě ověřeny.",
+  "description": "Hudební skupina doložená na koncertech v Nitře v letech 1992–1993. Koncertní přehledy ji uvádějí 14. 5. 1992 v tělocvičně ŠD PF a 6. 2. 1993 v klubu Domino v Nitře. V roce 2019 byla uvedena také v programu vzpomínkového Nitránského Rock N Rollu 2. Žánr, sestava a diskografie nejsou zatím spolehlivě ověřeny.",
   "rok-od": null,
   "rok-do": null,
-  "prvni koncert": "1992-05-14",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -130,18 +130,12 @@
       "source_ids": []
     },
     "/country": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/description": {
       "verified": true,
@@ -151,10 +145,8 @@
       ]
     },
     "/prvni koncert": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/sources": {
       "verified": true,
