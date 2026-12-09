@@ -1,0 +1,155 @@
+{
+  "id": "b000165O",
+  "name": "Ostrov P.",
+  "genres": [
+    "punk"
+  ],
+  "country": "SK",
+  "city": "Topoľčany",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela spojovaná s Topoľčany. Regionální retrospektiva řadí Ostrov P. mezi první kapely topoľčanské scény, která se začala rozvíjet kolem roku 1990. Kapela je uvedena mezi účinkujícími na prvním veřejném koncertě Containeru v Banské Bystrici v roce 1989 a také na jeho prvním oficiálním koncertě 2. 2. 1990 podle kapelní historie Containeru. Přesný rok založení, sestava a diskografie zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": "1989-xx-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Container – historie kapely",
+      "publisher": "Bandzone.cz / Container",
+      "url": "https://bandzone.cz/container?at=postList&mainTabs-postList-pg=8",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_biography",
+      "notes": "Uvádí Ostrov P. mezi kapelami, se kterými Container odehrál první oficiální koncert v Banské Bystrici 2. 2. 1990."
+    },
+    {
+      "id": "S2",
+      "title": "Opustil nás Punky z legendárnej kapely Container",
+      "publisher": "Nitrak.sk",
+      "url": "https://www.nitrak.sk/clanky/3498/vo-veku-55-rokov-zomrel-lubos-punky-spendel-spevak-kapely-container-zo-zlatych-moraviec",
+      "accessed_at": "2026-12-09",
+      "type": "regional_press_retrospective",
+      "notes": "Uvádí Ostrov P. mezi kapelami na prvním veřejném koncertě Containeru v Banské Bystrici v roce 1989."
+    },
+    {
+      "id": "S3",
+      "title": "Topoľčany scene report",
+      "publisher": "Real Enemy, č. 3, digitalizovaný fanzin",
+      "url": "https://knihovna.skinhead.cz/real_enemy/re_3.pdf#page=13",
+      "accessed_at": "2026-12-09",
+      "type": "contemporary_scene_report_republished",
+      "notes": "Reportáž řadí Ostrov P. mezi první punkové kapely topoľčanské scény, která se rozvíjela kolem roku 1990. Přesný rok vzniku a koncertní data jednotlivých kapel neuvádí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
