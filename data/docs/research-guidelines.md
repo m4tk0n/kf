@@ -77,3 +77,11 @@ Znalost časů není podmínkou pro evidenci kapely ani akce. Pokud časy nejsou
 ## Základní zásada úplnosti
 
 Cílem je zachytit co nejúplnější doložitelnou historii české a slovenské punkové scény v mezinárodním kontextu. Chybějící informace nesmějí být důvodem k vynechání již známých a doložených údajů.
+
+## Úplnost kapel podle doložených koncertů
+
+- Pro historické období do 31. 12. 1993 zakládáme samostatný profil každé kapely, u níž je doloženo alespoň jedno skutečné koncertní vystoupení, a to bez ohledu na to, zda šlo přímo o punk, příbuzný žánr nebo jiný hudební styl v rámci zkoumané koncertní scény.
+- Rozhodujícím kritériem je doložené vystoupení, nikoli žánrová nálepka. Žánr se v profilu uvede podle zdrojů; pokud není znám, zůstane prázdný/neověřený. Kapelu nevynecháváme jen proto, že není punková.
+- Každý doložený účinkující z koncertu do roku 1993 musí mít vlastní profil `band` a být propojen přes `band_ids` v záznamu akce. Pokud už profil existuje, použije se jeho ID a nevytváří se duplicita.
+- Pokud zdroj uvádí název kapely, ale není jasné, zda jde o kapelu, sólového interpreta, nebo chybný přepis, nejprve se identita prověří. Nejasný případ se eviduje jako neověřená stopa, nikoli jako potvrzená kapela.
+- Pravidlo platí i zpětně: při revizi starších akcí se doplní všechny doložené kapely, které dosud nemají profil, a opraví se jejich vazby v event JSON a příslušných indexech.
