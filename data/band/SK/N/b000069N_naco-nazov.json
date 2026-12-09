@@ -52,7 +52,29 @@
         "S14",
         "S16"
       ],
-      "poznamka": "Debutové demoalbum z prosince 1995; katalog Supraphonline uvádí 18 skladeb, datum 20. 12. 1995, PH916 a stopáž 49:23. Distribuční katalog Cecek z roku 2009 dokládá pozdější nabídku MC, nikoli samostatně původní fyzický nosič prvního vydání."
+      "poznamka": "Debutové demoalbum z prosince 1995; katalog Supraphonline uvádí 18 skladeb, datum 20. 12. 1995, PH916 a stopáž 49:23. Distribuční katalog Cecek z roku 2009 dokládá pozdější nabídku MC, nikoli samostatně původní fyzický nosič prvního vydání.",
+      "vydani": [
+        {
+          "rok": 1995,
+          "vydavatelstvi": "PHR Records",
+          "katalogove_cislo": "PH916",
+          "nosic": "MC",
+          "typ": "původní demo vydání",
+          "source_ids": [
+            "S14"
+          ]
+        },
+        {
+          "rok": 2004,
+          "vydavatelstvi": "Hirax Records",
+          "katalogove_cislo": "HRX 033",
+          "nosic": "CD, MC",
+          "typ": "oficiální vydání původního dema na CD a MC",
+          "source_ids": [
+            "S41"
+          ]
+        }
+      ]
     },
     {
       "rok": 1997,
@@ -83,6 +105,29 @@
       "poznamka": "Oficiální katalog Supraphonline uvádí 16 skladeb; sekundární katalog Hudební skupiny.cz uvádí 17 položek, přičemž „Plné“ a „Plné Prázdné“ rozděluje. Supraphonline eviduje „Plné - prázdné“ jako jednu skladbu na pozici 8. Další vydání: Hirax Records, 2004, katalog HRX 034 (údaj z vydavatelského videa; přesný formát a datum vydání nejsou zatím potvrzeny). Nahrávání a mix proběhly 2.–4. 1. 1997 v Acer Studiu, Trenčín.",
       "source_ids": [
         "S16"
+      ],
+      "vydani": [
+        {
+          "rok": 1997,
+          "vydavatelstvi": "PHR Records",
+          "katalogove_cislo": "PH915",
+          "nosic": "MC",
+          "typ": "původní vydání",
+          "source_ids": [
+            "S16"
+          ]
+        },
+        {
+          "rok": 2004,
+          "vydavatelstvi": "Hirax Records",
+          "katalogove_cislo": "HRX 034",
+          "nosic": "CD, MC",
+          "typ": "pozdější vydání",
+          "source_ids": [
+            "S41",
+            "S28"
+          ]
+        }
       ]
     },
     {
@@ -120,7 +165,29 @@
         "S17",
         "S18"
       ],
-      "poznamka": "Supraphonline uvádí 21 skladeb; nahrávka dokončena 1. 11. 1999 v Acer Studiu. Přesné názvy a pořadí převzaty z katalogu vydání."
+      "poznamka": "Supraphonline uvádí 21 skladeb; nahrávka dokončena 1. 11. 1999 v Acer Studiu. Přesné názvy a pořadí převzaty z katalogu vydání.",
+      "vydani": [
+        {
+          "rok": 1999,
+          "vydavatelstvi": "PHR Records",
+          "katalogove_cislo": "PH914",
+          "nosic": "MC",
+          "typ": "původní vydání",
+          "source_ids": [
+            "S17"
+          ]
+        },
+        {
+          "rok": 2004,
+          "vydavatelstvi": "Hirax Records",
+          "katalogove_cislo": "HRX 035",
+          "nosic": "CD, MC",
+          "typ": "pozdější vydání",
+          "source_ids": [
+            "S41"
+          ]
+        }
+      ]
     },
     {
       "rok": 2002,
@@ -614,6 +681,24 @@
       "accessed_at": "2026-12-09",
       "type": "fanzine_article",
       "notes": "Fanzin uvádí, že Josko z Načo Názov spolu s lidmi z Affront a Streetlumps pořádal v Púchově akce a že otevřel obchod Stopa – Revolution style s punk, metal a Oi! doplňky. Článek je důležitý pro mapování místní scény a organizační činnosti Joska; přesné datum vydání čísla je nutné ověřit."
+    },
+    {
+      "id": "S41",
+      "title": "HIRAX RECORDS – anketa medzi slovenskými vydavateľmi",
+      "publisher": "Fobia Zine",
+      "url": "https://www.fobiazine.net/article/694/hirax-records-anketa-medzi-slovenskymi-vydavatelmi",
+      "accessed_at": "2026-12-09",
+      "type": "label_interview_catalog",
+      "notes": "Vydavatel Hirax uvádí seznam realizovaných produktů roku 2004: HRX 035 CD/MC Načo Názov – Proti vetru; HRX 034 CD/MC Načo Názov – Krok od zániku; HRX 033 CD/MC Načo Názov – Komu že je lepšie... U HRX033 výslovně píše, že debutové demo bylo konečně vydáno na oficiálních nosičích. Jde o primární potvrzení reedicí/vydání Hirax Records."
+    },
+    {
+      "id": "S42",
+      "title": "Predstavujeme: Skupina PICASSO BLOT",
+      "publisher": "Rádio Rock SV",
+      "url": "https://www.radiorocksv.eu/index.php/2026/02/19/predstavujeme-skupina-picasso-blot/",
+      "accessed_at": "2026-12-09",
+      "type": "retrospective_interview",
+      "notes": "Retrospektivní článek z 19. 2. 2026 o Picasso Blot. Uvádí původní sestavu S.E.? jako Milan (kytara/zpěv), Kočo (basa), Peter (bicí); po odchodu Koča nastoupil Jozef, převzal basu a zpěv. První koncert S.E.? v prosinci 1994 v Záriečí, jen dvě skladby. Název Načo Názov měl navrhnout Milan; druhý koncert v květnu 1995 již pod názvem Načo Názov, přestože na plakátech údajně zůstalo „Ser na to“. Po rozpadu Načo Názov 1997 pokračovali bratři Panáčkovci v S.N.T.; v srpnu 1998 založili Ein Kessel Buntes, později přejmenovanou na Picasso Blot. Retrospektivní zdroj, některé údaje se liší od dřívějšího vyprávění kapely; vést jako rozpory, ne jako definitivní opravu."
     }
   ],
   "field_verification": {
@@ -741,7 +826,8 @@
         "S30",
         "S31",
         "S32",
-        "S33"
+        "S33",
+        "S41"
       ]
     },
     "/diskografie/0/rok": {
@@ -927,7 +1013,9 @@
         "S37",
         "S38",
         "S39",
-        "S40"
+        "S40",
+        "S41",
+        "S42"
       ]
     },
     "/field_verification": {
