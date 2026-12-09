@@ -1,0 +1,115 @@
+{
+  "id": "b000092K",
+  "name": "Křivej kabel",
+  "genres": [],
+  "country": "CZ",
+  "city": "Ústí nad Labem",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ústecká skupina doložená na festivalu Zubrštok III v Zubrnicích dne 4. prosince 1993. Kronika uvádí Milana Doudu v její sestavě. Další personální, žánrové a diskografické údaje zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Den po dni (z kroniky kapely) – 1993–1995",
+      "publisher": "Led Sezelim – kronika kapely",
+      "url": "https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/",
+      "accessed_at": "2026-12-09",
+      "type": "personal_band_chronicle",
+      "notes": "Kronika uvádí účast kapely na regionálních koncertech a festivalech v roce 1993; u kapel, kde chybí další historické údaje, dokládá alespoň existenci a koncertní vystoupení. Ústecká skupina doložená na festivalu Zubrštok III v Zubrnicích dne 4. prosince 1993. Kronika uvádí Milana Doudu v její sestavě. Další personální, žánrové a diskografické údaje zatím nejsou ověřeny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
