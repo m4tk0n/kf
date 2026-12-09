@@ -7,7 +7,9 @@
   "city": "Košice",
   "venue_id": "v000048T",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000144K",
+    "b000078S"
   ],
   "tour_id": null,
   "sources": [
@@ -16,9 +18,9 @@
       "title": "Zóna A – koncerty",
       "publisher": "Zóna A (official website)",
       "url": "https://www.zonaa.sk/koncerty.html",
-      "accessed_at": "2026-12-08",
+      "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
-      "notes": "Oficiální archiv uvádí 04.12.1993, Košice, Tuba; hosté K.B.B. a Strecha."
+      "notes": "Oficiální archiv uvádí 04.12.1993, Košice, Tuba; hosté K.B.B. a Strecha. Účinkující Kraus Brothers Band (K.B.B.) a Strecha doplněni do band_ids."
     }
   ],
   "date_claims": [
@@ -115,6 +117,18 @@
       ]
     },
     "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S1"
