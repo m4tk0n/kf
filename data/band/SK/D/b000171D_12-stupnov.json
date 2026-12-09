@@ -13,7 +13,7 @@
   "description": "Hudební skupina z Prievidze, uvedená pod názvem 12 stupňov (v koncertních seznamech také 12°). Kapelní historie Horkýže Slíže ji jmenuje mezi účinkujícími na prvním koncertě skupiny v únoru 1993 v DK Ivánka pri Nitre. Další koncertní přehled ji uvádí na akci v Novákoch 9. 5. 1992. Žánr, sestava a diskografie nejsou zatím ověřeny.",
   "rok-od": null,
   "rok-do": null,
-  "prvni koncert": "1992-05-09",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -150,10 +150,8 @@
       ]
     },
     "/prvni koncert": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/sources": {
       "verified": true,
