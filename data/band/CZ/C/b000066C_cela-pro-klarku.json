@@ -13,13 +13,28 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Strakonická punkrocková kapela založená v létě 1990. Punk.cz uvádí první koncert 3. září 1990 v hospodě Na Podsrpu; oficiální web potvrzuje první koncert v září 1990. Po přibližně třech letech původní činnosti se kapela rozpadla, v roce 2013 obnovila zkoušení a 29. března 2014 se vrátila na pódium. V roce 2024 vydala album Nejsi sám.",
+  "description": "Strakonická punkrocková kapela založená 1. července 1990. První koncert se uskutečnil v září 1990 v hospodě Na Podsrpu; Punk.cz uvádí přesné datum 3. září. V původní sestavě zpíval Olda Smrkta, na kytary hráli Ivan Křešnička a František Černoch, na baskytaru Marcel Vavřík a na bicí Zdeněk Ryba. Později přišli bratři Petr a Martin Blažkové. Kapela koncertovala v letech 1990–1992, v roce 1993 její činnost ustala. V roce 2013 obnovila zkoušení a 29. března 2014 se vrátila koncertem po 22 letech. Následně pravidelně koncertovala a vydala alba Natvrdo!!! (2014), Na tričkách! (2016), Oldpunker (2018) a Nejsi sám (2024). Oficiální web dokumentuje koncertní historii fotografiemi a chronologií.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": "1990-09-03",
   "email": null,
   "url_logo": null,
   "diskografie": [
+    {
+      "rok": 2014,
+      "nazev": "Natvrdo!!!",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2016,
+      "nazev": "Na tričkách!",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2018,
+      "nazev": "Oldpunker",
+      "nosic": "CD"
+    },
     {
       "rok": 2024,
       "nazev": "Nejsi sám",
@@ -44,6 +59,42 @@
       "accessed_at": "2026-12-09",
       "type": "band_profile",
       "notes": "Uvádí první koncert 3.9.1990 v hospodě Na Podsrpu ve Strakonicích, původní sestavu, rozpad po třech letech a návrat v roce 2014."
+    },
+    {
+      "id": "S3",
+      "title": "Album Natvrdo!!!",
+      "publisher": "Cela pro Klárku – oficiální web",
+      "url": "https://www.celaproklarku.cz/album/natvrdo",
+      "accessed_at": "2026-12-09",
+      "type": "official_discography",
+      "notes": "Uvádí vydání alba Natvrdo!!! v roce 2014."
+    },
+    {
+      "id": "S4",
+      "title": "Album Na tričkách!",
+      "publisher": "Cela pro Klárku – oficiální web",
+      "url": "https://www.celaproklarku.cz/album/na-trickach",
+      "accessed_at": "2026-12-09",
+      "type": "official_discography",
+      "notes": "Uvádí vydání alba Na tričkách! v roce 2016."
+    },
+    {
+      "id": "S5",
+      "title": "Album Oldpunker a historie kapely",
+      "publisher": "Cela pro Klárku – oficiální web",
+      "url": "https://www.celaproklarku.cz/album/oldpunker",
+      "accessed_at": "2026-12-09",
+      "type": "official_discography_and_history",
+      "notes": "Uvádí vydání Oldpunker v roce 2018, chronologii činnosti 1990–2025 a koncertní fotogalerii s daty a místy."
+    },
+    {
+      "id": "S6",
+      "title": "Album Nejsi sám",
+      "publisher": "Cela pro Klárku – oficiální web",
+      "url": "https://www.celaproklarku.cz/album/nejsi-sam",
+      "accessed_at": "2026-12-09",
+      "type": "official_discography",
+      "notes": "Uvádí vydání alba Nejsi sám v roce 2024 a historické milníky kapely."
     }
   ],
   "field_verification": {
@@ -103,7 +154,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -138,41 +191,98 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/0/rok": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/diskografie/0/nazev": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/diskografie/0/nosic": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/field_verification": {
       "verified": true,
       "source_ids": []
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S6"
+      ]
     }
   }
 }
