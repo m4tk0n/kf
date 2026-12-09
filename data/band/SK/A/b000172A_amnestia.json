@@ -13,7 +13,7 @@
   "description": "Hudební skupina z Levic, doložená jako účinkující na prvním koncertě Horkýže Slíže v únoru 1993 v DK Ivánka pri Nitre. Koncertní přehled Archívu DIY fanzinov uvádí stejné vystoupení 1. 2. 1993. Žánr, sestava, přesný rok vzniku a diskografie zatím nejsou ověřeny.",
   "rok-od": null,
   "rok-do": null,
-  "prvni koncert": "1993-02-01",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -149,11 +149,8 @@
       ]
     },
     "/prvni koncert": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/sources": {
       "verified": true,
