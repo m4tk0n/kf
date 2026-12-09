@@ -7,10 +7,19 @@
   "city": "Praha",
   "venue_id": "v000055Z",
   "band_ids": [
+    "b000008S",
+    "b000012P",
+    "b000013T",
+    "b000016T",
     "b000022Z",
     "b000045L",
     "b000047M",
-    "b000048S"
+    "b000048S",
+    "b000100N",
+    "b000101M",
+    "b000102K",
+    "b000103D",
+    "b000104M"
   ],
   "tour_id": null,
   "sources": [
@@ -49,6 +58,15 @@
       "accessed_at": "2026-12-08",
       "type": "contemporary_press_review",
       "notes": "Dobová recenze v Melodii 1/90 má v titulku výslovně datum 6.10.1989. Popisuje závěr večera s bratislavskými kapelami Spray, Lord Alex a Zóna A; Mladé rozlety v tomto výčtu nezmiňuje, zatímco Rocknoviny 10/89 je výslovně popisují."
+    },
+    {
+      "id": "S5",
+      "title": "Punkeden – říjen 1989",
+      "publisher": "Našrot – oficiální historie",
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Uvádí úplnou sestavu účinkujících: Našrot, Michael’s Uncle, Plexis, Tři sestry, Kritická situace, Šanov 1, Telex, Do řady!, Modrý tanky, Zóna A, Lord Alex a Mladé rozlety. Další účastníky Spray, Lord Alex a Zóna A dokládá oficiální archiv Zóny A."
     }
   ],
   "date_claims": [
@@ -111,13 +129,20 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/tour_id": {
@@ -162,21 +187,131 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S4"
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     }
   }
