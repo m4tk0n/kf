@@ -13,7 +13,7 @@
   "description": "Účinkující uvedený pod zkratkou „NN“ v koncertním přehledu pro Nitra, tělocvičňa ŠD PF, 14. 5. 1992. Zatím není ověřeno, zda jde o úplný název kapely, zkratku nebo zápis jiného jména. Původ, žánr, sestava a diskografie nejsou známy; profil je pouze identifikační pracovní záznam a nesmí být slučován s jinými skupinami používajícími zkratku NN.",
   "rok-od": null,
   "rok-do": null,
-  "prvni koncert": "1992-05-14",
+  "prvni koncert": null,
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -102,10 +102,8 @@
       ]
     },
     "/prvni koncert": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/sources": {
       "verified": true,
