@@ -1,0 +1,86 @@
+{
+  "id": "v000116L",
+  "name": "Bar Laguna",
+  "country": "SK",
+  "city": "Vranov - Lomnica",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Podnik uvedený v koncertním archivu PUNKGEN jako místo koncertu Načo Názov 29. 9. 2007; přesná adresa a vztah názvu Vranov–Lomnica k administrativnímu členění nejsou ověřeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S60",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncerty Načo Názov v březnu, dubnu, září, listopadu a prosinci 2007; u akcí jsou uvedeny další kapely a podle dostupnosti také kluby."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
