@@ -1,0 +1,115 @@
+{
+  "id": "b000096H",
+  "name": "Hororrock",
+  "genres": [],
+  "country": "CZ",
+  "city": "Děčín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Děčínská skupina doložená na minirockfestu v Harold Clubu dne 28. října 1993. Podrobná kronika Led Sezelim uvádí podobu názvu Hororrock, zatímco souhrnný seznam koncertů píše Horrock. Sestava, žánr a další historie zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "LED SEZELIM – Den po dni (z kroniky kapely), 1993–1995",
+      "publisher": "Led Sezelim – osobní kapelní kronika",
+      "url": "https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/",
+      "accessed_at": "2026-12-09",
+      "type": "personal_band_chronicle",
+      "notes": "Kronika uvádí účinkující na regionálních akcích v Děčínsku a Ústecku v letech 1993–1995. Děčínská skupina doložená na minirockfestu v Harold Clubu dne 28. října 1993. Podrobná kronika Led Sezelim uvádí podobu názvu Hororrock, zatímco souhrnný seznam koncertů píše Horrock. Sestava, žánr a další historie zatím nejsou ověřeny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
