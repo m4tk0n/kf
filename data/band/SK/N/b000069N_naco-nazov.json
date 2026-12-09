@@ -164,6 +164,33 @@
       "accessed_at": "2026-12-09",
       "type": "release_catalog",
       "notes": "Nezávislé katalogové potvrzení vydání 31. 8. 2017, formátu Digital Download a stopáže 42:40."
+    },
+    {
+      "id": "S13",
+      "title": "Načo názov – seznam skladeb interpreta",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/umelec/518647-naco-nazov/skladby",
+      "accessed_at": "2026-12-09",
+      "type": "artist_discography",
+      "notes": "Katalog uvádí skladby přiřazené k jednotlivým albům a také Hokejová jako samostatný singl z roku 2026. Umožňuje ověřovat tracklisty a diskografické vazby."
+    },
+    {
+      "id": "S14",
+      "title": "Komu že je lepšie... – album",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/555283-komu-ze-je-lepsie?v=1",
+      "accessed_at": "2026-12-09",
+      "type": "release_catalog",
+      "notes": "Potvrzuje datum vydání 20. 12. 1995, PHR Records, katalogové číslo PH916, 18 skladeb a celkovou stopáž 49:23. Poskytuje digitalizovaný booklet a obaly."
+    },
+    {
+      "id": "S15",
+      "title": "Načo Názov – profil Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/naconazov",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Profil uvádí nově nahrané skladby zveřejněné pod rokem 2010 (Komunistov syn, Ilúzia, Utekám preč, Hip Hop Generation, Vadí nevadí) a koncert Silesia Punkrockový kravín 12. 6. 2027. Jde o údaje profilu, ne nezávislé potvrzení konání."
     }
   ],
   "field_verification": {
@@ -283,7 +310,9 @@
         "S7",
         "S9",
         "S10",
-        "S12"
+        "S12",
+        "S13",
+        "S14"
       ]
     },
     "/diskografie/0/rok": {
@@ -441,7 +470,10 @@
         "S9",
         "S10",
         "S11",
-        "S12"
+        "S12",
+        "S13",
+        "S14",
+        "S15"
       ]
     },
     "/field_verification": {
