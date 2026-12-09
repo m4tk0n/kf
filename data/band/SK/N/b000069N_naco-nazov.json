@@ -853,6 +853,24 @@
       "accessed_at": "2026-12-09",
       "type": "band_concert_archive",
       "notes": "Vlastní archiv kapely uvádí koncert 26. 12. 2009 v Púchově společně s Načo Názov a Odpad; kontaktní část uvádí Vsetín, Česká republika."
+    },
+    {
+      "id": "S60",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 17. 2. 2007 v Kolotočovu, 31. 3. 2007 v RC Tartaros a 20. 4. 2007 v Mood baru ve Smolenicích; další koncerty v témže roce jsou uvedeny včetně dalších měst a sestav."
+    },
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX; další koncerty v témže roce jsou rovněž uvedeny."
     }
   ],
   "field_verification": {
@@ -1419,6 +1437,56 @@
       "event_id": "e000218K"
     },
     {
+      "datum": "2007-02-17",
+      "misto": "Kolotočovo, Liptovský Mikuláš, Slovensko",
+      "ucinkujici": [
+        "Antipatia",
+        "Dies irae",
+        "Načo Názov",
+        "Ilúzia",
+        "Godnoise"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí pět kapel v Kolotočovu.",
+      "source_ids": [
+        "S60"
+      ],
+      "url_plakat": null,
+      "event_id": "e000259K"
+    },
+    {
+      "datum": "2007-03-31",
+      "misto": "RC Tartaros, Banská Bystrica, Slovensko",
+      "ucinkujici": [
+        "Operace Artaban",
+        "Načo Názov",
+        "Streetfight"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí Operace Artaban, Načo Názov a Streetfight.",
+      "source_ids": [
+        "S60"
+      ],
+      "url_plakat": null,
+      "event_id": "e000260K"
+    },
+    {
+      "datum": "2007-04-20",
+      "misto": "Mood bar, Smolenice, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Street Spirit",
+        "Zdanie klame"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí Načo Názov, Street Spirit a Zdanie klame.",
+      "source_ids": [
+        "S60"
+      ],
+      "url_plakat": null,
+      "event_id": "e000261K"
+    },
+    {
       "datum": "2007-08-17",
       "misto": "areál Na Liščí stezce, Moravská Třebová, Česko",
       "ucinkujici": [
@@ -1431,6 +1499,59 @@
       ],
       "url_plakat": null,
       "event_id": "e000219F"
+    },
+    {
+      "datum": "2008-03-21",
+      "misto": "World club, Zvolen, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Minimálna trvanlivosť",
+        "Streetfight",
+        "Prípad pre Samantu",
+        "T.Z.B."
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí pět kapel ve World clubu.",
+      "source_ids": [
+        "S61"
+      ],
+      "url_plakat": null,
+      "event_id": "e000262K"
+    },
+    {
+      "datum": "2008-04-19",
+      "misto": "Klub Mír, Uherské Hradiště, Česko",
+      "ucinkujici": [
+        "Houba",
+        "Vision Days",
+        "Načo Názov",
+        "Tryskáči",
+        "Bačkůrky z Mechu"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí pět kapel v klubu Mír.",
+      "source_ids": [
+        "S61"
+      ],
+      "url_plakat": null,
+      "event_id": "e000263K"
+    },
+    {
+      "datum": "2008-12-06",
+      "misto": "XXX, Púchov, Slovensko",
+      "ucinkujuci": [
+        "Loikaemie",
+        "Thunderbirds",
+        "Načo Názov",
+        "D.N.S.J. crew"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí Loikaemie, Thunderbirds, Načo Názov a D.N.S.J. crew. Munícia je v archivním záznamu přeškrtnutá jako zrušená.",
+      "source_ids": [
+        "S61"
+      ],
+      "url_plakat": null,
+      "event_id": "e000264K"
     },
     {
       "datum": "2009-05-01",
