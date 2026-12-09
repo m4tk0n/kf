@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Děčínská punková skupina založená Romanem Janečkou na začátku roku 1990. První koncert odehrála 6. ledna 1990 společně s Thonax a Kabátem. První demo ze zkušebny „Jenom na jedno“ bylo nahráno 18. března 1990. CzechMusic Database uvádí období činnosti 1990–1992.",
+  "description": "Děčínská punková skupina založená Romanem Janečkou na začátku roku 1990. První koncert odehrála 6. ledna 1990 společně s Thonax a Kabátem. Původní sestavu tvořili Roman „Blawa“ Janečka (zpěv), Míša Pauli (baskytara), Tomáš „Bimbo“ Haňka (kytara) a Tomáš „Lars“ Svoboda (bicí). V dubnu 1990 se přidal druhý kytarista Vojta Haňka; v průběhu existence se měnilo obsazení rytmické sekce. V březnu 1990 vzniklo demo „Jenom na jedno“, v září téhož roku nahrávka „Born In Kocourkof“. Kapela se účastnila kompilace „Rebelie III. – Neopunk“ (Monitor, 1992), na níž vyšly čtyři její skladby. CzechMusic Database vymezuje hlavní období činnosti lety 1990–1992. V listopadu 1993 se členové dohodli na krátkém comebacku; 4. prosince 1993 vystoupili na Zubrštoku III a 1. ledna 1994 odehráli společný závěrečný koncert s Tei Purinui v děčínském Karabachu. Punk.cz uvádí 5. prosince 1992 jako poslední koncert, ale následně popisuje další vystoupení a definitivní rozpad 19. prosince 1992; rozpor v označení posledního koncertu je zachován.",
   "rok-od": 1990,
   "rok-do": 1992,
   "prvni koncert": "1990-01-06",
@@ -28,6 +28,11 @@
       "rok": 1992,
       "nazev": "Rebelie III. – Neopunk",
       "nosic": "LP/CD kompilace; účast kapely"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Born In Kocourkof",
+      "nosic": "demo"
     }
   ],
   "sources": [
@@ -48,6 +53,24 @@
       "accessed_at": "2026-12-09",
       "type": "music_database",
       "notes": "Uvádí období 1990–1992, členy a účast na kompilaci Rebelie III. – Neopunk (Monitor, 1992)."
+    },
+    {
+      "id": "S3",
+      "title": "4 promile",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/_85206?at=info",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Potvrzuje profil kapely, nahrávky Rebelie III. NEOPUNK (1992) a Born In Kocourkof (1990)."
+    },
+    {
+      "id": "S4",
+      "title": "Zapomenuté české kapely 11. | 4 promile",
+      "publisher": "iREPORT",
+      "url": "https://www.ireport.cz/clanky/style/zapomenute-ceske-kapely-4-promile",
+      "accessed_at": "2026-12-09",
+      "type": "retrospective_article",
+      "notes": "Článek publicisty a producenta kompilace Petra Korála připomíná děčínskou kapelu, její účast na Rebelie III – Neo punk a krátký časový odstup do rozpadu."
     }
   ],
   "field_verification": {
@@ -107,7 +130,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -143,7 +168,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/diskografie/0/rok": {
@@ -192,12 +218,35 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/field_verification": {
       "verified": true,
       "source_ids": []
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
     }
   }
 }
