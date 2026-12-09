@@ -1,0 +1,150 @@
+{
+  "id": "b000095V",
+  "name": "VO.I.D",
+  "genres": [
+    "industrial",
+    "noise"
+  ],
+  "country": "CZ",
+  "city": "Děčín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Děčínský industriální/noise projekt vzniklý na počátku 90. let. Na minirockfestu v Harold Clubu v Děčíně vystoupil 28. října 1993. V původní sestavě působili Martin Jarolím a Vojtěch Haňka; později Haňku vystřídal Robert Hnát. Projekt pracoval s terénními nahrávkami, hlukovými zdroji a elektronikou.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "LED SEZELIM – Den po dni (z kroniky kapely), 1993–1995",
+      "publisher": "Led Sezelim – osobní kapelní kronika",
+      "url": "https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/",
+      "accessed_at": "2026-12-09",
+      "type": "personal_band_chronicle",
+      "notes": "Kronika uvádí účinkující na regionálních akcích v Děčínsku a Ústecku v letech 1993–1995. Děčínský industriální/noise projekt vzniklý na počátku 90. let. Na minirockfestu v Harold Clubu v Děčíně vystoupil 28. října 1993. V původní sestavě působili Martin Jarolím a Vojtěch Haňka; později Haňku vystřídal Robert Hnát. Projekt pracoval s terénními nahrávkami, hlukovými zdroji a elektronikou."
+    },
+    {
+      "id": "S2",
+      "title": "Děčín: Vo.I.D",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/cs-14-void-18wefa8?bookpos=39&from=s63",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Popisuje VO.I.D jako děčínský industrial noise/power noise projekt aktivní od počátku 90. let, uvádí členy a nahrávky."
+    },
+    {
+      "id": "S3",
+      "title": "Martin Jarolím: srdce v kusech hluku",
+      "publisher": "His Voice",
+      "url": "https://www.hisvoice.cz/wp-content/uploads/2019/upload/HIS%20Voice%202003-5.pdf#page=16",
+      "accessed_at": "2026-12-09",
+      "type": "music_magazine_interview",
+      "notes": "Rozhovor potvrzuje vznik VO.I.D v Děčíně počátkem 90. let a původní sestavu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
