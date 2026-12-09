@@ -1,0 +1,153 @@
+{
+  "id": "e000300N",
+  "name": "Total Chaos / Načo Názov / Začiatok Konca / N.V.Ú. / Do Řady! / Čertůf Punk / Just Wär / Angry Brigade – Oko, Havlíčkův Brod",
+  "datum_od": "2015-04-25",
+  "datum_do": "2015-04-25",
+  "country": "CZ",
+  "city": "Havlíčkův Brod",
+  "venue_id": "v000133O",
+  "band_ids": [
+    "b000317T",
+    "b000069N",
+    "b000230Z",
+    "b000318N",
+    "b000103D",
+    "b000319C",
+    "b000320J",
+    "b000321A"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S75",
+      "title": "PUNKGEN – koncerty 2015",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2015",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 25. 4. 2015 v 17:00 v klubu Oko v Havlíčkově Brodě program TOTAL CHAOS, NAČO NÁZOV, ZAČIATOK KONCA, N.V.Ú., DO ŘADY!, ČERTŮF PUNK, JUST WÄR a ANGRY BRIGADE."
+    }
+  ],
+  "cas_zacatku": "17:00",
+  "date_claims": [
+    {
+      "date": "2015-04-25",
+      "precision": "day",
+      "source_ids": [
+        "S75"
+      ],
+      "notes": "PUNKGEN uvádí začátek v 17:00 a osm účinkujících."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    }
+  }
+}

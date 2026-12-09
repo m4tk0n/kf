@@ -1,0 +1,70 @@
+{
+  "id": "v000133O",
+  "name": "Klub Oko",
+  "country": "CZ",
+  "city": "Havlíčkův Brod",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Koncertní klub uvedený v archivu PUNKGEN jako místo koncertu 25. 4. 2015. Přesná adresa a další identifikační údaje nejsou zatím ověřeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S75",
+      "title": "PUNKGEN – koncerty 2015",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2015",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 25. 4. 2015 v 17:00 v klubu Oko v Havlíčkově Brodě program TOTAL CHAOS, NAČO NÁZOV, ZAČIATOK KONCA, N.V.Ú., DO ŘADY!, ČERTŮF PUNK, JUST WÄR a ANGRY BRIGADE."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    }
+  }
+}
