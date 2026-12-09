@@ -54,6 +54,11 @@
       "rok": 2017,
       "nazev": "Old School Punk Rock",
       "nosic": "CD"
+    },
+    {
+      "rok": 2026,
+      "nazev": "Hokejová",
+      "nosic": "digitální singl"
     }
   ],
   "sources": [
@@ -191,6 +196,42 @@
       "accessed_at": "2026-12-09",
       "type": "band_profile",
       "notes": "Profil uvádí nově nahrané skladby zveřejněné pod rokem 2010 (Komunistov syn, Ilúzia, Utekám preč, Hip Hop Generation, Vadí nevadí) a koncert Silesia Punkrockový kravín 12. 6. 2027. Jde o údaje profilu, ne nezávislé potvrzení konání."
+    },
+    {
+      "id": "S16",
+      "title": "Krok od zániku – album",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/555392-krok-od-zaniku?v=1",
+      "accessed_at": "2026-12-09",
+      "type": "release_catalog",
+      "notes": "Potvrzuje datum vydání 1. 2. 1997, PHR Records, katalogové číslo PH915, 16 skladeb a stopáž 44:41."
+    },
+    {
+      "id": "S17",
+      "title": "Proti vetru – album",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/555393-proti-vetru?v=1",
+      "accessed_at": "2026-12-09",
+      "type": "release_catalog",
+      "notes": "Potvrzuje datum vydání 1. 12. 1999, PHR Records, katalogové číslo PH914, 21 skladeb a stopáž 51:19. Uvádí dokončení nahrávky 1. 11. 1999 v Acer štúdiu a autory skladeb."
+    },
+    {
+      "id": "S18",
+      "title": "NAČO NÁZOV – Fucking lies!",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/4328/naco-nazov-fucking-lies",
+      "accessed_at": "2026-12-09",
+      "type": "album_review",
+      "notes": "Recenze z 27. 12. 2010. Potvrzuje sestavu recenzovaného alba: Mekýš, Fliper, Andrziej/Andrej; nahrávání v PH štúdiu Trenčín; šestnáctistránkový booklet s anglickými překlady textů; českou distribuci Cecek Records."
+    },
+    {
+      "id": "S19",
+      "title": "Načo názov – Hokejová (Single)",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/proti-vetru/1507181589",
+      "accessed_at": "2026-12-09",
+      "type": "artist_discography",
+      "notes": "Artist discography displays Hokejová – Single dated 2026. A separate direct single page and exact release date still need confirmation."
     }
   ],
   "field_verification": {
@@ -312,7 +353,10 @@
         "S10",
         "S12",
         "S13",
-        "S14"
+        "S14",
+        "S16",
+        "S17",
+        "S19"
       ]
     },
     "/diskografie/0/rok": {
@@ -473,7 +517,11 @@
         "S12",
         "S13",
         "S14",
-        "S15"
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19"
       ]
     },
     "/field_verification": {
@@ -498,6 +546,27 @@
       "verified": true,
       "source_ids": [
         "S10"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": false,
+      "source_ids": [
+        "S13",
+        "S19"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S13",
+        "S19"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S13",
+        "S19"
       ]
     }
   }
