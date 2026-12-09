@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková/new punková kapela, která vznikla kolem roku 1982 pod názvem Travex. Po změně části sestavy a problémech s názvem se v roce 1983 přejmenovala na Problém 5. V letech 1984–1985 vystupovala mimo jiné se Zónou A a Tlakem; část koncertů se uskutečnila v Osvetovej besede Lamač. Na podzim 1985 odešli dva členové na vojnu a kapela přerušila činnost. Krátce se obnovila v letech 1989–1990. Pozor: nejde o pozdější bratislavskou kapelu Travex z 20. let 21. století.",
+  "description": "Bratislavská punková/new punková kapela, která vznikla kolem roku 1982 pod názvem Travex. Po změně části sestavy a problémech s názvem se v roce 1983 přejmenovala na Problém 5. V letech 1984–1985 vystupovala mimo jiné se Zónou A a Tlakem; část koncertů se uskutečnila v Osvetovej besede Lamač. Na podzim 1985 odešli dva členové na vojnu a kapela přerušila činnost. Krátce se obnovila v letech 1989–1990. Pozor: nejde o pozdější bratislavskou kapelu Travex z 20. let 21. století. Historická návaznost na samostatně evidovaný koncertní název Travex je propojena profilem b000156T; archiv Zóny A dokládá vystoupení Travexu 20. 12. 1983 v Osvetovej besede Lamač. Koňýk v rozhovoru z roku 2011 uvádí, že Travex začal v roce 1983, zatímco Bandzone uvádí vznik již v roce 1982.",
   "rok-od": 1982,
   "rok-do": 1990,
   "prvni koncert": null,
@@ -74,6 +74,24 @@
       "accessed_at": "2026-12-08",
       "type": "academic_historical_study",
       "notes": "Odborná studie výslovně identifikuje Travex jako předchůdce Problému 5 a zařazuje kapelu do bratislavské punkové scény první poloviny 80. let; popisuje také širší represivní kontext."
+    },
+    {
+      "id": "S7",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (oficiální koncertní archiv)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Travex mezi účinkujícími 20. 12. 1983 v Bratislavě, Osvetová beseda Lamač; odpovídající akce je e000179K."
+    },
+    {
+      "id": "S8",
+      "title": "Rozhovor s Konykom",
+      "publisher": "OZ Different",
+      "url": "https://ozdifferent.ozdifferent.sk/2011/10/26/rozhovor-s-konykom/",
+      "accessed_at": "2026-12-09",
+      "type": "oral_history_interview",
+      "notes": "Koňýk výslovně označuje Travex za pozdější Problém 5 a datuje jeho začátek do roku 1983; odlišně od Bandzone (1982)."
     }
   ],
   "field_verification": {
@@ -117,7 +135,9 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
@@ -156,7 +176,9 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8"
       ]
     }
   }
