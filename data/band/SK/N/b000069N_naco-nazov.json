@@ -825,7 +825,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2005",
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
-      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 16. 7. 2005 ve Zlatých Moravcích (Napoleon), 14. 9. 2005 v Košicích (Collosseum) a 8. 10. 2005 v Dolném Kubíně (Tata pub), včetně dalších účinkujících."
+      "notes": "Archiv uvádí koncerty Načo Názov 12. 2. 2005 v Banské Bystrici, 15. 4. 2005 v Trebišově, 16. 7. 2005 ve Zlatých Moravcích, 14. 9. 2005 v Košicích a 8. 10. 2005 v Dolném Kubíně, včetně účinkujících."
     },
     {
       "id": "S57",
@@ -834,7 +834,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2009",
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
-      "notes": "Archivní přehled uvádí koncert Načo Názov 26. 12. 2009 v Púchově, XXX club, společně s Ilegality, Odpad, Vysoké Napětí a Fight4life."
+      "notes": "Archiv uvádí koncert Načo Názov 2. 5. 2009 v Košicích s kapelou Rozpor a 26. 12. 2009 v Púchově s Ilegality, Odpad, Vysoké Napětí a Fight4life."
     },
     {
       "id": "S58",
@@ -1287,6 +1287,38 @@
   },
   "koncerty": [
     {
+      "datum": "2005-02-12",
+      "misto": "RC Tartaros, Banská Bystrica, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "S.N.T.!",
+        "No a čo?",
+        "Minimálna trvanlivosť"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí všechny čtyři kapely v RC Tartaros.",
+      "source_ids": [
+        "S56"
+      ],
+      "url_plakat": null,
+      "event_id": "e000256K"
+    },
+    {
+      "datum": "2005-04-15",
+      "misto": "Béčko, Trebišov, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "S.N.T.!"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí Načo Názov a S.N.T.! v klubu Béčko.",
+      "source_ids": [
+        "S56"
+      ],
+      "url_plakat": null,
+      "event_id": "e000257K"
+    },
+    {
       "datum": "2005-07-16",
       "misto": "Napoleon, Zlaté Moravce, Slovensko",
       "ucinkujici": [
@@ -1416,6 +1448,21 @@
       ],
       "url_plakat": null,
       "event_id": "e000254P"
+    },
+    {
+      "datum": "2009-05-02",
+      "misto": "Collosseum, Košice, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Rozpor"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí Rozpor a Načo Názov v Collosseu.",
+      "source_ids": [
+        "S57"
+      ],
+      "url_plakat": null,
+      "event_id": "e000258K"
     },
     {
       "datum": "2009-08-20",
