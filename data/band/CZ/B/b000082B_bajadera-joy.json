@@ -1,0 +1,212 @@
+{
+  "id": "b000082B",
+  "name": "Bajadéra Joy",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Strakonice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/bajaderajoy",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Strakonická punkrocková kapela s výrazným využitím dud a prvky punkové poezie. První zkoušky probíhaly v létě a na podzim 2007, první koncert se uskutečnil 16. května 2008 na strakonickém Podskalí. Základní sestavu tvořili Ipy Joy (zpěv, kytara), M-Joy (kytara, zpěv), Rajťák Joy (baskytara, dudy a zpěv) a Pít Joy (bicí). Později se sestava proměnila; Bandzone uvádí mimo jiné Bába Joy na baskytaře a Animal Joy na bicí od roku 2013. Debutové CD Hořím vyšlo v roce 2010. Kapela je personálně propojena s punkovou skupinou Cela pro Klárku: Ivan Křešnička vystupuje jako Ipy Joy a Petr Blažek je uváděn v souvislosti s Bajadérou Joy.",
+  "rok-od": 2007,
+  "rok-do": null,
+  "prvni koncert": "2008-05-16",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2010,
+      "nazev": "Hořím",
+      "nosic": "CD"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bajadéra Joy",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/bajaderajoy",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí město Strakonice, punkový styl, sestavu, členy a debutové CD Hořím z roku 2010."
+    },
+    {
+      "id": "S2",
+      "title": "BAJADÉRA JOY – Hořím",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=981&record=10390",
+      "accessed_at": "2026-12-09",
+      "type": "record_review",
+      "notes": "Recenze debutového CD Hořím; potvrzuje původ kapely ve Strakonicích, punkové zaměření a využití dud."
+    },
+    {
+      "id": "S3",
+      "title": "Bajadéra Joy",
+      "publisher": "OC Maxim – regionální kulturní magazín",
+      "url": "https://www.ocmaxim.cz/pdf/3.pdf#page=12",
+      "accessed_at": "2026-12-09",
+      "type": "contemporary_print_magazine",
+      "notes": "Článek uvádí první zkoušky v létě a na podzim 2007, první koncert 16. 5. 2008 na strakonickém Podskalí, tehdejší sestavu a okolnosti vydání alba Hořím."
+    },
+    {
+      "id": "S4",
+      "title": "Ivan Křešnička (Bajadéra Joy): Já jsem punkáč",
+      "publisher": "Regionální noviny",
+      "url": "https://regionalninoviny.cz/detail.php?kraj=jck&okres=STR&tid=1235939371&zid=1259276927",
+      "accessed_at": "2026-12-09",
+      "type": "interview",
+      "notes": "Rozhovor s Ivanem Křešničkou o vzniku a členech Bajadéry Joy, hudebním směřování a dudách."
+    },
+    {
+      "id": "S5",
+      "title": "Cela pro Klárku",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=17014",
+      "accessed_at": "2026-12-09",
+      "type": "related_band_profile",
+      "notes": "Historie Cely pro Klárku uvádí, že Ivan Křešnička a Petr Blažek se objevili v projektu Bajadéra Joy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
