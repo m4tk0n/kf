@@ -1,0 +1,157 @@
+{
+  "id": "b000079T",
+  "name": "Tchoři",
+  "genres": [
+    "punk",
+    "folk punk",
+    "hard rock"
+  ],
+  "country": "CZ",
+  "city": "Beňov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela z Beňova založená v létě 1993, zpočátku pod názvem Sorbon. Sama se žánrově popisuje jako směs punku, folku, hard rocku a metalu. Mezi uváděné nahrávky patří Funus, Smrath a Evangelium; přesné datum prvního koncertu a původní sestava vyžadují další ověření.",
+  "rok-od": 1993,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2011,
+      "nazev": "Evangelium",
+      "nosic": "CD"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tchoři",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/tchori",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí vznik v Beňově v létě 1993, původní název Sorbon, žánrové vymezení a nahrávky včetně alba Evangelium."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/field_verification": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
