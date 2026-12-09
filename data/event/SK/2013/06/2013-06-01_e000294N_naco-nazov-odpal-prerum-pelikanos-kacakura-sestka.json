@@ -1,0 +1,131 @@
+{
+  "id": "e000294N",
+  "name": "Načo Názov / Odpal / Pre Rum / the Pelicanos / Kačakura – Šestka, Púchov",
+  "datum_od": "2013-06-01",
+  "datum_do": "2013-06-01",
+  "country": "SK",
+  "city": "Púchov",
+  "venue_id": "v000130S",
+  "band_ids": [
+    "b000069N",
+    "b000303O",
+    "b000304P",
+    "b000301P",
+    "b000307K"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S72",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 22. 3. 2013 v Diwadlu v Prievidzi Načo Názov, Jediná Možnosť, Barney Gumble a Proti srsti; Wynston Smyth je přeškrtnutý a akci nelze považovat za účinkování této kapely. Dále 1. 6. 2013 v pivárni Šestka v Púchově uvádí Načo Názov, Odpal, Pre Rum, the Pelicanos a Kačakura."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2013-06-01",
+      "precision": "day",
+      "source_ids": [
+        "S72"
+      ],
+      "notes": "PUNKGEN uvádí pět kapel; archiv používá zápisy „PRE RUM“ a „the PELICANOS“, které propojuji s existujícími profily Prerum a Pelikanos podle koncertních zápisů z roku 2013."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    }
+  }
+}

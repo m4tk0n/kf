@@ -961,6 +961,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 22. 6. 2013 v Banské Bystrici v klubu Bosorka kapely Ilúzia, Pelikanos, Odpal a Prerum. Záznam je samostatný od koncertu 28. 3. 2013 ve Smerru, kde je uveden jediný nerozdělený zápis „ODPAL PRERUM“."
+    },
+    {
+      "id": "S72",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 22. 3. 2013 v Diwadlu v Prievidzi Načo Názov, Jediná Možnosť, Barney Gumble a Proti srsti; Wynston Smyth je přeškrtnutý a akci nelze považovat za účinkování této kapely. Dále 1. 6. 2013 v pivárni Šestka v Púchově uvádí Načo Názov, Odpal, Pre Rum, the Pelicanos a Kačakura."
     }
   ],
   "field_verification": {
@@ -2673,6 +2682,41 @@
       ],
       "url_plakat": null,
       "event_id": "e000292N"
+    },
+    {
+      "datum": "2013-03-22",
+      "misto": "Diwadlo, Prievidza, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Jediná Možnosť",
+        "Barney Gumble",
+        "Proti srsti"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "Wynston Smyth je v PUNKGEN přeškrtnutý, proto není evidován jako účinkující.",
+      "source_ids": [
+        "S72"
+      ],
+      "url_plakat": null,
+      "event_id": "e000293N"
+    },
+    {
+      "datum": "2013-06-01",
+      "misto": "Piváreň Šestka, Púchov, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Odpal",
+        "Pre Rum",
+        "the Pelicanos",
+        "Kačakura"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí zápisy PRE RUM a the PELICANOS; propojení s profily Prerum a Pelikanos odpovídá samostatným záznamům kapel v archivu.",
+      "source_ids": [
+        "S72"
+      ],
+      "url_plakat": null,
+      "event_id": "e000294N"
     }
   ],
   "kompilace": [

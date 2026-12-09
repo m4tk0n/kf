@@ -1,0 +1,70 @@
+{
+  "id": "v000130S",
+  "name": "Piváreň Šestka",
+  "country": "SK",
+  "city": "Púchov",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Místo uvedené v koncertním archivu PUNKGEN jako dějiště akce 1. 6. 2013 v Púchově. Přesná adresa není zatím ověřena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S72",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 22. 3. 2013 v Diwadlu v Prievidzi Načo Názov, Jediná Možnosť, Barney Gumble a Proti srsti; Wynston Smyth je přeškrtnutý a akci nelze považovat za účinkování této kapely. Dále 1. 6. 2013 v pivárni Šestka v Púchově uvádí Načo Názov, Odpal, Pre Rum, the Pelicanos a Kačakura."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    }
+  }
+}
