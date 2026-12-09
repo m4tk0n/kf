@@ -1,0 +1,304 @@
+{
+  "id": "b000135T",
+  "name": "Tichá dohoda",
+  "genres": [
+    "rock",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská rocková skupina založená roku 1986 Danem Šustrem, Jiřím Šimečkem a Zdeňkem Markem. V srpnu 1993 vystoupila na koncertě Zóny A v Trutnově. Její hudba vychází z britské alternativní poprockové scény a postupně si vytvořila vlastní melodický kytarový styl. V roce 1993 vydala živé akustické album UnplugGag.",
+  "rok-od": 1986,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1987,
+      "nazev": "Zlatý grál",
+      "nosic": "demo MC"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Nač tě mám / Hombre",
+      "nosic": "SP, Supraphon"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Chci přežít",
+      "nosic": "CD/MC"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Underpop",
+      "nosic": "LP/CD/MC"
+    },
+    {
+      "rok": 1993,
+      "nazev": "UnplugGag",
+      "nosic": "CD/MC; živá akustická nahrávka"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tichá dohoda – biografie",
+      "publisher": "Tichá dohoda – oficiální web",
+      "url": "https://www.tichadohoda.cz/ticha-dohoda/index.php",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik, členy, styl a historii."
+    },
+    {
+      "id": "S2",
+      "title": "Diskografie – Tichá dohoda",
+      "publisher": "Tichá dohoda – oficiální web",
+      "url": "https://www.tichadohoda.cz/ticha-dohoda/diskografie.php",
+      "accessed_at": "2026-12-09",
+      "type": "official_discography",
+      "notes": "Uvádí vydání, roky a typy nosičů."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Tichou dohodu mezi hosty koncertu v Trutnově 27. 8. 1993."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
