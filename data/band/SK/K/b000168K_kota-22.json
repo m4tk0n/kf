@@ -1,0 +1,141 @@
+{
+  "id": "b000168K",
+  "name": "Kóta 22",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská hardcorepunková skupina doložená v druhé polovině 80. let. Odborná studie Miroslava Michely ji řadí mezi bratislavské hardcoreové kapely konce 80. let. Profil skupiny Spray uvádí společný koncert Spray a Kóty 22 v Lamači v roce 1986. Přesný den, konkrétní prostor, sestava a diskografie zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": "1986-xx-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Spray – O kapele",
+      "publisher": "Bandzone.cz / Spray",
+      "url": "https://bandzone.cz/spray?at=info&np=1&vc=1",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_biography",
+      "notes": "Historie Spray uvádí koncert s Kótou 22 v Lamači v roce 1986; dokládá společné vystoupení, nikoli přesné datum ani konkrétní klub."
+    },
+    {
+      "id": "S2",
+      "title": "Punkrockové Slovensko / Punk rock in Slovakia",
+      "publisher": "Miroslav Michela, História 5/2017, s. 39–43",
+      "url": "https://www.sav.sk/journals/uploads/03122129michela%20a.pdf",
+      "accessed_at": "2026-12-09",
+      "type": "peer_reviewed_historical_article",
+      "notes": "Studie uvádí Kótu 22 mezi bratislavskými hardcoreovými kapelami konce 80. let."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
