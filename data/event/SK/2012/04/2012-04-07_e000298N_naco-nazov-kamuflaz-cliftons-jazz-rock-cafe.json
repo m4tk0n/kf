@@ -12,7 +12,7 @@
     "b000312C"
   ],
   "tour_id": null,
-  "url_plakat": null,
+  "url_plakat": "https://punkgen.sk/plagaty/nnbj.jpg",
   "sources": [
     {
       "id": "S74",
@@ -21,7 +21,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2012",
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
-      "notes": "Archiv uvádí 7. 4. 2012 v 19:30 v Jazz rock café v Bardejově Načo Názov, Kamufláž a Cliftons. Dále 8. 12. 2012 v 17:00 v Kocka rock pubu v Martině Odpad, Falešný Obvinění, Tri Groše, Načo Názov, Werglův Pjos, 50% Panna a Punktum."
+      "notes": "Archiv uvádí 7. 4. 2012 v 19:30 v Jazz rock café v Bardejově Načo Názov, Kamufláž a Cliftons. Dále 8. 12. 2012 v 17:00 v Kocka rock pubu v Martině Odpad, Falešný Obvinění, Tri Groše, Načo Názov, Werglův Pjos, 50% Panna a Punktum. K záznamu je v archivu připojen dobový plakát: https://punkgen.sk/plagaty/nnbj.jpg."
     }
   ],
   "cas_zacatku": "19:30",
@@ -87,8 +87,10 @@
       "source_ids": []
     },
     "/url_plakat": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
     },
     "/date_claims": {
       "verified": true,
