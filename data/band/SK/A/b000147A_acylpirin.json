@@ -1,0 +1,142 @@
+{
+  "id": "b000147A",
+  "name": "Acylpirin",
+  "genres": [
+    "ska",
+    "2 Tone"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská ska skupina, která patřila k první vlně místní ska scény počátku 80. let. Vznik se v pozdějším rozhovoru klade přibližně do roku 1983; její repertoár byl podle pamětnického rozhovoru výrazně orientovaný na 2 Tone ska. Oficiální koncertní archiv Zóny A dokládá vystoupení v Bratislavě 15. 3. a 3. 4. 1984. V roce 1985 se skupina dostala na vinyl v souvislosti s účastí na Festivalu politickej piesne v Martine; přesný titul nahrávky zde zatím není ověřen.",
+  "rok-od": 1983,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Acylpirin mezi účinkujícími 15. 3. 1984 v PKO a 3. 4. 1984 v Dome lodníkov v Bratislavě."
+    },
+    {
+      "id": "S2",
+      "title": "Rozhovor – Joe67",
+      "publisher": "Pork pie-ezin",
+      "url": "https://porkpie-ezin.blogspot.com/2013/11/rozhovor-joe67.html",
+      "accessed_at": "2026-12-09",
+      "type": "oral_history_interview",
+      "notes": "Pamětnický rozhovor uvádí vznik Acylpirínu přibližně v roce 1983, jeho výraznou orientaci na 2 Tone ska a účast na Festivalu politickej piesne v roce 1985, kde se skupina dostala na vinyl."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/field_verification": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
