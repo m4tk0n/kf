@@ -7,7 +7,8 @@
   "city": "Bratislava",
   "venue_id": "v000065D",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000162A"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1984-12-21, Bratislava, Dom ROH. Hosté Abraxas."
+    },
+    {
+      "id": "S2",
+      "title": "Biografie – Abraxas",
+      "publisher": "Abraxas (oficiální web)",
+      "url": "https://abraxas.cz/biografie/",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Potvrzuje, že Abraxas je česká rocková skupina a popisuje sestavu v období alba Manéž (1984)."
     }
   ],
   "date_claims": [
@@ -75,7 +85,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -91,7 +102,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -128,6 +140,13 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
