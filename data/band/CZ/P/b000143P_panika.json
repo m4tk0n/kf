@@ -29,6 +29,11 @@
       "rok": 1991,
       "nazev": "Panika",
       "nosic": "LP"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Klidnej spánek / Panika",
+      "nosic": "SP"
     }
   ],
   "sources": [
@@ -48,7 +53,7 @@
       "url": "https://www.czechmusic.net/band.php?id=542-Panika",
       "accessed_at": "2026-12-09",
       "type": "band_profile",
-      "notes": "Potvrzuje aktivitu od roku 1986, novovlnný charakter, sestavu a diskografii včetně singlu z roku 1989 a alba vydaného v roce 1991."
+      "notes": "Potvrzuje aktivitu od roku 1986, novovlnný charakter, sestavu a diskografii včetně singlu z roku 1989 a alba vydaného v roce 1991. Doplňuje také singl Klidnej spánek / Panika (Supraphon, 1990)."
     }
   ],
   "field_verification": {
@@ -158,6 +163,24 @@
       "verified": true,
       "source_ids": [
         "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
         "S2"
       ]
     }
