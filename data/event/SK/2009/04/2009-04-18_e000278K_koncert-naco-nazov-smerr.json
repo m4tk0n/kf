@@ -1,0 +1,141 @@
+{
+  "id": "e000278K",
+  "name": "Koncert Načo Názov – Smerr",
+  "datum_od": "2009-04-18",
+  "datum_do": "2009-04-18",
+  "country": "SK",
+  "city": "Žilina",
+  "venue_id": "v000102S",
+  "band_ids": [
+    "b000069N",
+    "b000243R",
+    "b000272P"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S62",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv PUNKGEN uvádí koncert Načo Názov 18. 4. 2009 ve 20:00 v Žilině, Smerr; účinkovali Rozpor, Proti srsti a Načo názov."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-04-18",
+      "precision": "day",
+      "source_ids": [
+        "S62"
+      ],
+      "notes": "PUNKGEN archiv na řádku So 18.4.2009 20:00 uvádí Žilinu, Smerr a sestavu Rozpor, Proti srsti, Načo názov."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    }
+  }
+}
