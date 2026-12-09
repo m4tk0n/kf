@@ -1,0 +1,275 @@
+{
+  "id": "b000112S",
+  "name": "S.R.K.",
+  "genres": [
+    "punk",
+    "hardcore"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská hardcoreová skupina založená roku 1988 jako S.R.K. – Skupina Radka Kypsoně. V roce 1990 přijala název Czechcore S.R.K. V původní sestavě působili Radek Kypsoň, Karel Florián, Jiří Suchý a Jiří Krpál; později se sestava proměnila. V květnu 1989 vystoupila v Brně-Tuřanech společně s Nicotou, Vzorem 60, Zónou A a Zeměžlučí.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1990,
+      "nazev": "Only for extremists",
+      "nosic": "CD"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Rebelie II – Hardcore",
+      "nosic": "kompilace"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Mosh v Česku",
+      "nosic": "kompilace"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Strčprstskrzkrk",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Založení hudební skupiny Czechcore S.R.K.",
+      "publisher": "Encyklopedie dějin města Brna",
+      "url": "https://encyklopedie.brna.cz/home-mmb/?acc=profil_udalosti&load=3800",
+      "accessed_at": "2026-12-09",
+      "type": "municipal_encyclopedia",
+      "notes": "Uvádí vznik, členy, změnu názvu a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Report: Brno – Tuřany – květen 1989",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10960",
+      "accessed_at": "2026-12-09",
+      "type": "contemporary_concert_report",
+      "notes": "Uvádí S.R.K. mezi účinkujícími koncertu v Brně-Tuřanech."
+    },
+    {
+      "id": "S3",
+      "title": "brandnew HARDCORE! – Hardcore S.R.K.",
+      "publisher": "Fanzin SOT",
+      "url": "https://files.scriptum.cz/scriptum/sot/sot_1989_07_ocr.pdf#page=19",
+      "accessed_at": "2026-12-09",
+      "type": "fanzine",
+      "notes": "Dobový fanzinový profil S.R.K. popisuje sestavu, vznik a rané koncerty."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
