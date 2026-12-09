@@ -1,0 +1,299 @@
+{
+  "id": "b000164H",
+  "name": "Hasiaci prístroj",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková skupina z Banské Bystrice, založená v roce 1989 kolem baskytaristy Paľa Lapina. První sestavu tvořili Paľo Lapin (basa), Roman Macko (kytara), Dodo Macák (kytara) a Tomáš Baďura (bicí). V březnu 1990 se sestava změnila; k Lapinovi se připojili Dušan Ivan a Stanislav Berky. Kapela je doložena na veřejném koncertě Containeru v Banské Bystrici v roce 1989 a v roce 1991 vyhrála celoslovenskou soutěž rockových skupin v Liptovském Mikuláši. Dochované nahrávky: Pogoroll (1991), Hej hou pivo roull (1992) a účast na kompilaci Rebelie III – Neopunk (1992).",
+  "rok-od": 1989,
+  "rok-do": null,
+  "prvni koncert": "1989-xx-xx",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1991,
+      "nazev": "Pogoroll",
+      "nosic": "MC demo"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Hej hou pivo roull",
+      "nosic": "MC demo"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Rebelie III – Neopunk",
+      "nosic": "LP kompilace"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hasiaci prístroj",
+      "publisher": "Projekt Punk – Encyklopedie československé alternativní scény 1968–1993",
+      "url": "https://www.projektpunk.cz/online/Hasiaci-pristroj",
+      "accessed_at": "2026-12-09",
+      "type": "music_research_database",
+      "notes": "Uvádí působení od roku 1989 v Banské Bystrici a dochované nahrávky Pogoroll (1991), Rebelie III – Neopunk (1992) a Hej hou pivo roull (1992)."
+    },
+    {
+      "id": "S2",
+      "title": "Hasiací Prístroj – Hej hou pivo roul",
+      "publisher": "PHR Records",
+      "url": "https://phr.cz/hasiaci-pristroj-hej-hou-pivo-roul.htm",
+      "accessed_at": "2026-12-09",
+      "type": "label_archive_and_reissue_notes",
+      "notes": "Historie vydavatelství uvádí vznik v roce 1989 kolem Paľa Lapina, první sestavu a změnu sestavy v březnu 1990."
+    },
+    {
+      "id": "S3",
+      "title": "Hasiaci prístroj (SK)",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10883",
+      "accessed_at": "2026-12-09",
+      "type": "band_history",
+      "notes": "Uvádí Banskou Bystrici, demo Pogoroll (1991), demo Hej Hou Pivo Roull (1992), účast na sampleru Rebelie III (1992) a vítězství celoslovenské soutěže rockových skupin v Liptovském Mikuláši v roce 1991."
+    },
+    {
+      "id": "S4",
+      "title": "Opustil nás Punky z legendárnej kapely Container",
+      "publisher": "Nitrak.sk",
+      "url": "https://www.nitrak.sk/clanky/3498/vo-veku-55-rokov-zomrel-lubos-punky-spendel-spevak-kapely-container-zo-zlatych-moraviec",
+      "accessed_at": "2026-12-09",
+      "type": "regional_press_retrospective",
+      "notes": "Článek uvádí Hasiaci prístroj mezi kapelami na prvním veřejném koncertě Containeru v Banské Bystrici v roce 1989. Přesný den a venue nejsou uvedeny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
