@@ -781,6 +781,24 @@
       "accessed_at": "2026-12-09",
       "type": "event_listing",
       "notes": "Akce 24. 10. 2025 v Modré Vopici, Praha; Načo Názov, Vysoké Napětí, Poslední Tažení a Výblitek; začátek 19:00, vstupné 300 Kč. Zdroj uvádí obsah aktuální k 22. 5. 2025."
+    },
+    {
+      "id": "S52",
+      "title": "Ekofest 2010 – program a report",
+      "publisher": "Ekofest",
+      "url": "https://www.ekofest.sk/ekofest-2010/",
+      "accessed_at": "2026-12-09",
+      "type": "festival_report",
+      "notes": "Potvrzuje konání Ekofestu 16. 7. 2010 v Mestskom amfiteátri v Trnave a účast Načo Názov v programu. Stejnou sestavu uvádí také Trnava-live.sk."
+    },
+    {
+      "id": "S53",
+      "title": "Punk Show – Moravany nad Váhom 30. 4. 2010",
+      "publisher": "Szene1.at / SIGI agency",
+      "url": "https://www.szene1.at/event/punk_show_kulturny_dom_moravany_nad_vahom_30-4-2010-eid252278",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Archivní pozvánka uvádí 30. 4. 2010 od 19:00 v kulturním domě v Moravanech nad Váhom; Načo Názov, Začiatok Konca, Punkreas a Odpad."
     }
   ],
   "field_verification": {
@@ -1107,7 +1125,9 @@
         "S47",
         "S49",
         "S50",
-        "S51"
+        "S51",
+        "S52",
+        "S53"
       ]
     },
     "/field_verification": {
@@ -1166,9 +1186,11 @@
         "S47",
         "S49",
         "S50",
-        "S51"
+        "S51",
+        "S52",
+        "S53"
       ],
-      "notes": "Databáze je průběžně doplňována. Festivaly.eu uvádí 18 akcí; vícedenní festivaly mají zatím datum zahájení festivalu, nikoli potvrzený den vystoupení. Nutné dohledat primární programy."
+      "notes": "Koncertní databáze se průběžně rozšiřuje. Některé festivalové záznamy jsou zatím doloženy sekundárním agregátorem a čekají na primární programy/plakáty; vícedenní festivaly mají datum zahájení intervalu."
     },
     "/kompilace": {
       "verified": false,
@@ -1280,6 +1302,42 @@
       "poznamka": "Festivaly.eu uvádí interval 20.–22. 8. 2009 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program.",
       "source_ids": [
         "S49"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2010-04-30",
+      "misto": "Kultúrny dom, Moravany nad Váhom, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Začiatok Konca",
+        "Punkreas",
+        "Odpad"
+      ],
+      "stav": "archivní pozvánka akce",
+      "poznamka": "Pozvánka SIGI agency uvádí začátek v 19:00. Archivní záznam na Szene1.at uvádí v záhlaví 21:00, ale v textu pozvánky 19:00; jako začátek přebírám text pořadatele a časový rozpor zaznamenávám.",
+      "source_ids": [
+        "S53"
+      ],
+      "url_plakat": null
+    },
+    {
+      "datum": "2010-07-16",
+      "misto": "Mestský amfiteáter, Trnava, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Delikatesa",
+        "Zotrwačnosť",
+        "Totální nasazení",
+        "Konflikt",
+        "Davová psychóza",
+        "Arzén",
+        "Čechomor"
+      ],
+      "stav": "koncert potvrzený reportem festivalu",
+      "poznamka": "Třetí ročník benefičního Ekofestu. Report uvádí účast všech kapel; samostatný čas vystoupení Načo Názov není uveden.",
+      "source_ids": [
+        "S52"
       ],
       "url_plakat": null
     },
