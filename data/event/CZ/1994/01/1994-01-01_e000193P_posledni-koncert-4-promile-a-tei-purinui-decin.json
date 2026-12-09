@@ -1,0 +1,133 @@
+{
+  "id": "e000193P",
+  "name": "Poslední koncert 4 Promile a Tei Purinui – rockáč Karabach, Děčín",
+  "datum_od": "1994-01-01",
+  "datum_do": "1994-01-01",
+  "country": "CZ",
+  "city": "Děčín",
+  "venue_id": null,
+  "band_ids": [
+    "b000065#",
+    "b000081T"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "4 Promile",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5541",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Historie uvádí první koncert 4 Promile dne 6. 1. 1990 společně s Thonax a Kabátem. Místo konání ani profily spoluúčinkujících zde nejsou doloženy."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1994-01-01",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Vzpomínka Michala Pauliho uvádí poslední společný koncert obou kapel 1. 1. 1994 v nově otevřeném děčínském rockovém klubu Karabach."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
