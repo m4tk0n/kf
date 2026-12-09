@@ -1,0 +1,111 @@
+{
+  "id": "b000146T",
+  "name": "The Premiere",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební skupina nebo projekt uváděný jako The Premiere v oficiálním koncertním archivu Zóny A. Archiv dokládá společná vystoupení se Zónou A v Bratislavě (1990 a 1991) a v Rakousku (Neunkirchen 1991, Wiener Neustadt 1993). Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nebyly nezávisle ověřeny. Záznam je založen jako minimální koncertně doložený profil; zařazení do slovenské větve databáze je pouze pracovní organizační umístění podle prvních doložených vazeb na slovenskou scénu, nikoli potvrzení původu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí The Premiere jako další účinkující na koncertech 24. 3. 1990 (Bratislava, DK Ovsište), 13. 4. 1991 (Bratislava, DK Ružinov), 13. 7. 1991 (Neunkirchen, Remasuri), 7. 9. 1991 (Neunkirchen, Steinbruch – Open Air) a 23. 10. 1993 (Wiener Neustadt, Pinguin Club). Zdroj dokládá koncertní použití názvu, nikoli původ či úplnou identitu skupiny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
