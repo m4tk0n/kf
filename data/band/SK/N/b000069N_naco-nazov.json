@@ -817,6 +817,42 @@
       "accessed_at": "2026-12-09",
       "type": "concert_report",
       "notes": "Report publikovaný 12. 2. 2011 popisuje koncert v Bratislavě, Randal; autor potvrzuje účast kapel Cisterna, Nekultúra a Načo Názov."
+    },
+    {
+      "id": "S56",
+      "title": "PUNKGEN – koncerty 2005",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 16. 7. 2005 ve Zlatých Moravcích (Napoleon), 14. 9. 2005 v Košicích (Collosseum) a 8. 10. 2005 v Dolném Kubíně (Tata pub), včetně dalších účinkujících."
+    },
+    {
+      "id": "S57",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncert Načo Názov 26. 12. 2009 v Púchově, XXX club, společně s Ilegality, Odpad, Vysoké Napětí a Fight4life."
+    },
+    {
+      "id": "S58",
+      "title": "Zpravodaj Rady města Frýdku-Místku – duben 2009, program klubu Stoun",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-4-2009.pdf#page=15",
+      "accessed_at": "2026-12-09",
+      "type": "venue_program",
+      "notes": "Městský zpravodaj uvádí program Hudebního klubu Stoun na 1. 5. 2009: Punkrock Night, Madfalls, NSOS, Criminal Colecti-on a Načo Názov (SK). Uvádí adresu Jiřího z Poděbrad 3109 a začátek koncertů ve 21:00."
+    },
+    {
+      "id": "S59",
+      "title": "Vysoké Napětí – koncertní archiv",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-09",
+      "type": "band_concert_archive",
+      "notes": "Vlastní archiv kapely uvádí koncert 26. 12. 2009 v Púchově společně s Načo Názov a Odpad; kontaktní část uvádí Vsetín, Česká republika."
     }
   ],
   "field_verification": {
@@ -1251,6 +1287,52 @@
   },
   "koncerty": [
     {
+      "datum": "2005-07-16",
+      "misto": "Napoleon, Zlaté Moravce, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Stres"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí Načo Názov a Stres v klubu Napoleon. Přesný čas není uveden.",
+      "source_ids": [
+        "S56"
+      ],
+      "url_plakat": null,
+      "event_id": "e000251K"
+    },
+    {
+      "datum": "2005-09-14",
+      "misto": "Collosseum, Košice, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Los Fastidios"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí Los Fastidios a Načo Názov v Collosseu. Přesný čas není uveden.",
+      "source_ids": [
+        "S56"
+      ],
+      "url_plakat": null,
+      "event_id": "e000252K"
+    },
+    {
+      "datum": "2005-10-08",
+      "misto": "Tata pub, Dolný Kubín, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Panta rei",
+        "Bačova fujara"
+      ],
+      "stav": "archivní koncertní program",
+      "poznamka": "PUNKGEN uvádí Načo Názov, Panta rei a Bačovu fujaru v Tata pubu.",
+      "source_ids": [
+        "S56"
+      ],
+      "url_plakat": null,
+      "event_id": "e000253K"
+    },
+    {
       "datum": "2006-05-13",
       "misto": "XXX klub, Púchov, Slovensko",
       "ucinkujici": [
@@ -1319,6 +1401,23 @@
       "event_id": "e000219F"
     },
     {
+      "datum": "2009-05-01",
+      "misto": "Hudební klub Stoun, Frýdek-Místek, Česko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Madfalls",
+        "NSOS",
+        "Criminal Colecti-on"
+      ],
+      "stav": "program klubu doložený městským zpravodajem",
+      "poznamka": "Městský zpravodaj uvádí Punkrock Night 1. 5. 2009 v klubu Stoun; koncerty začínaly ve 21:00. Název Criminal Colecti-on přebírám přesně podle programu.",
+      "source_ids": [
+        "S58"
+      ],
+      "url_plakat": null,
+      "event_id": "e000254P"
+    },
+    {
       "datum": "2009-08-20",
       "misto": "areál Na Liščí stezce, Moravská Třebová, Česko",
       "ucinkujici": [
@@ -1331,6 +1430,25 @@
       ],
       "url_plakat": null,
       "event_id": "e000220F"
+    },
+    {
+      "datum": "2009-12-26",
+      "misto": "XXX club, Púchov, Slovensko",
+      "ucinkujici": [
+        "Načo Názov",
+        "Ilegality",
+        "Odpad",
+        "Vysoké Napětí",
+        "Fight4life"
+      ],
+      "stav": "archivní koncertní program potvrzený archivem účinkující kapely",
+      "poznamka": "PUNKGEN uvádí kompletní sestavu; vlastní archiv Vysokého Napětí potvrzuje stejnou akci.",
+      "source_ids": [
+        "S57",
+        "S59"
+      ],
+      "url_plakat": null,
+      "event_id": "e000255K"
     },
     {
       "datum": "2010-01-23",
