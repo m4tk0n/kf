@@ -1,0 +1,86 @@
+{
+  "id": "v000118U",
+  "name": "U Aničky",
+  "country": "SK",
+  "city": "Hurbanovo",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Podnik uvedený v koncertním archivu PUNKGEN jako místo koncertu 9. 12. 2006; přesná adresa a další identifikační údaje nejsou ověřeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 11. 8. 2006 koncert Načo názov, S.N.T.! a NPK v RC Naozzay v Nitře a 9. 12. 2006 koncert Načo názov, Sitňan a Karneval v Hurbanově, U Aničky."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
