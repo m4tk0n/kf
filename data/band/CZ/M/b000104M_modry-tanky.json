@@ -1,0 +1,275 @@
+{
+  "id": "b000104M",
+  "name": "Modrý tanky",
+  "genres": [
+    "punk",
+    "post-punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská kapela aktivní v letech 1986–1991, založená Václavem Kuncem v listopadu 1986. Ustálenou sestavu tvořili Václav Kunc (zpěv), Patrick „Tlusťoch“ Eler (bicí), Ian „Puding“ Gregar (kytara) a Lukáš „Brouk“ Brouček (baskytara). Koncertní premiéru odehrála v březnu 1988 v Neutonicích společně s Třemi sestrami a Demoliční četou. V říjnu 1989 vystoupila na Punkedenu na pražském Žofíně. Dochovaly se nahrávky Beznaděj? (1987), Live (1988), Všechno špatně, zpátky na stromy! (1988) a Live Praha (1989).",
+  "rok-od": 1986,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1987,
+      "nazev": "Beznaděj?",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1988,
+      "nazev": "Live",
+      "nosic": "živá nahrávka"
+    },
+    {
+      "rok": 1988,
+      "nazev": "Všechno špatně, zpátky na stromy!",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Live Praha",
+      "nosic": "živá nahrávka"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Modrý tanky",
+      "publisher": "Česká televize, Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2474-modry-tanky/",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Uvádí vznik, období, sestavu a koncertní premiéru."
+    },
+    {
+      "id": "S2",
+      "title": "Modrý tanky",
+      "publisher": "Projekt Punk – Encyklopedie československé alternativní scény",
+      "url": "https://www.projektpunk.cz/online/Modry-tanky",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Uvádí období, město, nahrávky a zaznamenané písně."
+    },
+    {
+      "id": "S3",
+      "title": "Modrý tanky – Všechno špatně, zpátky na stromy!",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Modry-tanky/3-Vsechno-spatne-zpatky-na-stromy",
+      "accessed_at": "2026-12-09",
+      "type": "recording_catalogue",
+      "notes": "Uvádí demo z roku 1988 a jeho sestavu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
