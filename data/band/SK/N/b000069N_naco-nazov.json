@@ -587,6 +587,33 @@
       "accessed_at": "2026-12-09",
       "type": "concert_report",
       "notes": "Dobový report návštěvníka koncertu potvrzuje vystoupení Načo Názov 20. 10. 2006 v Púchově. V textu je klub označen jako XXX, nadpis reportu uvádí XXL. Zmiňuje také Joskův obchod Stopa."
+    },
+    {
+      "id": "S38",
+      "title": "Real Enemy 4/2006 – recenze Slovak Underground Punx Compilation",
+      "publisher": "Real Enemy fanzine",
+      "url": "https://knihovna.skinhead.cz/real_enemy/re_4.pdf",
+      "accessed_at": "2026-12-09",
+      "type": "fanzine_review",
+      "notes": "Na straně s recenzemi je uvedena kompilace Slovak Underground Punx Compilation, délka 77:37. Recenzent píše, že obsahuje 30 kapel a zmiňuje Načo Názov mezi zastoupenými kapelami; vydavatel Hirax Records, cena 150 SK/125 Kč. Přesná identifikace vydání a skladba Načo Názov nejsou z recenze patrné."
+    },
+    {
+      "id": "S39",
+      "title": "Slovak Underground Punx Attack! Volume I – katalog a tracklist",
+      "publisher": "HIRAX Shop",
+      "url": "https://www.hiraxshop.sk/slovak-ug-punx-attack-compilation-vol-1-slovak-underground-punx-attack-volume-i-cd",
+      "accessed_at": "2026-12-09",
+      "type": "label_catalog",
+      "notes": "Oficiální katalog Hirax Records: rok 2005, CD, HRX 037, 30 slovenských punk a ska kapel + bonus. Tracklist obsahuje Piccaso Blot – Si stroj! a Stratená existencia – Nazi stop!, ale neobsahuje Načo Názov. Není proto zatím možné ztotožnit tuto položku s kompilací recenzovanou v Real Enemy 4/2006."
+    },
+    {
+      "id": "S40",
+      "title": "Real Enemy 2 – rozhovor / report o púchovské scéně a obchodu Stopa",
+      "publisher": "Real Enemy fanzine",
+      "url": "https://knihovna.skinhead.cz/real_enemy/re_2.pdf",
+      "accessed_at": "2026-12-09",
+      "type": "fanzine_article",
+      "notes": "Fanzin uvádí, že Josko z Načo Názov spolu s lidmi z Affront a Streetlumps pořádal v Púchově akce a že otevřel obchod Stopa – Revolution style s punk, metal a Oi! doplňky. Článek je důležitý pro mapování místní scény a organizační činnosti Joska; přesné datum vydání čísla je nutné ověřit."
     }
   ],
   "field_verification": {
@@ -897,7 +924,10 @@
         "S34",
         "S35",
         "S36",
-        "S37"
+        "S37",
+        "S38",
+        "S39",
+        "S40"
       ]
     },
     "/field_verification": {
@@ -952,6 +982,13 @@
         "S36",
         "S37"
       ]
+    },
+    "/kompilace": {
+      "verified": false,
+      "source_ids": [
+        "S38",
+        "S39"
+      ]
     }
   },
   "koncerty": [
@@ -1001,6 +1038,27 @@
       "source_ids": [
         "S35",
         "S37"
+      ]
+    }
+  ],
+  "kompilace": [
+    {
+      "nazev": "Slovak Underground Punx Compilation (neidentifikované vydání)",
+      "rok": null,
+      "vydavatelstvi": "Hirax Records",
+      "katalogove_cislo": null,
+      "nosic": "CD",
+      "skladby": [
+        {
+          "kapela": "Načo Názov",
+          "nazev": null
+        }
+      ],
+      "stav": "stopa k ověření",
+      "poznamka": "Recenze v Real Enemy 4/2006 uvádí Načo Názov mezi kapelami na této kompilaci; podle recenze 30 kapel a jeden závěrečný bonus. Nelze zatím ztotožnit s oficiálně katalogizovaným Slovak Underground Punx Attack! Volume I (2005, HRX 037), jehož zveřejněný tracklist Načo Názov neobsahuje. Název skladby, rok a katalogové číslo neidentifikovaného CD nejsou potvrzeny.",
+      "source_ids": [
+        "S38",
+        "S39"
       ]
     }
   ]
