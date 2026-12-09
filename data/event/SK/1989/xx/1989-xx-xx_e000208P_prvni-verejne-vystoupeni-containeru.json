@@ -1,0 +1,160 @@
+{
+  "id": "e000208P",
+  "name": "První veřejné vystoupení Containeru – Banská Bystrica",
+  "datum_od": "1989-xx-xx",
+  "datum_do": "1989-xx-xx",
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "venue_id": null,
+  "band_ids": [
+    "b000166C",
+    "b000008S",
+    "b000164H",
+    "b000014Z",
+    "b000165O"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Opustil nás Punky z legendárnej kapely Container",
+      "publisher": "Nitrak.sk",
+      "url": "https://www.nitrak.sk/clanky/3498/vo-veku-55-rokov-zomrel-lubos-punky-spendel-spevak-kapely-container-zo-zlatych-moraviec",
+      "accessed_at": "2026-12-09",
+      "type": "regional_press_retrospective",
+      "notes": "Retrospektivní článek uvádí první veřejný koncert Containeru v Banské Bystrici v roce 1989 a jmenuje Šanov, Hasiaci prístroj, Znouzectnost a Ostrov P. Přesné datum a venue nejsou uvedeny."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1989",
+      "precision": "year",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Zdroj uvádí pouze rok; měsíc a den nejsou doloženy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
