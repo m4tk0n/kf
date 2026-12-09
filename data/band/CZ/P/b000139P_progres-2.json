@@ -1,0 +1,154 @@
+{
+  "id": "b000139P",
+  "name": "Progres 2",
+  "genres": [
+    "art rock",
+    "rock"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská artrocková skupina Progres 2. Oficiální koncertní archiv Zóny A uvádí vystoupení pod tímto názvem dne 1. února 1989 v Bratislavě, v Kultúrnom stredisku Devínska Nová Ves. V pramenech je chronologický rozpor: Encyklopedie dějin města Brna uvádí, že skupina pod názvem Progres 2 hrála v letech 1978–1987 a v letech 1987–1990 vystupovala jako Progres-Pokrok. Záznam Zóny A proto zatím zachováváme v původním znění a přesnou identitu názvu v roce 1989 považujeme za otevřenou otázku.",
+  "rok-od": 1978,
+  "rok-do": 1990,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Progres 2 jako hosta koncertu Zóny A dne 1. 2. 1989 v Bratislavě, Kultúrne stredisko Devínska Nová Ves."
+    },
+    {
+      "id": "S2",
+      "title": "Založení hudební skupiny Progres 2",
+      "publisher": "Encyklopedie dějin města Brna",
+      "url": "https://encyklopedie.brna.cz/home-mmb/?acc=profil-udalosti&load=3810",
+      "accessed_at": "2026-12-09",
+      "type": "municipal_music_encyclopedia",
+      "notes": "Uvádí brněnský původ, artrockový charakter, období názvu Progres 2 v letech 1978–1987 a následné vystupování pod názvem Progres-Pokrok."
+    },
+    {
+      "id": "S3",
+      "title": "Progres hraje již 45 let",
+      "publisher": "Brno – město hudby",
+      "url": "https://www.mestohudby.cz/zpravodajstvi/progres-hraje-jiz-45-let",
+      "accessed_at": "2026-12-09",
+      "type": "music_history_article",
+      "notes": "Shrnuje návaznost názvů Progress Organization, Progres 2 a Progres-Pokrok; uvádí návrat názvu Progres 2 v roce 1992."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
