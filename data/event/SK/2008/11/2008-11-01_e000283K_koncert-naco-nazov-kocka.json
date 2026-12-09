@@ -1,0 +1,174 @@
+{
+  "id": "e000283K",
+  "name": "Koncert Načo Názov – Kocka Rock café",
+  "datum_od": "2008-11-01",
+  "datum_do": "2008-11-01",
+  "country": "SK",
+  "city": "Martin",
+  "venue_id": "v000123K",
+  "band_ids": [
+    "b000278D",
+    "b000069N",
+    "b000250S",
+    "b000279J"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 1. 11. 2008 Martin, Kocka Rock café: Degradace, Načo názov, Street spirit a Jelly babies."
+    },
+    {
+      "id": "S63",
+      "title": "1.11.2008 JELLY BABIES, STREET SPIRIT, DEGRADACE; Martin, Kocka",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=134",
+      "accessed_at": "2026-12-09",
+      "type": "concert_report",
+      "notes": "Dobový report z 6. 11. 2008 potvrzuje koncert v Martině a přesun akce do klubu Kocka; titulek uvádí Jelly Babies, Street Spirit a Degradace."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-11-01",
+      "precision": "day",
+      "source_ids": [
+        "S61",
+        "S63"
+      ],
+      "notes": "PUNKGEN koncertní archiv uvádí čtyři kapely; dobový report potvrzuje koncert v Kocke, Martin."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    }
+  }
+}
