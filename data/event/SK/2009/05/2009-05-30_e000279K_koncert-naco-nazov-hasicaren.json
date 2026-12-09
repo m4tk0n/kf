@@ -1,0 +1,155 @@
+{
+  "id": "e000279K",
+  "name": "Koncert Načo Názov – Hasičáreň",
+  "datum_od": "2009-05-30",
+  "datum_do": "2009-05-30",
+  "country": "SK",
+  "city": "Stará Turá",
+  "venue_id": "v000119H",
+  "band_ids": [
+    "b000069N",
+    "b000243R",
+    "b000273S",
+    "b000274P",
+    "b000232Z"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S62",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov 19. 4. 2009 v Žilině, 30. 5. ve Staré Turé, 10. 10. v Púchově, 31. 10. v Turzovce a 21. 11. v Martině."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-05-30",
+      "precision": "day",
+      "source_ids": [
+        "S62"
+      ],
+      "notes": "PUNKGEN uvádí Načo názov, Rozpor, Stavebný materiál, Poďme do práce a Zotrwačnosť."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    }
+  }
+}
