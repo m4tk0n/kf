@@ -1,0 +1,117 @@
+{
+  "id": "b000180B",
+  "name": "B.B.C.",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Účinkující uváděný pod názvem B.B.C. v koncertních přehledech 26. 9. 1993 v Rock Clubu Vrštať v Nitře a 27. 9. 1993 v klubu Krt ve Vranově nad Topľou. Rozvinutí zkratky, původ, žánr, sestava a diskografie nejsou zatím ověřeny. Nezaměňovat automaticky s jinými kapelami používajícími zkratku BBC.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": "1993-09-26",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Archív DIY fanzinov – koncertní přehled",
+      "publisher": "Archív DIY fanzinov",
+      "url": "https://ziny-archiv.blogspot.com/2016/08/archiv_24.html",
+      "accessed_at": "2026-12-09",
+      "type": "fanzine_derived_concert_index",
+      "notes": "Přehled Archívu DIY fanzinov uvádí B.B.C. dne 26. 9. 1993 v Nitře a 27. 9. 1993 ve Vranově nad Topľou.. Jde o sekundární koncertní rejstřík sestavený z historických fanzinových materiálů; původní číslo/plakát nebylo v tomto kroku nezávisle přečteno."
+    }
+  ],
+  "field_verification": {
+    "/urls/web": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
