@@ -1,0 +1,92 @@
+{
+  "id": "v000113M",
+  "name": "Klub Mír",
+  "country": "CZ",
+  "city": "Uherské Hradiště",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Klub uvedený v koncertním archivu PUNKGEN pro koncert Houba, Vision Days, Načo Názov, Tryskáči a Bačkůrky z Mechu 19. 4. 2008.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    }
+  }
+}
