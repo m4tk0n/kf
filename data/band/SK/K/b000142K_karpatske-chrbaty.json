@@ -1,0 +1,159 @@
+{
+  "id": "b000142K",
+  "name": "Karpatské chrbáty",
+  "genres": [
+    "alternativní rock",
+    "rock",
+    "punk"
+  ],
+  "country": "SK",
+  "city": "Vrbové",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská rockově alternativní a recesistická skupina z Vrbového. Její počátky sahají k projektu Veget, založenému roku 1982; v roce 1986 se skupina přejmenovala na Karpatské chrbáty. Oficiální koncertní archiv Zóny A dokládá její účast na koncertě v Drahovcích v březnu 1988 a na akci Rockové Vianoce v Trenčíně 19. prosince 1991. V roce 1992 vydala stejnojmenné album.",
+  "rok-od": 1986,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1992,
+      "nazev": "Karpatské chrbáty",
+      "nosic": "LP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "História Karpatské chrbáty a Vrbovskí víťazi",
+      "publisher": "CHVM – oficiální web",
+      "url": "https://www.chvm.sk/karpatske-chrbaty/",
+      "accessed_at": "2026-12-09",
+      "type": "band_history",
+      "notes": "Uvádí vznik předchůdce Harmasan/Veget v roce 1982 ve Vrbovém, přejmenování Vegetu na Karpatské chrbáty v roce 1986 a sestavu zakladatelů."
+    },
+    {
+      "id": "S2",
+      "title": "Karpatské chrbáty",
+      "publisher": "Hudobné centrum",
+      "url": "https://hc.sk/o-slovenskej-hudbe/teleso-detail/1101-karpatske-chrbaty",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Potvrzuje původ ve Vrbovém, vznik pod názvem Veget a přejmenování v roce 1986; uvádí alternativně-rockový charakter."
+    },
+    {
+      "id": "S3",
+      "title": "Karpatské chrbáty",
+      "publisher": "CzechMusic",
+      "url": "https://www.czechmusic.net/band.php?id=1315-Karpatske-chrbaty&lang=CZ",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Uvádí slovenskou skupinu z Vrbového, aktivní od roku 1982, přejmenování v roce 1986, sestavu a album Karpatské chrbáty (Opus, 1992)."
+    },
+    {
+      "id": "S4",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Karpatské chrbáty jako účinkující v Drahovcích v březnu 1988 a na Rockových Vianociach v Trenčíně 19. 12. 1991."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
