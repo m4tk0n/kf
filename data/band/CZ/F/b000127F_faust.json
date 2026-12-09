@@ -1,0 +1,137 @@
+{
+  "id": "b000127F",
+  "name": "Faust",
+  "genres": [
+    "heavy metal"
+  ],
+  "country": "CZ",
+  "city": "Blatná",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Blatenská heavy-metalová skupina Faust doložená jako účinkující na koncertě ve strakonické Sokolovně dne 4. května 1990, kde vystoupila jako předkapela Z ničeho nic. Z dostupných pramenů zatím nejsou ověřeny její sestava, přesné období činnosti ani diskografie; identita není slučována s jinými skupinami stejného názvu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Rozhovor: Z ničeho nic slaví čtvrt století koncertním tour",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=17697",
+      "accessed_at": "2026-12-09",
+      "type": "band_interview",
+      "notes": "Členové Z ničeho nic potvrzují první koncert 4. 5. 1990 ve Strakonické Sokolovně společně s blatenskou kapelou Faust."
+    },
+    {
+      "id": "S2",
+      "title": "Melodický punkrock naposledy na koncertních prknech",
+      "publisher": "Visací zámek – tiskový archiv, původně Listy Strakonicka",
+      "url": "https://old.visaci.cz/cs/tisk/zminky-o-visacim-zamku-v-tisku-deniky-casaky-melodicky-punkrock-naposledy-na-koncertnich-prknech",
+      "accessed_at": "2026-12-09",
+      "type": "local_press",
+      "notes": "Retrospektivní článek uvádí Faust jako heavymetalovou skupinu a předkapelu na prvním koncertu Z ničeho nic."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
