@@ -1,0 +1,194 @@
+{
+  "id": "b000109A",
+  "name": "Aku-Aku",
+  "genres": [
+    "alternative rock",
+    "underground rock"
+  ],
+  "country": "CZ",
+  "city": "Teplice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Teplická skupina vzniklá na jaře 1988 na troskách kapely Hever. Původní sestavu tvořili Luděk Zedník (baskytara, zpěv), Slávek Neuhofer (zpěv, housle), Jan Peclinovský (kytara, zpěv) a Vladimír Saska (bicí, klávesy, zpěv). Skupina se pohybovala mimo punkové hudební pojetí, ale vystupovala na společných undergroundových akcích. V únoru 1989 je doložena jako host na koncertě Zóny A v Lázních Bohdanči.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1988,
+      "nazev": "Čekání na slunce",
+      "nosic": "album; později vydáno na CD"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Tvorba 88–89",
+      "nosic": "vlastní nahrávka"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Aku Aku",
+      "publisher": "Česká televize, Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2620-aku-aku/",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Uvádí vznik, sestavu, styl, koncertní činnost a nahrávky."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Aku-Aku mezi hosty koncertu Zóny A v Lázních Bohdanči 19. 2. 1989."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
