@@ -1,0 +1,166 @@
+{
+  "id": "b000172A",
+  "name": "Amnestia",
+  "genres": [],
+  "country": "SK",
+  "city": "Levice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební skupina z Levic, doložená jako účinkující na prvním koncertě Horkýže Slíže v únoru 1993 v DK Ivánka pri Nitre. Koncertní přehled Archívu DIY fanzinov uvádí stejné vystoupení 1. 2. 1993. Žánr, sestava, přesný rok vzniku a diskografie zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": "1993-02-01",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Horkýže Slíže – oficiální historie",
+      "publisher": "Horkýže Slíže",
+      "url": "https://hokryzeslize.webnode.sk/o-nas/",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "Uvádí Amnestii z Levic jako účinkující na prvním koncertě Horkýže Slíže v únoru 1993."
+    },
+    {
+      "id": "S2",
+      "title": "Archív DIY fanzinov – koncertní přehled",
+      "publisher": "Archív DIY fanzinov",
+      "url": "https://ziny-archiv.blogspot.com/2016/08/archiv_24.html",
+      "accessed_at": "2026-12-09",
+      "type": "fanzine_derived_concert_index",
+      "notes": "Přehled koncertů na stránce Archív DIY fanzinov uvádí Amnestia dne 1. 2. 1993 v Nitře, DK Ivánka.. Jde o sekundární koncertní rejstřík sestavený z historických fanzinových materiálů; přesné původní číslo/plakát pro tuto položku nebylo v tomto kroku nezávisle přečteno."
+    }
+  ],
+  "field_verification": {
+    "/urls/web": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
