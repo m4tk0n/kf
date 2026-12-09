@@ -1,0 +1,124 @@
+{
+  "id": "e000240P",
+  "name": "Punx & Summer 2023",
+  "datum_od": "2023-08-12",
+  "datum_do": "2023-08-12",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000083M",
+  "band_ids": [
+    "b000069N"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S50",
+      "title": "Punx & Summer 2023 – archiv akce a časový program",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punx-summer-2023/",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Konání 12. 8. 2023 v Modré Vopici, Praha; Načo Názov uvedeni mezi kapelami a časový program uvádí jejich vystoupení ve 20:00."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2023-08-12",
+      "precision": "day",
+      "source_ids": [
+        "S50"
+      ],
+      "notes": "Festivaly.eu uvádí interval 12. 8. 2023 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Darkzin uvádí Načo Názov v programu akce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/date_claims": {
+      "verified": false,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    }
+  }
+}

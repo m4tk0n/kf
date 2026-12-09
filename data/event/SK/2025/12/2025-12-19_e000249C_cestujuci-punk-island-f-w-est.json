@@ -1,0 +1,166 @@
+{
+  "id": "e000249C",
+  "name": "Cestujúci Punk Island F(W)EST",
+  "datum_od": "2025-12-19",
+  "datum_do": "2025-12-19",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "v000088M",
+  "band_ids": [
+    "b000069N",
+    "b000233Z",
+    "b000206H",
+    "b000231Z",
+    "b000186A",
+    "b000209K",
+    "b000202F"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S47",
+      "title": "Cestujúci Punk Island F(W)EST – Bratislava 19. 12. 2025",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-f-w-est-bratislava-19-12-2025",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Archivní stránka pořadatele/prodejce uvádí 19. 12. 2025 od 18:00, Majestic Music Club, Bratislava; v časovém programu Načo Názov ve 23:25. Uvádí festival k 35. výročí Konfliktu a lineup včetně Zputnik, Hrubý Domáci Produkt, ZakázanÝovoce, Aurora, Konflikt a Fishing Strip."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2025-12-19",
+      "precision": "day",
+      "source_ids": [
+        "S47"
+      ],
+      "notes": "TicketLIVE uvádí začátek v 18:00 (otevření 17:30) a vystoupení Načo Názov ve 23:25. Přesné pořadí dalších kapel je převzato z programu pořadatele. Přímý odkaz na plakát zatím nenalezen."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/date_claims": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    }
+  }
+}

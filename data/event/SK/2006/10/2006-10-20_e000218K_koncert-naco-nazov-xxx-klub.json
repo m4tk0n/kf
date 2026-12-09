@@ -1,0 +1,188 @@
+{
+  "id": "e000218K",
+  "name": "Koncert Načo Názov – XXX klub",
+  "datum_od": "2006-10-20",
+  "datum_do": "2006-10-20",
+  "country": "SK",
+  "city": "Púchov",
+  "venue_id": "v000095X",
+  "band_ids": [
+    "b000069N",
+    "b000215P",
+    "b000188B",
+    "b000111Z",
+    "b000223S",
+    "b000208I"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    },
+    {
+      "id": "S37",
+      "title": "20.10.2006 Bariéra, Načo Názov, Ilegality, Zeměžluč; Púchov, XXL",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=66",
+      "accessed_at": "2026-12-09",
+      "type": "concert_report",
+      "notes": "Dobový report návštěvníka koncertu potvrzuje vystoupení Načo Názov 20. 10. 2006 v Púchově. V textu je klub označen jako XXX, nadpis reportu uvádí XXL. Zmiňuje také Joskův obchod Stopa."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2006-10-20",
+      "precision": "day",
+      "source_ids": [
+        "S35",
+        "S37"
+      ],
+      "notes": "PUNKGEN koncertní archiv uvádí program; samostatný report návštěvníka potvrzuje vystoupení Načo Názov. Nadpis reportu uvádí Púchov, XXL, zatímco text reportu označuje klub jako XXX; ponecháno XXX klub dle koncertního archivu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/date_claims": {
+      "verified": false,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    }
+  }
+}

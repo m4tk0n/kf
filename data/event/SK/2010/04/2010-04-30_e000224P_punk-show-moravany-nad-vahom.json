@@ -1,0 +1,145 @@
+{
+  "id": "e000224P",
+  "name": "Punk Show – Moravany nad Váhom",
+  "datum_od": "2010-04-30",
+  "datum_do": "2010-04-30",
+  "country": "SK",
+  "city": "Moravany nad Váhom",
+  "venue_id": "v000086K",
+  "band_ids": [
+    "b000069N",
+    "b000230Z",
+    "b000219P",
+    "b000213O"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S53",
+      "title": "Punk Show – Moravany nad Váhom 30. 4. 2010",
+      "publisher": "Szene1.at / SIGI agency",
+      "url": "https://www.szene1.at/event/punk_show_kulturny_dom_moravany_nad_vahom_30-4-2010-eid252278",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Archivní pozvánka uvádí 30. 4. 2010 od 19:00 v kulturním domě v Moravanech nad Váhom; Načo Názov, Začiatok Konca, Punkreas a Odpad."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-04-30",
+      "precision": "day",
+      "source_ids": [
+        "S53"
+      ],
+      "notes": "Pozvánka SIGI agency uvádí začátek v 19:00. Archivní záznam na Szene1.at uvádí v záhlaví 21:00, ale v textu pozvánky 19:00; jako začátek přebírám text pořadatele a časový rozpor zaznamenávám."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/date_claims": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    }
+  }
+}

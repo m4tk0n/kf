@@ -1,0 +1,92 @@
+{
+  "id": "v000082A",
+  "name": "areál Na Liščí stezce",
+  "country": "CZ",
+  "city": "Moravská Třebová",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S49",
+      "title": "Načo Názov – archiv uskutečněných koncertů (18 akcí)",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/interpreti/naco-nazov/2426/uskutocnene-akcie",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    }
+  }
+}

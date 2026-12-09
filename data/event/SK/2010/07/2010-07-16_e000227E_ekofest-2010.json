@@ -1,0 +1,173 @@
+{
+  "id": "e000227E",
+  "name": "Ekofest 2010",
+  "datum_od": "2010-07-16",
+  "datum_do": "2010-07-16",
+  "country": "SK",
+  "city": "Trnava",
+  "venue_id": "v000100M",
+  "band_ids": [
+    "b000069N",
+    "b000197D",
+    "b000232Z",
+    "b000080T",
+    "b000209K",
+    "b000046D",
+    "b000185A",
+    "b000190C"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S52",
+      "title": "Ekofest 2010 – program a report",
+      "publisher": "Ekofest",
+      "url": "https://www.ekofest.sk/ekofest-2010/",
+      "accessed_at": "2026-12-09",
+      "type": "festival_report",
+      "notes": "Potvrzuje konání Ekofestu 16. 7. 2010 v Mestskom amfiteátri v Trnave a účast Načo Názov v programu. Stejnou sestavu uvádí také Trnava-live.sk."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-07-16",
+      "precision": "day",
+      "source_ids": [
+        "S52"
+      ],
+      "notes": "Třetí ročník benefičního Ekofestu. Report uvádí účast všech kapel; samostatný čas vystoupení Načo Názov není uveden."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/date_claims": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    }
+  }
+}

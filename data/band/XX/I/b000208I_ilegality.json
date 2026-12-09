@@ -1,0 +1,197 @@
+{
+  "id": "b000208I",
+  "name": "Ilegality",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S36",
+      "title": "Totální nasazení – archiv koncertů",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv kapely uvádí 13. 5. 2006 Púchov, XXX klub; společně s Načo Názov, Ilegality a S.N.T.!."
+    },
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    },
+    {
+      "id": "S37",
+      "title": "20.10.2006 Bariéra, Načo Názov, Ilegality, Zeměžluč; Púchov, XXL",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=66",
+      "accessed_at": "2026-12-09",
+      "type": "concert_report",
+      "notes": "Dobový report návštěvníka koncertu potvrzuje vystoupení Načo Názov 20. 10. 2006 v Púchově. V textu je klub označen jako XXX, nadpis reportu uvádí XXL. Zmiňuje také Joskův obchod Stopa."
+    },
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}

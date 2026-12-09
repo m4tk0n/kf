@@ -1,0 +1,92 @@
+{
+  "id": "v000094X",
+  "name": "XXX",
+  "country": "SK",
+  "city": "Púchov",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    }
+  }
+}

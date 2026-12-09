@@ -1,0 +1,124 @@
+{
+  "id": "e000246P",
+  "name": "Punkáči deťom 2025",
+  "datum_od": "2025-08-28",
+  "datum_do": "2025-08-30",
+  "country": "SK",
+  "city": "Opatovce",
+  "venue_id": "v000091F",
+  "band_ids": [
+    "b000069N"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S49",
+      "title": "Načo Názov – archiv uskutečněných koncertů (18 akcí)",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/interpreti/naco-nazov/2426/uskutocnene-akcie",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2025-08-28",
+      "precision": "day",
+      "source_ids": [
+        "S49"
+      ],
+      "notes": "Festivaly.eu uvádí interval 28.–30. 8. 2025 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/date_claims": {
+      "verified": false,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    }
+  }
+}

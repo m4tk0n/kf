@@ -1,0 +1,92 @@
+{
+  "id": "v000088M",
+  "name": "Majestic Music Club",
+  "country": "SK",
+  "city": "Bratislava",
+  "address": {
+    "street": "Karpatská",
+    "number": "2"
+  },
+  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S47",
+      "title": "Cestujúci Punk Island F(W)EST – Bratislava 19. 12. 2025",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-f-w-est-bratislava-19-12-2025",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Archivní stránka pořadatele/prodejce uvádí 19. 12. 2025 od 18:00, Majestic Music Club, Bratislava; v časovém programu Načo Názov ve 23:25. Uvádí festival k 35. výročí Konfliktu a lineup včetně Zputnik, Hrubý Domáci Produkt, ZakázanÝovoce, Aurora, Konflikt a Fishing Strip."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    }
+  }
+}

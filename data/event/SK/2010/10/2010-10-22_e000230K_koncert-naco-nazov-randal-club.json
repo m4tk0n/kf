@@ -1,0 +1,164 @@
+{
+  "id": "e000230K",
+  "name": "Koncert Načo Názov – Randal Club",
+  "datum_od": "2010-10-22",
+  "datum_do": "2010-10-22",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "v000089R",
+  "band_ids": [
+    "b000069N",
+    "b000192C",
+    "b000212N"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S55",
+      "title": "22.10.2010 Cisterna, Nekultúra, Načo Názov – report z Randal Clubu",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=239",
+      "accessed_at": "2026-12-09",
+      "type": "concert_report",
+      "notes": "Report publikovaný 12. 2. 2011 popisuje koncert v Bratislavě, Randal; autor potvrzuje účast kapel Cisterna, Nekultúra a Načo Názov."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-10-22",
+      "precision": "day",
+      "source_ids": [
+        "S54",
+        "S55"
+      ],
+      "notes": "PUNKGEN archiv označuje koncert jako poslední koncert Načo Názov; report potvrzuje účast Cisterna, Nekultúra a Načo Názov. V programu je rozdíl v zápisu Nekultúra/Nekultura."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/date_claims": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    }
+  }
+}

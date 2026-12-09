@@ -1,0 +1,130 @@
+{
+  "id": "v000083M",
+  "name": "Modrá Vopice",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S49",
+      "title": "Načo Názov – archiv uskutečněných koncertů (18 akcí)",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/interpreti/naco-nazov/2426/uskutocnene-akcie",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S50",
+      "title": "Punx & Summer 2023 – archiv akce a časový program",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punx-summer-2023/",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Konání 12. 8. 2023 v Modré Vopici, Praha; Načo Názov uvedeni mezi kapelami a časový program uvádí jejich vystoupení ve 20:00."
+    },
+    {
+      "id": "S51",
+      "title": "Načo Názov (SK) – Praha 2025",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/naco-nazov-sk-praha-2025/",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Akce 24. 10. 2025 v Modré Vopici, Praha; Načo Názov, Vysoké Napětí, Poslední Tažení a Výblitek; začátek 19:00, vstupné 300 Kč. Zdroj uvádí obsah aktuální k 22. 5. 2025."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S49",
+        "S50",
+        "S51"
+      ]
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "v000084K",
+  "name": "Klub Mír",
+  "country": "CZ",
+  "city": "Uherské Hradiště",
+  "address": {
+    "street": "náměstí Míru",
+    "number": "765"
+  },
+  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S45",
+      "title": "Night Punk – archiv události",
+      "publisher": "Darkzin.cz",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/night-punk/",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Záznam uvádí akci 3. 9. 2022 od 18:30 v klubu Mír, náměstí Míru 765, Uherské Hradiště, Česko; účinkující Hlavní Jistič, VPV a Načo Názov; vstupné 150 Kč. Samostatný plakát dohledán na https://www.darkzin.cz/data_4/7503normal.jpg."
+    },
+    {
+      "id": "S46",
+      "title": "Night Punk – plakát akce",
+      "publisher": "Darkzin.cz",
+      "url": "https://www.darkzin.cz/data_4/7503normal.jpg",
+      "accessed_at": "2026-12-09",
+      "type": "event_poster",
+      "notes": "Přímá URL obrazového souboru plakátu Night Punk 3. 9. 2022 v klubu Mír, Uherské Hradiště. Na plakátu je uvedena Načo Názov a další účinkující. Odkaz patří do event.url_plakat, nikoli do band.url_logo."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    }
+  }
+}
