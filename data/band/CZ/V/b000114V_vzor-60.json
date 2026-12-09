@@ -1,0 +1,187 @@
+{
+  "id": "b000114V",
+  "name": "Vzor 60",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská punková skupina založená roku 1988. První koncert odehrála v lednu 1989 v klubu Křenová; na jaře téhož roku nahrála demo Zběsilý sen / Násilí plodí násilí. V květnu 1989 vystoupila v Brně-Tuřanech se skupinami Nicota, Velký problém, S.R.K., Zóna A a Zeměžluč. Po emigraci části členů v létě 1989 kapela ještě na podzim odehrála dva koncerty v pozměněné sestavě.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1989,
+      "nazev": "Zběsilý sen / Násilí plodí násilí",
+      "nosic": "demo"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Založení hudební skupiny Vzor 60",
+      "publisher": "Encyklopedie dějin města Brna",
+      "url": "https://encyklopedie.brna.cz/home-mmb/?acc=profil-udalosti&load=3781",
+      "accessed_at": "2026-12-09",
+      "type": "municipal_encyclopedia",
+      "notes": "Uvádí vznik, sestavu, první koncert a demo."
+    },
+    {
+      "id": "S2",
+      "title": "Vzor 60",
+      "publisher": "Česká televize, Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2680-vzor-60/",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Doplňuje vývoj kapely a pozdější sestavu."
+    },
+    {
+      "id": "S3",
+      "title": "Report: Brno – Tuřany – květen 1989",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10960",
+      "accessed_at": "2026-12-09",
+      "type": "contemporary_concert_report",
+      "notes": "Uvádí Vzor 60 mezi účinkujícími."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
