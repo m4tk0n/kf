@@ -1,0 +1,247 @@
+{
+  "id": "b000125S",
+  "name": "Svatý Vincent",
+  "genres": [
+    "industrial",
+    "noisecore",
+    "experimental"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská experimentální noisecore/industriální skupina založená roku 1988 Jaroslavem Stankem a Vincentem Venerou. V lednu 1990 vystoupila jako host na koncertě Zóny A v pražské Lucerně. Mezi hudebníky, kteří skupinu doprovázeli, patřili Jaroslav Stanko, Harold Poulíček, Ivan Klein, Petr Hošek, Jaroslav Stuchlý a Adolf Vitáček. V roce 1990 vyšlo album Svatý Vincent a v roce 1991 Tančete na hrobech!; roku 1993 skupina ukončila činnost.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1990,
+      "nazev": "Svatý Vincent",
+      "nosic": "LP, Monitor"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Tančete na hrobech!",
+      "nosic": "LP, 999 Records"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Live Praha",
+      "nosic": "živá nahrávka"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Svatý Vincent",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=2019-Svaty-Vincent",
+      "accessed_at": "2026-12-09",
+      "type": "music_database",
+      "notes": "Uvádí vznik, styl, sestavu, období činnosti a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Svatý Vincent",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/Svaty-Vincent",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Uvádí období 1989–1991 a dochované nahrávky."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Svatého Vincenta mezi hosty koncertu v Lucerně 14. 1. 1990."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
