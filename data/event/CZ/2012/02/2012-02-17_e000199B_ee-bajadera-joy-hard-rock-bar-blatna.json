@@ -1,0 +1,133 @@
+{
+  "id": "e000199B",
+  "name": "E!E a Bajadéra Joy – Hard Rock Bar, Blatná",
+  "datum_od": "2012-02-17",
+  "datum_do": "2012-02-17",
+  "country": "CZ",
+  "city": "Blatná",
+  "venue_id": null,
+  "band_ids": [
+    "b000067E",
+    "b000082B"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "V Blatné zahrají E!E a Bajadera Joy",
+      "publisher": "QAP.cz",
+      "url": "https://www.qap.cz/clanek/v-blatne-zahraji-e-e-a-bajadera-joy-31626/",
+      "accessed_at": "2026-12-09",
+      "type": "concert_announcement",
+      "notes": "Uvádí koncert 17. 2. 2012 v Hard Rock Baru v Blatné, účinkující E!E a Bajadéra Joy, začátek ve 20:00 a sestavu Bajadéry Joy."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2012-02-17",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Koncertní oznámení uvádí E!E a Bajadéru Joy, místo Hard Rock Bar Blatná a začátek ve 20:00."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
