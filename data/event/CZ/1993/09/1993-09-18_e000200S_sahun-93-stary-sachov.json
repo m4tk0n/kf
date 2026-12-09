@@ -8,7 +8,8 @@
   "venue_id": null,
   "band_ids": [
     "b000081T",
-    "b000083J"
+    "b000083J",
+    "b000084T"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +21,15 @@
       "notes": "Kronika Led Sezelim uvádí přesné datum, místo a účinkující festivalu ŠAHUN '93 a minirockfestu v Harold Clubu Děčín; potvrzuje účast Tei Purinui a Ješitného Jolanu. Kronika uvádí také Lunch Beat, Starý dobrý cirkus, Fuck Off, Tupou partu a Velvet Canibals; v databázových vazbách jsou zatím pouze Tei Purinui a Ješitný Jolan.",
       "id": "S1",
       "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "S2",
+      "title": "Hudební soubory na Jablonecku po roce 1989 – Tupá parta",
+      "publisher": "Technická univerzita v Liberci",
+      "url": "https://dspace.tul.cz/server/api/core/bitstreams/043b6b12-f8ef-4920-98b1-b5a625574261/content#page=100",
+      "accessed_at": "2026-12-09",
+      "type": "academic_thesis",
+      "notes": "Práce identifikuje Tupou partu jako jabloneckou punkovou kapelu; účast na ŠAHUN ’93 samostatně potvrzuje kronika Led Sezelim."
     }
   ],
   "date_claims": [
@@ -70,7 +80,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -106,7 +117,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
@@ -127,6 +139,12 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
