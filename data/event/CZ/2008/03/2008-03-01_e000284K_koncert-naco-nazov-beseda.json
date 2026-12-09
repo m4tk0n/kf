@@ -1,0 +1,155 @@
+{
+  "id": "e000284K",
+  "name": "Koncert Načo Názov – Klub Beseda",
+  "datum_od": "2008-03-01",
+  "datum_do": "2008-03-01",
+  "country": "CZ",
+  "city": "Hodonín",
+  "venue_id": "v000124B",
+  "band_ids": [
+    "b000069N",
+    "b000251Z",
+    "b000280D",
+    "b000281B",
+    "b000268A"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled koncertů Načo Názov a sestav účinkujících v roce 2008."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-03-01",
+      "precision": "day",
+      "source_ids": [
+        "S61"
+      ],
+      "notes": "PUNKGEN uvádí Načo Názov, Zdanie Klame, DPH, Bessare Ungas a Anonym kids v klubu Beseda v Hodoníně."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    }
+  }
+}
