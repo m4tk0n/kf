@@ -1,0 +1,165 @@
+{
+  "id": "b000143P",
+  "name": "Panika",
+  "genres": [
+    "nová vlna",
+    "rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská dívčí novovlnná rocková skupina založená kolem roku 1986 zpěvačkou Evou Volnou po jejím příchodu do Prahy. Vznikla zčásti z hudebnic spojených s rozpadající se skupinou Dybbuk. Česká televize dokládá koncertní a audiovizuální činnost skupiny v letech 1988–1989, včetně záběrů z Rockfestu 1989 a vystoupení na Koncertu pro Arménii. Skupina vydala v roce 1989 singl Bezděz / Vysočany–Libeň a stejnojmenné album, které vyšlo v roce 1991.",
+  "rok-od": 1986,
+  "rok-do": 1991,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1989,
+      "nazev": "Bezděz / Vysočany–Libeň",
+      "nosic": "SP"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Panika",
+      "nosic": "LP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Panika",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2468-panika/",
+      "accessed_at": "2026-12-09",
+      "type": "band_biography",
+      "notes": "Uvádí pražský původ, vznik kolem roku 1986, sestavu, koncertní záběry z let 1988–1989 včetně Rockfestu 1989 a Koncertu pro Arménii, singl Bezděz / Vysočany–Libeň (1989) a album Panika (vydané 1991)."
+    },
+    {
+      "id": "S2",
+      "title": "Panika",
+      "publisher": "CzechMusic",
+      "url": "https://www.czechmusic.net/band.php?id=542-Panika",
+      "accessed_at": "2026-12-09",
+      "type": "band_profile",
+      "notes": "Potvrzuje aktivitu od roku 1986, novovlnný charakter, sestavu a diskografii včetně singlu z roku 1989 a alba vydaného v roce 1991."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
