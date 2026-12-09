@@ -1,0 +1,150 @@
+{
+  "id": "b000108A",
+  "name": "Atomová mihule",
+  "genres": [
+    "underground rock",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Žďár nad Sázavou",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Undergroundová skupina ze Žďáru nad Sázavou vzniklá roku 1977, původně pod názvem Atomic Mihule. V roce 1989 vystoupila mimo jiné na undergroundové akci v Kolencích. Mezi členy a spolupracovníky patřili Vít-Bohumil Homolka, Vratislav Fiksa, Zdeněk Máca, Jiří Veselý „Neplech“ a od roku 1988 Petr Zelníček. Hudebně vycházela z undergroundu a nové vlny a postupně rozvinula osobitý „šaškovský bigbít“.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie 1988–1992",
+      "publisher": "Našrot – oficiální historie kapely",
+      "url": "https://www.nasrot.cz/page/historie-1988-1992/s43.aspx",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_history",
+      "notes": "V části říjen 1989 uvádí undergroundovou akci v Kolencích, na níž vedle Našrotu vystoupily Zpupný potomek, Veselí potápěči, Urnový háj, Atomová mihule a další."
+    },
+    {
+      "id": "S2",
+      "title": "Atomová Mihule (Atomic Mihule)",
+      "publisher": "Česká televize, Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2661-atomova-mihule-atomic-mihule/",
+      "accessed_at": "2026-12-09",
+      "type": "music_encyclopedia",
+      "notes": "Uvádí vznik, sestavu, vývoj stylu a nahrávky."
+    },
+    {
+      "id": "S3",
+      "title": "Atomová mihule",
+      "publisher": "CzechMusic Database",
+      "url": "https://czechmusic.net/band.php?id=1784-Atomova-mihule",
+      "accessed_at": "2026-12-09",
+      "type": "music_database",
+      "notes": "Uvádí období, členy a diskografii."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
