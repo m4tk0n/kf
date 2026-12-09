@@ -1,0 +1,173 @@
+{
+  "id": "b000132S",
+  "name": "Spanish Flys",
+  "genres": [],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími 4. Českého Woodstocku ve Svojšicích dne 27. června 1993. Popmuseum eviduje skupinu Spanish Flys a vydavatelství Black Point katalogizuje její kazetu Hoover; přesnější sestava, město původu, žánr a rok vydání nahrávky zatím nejsou doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": null,
+      "nazev": "Hoover",
+      "nosic": "MC"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A – oficiální archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-09",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Spanish Flys jako hosty 4. Českého Woodstocku ve Svojšicích 27. 6. 1993."
+    },
+    {
+      "id": "S2",
+      "title": "Rock a pop – fotoarchiv",
+      "publisher": "Popmuseum",
+      "url": "https://www.popmuseum.cz/fotogalerie/fotoarchiv-popmusea/rock-pop",
+      "accessed_at": "2026-12-09",
+      "type": "museum_archive_catalogue",
+      "notes": "Eviduje skupinu Spanish Flys ve fotoarchivu české rockové a popové scény."
+    },
+    {
+      "id": "S3",
+      "title": "Spanish Flys – Hoover",
+      "publisher": "Black Point music",
+      "url": "https://www.blackpoint.cz/kytarovky-hc-crossover-2/",
+      "accessed_at": "2026-12-09",
+      "type": "label_catalogue",
+      "notes": "Katalogizuje audiokazetu Hoover od Spanish Flys."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
