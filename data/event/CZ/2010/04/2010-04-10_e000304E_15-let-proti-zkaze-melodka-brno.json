@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-11",
       "type": "event_listing",
       "notes": "Oznámení uvádí 10. 4. 2010, klub Melodka, Brno, začátek 20:00, vstupné 80 Kč; zveřejněné kapely Zeměžluč, Vysoké Napětí a Bumbala. Kontext textu dokládá výroční tour Aqva Silentia, její účast v line-upu je odvozena z pořadatelského oznámení, nikoli výslovného řádku seznamu kapel; označit jako částečně doložené. Line-up: Aqva Silentia (tour pořadatel/účinkující), Zeměžluč, Vysoké Napětí, Bumbala."
+    },
+    {
+      "id": "S2",
+      "title": "Koncerty – archiv Vysokého Napětí",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Retrospektivní archiv Vysokého Napětí výslovně uvádí 10. 4. 2010 Brno (Melodka) a kapely Aqva Silentia a Vysoké Napětí. Tím nezávisle potvrzuje účast Aqva Silentia, která v oznámení Punk.cz nebyla uvedena v samostatném seznamu účinkujících."
     }
   ],
   "date_claims": [
@@ -28,9 +37,10 @@
       "date": "2010-04-10",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
-      "notes": "Oznámení uvádí 10. 4. 2010, klub Melodka, Brno, začátek 20:00, vstupné 80 Kč; zveřejněné kapely Zeměžluč, Vysoké Napětí a Bumbala. Kontext textu dokládá výroční tour Aqva Silentia, její účast v line-upu je odvozena z pořadatelského oznámení, nikoli výslovného řádku seznamu kapel; označit jako částečně doložené."
+      "notes": "Datum a místo uvádí oznámení Punk.cz; archiv Vysokého Napětí nezávisle potvrzuje účast Aqva Silentia na koncertě v Melodce."
     }
   ],
   "field_verification": {
@@ -75,9 +85,10 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
