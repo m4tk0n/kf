@@ -7,7 +7,8 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000157S",
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000334M"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-11",
       "type": "municipal_event_listing",
       "notes": "Dobový městský zpravodaj oznamuje pátý ročník Sweet-sen festu na pátek 4. a sobotu 5. července 2008 na stadionu a v přilehlých prostorách TJ Slezan ve Frýdku-Místku. Na Pod Svíncem Stage uvádí mimo jiné Aqva Silentia, Downbelow, Tomáš Kočko & Orchestra, Kajkery, Najzar, TUT, Behind the Door, Stone Free, RK 130, Milestones, Líheň, MadFalls, Existenc, Čadi, The Crooked Beats, Webloid a Mletý Standard. Zdroj neuvádí konkrétní den vystoupení Aqva Silentia; datum eventu je proto rozsah celého festivalu 4.–5. 7. 2008."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Vlastní koncertní archiv Mletého Standardu uvádí 4. 7. 2008 – Sweetsen fest 008. Záznam potvrzuje účast kapely, ale neupřesňuje konkrétní čas ani denní slot. Městský zpravodaj vymezuje festival na 4.–5. 7. 2008."
     }
   ],
   "date_claims": [
@@ -71,7 +81,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -80,5 +91,6 @@
         "S1"
       ]
     }
-  }
+  },
+  "notes": " Mletý Standard je doplněn do line-upu na základě vlastního koncertního archivu; přesný den jeho vystoupení v rámci dvoudenního festivalu není doložen."
 }
