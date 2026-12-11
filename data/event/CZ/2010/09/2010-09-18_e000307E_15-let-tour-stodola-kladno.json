@@ -1,0 +1,90 @@
+{
+  "id": "e000307E",
+  "name": "Aqva Silentia – 15 let tour – Stodola",
+  "datum_od": "2010-09-18",
+  "datum_do": "2010-09-18",
+  "country": "CZ",
+  "city": "Kladno",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "15 LET TOUR Stodola",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/koncert/54487-kladno-15-let-tour-stodola-punkus-humbertos",
+      "accessed_at": "2026-12-11",
+      "type": "event_listing",
+      "notes": "Koncertní záznam uvádí sobotu 18. 9. 2010, Kladno, Stodola; účinkující Punkus Humbertos a dále Aqva Silentia, Spínací špendlík a Soukromey pozemek; vstup 100 Kč. Line-up: Aqva Silentia, Spínací špendlík, Soukromey pozemek, Punkus Humbertos."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-09-18",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Koncertní záznam uvádí sobotu 18. 9. 2010, Kladno, Stodola; účinkující Punkus Humbertos a dále Aqva Silentia, Spínací špendlík a Soukromey pozemek; vstup 100 Kč."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
