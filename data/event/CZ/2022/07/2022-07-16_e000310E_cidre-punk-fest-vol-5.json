@@ -1,0 +1,90 @@
+{
+  "id": "e000310E",
+  "name": "Cidre Punk Fest vol. 5",
+  "datum_od": "2022-07-16",
+  "datum_do": "2022-07-16",
+  "country": "CZ",
+  "city": "Újezd u Chanovic",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Dobrá muzika, nádherné počasí a skvělá atmosféra – takový byl Cidre Punk Fest vol. 5",
+      "publisher": "Hudební knihovna.cz",
+      "url": "https://www.hudebniknihovna.cz/dobra-muzika-nadherne-pocasi-a-skvela-atmosfera-takovy-byl-cidre-punk-fest-vol-5.html",
+      "accessed_at": "2026-12-11",
+      "type": "event_report",
+      "notes": "Report z 20. 7. 2022 potvrzuje konání 16. 7. 2022 v areálu Moštárny, Újezd u Chanovic a line-up Piknik, Ty Zmrde!, Problems!, Volant, Nízká úroveň a Aqva Silentia; Aqva Silentia uzavírala festival. Line-up: Piknik, Ty Zmrde!, Problems!, Volant, Nízká úroveň, Aqva Silentia."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2022-07-16",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Report z 20. 7. 2022 potvrzuje konání 16. 7. 2022 v areálu Moštárny, Újezd u Chanovic a line-up Piknik, Ty Zmrde!, Problems!, Volant, Nízká úroveň a Aqva Silentia; Aqva Silentia uzavírala festival."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
