@@ -1,0 +1,83 @@
+{
+  "id": "e000356E",
+  "name": "DOUŠI BUŠI – soutěž amatérských skupin",
+  "datum_od": "2007-10-27",
+  "datum_do": "2007-10-27",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000135S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Vlastní archiv kapely uvádí 27. 10. 2007 – DOUŠI BUŠI v Sokolíku ve Frýdku-Místku. Výslovně píše, že Mletý Standard vystoupil na soutěži amatérských skupin společně s kapelami Zatracená generace, Parkinson a MadFalls; kapela uvádí konečné 7. místo s 15 hlasy."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2007-10-27",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum uvedeno v retrospektivním archivu účinkující kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Soutěž amatérských skupin DOUŠI BUŠI. Line-up dle archivu: Mletý Standard, Zatracená generace, Parkinson a MadFalls. Do band_ids je zatím propojen pouze Mletý Standard; ostatní účinkující nejsou v katalogu jednoznačně identifikováni. Výsledek Mletého Standardu: 7. místo, 15 hlasů."
+}
