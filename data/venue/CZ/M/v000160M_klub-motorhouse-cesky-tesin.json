@@ -1,0 +1,60 @@
+{
+  "id": "v000160M",
+  "name": "Klub Motorhouse",
+  "country": "CZ",
+  "city": "Český Těšín",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Klub Motorhouse v Českém Těšíně, doložený plakátem koncertu 26. 3. 2010.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Plakát – Red Insect, Aqua Silentia, Estar Alerta, Papa Furat La Muerte",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/plagaty/lovenriot.jpg",
+      "accessed_at": "2026-12-11",
+      "type": "concert_poster",
+      "notes": "Plakát uvádí klub Motorhouse v Českém Těšíně jako místo koncertu 26. 3. 2010."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
