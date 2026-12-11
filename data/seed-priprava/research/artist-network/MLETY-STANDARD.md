@@ -316,3 +316,20 @@ Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely.
 - Záznam pokrývá jen U Arnošta Stage, nikoli celý festival.
 - Zdroj: https://uarnosta.cz/program.htm
 - Programový archiv pořadatele; samostatný report faktického odehrání jednotlivých setů zatím chybí.
+
+
+## Další Sweetsen Festy 2018 a 2022
+
+### e000391E – Sweetsen Fest 2018, 23. 6. 2018, Pavlač Šapitó
+- Oficiální městský program uvádí Mletý Standard v sobotu 23. 6. 2018 v čase 23:40–00:40.
+- Kompletní line-up scény: Moonshye, Attack.Co, Pleasure Without Problems, Trochumoc, Chessneck a Mletý Standard.
+- Scéna v areálu stadionu TJ Slezan; venue `v000157S`.
+- Zdroj: https://www.frydekmistek.cz/sweetsen-fest-uz-ve-stredu-na-olesne/
+- Předběžný program; nezávislé potvrzení odehrání zatím chybí.
+
+### e000392E – Sweetsen Fest 2022, 16. 6. 2022, U Arnošta Stage
+- Archiv U Arnošta uvádí Mletý Standard ve čtvrtek 16. 6. 2022 v čase 17:00–17:50.
+- Kompletní line-up scény: Mletý Standard, Kujóni, Moonshye, Tykráso a Sugar & Spice Holding Company.
+- Scéna v areálu TJ Slezan; venue `v000157S`.
+- Zdroj: https://uarnosta.cz/program.htm
+- Programový archiv; samostatný report faktického odehrání zatím chybí.
