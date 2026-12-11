@@ -1,0 +1,90 @@
+{
+  "id": "e000306E",
+  "name": "Aqva Silentia naposledy v Praze – Klub 007",
+  "datum_od": "2010-09-17",
+  "datum_do": "2010-09-17",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "AQVA SILENTIA NAPOSLEDY V PRAZE!",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=11930",
+      "accessed_at": "2026-12-11",
+      "type": "event_announcement",
+      "notes": "Oznámení z 4. 9. 2010: poslední pražské vystoupení Aqva Silentia v klubu 007 Strahov, tour k 15. výročí; hosté Spínací špendlík a Družba. Začátek 19:00, vstupné 100 Kč. Line-up: Aqva Silentia, Spínací špendlík, Družba (Kralupy nad Vltavou)."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-09-17",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oznámení z 4. 9. 2010: poslední pražské vystoupení Aqva Silentia v klubu 007 Strahov, tour k 15. výročí; hosté Spínací špendlík a Družba. Začátek 19:00, vstupné 100 Kč."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
