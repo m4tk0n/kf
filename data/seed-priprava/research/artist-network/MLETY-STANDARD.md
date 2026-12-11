@@ -212,3 +212,24 @@ Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely.
 - Další program Stoun Stage: Líheň, Stone Free, Behind the Door a Dolls in the Factory.
 - Přesná fyzická identita festivalové Stoun Stage nebyla z článku určena; venue_id zůstává null.
 - Zdroj: https://www.nasepraha.cz/sweetsen-fest-zacina-frydek-mistek-se-bude-bavit-i-pomahat/
+
+
+## Další programově doložené koncertní stopy 2013–2015
+
+### e000380E – Sweetsen Fest 2013, 29. 6. 2013
+- Oficiální městský program uvádí Mletý Standard v sobotu 29. 6. 2013 na Pod Svícnem Stage v čase 17:35–18:20.
+- Místo festivalu je propojeno s areálem stadionu TJ Slezan (v000157S).
+- Zdroj je předběžný program, nikoli nezávislé potvrzení faktického odehrání.
+- Zdroj: https://www.frydekmistek.cz/sweetsen-fest-a-frydek-mistek-10-let-spolu/
+
+### e000381E – Sweetsen Fest 2014, 26. 6. 2014
+- Oficiální městský program uvádí Mletý Standard ve čtvrtek 26. 6. 2014 v Pavlač Šapitó v čase 17:55–18:35.
+- Scéna je lokalizována do areálu stadionu TJ Slezan; propojeno s v000157S.
+- Zdroj je předběžný program, nikoli nezávislé potvrzení faktického odehrání.
+- Zdroj: https://www.frydekmistek.cz/sweetsen-fest-zacina-ve-stredu-na-slezske/
+
+### e000382E – Punkový koncert, 17. 10. 2015, Sokolík
+- NašePraha.cz dne 16. 10. 2015 uvádí koncert na následující den od 20:00 v Sokolíku: Black and Blue a hosté Positive, Mletý Standard a Otrávená Generace.
+- Místo propojeno s v000135S Sokolík.
+- Záznam je zatím veden jako programově oznámený koncert; zdroj předchází datu akce a nedokládá její faktické odehrání.
+- Zdroj: https://www.nasepraha.cz/jake-koncerty-muzete-ve-frydku-mistku-navstivit/
