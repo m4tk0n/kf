@@ -274,3 +274,21 @@ Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely.
 - Scéna byla v areálu stadionu; propojeno s `v000157S`.
 - Zdroj: https://www.frydekmistek.cz/wp-content/uploads/2022/08/1560495993_sweetsen_fest.pdf#page=1
 - Program je předběžně zveřejněný; samostatné potvrzení odehrání zatím chybí.
+
+
+## Identifikace spoluúčinkujících – nové profily
+
+### b000335U – Under the Skin (Frýdek-Místek)
+- Založen nový profil na základě kapelního Bandcampu, Bandzone a profilů/rozhovorů Czechblade.
+- Žánr: crossover rock / alternative rock. Sestava: Pavel Krpec, Jan Ševčík, Petr Urbiš, Jiří Ševčík.
+- Diskografie: `Home` (demo, 2012), `Moth & bulb` (album, 2015; Bandcamp uvádí vydání 14. 3. 2015), `Planet Earth's Survivors` (album, 2017).
+- Rok začátku: rozpor 2010 vs. 2012. Bandcamp a Czechblade uvádějí 2010; ARS a Bandzone vymezují současnou podobu od roku 2012. V profilu je zachován rozpor.
+- Propojeno do line-upu `e000380E` (2013) a `e000387E` (2019).
+- Zdroje: https://officialundertheskin.bandcamp.com/album/moth-bulb ; https://bandzone.cz/undertheskin ; https://www.czechblade.cz/clanek/1218/under-the-skin-tvrdi-i-melancholicti/ ; https://www.agenturaars.cz/detail/under-the-skin
+
+### b000336B – Bad Joker's Cream (Frýdek-Místek)
+- Založen profil na základě Bandzone, Czechblade a Rádio BEAT.
+- Žánr: hard rock / glam rock. Vznik 2013.
+- Diskografie doložená: `Let's Crush` (singl, 2014), `First Cream` (EP, 2015), `Behind The Mask` (album, 2016), `Perfect Deal` (singl, 2017); pozdější navazující název Joker's IV a album `Pink World` (2023) je zaznamenán jako pokračování, nikoli zpětně přejmenovaný starší koncertní projekt.
+- Propojeno do line-upů `e000381E` (2014), `e000385E` (2016), `e000386E` (2017) a `e000387E` (2019).
+- Zdroje: https://bandzone.cz/badjokers?at=info ; https://czechblade.cz/clanek/2328/bad-joker-s-cream-vratit-rock-do-mladych-dusi/ ; https://www.radiobeat.cz/cs/1/18585/bad-joker-s-cream/ ; https://bandzone.cz/jokersfourband
