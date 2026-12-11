@@ -1,0 +1,60 @@
+{
+  "id": "v000159A",
+  "name": "Autocamp Jerlochovice",
+  "country": "CZ",
+  "city": "Fulnek",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Autocamp Jerlochovice, místo konání Fulnekfestu 2010. Přesná adresa není doložena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "FULNEKFEST 2010 – info",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/3932/fulnekfest-2010-info",
+      "accessed_at": "2026-12-11",
+      "type": "festival_announcement",
+      "notes": "Oznámení uvádí místo konání Fulnekfestu 2010 v areálu autocampu Jerlochovice."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
