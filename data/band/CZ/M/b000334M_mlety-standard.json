@@ -1,0 +1,187 @@
+{
+  "id": "b000334M",
+  "name": "Mletý Standard",
+  "genres": [
+    "punk-rock'n'roll",
+    "břídil rock"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": "https://mletystandard.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punk-rock’n’rollová kapela z Frýdku-Místku, která svůj styl označuje jako „břídil rock“. Vlastní historie popisuje počátky kolem roku 2003; první doložený koncert v retrospektivním vyprávění se odehrál v prosinci (rok není v pasáži výslovně uveden). Oficiální web uvádí sestavu Killbilly (kytara/zpěv), Wild_A (kytara), Vajec (basa/zpěv), Marek (bicí); Tomáš je uveden jako náhradník a Laďa jako bývalý člen.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "bridilrock@seznam.cz",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2008,
+      "nazev": "Demo I.",
+      "typ": "demo",
+      "format": null,
+      "poznamka": "Oficiální web uvádí rok 2008 a 11 položek včetně bonusové skladby; fyzický formát nebyl na stránce specifikován."
+    },
+    {
+      "rok": 2010,
+      "nazev": "Mě se nezbavíš",
+      "typ": "album",
+      "format": null,
+      "poznamka": "Oficiální web uvádí rok 2010 a 14 skladeb; fyzický formát nebyl na stránce specifikován."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mletý Standard – oficiální web",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/",
+      "accessed_at": "2026-12-11",
+      "type": "official_band_website",
+      "notes": "Profil kapely, vlastní žánrové označení břídil rock, aktuálně uvedená sestava a kontaktní e-mail."
+    },
+    {
+      "id": "S2",
+      "title": "Historie kapely Mletý Standard dle Pospece",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/historie/",
+      "accessed_at": "2026-12-11",
+      "type": "band_history",
+      "notes": "Vlastní retrospektiva popisuje vznik kolem roku 2003, první zkoušky, vývoj sestavy a první vystoupení v prosinci; pasáž první vystoupení neuvádí výslovný letopočet. K létu 2008 uvádí 17 koncertů za necelé dva roky aktivity."
+    },
+    {
+      "id": "S3",
+      "title": "Mletý standard – profil kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5957",
+      "accessed_at": "2026-12-11",
+      "type": "band_database",
+      "notes": "Profil uvádí založení v roce 2003, punkový styl a Frýdek-Místek; dobovou sestavu Pospec, Wilda, Lucky, Láďa."
+    },
+    {
+      "id": "S4",
+      "title": "Demo I. – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/demo-i/",
+      "accessed_at": "2026-12-11",
+      "type": "discography",
+      "notes": "Oficiální stránka uvádí rok 2008 a seznam 11 skladeb; fyzický formát není specifikován."
+    },
+    {
+      "id": "S5",
+      "title": "Mě se nezbavíš – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/me-se-nezbavis/",
+      "accessed_at": "2026-12-11",
+      "type": "discography",
+      "notes": "Oficiální stránka uvádí rok 2010 a seznam 14 skladeb; fyzický formát není specifikován."
+    },
+    {
+      "id": "S6",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Rozsáhlý vlastní archiv akcí 2006–2012; obsahuje retrospektivní záznamy koncertů a festivalů včetně Nebe & Dudy Fest 26. 4. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    }
+  }
+}
