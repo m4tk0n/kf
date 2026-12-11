@@ -1,0 +1,62 @@
+# Aqva Silentia – průběžná rešerše
+
+Aktualizováno: 2026-12-11
+
+## Nově zapsané koncerty (2010)
+
+### e000336E – 2010-01-23 – Koncert Aqva Silentia – RC Sýpka
+- Město: Morkovice; venue: nepřiřazeno – přesná identita místa čeká na ověření.
+- Důkaz: https://www.vysokenapeti.cz/koncerty
+- Archiv Vysokého Napětí uvádí 23. 1. 2010 v Morkovicích (RC Sýpka) Crocked Beats, Vysoké Napětí a Aqva Silentia. Záznam je retrospektivní koncertní archiv.
+- Do band_ids je zatím propojena pouze Aqva Silentia; další kapely jsou uvedeny v poznámce zdroje, ale nejsou automaticky přidány jako katalogové entity.
+
+### e000337E – 2010-01-30 – Koncert Aqva Silentia – U Slunka
+- Město: Jeseník; venue: nepřiřazeno – přesná identita místa čeká na ověření.
+- Důkaz: https://www.vysokenapeti.cz/koncerty
+- Archiv Vysokého Napětí uvádí 30. 1. 2010 v Jeseníku (U Slunka) Aqva Silentia, Vysoké Napětí, Vision Days a další.
+- Do band_ids je zatím propojena pouze Aqva Silentia; další kapely jsou uvedeny v poznámce zdroje, ale nejsou automaticky přidány jako katalogové entity.
+
+### e000338E – 2010-02-19 – Koncert Aqva Silentia – Hospoda u Šimaly
+- Město: Havířov; venue: nepřiřazeno – přesná identita místa čeká na ověření.
+- Důkaz: https://www.vysokenapeti.cz/koncerty
+- Archiv Vysokého Napětí uvádí 19. 2. 2010 v Havířově (Hospoda u Šimaly) Aqva Silentia, Vysoké Napětí, Vision Days a další.
+- Do band_ids je zatím propojena pouze Aqva Silentia; další kapely jsou uvedeny v poznámce zdroje, ale nejsou automaticky přidány jako katalogové entity.
+
+### e000339E – 2010-02-27 – 15 let tour – Music bar Jam
+- Město: Opava; venue: nepřiřazeno – přesná identita místa čeká na ověření.
+- Důkaz: https://www.volant.cz/konc_main.php?year=2010
+- Archiv Volantu uvádí 27. 2. 2010 Opava – Music bar Jam, společný koncert s Aqva Silentia v rámci 15 let tour. Aqva Silentia je výslovně jmenována; další line-up není v tomto záznamu specifikován.
+- Do band_ids je zatím propojena pouze Aqva Silentia; další kapely jsou uvedeny v poznámce zdroje, ale nejsou automaticky přidány jako katalogové entity.
+
+### e000340E – 2010-06-26 – Brněnec fest
+- Město: Brněnec; venue: nepřiřazeno – přesná identita místa čeká na ověření.
+- Důkaz: https://www.vysokenapeti.cz/koncerty
+- Archiv Vysokého Napětí uvádí 26. 6. 2010 Brněnec fest s Aqva Silentia, Vision Days, Vysokým Napětím a dalšími. Přesné místo v obci ani úplný line-up zde nejsou doloženy.
+- Do band_ids je zatím propojena pouze Aqva Silentia; další kapely jsou uvedeny v poznámce zdroje, ale nejsou automaticky přidány jako katalogové entity.
+
+### e000341E – 2010-08-07 – Péťa má narozeniny
+- Město: Hukvaldy; venue: v000142K.
+- Důkaz: https://www.vysokenapeti.cz/koncerty
+- Archiv Vysokého Napětí uvádí 7. 8. 2010 narozeninovou akci v Hukvaldech s Vysokým Napětím, Degradací, Anti-Covers, Pokustone a Aqva Silentia.
+- Do band_ids je zatím propojena pouze Aqva Silentia; další kapely jsou uvedeny v poznámce zdroje, ale nejsou automaticky přidány jako katalogové entity.
+
+## Negativní a nejisté stopy
+- 22. 5. 2010 Rakovník: archiv Vysokého Napětí výslovně označuje plánovanou účast jako „Naše účast zrušena“. Nezakládat jako uskutečněný koncert Aqva Silentia.
+- 17. 5. 2008 Púchov: Načo názov, Aqva Silentia a Vysoké Napětí; archiv výslovně uvádí, že Vysoké Napětí kvůli nemoci nehrálo. Není tím automaticky potvrzeno, zda Aqva Silentia vystoupila; bez dalšího zdroje nezapisovat jako uskutečněný koncert.
+- 26. 6. 2009 Squat Milada: dohledané oznámení je výslovně předběžné; samotné konání a vystoupení Aqva Silentia zůstává nepotvrzené.
+
+## Další výzkumné kroky
+1. Ověřit přesné adresy a identitu RC Sýpka (Morkovice), U Slunka (Jeseník), Hospody u Šimaly (Havířov) a Music baru Jam (Opava); doplnit venue záznamy až po ověření.
+2. Dohledat nezávislé reporty/fotografie/plakáty pro nově zapsané koncerty 23. 1., 30. 1., 19. 2., 27. 2., 26. 6. a 7. 8. 2010.
+3. Rozšířit rešerši koncertů Aqva Silentia 2007–2009; zejména lokální zpravodaje Frýdek-Místek/Ostrava a archivy kapel.
+4. Identifikovat přesnou benefiční akci z roku 2015, kterou popisuje rozhovor Ostravan z 4. 4. 2020; neslučovat ji bez důkazu s výroční akcí Barrák 14. 11. 2015.
+5. Ověřit konání benefice Squat Milada 26. 6. 2009; oznámení AFED je předběžné.
+
+## Použité zdroje
+- Vysoké Napětí – koncertní archiv (retrospektivní data 2008–2010): https://www.vysokenapeti.cz/koncerty
+- Volant – koncertní archiv 2010: https://www.volant.cz/konc_main.php?year=2010
+- AFED – Benefit na squatting (předběžné oznámení): https://afed.cz/text/824/benefit-na-squatting
+- Ostravan – rozhovor s Aqva Silentia, 4. 4. 2020: https://www.ostravan.cz/63538/vyplachu-mozku-je-zapotrebi-celit-tvrdi-clenove-obnovene-punkove-formace-aqva-silentia/
+
+## Metodická poznámka
+Archivní seznamy kapel jsou užitečné retrospektivní doklady, ale line-upy označené „a další“ zůstávají neúplné. Účast kapely v seznamu je zapsána jako archivní evidence, nikoli jako nezávisle reportované potvrzení. Záznamy neuvádějí přesnou adresu, pokud ji zdroj neposkytl.
