@@ -3183,3 +3183,31 @@ First-ring performers for recursive concert-history research:
 4. For each newly discovered event, capture date, city, venue, full lineup, source, status (held/cancelled/announced), and exactness of date. Create event and venue JSON records and update indexes immediately.
 5. Verify the 2010 Melodka relationship: the tour announcement lists Zeměžluč, Vysoké Napětí and Bumbala, while Aqva Silentia is the tour's organizer/host in the text; do not treat Aqva's stage appearance as fully confirmed until corroborated.
 6. Confirm exact venue addresses and source the new venue records; current venue entries preserve the venue names and cities, but address fields remain unknown.
+
+
+## Aqva Silentia – pokračování koncertní rešerše (2026-12-11)
+
+### Nově založené event záznamy
+- `e000313E` – Trampled Boot Fest 2, 2005-05-07, Velká Bíteš, přísálí kulturního domu. Městský zpravodaj potvrzuje účast Aqva Silentia, Hoten toten, Mawataki a Karel Kryl revival. Zdroj: https://www.vbites.cz/file.php?nid=21118&oid=10791218#page=23
+- `e000314E` – Punk Picnic 45, 2008-08-09, Frýdlant nad Ostravicí, Detonátor. Archiv Vysokého Napětí uvádí Spínací špendlík, Malignant Tumour, Degradaci, Aqva Silentia, Vysoké Napětí a další. Zdroj: https://www.vysokenapeti.cz/koncerty
+- `e000315E` – Punk Picnic 14, 2010-10-09, Hospoda Lubina, Frenštát pod Radhoštěm. Punk.cz uvádí The Rumones, Proti směru, Aqva Silentia, Zelené zlato, BFD, Non Code, SPT a Čuráčí hlavy. Jde o dobové oznámení; uskutečnění zatím bez následného reportu. Zdroj: https://www.punk.cz/index.asp?menu=623&record=12063
+- `e000316E` – Aqva Silentia – 15 let tour, 2010-10-15, U Tetoura, Zlín-Malenovice. Bandzone uvádí Aqva Silentia, Spínací špendlík, Degradaci, Vysoké napětí a Anti-Covers. Zdroj: https://bandzone.cz/koncert/54479-zlin-malenovice-15-let-tour-u-tetoura-aqva-silentia
+- `e000317E` – Znouzectnost + Aqva Silentia, 2009-03-07, Sokolík, Frýdek-Místek. Městský zpravodaj uvádí program koncertu; následné potvrzení odehrání je třeba dohledat. Zdroj: https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-2-2009.pdf#page=12
+
+### Nové venue záznamy
+- `v000144K` – Kulturní dům – přísálí, Velká Bíteš.
+- `v000145D` – Klub Detonátor, Frýdlant nad Ostravicí.
+- `v000146H` – Hospoda Lubina, Frenštát pod Radhoštěm.
+- `v000147U` – U Tetoura, Zlín-Malenovice.
+
+### Důležité rešeršní poznámky
+- Článek Ostravan z 4. 4. 2020 potvrzuje, že Aqva Silentia odehrála ojedinělý koncert v roce 2015 na benefici, na kterou ji pozvali členové Jo Riittää!; přesné datum, místo a line-up zatím nejsou zjištěny: https://www.ostravan.cz/63538/vyplachu-mozku-je-zapotrebi-celit-tvrdi-clenove-obnovene-punkove-formace-aqva-silentia/
+- Punk.cz uvádí koncertní plán 14. 11. 2015 v Barráku k 20. výročí kapely; nelze zatím bez dalšího zdroje ztotožnit tento koncert s benefici, kterou popisuje rozhovor z roku 2020.
+- Předběžné oznámení benefice na squatu Milada 26. 6. 2009 uvádělo Aqva Silentia, Rapsod, Disbeatless, Decomposing Manure, Palahniuk, Ginnungagap, Wajgl a další; zatím není potvrzeno, zda se akce uskutečnila: https://afed.cz/text/824/benefit-na-squatting?lang=english
+- Bandzone profil kapely uvádí 45 historických koncertů, což potvrzuje potenciál pro další vytěžení koncertního archivu; je nutné otevřít jednotlivé položky a připojit je k eventům.
+
+### Další fronta
+1. Zjistit skutečný stav a přesný line-up koncertu Aqva Silentia k 20. výročí v Barráku 14. 11. 2015 a rozlišit jej od benefice, která vedla k obnovení zkoušení.
+2. Projít kompletní archiv 45 koncertů Bandzone a ověřit každý datum/místo/line-up.
+3. Rozšířit koncertní historii spoluúčinkujících: Znouzectnost, Degradace, Vysoké Napětí, Spínací špendlík, Hoten toten, Mawataki, The Rumones, Proti směru, Zelené zlato, BFD, Non Code, SPT a Čuráčí hlavy.
+4. U každé položky oddělovat uskutečněné koncerty od pouhých oznámení a neověřených stop.
