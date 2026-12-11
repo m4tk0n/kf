@@ -1,0 +1,48 @@
+{
+  "id": "e000315E",
+  "name": "Punk Picnic 14",
+  "datum_od": "2010-10-09",
+  "datum_do": "2010-10-09",
+  "country": "CZ",
+  "city": "Frenštát pod Radhoštěm",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNK PICNIC 14",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=623&record=12063",
+      "accessed_at": "2026-12-11",
+      "type": "event_announcement",
+      "notes": "Oznámení uvádí plánovaný koncert v Hospoda Lubina, 18:00. Line-up: The Rumones, Proti směru, Aqva Silentia, Zelené zlato, BFD, Non Code, SPT, Čuráčí hlavy. Dobové oznámení, konání zatím bez následného reportu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-10-09",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Plánované datum dle dobového oznámení; skutečné odehrání zatím nepotvrzeno."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
