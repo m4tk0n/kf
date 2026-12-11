@@ -75,3 +75,15 @@ Aktualizováno: 2026-12-11 (doplnění archivní a diskografické rešerše)
 
 ## Metodická poznámka
 Archivní seznamy kapel jsou užitečné retrospektivní doklady, ale line-upy označené „a další“ zůstávají neúplné. Účast kapely v seznamu je zapsána jako archivní evidence, nikoli jako nezávisle reportované potvrzení. Záznamy neuvádějí přesnou adresu, pokud ji zdroj neposkytl.
+
+
+## Aktualizace rešerše – kontrola programu Sokolík (7. 3. 2009)
+- Znovu porovnána dvě po sobě jdoucí vydání městského zpravodaje Frýdku-Místku. Lednové vydání uvádí koncert v Sokolíku se Znouzectností a Aqva Silentia, začátek 20:00. Únorové vydání uvádí Znouzectnost, Aqva Silentia a The Perdition (ex Rev Ulice), začátek 19:30.
+- Jde o rozdílné verze programového oznámení; přesný čas a úplnost line-upu nejsou z těchto dvou oznámení definitivně sjednoceny. The Perdition zatím není propojena jako katalogová kapela, dokud nebude ověřena její identita a záznam.
+- Konání koncertu 7. 3. 2009 nadále není doloženo následným reportem nebo fotografickým záznamem. Event e000317E zůstává oznámenou akcí, nikoli potvrzeným uskutečněným koncertem.
+- Zdroje: https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-1-2009.pdf#page=13 ; https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-2-2009.pdf#page=12
+
+## Další pracovní směr
+- Pokračovat v systematickém procházení dobových městských zpravodajů Frýdku-Místku za roky 2007–2010, zejména rubriky kultura a klub Sokolík.
+- Prověřit, zda existuje report nebo fotogalerie koncertu Znouzectnost + Aqva Silentia + The Perdition dne 7. 3. 2009.
+- Vyhledávat další koncertní stopy Aqva Silentia v letech 2007–2009 mimo již evidované akce Oakfest 2009, Sweet-sen fest 2008 a Punk Picnic 45.
