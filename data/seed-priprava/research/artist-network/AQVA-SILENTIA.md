@@ -101,3 +101,12 @@ Archivní seznamy kapel jsou užitečné retrospektivní doklady, ale line-upy o
 - Dva nezávislé dobové/archivní záznamy: oznámení FOBIAZINE https://www.fobiazine.net/news_detail/2974/underground-fest-v a ročníkový archiv PUNKGEN https://punkgen.sk/koncerty.php?year=2008.
 - Přesný den vystoupení Aqva Silentia není uveden; event je veden v rozsahu festivalu 20.–21. 6. 2008. Použito již existující venue `v000043A` Amfiteáter Martin.
 - Line-up je rozsáhlý; zatím je v `band_ids` propojena cílová kapela Aqva Silentia. Další kapely doplňovat až po ověření jejich identit a existujících ID.
+
+
+## Nové archivní stopy – koncerty 2009–2010
+- `e000350E` – Albánský DIY Fest 8, 28.–29. 8. 2009, areál na Válcovně, Český Těšín. PUNKGEN uvádí Aqva Silentia v line-upu; přesný den vystoupení není znám. Založeno venue `v000158A` Areál na Válcovně.
+- `e000346E` – 13. 3. 2010, Chlív, Ostrava-Poruba. PUNKGEN uvádí The Kľemones, Disident, Aqva Silentia a Snadné pohyby; nalezen také plakát, který potvrzuje datum, místo a line-up. Bez následného reportu zůstává stav uskutečnění neověřen.
+- `e000347E` – 26. 3. 2010, Motorhouse, Český Těšín. PUNKGEN a dochovaný plakát uvádějí Red Insect, „Aqua Silentia“, Estar Alerta a Papa Furat La Muerte. Varianta Aqua/Aqva je zaznamenána; bez dalšího reportu není konání nezávisle potvrzeno.
+- `e000348E` – Fulnekfest 2010, 14.–15. 5. 2010, Fulnek, autocamp Jerlochovice. Oznámení FOBIAZINE uvádí Aqva Silentia v programu, ale neurčuje její konkrétní den. Event proto zachovává celý dvoudenní interval.
+- `e000349E` – 15. 5. 2010, Frýdek-Místek, hudební klub M.U.Z.A., Orgasmatron Rock’n’roll Spring Night. Archiv Orgasmatron na Bandzone uvádí Aqva Silentia a Bratrovu svatbu; následný report zatím nenalezen.
+- Poznámka k souběhu: datum 15. 5. 2010 v M.U.Z.A. časově zasahuje do dvoudenního Fulnekfestu. Protože oznámení Fulnekfestu neuvádí den vystoupení Aqva Silentia, jde o nevyřešený časový překryv, nikoli automaticky o rozpor.
