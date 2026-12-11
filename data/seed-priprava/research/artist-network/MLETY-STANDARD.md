@@ -266,3 +266,11 @@ Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely.
 - Scéna v areálu stadionu TJ Slezan; venue `v000157S`.
 - Zdroj: https://www.frydekmistek.cz/nejvetsi-scena-v-historii-sweetsen-festu-zustane-zahalena-tajemstvim/
 - Předběžný program; samostatný důkaz faktického odehrání zatím není připojen.
+
+
+### e000387E – Sweetsen Fest 2019, 22. 6. 2019, Pavlač Šapitó
+- Oficiální festivalový program uvádí Mletý Standard v sobotu 22. 6. 2019 od 23:30 do 00:10.
+- Kompletní line-up Pavlač Šapitó: Dead Hornet, 432 HZ, Under the Skin, Bad Joker's Cream a Mletý Standard.
+- Scéna byla v areálu stadionu; propojeno s `v000157S`.
+- Zdroj: https://www.frydekmistek.cz/wp-content/uploads/2022/08/1560495993_sweetsen_fest.pdf#page=1
+- Program je předběžně zveřejněný; samostatné potvrzení odehrání zatím chybí.
