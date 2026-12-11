@@ -1,0 +1,90 @@
+{
+  "id": "e000334E",
+  "name": "Zelesa Fest",
+  "datum_od": "2004-05-15",
+  "datum_do": "2004-05-15",
+  "country": "CZ",
+  "city": "Kamejk nad Vltavou",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv koncertů The Fialky uvádí 15. 05. 2004 „Zalesa fest + Aqva silentia, Ohlašovna…“ v lokalitě Kamejk nad Vltavou. Přepis názvu festivalu v archivu kolísá mezi „Zalesa“ a obvyklým „Zelesa“; název v záznamu zachovává podobu „Zelesa Fest“ podle doložené varianty. Line-up není úplný. Konkrétní areál/venue není určen."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2004-05-15",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a místo podle koncertního archivu The Fialky."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
