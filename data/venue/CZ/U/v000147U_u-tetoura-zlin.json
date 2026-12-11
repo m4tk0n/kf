@@ -1,0 +1,44 @@
+{
+  "id": "v000147U",
+  "name": "U Tetoura",
+  "country": "CZ",
+  "city": "Zlín – Malenovice",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Podnik uváděný jako místo koncertu Aqva Silentia 15. 10. 2010.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Aqva Silentia – 15 LET TOUR / U Tetoura",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/54479-zlin-malenovice-15-let-tour-u-tetoura-aqva-silentia",
+      "accessed_at": "2026-12-11",
+      "type": "concert_listing",
+      "notes": "Bandzone uvádí U Tetoura, Zlín-Malenovice."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
