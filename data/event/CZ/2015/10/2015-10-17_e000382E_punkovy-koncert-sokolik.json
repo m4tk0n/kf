@@ -18,7 +18,7 @@
       "url": "https://www.nasepraha.cz/jake-koncerty-muzete-ve-frydku-mistku-navstivit/",
       "accessed_at": "2026-12-11",
       "type": "event_program",
-      "notes": "Článek z 16. 10. 2015 uvádí na 17. 10. ve 20:00 v Sokolíku punkový koncert Black and Blue a hostů Positive, Mletý Standard a Otrávená Generace. Jde o předběžnou koncertní nabídku; faktické odehrání není tímto zdrojem potvrzeno."
+      "notes": "Oznámený line-up koncertu 17. 10. 2015 od 20:00: Black and Blue, Positive, Mletý Standard a Otrávená Generace. Článek vyšel před akcí; jde o programové oznámení, nikoli důkaz faktického odehrání."
     }
   ],
   "date_claims": [
@@ -79,5 +79,23 @@
       ]
     }
   },
-  "notes": "Článek z 16. 10. 2015 uvádí na 17. 10. ve 20:00 v Sokolíku punkový koncert Black and Blue a hostů Positive, Mletý Standard a Otrávená Generace. Jde o předběžnou koncertní nabídku; faktické odehrání není tímto zdrojem potvrzeno."
+  "notes": "Oznámený line-up koncertu 17. 10. 2015 od 20:00: Black and Blue, Positive, Mletý Standard a Otrávená Generace. Článek vyšel před akcí; jde o programové oznámení, nikoli důkaz faktického odehrání. Všechny kapely uvedené v programu jsou zachyceny v textu záznamu; do band_ids budou doplněny až po jednoznačném propojení s katalogovými profily, aby nevznikaly chybné identity.",
+  "lineup": [
+    {
+      "name": "Black and Blue",
+      "band_id": null
+    },
+    {
+      "name": "Positive",
+      "band_id": null
+    },
+    {
+      "name": "Mletý Standard",
+      "band_id": "b000334M"
+    },
+    {
+      "name": "Otrávená Generace",
+      "band_id": null
+    }
+  ]
 }
