@@ -1,0 +1,81 @@
+{
+  "id": "e000364E",
+  "name": "Sweetsen Fest 012 – Šapitó Pavlač",
+  "datum_od": "2012-06-28",
+  "datum_do": "2012-06-28",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": null,
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí, že Mletý Standard vystoupil ve čtvrtek 28. 6. 2012 ve 20:00 v Šapitó Pavlač. Festivalový katalog Muzikus uvádí ročník 2012 ve dnech 28.–30. 6. 2012. Konkrétní fyzické venue zatím není identifikováno."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2012-06-28",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum uvedeno v archivu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Archiv uvádí, že Mletý Standard vystoupil ve čtvrtek 28. 6. 2012 ve 20:00 v Šapitó Pavlač. Festivalový katalog Muzikus uvádí ročník 2012 ve dnech 28.–30. 6. 2012. Konkrétní fyzické venue zatím není identifikováno. Ostatní účinkující nejsou zatím propojeni s katalogovými ID, dokud nebude ověřena jejich identita."
+}
