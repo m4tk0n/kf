@@ -1,0 +1,90 @@
+{
+  "id": "e000330E",
+  "name": "Punkový pogec č. 5",
+  "datum_od": "2004-07-24",
+  "datum_do": "2004-07-24",
+  "country": "CZ",
+  "city": "Vsetín",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punk Floid – archiv koncertů 2004",
+      "publisher": "Punk Floid",
+      "url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí 24. 7. 2004, Vsetín – Sandrik, Punkový pogec č. 5; mezi účinkujícími Vysoké napětí, Kohout plaší smrt, Sitňan (SK), Aqua Silentia a Bessar Unggas. Identifikace Aqua Silentia s Aqva Silentia vychází z kontextu kapely."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2004-07-24",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Archiv uvádí 24. 7. 2004, Vsetín – Sandrik, Punkový pogec č. 5; mezi účinkujícími Vysoké napětí, Kohout plaší smrt, Sitňan (SK), Aqua Silentia a Bessar Unggas. Identifikace Aqua Silentia s Aqva Silentia vychází z kontextu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
