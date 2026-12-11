@@ -3233,3 +3233,23 @@ Ke všem devíti akcím byly založeny venue záznamy `v000148L` až `v000156H`;
 2. Ověřit oznámení benefice Squat Milada 26. 6. 2009; současný zdroj je výslovně předběžná informace, nikoli potvrzení uskutečnění: https://afed.cz/text/824/benefit-na-squatting.
 3. Rozlišit koncert Jo Riittää! a Aqva Silentia v Chlívě 14. 5. (rozhovor z roku 2011 hovoří o premiérovém vystoupení Jo Riittää!, zatímco rozhovor Ostravan z roku 2020 popisuje pozdější benefici, která vedla k obnovení zkoušení Aqva Silentia). Nezaměňovat tyto dvě události bez důkazu.
 4. Získat export nebo přímé URL všech 45 položek Bandzone; veřejný profil potvrzuje 45 koncertních záznamů, ale vyhledávací výtah nezobrazuje jejich kompletní seznam.
+
+
+## Aqva Silentia – pokračování rešerše (2026-12-11)
+
+Nově založené event záznamy (ID e000327E–e000332E):
+- 2002-04-20, Babice u Havlíčkova Brodu, U Pacienta – archiv Cecek Records.
+- 2002-08-30, Praha, RC Mlejn – archiv MHD; varianta zápisu „Aqua Silentia“, identifikace s Aqva Silentia silná, ale evidovat jako variantu.
+- 2002-09-28, Havlíčkův Brod, RC Roxor – archiv Cecek Records.
+- 2004-07-24, Vsetín, Sandrik, Punkový pogec č. 5 – archiv Punk Floid; varianta „Aqua Silentia“.
+- 2004-12-11, Havlíčkův Brod, Vagon, Punkový Rej č. 3 – dobové oznámení FOBIAZINE; zatím pouze oznámený program, uskutečnění neověřeno.
+- 2009-06-06, Bolelouc (Dub nad Moravou), Oakfest – archiv Silver Rocket.
+
+U nových záznamů je prozatím propojena pouze Aqva Silentia (b000070A); ostatní kapely z line-upů nebyly automaticky založeny ani propojeny. Venue IDs zůstaly null, dokud nebude ověřena identita a katalogová duplicita jednotlivých míst. Aktualizovány měsíční event indexy a čítač event na 332.
+
+Zdroje:
+- https://cecek.com/main.php3?id=2
+- https://www.mhd.nu/kdy-a-kde.html
+- https://www.punkfloid.com/2004-archiv-koncertu
+- https://www.fobiazine.net/news_detail/911/old
+- https://www.silver-rocket.org/koncerty/archiv/2009/
