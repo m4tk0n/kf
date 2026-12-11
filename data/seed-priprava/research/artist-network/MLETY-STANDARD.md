@@ -118,3 +118,20 @@ Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu 
 - Vlastní archiv Mletého Standardu výslovně uvádí, že kapela na akci vystoupila („jsme volili spolu s“).
 - Další uvedení účinkující: René Souček, The Cornflakes, RK130, David Stypka, Downbelow, Lenka Dusilová a Jakub Tichý.
 - Místo propojeno s existujícím `v000155N` Národní dům. Archiv specifikuje zahradu Národního domu, přesná adresa zůstává neověřena.
+
+
+## Další koncerty doplněné z vlastního archivu
+
+### e000358E – Plexis, 7. 5. 2011, Stoun, Frýdek-Místek
+- Vlastní archiv Mletého Standardu uvádí „s Plexis ve Stounu!!!!“, což potvrzuje společné vystoupení.
+- Místo propojeno s existujícím `v000107S` Stoun.
+
+### e000359E – FM OPEN FEST, 16. 6. 2012, Sokolík, Frýdek-Místek
+- Archiv výslovně potvrzuje účast formulací „16.6. jsme zahráli“.
+- Kapela retrospektivně uvádí přibližně čtyři posluchače.
+- Místo propojeno s existujícím `v000135S` Sokolík.
+
+### Neuzavřené stopy
+- 5. 11. 2011 – BÁJEČNÝ SVĚT, Lubina ve Frenštátě pod Radhoštěm: položka je v archivu kapely, ale vyjmenovaný line-up uvádí Spínací špendlík, The Snopl, The Crooked Beats a Black and Blue; Mletý Standard výslovně nejmenuje. Zatím není založen jako potvrzená účast.
+- 23. 6. 2012 – 3. Rockový Lesní fest: archiv uvádí akci a místo (Lesní restaurace, Frýdek-Místek), ale text nepotvrzuje výslovně, že Mletý Standard vystoupil. Zatím pouze stopa k ověření.
+- HRB Vizovice 2011: archivní nadpis uvádí 2. 7. 2011, ale popis zmiňuje pátek a sobotu 22.–23. 7. 2011. Datum zůstává rozporné a event nezakládám.
