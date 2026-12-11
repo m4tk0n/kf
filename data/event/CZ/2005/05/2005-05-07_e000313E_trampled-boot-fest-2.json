@@ -5,7 +5,7 @@
   "datum_do": "2005-05-07",
   "country": "CZ",
   "city": "Velká Bíteš",
-  "venue_id": null,
+  "venue_id": "v000144K",
   "band_ids": [
     "b000070A"
   ],
@@ -40,6 +40,12 @@
     },
     "/band_ids": {
       "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
       "source_ids": [
         "S1"
       ]
