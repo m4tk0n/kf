@@ -94,3 +94,10 @@ Archivní seznamy kapel jsou užitečné retrospektivní doklady, ale line-upy o
 - `e000344E` – 21. 4. 2007, Uherské Hradiště (přesné venue neuvedeno). PUNKGEN uvádí Ex Tip, Do řady!, Havárie, Aqva Silentia a Žádna špína. Také zde jde o archivní stopu bez dalšího potvrzení.
 - Zdroj obou stop: https://punkgen.sk/koncerty.php?year=2007 (položky 27. 1. a 21. 4. 2007).
 - Při vyhledávání variant názvu je nutné zahrnovat „Aqua Silentia“ vedle „Aqva Silentia“; samotná pravopisná varianta však bez kontextu nestačí k automatickému sloučení jiných kapel.
+
+
+## Nově doložený festival – Underground Fest V (2008)
+- `e000345E` – Underground Fest V, 20.–21. 6. 2008, Amfiteáter, Martin (Slovensko). Aqva Silentia je uvedena v line-upu.
+- Dva nezávislé dobové/archivní záznamy: oznámení FOBIAZINE https://www.fobiazine.net/news_detail/2974/underground-fest-v a ročníkový archiv PUNKGEN https://punkgen.sk/koncerty.php?year=2008.
+- Přesný den vystoupení Aqva Silentia není uveden; event je veden v rozsahu festivalu 20.–21. 6. 2008. Použito již existující venue `v000043A` Amfiteáter Martin.
+- Line-up je rozsáhlý; zatím je v `band_ids` propojena cílová kapela Aqva Silentia. Další kapely doplňovat až po ověření jejich identit a existujících ID.
