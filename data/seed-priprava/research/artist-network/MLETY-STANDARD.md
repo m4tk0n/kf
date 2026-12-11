@@ -185,3 +185,20 @@ Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu 
 - e000376E – 20. 9. 2008 – U Arnošta; vystoupení s formací Zelené zlato.
 
 Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely. U Sweetsen Fest 007 je doloženo datum, nikoli konkrétní stage; u Odhalení Občana je uvedeno pouze veřejné prostranství před 4. ZŠ; u MT klubu a Arnošta zůstává venue_id null, protože přesná katalogová identita místa nebyla ověřena. U názvu Kubův koncert rokenrol je zachována nejistota samotného archivu („asi jmenovala“).
+
+
+## Doplnění roku 2009
+
+### e000377E – Stoun Fest – Najzar + hosté, 14. 3. 2009
+- Vlastní archiv uvádí line-up Najzar, Next Page (SK), Mletý Standard a Nulová tolerance.
+- Místo propojeno s existujícím `v000107S` Stoun.
+
+### e000378E – Lesní PUnK 2009, 3.–4. 7. 2009, Dřeveš
+- Archiv Mletého Standardu uvádí 3. 7. 2009; archiv jiné účinkující kapely Mentálně narušená moucha uvádí Lesní punk v Dřeveši na ranči u Pecy dne 4. 7. 2009.
+- Archiv pořadatele charakterizuje ročník LP2009 jako první dvoudenní ročník. Událost je proto vedena rozsahem 3.–4. 7. 2009; přesný den vystoupení Mletého Standardu není určen.
+- Venue ID zatím null; ranč u Pecy není jednoznačně identifikován v katalogu míst.
+
+### Další kontrola archivu
+- 15. 5. 2009 – O’piči fest: vlastní archiv uvádí line-up Zatracená generace, The Pierrots a The Neunikneš; Mletý Standard není v line-upu jmenován, proto mu účast nepřipisuji.
+- 24. 4. 2009 – fest PUNK fest, Hard Café Karviná: uvedený line-up The Snopl, Porucha ucha, Zatracená generace a Neznalost Neomlouvá; Mletý Standard není uveden.
+- 3. 7. 2009 Lesní PUnK a 4. 7. 2009 Lesní punk jsou sloučeny do jediného festivalového rozsahu 3.–4. 7., nikoli do dvou samostatných eventů.
