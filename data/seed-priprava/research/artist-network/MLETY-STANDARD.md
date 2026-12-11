@@ -243,3 +243,26 @@ Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely.
 - Scéna byla v areálu stadionu TJ Slezan; propojeno s existujícím `v000157S`.
 - Zdroj: https://www.frydekmistek.cz/zname-kompletni-program-sweetsen-festu/
 - Pozor: článek zveřejňuje program před konáním; faktické odehrání zatím není doloženo následným reportem.
+
+
+## Koncertní programy 2015–2017
+
+### e000384E – Pivohraní 2015, 8. 8. 2015, Park pod zámkem
+- Městský článek z 4. 8. 2015 oznamuje sobotní akci 8. 8. 2015 a program: Slepí křováci (14:30–15:30), Mletý Standard (15:55–16:55), Prouza (17:20–18:20), Echt! (18:45–19:45), Tony Ducháček & Garage (20:10–21:10), Sto zvířat (21:35–22:35).
+- Přesné vymezení plochy Parku pod zámkem a katalogové venue nejsou ověřeny; venue_id null.
+- Zdroj: https://www.frydekmistek.cz/mesto-laka-v-sobotu-na-pivohrani/
+- Programové oznámení, nikoli následné potvrzení odehrání.
+
+### e000385E – Sweetsen Fest 2016, 25. 6. 2016, Pod Svícnem Stage
+- Městský zpravodaj uvádí Mletý Standard v sobotu 25. 6. 2016, 15:30–16:10.
+- Kompletní line-up Pod Svícnem Stage: Attack!Co., Fell on Mad Days, Mletý Standard, Trochumoc, Zpocený Voko, Bad Joker's Cream, Coin, Downbelow, David Stypka & Bandjeez, Hell Paso.
+- Scéna v areálu stadionu TJ Slezan; venue `v000157S`.
+- Zdroj: https://www.frydekmistek.cz/wp-content/uploads/2022/05/1466012404-fm-zpravodaj-11-16-net.pdf#page=8
+- Předběžný program; samostatný důkaz faktického odehrání zatím není připojen.
+
+### e000386E – Sweetsen Fest 2017, 24. 6. 2017, Pavlač Šapitó
+- Oficiální městský program uvádí Mletý Standard v sobotu 24. 6. 2017, 18:10–18:50.
+- Kompletní line-up Pavlač Šapitó: Fell on Mad Days, Mletý Standard, Chessneck, Mayfly, Kazachstán, Black and Blue.
+- Scéna v areálu stadionu TJ Slezan; venue `v000157S`.
+- Zdroj: https://www.frydekmistek.cz/nejvetsi-scena-v-historii-sweetsen-festu-zustane-zahalena-tajemstvim/
+- Předběžný program; samostatný důkaz faktického odehrání zatím není připojen.
