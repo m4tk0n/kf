@@ -1,0 +1,92 @@
+{
+  "id": "e000305E",
+  "name": "Aqva Silentia – 15 let proti zkáze tour – Sokolík",
+  "datum_od": "2010-04-24",
+  "datum_do": "2010-04-24",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A",
+    "b000072V",
+    "b000240V"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR 2010",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=10880",
+      "accessed_at": "2026-12-11",
+      "type": "event_listing",
+      "notes": "Oznámení uvádí klub Sokolík, Frýdek-Místek, začátek 19:00 a vstupné 80 Kč; v komentáři pořadatel doplnil Criminal Mind z Bristolu jako anglického hosta a avizoval šest kapel. Line-up: Aqva Silentia, Neznalost Neomlouvá, Spínací špendlík, Vision Days, Vysoké Napětí, Criminal Mind (Bristol, UK)."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-04-24",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oznámení uvádí klub Sokolík, Frýdek-Místek, začátek 19:00 a vstupné 80 Kč; v komentáři pořadatel doplnil Criminal Mind z Bristolu jako anglického hosta a avizoval šest kapel."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
