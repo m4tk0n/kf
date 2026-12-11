@@ -1,0 +1,127 @@
+{
+  "id": "e000391E",
+  "name": "Sweetsen Fest 2018 – Pavlač Šapitó",
+  "datum_od": "2018-06-23",
+  "datum_do": "2018-06-23",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000157S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Moonshye",
+      "band_id": null,
+      "time_start": "17:00",
+      "time_end": "17:40"
+    },
+    {
+      "name": "Attack.Co",
+      "band_id": null,
+      "time_start": "18:10",
+      "time_end": "18:50"
+    },
+    {
+      "name": "Pleasure Without Problems",
+      "band_id": null,
+      "time_start": "19:20",
+      "time_end": "20:10"
+    },
+    {
+      "name": "Trochumoc",
+      "band_id": null,
+      "time_start": "20:40",
+      "time_end": "21:40"
+    },
+    {
+      "name": "Chessneck",
+      "band_id": null,
+      "time_start": "22:10",
+      "time_end": "23:10"
+    },
+    {
+      "name": "Mletý Standard",
+      "band_id": "b000334M",
+      "time_start": "23:40",
+      "time_end": "00:40"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "SWEETSEN FEST už ve středu na Olešné",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/sweetsen-fest-uz-ve-stredu-na-olesne/",
+      "accessed_at": "2026-12-11",
+      "type": "official_festival_program",
+      "notes": "Oficiální městský program uvádí Mletý Standard v sobotu 23. 6. 2018 na Pavlač Šapitó v čase 23:40–00:40. Kompletní line-up této scény v sobotu: Moonshye 17:00–17:40, Attack.Co 18:10–18:50, Pleasure Without Problems 19:20–20:10, Trochumoc 20:40–21:40, Chessneck 22:10–23:10, Mletý Standard 23:40–00:40. Předběžný program, nikoli samostatný důkaz faktického odehrání."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2018-06-23",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a čas programu Mletého Standardu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Oficiální městský program uvádí Mletý Standard v sobotu 23. 6. 2018 na Pavlač Šapitó v čase 23:40–00:40. Kompletní line-up této scény v sobotu: Moonshye 17:00–17:40, Attack.Co 18:10–18:50, Pleasure Without Problems 19:20–20:10, Trochumoc 20:40–21:40, Chessneck 22:10–23:10, Mletý Standard 23:40–00:40. Předběžný program, nikoli samostatný důkaz faktického odehrání."
+}
