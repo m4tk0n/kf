@@ -1,0 +1,88 @@
+{
+  "id": "e000345E",
+  "name": "Underground Fest V",
+  "datum_od": "2008-06-20",
+  "datum_do": "2008-06-21",
+  "country": "SK",
+  "city": "Martin",
+  "venue_id": "v000043A",
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "UNDERGROUND fest V.",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
+      "accessed_at": "2026-12-11",
+      "type": "festival_announcement",
+      "notes": "Oznámení uvádí 20.–21. 6. 2008, Amfiteáter Martin a rozsáhlý line-up včetně AQVA SILENTIA. Zdroj nedává jednotlivým kapelám přesný den vystoupení."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-11",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí Underground Fest v Martině 20.–21. 6. 2008 a Aqva silentia v line-upu. Potvrzuje festivalový rozsah a účast v programu, nikoli konkrétní den vystoupení."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-06-20",
+      "precision": "range",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Festival se konal 20.–21. 6. 2008; den vystoupení Aqva Silentia není určen."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
