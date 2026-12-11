@@ -1,0 +1,90 @@
+{
+  "id": "e000372E",
+  "name": "Narozeniny MT klubu",
+  "datum_od": "2008-03-01",
+  "datum_do": "2008-03-01",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": null,
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv výslovně potvrzuje vystoupení v klubu MT u příležitosti jeho narozenin; před Mletým Standardem vystoupila Líheň. Přesná identifikace a adresa klubu není ověřena."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-03-01",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum uvedeno v koncertním archivu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    }
+  },
+  "notes": "Archiv výslovně potvrzuje vystoupení v klubu MT u příležitosti jeho narozenin; před Mletým Standardem vystoupila Líheň. Přesná identifikace a adresa klubu není ověřena. Ostatní kapely zatím nejsou propojeny s katalogovými ID, dokud nebude ověřena jejich identita."
+}
