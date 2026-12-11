@@ -1,0 +1,83 @@
+{
+  "id": "e000380E",
+  "name": "Sweetsen Fest 2013 – Pod Svícnem Stage",
+  "datum_od": "2013-06-29",
+  "datum_do": "2013-06-29",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000157S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sweetsen fest a Frýdek-Místek 10 let spolu",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/sweetsen-fest-a-frydek-mistek-10-let-spolu/",
+      "accessed_at": "2026-12-11",
+      "type": "event_program",
+      "notes": "Dobový městský program uvádí Mletý Standard v sobotu 29. 6. 2013 na Pod Svícnem Stage v čase 17:35–18:20. Jde o předem zveřejněný program; samostatný doklad faktického odehrání zatím není nalezen."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2013-06-29",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a účast uvedeny v dobovém programu zveřejněném před akcí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Dobový městský program uvádí Mletý Standard v sobotu 29. 6. 2013 na Pod Svícnem Stage v čase 17:35–18:20. Jde o předem zveřejněný program; samostatný doklad faktického odehrání zatím není nalezen."
+}
