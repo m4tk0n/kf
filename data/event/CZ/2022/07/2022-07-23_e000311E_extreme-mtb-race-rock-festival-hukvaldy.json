@@ -1,0 +1,91 @@
+{
+  "id": "e000311E",
+  "name": "Extreme MTB Race, Pumptrack Race & Rock Festival – Hukvaldy",
+  "datum_od": "2022-07-23",
+  "datum_do": "2022-07-23",
+  "country": "CZ",
+  "city": "Hukvaldy",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A",
+    "b000278D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "EXTREME MTB RACE, PUMPTRACK RACE & ROCK FESTIVAL – Hukvaldy 23. července 2022",
+      "publisher": "KTK Studio",
+      "url": "https://ktkstudio.cz/ve-zkratce/22-7-2022/",
+      "accessed_at": "2026-12-11",
+      "type": "event_listing",
+      "notes": "Program uvádí 23. 7. 2022 v areálu Bikeparku Hukvaldy a hospůdky Koupaliště Hukvaldy. Večerní hudební program uvádí Degradaci a Aqva Silentia s přesnými časy. Line-up: Degradace (17:30–18:20), Aqva Silentia (18:50–19:40), Critical Acclaim, Hell Paso, Bikkinyshop, Nomura; special guest Neklan (křest knihy)."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2022-07-23",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Program uvádí 23. 7. 2022 v areálu Bikeparku Hukvaldy a hospůdky Koupaliště Hukvaldy. Večerní hudební program uvádí Degradaci a Aqva Silentia s přesnými časy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
