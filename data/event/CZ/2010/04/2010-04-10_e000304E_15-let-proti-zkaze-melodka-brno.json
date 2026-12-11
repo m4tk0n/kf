@@ -5,7 +5,7 @@
   "datum_do": "2010-04-10",
   "country": "CZ",
   "city": "Brno",
-  "venue_id": null,
+  "venue_id": "v000136M",
   "band_ids": [
     "b000070A",
     "b000111Z",
@@ -69,8 +69,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": false,
