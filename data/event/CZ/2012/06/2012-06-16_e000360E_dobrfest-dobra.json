@@ -1,0 +1,81 @@
+{
+  "id": "e000360E",
+  "name": "DOBRfest 2012",
+  "datum_od": "2012-06-16",
+  "datum_do": "2012-06-16",
+  "country": "CZ",
+  "city": "Dobrá",
+  "venue_id": null,
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Doberské listy 6/2012 – DOBRfest opět slavil úspěch",
+      "publisher": "Obec Dobrá",
+      "url": "https://www.dobra.cz/files/doberske-listy/1206.pdf#page=22",
+      "accessed_at": "2026-12-11",
+      "type": "municipal_event_report",
+      "notes": "Dobový obecní zpravodaj uvádí, že třetí ročník DOBRfestu proběhl v sobotu 16. 6. 2012. V reportáži výslovně píše, že Mletý Standard vystoupil místo plánované kapely Jakoby Nic. Následovaly The Lights Of Reims, Trochumoc, Rusty Fox a Bidon."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2012-06-16",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum konání třetího ročníku DOBRfestu výslovně uvedeno v obecním zpravodaji."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Třetí ročník festivalu amatérských kapel DOBRfest. Mletý Standard podle dobového obecního zpravodaje nahradil původně plánovanou kapelu Jakoby Nic. Další program: Final Destiny, The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Přesné místo konání v obci Dobrá nebylo v použitém článku jednoznačně pojmenováno, venue_id zůstává null. POZOR: tentýž den vlastní archiv Mletého Standardu uvádí také jeho vystoupení na FM OPEN FEST v Sokolíku ve Frýdku-Místku. Obě tvrzení jsou zachována jako souběžné zdrojové údaje; není zatím jasné, zda kapela zvládla obě akce, nebo zda je v jednom zdroji chyba."
+}
