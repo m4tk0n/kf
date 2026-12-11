@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Vlastní retrospektivní koncertní archiv kapely uvádí konkrétní datum, akci a místo; text potvrzuje účast Mletého Standardu. Archiv výslovně uvádí „16.6. jsme zahráli“ na Open Festu v Sokolíku. Kapela dodává, že hrála pro přibližně čtyři fanoušky."
+    },
+    {
+      "id": "S2",
+      "title": "Doberské listy 6/2012 – DOBRfest opět slavil úspěch",
+      "publisher": "Obec Dobrá",
+      "url": "https://www.dobra.cz/files/doberske-listy/1206.pdf#page=22",
+      "accessed_at": "2026-12-11",
+      "type": "municipal_event_report",
+      "notes": "Nezávislý dobový zdroj uvádí, že Mletý Standard vystoupil na DOBRfestu 16. 6. 2012. Tento údaj je ve stejný den v rozporu s vlastním archivem kapely, který uvádí FM OPEN FEST v Sokolíku. Zdroj přidán kvůli evidenci časového konfliktu, nikoli jako potvrzení FM OPEN FEST."
     }
   ],
   "date_claims": [
@@ -77,7 +86,14 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   },
-  "notes": "Archiv výslovně uvádí „16.6. jsme zahráli“ na Open Festu v Sokolíku. Kapela dodává, že hrála pro přibližně čtyři fanoušky."
+  "notes": "Archiv výslovně uvádí „16.6. jsme zahráli“ na Open Festu v Sokolíku. Kapela dodává, že hrála pro přibližně čtyři fanoušky. Dodatečně nalezený dobový obecní zpravodaj obce Dobrá potvrzuje vystoupení Mletého Standardu na DOBRfestu téhož dne 16. 6. 2012. Vzniká tedy časový/účastnický konflikt dvou akcí: FM OPEN FEST v Sokolíku a DOBRfest v Dobré. Zatím nelze rozhodnout, zda kapela vystoupila na obou, nebo je jeden záznam chybný."
 }
