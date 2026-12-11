@@ -112,3 +112,9 @@ Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu 
 - Doplněn `b000334M` Mletý Standard do již existujícího festivalového eventu, který už obsahoval Aqva Silentia.
 - Vlastní archiv kapely uvádí konkrétně 4. 7. 2008, zatímco městský zpravodaj vymezuje festival na 4.–5. 7. 2008 a neuvádí denní slot Mletého Standardu. Event proto zůstává v rozsahu celého festivalu.
 - Zdroj: https://mletystandard.cz/akce-vsechny/ ; https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-6-2008.pdf#page=12
+
+
+### e000357E – F-M bez KSČ, 2. 10. 2010, zahrada Národního domu, Frýdek-Místek
+- Vlastní archiv Mletého Standardu výslovně uvádí, že kapela na akci vystoupila („jsme volili spolu s“).
+- Další uvedení účinkující: René Souček, The Cornflakes, RK130, David Stypka, Downbelow, Lenka Dusilová a Jakub Tichý.
+- Místo propojeno s existujícím `v000155N` Národní dům. Archiv specifikuje zahradu Národního domu, přesná adresa zůstává neověřena.
