@@ -122,3 +122,10 @@ Archivní seznamy kapel jsou užitečné retrospektivní doklady, ale line-upy o
 - 2010: tři položky – 13. 3. Chlív (`e000346E`), 26. 3. Motorhouse (`e000347E`) a 13. 11. Chlív (`e000308E`). Všechny jsou již v databázi.
 - Důležitá oprava jistoty: archiv Vysokého Napětí výslovně uvádí Aqva Silentia na 10. 4. 2010 v Melodce (Brno). U eventu `e000304E` byl proto přidán druhý zdroj a účast kapely změněna z částečně doložené na ověřenou.
 - Tato kontrola pokrývá pouze konkrétní ročníkové archivy PUNKGEN; nepředstavuje důkaz, že mimo ně další koncerty neexistovaly.
+
+
+## Související koncertní síť – Sokolík 26. 4. 2008
+- `e000351E` – Nebe & Dudy Fest, 26. 4. 2008, Sokolík, Frýdek-Místek. Retrospektivní archiv Mletého Standardu výslovně potvrzuje konání a line-up Zvrácené umění, Mletý Standard, Zatracená generace, Vysoké Napětí, Volant a Raincoat 34. Archiv Vysokého Napětí nezávisle uvádí stejné datum a místo.
+- Záznam je přidán jako související událost koncertní sítě Vysokého Napětí; **Aqva Silentia na tomto line-upu doložena není** a není propojena.
+- U `e000335E` (25. 4. 2008, Tančírna, Ostrava) byla opravena kontrola `/band_ids`: archiv Volantu výslovně uvádí Aqva Silentia, takže účast kapely je nyní označena jako ověřená.
+- Zdrojové archivy: https://mletystandard.cz/akce-vsechny/ ; https://www.vysokenapeti.cz/koncerty ; https://www.volant.cz/konc_main.php?year=2008
