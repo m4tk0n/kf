@@ -98,3 +98,17 @@ Poznámka: tento výpis je rešeršní extrakt z vlastního archivu kapely, niko
 - Zdroj k dnešní provozovně: https://www.hospodaumane.cz/
 
 Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu účinkující kapely. Spoluúčinkující jsou uvedeni v poznámkách, nikoli v `band_ids`, dokud nebudou spolehlivě identifikováni v katalogu.
+
+
+## Další koncertní záznamy a propojení
+
+### e000356E – DOUŠI BUŠI, 27. 10. 2007, Sokolík, Frýdek-Místek
+- Vlastní archiv Mletého Standardu výslovně potvrzuje vystoupení na soutěži amatérských skupin.
+- Spoluúčinkující: Zatracená generace, Parkinson a MadFalls.
+- Kapela uvádí konečné 7. místo s 15 hlasy.
+- Místo je propojeno s existujícím `v000135S` (Sokolík). Do `band_ids` je propojen pouze Mletý Standard; ostatní jména čekají na jednoznačné ověření katalogových identit.
+
+### e000342E – Sweet-sen fest 008, 4.–5. 7. 2008
+- Doplněn `b000334M` Mletý Standard do již existujícího festivalového eventu, který už obsahoval Aqva Silentia.
+- Vlastní archiv kapely uvádí konkrétně 4. 7. 2008, zatímco městský zpravodaj vymezuje festival na 4.–5. 7. 2008 a neuvádí denní slot Mletého Standardu. Event proto zůstává v rozsahu celého festivalu.
+- Zdroj: https://mletystandard.cz/akce-vsechny/ ; https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-6-2008.pdf#page=12
