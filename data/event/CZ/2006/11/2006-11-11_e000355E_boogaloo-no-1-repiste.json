@@ -1,0 +1,81 @@
+{
+  "id": "e000355E",
+  "name": "BOOGALOO No. 1",
+  "datum_od": "2006-11-11",
+  "datum_do": "2006-11-11",
+  "country": "CZ",
+  "city": "Řepiště",
+  "venue_id": null,
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Retrospektivní vlastní archiv kapely uvádí konkrétní datum, název akce, místo a spoluúčinkující. Záznam je formulován jako uskutečněná účast kapely. Line-up dle archivu: Fecal Matters, Zatracená generace, Crooked Beats, Myšlenková Křeč, Mletý Standard, Nirvana revival. Místo je uvedeno pouze jako U Máně, Řepiště, bez potvrzené přesné adresy historického sálu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2006-11-11",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum uvedeno v retrospektivním archivu účinkující kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Archiv Mletého Standardu uvádí akci U Máně v Řepištích. Současný oficiální web restaurace U Máně potvrzuje existenci provozovny na adrese Mírová 49, ale neprokazuje, že jde o totožný historický koncertní prostor z roku 2006. Z bezpečnostních důvodů není přiřazeno venue_id."
+}
