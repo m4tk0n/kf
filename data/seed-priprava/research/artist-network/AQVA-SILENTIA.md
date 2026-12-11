@@ -87,3 +87,10 @@ Archivní seznamy kapel jsou užitečné retrospektivní doklady, ale line-upy o
 - Pokračovat v systematickém procházení dobových městských zpravodajů Frýdku-Místku za roky 2007–2010, zejména rubriky kultura a klub Sokolík.
 - Prověřit, zda existuje report nebo fotogalerie koncertu Znouzectnost + Aqva Silentia + The Perdition dne 7. 3. 2009.
 - Vyhledávat další koncertní stopy Aqva Silentia v letech 2007–2009 mimo již evidované akce Oakfest 2009, Sweet-sen fest 2008 a Punk Picnic 45.
+
+
+## Nové archivní stopy – koncertní rok 2007
+- `e000343E` – 27. 1. 2007, Klub Mír, Uherské Hradiště. PUNKGEN uvádí Zeměžluč, „Aqua silentia“, Ilegality, Ne!budeme a Street Spirit. Záznam je zatím veden jako archivní stopa, nikoli nezávisle potvrzené uskutečnění. Venue propojeno s existujícím záznamem `v000113M`.
+- `e000344E` – 21. 4. 2007, Uherské Hradiště (přesné venue neuvedeno). PUNKGEN uvádí Ex Tip, Do řady!, Havárie, Aqva Silentia a Žádna špína. Také zde jde o archivní stopu bez dalšího potvrzení.
+- Zdroj obou stop: https://punkgen.sk/koncerty.php?year=2007 (položky 27. 1. a 21. 4. 2007).
+- Při vyhledávání variant názvu je nutné zahrnovat „Aqua Silentia“ vedle „Aqva Silentia“; samotná pravopisná varianta však bez kontextu nestačí k automatickému sloučení jiných kapel.
