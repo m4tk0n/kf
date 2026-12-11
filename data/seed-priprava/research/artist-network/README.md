@@ -3128,3 +3128,58 @@ Toto je pouze začátek převodu kompletního koncertního seznamu Zóny A. Dal�
 - Indexové JSON soubory: 94.
 - Kontrola cest a identifikátorů: všechny entity mají úplné ID ve tvaru prefix + šest číslic + koncový skupinový znak; ID jsou jedinečná.
 - Čítače v `data/counters.json` odpovídají počtu skutečných souborů.
+
+
+---
+
+## Aqva Silentia – koncertní síť a navazující kapely
+Updated: 2026-12-11
+
+### Newly catalogued event records
+The following event JSON records were created and linked to venue records. The event index files and counters were updated. The venue IDs below are new catalog entries; address-level verification remains open where the source only names a venue.
+
+| Event ID | Date | Event / venue | City | Evidence |
+|---|---|---|---|---|
+| e000303E | 2006-07-01 | Detonator 7 / Areál Sokolík | Frýdek-Místek | Municipal festival poster; Aqva Silentia 20:15–21:15 |
+| e000304E | 2010-04-10 | 15 let proti zkáze tour / Melodka | Brno | Punk.cz listing; lineup includes Zeměžluč, Vysoké Napětí, Bumbala; Aqva's role in this particular listing needs a cross-check |
+| e000305E | 2010-04-24 | 15 let proti zkáze tour / Sokolík | Frýdek-Místek | Punk.cz listing and organizer comment; Aqva Silentia, Neznalost Neomlouvá, Spínací špendlík, Vision Days, Vysoké Napětí, Criminal Mind |
+| e000306E | 2010-09-17 | Aqva Silentia naposledy v Praze / Klub 007 Strahov | Praha | Punk.cz announcement; Aqva Silentia, Spínací špendlík, Družba |
+| e000307E | 2010-09-18 | 15 let tour / Stodola | Kladno | Bandzone concert listing; Aqva Silentia, Spínací špendlík, Soukromey pozemek, Punkus Humbertos |
+| e000308E | 2010-11-13 | Poslední koncert Aqva Silentia / Chlív | Ostrava | Punk.cz announcement and band profile; Aqva Silentia, Hasiaci Prístroj, Zeměžluč, Volant, Mad Pigs, Degradace, Vysoké Napětí |
+| e000309E | 2020-09-25 | Malomocnost prázdnoty, N.V.Ú., Aqva Silentia / Barrák Music Club | Ostrava | Official club programme |
+| e000310E | 2022-07-16 | Cidre Punk Fest vol. 5 / Areál Moštárny | Újezd u Chanovic | Contemporary event report; Piknik, Ty Zmrde!, Problems!, Volant, Nízká úroveň, Aqva Silentia |
+| e000311E | 2022-07-23 | Extreme MTB Race & Rock Festival / Koupaliště Hukvaldy | Hukvaldy | Published timetable; Degradace, Aqva Silentia, Critical Acclaim, Hell Paso, Bikkinyshop, Nomura; special guest Neklan |
+| e000312E | 2022-08-06 | Punk Picnic 15 / Kulturní areál Kamenité | Vyšní Lhoty | Venue archive, event report and band profile; HNF, Davová psychóza, Šanov 1, Hasiaci Prístroj, Nekultura, Aqva Silentia |
+
+### Source URLs
+- Detonator 7 poster: https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2006.pdf#page=15
+- 2010 Melodka: https://www.punk.cz/index.asp?menu=603&record=10490
+- 2010 Sokolík: https://www.punk.cz/index.asp?menu=603&record=10880
+- 2010 Prague 007: https://www.punk.cz/index.asp?menu=3&record=11930
+- 2010 Kladno Stodola: https://bandzone.cz/koncert/54487-kladno-15-let-tour-stodola-punkus-humbertos
+- 2010 Chlív: https://www.punk.cz/index.asp?menu=3&record=12211
+- 2020 Barrák: https://www.barrak-club.cz/cz/program/760-malomocnost-prazdnoty-nvu-aqva-silentia
+- Cidre Punk Fest 2022: https://www.hudebniknihovna.cz/dobra-muzika-nadherne-pocasi-a-skvela-atmosfera-takovy-byl-cidre-punk-fest-vol-5.html
+- Hukvaldy 2022: https://ktkstudio.cz/ve-zkratce/22-7-2022/
+- Punk Picnic 15: https://collaborate.darkzin.cz/mista-cesko/kulturni-areal-kamenite/ and https://www.punkgen.sk/reporty.php?id=740
+
+### Band-network expansion targets
+First-ring performers for recursive concert-history research:
+- Zeměžluč (catalogue ID b000111Z)
+- Vysoké Napětí (b000240V)
+- Vision Days (b000072V)
+- N.V.Ú. (b000318N; check duplicate/alternate IDs in legacy index)
+- Hasiaci Prístroj (b000164H)
+- Davová psychóza (b000046D)
+- Šanov 1 (b000008S)
+- Degradace (b000278D)
+- Znouzectnost (b000014Z)
+- Remaining names to resolve and catalogue: Spínací špendlík, Družba, Bumbala, Neznalost Neomlouvá, Criminal Mind, Soukromey pozemek, Punkus Humbertos, Volant, Mad Pigs, Piknik, Ty Zmrde!, Problems!, Nízká úroveň, Critical Acclaim, Hell Paso, Bikkinyshop, Nomura, Nekultura and HNF.
+
+### Next research queue
+1. Search Aqva Silentia's complete historical concert history, especially 1996–2009, using archived flyers, Bandzone, Punk.cz, local press, venue histories and festival archives. The band profile's claim of more than 200 shows is a major unexplored source trail.
+2. Resolve and catalogue missing band entities and all performer IDs; do not silently omit co-billed artists.
+3. Research the full concert histories of each first-ring band above, then recurse outward through shared lineups up to ten relationship steps.
+4. For each newly discovered event, capture date, city, venue, full lineup, source, status (held/cancelled/announced), and exactness of date. Create event and venue JSON records and update indexes immediately.
+5. Verify the 2010 Melodka relationship: the tour announcement lists Zeměžluč, Vysoké Napětí and Bumbala, while Aqva Silentia is the tour's organizer/host in the text; do not treat Aqva's stage appearance as fully confirmed until corroborated.
+6. Confirm exact venue addresses and source the new venue records; current venue entries preserve the venue names and cities, but address fields remain unknown.
