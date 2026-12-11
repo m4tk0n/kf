@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-11",
       "type": "event_announcement",
       "notes": "Dobové oznámení z 29. 11. 2004 uvádí koncert 11. 12. 2004 v klubu Vagon, Havlíčkův Brod, od 15:00; line-up N.V.Ú., Plus Mínus (SK), Sex Deviants, Gauneři, V.T. Marvin, Aqva Silentia, Houba, Thalidomide, Punk Floid, Zpraku!, Sicherhatesystem, Rude Guerilla, Mimoritmus a Primitiv Plebs. Jde o předběžné oznámení, nikoli následný report; konání zatím není nezávisle potvrzeno."
+    },
+    {
+      "id": "S2",
+      "title": "2004 – Archiv koncertů",
+      "publisher": "Punk Floid",
+      "url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Retrospektivní archiv Punk Floid potvrzuje záznam 11. 12. 2004 Havlíčkův Brod – Vagon – Punkový Rej č. 3 a výslovně uvádí Aqva Silentia v line-upu. Doplňuje Zónu A, Plus Mínus, N.V.Ú., Sex Deviants, Gaunery, Houbu, Zpraku!, Thalidomide, Sicherhatesystem, Rude Guerilla, Primitiv Plebs a Mimoritmus. Konání je tedy doloženo i archivem účinkující kapely, nikoli pouze dobovým oznámením."
     }
   ],
   "date_claims": [
@@ -39,13 +48,15 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_do": {
@@ -73,7 +84,8 @@
     "/band_ids": {
       "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
