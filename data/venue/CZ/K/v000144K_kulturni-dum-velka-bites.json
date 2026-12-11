@@ -1,0 +1,44 @@
+{
+  "id": "v000144K",
+  "name": "Kulturní dům – přísálí",
+  "country": "CZ",
+  "city": "Velká Bíteš",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Přísálí kulturního domu; místo Trampled Boot Fest 2.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zpravodaj města Velká Bíteš – červen 2005",
+      "publisher": "Město Velká Bíteš",
+      "url": "https://old.vbites.cz/images/stories/velkabites/kultura/recenze-klubkultury/zpravodaj-mesta/cerven2005-2.pdf#page=23",
+      "accessed_at": "2026-12-11",
+      "type": "contemporary_report",
+      "notes": "Zpravodaj umisťuje koncert do přísálí kulturního domu."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
