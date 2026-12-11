@@ -167,3 +167,21 @@ Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu 
 - 23. 6. 2012 – 3. Rockový Lesní fest: archiv uvádí datum a Lesní restauraci, ale pouze popis akce („minifestival“), bez výslovného potvrzení účasti Mletého Standardu. Zatím nezaloženo jako potvrzený koncert.
 - 5. 11. 2011 – BÁJEČNÝ SVĚT: archiv uvádí line-up bez Mletého Standardu; jeho účast není doložena.
 - 26. 3. 2011 Pogo punk fest má nezávislou shodu v koncertním archivu kapely Volant, který uvádí Ostravu–Chlív a Spínací špendlík i The Rumones. Zatím bez přímého důkazu skutečného odehrání nad rámec archivů kapel.
+
+
+## Doplnění koncertní historie 2007–2008
+
+- e000365E – 7. 4. 2007 – Raven fest, Sokolík; spoluúčinkující Zatracená generace, Spiritus, Cross of Darkness a Snowblind.
+- e000366E – 21. 4. 2007 – Pouze pro SKLAD 161!, hospoda Lubina, Frenštát pod Radhoštěm; Sheeva Yoga, Ema Camelia, Veto, Kahkashan, Myšlenková Křeč a Raincoat 34.
+- e000367E – 1. 5. 2007 – Odhalení Občana, plácek před 4. ZŠ, Frýdek-Místek; Parkinson, Cod Livers, Existenc, Líheň a Mletý Standard.
+- e000368E – 9. 6. 2007 – Frýdek-Místek sobě, Stoun; Nausea, Cod Livers, Existenc a Mletý Standard.
+- e000369E – 30. 7. 2007 – Sweetsen Fest 007; archiv kapely jej označuje za její první festival, konkrétní stage neurčena.
+- e000370E – 1. 12. 2007 – Možná přijde i Batman, restaurace Lubina; jubilejní desátý koncert kapely.
+- e000371E – 28. 12. 2007 – Music Session Vol.3, Stoun; po boku RK130.
+- e000372E – 1. 3. 2008 – Narozeniny MT klubu; venue zatím neidentifikováno.
+- e000373E – 17. 4. 2008 – Zadarmo stouned & PuNk, Stoun; Zatracená generace a MadFalls.
+- e000374E – 31. 5. 2008 – Kubův koncert rokenrol, Sokolík; název akce v archivu formulován nejistě.
+- e000375E – 23. 8. 2008 – Punk-Rock show, Arnošt; přesné venue ID neurčeno.
+- e000376E – 20. 9. 2008 – U Arnošta; vystoupení s formací Zelené zlato.
+
+Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely. U Sweetsen Fest 007 je doloženo datum, nikoli konkrétní stage; u Odhalení Občana je uvedeno pouze veřejné prostranství před 4. ZŠ; u MT klubu a Arnošta zůstává venue_id null, protože přesná katalogová identita místa nebyla ověřena. U názvu Kubův koncert rokenrol je zachována nejistota samotného archivu („asi jmenovala“).
