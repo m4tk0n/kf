@@ -5,7 +5,7 @@
   "datum_do": "2008-08-09",
   "country": "CZ",
   "city": "Frýdlant nad Ostravicí",
-  "venue_id": null,
+  "venue_id": "v000145D",
   "band_ids": [
     "b000070A",
     "b000278D",
@@ -42,6 +42,12 @@
     },
     "/band_ids": {
       "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
       "source_ids": [
         "S1"
       ]
