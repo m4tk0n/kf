@@ -1,6 +1,6 @@
 # Aqva Silentia – průběžná rešerše
 
-Aktualizováno: 2026-12-11
+Aktualizováno: 2026-12-11 (doplnění archivní a diskografické rešerše)
 
 ## Nově zapsané koncerty (2010)
 
@@ -40,6 +40,12 @@ Aktualizováno: 2026-12-11
 - Archiv Vysokého Napětí uvádí 7. 8. 2010 narozeninovou akci v Hukvaldech s Vysokým Napětím, Degradací, Anti-Covers, Pokustone a Aqva Silentia.
 - Do band_ids je zatím propojena pouze Aqva Silentia; další kapely jsou uvedeny v poznámce zdroje, ale nejsou automaticky přidány jako katalogové entity.
 
+## Další ověření a diskografické poznatky
+- Bandzone profil Aqva Silentia uvádí devět online singlů z roku 2009: Strom, MH, Firma, Lavina, Archa, Nic než marnost, Totální Chaos, Tichá voda a Prasata. Databáze je klasifikuje jako singly; dokud nebude dohledán nosič nebo samostatné vydání, nepřidávat je mezi čtyři doložená studiová alba.
+- Bandzone dále uvádí dvě živé nahrávky z roku 2010: Ulrike Meinhof – live z kamery a Takoví jsme – live z kamery; u obou jde o položky označené jako singl.
+- Komentář kapely na Bandzone z 24. 11. 2015 výslovně děkuje návštěvníkům „sobotního koncertu 14.11.“ a potvrzuje, že výroční koncert proběhl. Tím je posíleno potvrzení uskutečnění eventu e000333E, nikoli však identifikace s benefici z rozhovoru 2020.
+- Archiv Vysokého Napětí potvrzuje e000314E (Punk Picnic 45, 9. 8. 2008, Frýdlant/Detonátor) a uvádí přesný seznam účinkujících: Spínací špendlík, Malignant Tumour, Degradace, Aqva Silentia, Vysoké Napětí a další. V Púchově 17. 5. 2008 je naopak výslovně zrušena účast Vysokého Napětí, nikoli jednoznačně celé akce ani Aqva Silentia.
+
 ## Negativní a nejisté stopy
 - 22. 5. 2010 Rakovník: archiv Vysokého Napětí výslovně označuje plánovanou účast jako „Naše účast zrušena“. Nezakládat jako uskutečněný koncert Aqva Silentia.
 - 17. 5. 2008 Púchov: Načo názov, Aqva Silentia a Vysoké Napětí; archiv výslovně uvádí, že Vysoké Napětí kvůli nemoci nehrálo. Není tím automaticky potvrzeno, zda Aqva Silentia vystoupila; bez dalšího zdroje nezapisovat jako uskutečněný koncert.
@@ -54,6 +60,7 @@ Aktualizováno: 2026-12-11
 
 ## Použité zdroje
 - Vysoké Napětí – koncertní archiv (retrospektivní data 2008–2010): https://www.vysokenapeti.cz/koncerty
+- Bandzone – profil, singly a komentář z 24. 11. 2015: https://bandzone.cz/aqvasilentia
 - Volant – koncertní archiv 2010: https://www.volant.cz/konc_main.php?year=2010
 - AFED – Benefit na squatting (předběžné oznámení): https://afed.cz/text/824/benefit-na-squatting
 - Ostravan – rozhovor s Aqva Silentia, 4. 4. 2020: https://www.ostravan.cz/63538/vyplachu-mozku-je-zapotrebi-celit-tvrdi-clenove-obnovene-punkove-formace-aqva-silentia/
