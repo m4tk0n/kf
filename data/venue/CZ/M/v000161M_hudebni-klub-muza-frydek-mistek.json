@@ -1,0 +1,60 @@
+{
+  "id": "v000161M",
+  "name": "Hudební klub M.U.Z.A.",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Hudební klub M.U.Z.A. ve Frýdku-Místku, uvedený v koncertním archivu Orgasmatronu.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Orgasmatron – koncertní archiv 2010",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/orgasmatron?at=postList&cd=1&np=1",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv koncertů Orgasmatron uvádí 15. 5. 2010 hudební klub M.U.Z.A. ve Frýdku-Místku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
