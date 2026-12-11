@@ -1,0 +1,83 @@
+{
+  "id": "e000381E",
+  "name": "Sweetsen Fest 2014 – Pavlač Šapitó",
+  "datum_od": "2014-06-26",
+  "datum_do": "2014-06-26",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000157S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sweetsen fest začíná ve středu na Slezské",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/sweetsen-fest-zacina-ve-stredu-na-slezske/",
+      "accessed_at": "2026-12-11",
+      "type": "event_program",
+      "notes": "Městský program uvádí Mletý Standard ve čtvrtek 26. 6. 2014 v Pavlač Šapitó v čase 17:55–18:35. Scéna je umístěna na stadionu TJ Slezan. Jde o předem zveřejněný program, nikoli samostatný doklad odehrání."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2014-06-26",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a účast uvedeny v dobovém programu zveřejněném před akcí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Městský program uvádí Mletý Standard ve čtvrtek 26. 6. 2014 v Pavlač Šapitó v čase 17:55–18:35. Scéna je umístěna na stadionu TJ Slezan. Jde o předem zveřejněný program, nikoli samostatný doklad odehrání."
+}
