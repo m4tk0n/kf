@@ -1,0 +1,84 @@
+{
+  "id": "e000342E",
+  "name": "Sweet-sen fest 008",
+  "datum_od": "2008-07-04",
+  "datum_do": "2008-07-05",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000157S",
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zpravodaj města Frýdku-Místku – červen 2008",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-11",
+      "type": "municipal_event_listing",
+      "notes": "Dobový městský zpravodaj oznamuje pátý ročník Sweet-sen festu na pátek 4. a sobotu 5. července 2008 na stadionu a v přilehlých prostorách TJ Slezan ve Frýdku-Místku. Na Pod Svíncem Stage uvádí mimo jiné Aqva Silentia, Downbelow, Tomáš Kočko & Orchestra, Kajkery, Najzar, TUT, Behind the Door, Stone Free, RK 130, Milestones, Líheň, MadFalls, Existenc, Čadi, The Crooked Beats, Webloid a Mletý Standard. Zdroj neuvádí konkrétní den vystoupení Aqva Silentia; datum eventu je proto rozsah celého festivalu 4.–5. 7. 2008."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-07-04",
+      "precision": "range",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Začátek dvoudenního festivalu; zpravodaj uvádí 4. a 5. července. Konkrétní den vystoupení Aqva Silentia není určen."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
