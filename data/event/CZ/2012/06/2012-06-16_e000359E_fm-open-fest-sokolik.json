@@ -1,0 +1,83 @@
+{
+  "id": "e000359E",
+  "name": "FM OPEN FEST",
+  "datum_od": "2012-06-16",
+  "datum_do": "2012-06-16",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000135S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Vlastní retrospektivní koncertní archiv kapely uvádí konkrétní datum, akci a místo; text potvrzuje účast Mletého Standardu. Archiv výslovně uvádí „16.6. jsme zahráli“ na Open Festu v Sokolíku. Kapela dodává, že hrála pro přibližně čtyři fanoušky."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2012-06-16",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum uvedeno v archivu účinkující kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Archiv výslovně uvádí „16.6. jsme zahráli“ na Open Festu v Sokolíku. Kapela dodává, že hrála pro přibližně čtyři fanoušky."
+}
