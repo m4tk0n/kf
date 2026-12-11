@@ -1,0 +1,99 @@
+{
+  "id": "e000351E",
+  "name": "Nebe & Dudy Fest",
+  "datum_od": "2008-04-26",
+  "datum_do": "2008-04-26",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000135S",
+  "band_ids": [
+    "b000240V"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Retrospektivní archiv kapely uvádí 26. 4. 2008 v Sokolíku akci NEBE & DUDY FEST a potvrzuje, že proběhla; uvádí Zvrácené umění, Mletý Standard, Zatracenou generaci, Vysoké napětí, Volant a Raincoat 34."
+    },
+    {
+      "id": "S2",
+      "title": "Koncerty – archiv Vysokého Napětí",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv Vysokého Napětí uvádí 26. 4. 2008 Frýdek-Místek (Sokolík) a potvrzuje účast Vysokého Napětí."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-04-26",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum a místo potvrzují dva koncertní archivy. Retrospektivní archiv Mletého Standardu výslovně popisuje akci jako proběhlou."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  },
+  "notes": "Síťová akce související s koncertním okruhem Vysokého Napětí a Volantu. Aqva Silentia není v dohledaném line-upu uvedena a není k této akci přiřazena. Úplný line-up dle Mletého Standardu: Zvrácené umění, Mletý Standard, Zatracená generace, Vysoké Napětí, Volant, Raincoat 34."
+}
