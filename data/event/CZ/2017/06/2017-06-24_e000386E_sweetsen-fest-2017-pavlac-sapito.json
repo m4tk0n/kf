@@ -1,0 +1,127 @@
+{
+  "id": "e000386E",
+  "name": "Sweetsen Fest 2017 – Pavlač Šapitó",
+  "datum_od": "2017-06-24",
+  "datum_do": "2017-06-24",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000157S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Fell on Mad Days",
+      "band_id": null,
+      "time_start": "17:00",
+      "time_end": "17:40"
+    },
+    {
+      "name": "Mletý Standard",
+      "band_id": "b000334M",
+      "time_start": "18:10",
+      "time_end": "18:50"
+    },
+    {
+      "name": "Chessneck",
+      "band_id": null,
+      "time_start": "19:20",
+      "time_end": "20:10"
+    },
+    {
+      "name": "Mayfly",
+      "band_id": null,
+      "time_start": "20:40",
+      "time_end": "21:40"
+    },
+    {
+      "name": "Kazachstán",
+      "band_id": null,
+      "time_start": "22:10",
+      "time_end": "23:10"
+    },
+    {
+      "name": "Black and Blue",
+      "band_id": null,
+      "time_start": "23:40",
+      "time_end": "00:40"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Největší scéna v historii Sweetsen festu zůstane zahalena tajemstvím",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/nejvetsi-scena-v-historii-sweetsen-festu-zustane-zahalena-tajemstvim/",
+      "accessed_at": "2026-12-11",
+      "type": "official_event_program",
+      "notes": "Oficiální městský program uvádí Mletý Standard v sobotu 24. 6. 2017 na Pavlač Šapitó v areálu stadionu TJ Slezan v čase 18:10–18:50. Kompletní line-up scény: Fell on Mad Days, Mletý Standard, Chessneck, Mayfly, Kazachstán a Black and Blue. Jde o předběžný program, nikoli samostatný doklad faktického odehrání."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2017-06-24",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a čas vystoupení Mletého Standardu v programu akce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Oficiální městský program uvádí Mletý Standard v sobotu 24. 6. 2017 na Pavlač Šapitó v areálu stadionu TJ Slezan v čase 18:10–18:50. Kompletní line-up scény: Fell on Mad Days, Mletý Standard, Chessneck, Mayfly, Kazachstán a Black and Blue. Jde o předběžný program, nikoli samostatný doklad faktického odehrání."
+}
