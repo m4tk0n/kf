@@ -233,3 +233,13 @@ Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely.
 - Místo propojeno s v000135S Sokolík.
 - Záznam je zatím veden jako programově oznámený koncert; zdroj předchází datu akce a nedokládá její faktické odehrání.
 - Zdroj: https://www.nasepraha.cz/jake-koncerty-muzete-ve-frydku-mistku-navstivit/
+
+
+## Doplnění Sweetsen Fest 2015
+
+### e000383E – Sweetsen Fest 2015, 25. 6. 2015, Pavlač Šapitó
+- Oficiální městský program uvádí Mletý Standard ve čtvrtek 25. 6. 2015 v čase 22:05–22:50.
+- Kompletní line-up této scény je zapsán v eventu včetně časů: Všehomír, No Doe, Hell Paso, Die Biene Maja, Positive, Mletý Standard a Jo Riittää!.
+- Scéna byla v areálu stadionu TJ Slezan; propojeno s existujícím `v000157S`.
+- Zdroj: https://www.frydekmistek.cz/zname-kompletni-program-sweetsen-festu/
+- Pozor: článek zveřejňuje program před konáním; faktické odehrání zatím není doloženo následným reportem.
