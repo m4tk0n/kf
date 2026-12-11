@@ -1,0 +1,64 @@
+{
+  "id": "e000349E",
+  "name": "Orgasmatron Rock’n’roll Spring Night",
+  "datum_od": "2010-05-15",
+  "datum_do": "2010-05-15",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Orgasmatron – koncertní archiv 2010",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/orgasmatron?at=postList&cd=1&np=1",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv koncertů Orgasmatron uvádí 15. 5. 2010, Frýdek-Místek, hudební klub M.U.Z.A., Orgasmatron Rock’n’roll Spring Night a účast Aqva Silentia a Bratrovy svatby. Záznam neobsahuje následný report."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-05-15",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum nebo festivalový interval vychází z uvedených zdrojů."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
