@@ -1,0 +1,54 @@
+{
+  "id": "e000320E",
+  "name": "Koncert v Tančírně",
+  "datum_od": "2002-09-14",
+  "datum_do": "2002-09-14",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000150T",
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Totální nasazení – archiv koncertů",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí 2002-09-14, Tančírna, Ostrava. Účinkující dle archivu: Aqva Silentia, Model 77, Šanov."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2002-09-14",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum doloženo archivem koncertů."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
