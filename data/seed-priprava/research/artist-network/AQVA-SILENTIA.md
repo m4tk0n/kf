@@ -112,3 +112,13 @@ Archivní seznamy kapel jsou užitečné retrospektivní doklady, ale line-upy o
 - Poznámka k souběhu: datum 15. 5. 2010 v M.U.Z.A. časově zasahuje do dvoudenního Fulnekfestu. Protože oznámení Fulnekfestu neuvádí den vystoupení Aqva Silentia, jde o nevyřešený časový překryv, nikoli automaticky o rozpor.
 
 - Doplněna samostatná venue pro tři přesně pojmenovaná místa z nových záznamů: `v000159A` Autocamp Jerlochovice (Fulnek), `v000160M` Klub Motorhouse (Český Těšín) a `v000161M` Hudební klub M.U.Z.A. (Frýdek-Místek). Adresy zůstávají neověřené a nejsou domýšleny.
+
+
+## Kontrola úplnosti koncertních archivů PUNKGEN (2007–2010)
+- Prohledány ročníkové archivy PUNKGEN pro 2007, 2008, 2009 a 2010 včetně variant názvu „Aqva silentia“ a „Aqua silentia“.
+- 2007: nalezeny dvě položky již evidované jako `e000343E` (27. 1. Uherské Hradiště) a `e000344E` (21. 4. Uherské Hradiště).
+- 2008: nalezen Underground Fest V, již evidovaný jako `e000345E` (20.–21. 6. Martin). V archivu PUNKGEN nebyla nalezena další položka s názvem kapely.
+- 2009: nalezen Albánský DIY Fest 8, již evidovaný jako `e000350E` (28.–29. 8. Český Těšín). V archivu PUNKGEN nebyla nalezena další položka s názvem kapely.
+- 2010: tři položky – 13. 3. Chlív (`e000346E`), 26. 3. Motorhouse (`e000347E`) a 13. 11. Chlív (`e000308E`). Všechny jsou již v databázi.
+- Důležitá oprava jistoty: archiv Vysokého Napětí výslovně uvádí Aqva Silentia na 10. 4. 2010 v Melodce (Brno). U eventu `e000304E` byl proto přidán druhý zdroj a účast kapely změněna z částečně doložené na ověřenou.
+- Tato kontrola pokrývá pouze konkrétní ročníkové archivy PUNKGEN; nepředstavuje důkaz, že mimo ně další koncerty neexistovaly.
