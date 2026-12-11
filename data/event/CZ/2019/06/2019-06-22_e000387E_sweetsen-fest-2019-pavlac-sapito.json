@@ -1,0 +1,121 @@
+{
+  "id": "e000387E",
+  "name": "Sweetsen Fest 2019 – Pavlač Šapitó",
+  "datum_od": "2019-06-22",
+  "datum_do": "2019-06-22",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000157S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Dead Hornet",
+      "band_id": null,
+      "time_start": "16:50",
+      "time_end": "17:30"
+    },
+    {
+      "name": "432 HZ",
+      "band_id": null,
+      "time_start": "18:20",
+      "time_end": "19:00"
+    },
+    {
+      "name": "Under the Skin",
+      "band_id": null,
+      "time_start": "19:50",
+      "time_end": "20:40"
+    },
+    {
+      "name": "Bad Joker's Cream",
+      "band_id": null,
+      "time_start": "21:40",
+      "time_end": "22:30"
+    },
+    {
+      "name": "Mletý Standard",
+      "band_id": "b000334M",
+      "time_start": "23:30",
+      "time_end": "00:10"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sweetsen Fest 2019 – oficiální program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/08/1560495993_sweetsen_fest.pdf#page=1",
+      "accessed_at": "2026-12-11",
+      "type": "official_festival_program",
+      "notes": "Oficiální festivalový PDF program uvádí Mletý Standard v sobotu 22. 6. 2019 na Pavlač Šapitó v čase 23:30–00:10. Kompletní line-up této scény: Dead Hornet, 432 HZ, Under the Skin, Bad Joker's Cream a Mletý Standard. Scéna se nacházela v areálu stadionu, Frýdek. Jde o předem zveřejněný program; samostatný důkaz faktického odehrání zatím není připojen."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2019-06-22",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Sobotní program Pavlač Šapitó, Mletý Standard 23:30–00:10."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Oficiální festivalový PDF program uvádí Mletý Standard v sobotu 22. 6. 2019 na Pavlač Šapitó v čase 23:30–00:10. Kompletní line-up této scény: Dead Hornet, 432 HZ, Under the Skin, Bad Joker's Cream a Mletý Standard. Scéna se nacházela v areálu stadionu, Frýdek. Jde o předem zveřejněný program; samostatný důkaz faktického odehrání zatím není připojen."
+}
