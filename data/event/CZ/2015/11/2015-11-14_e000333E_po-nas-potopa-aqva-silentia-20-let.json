@@ -1,0 +1,106 @@
+{
+  "id": "e000333E",
+  "name": "Po nás potopa: Aqva Silentia 20 let od vzniku a 5 let od rozpadu",
+  "datum_od": "2015-11-14",
+  "datum_do": "2015-11-14",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000140B",
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie 2015 – Aqva Silentia 20. narozeniny",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/historie/2015",
+      "accessed_at": "2026-12-11",
+      "type": "venue_event_archive",
+      "notes": "Oficiální archiv Barráku uvádí v sobotu 14. 11. 2015 od 19:00 akci AQVA SILENTIA 20. NAROZENINY a line-up Aqva Silentia, Malomocnost prázdnoty, Zeměžluč, Do řady! a A co jako?; místo konání je klub Barrák, Ostrava. Akce je doložena jako uskutečněná položka v archivu historie klubu. Nelze bez dalšího důkazu tvrdit, že šlo o benefiční koncert zmíněný v rozhovoru z roku 2020."
+    },
+    {
+      "id": "S2",
+      "title": "Koncerty & festivaly – listopad 2015",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&mesic=11&rok=2015",
+      "accessed_at": "2026-12-11",
+      "type": "event_listing",
+      "notes": "Nezávislý koncertní přehled uvádí 14. 11. 2015 akci Po nás potopa: Aqva Silentia 20 let od vzniku a 5 let od rozpadu v Ostravě."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2015-11-14",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum potvrzeno oficiálním archivem klubu a přehledem Punk.cz."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
