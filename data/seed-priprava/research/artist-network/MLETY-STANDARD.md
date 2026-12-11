@@ -57,3 +57,24 @@ Poznámka: tento výpis je rešeršní extrakt z vlastního archivu kapely, niko
 - https://mletystandard.cz/me-se-nezbavis/
 - https://mletystandard.cz/akce-vsechny/
 - https://www.punk.cz/index.asp?menu=602&record=5957
+
+
+## Nově ověřené koncerty a chronologie
+
+### e000352E – Rock & Punk, 23. 9. 2006, Sokolík, Frýdek-Místek
+- Vlastní koncertní archiv Mletého Standardu i retrospektivní profil na Punk.cz potvrzují datum, místo a vystoupení kapely.
+- Jde o první veřejný koncert Mletého Standardu podle detailního vyprávění na Punk.cz. Text uvádí přibližně 250 návštěvníků.
+- Vlastní archiv uvádí line-up Mletý Standard, StoneFree, Existenc, Průser doma a Cod Livers; Punk.cz navíc popisuje Myšlenkovou Křeč jako speciálního hosta večera.
+- Event je zapsán jako `e000352E`; katalogově je zatím propojen pouze Mletý Standard.
+
+### e000353E – Sweetsen Fest 010, vystoupení 3. 7. 2010
+- Oficiální dobový program města Frýdku-Místku uvádí Mletý Standard v sobotu 3. 7. 2010 na Pod Svícnem Stage od 13:50 do 14:20.
+- Vlastní archiv kapely uvádí Sweetsen Fest 010 pod datem 2. 7. 2010. Podrobný městský program však jasně řadí její vystoupení do sobotního programu 3. 7.; rozdíl je zachován v poznámkách.
+- Přesná identita/adresa festivalové scény nebyla ověřena, proto `venue_id` zůstává null.
+
+### Chronologická poznámka
+- Punk.cz popisuje také první vystoupení Mletého Standardu v prosinci během soutěže amatérských kapel v Sokolíku, ale v dané pasáži neuvádí rok. Není proto založen samostatný event s domyšleným datem.
+
+## Nové zdroje
+- Punk.cz – historie Mletého Standardu: https://www.punk.cz/index.asp?menu=602&record=5957
+- Městský program Sweetsen Fest 2010: https://www.frydekmistek.cz/jiz-tento-tyden-sweetsen-fest/
