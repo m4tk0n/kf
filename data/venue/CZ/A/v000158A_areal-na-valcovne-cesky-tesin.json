@@ -1,0 +1,60 @@
+{
+  "id": "v000158A",
+  "name": "Areál na Válcovně",
+  "country": "CZ",
+  "city": "Český Těšín",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Festivalový areál na Válcovně v Českém Těšíně, uvedený v archivním programu Albánský DIY Fest 8 (28.–29. 8. 2009). Přesná adresa není doložena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-11",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Albánský DIY Fest 8 v areálu na Válcovně v Českém Těšíně."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
