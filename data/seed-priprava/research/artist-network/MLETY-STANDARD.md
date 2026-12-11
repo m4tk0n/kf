@@ -142,3 +142,28 @@ Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu 
 - Další program podle zpravodaje: Final Destiny, The Lights Of Reims, Trochumoc, Rusty Fox a Bidon.
 - Přesné místo v obci Dobrá není v článku jasně specifikováno; `venue_id` zůstává null.
 - **Časový konflikt:** vlastní archiv Mletého Standardu uvádí na stejný den 16. 6. 2012 také FM OPEN FEST v Sokolíku ve Frýdku-Místku. Obě události jsou zdrojově doložené, ale není zatím jasné, zda kapela hrála na obou, nebo zda je jeden údaj chybný. Konflikt je poznamenán i v `e000359E`; žádný záznam nebyl bez důkazu odstraněn.
+
+
+## Další potvrzené koncerty – březen 2011 až červen 2012
+
+### e000361E – Pogo punk fest, 26. 3. 2011, Klub Chlív, Ostrava
+- Archiv kapely uvádí začátek 20:00 a program Volant, Spínací špendlík, Cocaine Party, Mletý Standard a The Rumones.
+- Venue propojeno s existujícím `v000139C` Klub Chlív.
+
+### e000362E – Punk-rock & HardCore / Benefit pro Revir, 2. 4. 2011, Kyvadlo, Frýdek-Místek
+- Line-up: The Klemones (SK), Tupak Amaru, Mletý Standard, Non Code a The Sin of Lilith.
+- Kyvadlo zatím bez ověřené adresy a bez venue ID.
+
+### e000363E – Bambucha, 15. 10. 2011, Frýdek-Místek
+- Line-up: Trochumoc, Mletý Standard a Líheň.
+- „Bambucha“ je označení prostoru v archivu, ale přesná identita/adresa zatím není potvrzena; venue_id null.
+
+### e000364E – Sweetsen Fest 012, 28. 6. 2012, Šapitó Pavlač, Frýdek-Místek
+- Archiv kapely uvádí vystoupení ve čtvrtek ve 20:00.
+- Katalog festivalů Muzikus vymezuje ročník 2012 na 28.–30. 6. 2012.
+- Šapitó Pavlač zatím není napojeno na katalogové venue.
+
+### Ověřené a neuzavřené stopy
+- 23. 6. 2012 – 3. Rockový Lesní fest: archiv uvádí datum a Lesní restauraci, ale pouze popis akce („minifestival“), bez výslovného potvrzení účasti Mletého Standardu. Zatím nezaloženo jako potvrzený koncert.
+- 5. 11. 2011 – BÁJEČNÝ SVĚT: archiv uvádí line-up bez Mletého Standardu; jeho účast není doložena.
+- 26. 3. 2011 Pogo punk fest má nezávislou shodu v koncertním archivu kapely Volant, který uvádí Ostravu–Chlív a Spínací špendlík i The Rumones. Zatím bez přímého důkazu skutečného odehrání nad rámec archivů kapel.
