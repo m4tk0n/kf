@@ -1,0 +1,92 @@
+{
+  "id": "e000304E",
+  "name": "Aqva Silentia – 15 let proti zkáze tour – Melodka",
+  "datum_od": "2010-04-10",
+  "datum_do": "2010-04-10",
+  "country": "CZ",
+  "city": "Brno",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A",
+    "b000111Z",
+    "b000240V"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR 2010",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=10490",
+      "accessed_at": "2026-12-11",
+      "type": "event_listing",
+      "notes": "Oznámení uvádí 10. 4. 2010, klub Melodka, Brno, začátek 20:00, vstupné 80 Kč; zveřejněné kapely Zeměžluč, Vysoké Napětí a Bumbala. Kontext textu dokládá výroční tour Aqva Silentia, její účast v line-upu je odvozena z pořadatelského oznámení, nikoli výslovného řádku seznamu kapel; označit jako částečně doložené. Line-up: Aqva Silentia (tour pořadatel/účinkující), Zeměžluč, Vysoké Napětí, Bumbala."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-04-10",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oznámení uvádí 10. 4. 2010, klub Melodka, Brno, začátek 20:00, vstupné 80 Kč; zveřejněné kapely Zeměžluč, Vysoké Napětí a Bumbala. Kontext textu dokládá výroční tour Aqva Silentia, její účast v line-upu je odvozena z pořadatelského oznámení, nikoli výslovného řádku seznamu kapel; označit jako částečně doložené."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
