@@ -292,3 +292,27 @@ Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely.
 - Diskografie doložená: `Let's Crush` (singl, 2014), `First Cream` (EP, 2015), `Behind The Mask` (album, 2016), `Perfect Deal` (singl, 2017); pozdější navazující název Joker's IV a album `Pink World` (2023) je zaznamenán jako pokračování, nikoli zpětně přejmenovaný starší koncertní projekt.
 - Propojeno do line-upů `e000381E` (2014), `e000385E` (2016), `e000386E` (2017) a `e000387E` (2019).
 - Zdroje: https://bandzone.cz/badjokers?at=info ; https://czechblade.cz/clanek/2328/bad-joker-s-cream-vratit-rock-do-mladych-dusi/ ; https://www.radiobeat.cz/cs/1/18585/bad-joker-s-cream/ ; https://bandzone.cz/jokersfourband
+
+
+## Koncertní záznamy 2020–2023
+
+### e000388E – Rock Hill, 26. 9. 2020, Ostrava
+- Bandzone eviduje koncert v Rock Hill music club, Ostrava-Hulváky, s Mletým Standardem, Trochumoc, IQ:60 a Lepší Stavy.
+- Záznam uvádí časové okno 07:00–23:55; není doloženo jako skutečný čas vystoupení, proto jednotlivé časy v line-upu zůstávají null.
+- Zdroj: https://bandzone.cz/koncert/512634-2020-09-26-mletystandard-rock-hill-music-club
+- Samostatný report o uskutečnění zatím nenalezen.
+
+### e000389E – Detonator Punk Fest 2022 No. 8, 15.–16. 4. 2022, Zkušebna Art
+- Bandzone uvádí Mletý Standard v pátek 15. 4. 2022 v 15:00–15:45.
+- Kompletní hudební line-up obou dnů zapsán do eventu: Copycats, Mletý Standard, The Neunikneš, Backfliping Dog, Raise Your Middle Finger, Degradace, Do řady!, Znouzectnost, Tragedis, Positive; druhý den Dáša Fon Fľaša, Zlomená Játra, Nitrocel, IQ:60, Vysoké Napětí, Zeměžluč, !V.V.Ú., Vision Days, P.U.M a Hobití Noha.
+- Literární pásmo a jeho účinkující jsou popsáni v poznámce, nikoli zaměňováni za kapely.
+- Venue propojeno s `v000080Z` Zkušebna Art.
+- Zdroj: https://bandzone.cz/koncert/522502-frydek-mistek-zkusebna-art-detonator-punk-fest
+- Jde o zveřejněný koncertní listing, nikoli nezávislý report po akci.
+
+### e000390E – Sweetsen Fest 2023, 16. 6. 2023, U Arnošta Stage
+- Archiv programu U Arnošta uvádí Mletý Standard v pátek 16. 6. 2023, 17:00–17:50.
+- Line-up této scény: Mletý Standard, CI3, Rybí Kino, René Souček Trio a Marxova tchýně.
+- Záznam pokrývá jen U Arnošta Stage, nikoli celý festival.
+- Zdroj: https://uarnosta.cz/program.htm
+- Programový archiv pořadatele; samostatný report faktického odehrání jednotlivých setů zatím chybí.
