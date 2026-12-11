@@ -1,0 +1,81 @@
+{
+  "id": "e000346E",
+  "name": "Koncert Aqva Silentia – Chlív",
+  "datum_od": "2010-03-13",
+  "datum_do": "2010-03-13",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000139C",
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-11",
+      "type": "concert_archive",
+      "notes": "Archivní/programový záznam uvádí kapelu v line-upu. Bez následného reportu není samotný archivní zápis důkazem, že se akce skutečně uskutečnila. Uvádí The Kľemones, Disident, Aqva Silentia a Snadné pohyby."
+    },
+    {
+      "id": "S2",
+      "title": "Plakát – The Kľemones, Disident, Aqva Silentia, Snadné pohyby",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/plagaty/stihackyos.jpg",
+      "accessed_at": "2026-12-11",
+      "type": "concert_poster",
+      "notes": "Plakát uvádí 13. 3. 2010, Ostrava-Poruba, Chlív a všechny čtyři kapely."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-03-13",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum nebo festivalový interval vychází z uvedených zdrojů."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
