@@ -1,0 +1,59 @@
+# Mletý Standard – průběžná rešerše
+
+Aktualizováno: 2026-12-11
+
+## Identita kapely
+- ID: `b000334M`
+- Název: Mletý Standard
+- Původ: Frýdek-Místek, Česká republika.
+- Žánr: punk-rock’n’roll; kapela sama používá žertovné označení „břídil rock“.
+- Počátky: vlastní historie říká „snad v roce 2003“; Punk.cz uvádí založení 2003. Rok 2003 je proto evidován jako doložený rok založení, ale s vědomím, že vlastní retrospektiva je formulována nejistě.
+- Oficiální web: https://mletystandard.cz/
+- Kontakt: bridilrock@seznam.cz
+
+## Sestava
+- Aktuálně uvedená na oficiálním webu: Killbilly (kytara, zpěv), Wild_A (kytara), Vajec (basa, zpěv), Marek (bicí).
+- Tomáš je uveden jako náhradník pro basu/kytaru; Laďa jako bývalý člen.
+- Starší profil Punk.cz uvádí jiná dobová jména: Pospec, Wilda, Lucky, Láďa. Neslučovat automaticky s novější sestavou.
+
+## Diskografie
+| Rok | Název | Typ | Formát |
+|---|---|---|---|
+| 2008 | Demo I. | demo | neuveden |
+| 2010 | Mě se nezbavíš | album | neuveden |
+
+Obě položky mají samostatné stránky na oficiálním webu s rokem a seznamem skladeb. Fyzický nosič není na stránkách výslovně určen; formát zůstává null.
+
+## Koncertní archiv – ověřené stopy
+Vlastní archiv: https://mletystandard.cz/akce-vsechny/
+- 23.9.2006 – Rock & Punk, Sokolík, Frýdek-Místek. Kapela v historii podrobně popisuje vystoupení a uvádí, že šlo o její druhý koncert; line-up podle archivu: Mletý Standard, StoneFree, Existenc, Průser doma, Cod Livers. Uskutečnění potvrzeno vlastním retrospektivním popisem.
+- 3.11.2006 – Pop-Rockový večer, Benátky, Ostrava; Mletý Standard, StoneFree, Únikový západ, Experiment.
+- 11.11.2006 – BOOGALOO No. 1, U Máně, Řepiště; Fecal Matters, Zatracená generace, Crooked Beats, Myšlenková Křeč, Mletý Standard, Nirvana revival.
+- 7.4.2007 – Raven fest, Sokolík, Frýdek-Místek; Mletý Standard, Zatracená generace, Spiritus, Cross of Darkness, Snowblind.
+- 21.4.2007 – Pouze pro SKLAD 161!, hospoda Lubina, Frenštát pod Radhoštěm; Mletý Standard, Sheeva Yoga, Ema Camelia, Veto, Kahkashan, Myšlenková Křeč, Raincoat 34.
+- 1.5.2007 – Odhalení Občana, Frýdek-Místek, plácek před 4. ZŠ; Parkinson, Cod Livers, Existenc, Líheň, Mletý Standard.
+- 9.6.2007 – Frýdek-Místek sobě, Stoun, Frýdek-Místek; Nausea, Cod Livers, Existenc, Mletý Standard.
+- 30.7.2007 – Sweetsen Fest 007, Frýdek-Místek; kapela označuje akci za svůj první festival.
+- 1.12.2007 – Možná přijde i Batman, restaurace Lubina, Frenštát pod Radhoštěm; Zatracená generace, Spiritus, Myšlenková křeč, Crooked Beats a Mletý Standard.
+- 28.12.2007 – Music Session Vol.3, Stoun, Frýdek-Místek; Mletý Standard a RK130.
+- 1.3.2008 – Narozeniny MT klubu, Frýdek-Místek; Mletý Standard a Líheň.
+- 26.4.2008 – Nebe & Dudy Fest, Sokolík, Frýdek-Místek; Zvrácené umění, Mletý Standard, Zatracená generace, Vysoké Napětí, Volant, Raincoat 34. Již evidováno jako event `e000351E`; nyní propojeno s kapelou `b000334M`.
+- 31.5.2008 – Kubův koncert rokenrol, Sokolík, Frýdek-Místek.
+- 23.8.2008 – Punk-Rock show, Arnošt, Frýdek-Místek.
+- 20.9.2008 – koncert u Arnošta, Frýdek-Místek; společně se Zeleným zlatem.
+- 14.3.2009 – Stoun fest, Stoun, Frýdek-Místek; Najzar, Next Page, Mletý Standard, Nulová tolerance.
+- 26.3.2011 – Pogo punk fest, Klub Chlív, Ostrava; Volant, Spínací špendlík, Cocaine Party, Mletý Standard, The Rumones.
+- 2.4.2011 – Punk-rock & Hardcore, benefit pro Revir, Kyvadlo, Frýdek-Místek; The Klemones, Tupak Amaru, Mletý Standard, Non Code, The Sin of Lilith.
+- 15.10.2011 – Bambucha, Frýdek-Místek; Trochumoc, Mletý Standard, Líheň.
+- 23.6.2012 – 3. Rockový Lesní fest, Lesní restaurace, Frýdek-Místek.
+- 28.6.2012 – Sweetsen Fest 012, Šapitó Pavlač, Frýdek-Místek; plán vystoupení ve čtvrtek v 20:00.
+
+Poznámka: tento výpis je rešeršní extrakt z vlastního archivu kapely, nikoli kompletní normalizovaný eventový katalog. Neurčité datum (např. „?.?.2008“) a rozporný zápis HRB Vizovice 2011 nebyly převáděny na přesné eventy. Události se budou nejprve porovnávat s existující databází a teprve poté zakládat.
+
+## Zdroje
+- https://mletystandard.cz/
+- https://mletystandard.cz/historie/
+- https://mletystandard.cz/demo-i/
+- https://mletystandard.cz/me-se-nezbavis/
+- https://mletystandard.cz/akce-vsechny/
+- https://www.punk.cz/index.asp?menu=602&record=5957
