@@ -1,0 +1,94 @@
+{
+  "id": "e000308E",
+  "name": "Poslední koncert Aqva Silentia – Chlív",
+  "datum_od": "2010-11-13",
+  "datum_do": "2010-11-13",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A",
+    "b000164H",
+    "b000111Z",
+    "b000278D",
+    "b000240V"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!!!AQVA SILENTIA: POSLEDNÍ KONCERT!!!",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=12211",
+      "accessed_at": "2026-12-11",
+      "type": "event_announcement",
+      "notes": "Oznámení z 11. 11. 2010 a vyjádření P.B.V. v profilu kapely potvrzují datum 13. 11. 2010, klub Chlív, Ostrava, začátek 17:00, vstupné 100 Kč a hostující kapely Hasiaci Prístroj, Zeměžluč, Volant, Mad Pigs, Degradace a Vysoké Napětí. Line-up: Aqva Silentia, Hasiaci Prístroj, Zeměžluč, Volant, Mad Pigs, Degradace, Vysoké Napětí. Začátek 17:00; 5 skladeb zahrála zakládající sestava s Datlem a Agnesem."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-11-13",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oznámení z 11. 11. 2010 a vyjádření P.B.V. v profilu kapely potvrzují datum 13. 11. 2010, klub Chlív, Ostrava, začátek 17:00, vstupné 100 Kč a hostující kapely Hasiaci Prístroj, Zeměžluč, Volant, Mad Pigs, Degradace a Vysoké Napětí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
