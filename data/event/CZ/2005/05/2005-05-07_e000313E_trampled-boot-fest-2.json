@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-11",
       "type": "contemporary_report",
       "notes": "Potvrzuje konání 7. 5. 2005 v přísálí kulturního domu; hrály Hoten toten, Aqva Silentia, Mawataki a Karel Kryl revival."
+    },
+    {
+      "id": "S2",
+      "title": "Zpravodaj města Velká Bíteš – červenec/srpen 2005, Hudbou pro radost dětí",
+      "publisher": "Město Velká Bíteš",
+      "url": "https://www.vbites.cz/file.php?nid=21118&oid=10791221",
+      "accessed_at": "2026-12-11",
+      "type": "event_report",
+      "notes": "Dobový report potvrzuje, že druhý Trampled Boot Fest se konal 7. 5. 2005 v přísálí kulturního domu ve Velké Bíteši. Výslovně popisuje vystoupení Aqva Silentia po Virus punk a před Mawataki; uvádí také Hoten Toten a benefiční sbírku pro Dětský domov Hrochův Týnec. Potvrzuje uskutečnění akce a účast Aqva Silentia."
     }
   ],
   "date_claims": [
@@ -35,19 +44,28 @@
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
