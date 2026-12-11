@@ -1,0 +1,56 @@
+{
+  "id": "v000157S",
+  "name": "Stadion TJ Slezan",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Stadion a přilehlé prostory TJ Slezan; v červenci 2008 zde proběhl Sweet-sen fest 008. Přesná adresa konkrétní festivalové scény zatím není určena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zpravodaj města Frýdku-Místku – červen 2008",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-11",
+      "type": "municipal_event_listing",
+      "notes": "Dobový městský zpravodaj uvádí Sweet-sen fest 008 na stadionu a v přilehlých prostorách TJ Slezan ve Frýdku-Místku; festival proběhl 4. a 5. července 2008. Na Pod Svíncem Stage je uvedena Aqva Silentia."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
