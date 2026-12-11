@@ -1,0 +1,90 @@
+{
+  "id": "e000328E",
+  "name": "Koncert v RC Mlejn",
+  "datum_od": "2002-08-30",
+  "datum_do": "2002-08-30",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MHD – Kdy a kde",
+      "publisher": "MHD",
+      "url": "https://www.mhd.nu/kdy-a-kde.html",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv kapely MHD uvádí 30. 8. 2002 v Praze, RC Mlejn, Aqua Silentia, 2v1, Mimo Prowoz, Dukla Vozovna, The Fialky a Fousatey hat. Název Aqua Silentia je ponechán jako varianta zápisu; identifikace s Aqva Silentia je silná, ale vázaná na kontext archivů."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2002-08-30",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Archiv kapely MHD uvádí 30. 8. 2002 v Praze, RC Mlejn, Aqua Silentia, 2v1, Mimo Prowoz, Dukla Vozovna, The Fialky a Fousatey hat. Název Aqua Silentia je ponechán jako varianta zápisu; identifikace s Aqva Silentia je silná, ale vázaná na kontext archivů."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
