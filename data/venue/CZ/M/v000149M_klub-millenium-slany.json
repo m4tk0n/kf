@@ -1,0 +1,44 @@
+{
+  "id": "v000149M",
+  "name": "Klub Millenium",
+  "country": "CZ",
+  "city": "Slaný",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Místo konání koncertu Aqva Silentia doložené archivem koncertů Totálního nasazení; přesná adresa zatím neověřena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Totální nasazení – archiv koncertů",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv koncertů Totálního nasazení retrospektivně uvádí účast Aqva Silentia na daném koncertě. Uvedené další kapely jsou převzaty pouze tam, kde je archiv výslovně jmenuje."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
