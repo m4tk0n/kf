@@ -1,0 +1,91 @@
+{
+  "id": "e000353E",
+  "name": "Sweetsen Fest 010 – Mletý Standard",
+  "datum_od": "2010-07-03",
+  "datum_do": "2010-07-03",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": null,
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Již tento týden Sweetsen fest",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/jiz-tento-tyden-sweetsen-fest/",
+      "accessed_at": "2026-12-11",
+      "type": "municipal_event_program",
+      "notes": "Oficiální dobový program uvádí Mletý Standard v sobotu 3. 7. 2010 na Pod Svícnem Stage od 13:50 do 14:20. Festival probíhal 2.–3. 7. 2010."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Vlastní archiv kapely eviduje účast na Sweetsen Fest 010 pod datem 2. 7. 2010; oficiální program města však konkrétní vystoupení kapely řadí do soboty 3. 7. 2010. Datum eventu je proto převzato z podrobného denního line-upu města, rozdíl v dataci zdrojů je zaznamenán."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-07-03",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Konkrétní vystoupení Mletého Standardu v sobotu 3. 7. 2010, 13:50–14:20. Vlastní archiv kapely uvádí u festivalu obecné datum 2. 7. 2010; rozpor zachován v poznámce zdroje."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  },
+  "notes": "Mletý Standard vystoupil na Pod Svícnem Stage v 13:50–14:20. Festival jako celek se konal 2.–3. 7. 2010. Přesná adresa scény nebyla v použitém programu identifikována, venue_id zůstává null. Vlastní archiv kapely označuje akci datem 2. 7.; podrobný oficiální denní program města však řadí vystoupení do soboty 3. 7. 2010."
+}
