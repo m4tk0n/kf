@@ -1,0 +1,44 @@
+{
+  "id": "v000146H",
+  "name": "Hospoda Lubina",
+  "country": "CZ",
+  "city": "Frenštát pod Radhoštěm",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Hospoda uváděná jako místo Punk Picnic 14.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNK PICNIC 14",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=623&record=12063",
+      "accessed_at": "2026-12-11",
+      "type": "event_announcement",
+      "notes": "Dobové oznámení uvádí Hospodu Lubina ve Frenštátě pod Radhoštěm."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
