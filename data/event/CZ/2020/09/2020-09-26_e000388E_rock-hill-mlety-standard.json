@@ -1,0 +1,113 @@
+{
+  "id": "e000388E",
+  "name": "Rock Hill – Mletý Standard, Trochumoc, IQ:60 a Lepší Stavy",
+  "datum_od": "2020-09-26",
+  "datum_do": "2020-09-26",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": null,
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Mletý Standard",
+      "band_id": "b000334M",
+      "time_start": null,
+      "time_end": null
+    },
+    {
+      "name": "Trochumoc",
+      "band_id": null,
+      "time_start": null,
+      "time_end": null
+    },
+    {
+      "name": "IQ:60",
+      "band_id": null,
+      "time_start": null,
+      "time_end": null
+    },
+    {
+      "name": "Lepší Stavy",
+      "band_id": null,
+      "time_start": null,
+      "time_end": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Rock Hill – Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/512634-2020-09-26-mletystandard-rock-hill-music-club",
+      "accessed_at": "2026-12-11",
+      "type": "concert_listing_or_program",
+      "notes": "Bandzone eviduje koncert na sobotu 26. 9. 2020 v Rock Hill music club, Ostrava, Hulváky. Uvádí čtyři účinkující: Mletý Standard, Trochumoc, IQ:60 a Lepší Stavy. Čas 07:00–23:55 je zřejmě časové okno akce v databázi, nikoli ověřený slot jednotlivých kapel. Samotný koncertní záznam dokládá zveřejněnou akci; samostatný report o uskutečnění nebyl nalezen."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2020-09-26",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum doloženo zdrojem; v případě dvoudenního festivalu jde o začátek akce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Bandzone eviduje koncert na sobotu 26. 9. 2020 v Rock Hill music club, Ostrava, Hulváky. Uvádí čtyři účinkující: Mletý Standard, Trochumoc, IQ:60 a Lepší Stavy. Čas 07:00–23:55 je zřejmě časové okno akce v databázi, nikoli ověřený slot jednotlivých kapel. Samotný koncertní záznam dokládá zveřejněnou akci; samostatný report o uskutečnění nebyl nalezen."
+}
