@@ -1,0 +1,133 @@
+{
+  "id": "e000383E",
+  "name": "Sweetsen Fest 2015 – Pavlač Šapitó",
+  "datum_od": "2015-06-25",
+  "datum_do": "2015-06-25",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000157S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "lineup": [
+    {
+      "name": "Všehomír",
+      "band_id": null,
+      "time_start": "17:00",
+      "time_end": "17:35"
+    },
+    {
+      "name": "No Doe",
+      "band_id": null,
+      "time_start": "17:55",
+      "time_end": "18:35"
+    },
+    {
+      "name": "Hell Paso",
+      "band_id": null,
+      "time_start": "18:55",
+      "time_end": "19:35"
+    },
+    {
+      "name": "Die Biene Maja",
+      "band_id": null,
+      "time_start": "20:00",
+      "time_end": "20:40"
+    },
+    {
+      "name": "Positive",
+      "band_id": null,
+      "time_start": "21:00",
+      "time_end": "21:45"
+    },
+    {
+      "name": "Mletý Standard",
+      "band_id": "b000334M",
+      "time_start": "22:05",
+      "time_end": "22:50"
+    },
+    {
+      "name": "Jo Riittää!",
+      "band_id": null,
+      "time_start": "23:10",
+      "time_end": "00:00"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Známe kompletní program Sweetsen festu",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/zname-kompletni-program-sweetsen-festu/",
+      "accessed_at": "2026-12-11",
+      "type": "official_festival_program",
+      "notes": "Městský archivní článek zveřejněný 11. 6. 2015 uvádí 12. ročník festivalu 24.–27. 6. 2015. Pro Pavlač Šapitó na stadionu TJ Slezan uvádí ve čtvrtek 25. 6. program: Všehomír 17:00–17:35, No Doe 17:55–18:35, Hell Paso 18:55–19:35, Die Biene Maja 20:00–20:40, Positive 21:00–21:45, Mletý Standard 22:05–22:50 a Jo Riittää! 23:10–00:00. Jde o předběžně zveřejněný program; samostatný důkaz faktického odehrání zatím není připojen."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2015-06-25",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oficiální program umisťuje Mletý Standard do čtvrtečního programu Pavlač Šapitó 25. 6. 2015, 22:05–22:50."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Kompletní hudební line-up Pavlač Šapitó pro čtvrtek 25. 6. 2015 je uložen včetně časů. Všechna jména jsou zachována; katalogové ID jsou doplňována pouze po jednoznačné identifikaci. Předběžný program sám o sobě nedokládá, že se vystoupení skutečně uskutečnila."
+}
