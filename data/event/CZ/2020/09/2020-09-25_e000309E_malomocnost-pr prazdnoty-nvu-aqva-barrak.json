@@ -5,7 +5,7 @@
   "datum_do": "2020-09-25",
   "country": "CZ",
   "city": "Ostrava",
-  "venue_id": null,
+  "venue_id": "v000140B",
   "band_ids": [
     "b000070A",
     "b000318N"
@@ -68,8 +68,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": false,
