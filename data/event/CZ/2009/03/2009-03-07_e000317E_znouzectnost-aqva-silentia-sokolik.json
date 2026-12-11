@@ -1,0 +1,55 @@
+{
+  "id": "e000317E",
+  "name": "Znouzectnost + Aqva Silentia",
+  "datum_od": "2009-03-07",
+  "datum_do": "2009-03-07",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000135S",
+  "band_ids": [
+    "b000070A",
+    "b000014Z"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zpravodaj města Frýdku-Místku – únor 2009",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-2-2009.pdf#page=12",
+      "accessed_at": "2026-12-11",
+      "type": "municipal_event_listing",
+      "notes": "Městský zpravodaj uvádí na sobotu 7. 3. koncert punkrockových kapel Znouzectnost a Aqva Silentia v Sokolíku, start 20:00. Jde o programové oznámení; následný report o uskutečnění zatím nehledán."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-03-07",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Dobový městský program uvádí plánovaný koncert."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
