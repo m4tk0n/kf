@@ -4,15 +4,25 @@
   "country": "CZ",
   "city": "Frýdek-Místek",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Dlouhá",
+    "number": "109"
   },
-  "description": "Místo konání koncertu Aqva Silentia; adresa nebyla v použitém zdroji specifikována.",
+  "description": "Klub Sokolík ve Frýdku-Místku, adresa Dlouhá 109. V databázi doložen jako místo koncertů Aqva Silentia a souvisejících punkových akcí.",
   "urls": {
     "facebook": null,
     "web": null
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zpravodaj města Frýdku-Místku – únor 2009",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-2-2009.pdf#page=12",
+      "accessed_at": "2026-12-11",
+      "type": "municipal_bulletin",
+      "notes": "V kulturním programu je uveden Klub a divadélko Sokolík, adresa Dlouhá 109, Frýdek-Místek."
+    }
+  ],
   "field_verification": {
     "/id": {
       "verified": true,
@@ -31,24 +41,32 @@
       "source_ids": []
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/description": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/urls": {
       "verified": false,
       "source_ids": []
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
