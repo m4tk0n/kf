@@ -1,0 +1,84 @@
+{
+  "id": "e000377E",
+  "name": "Stoun Fest – Najzar + hosté",
+  "datum_od": "2009-03-14",
+  "datum_do": "2009-03-14",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000107S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí sobotu 14. 3. 2009, Stoun Fest – Najzar + hosté; line-up Najzar, Next Page (SK), Mletý Standard (FM) a Nulová tolerance (FM/punk)."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-03-14",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a line-up uvedeny v koncertním archivu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Stounovský minifestival. Line-up: Najzar, Next Page (SK), Mletý Standard (FM), Nulová tolerance (FM/punk). Mletý Standard je výslovně uveden v line-upu."
+}
