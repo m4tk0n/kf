@@ -3211,3 +3211,25 @@ First-ring performers for recursive concert-history research:
 2. Projít kompletní archiv 45 koncertů Bandzone a ověřit každý datum/místo/line-up.
 3. Rozšířit koncertní historii spoluúčinkujících: Znouzectnost, Degradace, Vysoké Napětí, Spínací špendlík, Hoten toten, Mawataki, The Rumones, Proti směru, Zelené zlato, BFD, Non Code, SPT a Čuráčí hlavy.
 4. U každé položky oddělovat uskutečněné koncerty od pouhých oznámení a neověřených stop.
+
+
+## Aqva Silentia – další historické koncerty z archivu Totálního nasazení (2026-12-11)
+
+Zdroj: https://totaci.cz/koncerty (archiv koncertů Totálního nasazení; přístup 2026-12-11). Archiv uvádí tyto koncerty Aqva Silentia, nyní zapsané jako samostatné eventy:
+- `e000318E` – 2001-05-18, Detonator Fest No. 4, Lesopark, Ostrava; archiv uvádí Zeměžluč, We-me-no, Aqva Silentia a další.
+- `e000319E` – 2001-11-10, Klub Millenium, Slaný; Aqva Silentia.
+- `e000320E` – 2002-09-14, Tančírna, Ostrava; Aqva Silentia, Model 77, Šanov.
+- `e000321E` – 2002-12-06, Rock Café, Jablunkov; Aqva Silentia, Model 77.
+- `e000322E` – 2002-12-07, Hangár, Opava; Aqva Silentia, Šanov I.
+- `e000323E` – 2002-12-13, Vagon, Praha; Aqva Silentia, Zeměžluč.
+- `e000324E` – 2003-08-08, Kravál fest No. 3, hřiště Kunčice, Čermná u Letohradu; Aqva Silentia, Kohout plaší smrt, Tass a další.
+- `e000325E` – 2006-03-18, Národní dům, Frýdek-Místek; Znouzectnost, Aqva Silentia.
+- `e000326E` – 2006-10-20, Simona fest, hospoda Na Pasekách, Frýdlant nad Ostravicí; Aqva Silentia, Proti směru, Degradace, Public Scandall.
+
+Ke všem devíti akcím byly založeny venue záznamy `v000148L` až `v000156H`; přesné adresy zatím zůstávají neověřené. Archivní záznamy jsou sekundární retrospektivní evidence; datum, město a uvedené účinkující je třeba pokud možno potvrdit dobovými plakáty, místními zpravodaji nebo reporty. Model 77, We-me-no, Kohout plaší smrt, Tass, Proti směru a Public Scandall vyžadují kontrolu identity v katalogu a samostatné band záznamy, pokud dosud neexistují.
+
+### Další ověřovací priority
+1. Získat původní plakáty / dobové záznamy k výše uvedeným devíti koncertům a doplnit chybějící spoluúčinkující.
+2. Ověřit oznámení benefice Squat Milada 26. 6. 2009; současný zdroj je výslovně předběžná informace, nikoli potvrzení uskutečnění: https://afed.cz/text/824/benefit-na-squatting.
+3. Rozlišit koncert Jo Riittää! a Aqva Silentia v Chlívě 14. 5. (rozhovor z roku 2011 hovoří o premiérovém vystoupení Jo Riittää!, zatímco rozhovor Ostravan z roku 2020 popisuje pozdější benefici, která vedla k obnovení zkoušení Aqva Silentia). Nezaměňovat tyto dvě události bez důkazu.
+4. Získat export nebo přímé URL všech 45 položek Bandzone; veřejný profil potvrzuje 45 koncertních záznamů, ale vyhledávací výtah nezobrazuje jejich kompletní seznam.
