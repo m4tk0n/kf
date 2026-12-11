@@ -1,0 +1,90 @@
+{
+  "id": "e000339E",
+  "name": "15 let tour – Music bar Jam",
+  "datum_od": "2010-02-27",
+  "datum_do": "2010-02-27",
+  "country": "CZ",
+  "city": "Opava",
+  "venue_id": null,
+  "tour_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty – archiv Volant",
+      "publisher": "Volant",
+      "url": "https://www.volant.cz/konc_main.php?year=2010",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv Volantu uvádí 27. 2. 2010 Opava – Music bar Jam, společný koncert s Aqva Silentia v rámci 15 let tour. Aqva Silentia je výslovně jmenována; další line-up není v tomto záznamu specifikován."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-02-27",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum podle retrospektivního koncertního archivu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
