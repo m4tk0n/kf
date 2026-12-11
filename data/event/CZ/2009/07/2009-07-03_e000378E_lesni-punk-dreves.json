@@ -1,0 +1,112 @@
+{
+  "id": "e000378E",
+  "name": "Lesní PUnK 2009",
+  "datum_od": "2009-07-03",
+  "datum_do": "2009-07-04",
+  "country": "CZ",
+  "city": "Dřeveš",
+  "venue_id": null,
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv Mletého Standardu uvádí položku „3.7.2009 – Lesní PUnK“, lokalitu Dřeveš a označení „legendární Punková akce“. V kontextu koncertního archivu je účast kapely uvedena, přesný den vystoupení však nikoli."
+    },
+    {
+      "id": "S2",
+      "title": "Mentálně narušená moucha – koncertní historie 2009",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/mentalnenarusenamoucha?at=info",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv jiné účinkující kapely uvádí Lesní punk 2009 dne 4. 7. 2009 v Dřeveši, ranč u Pecy. Podporuje konání festivalu i lokalitu, ale neuvádí Mletý Standard."
+    },
+    {
+      "id": "S3",
+      "title": "Lesní punk – archiv pořadatele",
+      "publisher": "Bandzone – fan profil Lesní punk",
+      "url": "https://bandzone.cz/fan/lesnipunk",
+      "accessed_at": "2026-12-11",
+      "type": "festival_archive",
+      "notes": "Archiv pořadatele popisuje ročník LP2009 jako druhý oficiální ročník, poprvé dvoudenní. Neuvádí zde přesný denní line-up."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-07-03",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum uvedené v archivu Mletého Standardu; není jisté, zda jde o první den festivalu nebo den vystoupení."
+    },
+    {
+      "date": "2009-07-04",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Archiv Mentálně narušené mouchy uvádí vystoupení této kapely na Lesním punku v Dřeveši 4. 7. 2009."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Dvou-denní festival: archiv pořadatele označuje LP2009 za první dvoudenní ročník. Vlastní archiv Mletého Standardu uvádí 3. 7. 2009; archiv jiné účinkující kapely Mentálně narušená moucha uvádí Lesní punk v Dřeveši, ranč u Pecy, 4. 7. 2009. Festival je proto evidován jako rozsah 3.–4. 7. 2009, nikoli s domyšleným konkrétním dnem vystoupení Mletého Standardu. Přesná venue zatím není napojena na katalog."
+}
