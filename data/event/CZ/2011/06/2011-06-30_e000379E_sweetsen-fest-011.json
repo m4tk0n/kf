@@ -1,0 +1,90 @@
+{
+  "id": "e000379E",
+  "name": "Sweetsen Fest 011 – Stoun Stage",
+  "datum_od": "2011-06-30",
+  "datum_do": "2011-06-30",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": null,
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sweetsen fest začíná! Frýdek-Místek se bude bavit i pomáhat",
+      "publisher": "NašePraha.cz",
+      "url": "https://www.nasepraha.cz/sweetsen-fest-zacina-frydek-mistek-se-bude-bavit-i-pomahat/",
+      "accessed_at": "2026-12-11",
+      "type": "event_program",
+      "notes": "Dobový článek z 29. 6. 2011 uvádí festival 30. 6.–2. 7. 2011 a ve čtvrtečním programu Stoun Stage výslovně MLETÝ STANDARD v čase 19:25–20:15. Jde o program před konáním; potvrzuje zařazení do oficiálního programu, nikoli samostatně faktické odehrání."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Vlastní koncertní archiv kapely není u této akce v současném výpisu uveden; zdroj slouží jako obecný archivní kontext, nikoli jako důkaz účasti na tomto ročníku."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2011-06-30",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Čtvrtek 30. 6. 2011 uveden jako první den festivalu; vystoupení Mletého Standardu v programu Stoun Stage 19:25–20:15."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Předběžný program Sweetsen Festu 2011 uvádí Mletý Standard ve čtvrtek 30. 6. 2011 na Stoun Stage od 19:25 do 20:15. Záznam je evidován jako programově doložené vystoupení, nikoli jako nezávisle potvrzené odehrání po akci. Přesná fyzická identita/adresa Stoun Stage v rámci festivalu není v tomto zdroji specifikována; venue_id zůstává null. Další kapely v programu dané scény: Líheň, Stone Free, Behind the Door, Dolls in the Factory."
+}
