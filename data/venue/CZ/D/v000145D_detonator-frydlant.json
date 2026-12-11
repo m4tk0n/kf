@@ -1,0 +1,44 @@
+{
+  "id": "v000145D",
+  "name": "Klub Detonátor",
+  "country": "CZ",
+  "city": "Frýdlant nad Ostravicí",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Klub uváděný jako místo Punk Picnic 45.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Vysoké Napětí – koncerty",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí Frýdlant (Detonátor); přesná adresa neověřena."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
