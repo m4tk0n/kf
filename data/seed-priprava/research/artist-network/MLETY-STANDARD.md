@@ -135,3 +135,10 @@ Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu 
 - 5. 11. 2011 – BÁJEČNÝ SVĚT, Lubina ve Frenštátě pod Radhoštěm: položka je v archivu kapely, ale vyjmenovaný line-up uvádí Spínací špendlík, The Snopl, The Crooked Beats a Black and Blue; Mletý Standard výslovně nejmenuje. Zatím není založen jako potvrzená účast.
 - 23. 6. 2012 – 3. Rockový Lesní fest: archiv uvádí akci a místo (Lesní restaurace, Frýdek-Místek), ale text nepotvrzuje výslovně, že Mletý Standard vystoupil. Zatím pouze stopa k ověření.
 - HRB Vizovice 2011: archivní nadpis uvádí 2. 7. 2011, ale popis zmiňuje pátek a sobotu 22.–23. 7. 2011. Datum zůstává rozporné a event nezakládám.
+
+
+### e000360E – DOBRfest 2012, 16. 6. 2012, Dobrá
+- Doberské listy 6/2012 (obecní zpravodaj) potvrzují, že třetí ročník DOBRfestu proběhl v sobotu 16. 6. 2012 a Mletý Standard na něm vystoupil místo původně plánované kapely Jakoby Nic.
+- Další program podle zpravodaje: Final Destiny, The Lights Of Reims, Trochumoc, Rusty Fox a Bidon.
+- Přesné místo v obci Dobrá není v článku jasně specifikováno; `venue_id` zůstává null.
+- **Časový konflikt:** vlastní archiv Mletého Standardu uvádí na stejný den 16. 6. 2012 také FM OPEN FEST v Sokolíku ve Frýdku-Místku. Obě události jsou zdrojově doložené, ale není zatím jasné, zda kapela hrála na obou, nebo zda je jeden údaj chybný. Konflikt je poznamenán i v `e000359E`; žádný záznam nebyl bez důkazu odstraněn.
