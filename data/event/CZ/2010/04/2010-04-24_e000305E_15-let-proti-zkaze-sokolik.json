@@ -5,7 +5,7 @@
   "datum_do": "2010-04-24",
   "country": "CZ",
   "city": "Frýdek-Místek",
-  "venue_id": null,
+  "venue_id": "v000135S",
   "band_ids": [
     "b000070A",
     "b000072V",
@@ -69,8 +69,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": false,
