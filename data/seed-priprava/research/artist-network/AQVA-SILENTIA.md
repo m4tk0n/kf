@@ -40,6 +40,13 @@ Aktualizováno: 2026-12-11 (doplnění archivní a diskografické rešerše)
 - Archiv Vysokého Napětí uvádí 7. 8. 2010 narozeninovou akci v Hukvaldech s Vysokým Napětím, Degradací, Anti-Covers, Pokustone a Aqva Silentia.
 - Do band_ids je zatím propojena pouze Aqva Silentia; další kapely jsou uvedeny v poznámce zdroje, ale nejsou automaticky přidány jako katalogové entity.
 
+## Nově zapsaný festival (2008)
+### e000342E – Sweet-sen fest 008 – 4.–5. 7. 2008 – Frýdek-Místek
+- Dobový městský zpravodaj potvrzuje festival na stadionu a přilehlých prostorách TJ Slezan.
+- Aqva Silentia je uvedena na Pod Svíncem Stage spolu s dalšími kapelami.
+- Zdroj neuvádí konkrétní den vystoupení Aqva Silentia; eviduje se proto pouze rozsah festivalu 4.–5. 7. 2008, nikoli domnělý přesný den.
+- Založeno venue `v000157S` Stadion TJ Slezan a event `e000342E`.
+
 ## Další ověření a diskografické poznatky
 - Bandzone profil Aqva Silentia uvádí devět online singlů z roku 2009: Strom, MH, Firma, Lavina, Archa, Nic než marnost, Totální Chaos, Tichá voda a Prasata. Databáze je klasifikuje jako singly; dokud nebude dohledán nosič nebo samostatné vydání, nepřidávat je mezi čtyři doložená studiová alba.
 - Bandzone dále uvádí dvě živé nahrávky z roku 2010: Ulrike Meinhof – live z kamery a Takoví jsme – live z kamery; u obou jde o položky označené jako singl.
@@ -59,6 +66,7 @@ Aktualizováno: 2026-12-11 (doplnění archivní a diskografické rešerše)
 5. Ověřit konání benefice Squat Milada 26. 6. 2009; oznámení AFED je předběžné.
 
 ## Použité zdroje
+- Zpravodaj města Frýdku-Místku – Sweet-sen fest 008, červen 2008: https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-6-2008.pdf#page=12
 - Vysoké Napětí – koncertní archiv (retrospektivní data 2008–2010): https://www.vysokenapeti.cz/koncerty
 - Bandzone – profil, singly a komentář z 24. 11. 2015: https://bandzone.cz/aqvasilentia
 - Volant – koncertní archiv 2010: https://www.volant.cz/konc_main.php?year=2010
