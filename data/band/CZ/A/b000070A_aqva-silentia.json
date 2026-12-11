@@ -9,26 +9,155 @@
   "city": "Ostrava",
   "urls": {
     "web": null,
-    "bandzone": null,
-    "facebook": null,
+    "bandzone": "https://bandzone.cz/aqvasilentia",
+    "facebook": "https://www.facebook.com/AqvaSilentia",
     "spotify": null
   },
-  "description": "Ostravská punkrocková kapela založená v roce 1991. Punk.cz uvádí první koncert v únoru 1996 a sestavu Vojtíšek (bicí), Radži (baskytara), Indoš (kytara, zpěv) a P.B.V. (texty). Mezi uváděné nahrávky patří album Otočme mapy.",
+  "description": "Česká punkrocková kapela s kořeny v Ostravě. Indoš a textař P.B.V. se seznámili v srpnu 1991; první oficiální zkouška proběhla 17. 11. 1995 a první veřejný koncert 9. 2. 1996 v klubu Wagoon v Novém Jičíně jako předkapela Znouzectnosti. Roku 2007 se kapela přesunula do Frýdku-Místku. Po oznámeném ukončení činnosti a posledním koncertu 13. 11. 2010 se po přestávce vrátila na pódia; v roce 2020 byla doložena jako obnovená aktivní formace. Zakladatelské tvůrčí jádro tvořili Indoš (hudba) a P.B.V. (texty). Historické sestavy se měnily; sestava alba Úděl Kassandry zahrnovala také Datla, Agnese, Pajka, Lindu a Xenii, hostovaly Markéta a Nika. V roce 2020 kapelu v rozhovoru zastupovali Arab (baskytara), Indoš (kytara, zpěv) a Neklan (texty); bubeníkem byl Kruťas. Vydala čtyři studiová alba v letech 1997, 1998, 2003 a 2006. Zdroje se rozcházejí v tom, zda kapela vznikla v roce 1991 nebo 1995: rok 1991 označuje seznámení zakladatelů, zatímco rok 1995 odpovídá první zkoušce a uváděnému založení.",
   "rok-od": 1991,
   "rok-do": null,
   "prvni koncert": "1996-02",
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1997,
+      "nazev": "Po nás potopa",
+      "nosic": null
+    },
+    {
+      "rok": 1998,
+      "nazev": "Úděl Kassandry",
+      "nosic": "MC; CD-ROM (1999)"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Doba zrcadlová",
+      "nosic": null
+    },
+    {
+      "rok": 2006,
+      "nazev": "Otočte mapy",
+      "nosic": null
+    }
+  ],
   "sources": [
     {
       "id": "S1",
-      "title": "Aqva Silentia",
+      "title": "Aqva Silentia – profil kapely",
       "publisher": "Punk.cz",
       "url": "https://www.punk.cz/index.asp?menu=602&record=5104",
-      "accessed_at": "2026-12-09",
+      "accessed_at": "2026-12-11",
       "type": "band_profile",
-      "notes": "Uvádí vznik v roce 1991, Ostravu, první koncert v únoru 1996, sestavu a album Otočme mapy."
+      "notes": "Založena 1991, první koncert únor 1996, historická sestava Vojtíšek/Radži/Indoš/P.B.V., uvádí album Otočme mapy a tracklist."
+    },
+    {
+      "id": "S2",
+      "title": "Aqva Silentia – Bandzone",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/aqvasilentia",
+      "accessed_at": "2026-12-11",
+      "type": "band_profile",
+      "notes": "Kapela sama uvádí setkání Indoše a P.B.V. v srpnu 1991, první zkoušku 17. 11. 1995 a první koncert 9. 2. 1996 v klubu Wagoon v Novém Jičíně před Znouzectností; kontakt booking@aqvasilentia.cz."
+    },
+    {
+      "id": "S3",
+      "title": "Tichá voda stále břehy mele aneb rozhovor s Petrem B. Výškovickým",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=12903",
+      "accessed_at": "2026-12-11",
+      "type": "interview",
+      "notes": "P.B.V. potvrzuje čtyři vlastními silami vydaná alba, jejich pořadí a roky 1997, 1998, 2003 a 2006; vysvětluje vznik kapely, DIY přístup a proměny sestav."
+    },
+    {
+      "id": "S4",
+      "title": "!!!AQVA SILENTIA: POSLEDNÍ KONCERT!!!",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=12211",
+      "accessed_at": "2026-12-11",
+      "type": "event_announcement",
+      "notes": "Článek z 11. 11. 2010 oznamuje poslední koncert 13. 11. 2010 v klubu Chlív, Ostrava, hostující kapely a zakládající sestavu."
+    },
+    {
+      "id": "S5",
+      "title": "Výplachu mozků je zapotřebí čelit…",
+      "publisher": "Ostravan.cz",
+      "url": "https://www.ostravan.cz/63538/vyplachu-mozku-je-zapotrebi-celit-tvrdi-clenove-obnovene-punkove-formace-aqva-silentia/",
+      "accessed_at": "2026-12-11",
+      "type": "interview",
+      "notes": "Rozhovor z 4. 4. 2020 potvrzuje obnovenou aktivitu, návrat po přestávce, ojedinělý koncert v roce 2015, motivaci návratu přes benefiční akci a tehdejší sestavu Arab/Indoš/Neklan; zmiňuje bubeníka Kruťase."
+    },
+    {
+      "id": "S6",
+      "title": "Aqva Silentia – diskografie",
+      "publisher": "Hudební skupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/aqva-silentia",
+      "accessed_at": "2026-12-11",
+      "type": "discography",
+      "notes": "Uvádí čtyři alba: Po nás potopa (1997), Úděl Kassandry (1998), Doba zrcadlová (2003), Otočte mapy (2006)."
+    },
+    {
+      "id": "S7",
+      "title": "Aqva Silentia – profil a diskografie",
+      "publisher": "XPlaylist.cz",
+      "url": "https://www.xplaylist.cz/aqva-silentia",
+      "accessed_at": "2026-12-11",
+      "type": "database_profile",
+      "notes": "Potvrzuje diskografii, styl punk rock, Bandzone a facebookový odkaz; uvádí souvislost s Punkovým dýchánkem 2022."
+    },
+    {
+      "id": "S8",
+      "title": "MALOMOCNOST PRÁZDNOTY, NVÚ, AQVA SILENTIA",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/program/760-malomocnost-prazdnoty-nvu-aqva-silentia",
+      "accessed_at": "2026-12-11",
+      "type": "event_listing",
+      "notes": "Konkrétní program koncertu 25. 9. 2020 od 20:00 v Barrák Music Club, Fügnerova 595/1, Ostrava; vystoupili Malomocnost prázdnoty, N.V.Ú. a Aqva Silentia."
+    },
+    {
+      "id": "S9",
+      "title": "PUNK PICNIC 15 – report",
+      "publisher": "Punkgen.sk",
+      "url": "https://www.punkgen.sk/reporty.php?id=740",
+      "accessed_at": "2026-12-11",
+      "type": "event_report",
+      "notes": "Report z akce 6. 8. 2022 ve Vyšních Lhotách; identifikuje Aqva Silentia jako pořadatelskou/organizační kapelu a potvrzuje konání Punk Picnic 15."
+    },
+    {
+      "id": "S10",
+      "title": "Kulturní areál Kamenité – archiv událostí",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/mista-cesko/kulturni-areal-kamenite/",
+      "accessed_at": "2026-12-11",
+      "type": "venue_archive",
+      "notes": "Uvádí Punk Picnic 15 dne 6. 8. 2022 v Kulturním areálu Kamenité, Vyšní Lhoty, s Aqva Silentia v sestavě účinkujících."
+    },
+    {
+      "id": "S11",
+      "title": "Extreme MTB Race & Rock Festival – program",
+      "publisher": "KTK Studio",
+      "url": "https://ktkstudio.cz/ve-zkratce/22-7-2022/",
+      "accessed_at": "2026-12-11",
+      "type": "event_listing",
+      "notes": "Program 23. 7. 2022 v areálu Koupaliště Hukvaldy uvádí Aqva Silentia v čase 18:50–19:40."
+    },
+    {
+      "id": "S12",
+      "title": "Cidre Punk Fest vol. 5 – report",
+      "publisher": "Hudební knihovna.cz",
+      "url": "https://www.hudebniknihovna.cz/dobra-muzika-nadherne-pocasi-a-skvela-atmosfera-takovy-byl-cidre-punk-fest-vol-5.html",
+      "accessed_at": "2026-12-11",
+      "type": "event_report",
+      "notes": "Report potvrzuje vystoupení Aqva Silentia na Cidre Punk Festu 16. 7. 2022 v areálu Moštárny, Újezd u Chanovic."
+    },
+    {
+      "id": "S13",
+      "title": "PUNK PICNIC 15 – archiv místa",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/mista-cesko/kulturni-areal-kamenite/",
+      "accessed_at": "2026-12-11",
+      "type": "venue_archive",
+      "notes": "Doplňující evidence místa konání a line-upu Punk Picnic 15."
     }
   ],
   "field_verification": {
@@ -39,42 +168,56 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S7"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S5"
       ]
     },
     "/urls": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S2",
+        "S7"
+      ]
     },
     "/urls/web": {
       "verified": false,
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S7"
+      ]
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
     },
     "/urls/spotify": {
       "verified": false,
@@ -83,45 +226,65 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-do": {
       "verified": false,
       "source_ids": [
-        "S1"
+        "S4",
+        "S5"
       ]
     },
     "/prvni koncert": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/email": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/url_logo": {
       "verified": false,
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S3",
+        "S6"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
       ]
     },
     "/field_verification": {
