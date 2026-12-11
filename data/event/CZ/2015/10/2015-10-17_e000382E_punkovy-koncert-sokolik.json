@@ -1,0 +1,83 @@
+{
+  "id": "e000382E",
+  "name": "Punkový koncert – Black and Blue a hosté",
+  "datum_od": "2015-10-17",
+  "datum_do": "2015-10-17",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000135S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Jaké koncerty můžete ve Frýdku-Místku navštívit?",
+      "publisher": "NašePraha.cz",
+      "url": "https://www.nasepraha.cz/jake-koncerty-muzete-ve-frydku-mistku-navstivit/",
+      "accessed_at": "2026-12-11",
+      "type": "event_program",
+      "notes": "Článek z 16. 10. 2015 uvádí na 17. 10. ve 20:00 v Sokolíku punkový koncert Black and Blue a hostů Positive, Mletý Standard a Otrávená Generace. Jde o předběžnou koncertní nabídku; faktické odehrání není tímto zdrojem potvrzeno."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2015-10-17",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a účast uvedeny v dobovém programu zveřejněném před akcí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Článek z 16. 10. 2015 uvádí na 17. 10. ve 20:00 v Sokolíku punkový koncert Black and Blue a hostů Positive, Mletý Standard a Otrávená Generace. Jde o předběžnou koncertní nabídku; faktické odehrání není tímto zdrojem potvrzeno."
+}
