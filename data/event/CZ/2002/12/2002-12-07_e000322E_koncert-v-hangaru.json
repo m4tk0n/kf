@@ -1,0 +1,55 @@
+{
+  "id": "e000322E",
+  "name": "Koncert v Hangáru",
+  "datum_od": "2002-12-07",
+  "datum_do": "2002-12-07",
+  "country": "CZ",
+  "city": "Opava",
+  "venue_id": "v000152H",
+  "band_ids": [
+    "b000070A",
+    "b000008S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Totální nasazení – archiv koncertů",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí 2002-12-07, Hangár, Opava. Účinkující dle archivu: Aqva Silentia, Šanov I."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2002-12-07",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum doloženo archivem koncertů."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
