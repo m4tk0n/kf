@@ -1,0 +1,99 @@
+{
+  "id": "e000352E",
+  "name": "Rock & Punk",
+  "datum_od": "2006-09-23",
+  "datum_do": "2006-09-23",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000135S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mletý Standard – Akce všechny",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Vlastní archiv kapely uvádí 23. 9. 2006 Rock & Punk, Frýdek-Místek – Sokolík, s Mletým Standardem, StoneFree, Existenc, Průser doma a Cod Livers."
+    },
+    {
+      "id": "S2",
+      "title": "Mletý standard – profil a historie kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5957",
+      "accessed_at": "2026-12-11",
+      "type": "band_history",
+      "notes": "Retrospektivní vyprávění kapely detailně popisuje akci 23. 9. 2006 jako její první veřejné vystoupení; uvádí účast přibližně 250 lidí, průběh večera a další účinkující včetně speciálního hosta Myšlenková Křeč."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2006-09-23",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum potvrzeno vlastním archivem kapely i retrospektivním popisem účinkující kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  },
+  "notes": "První veřejné vystoupení Mletého Standardu. Line-up dle vlastního archivu: Mletý Standard, StoneFree, Existenc, Průser doma, Cod Livers; retrospektiva Punk.cz navíc popisuje Myšlenkovou Křeč jako speciálního hosta večera. Do band_ids je propojena pouze Mletý Standard; ostatní účinkující nejsou zatím katalogově ověřeni."
+}
