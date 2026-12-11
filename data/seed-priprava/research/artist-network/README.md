@@ -3261,3 +3261,9 @@ Zdroje:
 - Oficiální archiv Barráku uvádí Aqva Silentia, Malomocnost prázdnoty, Zeměžluč, Do řady! a A co jako?; Punk.cz uvádí stejný název akce a datum.
 - Důležitá výhrada: rozhovor Ostravan 2020 popisuje ojedinělý koncert v roce 2015 jako benefiční akci, na kterou kapelu přizvali přes Jo Riittää!. Není zatím doloženo, že šlo právě o výroční koncert 14. 11. 2015; tyto dvě informace proto neslučovat bez dalšího pramene.
 - Zdroje: https://www.barrak-club.cz/cz/historie/2015 ; https://www.punk.cz/index.asp?menu=603&mesic=11&rok=2015 ; https://www.ostravan.cz/63538/vyplachu-mozku-je-zapotrebi-celit-tvrdi-clenove-obnovene-punkove-formace-aqva-silentia/
+
+
+### Další nález Aqva Silentia – 15. 5. 2004
+- Zelesa Fest, Kamejk nad Vltavou; koncertní archiv The Fialky uvádí „Zalesa fest + Aqva silentia, Ohlašovna…“.
+- Založen event e000334E; venue zůstává null, protože archiv neidentifikuje konkrétní areál. Line-up je neúplný.
+- Zdroj: https://thefialky.cz/koncerty-2000-2015/ (řádek 15. 05. 2004).
