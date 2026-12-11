@@ -1,0 +1,83 @@
+{
+  "id": "e000357E",
+  "name": "F-M bez KSČ",
+  "datum_od": "2010-10-02",
+  "datum_do": "2010-10-02",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000155N",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Vlastní archiv kapely uvádí 2. 10. 2010 v zahradě Národního domu ve Frýdku-Místku a výslovně píše „jsme volili spolu s“ následujícími účinkujícími: René Souček, The Cornflakes, RK130, David Stypka, Downbelow, Lenka Dusilová a Jakub Tichý. To potvrzuje účast Mletého Standardu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-10-02",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum uvedeno v retrospektivním archivu účinkující kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Hudební akce v zahradě Národního domu. Line-up dle archivu: Mletý Standard, René Souček, The Cornflakes, RK130, David Stypka, Downbelow, Lenka Dusilová a Jakub Tichý. Do band_ids je propojen pouze Mletý Standard; ostatní účinkující zatím nejsou připojeni k tomuto eventu."
+}
