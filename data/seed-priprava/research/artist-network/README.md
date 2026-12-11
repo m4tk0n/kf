@@ -3253,3 +3253,11 @@ Zdroje:
 - https://www.punkfloid.com/2004-archiv-koncertu
 - https://www.fobiazine.net/news_detail/911/old
 - https://www.silver-rocket.org/koncerty/archiv/2009/
+
+
+### Doplnění 2015 – výroční koncert Aqva Silentia
+- 14. 11. 2015, Barrák Music Club, Ostrava: „Po nás potopa: Aqva Silentia 20 let od vzniku a 5 let od rozpadu“.
+- Založen event e000333E, venue propojeno na existující v000140B (Barrák Music Club).
+- Oficiální archiv Barráku uvádí Aqva Silentia, Malomocnost prázdnoty, Zeměžluč, Do řady! a A co jako?; Punk.cz uvádí stejný název akce a datum.
+- Důležitá výhrada: rozhovor Ostravan 2020 popisuje ojedinělý koncert v roce 2015 jako benefiční akci, na kterou kapelu přizvali přes Jo Riittää!. Není zatím doloženo, že šlo právě o výroční koncert 14. 11. 2015; tyto dvě informace proto neslučovat bez dalšího pramene.
+- Zdroje: https://www.barrak-club.cz/cz/historie/2015 ; https://www.punk.cz/index.asp?menu=603&mesic=11&rok=2015 ; https://www.ostravan.cz/63538/vyplachu-mozku-je-zapotrebi-celit-tvrdi-clenove-obnovene-punkove-formace-aqva-silentia/
