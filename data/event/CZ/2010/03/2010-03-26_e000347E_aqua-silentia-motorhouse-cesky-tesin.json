@@ -1,0 +1,78 @@
+{
+  "id": "e000347E",
+  "name": "Koncert Aqva Silentia – Motorhouse",
+  "datum_od": "2010-03-26",
+  "datum_do": "2010-03-26",
+  "country": "CZ",
+  "city": "Český Těšín",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-11",
+      "type": "concert_archive",
+      "notes": "Archivní/programový záznam uvádí kapelu v line-upu. Bez následného reportu není samotný archivní zápis důkazem, že se akce skutečně uskutečnila. Zápis uvádí Red Insect, Aqua Silentia, Estar Alerta a Papa Furat La Muerte."
+    },
+    {
+      "id": "S2",
+      "title": "Plakát – Red Insect, Aqua Silentia, Estar Alerta, Papa Furat La Muerte",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/plagaty/lovenriot.jpg",
+      "accessed_at": "2026-12-11",
+      "type": "concert_poster",
+      "notes": "Plakát uvádí 26. 3. 2010 od 18:00, Český Těšín, klub Motorhouse a line-up. Název kapely je zapsán jako Aqua Silentia."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-03-26",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum nebo festivalový interval vychází z uvedených zdrojů."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
