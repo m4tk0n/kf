@@ -202,3 +202,13 @@ Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely.
 - 15. 5. 2009 – O’piči fest: vlastní archiv uvádí line-up Zatracená generace, The Pierrots a The Neunikneš; Mletý Standard není v line-upu jmenován, proto mu účast nepřipisuji.
 - 24. 4. 2009 – fest PUNK fest, Hard Café Karviná: uvedený line-up The Snopl, Porucha ucha, Zatracená generace a Neznalost Neomlouvá; Mletý Standard není uveden.
 - 3. 7. 2009 Lesní PUnK a 4. 7. 2009 Lesní punk jsou sloučeny do jediného festivalového rozsahu 3.–4. 7., nikoli do dvou samostatných eventů.
+
+
+## Doplnění programu Sweetsen Fest 2011
+
+### e000379E – Sweetsen Fest 011, 30. 6. 2011, Stoun Stage
+- Dobový článek NašePraha.cz z 29. 6. 2011 zveřejňuje program festivalu na 30. 6.–2. 7. 2011 a uvádí Mletý Standard ve čtvrtek 30. 6. na Stoun Stage v čase 19:25–20:15.
+- Jde o silný doklad zařazení do programu, ale zdroj byl publikován před akcí; faktické odehrání zatím není nezávisle doloženo. Záznam proto nese výslovnou poznámku o povaze důkazu.
+- Další program Stoun Stage: Líheň, Stone Free, Behind the Door a Dolls in the Factory.
+- Přesná fyzická identita festivalové Stoun Stage nebyla z článku určena; venue_id zůstává null.
+- Zdroj: https://www.nasepraha.cz/sweetsen-fest-zacina-frydek-mistek-se-bude-bavit-i-pomahat/
