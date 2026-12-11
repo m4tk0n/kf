@@ -3274,3 +3274,9 @@ Zdroje:
 - Založen event e000335E a propojen na existující venue v000150T (Tančírna).
 - Kontrolní negativní stopa: koncert 17. 5. 2008 v Púchově (Načo názov, Aqva Silentia, Vysoké Napětí…) archiv Vysokého Napětí výslovně označuje „z důvodu nemoci zde nehrajeme“; Aqva Silentia proto není vedena jako odehraný účinkující.
 - Zdroje: https://www.volant.cz/konc_main.php?year=2008 ; https://www.vysokenapeti.cz/en-GB/tour-dates
+
+
+### Zpřesnění starších záznamů (2026-12-11)
+- e000331E (Punkový Rej č. 3, 11. 12. 2004): přidán retrospektivní archiv Punk Floid, který potvrzuje uskutečnění a výslovně jmenuje Aqva Silentia. Akce už není podložena pouze dobovým oznámením.
+- e000313E (Trampled Boot Fest 2, 7. 5. 2005): přidán dobový report ve Zpravodaji města Velká Bíteš. Potvrzuje konání v přísálí kulturního domu a popisuje vystoupení Aqva Silentia.
+- Nově založené eventy v této fázi: e000334E (Zelesa Fest, 15. 5. 2004) a e000335E (Tančírna, Ostrava, 25. 4. 2008). Čítač event je 335.
