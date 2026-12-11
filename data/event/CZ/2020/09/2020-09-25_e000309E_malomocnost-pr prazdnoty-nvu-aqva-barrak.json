@@ -1,0 +1,91 @@
+{
+  "id": "e000309E",
+  "name": "Malomocnost prázdnoty, N.V.Ú., Aqva Silentia – Barrák",
+  "datum_od": "2020-09-25",
+  "datum_do": "2020-09-25",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A",
+    "b000318N"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MALOMOCNOST PRÁZDNOTY, NVÚ, AQVA SILENTIA",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/program/760-malomocnost-prazdnoty-nvu-aqva-silentia",
+      "accessed_at": "2026-12-11",
+      "type": "event_listing",
+      "notes": "Oficiální program klubu: pátek 25. 9. 2020, 20:00, Barrák Music Club, Fügnerova 595/1, Ostrava. Plakát/program uvádí všechny tři účinkující. Line-up: Malomocnost prázdnoty, N.V.Ú., Aqva Silentia. Začátek 20:00."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2020-09-25",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oficiální program klubu: pátek 25. 9. 2020, 20:00, Barrák Music Club, Fügnerova 595/1, Ostrava. Plakát/program uvádí všechny tři účinkující."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
