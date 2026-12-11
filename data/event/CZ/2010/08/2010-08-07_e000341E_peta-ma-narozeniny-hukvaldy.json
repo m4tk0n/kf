@@ -1,0 +1,92 @@
+{
+  "id": "e000341E",
+  "name": "Péťa má narozeniny",
+  "datum_od": "2010-08-07",
+  "datum_do": "2010-08-07",
+  "country": "CZ",
+  "city": "Hukvaldy",
+  "venue_id": "v000142K",
+  "tour_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty – archiv Vysoké Napětí",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv Vysokého Napětí uvádí 7. 8. 2010 narozeninovou akci v Hukvaldech s Vysokým Napětím, Degradací, Anti-Covers, Pokustone a Aqva Silentia."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-08-07",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum podle retrospektivního koncertního archivu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
