@@ -1,0 +1,50 @@
+{
+  "id": "e000316E",
+  "name": "Aqva Silentia – 15 let tour / U Tetoura",
+  "datum_od": "2010-10-15",
+  "datum_do": "2010-10-15",
+  "country": "CZ",
+  "city": "Zlín – Malenovice",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A",
+    "b000278D",
+    "b000240V"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Aqva Silentia – 15 LET TOUR / U Tetoura",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/54479-zlin-malenovice-15-let-tour-u-tetoura-aqva-silentia",
+      "accessed_at": "2026-12-11",
+      "type": "concert_listing",
+      "notes": "U Tetoura, Zlín-Malenovice; Aqva Silentia, Spínací špendlík, Degradace, Vysoké napětí, Anti-Covers."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-10-15",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum a line-up z Bandzone."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
