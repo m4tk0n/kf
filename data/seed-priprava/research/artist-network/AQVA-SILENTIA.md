@@ -129,3 +129,9 @@ Archivní seznamy kapel jsou užitečné retrospektivní doklady, ale line-upy o
 - Záznam je přidán jako související událost koncertní sítě Vysokého Napětí; **Aqva Silentia na tomto line-upu doložena není** a není propojena.
 - U `e000335E` (25. 4. 2008, Tančírna, Ostrava) byla opravena kontrola `/band_ids`: archiv Volantu výslovně uvádí Aqva Silentia, takže účast kapely je nyní označena jako ověřená.
 - Zdrojové archivy: https://mletystandard.cz/akce-vsechny/ ; https://www.vysokenapeti.cz/koncerty ; https://www.volant.cz/konc_main.php?year=2008
+
+
+## Kontrola programu Sokolíku – 7. 3. 2009
+- U eventu `e000317E` byla znovu porovnána lednová a únorová čísla městského zpravodaje. Obě shodně oznamují koncert 7. 3. 2009 v Sokolíku se Znouzectností a Aqva Silentia. Lednové vydání uvádí začátek 20:00 a pouze tyto dvě kapely; únorové vydání uvádí 19:30 a doplňuje The Perdition (ex Rev Ulice).
+- Datum má nyní v `date_claims` oba zdroje. Rozpor v čase a rozšíření line-upu je zachován. Ani jeden zdroj nepotvrzuje uskutečnění; archiv Vysokého Napětí tuto akci v odehraných koncertech neuvádí, což samo o sobě není důkaz zrušení.
+- Nově znovu prověřené archivy: Mletý Standard (https://mletystandard.cz/akce-vsechny/), Volant (https://www.volant.cz/konc_main.php?year=2008), Vysoké Napětí (https://www.vysokenapeti.cz/koncerty). Potvrdily a zpřesnily síťovou akci Nebe & Dudy Fest 26. 4. 2008 (`e000351E`) a koncert Volantu s Punk Floid a Aqva Silentia 25. 4. 2008 (`e000335E`); žádný další nový koncert Aqva Silentia z těchto archivů doložen nebyl.
