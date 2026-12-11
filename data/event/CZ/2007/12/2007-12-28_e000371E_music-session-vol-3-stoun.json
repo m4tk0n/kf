@@ -1,0 +1,92 @@
+{
+  "id": "e000371E",
+  "name": "Music Session Vol.3",
+  "datum_od": "2007-12-28",
+  "datum_do": "2007-12-28",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000107S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí vystoupení ve Stounu po boku RK130."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2007-12-28",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum uvedeno v koncertním archivu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    }
+  },
+  "notes": "Archiv uvádí vystoupení ve Stounu po boku RK130. Ostatní kapely zatím nejsou propojeny s katalogovými ID, dokud nebude ověřena jejich identita."
+}
