@@ -1,0 +1,66 @@
+{
+  "id": "e000350E",
+  "name": "Albánský DIY Fest 8",
+  "datum_od": "2009-08-28",
+  "datum_do": "2009-08-29",
+  "country": "CZ",
+  "city": "Český Těšín",
+  "venue_id": "v000158A",
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-11",
+      "type": "concert_archive",
+      "notes": "Archivní/programový záznam uvádí kapelu v line-upu. Bez následného reportu není samotný archivní zápis důkazem, že se akce skutečně uskutečnila. Uvádí Albánský DIY Fest 8, 28.–29. 8. 2009, areál na Válcovně v Českém Těšíně; Aqva Silentia je mezi účinkujícími."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-08-28",
+      "precision": "range",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Festivalový interval 28.–29. 8. 2009; přesný den vystoupení Aqva Silentia není uveden."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
