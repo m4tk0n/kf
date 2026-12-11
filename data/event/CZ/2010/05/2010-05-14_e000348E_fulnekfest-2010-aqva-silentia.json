@@ -1,0 +1,64 @@
+{
+  "id": "e000348E",
+  "name": "Fulnekfest 2010",
+  "datum_od": "2010-05-14",
+  "datum_do": "2010-05-15",
+  "country": "CZ",
+  "city": "Fulnek",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "FULNEKFEST 2010 – info",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/3932/fulnekfest-2010-info",
+      "accessed_at": "2026-12-11",
+      "type": "festival_announcement",
+      "notes": "Oznámení z 28. 3. 2010 uvádí festival 14.–15. 5. 2010 ve Fulneku, v areálu autocampu Jerlochovice, a mezi účinkujícími Aqva Silentia. Konkrétní den jejího vystoupení není uveden."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-05-14",
+      "precision": "range",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Festivalový interval 14.–15. 5. 2010; přesný den vystoupení Aqva Silentia není znám."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
