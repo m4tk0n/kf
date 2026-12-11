@@ -1,0 +1,81 @@
+{
+  "id": "e000363E",
+  "name": "Bambucha",
+  "datum_od": "2011-10-15",
+  "datum_do": "2011-10-15",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": null,
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí koncert v Bambucha ve Frýdku-Místku a účinkující Trochumoc, Mletý Standard a Líheň. Přesná identita/adresa prostoru není doložena."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2011-10-15",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum uvedeno v archivu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Archiv uvádí koncert v Bambucha ve Frýdku-Místku a účinkující Trochumoc, Mletý Standard a Líheň. Přesná identita/adresa prostoru není doložena. Ostatní účinkující nejsou zatím propojeni s katalogovými ID, dokud nebude ověřena jejich identita."
+}
