@@ -1,0 +1,164 @@
+{
+  "id": "b000336B",
+  "name": "Bad Joker's Cream",
+  "genres": [
+    "hard rock",
+    "glam rock"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/badjokers",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hard/glam-rocková kapela z Frýdku-Místku založená v roce 2013. Vychází z hardrockových riffů 70. a 80. let s příměsí moderního rocku a metalu. V roce 2023 se profil Bandzone objevuje pod navazujícím názvem Joker's IV; historické koncertní názvy Bad Joker's Cream je třeba zachovat pro starší období.",
+  "rok-od": 2013,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "badjokerscream@gmail.com",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2014,
+      "nazev": "Let's Crush",
+      "typ": "singl",
+      "format": null,
+      "poznamka": "Singl uváděný na Bandzone."
+    },
+    {
+      "rok": 2015,
+      "nazev": "First Cream",
+      "typ": "EP",
+      "format": null,
+      "poznamka": "Debutové EP; zdroje uvádějí nahrávání v roce 2014 a vydání v období 2015."
+    },
+    {
+      "rok": 2016,
+      "nazev": "Behind The Mask",
+      "typ": "album",
+      "format": "LP (údaj Bandzone; fyzický nosič neověřen)",
+      "poznamka": "Debutové album vydané v červnu 2016."
+    },
+    {
+      "rok": 2017,
+      "nazev": "Perfect Deal",
+      "typ": "singl",
+      "format": null,
+      "poznamka": "Bandzone uvádí re-recorded version singlu z roku 2017."
+    },
+    {
+      "rok": 2023,
+      "nazev": "Pink World",
+      "typ": "album",
+      "format": null,
+      "poznamka": "Vydání doloženo profilem Joker's IV; jde o pozdější vývoj kapely pod navazujícím názvem."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bad Joker's Cream – Bandzone, informace o kapele",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/badjokers?at=info",
+      "accessed_at": "2026-12-11",
+      "type": "band_profile",
+      "notes": "Uvádí vznik v polovině roku 2013 ve Frýdku-Místku, sestavy a chronologii včetně EP First Cream, alba Behind the Mask, singlů a změn sestavy."
+    },
+    {
+      "id": "S2",
+      "title": "BAD JOKER’S CREAM: Vrátit rock do mladých duší",
+      "publisher": "Czechblade",
+      "url": "https://czechblade.cz/clanek/2328/bad-joker-s-cream-vratit-rock-do-mladych-dusi/",
+      "accessed_at": "2026-12-11",
+      "type": "interview",
+      "notes": "Profil/interview potvrzuje vznik 2013 ve Frýdku-Místku, glam-rockový styl, EP First Cream (2015), album Behind The Mask (2016) a sestavu v daném období."
+    },
+    {
+      "id": "S3",
+      "title": "Bad Joker's Cream",
+      "publisher": "Rádio BEAT",
+      "url": "https://www.radiobeat.cz/cs/1/18585/bad-joker-s-cream/",
+      "accessed_at": "2026-12-11",
+      "type": "band_profile",
+      "notes": "Retrospektivní profil z 29. 3. 2022 uvádí založení 2013 ve Frýdku-Místku, styl, EP First Cream, album Behind The Mask a plánované album Pink World."
+    },
+    {
+      "id": "S4",
+      "title": "Joker's IV – Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/jokersfourband",
+      "accessed_at": "2026-12-11",
+      "type": "band_profile_and_discography",
+      "notes": "Profil uvádí, že Joker's IV dříve vystupovali jako Bad Joker's Cream, a diskografii Pink World (2023), When We Were Kids (2023) a Intro (2023)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
