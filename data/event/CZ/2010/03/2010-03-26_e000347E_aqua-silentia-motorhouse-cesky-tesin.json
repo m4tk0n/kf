@@ -5,7 +5,7 @@
   "datum_do": "2010-03-26",
   "country": "CZ",
   "city": "Český Těšín",
-  "venue_id": null,
+  "venue_id": "v000160M",
   "band_ids": [
     "b000070A"
   ],
@@ -64,8 +64,11 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/band_ids": {
       "verified": true,
