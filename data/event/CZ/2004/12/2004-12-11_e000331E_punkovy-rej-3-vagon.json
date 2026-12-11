@@ -1,0 +1,90 @@
+{
+  "id": "e000331E",
+  "name": "Punkový Rej č. 3",
+  "datum_od": "2004-12-11",
+  "datum_do": "2004-12-11",
+  "country": "CZ",
+  "city": "Havlíčkův Brod",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkový Rej č. 3 – oznámení programu",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/911/old",
+      "accessed_at": "2026-12-11",
+      "type": "event_announcement",
+      "notes": "Dobové oznámení z 29. 11. 2004 uvádí koncert 11. 12. 2004 v klubu Vagon, Havlíčkův Brod, od 15:00; line-up N.V.Ú., Plus Mínus (SK), Sex Deviants, Gauneři, V.T. Marvin, Aqva Silentia, Houba, Thalidomide, Punk Floid, Zpraku!, Sicherhatesystem, Rude Guerilla, Mimoritmus a Primitiv Plebs. Jde o předběžné oznámení, nikoli následný report; konání zatím není nezávisle potvrzeno."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2004-12-11",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Dobové oznámení z 29. 11. 2004 uvádí koncert 11. 12. 2004 v klubu Vagon, Havlíčkův Brod, od 15:00; line-up N.V.Ú., Plus Mínus (SK), Sex Deviants, Gauneři, V.T. Marvin, Aqva Silentia, Houba, Thalidomide, Punk Floid, Zpraku!, Sicherhatesystem, Rude Guerilla, Mimoritmus a Primitiv Plebs. Jde o předběžné oznámení, nikoli následný report; konání zatím není nezávisle potvrzeno."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
