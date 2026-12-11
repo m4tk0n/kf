@@ -110,3 +110,5 @@ Archivní seznamy kapel jsou užitečné retrospektivní doklady, ale line-upy o
 - `e000348E` – Fulnekfest 2010, 14.–15. 5. 2010, Fulnek, autocamp Jerlochovice. Oznámení FOBIAZINE uvádí Aqva Silentia v programu, ale neurčuje její konkrétní den. Event proto zachovává celý dvoudenní interval.
 - `e000349E` – 15. 5. 2010, Frýdek-Místek, hudební klub M.U.Z.A., Orgasmatron Rock’n’roll Spring Night. Archiv Orgasmatron na Bandzone uvádí Aqva Silentia a Bratrovu svatbu; následný report zatím nenalezen.
 - Poznámka k souběhu: datum 15. 5. 2010 v M.U.Z.A. časově zasahuje do dvoudenního Fulnekfestu. Protože oznámení Fulnekfestu neuvádí den vystoupení Aqva Silentia, jde o nevyřešený časový překryv, nikoli automaticky o rozpor.
+
+- Doplněna samostatná venue pro tři přesně pojmenovaná místa z nových záznamů: `v000159A` Autocamp Jerlochovice (Fulnek), `v000160M` Klub Motorhouse (Český Těšín) a `v000161M` Hudební klub M.U.Z.A. (Frýdek-Místek). Adresy zůstávají neověřené a nejsou domýšleny.
