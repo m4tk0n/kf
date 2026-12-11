@@ -78,3 +78,7 @@ Poznámka: tento výpis je rešeršní extrakt z vlastního archivu kapely, niko
 ## Nové zdroje
 - Punk.cz – historie Mletého Standardu: https://www.punk.cz/index.asp?menu=602&record=5957
 - Městský program Sweetsen Fest 2010: https://www.frydekmistek.cz/jiz-tento-tyden-sweetsen-fest/
+
+
+### Oprava chronologie prvních koncertů
+- Upřesnění: koncert `e000352E` dne 23. 9. 2006 není prvním, ale **druhým** koncertem Mletého Standardu. Retrospektivní text Punk.cz popisuje dřívější první vystoupení v prosinci na soutěži amatérských kapel v Sokolíku, ale neuvádí rok. Proto první koncert zatím nelze datovat a nesmí být založen jako přesný event.
