@@ -1,0 +1,83 @@
+{
+  "id": "e000358E",
+  "name": "Plexis – koncert ve Stounu",
+  "datum_od": "2011-05-07",
+  "datum_do": "2011-05-07",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000107S",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Vlastní retrospektivní koncertní archiv kapely uvádí konkrétní datum, akci a místo; text potvrzuje účast Mletého Standardu. Archiv uvádí „s Plexis ve Stounu!!!!“, což potvrzuje vystoupení Mletého Standardu společně s Plexis."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2011-05-07",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum uvedeno v archivu účinkující kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  },
+  "notes": "Archiv uvádí „s Plexis ve Stounu!!!!“, což potvrzuje vystoupení Mletého Standardu společně s Plexis."
+}
