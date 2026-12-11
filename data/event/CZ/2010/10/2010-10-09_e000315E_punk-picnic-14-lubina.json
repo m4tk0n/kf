@@ -5,7 +5,7 @@
   "datum_do": "2010-10-09",
   "country": "CZ",
   "city": "Frenštát pod Radhoštěm",
-  "venue_id": null,
+  "venue_id": "v000146H",
   "band_ids": [
     "b000070A"
   ],
@@ -40,6 +40,12 @@
     },
     "/band_ids": {
       "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
       "source_ids": [
         "S1"
       ]
