@@ -1,0 +1,48 @@
+{
+  "id": "e000313E",
+  "name": "Trampled Boot Fest 2",
+  "datum_od": "2005-05-07",
+  "datum_do": "2005-05-07",
+  "country": "CZ",
+  "city": "Velká Bíteš",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zpravodaj města Velká Bíteš – červen 2005",
+      "publisher": "Město Velká Bíteš",
+      "url": "https://old.vbites.cz/images/stories/velkabites/kultura/recenze-klubkultury/zpravodaj-mesta/cerven2005-2.pdf#page=23",
+      "accessed_at": "2026-12-11",
+      "type": "contemporary_report",
+      "notes": "Potvrzuje konání 7. 5. 2005 v přísálí kulturního domu; hrály Hoten toten, Aqva Silentia, Mawataki a Karel Kryl revival."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2005-05-07",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Dobový městský zpravodaj."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
