@@ -3267,3 +3267,10 @@ Zdroje:
 - Zelesa Fest, Kamejk nad Vltavou; koncertní archiv The Fialky uvádí „Zalesa fest + Aqva silentia, Ohlašovna…“.
 - Založen event e000334E; venue zůstává null, protože archiv neidentifikuje konkrétní areál. Line-up je neúplný.
 - Zdroj: https://thefialky.cz/koncerty-2000-2015/ (řádek 15. 05. 2004).
+
+
+### Další nález Aqva Silentia – 25. 4. 2008
+- Ostrava, Tančírna: archiv Volantu uvádí společný koncert s Punk Floid a Aqva Silentia.
+- Založen event e000335E a propojen na existující venue v000150T (Tančírna).
+- Kontrolní negativní stopa: koncert 17. 5. 2008 v Púchově (Načo názov, Aqva Silentia, Vysoké Napětí…) archiv Vysokého Napětí výslovně označuje „z důvodu nemoci zde nehrajeme“; Aqva Silentia proto není vedena jako odehraný účinkující.
+- Zdroje: https://www.volant.cz/konc_main.php?year=2008 ; https://www.vysokenapeti.cz/en-GB/tour-dates
