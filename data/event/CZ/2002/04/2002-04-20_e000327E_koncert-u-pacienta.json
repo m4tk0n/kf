@@ -1,0 +1,90 @@
+{
+  "id": "e000327E",
+  "name": "Koncert U Pacienta",
+  "datum_od": "2002-04-20",
+  "datum_do": "2002-04-20",
+  "country": "CZ",
+  "city": "Babice u Havlíčkova Brodu",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cecek Records – archiv koncertů",
+      "publisher": "Cecek Records",
+      "url": "https://cecek.com/main.php3?id=2",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv Cecek Records uvádí 20. 4. 2002 v Babicích u Havlíčkova Brodu, U Pacienta, line-up Ilegality (SK), Aggressive Tyrants, Vision Days, Nuit, Aqva Silentia, Svině!, Primitiv Plebs, K.Z.O. a S.P.D. Zatím je propojena pouze Aqva Silentia; ostatní účinkující vyžadují kontrolu katalogu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2002-04-20",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Archiv Cecek Records uvádí 20. 4. 2002 v Babicích u Havlíčkova Brodu, U Pacienta, line-up Ilegality (SK), Aggressive Tyrants, Vision Days, Nuit, Aqva Silentia, Svině!, Primitiv Plebs, K.Z.O. a S.P.D. Zatím je propojena pouze Aqva Silentia; ostatní účinkující vyžadují kontrolu katalogu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
