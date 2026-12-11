@@ -82,3 +82,19 @@ Poznámka: tento výpis je rešeršní extrakt z vlastního archivu kapely, niko
 
 ### Oprava chronologie prvních koncertů
 - Upřesnění: koncert `e000352E` dne 23. 9. 2006 není prvním, ale **druhým** koncertem Mletého Standardu. Retrospektivní text Punk.cz popisuje dřívější první vystoupení v prosinci na soutěži amatérských kapel v Sokolíku, ale neuvádí rok. Proto první koncert zatím nelze datovat a nesmí být založen jako přesný event.
+
+
+## Další zpracované koncerty – listopad 2006
+
+### e000354E – Pop-Rockový večer, 3. 11. 2006, Benátky, Ostrava
+- Vlastní archiv Mletého Standardu uvádí uskutečněnou účast kapely na akci.
+- Line-up: Mletý Standard, StoneFree, Únikový západ, Experiment.
+- Přesná identita prostoru označeného jako „Benátky“ nebyla potvrzena; `venue_id` zůstává null.
+
+### e000355E – BOOGALOO No. 1, 11. 11. 2006, U Máně, Řepiště
+- Vlastní archiv Mletého Standardu uvádí uskutečněnou účast kapely.
+- Line-up: Fecal Matters, Zatracená generace, Crooked Beats, Myšlenková Křeč, Mletý Standard, Nirvana revival.
+- Současný oficiální web Hospody U Máně potvrzuje dnešní provozovnu na Mírové 49 v Řepištích, ale nedokládá, že jde o totožný koncertní prostor v roce 2006. Proto zatím není přiřazeno `venue_id`.
+- Zdroj k dnešní provozovně: https://www.hospodaumane.cz/
+
+Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu účinkující kapely. Spoluúčinkující jsou uvedeni v poznámkách, nikoli v `band_ids`, dokud nebudou spolehlivě identifikováni v katalogu.
