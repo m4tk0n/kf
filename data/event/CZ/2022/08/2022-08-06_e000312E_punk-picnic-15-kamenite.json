@@ -1,0 +1,93 @@
+{
+  "id": "e000312E",
+  "name": "Punk Picnic 15",
+  "datum_od": "2022-08-06",
+  "datum_do": "2022-08-06",
+  "country": "CZ",
+  "city": "Vyšní Lhoty",
+  "venue_id": null,
+  "band_ids": [
+    "b000070A",
+    "b000046D",
+    "b000008S",
+    "b000164H"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kulturní areál Kamenité – archiv událostí",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/mista-cesko/kulturni-areal-kamenite/",
+      "accessed_at": "2026-12-11",
+      "type": "venue_archive",
+      "notes": "Archiv místa uvádí 6. 8. 2022, Punk Picnic 15, Kulturní areál Kamenité, Vyšní Lhoty a účinkující HNF, Davová psychóza, Šanov 1, Hasiaci Prístroj, Nekultura a Aqva Silentia. Report PUNKGEN potvrzuje pořádání akcí partou kolem Aqva Silentia; line-up doplněn také z oficiálního profilu kapely a video popisu. Line-up: HNF (Hrdinové nové fronty), Davová psychóza, Šanov 1, Hasiaci Prístroj, Nekultura, Aqva Silentia."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2022-08-06",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Archiv místa uvádí 6. 8. 2022, Punk Picnic 15, Kulturní areál Kamenité, Vyšní Lhoty a účinkující HNF, Davová psychóza, Šanov 1, Hasiaci Prístroj, Nekultura a Aqva Silentia. Report PUNKGEN potvrzuje pořádání akcí partou kolem Aqva Silentia; line-up doplněn také z oficiálního profilu kapely a video popisu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
