@@ -1,0 +1,148 @@
+{
+  "id": "b000335U",
+  "name": "Under the Skin",
+  "genres": [
+    "crossover rock",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": "https://officialundertheskin.bandcamp.com/",
+    "bandzone": "https://bandzone.cz/undertheskin",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Čtyřčlenná crossover-rocková kapela z Frýdku-Místku. Pod názvem Under the Skin působí od roku 2012; její předchozí vývoj zahrnoval projekt Son of Sorrow. Vydala demo Home a alba Moth & bulb a Planet Earth's Survivors. Sestava doložená v letech 2015–2017: Pavel Krpec (zpěv, kytara), Jan Ševčík (kytara), Petr Urbiš (baskytara), Jiří Ševčík (bicí).",
+  "rok-od": 2012,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2012,
+      "nazev": "Home",
+      "typ": "demo",
+      "format": null,
+      "poznamka": "Demo uváděné v profilu kapely a v rozhovoru; fyzický nosič nebyl ověřen."
+    },
+    {
+      "rok": 2015,
+      "nazev": "Moth & bulb",
+      "typ": "album",
+      "format": null,
+      "poznamka": "Debutové album; Bandcamp uvádí vydání 14. 3. 2015. Záznam obsahuje 6 skladeb."
+    },
+    {
+      "rok": 2017,
+      "nazev": "Planet Earth's Survivors",
+      "typ": "album",
+      "format": null,
+      "poznamka": "Konceptuální album, 5 skladeb dle Bandzone."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Under the skin – oficiální Bandcamp",
+      "publisher": "Under the skin",
+      "url": "https://officialundertheskin.bandcamp.com/album/moth-bulb",
+      "accessed_at": "2026-12-11",
+      "type": "official_release_page",
+      "notes": "Uvádí vydání Moth & bulb dne 14. 3. 2015, sestavu, nahrávání v roce 2014 a časovou osu kapely včetně dema Home (2012)."
+    },
+    {
+      "id": "S2",
+      "title": "Under the skin – Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/undertheskin",
+      "accessed_at": "2026-12-11",
+      "type": "band_profile",
+      "notes": "Profil uvádí frýdecko-místecký původ, sestavu, diskografii Moth & bulb (2015) a Planet Earth's Survivors (2017); historický text zároveň zmiňuje starší fázi pod názvem Son of Sorrow."
+    },
+    {
+      "id": "S3",
+      "title": "UNDER THE SKIN – Tvrdí i melancholičtí",
+      "publisher": "Czechblade",
+      "url": "https://www.czechblade.cz/clanek/1218/under-the-skin-tvrdi-i-melancholicti/",
+      "accessed_at": "2026-12-11",
+      "type": "interview",
+      "notes": "Rozhovor z 6. 5. 2015 uvádí vznik sestavy v roce 2010, demo Home z roku 2012 a album Moth & Bulb; žánrové vymezení jako crossover."
+    },
+    {
+      "id": "S4",
+      "title": "UNDER THE SKIN – Fresh Blood",
+      "publisher": "Czechblade",
+      "url": "https://czechblade.cz/freshbloodprofily/under-the-skin-46/",
+      "accessed_at": "2026-12-11",
+      "type": "band_profile",
+      "notes": "Profil uvádí crossover/rock, Frýdek-Místek, sestavu a diskografii 2015 a 2017."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
