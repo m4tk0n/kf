@@ -1,0 +1,92 @@
+{
+  "id": "e000370E",
+  "name": "Možná přijde i Batman",
+  "datum_od": "2007-12-01",
+  "datum_do": "2007-12-01",
+  "country": "CZ",
+  "city": "Frenštát pod Radhoštěm",
+  "venue_id": "v000146H",
+  "band_ids": [
+    "b000334M"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Jubilejní desátý koncert kapely v restauraci Lubina. Spoluúčinkující Zatracená generace, Spiritus, Myšlenková Křeč a Crooked Beats."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2007-12-01",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum uvedeno v koncertním archivu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    }
+  },
+  "notes": "Jubilejní desátý koncert kapely v restauraci Lubina. Spoluúčinkující Zatracená generace, Spiritus, Myšlenková Křeč a Crooked Beats. Ostatní kapely zatím nejsou propojeny s katalogovými ID, dokud nebude ověřena jejich identita."
+}
