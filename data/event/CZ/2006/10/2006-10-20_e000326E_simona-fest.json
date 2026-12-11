@@ -1,0 +1,54 @@
+{
+  "id": "e000326E",
+  "name": "Simona fest",
+  "datum_od": "2006-10-20",
+  "datum_do": "2006-10-20",
+  "country": "CZ",
+  "city": "Frýdlant nad Ostravicí",
+  "venue_id": "v000156H",
+  "band_ids": [
+    "b000070A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Totální nasazení – archiv koncertů",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-11",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí 2006-10-20, Hospoda Na Pasekách, Frýdlant nad Ostravicí. Účinkující dle archivu: Aqva Silentia, Proti směru, Degradace, Public Scandall."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2006-10-20",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum doloženo archivem koncertů."
+    }
+  ],
+  "field_verification": {
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
