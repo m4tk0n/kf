@@ -1,0 +1,132 @@
+{
+  "id": "b000638F",
+  "name": "Frou Frou",
+  "genres": [
+    "new wave"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Krátkodobé novovlnné seskupení z roku 1984 kolem Petra Kumandžase a Karla Malíka; podle České televize je ovlivňovala tehdy populární skupina Bow Wow Wow. Vystoupilo 11. srpna 1984 na festivalu v Meziříčí. Další přesné období činnosti a kompletní sestava nejsou zatím doloženy.",
+  "rok-od": 1984,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Echt! – profil Karla Malíka a jeho předchozích kapel",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2997-echt/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí novovlnnou skupinu Frou Frou z roku 1984, v níž se sešli Karel Malík, Petr Kumandžas a M. Grůša; inspirací byli Bow Wow Wow."
+    },
+    {
+      "id": "S2",
+      "title": "Nátěrová Hmota – vzpomínka na koncerty roku 1984",
+      "publisher": "Zdeněk Fikar / Vimeo",
+      "url": "https://vimeo.com/1006256487",
+      "accessed_at": "2026-12-12",
+      "type": "historical_reminiscence",
+      "notes": "Uvádí Frou-Frou Petra Kumandžase mezi skupinami, které 11. 8. 1984 hrály na festivalu v Českém Meziříčí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
