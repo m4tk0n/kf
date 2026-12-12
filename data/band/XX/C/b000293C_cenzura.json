@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S62",
+      "title": "ŠHT – koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí Cenzúru jako účinkující na Sitňan festu 11. 8. 2007 v Revištském Podzámčí."
     }
   ],
   "field_verification": {
@@ -100,7 +109,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S62"
       ]
     }
   }
