@@ -1,0 +1,257 @@
+{
+  "id": "e000545T",
+  "name": "True Music True Love Fest – Degradace / Crooked Beats / Dead Pope's Company / 52nd St. System, Klub Obluda, Bratislava",
+  "datum_od": "2009-02-27",
+  "datum_do": "2009-02-28",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "v000163O",
+  "band_ids": [
+    "b000278D",
+    "b000277C",
+    "b000397D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí 28. 2. 2009 Bratislava/Obluda a sobotní line-up Degradace, Crooked Beats, Dead Popes Company a 52nd St. System."
+    },
+    {
+      "id": "S2",
+      "title": "True Music True Love Fest – plakát",
+      "publisher": "Two Fingers in the Air and Fabko",
+      "url": "https://punkgen.sk/plagaty/2sins.jpg",
+      "accessed_at": "2026-12-12",
+      "type": "concert_poster",
+      "notes": "Plakát uvádí dvoudenní festival 27.–28. 2. 2009 v Intergalaktické Obludě; v sobotním programu jsou Degradace, Crooked Beats, Dead Popes Company a 52nd St. System."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-02-27",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Začátek dvoudenního festivalu uvedený na plakátu."
+    },
+    {
+      "date": "2009-02-28",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "PUNKGEN umisťuje Degradaci do sobotního programu 28. 2.; plakát uvádí festival 27.–28. 2."
+    }
+  ],
+  "notes": "Plakát a PUNKGEN dokládají program dvoudenního festivalu 27.–28. 2. 2009. Degradace hrála podle PUNKGEN v sobotu 28. 2. Program uvádí také 52nd St. System, jehož identita zatím nebyla v katalogu bezpečně určena. Plakát používá podobu Dead Popes Company; propojení na profil Dead Pope's Company je podloženo přímým odkazem Punk.cz na Bandzone profil. Jde o programovou evidenci, nikoli nezávislé potvrzení skutečného odehrání.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
