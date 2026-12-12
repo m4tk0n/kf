@@ -1,0 +1,184 @@
+{
+  "id": "b000929G",
+  "name": "Glejt",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Dubňany",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/glejtdubnany",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punková kapela z Dubňan, založená v září 2002. Kapela na Bandzone uvádí vlastní tvorbu a nahrávky přinejmenším od roku 2005; mezi doložená vydání patří kompilace Bylo nás pět (2011), singly Rozumbrada a Drzost (2016), Na všecko ser!! (2023) a Sejdeme se v pekle (2024). Vystoupila mimo jiné 29. 3. 2025 v Břeclavi společně se Zeměžlučí, Toxic Future a Stopif.",
+  "rok-od": 2002,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "glejtdubnany@seznam.cz",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2005,
+      "nazev": "Stát – Oi! Punk je v nás",
+      "nosic": "kompilace"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Beerheroes",
+      "nosic": "kompilace"
+    },
+    {
+      "rok": 2011,
+      "nazev": "Bylo nás pět",
+      "nosic": "kompilace"
+    },
+    {
+      "rok": 2016,
+      "nazev": "Rozumbrada",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2016,
+      "nazev": "Drzost",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Na všecko ser!!",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Sejdeme se v pekle",
+      "nosic": "singl"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Glejt – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/glejtdubnany",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí punkové zařazení, Dubňany, kontakt, vznik v září 2002 a diskografii včetně nahrávek z let 2005, 2007, 2011, 2016, 2023 a 2024."
+    },
+    {
+      "id": "S2",
+      "title": "Glejt – profil kapely",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/shlednute-kapely/glejt/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Potvrzuje českou punkovou kapelu z Dubňan, vznik 2002 a koncertní aktivitu; uvádí report z Kravín festu 2025."
+    },
+    {
+      "id": "S3",
+      "title": "Zeměžluč + Glejt, Toxic Future, Stopif",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/550827-2025-03-29-zemezluc-piksla",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Koncertní listing dokládá Glejt mezi čtyřmi vystupujícími kapelami v Piksle v Břeclavi 29. 3. 2025."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
