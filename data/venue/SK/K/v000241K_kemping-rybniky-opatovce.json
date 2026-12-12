@@ -1,0 +1,134 @@
+{
+  "id": "v000241K",
+  "name": "Kemping Rybníky Opatovce",
+  "country": "SK",
+  "city": "Opatovce",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Kemping a festivalový areál v katastru obce Opatovce. Jde o místo konání festivalu Punkáči deťom, nikoli o Farma Ryby: oficiální pořadatel výslovně upozorňuje, že zadání Farma Ryby zavede návštěvníky na druhou stranu kanálu. Oficiální pokyny pro festival uvádějí příjezd přes Dalitrans Veľké Bierovce a souřadnice areálu 48.856780, 17.963672.",
+  "urls": {
+    "web": "https://www.campingopatovce.sk/contact.asp",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kontakt pre Kemping Rybníky Opatovce",
+      "publisher": "Kemping Rybníky Opatovce",
+      "url": "https://www.campingopatovce.sk/contact.asp",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální kontaktní stránka pojmenovává místo jako Kemping Rybníky Opatovce a uvádí adresní lokalitu Rybníky Opatovce v katastru obce Opatovce."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom – oficiální pokyny k příjezdu a areálu",
+      "publisher": "Punkáči deťom – organizátor",
+      "url": "https://punkaci2024.dvebe.sk/",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_venue_information",
+      "notes": "Oficiální pořadatel označuje festivalový areál jako Kemping Rybníky Opatovce. Výslovně varuje, že zadání „Farma ryby Opatovce“ vede na druhou stranu kanálu, nikoli k areálu festivalu; uvádí příjezd přes Dalitrans Veľké Bierovce a souřadnice 48.856780,17.963672."
+    },
+    {
+      "id": "S3",
+      "title": "Festival Punkáči deťom sa vracia do kempingu Rybníky Opatovce",
+      "publisher": "Netky.sk / TASR",
+      "url": "https://www.netky.sk/clanok/festival-punkaci-detom-sa-vracia-do-kempingu-rybniky-opatovce",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_news_report",
+      "notes": "Dobová zpráva z 23. 8. 2023 cituje zakladatele festivalu Andreje Sigeta a potvrzuje konání 12. ročníku 23.–26. 8. 2023 v kempingu Rybníky Opatovce."
+    },
+    {
+      "id": "S4",
+      "title": "Festival Punkáči deťom 2017 – oficiální program",
+      "publisher": "Inviton / organizátor festivalu",
+      "url": "https://www.inviton.eu/e-8890/festival-punkaci-detom-2017",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_lineup",
+      "notes": "Organizátor uvádí konání v areálu rybníků v obci Opatovce. Zápatí stránky současně uvádí Letisko Trenčín, což je v rozporu s hlavním textem a kyvadlovou dopravou; lokaci Opatovce podporují další festivalové a místní zdroje."
+    },
+    {
+      "id": "S5",
+      "title": "Punkáči deťom 2025 – oficiální festivalový web",
+      "publisher": "Punkáči deťom – organizátor",
+      "url": "https://punkaci2024.dvebe.sk/",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_venue_information",
+      "notes": "Oficiální web potvrzuje konání ročníku 2025 v Kempingu Rybníky Opatovce a poskytuje pokyny pro příjezd; zároveň rozlišuje areál od Farma Ryby."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
