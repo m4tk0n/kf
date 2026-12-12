@@ -1,0 +1,122 @@
+{
+  "id": "b000235P",
+  "name": "Panta rei",
+  "genres": [
+    "radical punk"
+  ],
+  "country": "Slovensko",
+  "city": "Mutné",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská radikálně punková kapela Panta Rei z Mutného, založená v roce 1995. První koncerty a demo nahrávku pořídila v roce 1996; v roce 2004 vydala CD Yeblington.",
+  "rok-od": 1995,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S56",
+      "title": "PUNKGEN – koncerty 2005",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 16. 7. 2005 ve Zlatých Moravcích (Napoleon), 14. 9. 2005 v Košicích (Collosseum) a 8. 10. 2005 v Dolném Kubíně (Tata pub), včetně dalších účinkujících."
+    },
+    {
+      "id": "S1",
+      "title": "Panta Rei – profil kapely na Hudobnici.sk",
+      "publisher": "Hudobnici.sk",
+      "url": "https://hudobnici.sk/skupiny/panta-rei/profil",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí Mutné, Slovensko, radikální punk, vznik v roce 1995, první koncerty a demo v roce 1996 a CD Yeblington (2004)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S56"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S56"
+      ]
+    }
+  }
+}
