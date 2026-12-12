@@ -2,7 +2,7 @@
   "id": "b000377J",
   "name": "Ježišovi Pivo Nelej",
   "genres": [],
-  "country": "Slovensko",
+  "country": "SK",
   "city": "Bratislava",
   "urls": {
     "web": null,
@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Účinkující doložený na festivalovém line-upu pod názvem Ježišovi Pivo Nelej. Databáza slovenského punku uvádí stejnojmennou kapelu z Bratislavy. Další biografické údaje zatím nejsou ověřeny.",
+  "description": "Slovenská kapela uváděná v Databáze slovenského punku v souvislosti s Bratislavou. Účast kapely je doložena na Underground festu 8. 7. 2006 v Martině; ročníkový přehled PUNKGEN uvádí název v podobě „Ježišovi pivo nelej“. Podrobnější biografie, žánrové zařazení a diskografie zatím nejsou spolehlivě doloženy.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +35,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_index",
       "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Ježišovi Pivo Nelej“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
+    },
+    {
+      "id": "S3",
+      "title": "Underground Fest 2006 – koncertní přehled",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový archiv uvádí Ježišovi pivo nelej mezi účinkujícími Underground Festu 8. 7. 2006 v Martině; zápis názvu je malými písmeny u slov pivo/nelej."
     }
   ],
   "field_verification": {
@@ -75,7 +84,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -117,7 +128,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls/web": {
