@@ -7,7 +7,21 @@
   "city": "Praha",
   "venue_id": "v000083M",
   "band_ids": [
-    "b000069N"
+    "b000012P",
+    "b000069N",
+    "b000344N",
+    "b000072V",
+    "b000411K",
+    "b000400M",
+    "b000479P",
+    "b000215P",
+    "b000243R",
+    "b000536K",
+    "b000689V",
+    "b000444A",
+    "b000313F",
+    "b000690R",
+    "b000691B"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +33,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "Nežfaleš – koncerty 2018",
+      "publisher": "Nežfaleš – Bandzone",
+      "url": "https://bandzone.cz/nezfales?at=gig&gy=2018",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Kapelní koncertní archiv uvádí Číro Fest 20.–22. 4. 2018 v Modré Vopici a jmenuje Plexis, Načo Názov, Muerti, Kohout plaší smrt, Vision Days, P.U.M., Picasso Blot, Rozpor, Konfront, Valury, Apple Juice, Falešný obvinění, Reckless a Beast Within The Sound; uvádí také dalších deset kapel."
+    },
+    {
+      "id": "S3",
+      "title": "Číro Fest 2018: Punk, číra a skvělé počasí",
+      "publisher": "iREPORT",
+      "url": "https://www.ireport.cz/ciro-fest-2018-punk-cira-a-skvele-pocasi",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_festival_report",
+      "notes": "Report z prvního dne potvrzuje vystoupení Falešný obvinění, Nežfaleš, Vision Days a Kohout plaší smrt."
     }
   ],
   "date_claims": [
@@ -73,9 +105,10 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/tour_id": {
