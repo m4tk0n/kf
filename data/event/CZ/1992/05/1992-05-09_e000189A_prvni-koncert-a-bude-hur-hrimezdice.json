@@ -5,7 +5,7 @@
   "datum_do": "1992-05-09",
   "country": "CZ",
   "city": "Hříměždice",
-  "venue_id": null,
+  "venue_id": "v000225H",
   "band_ids": [
     "b000073A"
   ],
@@ -28,6 +28,15 @@
       "accessed_at": "2026-12-09",
       "type": "band_profile",
       "notes": "Nezávisle opakuje datum prvního koncertu 9. 5. 1992 a historický text o vzniku kapely."
+    },
+    {
+      "id": "S3",
+      "title": "Hostinec U Drobečka – doložení místa",
+      "publisher": "A bude hůř – oficiální web",
+      "url": "https://abudehur.com/historie.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Potvrzuje první koncert 9. 5. 1992 v hostinci U Drobečka v Hříměždicích; přesná adresa není uvedena."
     }
   ],
   "date_claims": [
@@ -81,8 +90,12 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -99,7 +112,7 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/date_claims": {
