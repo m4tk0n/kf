@@ -62,6 +62,24 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí Sitňan společně s Hasiaci prístroj na archivních položkách 26. 2. Vrútky; 4. 3. Bratislava; 5. 3. Moravany nad Váhom; 12. 3. Poprad; 13. 3. Zvolen; 1. 4. Breznička; 2. 4. Žilina; 8. 4. Šaľa; 9. 4. Nitra; 15. 4. Liptovský Mikuláš; 16. 4. Prievidza; 21. 5. Rimavská Sobota. Krom 12. 3. Poprad, kde existuje také dobový report v Real Enemy č. 3, jde pouze o archivní kalendářní stopy bez samostatného potvrzení uskutečnění."
+    },
+    {
+      "id": "S12",
+      "title": "ŠHT – koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí Sitňan 21. 2. 2005 ve Zvolenu (World Club), 10. 2. 2007 v Prievidzi (S klub) a 11. 8. 2007 na Sitňan festu v Revištském Podzámčí. U akce 10. 2. 2007 se lineup liší od PUNKGEN, který místo Sitňanu uvádí ŠHT a Jedinou možnosť."
+    },
+    {
+      "id": "S13",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN u akce 10. 2. 2007 v Prievidzi uvádí ŠHT a Jedinou možnosť, nikoli Sitňan; rozdíl vůči archivu ŠHT je zachován v eventu e000413P."
     }
   ],
   "field_verification": {
@@ -140,7 +158,9 @@
         "S8",
         "S9",
         "S10",
-        "S11"
+        "S11",
+        "S12",
+        "S13"
       ]
     },
     "/sources/1": {
