@@ -1,0 +1,223 @@
+{
+  "id": "b000392C",
+  "name": "Controlled Existence",
+  "genres": [
+    "grindcore",
+    "crust punk",
+    "powerviolence"
+  ],
+  "country": "Česko",
+  "city": "Praha",
+  "urls": {
+    "web": "https://controlledexistence.bandcamp.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká grindcore/crustová kapela z Prahy, založená v roce 2011. V rozhovoru z roku 2013 kytarista Gifo uvedl, že kapela patří k hardcoreovým skupinám v Čechách; tři čtvrtiny tehdejší sestavy pocházely ze středního Slovenska, jeden člen z Česka, ale všichni tehdy žili v Praze. Metal Archives, Darkzin i pozdější profil v Decibelu ji řadí k Praze a Česku. Označení Slovakia na stránce Obscene Extreme proto zachycuje původ části členů, nikoli místo působení kapely.",
+  "rok-od": 2011,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Demo 2011 – split tape w/ Mindfuck",
+      "year": 2011,
+      "type": "demo"
+    },
+    {
+      "title": "Split tape w/ Mindfuck",
+      "year": 2012,
+      "type": "split"
+    },
+    {
+      "title": "Split 7″ w/ Alea Iacta Est",
+      "year": 2013,
+      "type": "split"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí CONTROLLED EXISTENCE (CZ) v programu koncertu 28. 12. 2012 v Underground club ´84 v Žiaru nad Hronom."
+    },
+    {
+      "id": "S2",
+      "title": "Controlled Existence – profil kapely",
+      "publisher": "Encyclopaedia Metallum",
+      "url": "https://www.metal-archives.com/bands/Controlled_Existence/3540507023",
+      "accessed_at": "2026-12-12",
+      "type": "band_database",
+      "notes": "Uvádí zemi původu Czechia, lokalitu Prague, vznik 2011, žánry grindcore/crust punk a členy."
+    },
+    {
+      "id": "S3",
+      "title": "Controlled Existence – profil kapely",
+      "publisher": "Obscene Extreme",
+      "url": "https://obsceneextreme.cz/en/bands/detail/id/controlled-existence/2013",
+      "accessed_at": "2026-12-12",
+      "type": "festival_artist_bio",
+      "notes": "Profil označuje kapelu jako Slovakia; biografie uvádí, že ji v roce 2011 založili dva slovenští přátelé žijící v Praze. Zdroj je v rozporu s Metal Archives ohledně země původu."
+    },
+    {
+      "id": "S4",
+      "title": "Controlled Existence – přehled kapely",
+      "publisher": "Darkzin",
+      "url": "https://post.darkzin.cz/shlednute-kapely/controlled-existence/",
+      "accessed_at": "2026-12-12",
+      "type": "band_database",
+      "notes": "Uvádí Česko, Prahu, vznik 2011 a žánry grindcore, fastcore a powerviolence; podporuje českou variantu, ale rozpor s biografií Obscene Extreme zůstává."
+    },
+    {
+      "id": "S5",
+      "title": "Rozhovor: Gifo / Controlled Existence",
+      "publisher": "New Records Make Me Nervous",
+      "url": "https://samuelrecords.blogspot.com/2013/10/",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Gifo označuje Controlled Existence za jednu z hardcoreových kapel v Čechách; uvádí, že tři čtvrtiny kapely pocházejí ze středního Slovenska, jeden člen z Česka a všichni tehdy žili v Praze."
+    },
+    {
+      "id": "S6",
+      "title": "Blast Worship: Controlled Existence",
+      "publisher": "Decibel Magazine",
+      "url": "https://www.decibelmagazine.com/2024/10/22/blast-worship-controlled-existence-2/",
+      "accessed_at": "2026-12-12",
+      "type": "band_feature",
+      "notes": "Rubrika výslovně odpovídá na otázku původu kapely: Prague, Czechia; označuje skupinu jako pražskou grindcoreovou kapelu."
+    },
+    {
+      "id": "S7",
+      "title": "Controlled Existence – Out Of Control LP",
+      "publisher": "Calvos 73 Records / Controlled Existence",
+      "url": "https://calvos73records.bandcamp.com/album/controlled-existence-out-of-control-lp",
+      "accessed_at": "2026-12-12",
+      "type": "official_release_page",
+      "notes": "Vydavatelský profil popisuje Controlled Existence jako českou grindcoreovou kapelu a dokládá album Out Of Control vydané v červnu 2024."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S7"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
