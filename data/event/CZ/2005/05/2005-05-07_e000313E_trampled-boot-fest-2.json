@@ -32,15 +32,6 @@
       "accessed_at": "2026-12-11",
       "type": "event_report",
       "notes": "Dobový report potvrzuje, že druhý Trampled Boot Fest se konal 7. 5. 2005 v přísálí kulturního domu ve Velké Bíteši. Výslovně popisuje vystoupení Aqva Silentia po Virus punk a před Mawataki; uvádí také Hoten Toten a benefiční sbírku pro Dětský domov Hrochův Týnec. Potvrzuje uskutečnění akce a účast Aqva Silentia."
-    },
-    {
-      "id": "S3",
-      "title": "Lineup – ověřený dobový program / report",
-      "publisher": "Město Velká Bíteš",
-      "url": "https://www.velkabites.cz/",
-      "accessed_at": "2026-12-12",
-      "type": "event_lineup_or_contemporary_report",
-      "notes": "Dobové městské zpravodaje potvrzují lineup Trampled Boot Festu 2: Hoten Toten, Virus Punk, Aqva Silentia, Mawataki a Karel Kryl revival. Aqva Silentia je potvrzena jako vystupující mezi Virus Punk a Mawataki."
     }
   ],
   "date_claims": [
@@ -64,7 +55,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
@@ -83,36 +75,59 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S2"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
       "verified": true,
       "source_ids": []
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   }
 }
