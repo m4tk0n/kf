@@ -1,0 +1,208 @@
+{
+  "id": "b000353C",
+  "name": "Charly Fiasco",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Francie",
+  "city": "Toulouse",
+  "urls": {
+    "web": "https://charlyfiasco.com/",
+    "bandzone": "https://charlyfiasco.bandcamp.com/",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Francouzská punkrocková kapela založená v roce 2005 na předměstí Toulouse. Má na kontě tři alba, několik splitů a 45otáčkových singlů a absolvovala evropská i kanadská turné. Kapela se hlásí k DIY přístupu a zpívá francouzsky.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Personne",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "Rien",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "Dirty Fiasco",
+      "year": null,
+      "type": "split",
+      "notes": "Spolupráce s Dirty Fonzy."
+    },
+    {
+      "title": "Chroniques d'un temps détourné",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "EP Charly Fiasco",
+      "year": null,
+      "type": "EP"
+    },
+    {
+      "title": "La Fête",
+      "year": null,
+      "type": "split",
+      "notes": "Spolupráce s Maladroit."
+    },
+    {
+      "title": "Un brin d'essence dans la déroute",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "Guerilla Poubelle + Charly Fiasco",
+      "year": null,
+      "type": "split"
+    },
+    {
+      "title": "Petits Excès De Folie Ordinaire",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "Pandit Djadje vs Charly Fiasco",
+      "year": null,
+      "type": "split"
+    },
+    {
+      "title": "Demo 2 titres",
+      "year": null,
+      "type": "demo"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Charly Fiasco“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Charly Fiasco – oficiální Bandcamp",
+      "publisher": "Charly Fiasco",
+      "url": "https://charlyfiasco.bandcamp.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandcamp uvádí francouzskou punkrockovou kapelu založenou v roce 2005 na předměstí Toulouse. Popisuje tři alba, splity, 45otáčkové singly a evropská i kanadská turné. Profil eviduje vydání Personne, Rien, Dirty Fiasco (s Dirty Fonzy), Chroniques d'un temps détourné, EP Charly Fiasco, La Fête (s Maladroit), Un brin d'essence dans la déroute, Guerilla Poubelle + Charly Fiasco, Petits Excès De Folie Ordinaire, split Pandit Djadje vs Charly Fiasco a Demo 2 titres."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
