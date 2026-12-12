@@ -2,7 +2,8 @@
   "id": "b000417P",
   "name": "Princovia",
   "genres": [
-    "punk-rock"
+    "punk-rock",
+    "power-pop"
   ],
   "country": "SK",
   "city": "Bratislava",
@@ -12,9 +13,9 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punkrocková kapela. Bandzone profil ji lokalizuje do Bratislavy a řadí k punk-rocku.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Bratislavská kapela Princovia, založená začátkem roku 2002 Jaroslavem „Leďem“ Lederleitnerem (Prinz von Sternberk) a Martinem „Revem“ Revickým po Leďově odchodu ze Zóny A. Kapela spojovala melodický punk rock s power popem; sestava se v průběhu let měnila a činnost několikrát přerušila a obnovila. První demo Nechceme ísť do Disneylandu! vyšlo v roce 2003, debutové album Čo takto otvoriť hubu?! v roce 2005 a druhé album Na zámku sa opäť spieva a tancuje bylo nahráno v roce 2011. V závěrečné etapě tvořili jádro Leďo a baskytarista Tomáš „Faky“ Faktor. Album Márna snaha vyšlo 11. 4. 2020 u rakouského labelu Mai Lei Bel a bylo oznámeno jako poslední album a rozloučení kapely. Princovia jsou současná kapela z let 2002–2020 a nesmějí být zaměňováni s případnými staršími skupinami stejného jména. Podrobnější průběžná personální chronologie a úplný seznam hostujících hudebníků zatím nejsou ověřeny.",
+  "rok-od": 2002,
+  "rok-do": 2020,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
@@ -22,12 +23,12 @@
   "sources": [
     {
       "id": "S1",
-      "title": "Princovia – profil",
+      "title": "Princovia – profil kapely",
       "publisher": "Bandzone",
       "url": "https://bandzone.cz/princovia",
       "accessed_at": "2026-12-12",
-      "type": "official_band_profile",
-      "notes": "Profil uvádí punk-rock a Bratislavu."
+      "type": "band_profile",
+      "notes": "Profil uvádí Bratislavu, punk-rock/rock, založení začátkem roku 2002 Leďem a Revem po odchodu Leďa ze Zóny A; dále jména současně uváděných členů Prinz von Sternberk, Faky a Mišo a eviduje vydání z let 2003, 2005 a 2011."
     },
     {
       "id": "S2",
@@ -36,7 +37,61 @@
       "url": "https://punkgen.sk/koncerty.php?year=2011",
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
-      "notes": "PUNKGEN uvádí Princovia 24. 6. 2011 v Bratislavě/Randalu společně s Degradací a Brain Drain."
+      "notes": "Původní zdroj profilu: uvádí Princovia 24. 6. 2011 v Bratislavě/Randalu společně s Degradací a Brain Drain."
+    },
+    {
+      "id": "S3",
+      "title": "Bratislavský Princovia pripravujú nový album",
+      "publisher": "Ahudba.sk",
+      "url": "https://www.ahudba.sk/bratislavsky-princovia-pripravuju-novy-album_108",
+      "accessed_at": "2026-12-12",
+      "type": "music_news",
+      "notes": "Článek z 8. 5. 2011 uvádí založení Leďem začátkem roku 2002, demo Nechceme ísť do Disneylandu! z roku 2003 a debut Čo takto otvoriť hubu?! z roku 2005."
+    },
+    {
+      "id": "S4",
+      "title": "Princovia – Čo takto otvoriť hubu?!",
+      "publisher": "Rodny.cz / katalog vydání",
+      "url": "https://www.rodny.cz/?id=r6532164&lng=1",
+      "accessed_at": "2026-12-12",
+      "type": "release_discography",
+      "notes": "Katalog uvádí CD z roku 2005, vydavatelství Pavian Records, nahrávání v Echo studiu Bratislava v prosinci 2004 až lednu 2005 a kredity hudebníků včetně Jaroslava Lederleitnera, Petera Bálika, Maharadži Lenka, Prinze von Neuhaus a Juraje Mironova."
+    },
+    {
+      "id": "S5",
+      "title": "Princovia vydávajú album Márna snaha. Je ich návratom a rozlúčkou zároveň",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/spravy/19-03-2020-princovia-vydavaju-album-marna-snaha-je-ich-navratom-a-rozluckou-zaroven/",
+      "accessed_at": "2026-12-12",
+      "type": "music_news_press_release",
+      "notes": "Zpráva z března 2020 uvádí vznik skupiny v roce 2002, proměny a přerušování sestavy, Leďa a Tomáše „Faky“ Faktora jako poslední jádro a album Márna snaha jako návrat a rozloučení."
+    },
+    {
+      "id": "S6",
+      "title": "Márna snaha",
+      "publisher": "Martinus",
+      "url": "https://www.martinus.cz/31715-princovia-marna-snaha/hudba",
+      "accessed_at": "2026-12-12",
+      "type": "release_discography",
+      "notes": "Katalog alba uvádí rok 2020, vydání 11. 4. 2020, vznik Princov v roce 2002 po Leďově definitivním odchodu ze Zóny A, dlouhodobou spolupráci s Fakym a úplný tracklist CD."
+    },
+    {
+      "id": "S7",
+      "title": "Princovia – Na zámku sa opäť spieva a tancuje",
+      "publisher": "Mai Lei Bel",
+      "url": "https://www.maileibel.com/product/princovia-na-zamku-sa-opat-spieva-a-tancuje/",
+      "accessed_at": "2026-12-12",
+      "type": "label_release_page",
+      "notes": "Oficiální stránka vydavatelství uvádí, že album bylo nahráno v roce 2011, poprvé oficiálně vydáno 31. 12. 2022 na limitovaném průhledném LP a následně remasterováno a částečně remixováno; uvádí tracklist včetně bonusových skladeb Ty Vieš a Hľadanie Slnka."
+    },
+    {
+      "id": "S8",
+      "title": "Princovia a ich Márna Snaha – návrat s veľkou gráciou. Aj rozlúčka",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/news_detail/16127/princovia-a-ich-marna-snaha-navrat-s-velkou-graciou-aj-rozlucka",
+      "accessed_at": "2026-12-12",
+      "type": "music_interview_press_release",
+      "notes": "Článek z 21. 3. 2020 potvrzuje založení v roce 2002, personální proměny a opakovaná přerušení/obnovy činnosti, setrvání Faktora po boku Leďa a rozlučkový charakter alba Márna snaha."
     }
   ],
   "field_verification": {
@@ -53,7 +108,8 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S6"
       ]
     },
     "/genres/0": {
@@ -97,16 +153,31 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S5",
+        "S6",
+        "S8"
+      ]
     },
     "/rok-do": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6",
+        "S8"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -121,8 +192,14 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4",
+        "S6",
+        "S7"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -183,6 +260,12 @@
     "/sources/1/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
     }
   }
 }
