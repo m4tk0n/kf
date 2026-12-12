@@ -1,0 +1,157 @@
+{
+  "id": "b000388D",
+  "name": "Downstream",
+  "genres": [
+    "hardcore",
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": "Trenčín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hardcoreová kapela z Trenčína. PUNKGEN ji v roce 2013 popisuje jako kapelu z Trenčína a okolí, působící na slovenské hc/punkové scéně; další profilové a festivalové zdroje potvrzují trenčínský původ a hardcoreové zaměření. PUNKGEN uvádí Downstream také v programu koncertu 28. 12. 2012 v Martině.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí DOWNSTREAM (SK) v programu koncertu 28. 12. 2012 v Kocka rock pubu v Martině."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – představení kapely Downstream",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/novinky.php?id=2608",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "PUNKGEN představuje DOWNSTREAM (Trenčín), popisuje jej jako kapelu z Trenčína a okolí působící na slovenské hc/punkové scéně; uvádí hardcoreové vlivy."
+    },
+    {
+      "id": "S3",
+      "title": "Fyasco – profil interpreta",
+      "publisher": "Pohoda Festival",
+      "url": "https://www.pohodafestival.sk/sk/artist/fyascosk",
+      "accessed_at": "2026-12-12",
+      "type": "festival_artist_bio",
+      "notes": "Pohoda popisuje Fyasco jako kapelu z trenčínské scény a uvádí, že její sestava se formovala ze skupiny Downstream; Galo a Holup působili v Downstream."
+    },
+    {
+      "id": "S4",
+      "title": "Downstream – profil kapely na Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kapely/podle-data-registrace.html?g=26&p=28",
+      "accessed_at": "2026-12-12",
+      "type": "band_directory",
+      "notes": "Výpis kapel žánru hardcore uvádí Downstream jako hardcore z Trenčína."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
