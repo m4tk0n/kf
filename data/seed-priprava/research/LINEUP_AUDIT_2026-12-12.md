@@ -486,3 +486,13 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Zkontrolován seznam Darkzin (https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2022/). Doplněn chybějící Pentagramček (b000696P) pod již existujícím profilem. Aktuální lineup obsahuje 57 identifikovaných kapel: 52 jmen z oficiálního programu a další jména doložená GoOut/Darkzin.
 - The Adicts zůstávají správně vynecháni, protože Darkzin je uvádí jako odpadlou kapelu. Organizátor přesto uvádí téměř 70 interpretů; nejméně několik jmen tedy stále chybí. Event zůstává bez ok.
 - Aktualizován také profil venue v000098L Letiště Trenčín o přímý zdroj pořadatele.
+
+
+### Oprava venue Punkáči deťom a sloučení denního záznamu 2025
+
+- Odhalena chybná vazba festivalových ročníků na venue v000091F „Farma Ryby“. Oficiální web pořadatele výslovně varuje, že Farma Ryby Opatovce leží na druhé straně kanálu a není to festivalový areál. Založen samostatný kanonický profil v000241K „Kemping Rybníky Opatovce“ podle oficiálního webu kempu a pokynů pořadatele.
+- Venue v000241K propojeno s eventy e000232P (2017), e000241P (2023), e000244P (2024) a e000246P (2025). Profil v000091F byl opraven na samostatnou Farma Ryby; festivalové eventy už na něj neodkazují.
+- e000232P – oficiální program Invition potvrzuje 46 jmenovaných interpretů a areál rybníků v Opatovcích. Záznam zachovává interval 31. 8.–3. 9.; pořadatel uvádí tři hrací dny do 2. 9. a ranní kyvadlové odjezdy 3. 9. Rozpor mezi textem stránky a jejím zápatím (Letisko Trenčín) je zaznamenán.
+- e000241P – přidán dobový článek Netky/TASR citující zakladatele festivalu; potvrzuje 23.–26. 8. 2023 a kemping Rybníky Opatovce. Duplicity zdrojů S2/S3 odstraněny; 53 identifikovaných kapel zůstává neúplných, protože pořadatel/GoOut uvádí přes 60 účinkujících.
+- e000244P – oficiální retrospektiva pořadatele potvrzuje 29.–31. 8. 2024 a doplňuje The Locos, The Skinflicks, Punk Floid a Stará Puška. Pro The Locos (b000786T) a The Skinflicks (b000787T) založeny samostatné profily; ostatní dvě kapely použily existující kanonická ID. „Gulatax“ v retrospektivě je přepis Gutalaxu, nikoli nová kapela. Zdroj končí „a další“, event zůstává bez ok.
+- e000246P – oficiální web potvrzuje termín 28.–30. 8. 2025 a Kemping Rybníky Opatovce. Denní event e000607D (30. 8. 2025) obsahoval pouze 16 kapel, které jsou všechny již v 45členném lineupu e000246P; nešlo o samostatnou akci. e000607D byl sloučen do e000246P, jeho JSON a indexová položka odstraněny, tracker označen dup->e000246P.
