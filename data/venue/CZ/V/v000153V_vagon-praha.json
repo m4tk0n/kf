@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání koncertu Aqva Silentia doložené archivem koncertů Totálního nasazení; přesná adresa zatím neověřena.",
+  "description": "Hudební klub Vagon ve sklepě Paláce Metro na Národní třídě v Praze. Jeho existenci a umístění před rokem 2002 dokládá článek MF DNES z prosince 2000; koncert Aqva Silentia a Zeměžluč dne 13. 12. 2002 uvádí archiv Totálního nasazení. Přesné číslo popisné nebylo ověřeno.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,19 +21,30 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv koncertů Totálního nasazení retrospektivně uvádí účast Aqva Silentia na daném koncertě. Uvedené další kapely jsou převzaty pouze tam, kde je archiv výslovně jmenuje."
+    },
+    {
+      "id": "S2",
+      "title": "Klub Vagon na Národní třídě patří rocku i kuželkám",
+      "publisher": "MF DNES / iDNES.cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/klub-vagon-na-narodni-tride-patri-rocku-i-kuzelk am.A001212_124901_praha_kultura_lin",
+      "accessed_at": "2026-12-12",
+      "type": "venue_history",
+      "notes": "Článek z 12. 12. 2000 umisťuje Vagon do sklepa Paláce Metro na Národní třídě v Praze a popisuje jeho tehdejší koncertní provoz. Přesnou adresu/číslo domu zde nepřebírám."
     }
   ],
   "field_verification": {
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/address": {
