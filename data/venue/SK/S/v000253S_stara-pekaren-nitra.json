@@ -1,0 +1,105 @@
+{
+  "id": "v000253S",
+  "name": "Stará Pekáreň",
+  "country": "SK",
+  "city": "Nitra",
+  "address": {
+    "street": "Rázusova",
+    "number": "2"
+  },
+  "description": "Hudební klub a koncertní prostor v Nitře na Rázusově 2. V dobových programech do roku 2007 vystupuje pod názvem Stará Pekáreň; později byl prostor uváděn také jako Nová Pekáreň.",
+  "urls": {
+    "web": "https://www.starapekaren.sk/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Nitra – kultúrno-spoločenský mesačník, máj 2007",
+      "publisher": "Mesto Nitra",
+      "url": "https://nitra.sk/wp-content/uploads/2026/03/Mesacnik-Nitra-05-2007.pdf#page=20",
+      "accessed_at": "2026-12-12",
+      "type": "official_municipal_venue_reference",
+      "notes": "Městský měsíčník uvádí Starou pekáreň na adrese Rázusova 2, Nitra, včetně koncertního a klubového programu."
+    },
+    {
+      "id": "S2",
+      "title": "Koncerty – Zóna A",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A opakovaně potvrzuje Starou Pekáreň jako koncertní prostor v Nitře v roce 2005."
+    },
+    {
+      "id": "S3",
+      "title": "Stará Pekáreň, s.r.o. – prevádzka a adresa",
+      "publisher": "Mesto Nitra",
+      "url": "https://nitra.sk/wp-content/uploads/2025/07/Oznamenie-o-vysledku-presetrenia-peticie-c.-25-2018-%E2%80%93-ulozenie-povinnosti-podniku-Nova-Pekaren-na-Razusovej-ul.-c.-2-v-Nitre.pdf#page=1",
+      "accessed_at": "2026-12-12",
+      "type": "official_municipal_business_reference",
+      "notes": "Městský dokument potvrzuje, že hudební klub na Rázusově 2 funguje od roku 2001 a pořádá koncerty; v pozdějším období je označován jako Nová Pekáreň."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
