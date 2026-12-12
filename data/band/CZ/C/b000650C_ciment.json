@@ -1,0 +1,140 @@
+{
+  "id": "b000650C",
+  "name": "Ciment",
+  "genres": [
+    "hard rock"
+  ],
+  "country": "CZ",
+  "city": "Valašské Meziříčí",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Valašskomeziříčská hardrocková skupina založená v březnu 1987 spojením členů Skupiny z Luhu a Bazar Blues. Účinkovala na festivalu Čertovo kolo v Bratislavě v říjnu 1987.",
+  "rok-od": 1987,
+  "rok-do": 1989,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ciment",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2645-ciment/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí vznik skupiny v březnu 1987, původní sestavu a působiště Valašské Meziříčí–Vsetín."
+    },
+    {
+      "id": "S2",
+      "title": "Ciment se vrací do M-klubu",
+      "publisher": "Kulturní zařízení Valašského Meziříčí",
+      "url": "https://www.kzvalmez.cz/tiskovy-servis/ciment-se-vraci-do-m-klubu/",
+      "accessed_at": "2026-12-12",
+      "type": "institutional_band_history",
+      "notes": "Potvrzuje vznik v březnu 1987, původ členů a účast na Rockfestu 88."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
