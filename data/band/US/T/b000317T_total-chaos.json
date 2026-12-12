@@ -1,0 +1,117 @@
+{
+  "id": "b000317T",
+  "name": "Total Chaos",
+  "genres": [
+    "punk",
+    "street punk",
+    "hardcore punk"
+  ],
+  "country": "US",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Americká punková kapela Total Chaos z Kalifornie, založená v roce 1989. Je spojována se street punkem a hardcore punkem. PUNKGEN ji výslovně označuje jako americkou kapelu (USA) při evropském turné v roce 2015; na stejné akci v Havlíčkově Brodě vystoupila s Načo Názov a dalšími českými a slovenskými kapelami.",
+  "rok-od": 1989,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S75",
+      "title": "PUNKGEN – koncerty 2015",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2015",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Total Chaos v programu 25. 4. 2015 v klubu Oko, Havlíčkův Brod."
+    },
+    {
+      "id": "S1",
+      "title": "TOTAL CHAOS – profil kapely na Mighty Sounds",
+      "publisher": "Mighty Sounds",
+      "url": "https://www.mightysounds.cz/kapela/total-chaos",
+      "accessed_at": "2026-12-12",
+      "type": "festival_band_biography",
+      "notes": "Profil uvádí zemi USA, původ v Kalifornii, vznik v roce 1989 a žánry punk, streetpunk a hardcore punk."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S75"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S75"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S75"
+      ]
+    }
+  }
+}
