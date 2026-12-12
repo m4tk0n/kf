@@ -1,0 +1,143 @@
+{
+  "id": "b000932K",
+  "name": "Kellner",
+  "genres": [
+    "hardcore punk",
+    "chain punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká hardcore-punková / chain-punková kapela z Prahy. Je doložena na koncertě Mosty z podzemí v Jihlavě 27. 10. 2025 společně s Ježišovi pivo nelej a na dalších akcích pražské DIY punkové scény. Vystupuje také na benefičních a klubových koncertech; Bandcamp uvádí vlastní nahrávky.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kellner – profil kapely",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/kellner/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí českou kapelu z Prahy, žánry hardcore/punk a chain punk a koncertní činnost."
+    },
+    {
+      "id": "S2",
+      "title": "Mosty z podzemí",
+      "publisher": "Silo Jihlava",
+      "url": "https://www.silojihlava.cz/27-10-mosty-z-podzemi/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pořadatel uvádí Ježišovi pivo nelej a Kellner mezi účinkujícími koncertního večera 27. 10. 2025."
+    },
+    {
+      "id": "S3",
+      "title": "Kellner – Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://kellner.bandcamp.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_bandcamp_profile",
+      "notes": "Oficiální hudební profil kapely."
+    },
+    {
+      "id": "S4",
+      "title": "Všechno všem: Benefice na kolektiv 115",
+      "publisher": "Vikendo",
+      "url": "https://vikendo.cz/events/vsechno-vsem-benefice-na-kolektiv-115",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Program benefiční akce 5. 12. 2026 uvádí Kellner jako chain-punkovou kapelu ze Žižkova."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
