@@ -1,0 +1,149 @@
+{
+  "id": "e000624M",
+  "name": "The Trousers / Lowland Cowboys / Degradace – Klub Buben, Praha",
+  "datum_od": "2014-11-29",
+  "datum_do": "2014-11-29",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000217K",
+  "band_ids": [
+    "b000473T",
+    "b000585L",
+    "b000278D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Maďarští The Trousers nominovaní na rockovou desku roku se chystají na své české miniturné",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=623&record=17422",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Dobový článek uvádí 28. 11. 2014 Olomouc / 15 minut – The Trousers s Degradací a 29. 11. 2014 Praha / Klub Buben – The Trousers, Lowland Cowboys a Degradace."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2014-11-29",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum, místo a účinkující podle dobového turné oznámení Punk.cz."
+    }
+  ],
+  "notes": "Zastávka českého miniturné The Trousers. Lineup podle dobového oznámení Punk.cz.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
