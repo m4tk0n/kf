@@ -1,0 +1,131 @@
+{
+  "id": "e000438K",
+  "name": "Barikády z popelnic / Odpad / Punkreas / Ilegality / Sitňan / Hasiaci prístroj / Do Xichtu / Sargazmus – Collosseum, Košice",
+  "datum_od": "2018-01-13",
+  "datum_do": "2018-01-13",
+  "country": "SK",
+  "city": "Košice",
+  "venue_id": "v000105C",
+  "band_ids": [
+    "b000164H",
+    "b000213O",
+    "b000219P",
+    "b000270S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2018",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí 13. 1. 2018 ve 12:45 v košickém Collosseu lineup Barikády z popelnic, Odpad, Punkreas, Ilegality, Vision Days, Zputnik, Funkce šroubu, Sitňan, Hasiaci prístroj, Do Xichtu a Sargazmus. Band IDs jsou přiřazena pouze ověřeným profilům."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2018-01-13",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum je uvedeno v ročníkovém koncertním archivu PUNKGEN."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
