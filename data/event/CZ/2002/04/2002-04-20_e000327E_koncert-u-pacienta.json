@@ -5,7 +5,7 @@
   "datum_do": "2002-04-20",
   "country": "CZ",
   "city": "Babice u Havlíčkova Brodu",
-  "venue_id": null,
+  "venue_id": "v000252U",
   "band_ids": [
     "b000070A",
     "b000208I",
@@ -26,16 +26,16 @@
       "url": "https://cecek.com/main.php3?id=2",
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
-      "notes": "Archiv Cecek Records uvádí 20. 4. 2002 v Babicích u Havlíčkova Brodu, U Pacienta, line-up Ilegality (SK), Aggressive Tyrants, Vision Days, Nuit, Aqva Silentia, Svině!, Primitiv Plebs, K.Z.O. a S.P.D. Zatím je propojena pouze Aqva Silentia; ostatní účinkující vyžadují kontrolu katalogu."
+      "notes": "Cecek Records uvádí 20. 4. 2002 v Babicích u Havlíčkova Brodu, U Pacienta, plakát a devět kapel: Ilegality (SK), Aggressive Tyrants, Vision Days, Nuit, Aqva Silentia, Svině!, Primitiv Plebs, K.Z.O. a S.P.D. Jde o jediný nalezený konkrétní program této akce."
     },
     {
       "id": "S2",
-      "title": "Kapelní koncertní archiv",
-      "publisher": "Cecek Records",
-      "url": "https://www.cecek.com/",
+      "title": "Houba – archiv odehraných koncertů",
+      "publisher": "Houba",
+      "url": "https://archiv.houba.info/koncerty.php?odehrane=ano",
       "accessed_at": "2026-12-12",
-      "type": "official_band_or_label_archive",
-      "notes": "Cecek Records uvádí 20. 4. 2002 u Pacienta v Babicích kompletních devět kapel: Ilegality, Aggressive Tyrants, Vision Days, Nuit, Aqva Silentia, Svině!, Primitiv Plebs, K.Z.O. a S.P.D."
+      "type": "band_concert_archive",
+      "notes": "Nezávislý archiv kapely Houba opakovaně uvádí U Pacienta v Babicích u Havlíčkova Brodu, mj. punkfest 17. 8. 2002; potvrzuje, že jde o existující koncertní místo. Neuvádí line-up koncertu 20. 4. 2002."
     }
   ],
   "date_claims": [
@@ -84,14 +84,19 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/band_ids": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
-      ]
+      ],
+      "notes": "Cecek uvádí 20. 4. 2002 U Pacienta v Babicích; archiv Houby nezávisle potvrzuje U Pacienta v Babicích jako opakovaně používané koncertní místo."
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Cecek Records uvádí kompletní devítičlenný program včetně Svině!. Nebyl nalezen druhý nezávislý pramen potvrzující konkrétní line-up této akce."
     },
     "/tour_id": {
       "verified": false,
