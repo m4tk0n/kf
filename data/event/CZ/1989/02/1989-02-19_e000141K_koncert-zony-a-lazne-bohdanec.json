@@ -5,7 +5,7 @@
   "datum_do": "1989-02-19",
   "country": "CZ",
   "city": "Lázně Bohdaneč",
-  "venue_id": null,
+  "venue_id": "v000223S",
   "band_ids": [
     "b000008S",
     "b000013T",
@@ -32,6 +32,24 @@
       "accessed_at": "2026-12-09",
       "type": "oral_history_archive",
       "notes": "Archivní fotografie má popisek Rozmazané děti, Bohdaneč – Sokolovna, 19. 2. 1989, což dokládá koncertní vystoupení."
+    },
+    {
+      "id": "S3",
+      "title": "Netradiční historická pohlednice Bohdanče okolo r. 1930",
+      "publisher": "Klub přátel Pardubicka",
+      "url": "https://pratelepardubicka.cz/netradicni-historicka-pohlednice-bohdance-okolo-r-1930/",
+      "accessed_at": "2026-12-12",
+      "type": "historical_local_history",
+      "notes": "Historický popis identifikuje Sokolovnu na čp. 262 v ulici Přeloučská (dnešní Dr. Tyrše), což spolu s popiskem archivní fotografie Paměti národa umožňuje bezpečně propojit event s profilem v000223S."
+    },
+    {
+      "id": "S4",
+      "title": "T. J. Sokol Lázně Bohdaneč",
+      "publisher": "Česká obec sokolská",
+      "url": "https://www.sokol.eu/sokolovna/tj-sokol-lazne-bohdanec",
+      "accessed_at": "2026-12-12",
+      "type": "official_organization_profile",
+      "notes": "Oficiální profil Sokola uvádí adresu Dr. Tyrše 262, 533 41 Lázně Bohdaneč."
     }
   ],
   "date_claims": [
@@ -82,8 +100,12 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/band_ids": {
       "verified": true,
