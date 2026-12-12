@@ -1,11 +1,11 @@
 {
   "id": "e000328E",
-  "name": "Koncert v RC Mlejn",
+  "name": "Fest povodeň",
   "datum_od": "2002-08-30",
   "datum_do": "2002-08-30",
   "country": "CZ",
   "city": "Praha",
-  "venue_id": null,
+  "venue_id": "v000253M",
   "band_ids": [
     "b000070A",
     "b0007812",
@@ -33,6 +33,24 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_or_label_archive",
       "notes": "Archiv MHD uvádí 30. 8. 2002 v pražském RC Mlejn kompletní šestici: Aqva Silentia (v archivu varianta Aqua Silentia), 2v1, Mimo Prowoz, Dukla Vozovna, The Fialky a Fousatey Hat. V eventu je šest kapel včetně Aqva; zdroj uvádí celkem šest jmen, proto šest vazeb."
+    },
+    {
+      "id": "S3",
+      "title": "The Fialky – koncerty 2000–2015",
+      "publisher": "The Fialky (oficiální web)",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv The Fialky uvádí 30. 8. 2002, Fest povodeň, Praha/Mlejn. Nezávisle potvrzuje konání akce, její název a účast The Fialky; ostatní účinkující nerozepisuje."
+    },
+    {
+      "id": "S4",
+      "title": "Historie KD Mlejn",
+      "publisher": "Městská část Praha 13",
+      "url": "https://www.ipraha13.cz/pripominame-si-15-let-od-velke-rekonstrukce-mlejna",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_history",
+      "notes": "Oficiální místní zdroj potvrzuje kulturní dům Mlejn na Kovářově ulici a jeho historii od roku 1988; identitu a adresu místa potvrzuje také městský profil KD Mlejn."
     }
   ],
   "date_claims": [
@@ -53,13 +71,14 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/datum_do": {
@@ -81,14 +100,21 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S3",
+        "S4"
       ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "MHD archiv uvádí všech šest kapel; The Fialky nezávisle potvrzují účast na akci Fest povodeň. Úplnost zbývajících pěti jmen je zatím doložena jen archivem MHD, takže lineup zůstává otevřený."
     },
     "/tour_id": {
       "verified": false,
@@ -136,5 +162,6 @@
         "S2"
       ]
     }
-  }
+  },
+  "notes": "MHD uvádí šest kapel: Aqva Silentia (v archivu varianta Aqua Silentia), 2v1, Mimo Prowoz, Dukla Vozovna, The Fialky a Fousatey Hat. Nezávislý archiv The Fialky potvrzuje 30. 8. 2002 akci Fest povodeň v Praze/Mlejně a účast The Fialky. Název eventu byl proto upřesněn na Fest povodeň. Úplnost lineupu není nezávisle potvrzena; event neoznačovat ok."
 }
