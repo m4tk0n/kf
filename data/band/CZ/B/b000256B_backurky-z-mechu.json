@@ -1,0 +1,157 @@
+{
+  "id": "b000256B",
+  "name": "Bačkůrky z Mechu",
+  "genres": [
+    "punk",
+    "gothic punk"
+  ],
+  "country": "Česko",
+  "city": "Luhačovice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/backurkyzmechu",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punk-gothicová kapela z Luhačovic, která se začala formovat kolem roku 1996. Bandzone uvádí alba Pro radost, Arbeit macht frei a Na cestě; sestavu tvoří Kamil (basa/zpěv), Pavel (kytara) a A. V. Krajinka (bicí/zpěv). Starší koncertní programy potvrzují její vystupování s českými punkovými kapelami.",
+  "rok-od": 1996,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Pro radost",
+      "year": null,
+      "type": "album",
+      "notes": "Název uveden v oficiálním profilu Bandzone; rok vydání v dostupném zdroji neuveden."
+    },
+    {
+      "title": "Arbeit macht frei",
+      "year": null,
+      "type": "album",
+      "notes": "Název uveden v oficiálním profilu Bandzone; rok vydání v dostupném zdroji neuveden."
+    },
+    {
+      "title": "Na cestě",
+      "year": null,
+      "type": "double album",
+      "notes": "Dvojalbum uvedené v oficiálním profilu Bandzone; rok vydání v dostupném zdroji neuveden."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX."
+    },
+    {
+      "id": "S2",
+      "title": "Bačkůrky z Mechu – oficiální profil Bandzone",
+      "publisher": "Bačkůrky z Mechu",
+      "url": "https://bandzone.cz/backurkyzmechu",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Uvádí Luhačovice, formování kapely kolem roku 1996, sestavu Kamil, Pavel a A. V. Krajinka a alba Pro radost, Arbeit macht frei a dvojalbum Na cestě."
+    },
+    {
+      "id": "S3",
+      "title": "Městský zpravodaj Bojkovsko – koncert k 10. výročí",
+      "publisher": "Město Bojkovice",
+      "url": "https://www.bojkovice.cz/assets/File.ashx?id_dokumenty=253669&id_org=697",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_publication",
+      "notes": "Zpravodaj uvádí koncert Bačkůrek z Mechu k 10. výročí kapely v Kulturním domě Bojkovice dne 30. 3. 2007; potvrzuje kapelu a historickou aktivitu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
