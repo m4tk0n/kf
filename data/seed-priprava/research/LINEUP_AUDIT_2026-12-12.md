@@ -567,3 +567,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - Archiv Vysokého Napětí potvrzuje 19. 2. 2010 v Havířově (Hospoda u Šimaly) Aqva Silentia, Vysoké Napětí, Vision Days a další. Další jména se nepodařilo doložit; příznak úplnosti /band_ids zůstává false.
 - Odstraněn duplicitní zdroj S2 se stejnou URL jako S1. Venue profil není bezpečně identifikován; event bez ok.
+
+
+### Revize eventu e000340E – Brněnec fest 2010
+
+- Archiv Vysokého Napětí potvrzuje 26. 6. 2010 Brněnec fest s Aqva Silentia, Vision Days, Vysokým Napětím a dalšími. Další kapely ani přesné místo v obci nejsou pojmenovány; příznak úplnosti /band_ids zůstává false.
+- Odstraněn duplicitní zdroj S2 se stejnou URL jako S1. Event bez ok.
