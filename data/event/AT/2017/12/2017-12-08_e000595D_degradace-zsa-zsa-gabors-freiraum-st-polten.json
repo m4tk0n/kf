@@ -20,6 +20,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 21. 10. Ostrava/Barrák, 10. 11. Martin/Včelín music bar, 17. 11. Jablunkov/Southock Rock Café, 18. 11. Frenštát pod Radhoštěm/Lubina, 8. 12. St. Pölten/Frei.Raum a 9. 12. Vídeň/Weberknecht, včetně dalších účinkujících."
+    },
+    {
+      "id": "S2",
+      "title": "Freiraum STP – Veranstaltungsort",
+      "publisher": "Freiraum St. Pölten",
+      "url": "https://www.freiraum-stp.at/locations/freiraum-stp/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální stránka potvrzuje identitu místa Freiraum STP a adresu Herzogenburger Straße 12, 3100 St. Pölten. Nepotvrzuje sama o sobě konkrétní historický lineup."
     }
   ],
   "date_claims": [
@@ -32,7 +41,7 @@
       "notes": "Datum podle koncertního archivu Degradace."
     }
   ],
-  "notes": "Archiv Degradace uvádí 8. 12. 2017 koncert ve Frei.Raum ve St. Pöltenu s The Zsa Zsa Gabor's.",
+  "notes": "Archiv koncertů Degradace pro rok 2017 eviduje 8. 12. ve St. Pöltenu vystoupení ve Frei.Raum v souvislosti s The Zsa Zsa Gabor's. Záznam ponechává pouze tyto dvě kapely; další účinkující nejsou doloženi. Oficiální web Frei.Raum potvrzuje identitu místa a jeho adresu Herzogenburger Straße 12.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -129,12 +138,16 @@
     "/notes": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
