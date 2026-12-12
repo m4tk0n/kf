@@ -7,7 +7,8 @@
   "city": "Jablunkov",
   "venue_id": "v000151R",
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000594M"
   ],
   "tour_id": null,
   "sources": [
@@ -45,7 +46,13 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
       "source_ids": [
         "S1"
       ]
