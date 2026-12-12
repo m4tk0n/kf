@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_flyer_archive",
       "notes": "Archiv plakátů uvádí Fugazi v klubu Roxy v Praze 13. 6. 1992."
+    },
+    {
+      "id": "S2",
+      "title": "Fugazi Live Series – Prague, Czechoslovakia 6/13/92",
+      "publisher": "Dischord Records",
+      "url": "https://next.dischord.com/fugazi_live_series/prague-czechoslovakia-61392",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_live_archive",
+      "notes": "Oficiální archiv vydavatelství Dischord potvrzuje Fugazi, datum 13. 6. 1992 a Roxy. V položce Played with uvádí Mr. T Experience a Tech Ahead; dosavadní band_ids obsahují pouze Fugazi a lineup je proto neúplný. Je nutné vytvořit a propojit profily obou doložených předkapel."
     }
   ],
   "date_claims": [
@@ -26,7 +35,8 @@
       "date": "1992-06-13",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
       "notes": "Archiv plakátu uvádí přesný den a klub."
     }
@@ -75,9 +85,10 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
