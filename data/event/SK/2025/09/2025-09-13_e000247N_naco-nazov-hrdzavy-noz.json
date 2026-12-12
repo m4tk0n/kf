@@ -7,7 +7,10 @@
   "city": "Bratislava",
   "venue_id": "v000090Z",
   "band_ids": [
-    "b000069N"
+    "b000069N",
+    "b000695H",
+    "b000212N",
+    "b000696P"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +22,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "Načo Názov + Hrdzavý Nóž – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/naco-nazov-hrdzavy-noz-zalar-bratislava-2025",
+      "accessed_at": "2026-12-12",
+      "type": "event_lineup",
+      "notes": "Archiv akce uvádí čtyři účinkující: Načo Názov, Hrdzavý nóž, Nekultura a Pentagramček."
     }
   ],
   "date_claims": [
@@ -75,7 +87,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -93,7 +105,7 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/date_claims/0/date": {
@@ -118,6 +130,24 @@
       "verified": true,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
