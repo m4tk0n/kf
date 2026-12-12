@@ -46,6 +46,24 @@
       "accessed_at": "2026-12-12",
       "type": "event_listing",
       "notes": "Program uvádí Fight 4 Life jako HC/Punk kapelu z Púchova. Varianta zápisu Fight 4 Life/Fight4life je pravděpodobně táž kapela; oba existující identifikátory ponechány."
+    },
+    {
+      "id": "S2",
+      "title": "Fight4Life – seznam kapel z Púchova",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kapely/mesto-p%C3%BAchov.html",
+      "accessed_at": "2026-12-12",
+      "type": "music_database_index",
+      "notes": "Bandzone řadí Fight4Life mezi kapely z Púchova a uvádí žánr hardcore-thrash."
+    },
+    {
+      "id": "S3",
+      "title": "Koncert Heretix, Deformácia, Fight 4 Flight, Vyschlí sysli",
+      "publisher": "PIS.sk",
+      "url": "https://pis.sk/podujatie/896/koncert_heretix-_deformacia-_fight_4_flight-_vyschli_sysli.html",
+      "accessed_at": "2026-12-12",
+      "type": "event_listing",
+      "notes": "Program uvádí Fight 4 Life jako HC/Punk kapelu z Púchova. Varianta zápisu Fight 4 Life/Fight4life je pravděpodobně táž kapela; identifikátory zachovány."
     }
   ],
   "field_verification": {
@@ -132,6 +150,8 @@
       "verified": true,
       "source_ids": [
         "S54",
+        "S2",
+        "S3",
         "S2",
         "S3"
       ]
