@@ -2,7 +2,6 @@
   "id": "b000202F",
   "name": "Fishing Strip",
   "genres": [
-    "punk rock",
     "pop punk"
   ],
   "country": "Slovensko",
@@ -26,7 +25,7 @@
       "type": "album"
     },
     {
-      "title": "Párty*sex*a iné oné",
+      "title": "Párty, sex a iné oné",
       "year": 2014,
       "type": "album"
     }
@@ -58,6 +57,33 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí pop-punkovou kapelu z Topoľčan, založenou počátkem roku 2008. Sestava podle tohoto profilu: Štefan Valach (zpěv), Matej Mervart a Michal Vincúr (kytary), Pavel Valach (basa), Oto Paluš (bicí). To se liší od sestavy uváděné Bandsintown (Palo Valach a Kamil Holoda); rozdíl je ponechán nevyřešený."
+    },
+    {
+      "id": "S4",
+      "title": "Fishing Strip sa vracia so skladbou Nikdy nezabudnem",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/spravy/12-02-2023-video-kapela-fishing-strip-sa-vracia-so-skladbou-nikdy-nezabudnem/",
+      "accessed_at": "2026-12-12",
+      "type": "music_news",
+      "notes": "Potvrzuje vznik kapely v Topoľčanech v roce 2008, přerušení koncertní činnosti v roce 2016 a návrat v roce 2023."
+    },
+    {
+      "id": "S5",
+      "title": "Fishing Strip – profil a historie",
+      "publisher": "CS MUSIC",
+      "url": "https://www.csmusic.sk/skup-350-fishing-strip",
+      "accessed_at": "2026-12-12",
+      "type": "music_database_profile",
+      "notes": "Uvádí slovenskou pop-punkovou kapelu, vznik na přelomu ledna a února 2008, původ v Topoľčanech a první koncert 30. 5. 2008."
+    },
+    {
+      "id": "S6",
+      "title": "Fishing Strip – diskografie",
+      "publisher": "Nitra.dnes24.sk",
+      "url": "https://nitra.dnes24.sk/okres/topolcany/necakana-sprava-pre-fanusikov-jedna-z-najznamejsich-topolcianskych-kapiel-konci-po-7-rokoch-224694",
+      "accessed_at": "2026-12-12",
+      "type": "music_news",
+      "notes": "Potvrzuje vznik v únoru 2008, debut Držíme spolu (2012), druhé album Párty, sex a iné oné a rozpad v roce 2015."
     }
   ],
   "field_verification": {
@@ -74,19 +100,25 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls": {
@@ -105,7 +137,9 @@
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-do": {
@@ -135,13 +169,16 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S6"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S47"
+        "S47",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/web": {
