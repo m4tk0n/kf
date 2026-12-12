@@ -1,0 +1,82 @@
+{
+  "id": "v000234B",
+  "name": "B klub",
+  "country": "SK",
+  "city": "Bratislava",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Bratislavský klub, v němž podle biografie skupiny Spray odehrála kapela svůj koncertní debut v roce 1985 na festivalu v B klubu. Přesná adresa ani úplný oficiální název festivalu nejsou doloženy.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Spray – O kapele",
+      "publisher": "Bandzone.cz / Spray",
+      "url": "https://bandzone.cz/spray?at=info&np=1&vc=1",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Kapelní biografie uvádí koncertní debut Spray v roce 1985 na bratislavském festivalu v B klubu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
