@@ -1,20 +1,22 @@
 {
   "id": "b000293C",
   "name": "Cenzúra",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "Oi! punk"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
   "urls": {
-    "web": null,
+    "web": "http://www.cenzuraband.szm.sk",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Bratislavská Oi! punková kapela založená 6. června 2000. Punk.cz uvádí první koncert v roce 2001 v Labyrint Pube v Bratislavě a sestavu Roman (kytara, zpěv), Neupi (basa), Andrej (bicí), Zelo (harmonika, kytara, zpěv, klávesy) a Pista (zpěv).",
+  "rok-od": 2000,
   "rok-do": null,
-  "prvni koncert": null,
-  "email": null,
+  "prvni koncert": "2001",
+  "email": "cenzura@atlas.sk",
   "url_logo": null,
   "diskografie": [],
   "sources": [
@@ -44,6 +46,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí Cenzúru v line-upu Punk Islandu v Dohrohošti 18.–19. 7. 2008 a koncertu 14. 3. 2008 v KD Podlavice, Banská Bystrica."
+    },
+    {
+      "id": "S2",
+      "title": "Cenzúra – profil kapely na Punk.cz",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5144",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Punk.cz uvádí bratislavskou Oi! punkovou kapelu založenou 6. 6. 2000, první koncert v roce 2001 v Labyrint Pube v Bratislavě. Profil uvádí sestavu Roman (kytara/zpěv), Neupi (basa), Andrej (bicí), Zelo (harmonika/kytara/zpěv/klávesy), Pista (zpěv) a e-mail cenzura@atlas.sk."
     }
   ],
   "field_verification": {
@@ -58,21 +69,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/urls": {
@@ -82,13 +93,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -98,14 +109,16 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/email": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/url_logo": {
       "verified": false,
@@ -121,6 +134,12 @@
         "S61",
         "S62",
         "S63"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
