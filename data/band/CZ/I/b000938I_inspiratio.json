@@ -1,0 +1,126 @@
+{
+  "id": "b000938I",
+  "name": "Inspiratio",
+  "genres": [
+    "squat punk",
+    "garage",
+    "experimental"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební projekt označovaný jako squat punk / garage / experimental, spojený s pražskou DIY scénou. Je doložen společným splitovým vydáním s Ježišovi pivo nelej, které vyšlo v roce 2022, a koncertním listingem společné akce v Praze 17. 6. 2026. Podrobnější biografické údaje zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2022,
+      "nazev": "Praha Brno Bratislava / žádná sláva, žádná sláva (split w/ Ježišovi pivo nelej)",
+      "nosic": "split"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ježišovi pivo nelej – Bandcamp diskografie",
+      "publisher": "Bandcamp",
+      "url": "https://j-p-n.bandcamp.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_discography",
+      "notes": "Diskografie kapely uvádí splitové vydání Praha Brno Bratislava / žádná sláva, žádná sláva (split w/ Inspiratio), vydané v prosinci 2022."
+    },
+    {
+      "id": "S2",
+      "title": "JxPxNx + Inspiratio + Kellner",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/561210-2026-06-17-jezisovipivonelej-zelezna-panna",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Listing koncertu v Praze 17. 6. 2026 popisuje Inspiratio jako squat punk a potvrzuje společné vystoupení s Ježišovi pivo nelej a Kellner."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
