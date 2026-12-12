@@ -1,0 +1,110 @@
+{
+  "id": "b000963G",
+  "name": "Gummy Pig",
+  "genres": [],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební interpret uvedený v line-upu festivalu Zatrest Fest vol. 4 v roce 2025. Samostatný profil kapely ani spolehlivé biografické údaje se nepodařilo dohledat; Bandzone u festivalového záznamu výslovně uvádí, že kapela nemá profil.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zatrest Fest vol. 4",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/548922-olomouc-chomoutov-u-olomouce-fotbalove-hriste-tj-sokol-zatrest-fest-vol-4",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Uvádí Gummy Pig v line-upu punkového festivalu a výslovně poznamenává, že kapela nemá profil na Bandzone."
+    },
+    {
+      "id": "S2",
+      "title": "Zatrest fest 2025 (vol. 4)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/zatrest-fest-2025-vol-4-/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Potvrzuje Gummy Pig v line-upu festivalu zaměřeného na hardcore a punk."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
