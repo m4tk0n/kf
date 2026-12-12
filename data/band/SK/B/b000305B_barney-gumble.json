@@ -1,0 +1,152 @@
+{
+  "id": "b000305B",
+  "name": "Barney Gumble",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": "Sereď",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/barneygumble",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská hardcore-punková kapela Barney Gumble ze Seredě, založená v roce 2009. Profil Bandzone uvádí členy Pipo (bicí), Jambel (basa), Uzel (kytara) a Zločinec (zpěv) a demo Vác jak pop z roku 2011. Bandcamp popisuje čtyřčlennou slovenskou hardcore/punkovou kapelu.",
+  "rok-od": 2009,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Vác jak pop",
+      "year": 2011,
+      "type": "demo",
+      "notes": "Bandzone uvádí demo z roku 2011; jednotlivé skladby jsou zveřejněny v profilu."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S72",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Barney Gumble v programu 22. 3. 2013 v Diwadlu, Prievidza."
+    },
+    {
+      "id": "S2",
+      "title": "Barney Gumble – oficiální profil Bandzone",
+      "publisher": "Barney Gumble",
+      "url": "https://bandzone.cz/barneygumble?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Uvádí hardcore-punk, Sereď, členy Pipo, Jambel, Uzel a Zločinec a demo Vác jak pop (2011)."
+    },
+    {
+      "id": "S3",
+      "title": "Neither East Nor West – split release",
+      "publisher": "BarneyGumble",
+      "url": "https://barneygumble.bandcamp.com/album/neither-east-nor-west",
+      "accessed_at": "2026-12-12",
+      "type": "band_release",
+      "notes": "Bandcamp popisuje Barney Gumble jako čtyřčlennou hardcore/punkovou kapelu z Trnavského kraje na Slovensku, založenou v roce 2009."
+    },
+    {
+      "id": "S4",
+      "title": "PUNKGEN – rozhovor s Barney Gumble",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/interview.php?with=barneygumble",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor s členem kapely popisuje vznik a koncertní aktivity skupiny v Seredi a místní punkovou scénu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
