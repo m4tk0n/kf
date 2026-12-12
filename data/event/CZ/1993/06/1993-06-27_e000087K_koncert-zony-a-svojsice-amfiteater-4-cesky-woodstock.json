@@ -22,6 +22,24 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1993-06-27, Svojšice, Amfiteáter – 4. Český Woodstock; Zóna A; hosté: Šanov I, Priessnitz, Spanish Flys."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – História (1993)",
+      "publisher": "Zóna A (official website)",
+      "url": "https://bandzone.cz/zonaa?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Kapela potvrzuje, že v březnu 1993 absolvovala 13denní turné po Čechách a Slovensku společně se S.P.S.; zdroj podporuje kontext březnové série, nikoli samostatně úplný lineup jednotlivých večerů."
+    },
+    {
+      "id": "S3",
+      "title": "Před třiceti lety – 4. český Woodstock ve Svojšicích",
+      "publisher": "Headliner",
+      "url": "https://news.headliner.cz/novinky/flashback-jiri-cerny-nasel-klic-k-dusi-ladi-krizka",
+      "accessed_at": "2026-12-12",
+      "type": "event_history_article",
+      "notes": "Článek potvrzuje konání 4. českého Woodstocku na konci června 1993 a uvádí, že účast přislíbilo 40 kapel. Nepotvrzuje úplný konkrétní lineup ani účast všech evidovaných kapel."
     }
   ],
   "date_claims": [
@@ -78,9 +96,10 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/band_ids/0": {
