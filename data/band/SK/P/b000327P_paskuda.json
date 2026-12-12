@@ -1,0 +1,135 @@
+{
+  "id": "b000327P",
+  "name": "Paskuda",
+  "genres": [
+    "fastcore",
+    "power grind",
+    "crust"
+  ],
+  "country": "Slovensko",
+  "city": "Banská Bystrica",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/paskuda",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská fastcore/power-grind/crustová kapela Paskuda z Banské Bystrice. Bandzone uvádí album Paskuda (2008), split s Crusade of Fanatism (2009), split s Depresy Mouse (2010), LP split Jakubysko/Paskuda (2013), šestiskladbový split 7\" (2015) a album Toto ste chceli? Vy, čvarga! (2018).",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S76",
+      "title": "PUNKGEN – koncerty 2016; Sloboda Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2016",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Plakát Sloboda Fest uvádí kapelu Paskuda."
+    },
+    {
+      "id": "S1",
+      "title": "Paskuda – profil kapely na Bandzone",
+      "publisher": "Paskuda",
+      "url": "https://bandzone.cz/paskuda",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí Banskou Bystrici, žánrové označení fastcore/power grind/crust, sestavu a diskografii 2008–2018."
+    },
+    {
+      "id": "S2",
+      "title": "FFUD FEST – program 2013",
+      "publisher": "FFUD FEST / PUNKGEN",
+      "url": "https://ffud.punkgen.sk/2013.html",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup",
+      "notes": "Program označuje PASKUDA jako fastcrust, SK a odkazuje na její Bandzone profil."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S76"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S76"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
