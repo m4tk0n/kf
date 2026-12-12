@@ -116,3 +116,12 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000170K` – Osvetová beseda Lamač (21. 8. 1984); doplněn Problém 5 (`b000050P`); `ok`.
 - `e000171K` – Osvetová beseda Lamač (17. 7. 1984); Zóna A a Problém 5 (`b000050P`); `ok`.
 - `e000166K` a `e000168K` – soutěžní přehlídky politické písně; ponecháno bez `ok`, dokud nebude doložena úplnost všech účinkujících.
+
+- `e000172P` – Kamel Karlova Ves (19. 3. 1983); Paradox, Genéza, Grafit a Dunaj; všechny profily existují, lineup potvrzuje chronologický archiv; `ok`.
+- `e000173K` – Osvetová beseda Lamač (květen 1983); Paradox, Videobufet a Metrum; profily existují a archiv uvádí hosty; `ok`.
+- `e000174K` – Partizánska lúka (10. 7. 1983); Paradox, ExTip a Brutus; potvrzeno chronologickým archivem; `ok`.
+- `e000175K` – Amfiteáter Rača (srpen 1983); Paradox, ExTip, Halušky a Agenda; potvrzeno archivem; `ok`.
+- `e000176K` – Partizánska lúka (21. 8. 1983); Paradox, Čenkovej deti a Q.T. Blues Band; potvrzeno archivem; `ok`.
+- `e000177K` – PKO (6. 10. 1983); Paradox, ExTip, Tetra a Brutus; potvrzeno archivem; `ok`.
+- `e000178K` – Muko klub Družba (6. 12. 1983); samostatné vystoupení Paradoxu; archiv neuvádí další účinkující; `ok`.
+- `e000179K` – Osvetová beseda Lamač (20. 12. 1983); Paradox, Travex a Videobufet; potvrzeno archivem; `ok`.
