@@ -1,0 +1,200 @@
+{
+  "id": "b000928S",
+  "name": "Stopif",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/stopif",
+    "facebook": "https://www.facebook.com/profile.php?id=61553939165114",
+    "spotify": null
+  },
+  "description": "Česká hardcore-punková kapela z Brna, založená v roce 2018; koncertně aktivní od roku 2021. Kapela se sama charakterizuje jako heavy hardcore punk s metalovými prvky. Bandzone uvádí pětičlenné obsazení a repertoár zahrnující mimo jiné skladby z alba 10 ran rýčem a nahrávky vydané v roce 2023.",
+  "rok-od": 2018,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2021,
+      "nazev": "10 ran rýčem",
+      "nosic": "digitální album"
+    },
+    {
+      "rok": 2022,
+      "nazev": "Corvus corax",
+      "nosic": "digitální album"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Banánová republika",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Motýlek",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Cesta",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Španelskej ptáček",
+      "nosic": "singl"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Stopif – oficiální profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/stopif?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Brno, hardcore-punkové žánrové zařazení, členy a jejich nástroje; uvádí také skladby včetně Slovenská, Balada o hrobníkovi, Monk, Corvus corax, Mrchy, Houby s otcem, Španelskej ptáček, Cesta, Motýlek a Banánová republika."
+    },
+    {
+      "id": "S2",
+      "title": "Představení kapely Stopif",
+      "publisher": "Rádio BEAT",
+      "url": "https://www.radiobeat.cz/cs/search/50/?q=Taking%2Ba%2Bbreak%2Bfrom%2BFacebook",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Kapela v představení z 23. 5. 2023 uvádí, že jde o heavy HC-punkovou skupinu z Brna založenou v roce 2018, koncertně aktivní od roku 2021; popisuje metalové prvky ve své hudbě."
+    },
+    {
+      "id": "S3",
+      "title": "10 ran rýčem",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/685949-10-ran-rycem",
+      "accessed_at": "2026-12-12",
+      "type": "digital_release_catalog",
+      "notes": "Katalog uvádí vydání 20. 4. 2021, digitální formát, žánr punk a vydavatele Prodejhudbu.cz; obsahuje seznam skladeb."
+    },
+    {
+      "id": "S4",
+      "title": "Corvus Corax",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/846989-corvus-corax",
+      "accessed_at": "2026-12-12",
+      "type": "digital_release_catalog",
+      "notes": "Katalog uvádí digitální vydání 27. 11. 2022, žánr punk a Stopif jako interpreta."
+    },
+    {
+      "id": "S5",
+      "title": "Zeměžluč + Glejt, Toxic Future, Stopif",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/550827-2025-03-29-zemezluc-piksla",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Koncertní listing potvrzuje Stopif jako hardcore-punkovou kapelu z Brna a dokládá společné vystoupení se Zeměžlučí, Glejtem a Toxic Future v Břeclavi 29. 3. 2025."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
