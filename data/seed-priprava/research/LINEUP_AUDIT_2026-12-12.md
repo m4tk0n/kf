@@ -381,3 +381,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Profil `b000169N` byl sjednocen na kanonický název **New Kids on the Bollocks**. Ten používá oficiální historie Horkýže Slíže, dobový scene report a archiv nahrávky; koncertní rejstřík Archívu DIY fanzinov zapisuje singulární variantu „Bollock“. Jde o pravopisnou variantu stejné nitrianské kapely, ne o druhý profil (https://hokryzeslize.webnode.sk/o-nas/; https://knihovna.skinhead.cz/real_enemy/re_3.pdf#page=14; https://muzika-komunika.blogspot.com/2013/04/new-kids-on-bollocks-demo-1994.html).
 - Aktualizován také index `indexb_SK_N.json` a názvy eventů `e000210K` a `e000213K`, které obsahovaly starší singulární podobu. Kanonické ID zůstává `b000169N`.
 - U `e000211P` byly odstraněny duplicitní záznamy zdroje s ID `S2`; zachován jeden oficiální zdroj Horkýže Slíže a jeden sekundární koncertní rejstřík. Oficiální historie potvrzuje únor 1993, DK Ivánka pri Nitre a všechny tři spoluúčinkující: 12 stupňov, Amnestia a New Kids on The Bollocks. Přesný den 1. 2. je podložen pouze sekundárním rejstříkem (https://hokryzeslize.webnode.sk/o-nas/; https://ziny-archiv.blogspot.com/2016/08/archiv_24.html).
+
+
+### Revize eventu e000216K – Púchov, XXX klub, 13. 5. 2006
+
+- Při kontrole rozporu mezi archivem Načo Názov a archivem Totálního nasazení bylo ověřeno, že se akce týkala čtyř kapel. Oficiální archiv Totálního nasazení uvádí Načo Názov, Ilegality a S.N.T.! jako další účinkující (https://totaci.cz/koncerty, záznam 13. 5. 2006); Punkgen samostatně potvrzuje Totální nasazení, SNT a Ilegality, ale Načo Názov ve svém výčtu vynechává (https://punkgen.sk/koncerty.php?year=2006).
+- Opraven event `e000216K`: kanonický lineup je Totální nasazení (`b000080T`), Načo Názov (`b000069N`), Ilegality (`b000208I`) a S.N.T.! (`b000221S`). Předchozí event obsahoval pouze tři kapely; nyní doplněna chybějící vazba Načo Názov a upraven název eventu i měsíční index.
+- Záznam koncertu v profilu Načo Názov je správný a zůstává; nejde o tour. Datum, klub a všechny čtyři účasti jsou doloženy; event zůstává `ok`.
