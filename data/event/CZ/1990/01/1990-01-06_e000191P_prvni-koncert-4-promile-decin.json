@@ -20,7 +20,7 @@
       "url": "https://www.punk.cz/index.asp?menu=602&record=5541",
       "accessed_at": "2026-12-09",
       "type": "band_profile",
-      "notes": "Historie uvádí první koncert 4 Promile dne 6. 1. 1990 společně s Thonax a Kabátem. Místo konání ani profily spoluúčinkujících zde nejsou doloženy."
+      "notes": "Historie 4 Promile uvádí první koncert dne 6. 1. 1990 společně s Thonax a Kabátem. Všechny tři kapely mají v katalogu ověřené profily a kanonická ID. Místo konání v Děčíně zdroj neuvádí; venue_id proto zůstává null."
     }
   ],
   "date_claims": [
@@ -30,7 +30,7 @@
       "source_ids": [
         "S1"
       ],
-      "notes": "Punk.cz uvádí 4 Promile, Thonax a Kabát jako účinkující; do band_ids je zatím zařazena pouze 4 Promile, protože pro ostatní účinkující není v databázi ověřená identita a profil."
+      "notes": "Punk.cz uvádí jako účinkující 4 Promile, Thonax a Kabát; jejich kanonické profily jsou propojeny v band_ids. Přesné datum 6. 1. 1990 je doloženo, konkrétní venue nikoli."
     }
   ],
   "field_verification": {
