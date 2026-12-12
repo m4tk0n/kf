@@ -1,0 +1,154 @@
+{
+  "id": "b000194C",
+  "name": "Cyness",
+  "genres": [
+    "death metal",
+    "grindcore"
+  ],
+  "country": "Německo",
+  "city": "Potsdam",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá death-metalová/grindcore kapela Cyness. PUNKGEN ji 24. 7. 2010 uvádí mezi účinkujícími v Branišovicích a výslovně označuje jako německou; Metal Archives uvádí původ v Potsdamu, založení v roce 2000 a žánr death metal/grindcore.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Záznam z 24. 7. 2010 v Branišovicích uvádí Cyness (Nemecko) mezi účinkujícími."
+    },
+    {
+      "id": "S3",
+      "title": "Cyness – profil kapely",
+      "publisher": "Encyclopaedia Metallum – The Metal Archives",
+      "url": "https://www.metal-archives.com/bands/Cyness/29142",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí zemi původu Německo, lokalitu Potsdam, vznik v roce 2000 a žánr death metal/grindcore."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
