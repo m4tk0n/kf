@@ -1,8 +1,11 @@
 {
   "id": "b000249S",
   "name": "Streetfight",
-  "genres": [],
-  "country": null,
+  "genres": [
+    "Oi!",
+    "punk"
+  ],
+  "country": "Slovensko",
   "city": null,
   "urls": {
     "web": null,
@@ -10,8 +13,8 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov. Samostatný profil, původ, sestava a další diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Slovenská Oi!/punková kapela Streetfight, založená přibližně na začátku října 2005. Rozhovor na PUNKGEN uvádí sestavu Jotun (bicí), Ezop (kytara), Libdus (basa) a LenOn (zpěv); vznik kapely inicioval zpěvák LenOn a další členové přišli z okruhu Nortonu.",
+  "rok-od": 2005,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -26,6 +29,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 17. 2. 2007 v Kolotočovu, 31. 3. 2007 v RC Tartaros, 20. 4. 2007 v Mood baru ve Smolenicích a další akce v průběhu roku 2007."
+    },
+    {
+      "id": "S2",
+      "title": "Streetfight – rozhovor na PUNKGEN",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/interview.php?with=streetfight",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor zveřejněný 1. 8. 2006. Zpěvák LenOn uvádí, že Streetfight vznikl začátkem října předchozího roku (2005) z jeho iniciativy. Členové: Jotun (bicí), Ezop (kytara), Libdus (basa), LenOn (zpěv). Kapela se hlásila k Oi! a původně vznikla z okruhu členů Nortonu."
     }
   ],
   "field_verification": {
@@ -40,15 +52,15 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/city": {
@@ -64,13 +76,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-do": {
