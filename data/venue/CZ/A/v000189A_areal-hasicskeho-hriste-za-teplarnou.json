@@ -1,0 +1,81 @@
+{
+  "id": "v000189A",
+  "name": "Areál hasičského hřiště za teplárnou",
+  "country": "CZ",
+  "city": "Brněnec",
+  "address": null,
+  "description": "Open-air areál v Brněnci používaný pro Brněnecfest XIV dne 29. 6. 2013. Festivalový plakát jej označuje jako areál hasičského hřiště za teplárnou; archiv PUNKGEN používá variantu „areál hasičského zboru za teplárňou“. Přesná ulice ani číslo popisné nejsou doloženy.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Brněnecfest XIV – festivalový plakát",
+      "publisher": "PUNKGEN / Brněnecfest",
+      "url": "https://punkgen.sk/plagaty/brnenec14.jpg",
+      "accessed_at": "2026-12-12",
+      "type": "festival_poster",
+      "notes": "Uvádí Brněnec u Svitav a místo „areál hasičského hřiště za teplárnou“."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí 29. 6. 2013 Brněnec u Svitav, areál hasičského zboru za teplárňou."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
