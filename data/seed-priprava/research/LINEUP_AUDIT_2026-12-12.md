@@ -162,3 +162,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000207K` – Spray + Kóta 22, Lamač, Bratislava (1986); oba účinkující propojeni, konkrétní prostor není v prameni pojmenován; `ok`.
 - `e000208P` – první veřejné vystoupení Containeru, Banská Bystrica (1989); propojeno pět doložených kapel: Container, Šanov, Hasiaci prístroj, Znouzectnost a Ostrov P; `ok`.
 - `e000209P` – první oficiální koncert Containeru, Banská Bystrica (2. 2. 1990); propojeny Container, Šanov a Ostrov P; odlišen od veřejného vystoupení z roku 1989; `ok`.
+
+- `e000210K` – Nitra, tělocvična ŠD PF (14. 5. 1992); všech pět kapel propojeno, založen venue `v000235T`; `ok`.
+- `e000211P` – první koncert Horkýže Slíže (únor 1993); doplněn DK Ivánka pri Nitre (`v000236D`) a opraveno město na Ivanka pri Nitre; lineup Horkýže Slíže, 12 stupňov, Amnestia a New Kids on the Bollock; `ok`.
+- `e000212K` – Domino, Nitra (6. 2. 1993); Dukát, Oáza, Love Boat, Znovu pod zemou a Chabý vlas; založen venue `v000237D`; `ok`.
+- `e000213K` – Rock Club Vrštať, Nitra (26. 9. 1993); New Kids on the Bollock, B.B.C. a Black Hearts; založen venue `v000238R`; `ok`.
+- `e000214K` – Klub Krt, Vranov nad Topľou (27. 9. 1993); Nonconformist, Black Hearts a B.B.C.; založen venue `v000239K`; `ok`.
+- `e000215K` – Nováky (9. 5. 1992); Hoten Toten, Ostrov P. a 12 stupňov; venue není v prameni pojmenováno, `ok`.
+- `e000216K` – XXX klub, Púchov (13. 5. 2006); Načo Názov, Ilegality a S.N.T.!; ověřen samostatný koncert, nikoli tour; `ok`.
+- `e000217K` – XXX, Púchov (7. 7. 2006); Načo Názov, Picasso Blot, S.N.T.!, Recidiva a Fatal Error; `ok`.
+- `e000218K` – XXX klub, Púchov (20. 10. 2006); Načo Názov, Zeměžluč, Picasso Blot, Bariéra, Scarto a Ilegality; zachován rozpor XXX/XXL mezi archivem a reportem; `ok`.
+- `e000219F` – Fest Pod Parou 2007; potvrzena účast Načo Názov a festivalový interval 17.–18. 8. 2007, ale kompletní program ostatních kapel a den vystoupení Načo Názov zatím chybí; bez `ok`.
