@@ -1,17 +1,20 @@
 {
   "id": "b000278D",
   "name": "Degradace",
-  "genres": [],
+  "genres": [
+    "punk rock",
+    "rock'n'roll"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Ostrava",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/degradace",
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká kapela uvedená v koncertním archivu PUNKGEN jako spoluúčinkující s Načo Názov 21. 11. 2009 v Martině.",
-  "rok-od": null,
+  "description": "Ostravská punkrock'n'rollová kapela. Podle profilu Bandzone vznikla v roce 1999 a pod názvem Degradace vystupuje od roku 2001. Petr „Sydney“ Matěj v ní podle oficiální historie Starých pušek působil deset let, než na konci roku 2010 odešel a založil Staré pušky. Degradace pokračovala v činnosti i po jeho odchodu; Český rozhlas v roce 2021 uvádí sestavu Rudee, Tommy, Alec a Rob. Neztotožňovat tuto ostravskou kapelu s jinými interprety stejného názvu bez dalšího důkazu.",
+  "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -26,6 +29,33 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí koncerty Načo Názov 19. 4. v Žilině, 30. 5. ve Staré Turé, 10. 10. v Púchově, 31. 10. v Turzovce a 21. 11. v Martině; u každé akce uvádí spoluúčinkující."
+    },
+    {
+      "id": "S63",
+      "title": "Degradace – Bandzone, oficiální profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/degradace",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí ostravský původ, vznik kapely v roce 1999, vystupování pod názvem Degradace od roku 2001 a žánrové označení punk/rock'n'roll. Uvádí vydání včetně Atomic Boogie (2009), Heroes Are Dead (2013), B-Side Blues (2016) a Last Soul (2022)."
+    },
+    {
+      "id": "S64",
+      "title": "Mix punku a rock’n’rollu. Ostravská Degradace si plní hudební sny",
+      "publisher": "Český rozhlas Ostrava",
+      "url": "https://ostrava.rozhlas.cz/mix-punku-a-rocknrollu-ostravska-degradace-si-plni-hudebni-sny-8612614",
+      "accessed_at": "2026-12-12",
+      "type": "radio_interview",
+      "notes": "Pořad z 4. 11. 2021 uvádí počátky kapely v roce 1999, používání názvu od roku 2001 a tehdejší čtveřici Rudee (zpěv, basa), Tommy (kytara, zpěv), Alec (kytara, zpěv) a Rob (bicí, zpěv)."
+    },
+    {
+      "id": "S65",
+      "title": "Staré Pušky – oficiální historie kapely",
+      "publisher": "Staré Pušky",
+      "url": "https://starepusky.cz/starepusky/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální životopis Starých pušek uvádí, že Petr „Sydney“ Matěj odešel na konci roku 2010 po deseti letech ze své tehdejší kapely Degradace; Standa se s ním znal z dřívějšího hostování v Degradaci."
     }
   ],
   "field_verification": {
@@ -36,53 +66,62 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S62",
+        "S63"
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S62"
+        "S63",
+        "S64"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S63",
+        "S64"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S62"
+        "S63",
+        "S64"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S63",
+        "S64",
+        "S65"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S62"
+        "S63",
+        "S64"
       ]
     },
     "/rok-do": {
       "verified": false,
       "source_ids": [
-        "S62"
+        "S63"
       ]
     },
     "/prvni koncert": {
       "verified": false,
       "source_ids": [
-        "S62"
+        "S63"
       ]
     },
     "/email": {
@@ -95,12 +134,17 @@
     },
     "/diskografie": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S63"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S62",
+        "S63",
+        "S64",
+        "S65"
       ]
     }
   }
