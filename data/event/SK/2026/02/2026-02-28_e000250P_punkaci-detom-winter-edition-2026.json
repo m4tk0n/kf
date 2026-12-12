@@ -41,7 +41,7 @@
       "url": "https://festivaly.eu/punkaci-detom-winter-edition-2026",
       "accessed_at": "2026-12-12",
       "type": "event_lineup",
-      "notes": "Festivalový archiv uvádí šest účinkujících: Načo Názov, Nekultura, Driák, Punk Floid, Rumaska a Štamgasti. Rozpor s pětičlenným seznamem GoOut a Darkzin se týká kapely Driák; kompletnost proto není potvrzena."
+      "notes": "Festivaly.eu v programovém seznamu uvádí šest kapel: Načo Názov, Nekultura, Driák, Punk Floid, Rumaska a Štamgasti. Jeho doprovodný anglický popis však zjevně přebírá lineup předchozí edice z roku 2025 (Muerti, Bratislavské Dievčatá, RROR); tuto část nelze použít jako důkaz účasti těchto kapel v roce 2026."
     },
     {
       "id": "S4",
@@ -51,6 +51,24 @@
       "accessed_at": "2026-12-12",
       "type": "official_organizer_schedule",
       "notes": "Oficiální web pořadatele potvrzuje konání Winter Edition 28. 2. 2026 v Smer Klubu 77 v Žilině a odkazuje na facebookovou událost. Samotný úplný lineup na této stránce není vypsán."
+    },
+    {
+      "id": "S5",
+      "title": "Punkáči Deťom Winter Edition vol.4 – video z koncertu",
+      "publisher": "Papo Hinhan / YouTube",
+      "url": "https://www.youtube.com/watch?v=ChOYABFCv8o",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_video_report",
+      "notes": "Video zveřejněné 1. 3. 2026 obsahuje záběry čtyř vystupujících: Nekultura, Štamgasti, Punk Floid a Načo Názov. Potvrzuje, že tyto čtyři kapely skutečně hrály; neprokazuje úplnost večera."
+    },
+    {
+      "id": "S6",
+      "title": "Punkáči deťom: Winter Edition – archiv koncertu",
+      "publisher": "LiveMusic.sk",
+      "url": "https://www.livemusic.sk/koncert/winter-edition-punkaci-detom-zilina-2026/46471",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv koncertu uvádí Načo Názov, Driák, Nekultura, Štamgasti a Rumaska. Je v rozporu s předkoncertním archivem Darkzin a GoOut v tom, že přidává Driák a vynechává Punk Floid."
     }
   ],
   "date_claims": [
@@ -58,9 +76,10 @@
       "date": "2026-02-28",
       "precision": "day",
       "source_ids": [
+        "S4",
         "S49"
       ],
-      "notes": "Festivaly.eu uvádí interval 28. 2. 2026 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Oficiální pořadatel potvrzuje 28. 2. 2026 v Smer Klubu 77; stejný den uvádějí také sekundární archivy."
     }
   ],
   "field_verification": {
@@ -75,14 +94,16 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S4",
         "S49"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S4",
         "S49"
       ]
     },
@@ -101,15 +122,18 @@
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S4",
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": false,
       "source_ids": [
+        "S1",
         "S2",
         "S3",
-        "S4"
+        "S5",
+        "S6"
       ]
     },
     "/tour_id": {
@@ -117,39 +141,78 @@
       "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S4",
         "S49"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S5"
       ]
     },
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
+        "S4",
         "S49"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
+        "S4",
         "S49"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
+        "S4",
         "S49"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
+        "S4",
         "S49"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": false,
+      "source_ids": [
+        "S3",
+        "S6"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S6"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
