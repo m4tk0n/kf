@@ -104,3 +104,15 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000156K` – Čertovo kolo, Pasienky (26. 10. 1987); úplný lineup ověřen z dobové reportáže: Krokoband (`b000651K`), HNF (`b000001H`), Zóna A (`b000022Z`), Bez ladu a skladu (`b000119B`), Krásné nové stroje (`b000634K`), Ciment (`b000650C`), Tublatanka (`b000649T`), P.V.O./Psí vojáci (`b000633P`), Z kopce (`b000653Z`), Dunaj (`b000153D`) a Laura a její tygři (`b000652L`). Založeny čtyři chybějící profily a doplněny rejstříky i čítač; event označen `ok`.
 - `e000159K` – Šanca 86, Mladá Garda, Bratislava (říjen 1986); doplněni Bez ladu a skladu (`b000119B`); Bubu je v oficiálním archivu uvedeno, ale zatím není bezpečně identifikováno, proto bez `ok`.
 - `e000147K` a `e000153K` – obvodní/městské kolo politické písně; ponecháno bez `ok`, protože archivní záznamy neuvádějí úplné seznamy účinkujících.
+
+- `e000160K` – Dom ROH, Bratislava (září 1986); doplněn Kern (`b000654K`), profil založen z oficiální historie a hudebního slovníku; `ok`.
+- `e000161K` – Na Rokosce, Praha (červen 1985); Zóna A a Problém 5 (`b000050P`) podle oficiálního archivu; `ok`.
+- `e000162K` – Primaf, Bratislava (4. 5. 1985); doplněn CHVM (`b000120C`); `ok`.
+- `e000163K` – Osvetová beseda Lamač (5. 2. 1985); Zóna A a Tlak (`b000049T`); `ok`.
+- `e000164K` – Osvetová beseda Lamač (3. 2. 1985); potvrzen Tlak (`b000049T`) jako host; `ok`.
+- `e000165K` – Dom ROH, Bratislava (21. 12. 1984); Zóna A a Abraxas (`b000162A`); `ok`.
+- `e000167K` – Osvetová beseda Lamač (9. 10. 1984); Zóna A a Tlak (`b000049T`); `ok`.
+- `e000169K` – Kamel Karlova Ves (24. 8. 1984); Zóna A a Problém 5 (`b000050P`); `ok`.
+- `e000170K` – Osvetová beseda Lamač (21. 8. 1984); doplněn Problém 5 (`b000050P`); `ok`.
+- `e000171K` – Osvetová beseda Lamač (17. 7. 1984); Zóna A a Problém 5 (`b000050P`); `ok`.
+- `e000166K` a `e000168K` – soutěžní přehlídky politické písně; ponecháno bez `ok`, dokud nebude doložena úplnost všech účinkujících.
