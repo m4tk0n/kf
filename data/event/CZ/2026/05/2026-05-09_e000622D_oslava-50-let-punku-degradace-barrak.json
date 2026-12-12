@@ -1,0 +1,283 @@
+{
+  "id": "e000622D",
+  "name": "Oslava 50 let punku – Degradace / The Trousers / Copycats – Barrák Music Club, Ostrava",
+  "datum_od": "2026-05-09",
+  "datum_do": "2026-05-09",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000140B",
+  "band_ids": [
+    "b000278D",
+    "b000473T",
+    "b000532C"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Oslava 50 let punku: Degradace + The Trousers + Copycats",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/fr/oslava-50-let-punku-degradace-the-trousers-copycats-barrak-club-ostrava-2026",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "9. 5. 2026 od 20:00 v Barráku, Fügnerova 595/1, Ostrava; účinkují Copycats, Degradace a The Trousers."
+    },
+    {
+      "id": "S2",
+      "title": "Oslava 50 let punku: Degradace + The Trousers + Copycats",
+      "publisher": "Kdykam",
+      "url": "https://kdykam.com/cs/event/42/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Záznam označuje akci jako proběhlou 9. 5. 2026 v Barráku a potvrzuje tři účinkující."
+    },
+    {
+      "id": "S3",
+      "title": "Hudba – akce v Ostravě",
+      "publisher": "VisitOstrava",
+      "url": "https://www.visitostrava.eu/cz/akce/hudba/?datum_do=2050-12-31&datum_od=2026-05-09",
+      "accessed_at": "2026-12-12",
+      "type": "city_event_calendar",
+      "notes": "Oficiální ostravský kalendář uvádí 9. 5. 2026 ve 20:00 Oslavu 50 let punku s Degradací, The Trousers a Copycats v Barráku."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2026-05-09",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Datum, místo a účinkující potvrzují Festivaly.eu, Kdykam a VisitOstrava."
+    }
+  ],
+  "notes": "Oslava 50 let punku v Barráku 9. 5. 2026 od 20:00. Program uvádí Degradaci, maďarské The Trousers a Copycats; akce je v kalendářích označena jako proběhlá.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

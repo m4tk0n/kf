@@ -1,0 +1,118 @@
+{
+  "id": "v000214F",
+  "name": "Fotbalové hřiště Točník",
+  "country": "CZ",
+  "city": "Točník",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Fotbalové hřiště v Točníku, místo konání Tři sestry Open air Tour 2026 dne 22. 8. 2026.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tři sestry Open air Tour 2026",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/de/tri-sestry-open-air-tour-2026-fotbalove-hriste-tocnik-tocnik-2026",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "22. 8. 2026 od 18:00 na fotbalovém hřišti Točník účinkují Tři sestry, Degradace a E!E."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
