@@ -1,0 +1,158 @@
+{
+  "id": "e000627S",
+  "name": "Totální nasazení / Deratizéři / Spínací špendlík – Čajovna Óm, Most – Vtelno",
+  "datum_od": "2002-11-16",
+  "datum_do": "2002-11-16",
+  "country": "CZ",
+  "city": "Most – Vtelno",
+  "venue_id": null,
+  "band_ids": [
+    "b000080T",
+    "b000341S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Totální nasazení – koncertní archiv",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Retrospektivní archiv odehraných koncertů uvádí 2002-11-16, Most – Vtelno, Čajovna Óm; mezi spoluúčinkujícími je Spínací špendlík. Dva nezávislé kapelní archivy se doplňují: Totální nasazení uvádí Spínací špendlík a Deratizéry; archiv Deratizérů uvádí Totální nasazení (TN) a Spínací špendlík."
+    },
+    {
+      "id": "S2",
+      "title": "Deratizéři – koncertní archiv",
+      "publisher": "Deratizéři",
+      "url": "https://deratizeri.cz/der08/index.php?show=koncerty_archiv",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Deratizérů pro 16. 11. 2002 uvádí Most–Vtelno, Čajovnu Óm a spoluúčinkující „TN, Spínací špendlík“. Zkratka TN odpovídá Totálnímu nasazení; jejich vlastní archiv ve stejný den uvádí Spínací špendlík a Deratizéry."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2002-11-16",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum a místo podle retrospektivního koncertního archivu účinkující kapely."
+    }
+  ],
+  "notes": "Dva nezávislé kapelní archivy se doplňují: Totální nasazení uvádí Spínací špendlík a Deratizéry; archiv Deratizérů uvádí Totální nasazení (TN) a Spínací špendlík. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
