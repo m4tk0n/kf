@@ -1,0 +1,82 @@
+{
+  "id": "v000231H",
+  "name": "Hard Rock Bar",
+  "country": "CZ",
+  "city": "Blatná",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Historické místo konání koncertu doložené prameny uvedenými v záznamech. Přesná adresa není v dostupných pramenech uvedena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "V Blatné zahrají E!E a Bajadera Joy",
+      "publisher": "QAP.cz",
+      "url": "https://www.qap.cz/clanek/v-blatne-zahraji-e-e-a-bajadera-joy-31626/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Uvádí koncert E!E a Bajadéra Joy dne 17. 2. 2012 v Hard Rock Baru v Blatné."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
