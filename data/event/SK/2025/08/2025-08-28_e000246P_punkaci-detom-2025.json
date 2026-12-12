@@ -127,6 +127,7 @@
     "/datum_od": {
       "verified": true,
       "source_ids": [
+        "S49",
         "S1",
         "S2"
       ]
@@ -134,6 +135,7 @@
     "/datum_do": {
       "verified": true,
       "source_ids": [
+        "S49",
         "S1",
         "S2"
       ]
@@ -163,14 +165,13 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": [
-        "S49"
-      ]
+      "verified": true,
+      "source_ids": []
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
+        "S49",
         "S1",
         "S2"
       ]
