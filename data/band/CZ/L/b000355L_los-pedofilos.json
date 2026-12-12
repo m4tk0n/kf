@@ -1,0 +1,150 @@
+{
+  "id": "b000355L",
+  "name": "Los Pedofilos",
+  "genres": [
+    "punk"
+  ],
+  "country": "Česko",
+  "city": "Strašice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/lospedofilos",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela ze Strašic v Plzeňském kraji. Databáze Plzeňská hudba eviduje její koncerty v letech 2010–2011 v Rokycanech, Radnicích a Plzni a odkazuje na kapelní profil Bandzone. Přesný rok vzniku, sestava a diskografie zatím nejsou v použitém zdroji doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Los Pedofilos“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Los Pedofilos – Plzeňská hudba",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=44",
+      "accessed_at": "2026-12-12",
+      "type": "regional_music_reference_profile",
+      "notes": "Databáze uvádí punkovou kapelu Los Pedofilos ze Strašic a odkazuje na její profil Bandzone. Eviduje koncerty 2010–2011 v Rokycanech, Radnicích a Plzni. Přesný rok vzniku a sestava nejsou uvedeny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
