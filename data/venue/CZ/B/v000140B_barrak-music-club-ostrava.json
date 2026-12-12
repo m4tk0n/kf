@@ -21,75 +21,29 @@
       "accessed_at": "2026-12-12",
       "type": "official_venue_history",
       "notes": "Oficiální historie klubu uvádí adresu Barráku Fügnerova 595/1, 702 00 Ostrava."
+    },
+    {
+      "id": "S4",
+      "title": "Historie 2013 – Barrák Music Club",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/historie/2013",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_page",
+      "notes": "Oficiální stránka klubu pro rok 2013 potvrzuje název BARRÁK MUSIC CLUB a adresu Fügnerova 595/1, 702 00 Ostrava."
     }
   ],
   "field_verification": {
-    "/id": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/name": {
-      "verified": true,
-      "source_ids": [
-        "S3"
-      ]
-    },
-    "/country": {
-      "verified": true,
-      "source_ids": [
-        "S3"
-      ]
-    },
-    "/city": {
-      "verified": true,
-      "source_ids": [
-        "S3"
-      ]
-    },
-    "/address": {
-      "verified": true,
-      "source_ids": [
-        "S3"
-      ]
-    },
-    "/description": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/urls": {
-      "verified": true,
-      "source_ids": [
-        "S3"
-      ]
-    },
-    "/address/street": {
-      "verified": true,
-      "source_ids": [
-        "S3"
-      ]
-    },
-    "/address/number": {
-      "verified": true,
-      "source_ids": [
-        "S3"
-      ]
-    },
-    "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/urls/web": {
-      "verified": true,
-      "source_ids": [
-        "S3"
-      ]
-    },
-    "/sources": {
-      "verified": true,
-      "source_ids": []
-    }
+    "/id": {"verified": true, "source_ids": []},
+    "/name": {"verified": true, "source_ids": ["S3", "S4"]},
+    "/country": {"verified": true, "source_ids": ["S3", "S4"]},
+    "/city": {"verified": true, "source_ids": ["S3", "S4"]},
+    "/address": {"verified": true, "source_ids": ["S3", "S4"]},
+    "/description": {"verified": true, "source_ids": ["S3", "S4"]},
+    "/urls": {"verified": true, "source_ids": ["S3"]},
+    "/address/street": {"verified": true, "source_ids": ["S3", "S4"]},
+    "/address/number": {"verified": true, "source_ids": ["S3", "S4"]},
+    "/urls/facebook": {"verified": false, "source_ids": []},
+    "/urls/web": {"verified": true, "source_ids": ["S3"]},
+    "/sources": {"verified": true, "source_ids": ["S3", "S4"]}
   }
 }
