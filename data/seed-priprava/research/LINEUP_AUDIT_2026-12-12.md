@@ -334,3 +334,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - Oficiální web Cely pro Klárku odkazuje v galerii samostatné album „Volyně – 19. 5. 2015“ (https://www.celaproklarku.cz/; album odkazované z galerie). Potvrzuje datum a vystoupení Cely pro Klárku (`b000066C`). Odkaz na album na Facebooku není nyní přístupný pro další ověření; jeho titulek neuvádí další účinkující.
 - Veřejné zdroje nalezené při této kontrole nedokládají konkrétní klub/areál ani další kapely. `venue_id` zůstává `null`, lineup zůstává jediná doložená kapela a event není označen `ok`.
+
+
+### Revize eventu e000200S – ŠAHUN ’93, Starý Šachov
+
+- Opětovné přímé přečtení kroniky Led Sezelim opravuje dřívější chybný závěr, že seznam pokračuje formulací „a další“. Text naopak jmenuje šest regionálních kapel: Lunch Beat, Starý dobrý cirkus, Tei Purinui, Fuck Off, Tupá parta a Velvet Canibals. Dále výslovně uvádí vystoupení Richny s Ješitným Jolanem; Led Sezelim byli sice na plakátech, ale kvůli nemoci kytaristy nevystoupili (https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/).
+- Skutečný lineup tedy tvoří přesně sedm existujících kapel: Tei Purinui (`b000081T`), Ješitný Jolan (`b000083J`), Tupá parta (`b000084T`), Lunch Beat (`b000086L`), Starý dobrý cirkus (`b000087S`), Fuck Off (`b000088F`) a Velvet Canibals (`b000089V`). Všech sedm vazeb v eventu odpovídá kanonickým profilům. Led Sezelim se do lineup nepřidávají.
+- Kronika potvrzuje konání v „místním kulturáku“ Starého Šachova, ale neuvádí jednoznačný oficiální název ani adresu budovy; `venue_id` zůstává `null`. Event proto zůstává bez `ok` do identifikace konkrétního venue profilu. Opraveny zavádějící poznámky v event JSON i předchozí auditní závěr o neúplném seznamu kapel.
