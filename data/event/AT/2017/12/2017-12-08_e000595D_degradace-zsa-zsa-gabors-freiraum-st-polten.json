@@ -1,13 +1,12 @@
 {
   "id": "e000595D",
-  "name": "Degradace / The Zsa Zsa Gabor's – Frei.Raum, St. Pölten",
+  "name": "The Zsa Zsa Gabor's – Frei.Raum, St. Pölten",
   "datum_od": "2017-12-08",
   "datum_do": "2017-12-08",
   "country": "AT",
   "city": "St. Pölten",
   "venue_id": "v000195F",
   "band_ids": [
-    "b000278D",
     "b000474Z"
   ],
   "tour_id": null,
@@ -19,7 +18,7 @@
       "url": "https://bandzone.cz/degradace?at=gig&gy=2017",
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
-      "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 21. 10. Ostrava/Barrák, 10. 11. Martin/Včelín music bar, 17. 11. Jablunkov/Southock Rock Café, 18. 11. Frenštát pod Radhoštěm/Lubina, 8. 12. St. Pölten/Frei.Raum a 9. 12. Vídeň/Weberknecht, včetně dalších účinkujících."
+      "notes": "Archiv koncertů na profilu Degradace pro rok 2017 obsahuje položku 8. 12. St. Pölten/Frei.Raum s názvem „Zsa Zsa Gabor's“. Viditelný záznam neuvádí Degradaci mezi účinkujícími; její účast na pódiu z něj nelze potvrdit."
     },
     {
       "id": "S2",
@@ -41,7 +40,7 @@
       "notes": "Datum podle koncertního archivu Degradace."
     }
   ],
-  "notes": "Archiv koncertů Degradace pro rok 2017 eviduje 8. 12. ve St. Pöltenu vystoupení ve Frei.Raum v souvislosti s The Zsa Zsa Gabor's. Záznam ponechává pouze tyto dvě kapely; další účinkující nejsou doloženi. Oficiální web Frei.Raum potvrzuje identitu místa a jeho adresu Herzogenburger Straße 12.",
+  "notes": "Archiv koncertů na profilu Degradace uvádí 8. 12. 2017 ve St. Pöltenu položku „Zsa Zsa Gabor's“ ve Frei.Raum. Viditelný záznam nejmenuje Degradaci mezi účinkujícími; její případná role na akci proto není potvrzena a Degradace není uvedena v lineup. Oficiální web Frei.Raum potvrzuje identitu místa a adresu Herzogenburger Straße 12.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -90,12 +89,6 @@
       ]
     },
     "/band_ids/0": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1"
