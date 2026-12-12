@@ -1,0 +1,152 @@
+{
+  "id": "e000540T",
+  "name": "The Fialky / Proti směru / Degradace / Nežfaleš – Chlív, Ostrava",
+  "datum_od": "2008-10-25",
+  "datum_do": "2008-10-25",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000139C",
+  "band_ids": [
+    "b000349T",
+    "b000343P",
+    "b000278D",
+    "b000344N"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Retrospektivní archiv The Fialky uvádí 25. 10. 2008 Ostrava/Chlív a spoluúčinkující Proti směru, Degradace a Nežfaleš."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-10-25",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum, místo a spoluúčinkující uvádí retrospektivní koncertní archiv The Fialky."
+    }
+  ],
+  "notes": "Retrospektivní archiv účinkující kapely uvádí koncert 25. 10. 2008 v Ostravě/Chlívu. Nezávislý dobový report odehrání zatím nebyl dohledán.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}

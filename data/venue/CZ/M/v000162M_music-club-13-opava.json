@@ -1,0 +1,90 @@
+{
+  "id": "v000162M",
+  "name": "Music Club 13",
+  "country": "CZ",
+  "city": "Opava",
+  "address": {
+    "street": "Krnovská",
+    "number": "13"
+  },
+  "description": "Hudební klub na adrese Krnovská 13 v Opavě; v červnu 2009 hostil dvoudenní Festival 13.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hláska – červen 2009, strana 20",
+      "publisher": "Statutární město Opava",
+      "url": "https://www.opava-city.cz/images/cz/nabidka-temat/media/hlaska/hlaska-2009/hla-2009-06.pdf#page=20",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_newsletter",
+      "notes": "Městský zpravodaj uvádí MUSIC CLUB 13, Krnovská 13, Opava a Festival 13 dne 5.–6. 6. 2009."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

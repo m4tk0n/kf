@@ -1,0 +1,202 @@
+{
+  "id": "e000542F",
+  "name": "Festival 13 – The Fialky / Proti směru / Degradace, Music Club 13, Opava",
+  "datum_od": "2009-06-05",
+  "datum_do": "2009-06-06",
+  "country": "CZ",
+  "city": "Opava",
+  "venue_id": "v000162M",
+  "band_ids": [
+    "b000349T",
+    "b000343P",
+    "b000278D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hláska – červen 2009, strana 20",
+      "publisher": "Statutární město Opava",
+      "url": "https://www.opava-city.cz/images/cz/nabidka-temat/media/hlaska/hlaska-2009/hla-2009-06.pdf#page=20",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_event_program",
+      "notes": "Městský zpravodaj uvádí Festival 13 dne 5.–6. 6. 2009 v areálu Music Clubu 13; páteční program obsahuje The Fialky, Proti směru a Degradaci."
+    },
+    {
+      "id": "S2",
+      "title": "Koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv The Fialky uvádí 5. 6. 2009 Festival 13 v Opavě a spoluúčinkující Proti směru a Degradaci."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-06-05",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "První den festivalu; Degradace je v pátečním programu."
+    },
+    {
+      "date": "2009-06-06",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Druhý den dvoudenního festivalu."
+    }
+  ],
+  "notes": "Městský zpravodaj uvádí páteční line-up Sonyk Bel, The Fialky, Proti směru, Degradace, V. Čok a Bypass, C-phone a Sayko; sobotní program tvoří Expedice Apalucha, Shebas band, Godfellas, XindlX, Ladě a Wishlist. Záznam zachycuje celý dvoudenní festival; Degradace je doložena v páteční části. Program je doložen městským zpravodajem, nezávislý report odehrání nebyl dohledán.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
