@@ -794,3 +794,10 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Identitu a existenci klubu Hangár v Opavě nezávisle potvrzuje retrospektivní článek A2 „Bezruč by se divil“; uvádí jeho polohu poblíž nádraží Opava-východ. Přesná adresa zůstává nedoložená.
 - Do eventu a profilu venue byl doplněn nezávislý historický zdroj A2. Ověření `/venue_id` je nyní podloženo dvěma zdroji. `/band_ids` zůstává `verified: false`, protože nebyl nalezen druhý nezávislý pramen ke konkrétnímu line-upu a jeho úplnosti. Event proto **není označen jako ok**. Žádné další kapely nebyly domýšleny.
 - Zdroje: https://totaci.cz/koncerty ; https://advojka.cz/a2-article/2006-14-bezruc-by-se-divil/ ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2616-sanov-1/ ; https://www.punk.cz/index.asp?menu=602&record=5104 ; https://www.punk.cz/index.asp?menu=602&pgf0=0&record=5532&tot0=76 .
+
+
+### Oprava dalších kolizí ID kapel
+
+- Sloučeny dva profily Nomura `b000776N` do jediného českého profilu `data/band/CZ/N/b000776N_nomura.json`; odstraněna duplicitní kopie v `XX` a její indexový záznam. ID zůstává stejné a je používáno v eventech.
+- Kolize `b000420T` mezi britským sólovým interpretem TV Smith a slovenskou kapelou The Bullboxers vyřešena: TV Smith ponechává `b000420T`, The Bullboxers přečíslováni na `b000915B`. Opraveny eventy e000232P a e000559D i index SK_T.
+- Čítač kapel nastaven na 915; kontrola přesného ID ukázala, že po opravách už nezůstávají další duplicitní plné band ID.
