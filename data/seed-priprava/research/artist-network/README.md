@@ -3238,9 +3238,9 @@ Venue IDs `v000148L` až `v000156H` zůstávají v katalogu; přesná adresa je 
 ## Aqva Silentia – pokračování rešerše (2026-12-11)
 
 Nově založené event záznamy (ID e000327E–e000332E):
-- 2002-04-20, Babice u Havlíčkova Brodu, U Pacienta – archiv Cecek Records.
-- 2002-08-30, Praha, RC Mlejn – archiv MHD; varianta zápisu „Aqua Silentia“, identifikace s Aqva Silentia silná, ale evidovat jako variantu.
-- 2002-09-28, Havlíčkův Brod, RC Roxor – archiv Cecek Records.
+- `e000327E` – 2002-04-20, U Pacienta, Babice u Havlíčkova Brodu; devět kapel z plakátu Cecek Records. Venue `v000252U` je doloženo také archivem Houby; line-up má jediný eventový pramen, bez `ok`.
+- `e000328E` – 2002-08-30, Fest povodeň, RC Mlejn, Praha; MHD uvádí šest kapel, The Fialky nezávisle potvrzují akci a svou účast. Venue `v000253M`, Kovářova 1615/4; lineup bez druhého kompletního potvrzení, bez `ok`.
+- `e000329E` – 2002-09-28, RC Roxor, Havlíčkův Brod; pět kapel z archivu Cecek Records. Venue `v000254R`; přesná historická adresa zůstává otevřená, lineup bez druhého eventového zdroje, bez `ok`.
 - 2004-07-24, Vsetín, Sandrik, Punkový pogec č. 5 – archiv Punk Floid; varianta „Aqua Silentia“.
 - 2004-12-11, Havlíčkův Brod, Vagon, Punkový Rej č. 3 – dobové oznámení FOBIAZINE; zatím pouze oznámený program, uskutečnění neověřeno.
 - 2009-06-06, Bolelouc (Dub nad Moravou), Oakfest – archiv Silver Rocket.
