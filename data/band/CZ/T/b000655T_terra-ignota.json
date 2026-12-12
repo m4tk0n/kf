@@ -1,0 +1,164 @@
+{
+  "id": "b000655T",
+  "name": "Terra Ignota",
+  "genres": [
+    "underground",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": "https://www.terraignota.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká undergroundová skupina založená na podzim 1989 kolem Otomara „Kolbena“ Klodnera. V rané sestavě působili mimo jiné Láďa Pražák, Jarmila Pálenská a Dana Janovská. Skupina koncertovala po českých klubech a venkovských hospodách; v červnu 1998 vystoupila společně s A bude hůř v RC Hrob.",
+  "rok-od": 1989,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1991,
+      "nazev": "Démon ve stínu",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2001,
+      "nazev": "Profil ELF",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Hlídám si vzdech",
+      "nosic": "CD"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie",
+      "publisher": "Terra Ignota – oficiální web",
+      "url": "https://www.terraignota.cz/historie/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik na podzim 1989, zakladatele, rané členy, vývoj a koncertní činnost."
+    },
+    {
+      "id": "S2",
+      "title": "Diskografie",
+      "publisher": "Terra Ignota – oficiální web",
+      "url": "https://www.terraignota.cz/diskografie/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_discography",
+      "notes": "Dokládá nahrávky Démon ve stínu (1991), Profil ELF (2001) a Hlídám si vzdech (2017)."
+    },
+    {
+      "id": "S3",
+      "title": "Odehrané koncerty: 1997–2000",
+      "publisher": "Terra Ignota – oficiální web",
+      "url": "https://www.terraignota.cz/koncerty/odehrane-koncerty-1997-2000/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv kapely uvádí vystoupení 19. 6. 1998 v RC Hrob společně s A bude hůř."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
