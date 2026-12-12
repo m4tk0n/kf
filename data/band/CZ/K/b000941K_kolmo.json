@@ -1,0 +1,135 @@
+{
+  "id": "b000941K",
+  "name": "Kölmo",
+  "genres": [
+    "hardcore punk",
+    "hardcore",
+    "beatdown"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská hardcoreová kapela s výrazným vlivem hardcore punku a metalu; pořadatelé ji označují jako hardcore, další koncertní profil jako hc/beatdown.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "22.11.2025 SPOTS tour – Benefice pro Solidarity Collectives",
+      "publisher": "SPOTS",
+      "url": "https://www.spots.cz/tourdates/20-11-2025-spots-tour-30-years-of-anarchopunk/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Potvrzuje účast Kölmo na benefiční hardcore/punkové akci."
+    },
+    {
+      "id": "S2",
+      "title": "Kölmo – koncertní profil",
+      "publisher": "Na Druhé Straně Řeky",
+      "url": "https://nadruhestranereky.cz/production/infekcja-pl-gilotyna-pl-marastic-blues-cz-kolmo-cz-godot-youth-cz/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí Kölmo jako hc/beatdown z Brna."
+    },
+    {
+      "id": "S3",
+      "title": "Faze + Matter Tua + Kölmo",
+      "publisher": "Kabinet múz",
+      "url": "https://www.kabinetmuz.cz/program/2026-04-28-faze-can-host",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Popisuje Kölmo jako metalem ovlivněný hardcore punk."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
