@@ -870,3 +870,11 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - V obou akcích doplněni účinkující Pandana (`b000918P`) a Punkhart (`b000919P`), které PUNKGEN uvádí vedle Hasiaciho prístroje a Sitňanu. Založeny minimální profily bez domýšlené biografie.
 - e000407S propojen s Metro Clubem v Šali (`v000252M`). Starší a novější adresáře se rozcházejí v přesné adrese, proto zůstává adresa venue nevyplněna. Lineup čtyř kapel je úplný a event označen ok.
 - e000408N má nyní kompletní čtyřčlenný lineup; venue Stará Pekáreň v Nitře bude ověřeno samostatně. Obě akce jsou zastávkami Uhaste smäd tour 2005.
+
+
+### Revize eventu e000329E – RC Roxor, Havlíčkův Brod (28. 9. 2002)
+
+- Cecek Records uvádí 28. 9. 2002 v Havlíčkově Brodě v Roxoru pět kapel: Prawda (PL), Innoxia Corpora, Status Praesents, Aqva Silentia a D.A.D. Všech pět jmen má propojené existující profily; žádný nový profil nebyl vytvořen.
+- Místní hudební historie HBHistory potvrzuje Roxor jako koncertní klub v Havlíčkově Brodě. Katalog Music Club Roxor uvádí adresu Masarykova 1283 a vznik provozovatele v roce 1998, ale přesné historické umístění v roce 2002 zůstává bez dobového potvrzení.
+- Založen venue profil `v000254R`, doplněn index a čítač. `/venue_id` je ověřeno na úrovni klubu a města; `/address` zůstává otevřené. `/band_ids` zůstává otevřené, protože konkrétní lineup je doložen jediným eventovým zdrojem Cecek Records. Event není `ok`.
+- Zdroje: https://cecek.com/main.php3?id=2 ; https://www.hbhistory.cz/fousatej-hat-havlickuv-brod-historie-kapely/ ; https://www.netkatalog.cz/firma/749618-music-club-roxor/ .
