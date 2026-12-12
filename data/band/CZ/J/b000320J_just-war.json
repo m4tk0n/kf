@@ -1,0 +1,139 @@
+{
+  "id": "b000320J",
+  "name": "Just Wär",
+  "genres": [
+    "hardcore punk",
+    "rock'n'roll"
+  ],
+  "country": "Česko",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká hardcore-punková a rock'n'rollová kapela z pražského Žižkova, založená v roce 2014. Vydala EP The Last Goodbye (2015), stejnojmenné CD (2016), LP Situation Normal Still Fucked Up (2019) a split LP At War With Cops s italskými Call the Cops (2021).",
+  "rok-od": 2014,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S75",
+      "title": "PUNKGEN – koncerty 2015",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2015",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Just Wär v programu 25. 4. 2015 v klubu Oko, Havlíčkův Brod."
+    },
+    {
+      "id": "S76",
+      "title": "PUNKGEN – koncerty 2016; Sloboda Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2016",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 28. 5. 2016 od 13:00 v Urban spote (bývalé kino Hviezda) v Banské Bystrici Načo Názov, Dimenzia X, Leniwiec, Skampararas, Just War, the Rockefellas, True Reason, Pivnica, Hasiaci Prístroj a Paskuda. Dobový plakát Sloboda Fest potvrzuje datum, místo, začátek i celý program. Přímý soubor plakátu: https://punkgen.sk/plagaty/slobodafest.jpg."
+    },
+    {
+      "id": "S77",
+      "title": "PUNKGEN – koncerty 2018; XII. Punk Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 24. 2. 2018 od 16:00 v Hale Bodus v Havlíčkově Brodě program Purgen, High Society, Rozpor, Načo Názov, Rúbanisko, N.V.Ú., Do Řady!, P.S., Čertůf Punk, Just War, RV-4, Zputnik a T.D.O. Dobový plakát XII. Punk Fest potvrzuje datum, čas, místo a program. Přímý soubor plakátu: https://punkgen.sk/plagaty/punkfest12.jpg."
+    },
+    {
+      "id": "S1",
+      "title": "JUST WÄR – oficiální profil Obscene Extreme",
+      "publisher": "Obscene Extreme",
+      "url": "https://obsceneextreme.cz/cs/bands/detail/id/just-war",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Profil uvádí Českou republiku, pražský Žižkov, vznik v roce 2014, hardcore/punkový přístup a diskografii z let 2015–2021."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S75",
+        "S76",
+        "S77"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S75",
+        "S76",
+        "S77"
+      ]
+    }
+  }
+}
