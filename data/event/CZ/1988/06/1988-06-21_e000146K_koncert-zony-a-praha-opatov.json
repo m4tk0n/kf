@@ -5,7 +5,7 @@
   "datum_do": "1988-06-21",
   "country": "CZ",
   "city": "Praha",
-  "venue_id": null,
+  "venue_id": "v000224K",
   "band_ids": [
     "b000022Z"
   ],
@@ -19,6 +19,24 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1988-06-21, Praha, Opatov. Archiv uvádí pouze lokalitu Opatov, nikoli konkrétní prostor; venue_id zůstává null."
+    },
+    {
+      "id": "S2",
+      "title": "Opatov",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/vyhledavani/nova/clanky/174-opatov/",
+      "accessed_at": "2026-12-12",
+      "type": "historical_music_article",
+      "notes": "Potvrzuje existenci Opatovského kulturního střediska v Praze 11 a jeho rockovou klubovou dramaturgii v 80. letech."
+    },
+    {
+      "id": "S3",
+      "title": "40 let od otevření Opatova",
+      "publisher": "Městská knihovna v Praze",
+      "url": "https://www.mlp.cz/cz/40-let-od-otevreni-opatova",
+      "accessed_at": "2026-12-12",
+      "type": "official_institutional_history",
+      "notes": "Potvrzuje, že Kulturní dům Opatov existoval od ledna 1983; knihovna je umístěna v témže objektu."
     }
   ],
   "date_claims": [
@@ -69,8 +87,12 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/band_ids": {
       "verified": true,
