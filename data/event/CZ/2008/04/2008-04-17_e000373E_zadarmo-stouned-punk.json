@@ -7,7 +7,9 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000107S",
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000618Z",
+    "b000236M"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -20,6 +22,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv uvádí koncert ve Stounu, vstup zdarma; spoluúčinkující Zatracená generace a MadFalls."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard – oficiální archiv",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Mletého Standardu uvádí kompletní trojici: Mletý Standard, Zatracená generace a MadFalls."
     }
   ],
   "date_claims": [
@@ -76,7 +87,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -86,6 +97,24 @@
     "/url_plakat": {
       "verified": false,
       "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
   },
   "notes": "Archiv uvádí koncert ve Stounu, vstup zdarma; spoluúčinkující Zatracená generace a MadFalls. Ostatní kapely zatím nejsou propojeny s katalogovými ID, dokud nebude ověřena jejich identita."
