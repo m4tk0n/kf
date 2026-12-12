@@ -10,7 +10,9 @@
     "b000022Z",
     "b000119B",
     "b000120C",
-    "b000121V"
+    "b000121V",
+    "b000645D",
+    "b000646M"
   ],
   "tour_id": null,
   "sources": [
@@ -22,6 +24,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1. 4. 1989, Praha, Palác kultury – Rockfest; mezi dalšími účinkujícími BLaS, ChVM a Vidiek."
+    },
+    {
+      "id": "S2",
+      "title": "CHVM – história",
+      "publisher": "CHVM (oficiální web)",
+      "url": "https://www.chvm.sk/bio/historia/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "CHVM uvádí, že na Rockfestu 1989 spolu s Vidiekem, BLaS a Zónou A zastupovali slovenskou scénu také Dežo Ursíny a Marián Varga."
     }
   ],
   "date_claims": [
@@ -80,7 +91,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -139,6 +151,25 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
