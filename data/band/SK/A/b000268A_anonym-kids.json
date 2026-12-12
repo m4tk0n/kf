@@ -1,0 +1,172 @@
+{
+  "id": "b000268A",
+  "name": "Anonym kids",
+  "genres": [
+    "punk rock",
+    "thrash rock'n'roll"
+  ],
+  "country": "Slovensko",
+  "city": null,
+  "urls": {
+    "web": "http://www.anonymkids.sk",
+    "bandzone": "https://bandzone.cz/anonymkids",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská kapela Anonym Kids vznikla 22. 2. 2003. Bandzone ji lokalizuje do Trenčína; Databáza slovenského punku uvádí Trenčianske Bohuslavice a Hudba.sk Nové Mesto nad Váhom, proto přesné město původu zůstává rozporné. Bandzone uvádí sestavu Mišák (zpěv, kytara), Matúš (kytara), Milan (basa) a Buse (bicí). Hudba.sk zachycuje také starší sestavy a začátky kapely.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Anonym Kids",
+      "year": 2008,
+      "type": "album",
+      "notes": "Debutové album podle profilu Hudba.sk."
+    },
+    {
+      "title": "Biela čiara je cesta domov",
+      "year": 2010,
+      "type": "album",
+      "notes": "Druhé album podle profilu Hudba.sk."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncert Načo Názov 4. 10. 2008 v klubu Lúč v Trenčíně společně s Náhodným výskytem, Street Spirit, Peter Nať a Anonym kids."
+    },
+    {
+      "id": "S62",
+      "title": "Anonym Kids – oficiální profil Bandzone",
+      "publisher": "Anonym Kids",
+      "url": "https://bandzone.cz/anonymkids",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí kapelu jako thrash-rock'n'roll z Trenčína, vznik v roce 2003, sestavu Mišák, Matúš, Milan a Buse, album Biela čiara je cesta domov (2010) a singly z roku 2013."
+    },
+    {
+      "id": "S63",
+      "title": "Anonym Kids – profil interpreta",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/anonym-kids/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí zemi Slovensko, město Nové Mesto nad Váhom, žánry rock/punk rock, vznik 22. 2. 2003, sestavy a alba z let 2008 a 2010."
+    },
+    {
+      "id": "S64",
+      "title": "Databáza slovenského punku – kapitola A",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-a/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Uvádí Anonym kids – Trenčianske Bohuslavice; jde o lokalizační katalogový údaj, který se liší od dalších profilů."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S62",
+        "S63"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S63",
+        "S64"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S62",
+        "S63",
+        "S64"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S62",
+        "S63",
+        "S64"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S62",
+        "S63"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S62",
+        "S63"
+      ]
+    }
+  }
+}
