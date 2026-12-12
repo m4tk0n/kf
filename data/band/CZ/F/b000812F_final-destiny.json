@@ -1,0 +1,174 @@
+{
+  "id": "b000812F",
+  "name": "Final Destiny",
+  "genres": [
+    "melodic metal",
+    "symphonic gothic metal"
+  ],
+  "country": "Česko",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": "https://www.finaldestiny.cz/",
+    "bandzone": "https://bandzone.cz/finaldestiny",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Melodic/symphonic metalová kapela z Frýdecko-Místecka, vznikla v zimě 2012. Její kořeny jsou v Dobré, Nošovicích a Sedlištích; Bandzone ji uvádí jako kapelu z Frýdku-Místku. Final Destiny vystoupili na DOBRfestu 16. 6. 2012.",
+  "rok-od": 2012,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    "Out from the Dark (2016)"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Final Destiny – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/finaldestiny",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Final Destiny jako melodic-metalovou kapelu z Frýdku-Místku."
+    },
+    {
+      "id": "S2",
+      "title": "Final Destiny",
+      "publisher": "Encyclopaedia Metallum",
+      "url": "https://www.metal-archives.com/bands/Final_Destiny/3540418536",
+      "accessed_at": "2026-12-12",
+      "type": "metal_band_database",
+      "notes": "Uvádí původ Česká republika, lokalitu Dobrá, vznik v roce 2012 a styl symphonic gothic metal."
+    },
+    {
+      "id": "S3",
+      "title": "Velká Doberská – Final Destiny",
+      "publisher": "Obec Dobrá",
+      "url": "https://www.dobra.cz/dobra17/obec-dobra/aktuality/velka-doberska-aktualizovano/",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_artist_profile",
+      "notes": "Obecní článek uvádí, že kapela vznikla v zimě 2012; její kořeny jsou v Dobré, Nošovicích a Sedlištích, ale bývá uváděna jako kapela z Frýdku-Místku."
+    },
+    {
+      "id": "S4",
+      "title": "Třetí ročník DOBRfestu – oficiální pozvánka",
+      "publisher": "Obec Dobrá / Doberské listy 5/2012",
+      "url": "https://www.dobra.cz/files/doberske-listy/1205.pdf#page=22",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_event_announcement",
+      "notes": "Pozvánka potvrzuje plánované vystoupení Final Destiny na DOBRfestu 16. 6. 2012."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
