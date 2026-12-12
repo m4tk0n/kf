@@ -5,7 +5,7 @@
   "datum_do": "1993-12-04",
   "country": "CZ",
   "city": "Zubrnice",
-  "venue_id": null,
+  "venue_id": "v000227U",
   "band_ids": [
     "b000065#",
     "b000081T",
@@ -55,7 +55,7 @@
         "S1",
         "S2"
       ],
-      "notes": "Zdroje uvádějí širší line-up. V databázových band_ids jsou zatím propojeny 4 Promile a Tei Purinui; další účinkující jsou uvedeni ve zdrojovém popisu a čekají na identifikaci/profil."
+      "notes": "Lineup propojen: 4 Promile, Tei Purinui, Ješitný Jolan, Led Sezelim, Rollnamol, R.P.T.B. (v kronice variantně R.B.T.B.), Křivej kabel, Do šašku! a Sólový projekt."
     }
   ],
   "field_verification": {
@@ -99,8 +99,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -127,7 +129,7 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/date_claims": {
