@@ -1,0 +1,168 @@
+{
+  "id": "e000604D",
+  "name": "WILDSTREET / Degradace – Southock Rock Café, Jablunkov",
+  "datum_od": "2024-04-18",
+  "datum_do": "2024-04-18",
+  "country": "CZ",
+  "city": "Jablunkov",
+  "venue_id": "v000194S",
+  "band_ids": [
+    "b000525W",
+    "b000278D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "WILDSTREET, DEGRADACE",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/fr/wildstreet-degradace-southock-rock-cafe-jablunkov-2024",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Záznam uvádí koncert 18. 4. 2024 ve 20:30 v Southock Rock Café, Bělá 1069, Jablunkov; účinkující Wildstreet (USA, glam metal) a Degradace (Česko)."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2024-04-18",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Festivaly.eu uvádí 18. 4. 2024 od 20:30."
+    }
+  ],
+  "notes": "Koncert Wildstreet a Degradace v Southock Rock Café v Jablunkově. Záznam Festivaly.eu uvádí datum 18. 4. 2024, začátek ve 20:30 a adresu Bělá 1069.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

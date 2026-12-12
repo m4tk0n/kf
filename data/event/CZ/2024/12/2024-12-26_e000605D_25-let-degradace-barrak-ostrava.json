@@ -1,0 +1,237 @@
+{
+  "id": "e000605D",
+  "name": "25 let Degradace – Degradace / Proti Směru / Berlin Blackouts / Skampararas – Barrák Music Club, Ostrava",
+  "datum_od": "2024-12-26",
+  "datum_do": "2024-12-26",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000140B",
+  "band_ids": [
+    "b000278D",
+    "b000343P",
+    "b000483B",
+    "b000323S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "25 LET DEGRADACE + PROTI SMĚRU, BERLIN BLACKOUTS (DE), SKAMPARARAS (PL)",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/program/1219-25-let-degradace-proti-smeru-berlin-blackouts-de-skampararas-pl",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_event_page",
+      "notes": "Oficiální program klubu potvrzuje koncert 26. 12. 2024 od 19:00 v Barráku a účast Degradace, Proti Směru, Berlin Blackouts a Skampararas."
+    },
+    {
+      "id": "S2",
+      "title": "Degradace / Proti Směru / Berlin Blackouts / Skampararas",
+      "publisher": "Czechcore",
+      "url": "https://www.czechcore.cz/Degradace-Proti-Smeru-Berlin-Blackouts-Skampararas-P7044123.html",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Oznámení z 3. 5. 2024 uvádí termín 26. 12. 2024, 19:00–23:00, Barrák Music Club, Ostrava a všechny čtyři kapely."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2024-12-26",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum potvrzuje oficiální program Barráku a oznámení Czechcore."
+    }
+  ],
+  "notes": "Výroční koncert k 25 letům Degradace v Barrák Music Clubu. Oficiální program a Czechcore uvádějí 26. 12. 2024 od 19:00 účinkující Degradace, Proti Směru, Berlin Blackouts a Skampararas.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

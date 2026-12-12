@@ -4,15 +4,25 @@
   "country": "CZ",
   "city": "Ostrava",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Fügnerova",
+    "number": "595/1"
   },
-  "description": "Místo konání koncertu Aqva Silentia; adresa nebyla v použitém zdroji specifikována.",
+  "description": "Hudební klub Barrák Music Club v Ostravě, Fügnerova 595/1. Místo konání koncertů Degradace včetně výročního koncertu 25 let kapely dne 26. 12. 2024.",
   "urls": {
     "facebook": null,
-    "web": null
+    "web": "https://www.barrak-club.cz/"
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "S3",
+      "title": "Historie 2024",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/historie/2024",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_history",
+      "notes": "Oficiální historie klubu uvádí adresu Barráku Fügnerova 595/1, 702 00 Ostrava."
+    }
+  ],
   "field_verification": {
     "/id": {
       "verified": true,
@@ -20,42 +30,65 @@
     },
     "/name": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S3"
+      ]
     },
     "/country": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S3"
+      ]
     },
     "/city": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S3"
+      ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/description": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
       "source_ids": []
     },
     "/urls/web": {
-      "verified": false,
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
       "source_ids": []
     }
   }

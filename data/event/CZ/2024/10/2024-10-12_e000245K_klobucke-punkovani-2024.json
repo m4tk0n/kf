@@ -1,13 +1,18 @@
 {
   "id": "e000245K",
-  "name": "Klobucké punkování 2024",
+  "name": "Klobucké punkování 2024 – Konflikt / N.V.Ú. / Načo Názov / Degradace / The Minority / Vysoké Napětí – KD Klobučan, Valašské Klobouky",
   "datum_od": "2024-10-12",
   "datum_do": "2024-10-12",
   "country": "CZ",
   "city": "Valašské Klobouky",
   "venue_id": "v000085K",
   "band_ids": [
-    "b000069N"
+    "b000209K",
+    "b000134N",
+    "b000069N",
+    "b000278D",
+    "b000526T",
+    "b000240V"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +24,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S1",
+      "title": "Klobucké Punkování 2024",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/klobucke-punkovani-2024/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_archive",
+      "notes": "Archiv uvádí 12. 10. 2024 v Kulturním domě Klobučan ve Valašských Kloboukách kapely Konflikt, N.V.Ú., Načo Názov, Degradace, The Minority a Vysoké Napětí."
     }
   ],
   "date_claims": [
@@ -26,9 +40,10 @@
       "date": "2024-10-12",
       "precision": "day",
       "source_ids": [
-        "S49"
+        "S49",
+        "S1"
       ],
-      "notes": "Festivaly.eu uvádí interval 12. 10. 2024 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Datum, místo a celý seznam šesti účinkujících potvrzuje archiv Darkzin; Festivaly.eu potvrzuje účast Načo Názov."
     }
   ],
   "field_verification": {
@@ -39,19 +54,20 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S1"
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/country": {
@@ -75,6 +91,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S49"
       ]
     },
@@ -85,40 +102,87 @@
       ]
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S49"
       ]
     },
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
         "S49"
       ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S49"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S49"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S49"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S49"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S49"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
