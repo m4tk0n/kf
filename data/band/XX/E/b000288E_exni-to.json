@@ -18,7 +18,33 @@
   "prvni koncert": "2000-04",
   "email": "jezik1@seznam.cz",
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Demo 2003",
+      "year": 2003,
+      "type": "demo"
+    },
+    {
+      "title": "Live in Mo-Do",
+      "year": 2004,
+      "type": "live_album"
+    },
+    {
+      "title": "Proti vám!",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Plnou parou",
+      "year": 2008,
+      "type": "album"
+    },
+    {
+      "title": "Prostě takovej",
+      "year": 2014,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S61",
@@ -37,6 +63,15 @@
       "accessed_at": "2026-12-12",
       "type": "music_archive_band_profile",
       "notes": "Punk.cz uvádí punkovou kapelu z Českých Budějovic, založenou v roce 1999. První koncert na konci dubna 2000 v Mladošovicích. Sestava: Michal „Ježík“ Školka (zpěv), Míra „Mürüs“ Novotný (kytara/zpěv), Míra „Čuki“ Prokop (kytara/zpěv), Míra „Losoň“ Losos (basa/zpěv), Lukáš „Woflus“ Wölfl (bicí)."
+    },
+    {
+      "id": "S3",
+      "title": "Exni!To – diskografie",
+      "publisher": "Hudebniskupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/exnito",
+      "accessed_at": "2026-12-12",
+      "type": "music_database_discography",
+      "notes": "Uvádí žánr punk a nahrávky Demo 2003 (2003), Live in Mo-Do (2004), Proti vám! (2005), Plnou parou (2008) a Prostě takovej (2014)."
     }
   ],
   "field_verification": {
@@ -107,13 +142,16 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S3"
       ]
     },
     "/urls/web": {
