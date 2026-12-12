@@ -388,3 +388,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Při kontrole rozporu mezi archivem Načo Názov a archivem Totálního nasazení bylo ověřeno, že se akce týkala čtyř kapel. Oficiální archiv Totálního nasazení uvádí Načo Názov, Ilegality a S.N.T.! jako další účinkující (https://totaci.cz/koncerty, záznam 13. 5. 2006); Punkgen samostatně potvrzuje Totální nasazení, SNT a Ilegality, ale Načo Názov ve svém výčtu vynechává (https://punkgen.sk/koncerty.php?year=2006).
 - Opraven event `e000216K`: kanonický lineup je Totální nasazení (`b000080T`), Načo Názov (`b000069N`), Ilegality (`b000208I`) a S.N.T.! (`b000221S`). Předchozí event obsahoval pouze tři kapely; nyní doplněna chybějící vazba Načo Názov a upraven název eventu i měsíční index.
 - Záznam koncertu v profilu Načo Názov je správný a zůstává; nejde o tour. Datum, klub a všechny čtyři účasti jsou doloženy; event zůstává `ok`.
+
+
+### Revize eventů e000217K a e000218K – Púchov, 2006
+
+- `e000217K` – sjednocen duplicitní záznam zdroje, protože oba záznamy odkazovaly na stejný koncertní archiv Punkgen. Archiv potvrzuje 7. 7. 2006, XXX klub v Púchově a kompletní pětici Načo Názov, Picasso Blot, S.N.T.!, Recidiva a Fatal Error. Opraven název eventu a jeho index tak, aby uváděly celý lineup; opraveny i příznaky ověření data a lineupů (https://punkgen.sk/koncerty.php?year=2006).
+- `e000218K` – sjednoceny duplicitní záznamy reportu z Punkgenu; ponechán archiv koncertů a samostatný dobový report. Kompletní lineup je Načo Názov, Zeměžluč, Picasso Blot, Bariéra, Scarto a Ilegality. Archiv uvádí XXX klub; nadpis reportu uvádí XXL, ale text reportu XXX. Zachován XXX podle koncertního archivu a textu reportu. Opraven název eventu, index a zdrojové vazby pro jednotlivé kapely; přesné datum 20. 10. 2006 potvrzují oba prameny (https://punkgen.sk/koncerty.php?year=2006; https://www.punkgen.sk/reporty.php?id=66).
