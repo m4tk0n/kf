@@ -1,0 +1,157 @@
+{
+  "id": "b000387D",
+  "name": "DoXichtu",
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Prešov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/doxichtu",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Prešova, jejíž vznik Bandzone datuje do roku 2010. Podle biografie začala jako sestava hudebníků navázaných na kapelu 50 % Panna; první koncert odehrála v prešovském klubu Ester. V roce 2012 vydala nahrávku Dvetisícdvanásť. Kapela se rozpadla v roce 2014 a v roce 2025 oznámila obnovení činnosti v nové sestavě.",
+  "rok-od": 2010,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Dvetisícdvanásť",
+      "year": 2012,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí DOXICHTU (SK) v programu koncertu 28. 12. 2012 v Bunkeru v Prešově."
+    },
+    {
+      "id": "S2",
+      "title": "DoXichtu – profil kapely na Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/doxichtu?at=info&vc=1",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí punkovou kapelu z Prešova, vznik v roce 2010, biografii, sestavy a obnovení činnosti v roce 2025."
+    },
+    {
+      "id": "S3",
+      "title": "DoXichtu – nahrávka Dvetisícdvanásť",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/doxichtu/album/105994-2012.html",
+      "accessed_at": "2026-12-12",
+      "type": "discography",
+      "notes": "Profil nahrávky dokládá vydání Dvetisícdvanásť v roce 2012."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
