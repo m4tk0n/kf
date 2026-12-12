@@ -1,22 +1,41 @@
 {
   "id": "b000343P",
   "name": "Proti směru",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock",
+    "Oi!"
+  ],
+  "country": "Česko",
+  "city": "Opava",
   "urls": {
-    "web": null,
-    "bandzone": null,
+    "web": "https://www.protismeru.wtf/",
+    "bandzone": "https://bandzone.cz/protismeru",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Proti směru“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Česká punkrocková/Oi! kapela z Opavy, založená v roce 2001. První koncert odehrála v lednu 2002 v Opavě se Zeměžlučí. V roce 2003 vydala album Skins Punks & Rebels a v roce 2005 split CD s Degradací. Po přestávce se vrátila na scénu. Aktuální sestava: Béďa (kytara, zpěv), Petras (basa), Bárt (hlavní zpěv), Standa (bicí, zpěv) a Ivo (kytara, zpěv).",
+  "rok-od": 2001,
   "rok-do": null,
-  "prvni koncert": null,
-  "email": null,
+  "prvni koncert": "2002-01",
+  "email": "protismeru@seznam.cz",
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Skins Punks & Rebels",
+      "year": 2003,
+      "type": "album"
+    },
+    {
+      "title": "Split CD s Degradací",
+      "year": 2005,
+      "type": "split"
+    },
+    {
+      "title": "Clockwork Generace 2000",
+      "year": 2025,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +45,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Proti směru“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Proti Směru – oficiální web kapely",
+      "publisher": "Proti Směru",
+      "url": "https://www.protismeru.wtf/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Oficiální web a CS Music uvádějí českou punkrockovou kapelu z Opavy, založenou v roce 2001. První koncert v lednu 2002 v Opavě se Zeměžlučí. V roce 2003 album Skins Punks & Rebels; v roce 2005 split CD s Degradací; po přestávce návrat. Aktuální sestava: Béďa (kytara/zpěv), Petras (basa), Bárt (hlavní zpěv), Standa (bicí/zpěv), Ivo (kytara/zpěv)."
     }
   ],
   "field_verification": {
@@ -40,21 +68,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +92,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -82,15 +110,15 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/email": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/url_logo": {
@@ -100,9 +128,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -112,15 +140,15 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
