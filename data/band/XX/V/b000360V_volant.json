@@ -1,22 +1,50 @@
 {
   "id": "b000360V",
   "name": "Volant",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Česko",
+  "city": "Pardubice",
   "urls": {
-    "web": null,
+    "web": "https://www.volant.cz/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Volant“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Pardubická punková kapela aktivní od roku 1996. Zakládajícím členem je Pavel Milichovský „Milich“; v roce 2006 se přidal Jan Hlubocký „Hanzi“. Mezi další uváděné členy patří Lukáš Báchor, Jan Vlasatík, Karel Pavelka a Zdeněk Mašek. Kapela je známá humornými texty a charakteristickým saxofonem.",
+  "rok-od": 1996,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Paramo, Semtín, Pervitín",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Točte se Pankáčové!",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Hogo Pogo",
+      "year": 2009,
+      "type": "album"
+    },
+    {
+      "title": "(s)hits",
+      "year": 2012,
+      "type": "compilation"
+    },
+    {
+      "title": "Make Punk Greta Again",
+      "year": 2020,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +54,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Volant“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Volant – oficiální web kapely",
+      "publisher": "Volant",
+      "url": "https://www.volant.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Oficiální web a CzechMusic Database uvádějí pardubickou punkovou kapelu aktivní od roku 1996. Zakládající člen Pavel Milichovský „Milich“ (od 1996), Jan Hlubocký „Hanzi“ (od 2006), dále Lukáš Báchor, Jan Vlasatík, Karel Pavelka a Zdeněk Mašek. Diskografie: Paramo, Semtín, Pervitín (2002), Točte se Pankáčové! (2005), Hogo Pogo (2009), Make Punk Greta Again (2020), kompilace/(s)hits (2012)."
     }
   ],
   "field_verification": {
@@ -40,21 +77,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +101,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +137,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -112,9 +149,9 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/bandzone": {
