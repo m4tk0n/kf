@@ -7,7 +7,8 @@
   "city": "Bratislava",
   "venue_id": "v000059P",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000120C"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1985-05-04, Bratislava, Primaf. Hosté ChVM."
+    },
+    {
+      "id": "S2",
+      "title": "História",
+      "publisher": "CHVM – oficiální web",
+      "url": "https://www.chvm.sk/bio/historia/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Potvrzuje identitu Chór vážskych muzikantov (CHVM), trenčínské alternativní skupiny."
     }
   ],
   "date_claims": [
@@ -75,13 +85,15 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -128,6 +140,13 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
