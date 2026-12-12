@@ -4,10 +4,10 @@
   "country": "CZ",
   "city": "Frýdek-Místek",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Palackého",
+    "number": "134"
   },
-  "description": "Místo konání koncertu Aqva Silentia doložené archivem koncertů Totálního nasazení; přesná adresa zatím neověřena.",
+  "description": "Historická budova Národního domu v Místku, Palackého 134, Frýdek-Místek. Oficiální profil KulturaFM/VisitFM potvrzuje identitu a adresu; dobový městský zpravodaj uvádí koncert Punk Picnic 10 dne 18. 3. 2006.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,24 +21,46 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv koncertů Totálního nasazení retrospektivně uvádí účast Aqva Silentia na daném koncertě. Uvedené další kapely jsou převzaty pouze tam, kde je archiv výslovně jmenuje."
+    },
+    {
+      "id": "S2",
+      "title": "Národní dům – oficiální historie a adresa",
+      "publisher": "KulturaFM / Visit Frýdek-Místek",
+      "url": "https://www.visitfm.cz/cz/subjekt/narodni-dum-617",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_profile",
+      "notes": "Oficiální profil uvádí adresu Palackého 134, Frýdek-Místek a identifikuje Národní dům jako kulturní prostor."
+    },
+    {
+      "id": "S3",
+      "title": "Frýdecko-místecký zpravodaj – únor 2006",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-2-2006.pdf#page=10",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_event_listing",
+      "notes": "Dobový program uvádí Punk Picnic 10 v Národním domě dne 18. 3. 2006."
     }
   ],
   "field_verification": {
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
   }
 }
