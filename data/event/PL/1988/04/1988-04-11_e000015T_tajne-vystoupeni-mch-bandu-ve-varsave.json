@@ -1,0 +1,275 @@
+{
+  "id": "e000015T",
+  "name": "Tajné vystoupení MCH Bandu a Encore + Grande ve Varšavě",
+  "datum_od": "1988-04-11",
+  "datum_do": "1988-04-11",
+  "country": "PL",
+  "city": "Warszawa",
+  "venue_id": "v000219R",
+  "band_ids": [
+    "b000009M",
+    "b000637E"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MCH Band",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2992-mch-band/",
+      "accessed_at": "2026-12-08",
+      "type": "band_profile",
+      "notes": "ČT uvádí, že MCH Band v dubnu 1988 tajně vystoupil ve Varšavě s francouzsko-nizozemským seskupením Encore + Grande."
+    },
+    {
+      "id": "S2",
+      "title": "MCH Band – archiv koncertů",
+      "publisher": "MCH Band (oficiální web)",
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_concert_archive",
+      "notes": "Uvádí 11. 4. 1988 koncert MCH Bandu se skupinou Encore+Grande (F, NL) v klubu Remont ve Varšavě."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1988-04-11",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Oficiální archiv MCH Bandu uvádí 11. 4. 1988."
+    },
+    {
+      "date": "1988-04",
+      "precision": "month",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Česká televize potvrzuje vystoupení ve Varšavě v dubnu 1988, bez přesného dne."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/performances": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/performances/0/band_id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/0/venue": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/0/time": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/performances/1/band_id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/1/venue": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/1/time": {
+      "verified": false,
+      "source_ids": []
+    }
+  },
+  "performances": [
+    {
+      "band_id": "b000009M",
+      "date": "1988-04-11",
+      "time": null,
+      "venue": "Klub Remont",
+      "notes": "Společné vystoupení s francouzsko-nizozemským seskupením Encore + Grande."
+    },
+    {
+      "band_id": "b000637E",
+      "date": "1988-04-11",
+      "time": null,
+      "venue": "Klub Remont",
+      "notes": "Společné vystoupení s MCH Bandem; další samostatné údaje o seskupení nejsou doloženy."
+    }
+  ]
+}
