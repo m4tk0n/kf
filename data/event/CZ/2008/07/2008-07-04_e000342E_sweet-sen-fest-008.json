@@ -7,14 +7,23 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000157S",
   "band_ids": [
-    "b000070A",
-    "b000334M",
-    "b000277C",
-    "b000236M",
-    "b000606L",
-    "b000605E",
+    "b000819D",
+    "b000820T",
+    "b000821K",
+    "b000822N",
+    "b000823T",
     "b000613B",
-    "b000612S"
+    "b000612S",
+    "b000824R",
+    "b000825M",
+    "b000606L",
+    "b000236M",
+    "b000605E",
+    "b000826C",
+    "b000277C",
+    "b000827W",
+    "b000334M",
+    "b000070A"
   ],
   "tour_id": null,
   "sources": [
@@ -35,6 +44,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Vlastní koncertní archiv Mletého Standardu uvádí 4. 7. 2008 – Sweetsen fest 008. Záznam potvrzuje účast kapely, ale neupřesňuje konkrétní čas ani denní slot. Městský zpravodaj vymezuje festival na 4.–5. 7. 2008."
+    },
+    {
+      "id": "S2",
+      "title": "Sweet-sen fest 008 – program Pod Svícnem",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_festival_program",
+      "notes": "Městský zpravodaj jmenuje 17 účinkujících na scéně Pod Svícnem: Downbelow, Tomáš Kočko & Orchestra, Kajkery, Najzar, TUT, Behind the Door, Stone Free, RK 130, Milestones, Líheň, MadFalls, Existenc, Čadi, The Crooked Beats, Webloid, Mletý Standard a Aqva Silentia. Článek používá formulaci „mimo jiné“, takže další účinkující mohou chybět. Všech 17 uvedených jmen je nyní propojeno."
     }
   ],
   "date_claims": [
@@ -85,7 +103,7 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2"
@@ -100,56 +118,102 @@
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2"
       ]
     },
     "/band_ids/6": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2"
       ]
     },
     "/band_ids/7": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
         "S2"
       ]
     }
