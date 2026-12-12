@@ -1,0 +1,159 @@
+{
+  "id": "v000180B",
+  "name": "Klub Boomerang",
+  "country": "CZ",
+  "city": "Ostrava",
+  "address": {
+    "street": "Stodolní ulice",
+    "number": null
+  },
+  "description": "Hudební klub na Stodolní ulici v Ostravě, jedna ze dvou scén festivalu Ostrava Music City 2008. Degradace zde vystoupila na Black Stage.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ostrava Music City 2008 – program",
+      "publisher": "PUNK IS NOT DEAD",
+      "url": "https://hudba-sport.estranky.cz/clanky/kapely_konzerty-a-festivaly.html",
+      "accessed_at": "2026-12-12",
+      "type": "event_program",
+      "notes": "Program uvádí 20. 9. 2008 v Ostravě na Stodolní ulici festival Ostrava Music City 2008. Black Stage v klubu Boomerang: Degradace, Public Relations, Odnaha, The Bone Collector, Terror Bombing, Sidearm, Psychic Dependence a Ahard. Red Stage v klubu Templ: Celtic Cross, Rázy, Glayzy, Hrabě X, Charlie Straight, Občas Band, Fiha, QZH Blues Band, Cent a I.C.Q."
+    },
+    {
+      "id": "S2",
+      "title": "Ostrava Open Music",
+      "publisher": "Xichty.cz",
+      "url": "https://xichty.cz/cs/reports/ostrava-open-music",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Report datovaný 20. 9. 2008 potvrzuje, že festival proběhl, uvádí 18 kapel na dvou pódiích v klubech Templ a Boomerang na Stodolní ulici. Fotogalerie má označené kapely Apatheia, Charlie Straight, Degradace, Fiha, Glayzy, Občas Band, QZH Blues Band, Rázy a Sidearm. Apatheia není v textovém programu S1; rozpor je ponechán otevřený."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
