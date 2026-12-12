@@ -1,0 +1,94 @@
+{
+  "id": "v000244U",
+  "name": "Hudební hospůdka U Arnošta",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "address": {
+    "street": "Těšínská",
+    "number": null
+  },
+  "description": "Hudební hospůdka a koncertní prostor v areálu TJ Slezan na ulici Těšínská ve Frýdku-Místku. Budova nemá vlastní číslo popisné; oficiální web ji lokalizuje u bývalé horní brány stadionu TJ Slezan.",
+  "urls": {
+    "web": "https://www.uarnosta.cz/",
+    "facebook": "https://www.facebook.com/groups/uarnosta"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kontakty – Hudební hospůdka U Arnošta",
+      "publisher": "U Arnošta – oficiální web",
+      "url": "https://www.uarnosta.cz/kontakty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální stránka uvádí adresu Těšínská, areál TJ Slezan, Frýdek-Místek; budova nemá vlastní číslo popisné."
+    },
+    {
+      "id": "S2",
+      "title": "Hudební hospůdka U Arnošta",
+      "publisher": "Info-Frýdek",
+      "url": "https://www.info-frydek-mistek.cz/hospudka-u-arnosta-pobocka/index.html",
+      "accessed_at": "2026-12-12",
+      "type": "local_business_directory",
+      "notes": "Místní katalog potvrzuje název podniku, ulici Těšínská a areál TJ Slezan."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
