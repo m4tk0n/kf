@@ -23,6 +23,24 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1993-08-27, Trutnov, Amfiteáter; Zóna A; hosté: Garáž, SPS, N.V.Ú., Tichá dohoda."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – História (1993)",
+      "publisher": "Zóna A (official website)",
+      "url": "https://bandzone.cz/zonaa?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Kapela potvrzuje, že v březnu 1993 absolvovala 13denní turné po Čechách a Slovensku společně se S.P.S.; zdroj podporuje kontext březnové série, nikoli samostatně úplný lineup jednotlivých večerů."
+    },
+    {
+      "id": "S3",
+      "title": "Historie festivalu TrutnOFF – ročník 1993",
+      "publisher": "TrutnOFF (official festival website)",
+      "url": "https://www.festivaltrutnoff.cz/cs/history",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_history",
+      "notes": "Oficiální historie potvrzuje ročník 27.–29. 8. 1993 a účast 37 kapel. Publikovaný přehled je pouze výběrový; úplný program ani přesné denní rozpisy neuvádí."
     }
   ],
   "date_claims": [
@@ -79,9 +97,10 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/band_ids/0": {
