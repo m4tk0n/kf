@@ -809,3 +809,9 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Identitu a existenci klubu Vagon nezávisle potvrzuje článek MF DNES/iDNES z 12. 12. 2000: klub se nacházel ve sklepě Paláce Metro na Národní třídě a pořádal pravidelné živé koncerty. Přesné číslo domu nebylo ověřeno.
 - Do eventu a profilu venue byl doplněn nezávislý historický zdroj iDNES. Ověření `/venue_id` je nyní podloženo dvěma zdroji. `/band_ids` zůstává `verified: false`, protože nebyl nalezen druhý nezávislý pramen ke konkrétnímu line-upu a jeho úplnosti. Event proto **není označen jako ok**.
 - Zdroje: https://totaci.cz/koncerty ; https://www.idnes.cz/zpravy/domaci/klub-vagon-na-narodni-tride-patri-rocku-i-kuzelkam.A001212_124901_praha_kultura_lin ; https://www.zemezluc.cz/koncerty.php ; https://www.punk.cz/index.asp?menu=602&record=5104 .
+
+
+### Revize eventu e000405A – Atlantis, Breznička, 1. 4. 2005
+
+- PUNKGEN potvrzuje čtyři účinkující: Hasiaci prístroj, Sitňan, Pexeso a Paralýza. Doplněny profily Pexeso (`b000916P`) a Paralýza (`b000917P`) jako minimální identity bez domýšlené biografie.
+- Založen venue profil v000250A „Atlantis – Breznička“; přesná adresa zůstává nedoložená. Event je zastávkou Uhaste smäd tour 2005 (t000005U), lineup je úplný podle PUNKGEN a event označen ok.
