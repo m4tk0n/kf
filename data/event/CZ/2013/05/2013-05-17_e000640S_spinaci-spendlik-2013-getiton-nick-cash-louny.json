@@ -1,0 +1,103 @@
+{
+  "id": "e000640S",
+  "name": "Spínací špendlík / Nick Cash (999) – Klub GeTiToN, Louny",
+  "datum_od": "2013-05-17",
+  "datum_do": "2013-05-17",
+  "country": "CZ",
+  "city": "Louny",
+  "venue_id": null,
+  "band_ids": [
+    "b000341S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Legalizace – archiv koncertů 2013",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/legalizace?at=gig&gy=2013",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Archiv koncertů Legalizace uvádí 17. 5. 2013 v klubu GeTiToN v Lounech Spínací špendlík a Nick Cash (999, UK)."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2013-05-17",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a místo podle koncertního archivu nebo dobového oznámení."
+    }
+  ],
+  "notes": "Nick Cash je uveden jako hudebník/host spojený s 999; není zde veden jako samostatný katalogový band. Venue zatím není propojeno s katalogovým ID.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
