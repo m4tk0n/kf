@@ -520,3 +520,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Oficiální archiv Konfliktu/Pala Chodelky (https://www.palochodelka.com/index.php?where=11) potvrzuje 30. 11. 2007, Púchov a Športovou halu. Event přejmenován na Rockové mrazenie 2007 a doplněn na šest kapel.
 - Založen venue v000242S „VŠH Púchov“; přesná adresa zůstává neověřená.
 - Arakain propojen s existujícím profilem b000565A. Založeny chybějící profily Face of Agony (b000788F; thrash metal, Púchov, 1995–2018) a Nazareth (b000789N; skotský hard rock, Dunfermline, od 1968). Event označen ok.
+
+
+### Revize eventu e000271K – Noc punku vol. 2, Piano Club
+
+- Oficiální městský program Trenčína (https://visit.trencin.sk/wp-content/uploads/2021/01/KAM-v-Trencine-03-2007.pdf#page=9) potvrzuje 23. 3. 2007 v Piano Clubu „Noc punku vol. 2“ a čtyři jmenované kapely: Konflikt, Grobiani, Načo Názov a Fatal Error; text pokračuje výpustkou, proto lineup zůstává otevřený.
+- Doplněn Fatal Error jako účinkující pod novým profilem b000790F, nikoli pod existujícím b000199F (Fatal Error z Holíče, jehož činnost skončila v roce 2006). Bandzone a Databáza punku dokládají samostatnou punkovou kapelu Fatal Error z Dubnice nad Váhom/Nové Dubnice; její totožnost s kapelou v programu 2007 je pravděpodobná, ale ne zcela prokázaná, proto je vazba v eventu označena jako neověřená.
+- Venue Piano Club (v000099P) a datum potvrzuje městský program. Event zůstává bez ok kvůli výpustce v programu a neuzavřené identitě Fatal Error.
