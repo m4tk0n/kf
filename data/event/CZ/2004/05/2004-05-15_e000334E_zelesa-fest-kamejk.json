@@ -4,7 +4,7 @@
   "datum_od": "2004-05-15",
   "datum_do": "2004-05-15",
   "country": "CZ",
-  "city": "Kamejk nad Vltavou",
+  "city": "Kamýk nad Vltavou",
   "venue_id": null,
   "band_ids": [
     "b000070A",
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv koncertů The Fialky uvádí 15. 05. 2004 „Zalesa fest + Aqva silentia, Ohlašovna…“ v lokalitě Kamejk nad Vltavou. Přepis názvu festivalu v archivu kolísá mezi „Zalesa“ a obvyklým „Zelesa“; název v záznamu zachovává podobu „Zelesa Fest“ podle doložené varianty. Line-up není úplný. Konkrétní areál/venue není určen."
+    },
+    {
+      "id": "S2",
+      "title": "Obec Kamýk nad Vltavou – oficiální stránky",
+      "publisher": "Obec Kamýk nad Vltavou",
+      "url": "https://www.obeckamyk.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_municipal_website",
+      "notes": "Oficiální název obce je Kamýk nad Vltavou. Archiv The Fialky používá historickou/kolokviální podobu Kamejk nad Vltavou."
     }
   ],
   "date_claims": [
@@ -65,7 +74,8 @@
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
@@ -73,7 +83,7 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1"
       ]
@@ -100,5 +110,6 @@
         "S1"
       ]
     }
-  }
+  },
+  "notes": "Archiv The Fialky uvádí 15. 5. 2004 „Zalesa fest + Aqva Silentia, Ohlašovna…“ v lokalitě Kamejk nad Vltavou. Název festivalu se v přepisu liší mezi Zalesa a Zelesa; v katalogu zůstává pracovní podoba Zelesa Fest. Kamejk je historická/kolokviální podoba současného názvu obce Kamýk nad Vltavou. Konkrétní areál/venue není určen a výpustka v lineupu potvrzuje, že další účinkující nejsou identifikováni."
 }
