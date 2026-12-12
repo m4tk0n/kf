@@ -364,3 +364,13 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - `e000304E`, `e000305E`, `e000306E`, `e000307E`, `e000316E`, `e000339E` – propojeno do výročního turné `t000004A` „Aqva Silentia – 15 let proti zkáze tour 2010“; vytvořen katalogový profil a pending seed `data/seed-priprava/tours.json`. Do `e000305E` doplněni Neznalost Neomlouvá (`b000711N`) a Criminal Mind (`b000712C`); do `e000307E` Punkus Humbertos (`b000713P`); do `e000339E` Volant (`b000360V`) a venue Music Bar Jam (`v000173M`). Všechny tyto zastávky označeny `ok`.
 - `e000308E` – poslední koncert Aqva Silentia, Chlívek, Praha (13. 11. 2010); samostatný závěrečný koncert, nepropojován do výročního turné; `ok`.
 - `e000309E` – Barrák, Ostrava (25. 9. 2020); Malomocnost prázdnoty, NVÚ, Aqva Silentia, Barrák a další doložení účinkující propojeni; `ok`.
+
+
+### Kontrola navazujících záznamů e000204R–e000209P
+
+- `e000204R` – oficiální archiv Zóny A potvrzuje březen 1989, Svitavy a čtyři aktuální vazby: Zóna A, Aku-Aku, Rozmazané děti a Oscar Band. Zápis pokračuje výpustkou („...“), další účinkující proto nejsou uzavřeni; měsíc zůstává jedinou doloženou časovou přesností a `ok` se nepřidává (https://www.zonaa.sk/koncerty.html).
+- `e000205D` – Projekt Punk eviduje u Diturvitu dochovanou živou nahrávku „Live Nitra“ z roku 1985. Dokládá Diturvit a rok záznamu, nikoli přesný den ani konkrétní venue; tyto údaje se nedoplňují (https://www.projektpunk.cz/online/Diturvit).
+- `e000206P` – biografie Spray potvrzuje koncertní debut v roce 1985 na festivalu v B klubu, Bratislava; venue profil `v000234B` a kapela `b000048S` jsou propojeny. Den ani oficiální název festivalu zdroj neuvádí (https://bandzone.cz/spray?at=info&np=1&vc=1).
+- `e000207K` – biografie Spray potvrzuje koncert s Kótou 22 v Lamači v roce 1986. Obě kapely (`b000048S`, `b000168K`) jsou propojeny; přesný den ani konkrétní prostor nejsou uvedeny (https://bandzone.cz/spray?at=info&np=1&vc=1).
+- `e000208P` – retrospektivní článek potvrzuje první veřejné vystoupení Containeru v Banské Bystrici v roce 1989 se Šanovem, Hasiacím prístrojom, Znouzectností a Ostrovem P. Pět současných vazeb odpovídá jmenovaným kapelám; den ani venue nejsou doloženy (https://www.nitrak.sk/clanky/3498/vo-veku-55-rokov-zomrel-lubos-punky-spendel-spevak-kapely-container-zo-zlatych-moraviec).
+- `e000209P` – vlastní historie Containeru potvrzuje 2. 2. 1990 jako první oficiální koncert v Banské Bystrici a uvádí Šanov a Ostrov P. Tři vazby odpovídají Containeru, Šanovu a Ostrovu P. Odlišný záznam o veřejném vystoupení v roce 1989 zůstává samostatnou událostí; venue není uvedeno (https://bandzone.cz/container?at=postList&mainTabs-postList-pg=8).
