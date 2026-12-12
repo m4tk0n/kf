@@ -328,3 +328,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Zdroj Punk.cz výslovně uvádí první koncert 4 Promile dne 6. 1. 1990 v Děčíně společně s Thonax a Kabátem (https://www.punk.cz/index.asp?menu=602&record=5541). Kontrola katalogu potvrdila kanonická ID: 4 Promile `b000065#`, Thonax `b000098T`, Kabát `b000099K`; všechna tři ID jsou již v eventu `band_ids`.
 - Opraveny zastaralé poznámky v event JSON, které tvrdily, že profily spoluúčinkujících nejsou ověřeny a že je propojena pouze 4 Promile.
 - Zdroj neuvádí konkrétní děčínské místo konání. `venue_id` proto zůstává `null` a event zůstává bez `ok`; nebudu domýšlet klub ani sál.
+
+
+### Revize eventu e000197C – Volyně, 19. 5. 2015
+
+- Oficiální web Cely pro Klárku odkazuje v galerii samostatné album „Volyně – 19. 5. 2015“ (https://www.celaproklarku.cz/; album odkazované z galerie). Potvrzuje datum a vystoupení Cely pro Klárku (`b000066C`). Odkaz na album na Facebooku není nyní přístupný pro další ověření; jeho titulek neuvádí další účinkující.
+- Veřejné zdroje nalezené při této kontrole nedokládají konkrétní klub/areál ani další kapely. `venue_id` zůstává `null`, lineup zůstává jediná doložená kapela a event není označen `ok`.
