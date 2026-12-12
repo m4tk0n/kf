@@ -863,3 +863,10 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Městské zdroje Praha 13 potvrzují historii Mlejna od roku 1988 a adresu Kovářova 1615/4. Založen venue profil `v000253M` pro historické RC Mlejn, doplněn index a čítač.
 - `/venue_id` je ověřeno; `/band_ids` zůstává otevřené, protože kompletní šestice je uvedena jen v archivu MHD. Event proto není `ok`.
 - Zdroje: https://www.mhd.nu/kdy-a-kde.html ; https://thefialky.cz/koncerty-2000-2015/ ; https://www.ipraha13.cz/pripominame-si-15-let-od-velke-rekonstrukce-mlejna ; https://www.ipraha13.cz/firma/kulturni-dum-mlejn .
+
+
+### Revize eventů e000407S a e000408N – Metro Club Šaľa a Stará Pekáreň Nitra
+
+- V obou akcích doplněni účinkující Pandana (`b000918P`) a Punkhart (`b000919P`), které PUNKGEN uvádí vedle Hasiaciho prístroje a Sitňanu. Založeny minimální profily bez domýšlené biografie.
+- e000407S propojen s Metro Clubem v Šali (`v000252M`). Starší a novější adresáře se rozcházejí v přesné adrese, proto zůstává adresa venue nevyplněna. Lineup čtyř kapel je úplný a event označen ok.
+- e000408N má nyní kompletní čtyřčlenný lineup; venue Stará Pekáreň v Nitře bude ověřeno samostatně. Obě akce jsou zastávkami Uhaste smäd tour 2005.
