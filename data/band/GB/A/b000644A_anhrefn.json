@@ -6,16 +6,16 @@
     "punk rock"
   ],
   "country": "GB",
-  "city": "Bangor",
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Velšská punkrocková skupina založená roku 1982, spojená s Bangor a velšsky zpívaným punkem. V září 1990 vystoupila jako host Zóny A na koncertech ve Zvolenu a Bratislavě společně se Šanovem 1.",
+  "description": "Velšská punkrocková skupina založená roku 1982, spojená s velšsky zpívaným punkem. Prameny se liší v přesném určení domovského města; proto zůstává city nevyplněné. V září 1990 vystoupila jako host Zóny A na koncertech ve Zvolenu a Bratislavě společně se Šanovem 1.",
   "rok-od": 1982,
-  "rok-do": 1995,
+  "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
@@ -67,7 +67,7 @@
       ]
     },
     "/city": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2"
@@ -108,11 +108,8 @@
       ]
     },
     "/rok-do": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/prvni koncert": {
       "verified": false,
