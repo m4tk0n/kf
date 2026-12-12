@@ -19,7 +19,16 @@
       "url": "https://totaci.cz/koncerty",
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
-      "notes": "Archiv uvádí 2002-12-07, Hangár, Opava. Účinkující dle archivu: Aqva Silentia, Šanov I."
+      "notes": "Oficiální koncertní archiv Totálního nasazení uvádí 7. 12. 2002, Opava, Hangár a jmenuje Aqva Silentia a Šanov I. Je to jediný nalezený konkrétní pramen k line-upu této akce; úplnost programu není nezávisle potvrzena."
+    },
+    {
+      "id": "S2",
+      "title": "Bezruč by se divil – historie klubu Hangár",
+      "publisher": "A2",
+      "url": "https://advojka.cz/a2-article/2006-14-bezruc-by-se-divil/",
+      "accessed_at": "2026-12-12",
+      "type": "venue_history",
+      "notes": "Nezávislý retrospektivní článek popisuje vznik rockového klubu Hangár v Opavě poblíž nádraží Opava-východ, jeho provoz a uzavření po necelém roce. Potvrzuje identitu a existenci klubu v Opavě, nikoli konkrétní koncert 7. 12. 2002."
     }
   ],
   "date_claims": [
@@ -42,14 +51,16 @@
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": false,
       "source_ids": [
         "S1"
-      ]
+      ],
+      "notes": "Oficiální archiv Totálního nasazení uvádí Aqva Silentia a Šanov I. Samostatné profily potvrzují identitu obou kapel, ale nebyl nalezen nezávislý zdroj potvrzující jejich účast na tomto konkrétním koncertě ani úplnost programu."
     }
   }
 }
