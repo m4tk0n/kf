@@ -1,0 +1,383 @@
+{
+  "id": "e000369E",
+  "name": "Sweetsen fest 007 – Frýdek-Místek",
+  "datum_od": "2007-06-29",
+  "datum_do": "2007-06-30",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000157S",
+  "band_ids": [
+    "b000820T",
+    "b000819D",
+    "b000822N",
+    "b000821K",
+    "b000798S",
+    "b000560P",
+    "b000793H",
+    "b000612S",
+    "b000823T",
+    "b000824R",
+    "b000880S",
+    "b000794C",
+    "b000829G",
+    "b000813D",
+    "b000814A",
+    "b000826C",
+    "b000815D",
+    "b000816T",
+    "b000334M"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Vlastní archiv kapely uvádí „30.7.2007 – Sweetsen Fest 007“ a označuje jej za první festival Mletého Standardu. Tento den/měsíc odporuje oficiálnímu termínu festivalu 29.–30. 6. 2007; zdroj je použit jako doklad účasti, nikoli jako autoritativní datum."
+    },
+    {
+      "id": "S2",
+      "title": "Aktuality 2007 – Kajkery",
+      "publisher": "Kajkery – oficiální web",
+      "url": "https://www.kajkery.cz/aktuality-rok-2007",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_archive",
+      "notes": "Oficiální archiv Kajkery potvrzuje 29.–30. 6. 2007, areál stadionu TJ Slezan ve Frýdku-Místku, páteční vystoupení Chvilka poezie, Čadi a Najzar a sobotní vystoupení Kajkery 19:25–20:25."
+    },
+    {
+      "id": "S3",
+      "title": "Hvězdy míří do Frýdku-Místku – program Sweetsen fest 007",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-5-2007.pdf#page=11",
+      "accessed_at": "2026-12-12",
+      "type": "official_municipal_festival_program",
+      "notes": "Oficiální městský program potvrzuje 29.–30. 6. 2007 na stadionu TJ Slezan a jmenuje Tomáš Kočko a Orchestr, Downbelow, Najzar, Kajkery, Sektor III & Prouza, Hanka Kopřivová, Stone Free, TUT, RK130, Slepí krkováci, Chvilka poezie, Garlands, Dobráci od kosti, Almára, Čadi, Die Biena Maja a The Witness; uvádí také řadu MCs a DJs. Několik dalších účinkujících proto zůstává nejmenovaných."
+    },
+    {
+      "id": "S4",
+      "title": "Koncerty – Tomáš Kočko",
+      "publisher": "Tomáš Kočko – oficiální web",
+      "url": "https://www.kocko.cz/koncerty/cz?posun=1100",
+      "accessed_at": "2026-12-12",
+      "type": "official_artist_concert_archive",
+      "notes": "Oficiální archiv Tomáše Kočka potvrzuje 29. 6. 2007 v 19:30 Frýdek-Místek, stadion Slezan, Sweetsen fest 007."
+    },
+    {
+      "id": "S5",
+      "title": "Sweetsen Fest 007 – festivalový záznam",
+      "publisher": "Muzikus.cz",
+      "url": "https://www.muzikus.cz/muzikontakt-kategorie/festivaly-multizanrove-6-1-14/?dir=ASC&l=1&off=2310&old=1&ord=1",
+      "accessed_at": "2026-12-12",
+      "type": "festival_directory",
+      "notes": "Festivalový katalog potvrzuje termín 29.–30. 6. 2007 ve Frýdku-Místku."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2007-06-29",
+      "precision": "day",
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "notes": "První den dvoudenního festivalu potvrzuje oficiální program, Kajkery, Tomáš Kočko a Muzikus."
+    },
+    {
+      "date": "2007-06-30",
+      "precision": "day",
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "notes": "Druhý den dvoudenního festivalu potvrzuje oficiální program, Kajkery a Muzikus."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    }
+  },
+  "notes": "Festival se konal 29.–30. 6. 2007 na stadionu TJ Slezan ve Frýdku-Místku. Vlastní archiv Mletého Standardu chybně/rozporně uvádí 30. 7. 2007; ostatní oficiální prameny potvrzují červnový termín. Propojeno 19 konkrétně jmenovaných kapel a interpretů; městský program dále uvádí řadu MCs a DJs bez jmen, takže lineup není úplný. Přesný den a stage vystoupení Mletého Standardu nejsou potvrzeny."
+}
