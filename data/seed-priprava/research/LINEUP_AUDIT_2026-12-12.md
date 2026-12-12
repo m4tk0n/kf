@@ -208,3 +208,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000247N` – Načo Názov + Hrdzavý Nóž, Žalár Bratislava (13. 9. 2025); doplněni Nekultúra a Pentagramček, kompletní čtveřice účinkujících; `ok`.
 - `e000248N` – Načo Názov (SK) – Praha 2025, Modrá Vopice (24. 10. 2025); doplněni Vysoké Napětí, Poslední Tažení a Výblitek; odstraněn duplicitní záznam zdroje S2; `ok`.
 - `e000249C` – Cestujúci Punk Island (19. 12. 2025); ověřeno sedm účinkujících včetně Načo Názov, Zputnik, Hrubý Domácí Produkt, ZakázanÝovoce, Aurora, Konflikt a Fishing Strip; `ok`.
+
+- `e000250P` – Punkáči deťom: Winter Edition 2026 (28. 2. 2026); potvrzeny Načo Názov, Nekultúra, Driák, Punk Floid, Rumaska a Štamgasti, ale GoOut a Darkzin uvádějí pět kapel bez Driáku, zatímco Festivaly.eu uvádí šest; ponecháno bez `ok` do vyřešení rozporu.
+- `e000251K` – Napoleon, Zlaté Moravce (16. 7. 2005); Načo Názov a Stres; `ok`.
+- `e000252K` – Collosseum, Košice (14. 9. 2005); Načo Názov a Los Fastidios; `ok`.
+- `e000253K` – Tata pub, Dolný Kubín (8. 10. 2005); Načo Názov, Panta rei a Bačova fujara; `ok`.
+- `e000254P` – Punkrock Night, Stoun, Frýdek-Místek (1. 5. 2009); Načo Názov, Madfalls, NSOS a Criminal Colecti-on podle městského programu; `ok`.
+- `e000255K` – XXX club, Púchov (26. 12. 2009); Načo Názov, Ilegality, Odpad, Vysoké Napětí a Fight4life; `ok`.
+- `e000256K` – RC Tartaros, Banská Bystrica (12. 2. 2005); Načo Názov, S.N.T.!, No a čo? a Minimálna trvanlivosť; `ok`.
+- `e000257K` – Béčko, Trebišov (15. 4. 2005); Načo Názov a S.N.T.!; `ok`.
+- `e000258K` – Collosseum, Košice (2. 5. 2009); Načo Názov a Rozpor; `ok`.
+- `e000259K` – Kolotočovo, Liptovský Mikuláš (17. 2. 2007); Načo Názov, Antipatia, Dies irae, Ilúzia a Godnoise; `ok`.
