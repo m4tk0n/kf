@@ -1,0 +1,134 @@
+{
+  "id": "b000279J",
+  "name": "Jelly babies",
+  "genres": [],
+  "country": "Slovensko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující s Načo Názov 1. 11. 2008 v Martině. Původ, sestava a diskografie zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 1. 11. 2008 Martin, Kocka Rock café: Degradace, Načo názov, Street spirit a Jelly babies."
+    },
+    {
+      "id": "S63",
+      "title": "1.11.2008 JELLY BABIES, STREET SPIRIT, DEGRADACE; Martin, Kocka",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=134",
+      "accessed_at": "2026-12-09",
+      "type": "concert_report",
+      "notes": "Dobový report z 6. 11. 2008 potvrzuje koncert v Martině a přesun akce do klubu Kocka; titulek uvádí Jelly Babies, Street Spirit a Degradace."
+    },
+    {
+      "id": "S1",
+      "title": "UNDERGROUND fest V – program 2008",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup",
+      "notes": "Program festivalu 20.–21. 6. 2008 v Martině uvádí Jelly Babies v B-stage programu, který pořadatel výslovně charakterizuje jako podporu slovenské scény."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61",
+        "S63"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S61",
+        "S63"
+      ]
+    }
+  }
+}
