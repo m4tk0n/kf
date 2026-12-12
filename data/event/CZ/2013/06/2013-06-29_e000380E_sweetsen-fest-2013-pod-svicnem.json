@@ -7,8 +7,16 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000157S",
   "band_ids": [
+    "b000876O",
+    "b000335U",
+    "b000877B",
+    "b000878K",
     "b000334M",
-    "b000335U"
+    "b000475B",
+    "b000879R",
+    "b000820T",
+    "b000614D",
+    "b000880S"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +28,15 @@
       "accessed_at": "2026-12-11",
       "type": "event_program",
       "notes": "Kompletní sobotní program Pod Svícnem Stage 29. 6. 2013: Off Axis (13:50–14:20), Under the Skin (14:40–15:10), B.U.T.T! (15:30–16:10), Kapriola (16:30–17:15), Mletý Standard (17:35–18:20), Bratrova svatba (18:45–19:30), René Souček & Marek Hlosta (19:55–20:40), Tomáš Kočko & orchestr (21:05–22:00), Dolls in the Factory (22:25–23:20), Slepí křováci (23:40–00:30)."
+    },
+    {
+      "id": "S2",
+      "title": "Sweetsen Fest – oficiální program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_program",
+      "notes": "Oficiální městský program uvádí kompletní sobotní desítku Pod Svícnem Stage 29. 6. 2013: Off Axis, Under the Skin, B.U.T.T!, Kapriola, Mletý Standard, Bratrova svatba, René Souček & Marek Hlosta, Tomáš Kočko & orchestr, Dolls in the Factory a Slepí křováci."
     }
   ],
   "date_claims": [
@@ -76,7 +93,67 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
