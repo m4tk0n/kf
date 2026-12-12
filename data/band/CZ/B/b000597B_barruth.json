@@ -1,0 +1,71 @@
+{
+  "id": "b000597B",
+  "name": "Barruth",
+  "genres": [
+    "rock crossover"
+  ],
+  "country": "CZ",
+  "city": "Louny",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela Barruth je v katalogu Bandzone uvedena jako rock-crossover z Loun.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Barruth – profil kapely",
+      "publisher": "Bandzone / hudební archiv",
+      "url": "https://bandzone.cz/kapely/mesto-louny/podle-poctu-fanousku.html",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Kapela Barruth je v katalogu Bandzone uvedena jako rock-crossover z Loun."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
