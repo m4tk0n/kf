@@ -1,0 +1,149 @@
+{
+  "id": "b000802K",
+  "name": "KattyGyal Kenta",
+  "genres": [
+    "reggae",
+    "hip-hop",
+    "rap"
+  ],
+  "country": "Česko",
+  "city": "Bohumín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Raperka a zpěvačka z Bohumína, v programu Sweetsen festu uvedená zkráceně jako Kenta. Později vystupovala také pod jménem KattyGyal Kenta.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sweetsen fest 008 – oficiální program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_festival_program",
+      "notes": "Oficiální městský program jmenuje účinkující na Pod Svícnem Stage a Stoun Stage při Sweetsen festu 008 ve Frýdku-Místku 4.–5. 7. 2008."
+    },
+    {
+      "id": "S2",
+      "title": "KattyGyal Kenta – profil interpretky",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kenta",
+      "accessed_at": "2026-12-12",
+      "type": "artist_profile",
+      "notes": "Profil uvádí raperku z Bohumína, aktivní od roku 2007."
+    },
+    {
+      "id": "S3",
+      "title": "KattyGyal Kenta – profil",
+      "publisher": "Uprising Festival",
+      "url": "https://www.uprising.sk/en/artist/kattygyal-kenta-2/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_artist_profile",
+      "notes": "Profil popisuje Kenta jako zpěvačku z Bohumína, která začala s rapem a následně působila v reggae projektu SilesiJAH All Stars."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
