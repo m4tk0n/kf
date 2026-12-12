@@ -1,0 +1,138 @@
+{
+  "id": "b000258T",
+  "name": "Thunderbirds",
+  "genres": [
+    "speed rock"
+  ],
+  "country": "Česko",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/thunderbirds",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká speed-rocková kapela Thunderbirds z Prahy, založená na podzim roku 2008. Bandzone uvádí demo Streetlights a účast na split CD The Kids Strike Back! vydaném v roce 2009 u KB Records. PUNKGEN ji výslovně označuje jako českou (CZ) při koncertě v Púchově 6. 12. 2008.",
+  "rok-od": 2008,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX."
+    },
+    {
+      "id": "S1",
+      "title": "Thunderbirds – profil kapely na Bandzone",
+      "publisher": "Thunderbirds",
+      "url": "https://bandzone.cz/thunderbirds",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí pražskou kapelu, vznik na podzim 2008, demo Streetlights a split CD The Kids Strike Back! (2009)."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv u koncertu 6. 12. 2008 v Púchově uvádí „Thunderbirds (CZ)“ společně s Loikaemie a Načo názov."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
