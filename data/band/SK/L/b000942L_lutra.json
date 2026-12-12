@@ -1,0 +1,120 @@
+{
+  "id": "b000942L",
+  "name": "Lutra",
+  "genres": [
+    "crust punk",
+    "neocrust",
+    "hardcore punk"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská crust/neocrustová kapela založená původně přáteli z Petržalky; patří k bratislavské hardcore-punkové scéně.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lutra – profil interpreta",
+      "publisher": "Pohoda Festival",
+      "url": "https://www.pohodafestival.sk/sk/artist/lutra",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Oficiální festivalový profil popisuje původ v Petržalce, crust/neocrust a tvrdší punk."
+    },
+    {
+      "id": "S2",
+      "title": "Resistance 2025",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/resistance-2025/szevkdy/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Potvrzuje účast Lutra na akci označené jako punková v Bratislavě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
