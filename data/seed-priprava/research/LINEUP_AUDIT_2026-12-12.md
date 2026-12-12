@@ -277,7 +277,7 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000231U` – Urpín Fest 2017 rozšířen na 17 doložených kapel, včetně The Exploited, Vlastný názor, ABBa, Čad, Sitňan, Attack of Rage, Depresy, Editor a Abstract. Zdroj uvádí ještě osm dalších kapel, bez `ok`.
 - `e000233X` – XII. Punk Fest rozšířen o sedm dalších doložených účinkujících: Do řady!, Čertůf punk, Rozpor, Zputnik, N.V.Ú., P.S. a Purgen; report výslovně neposkytuje úplný seznam, bez `ok`.
 - `e000234C` – Číro Fest 2018 rozšířen na 15 pojmenovaných kapel podle koncertního archivu Nežfaleš; zdroj uvádí dalších deset, bez `ok`.
-- `e000236N` – Night Punk doplněn na tři doložené kapely, `ok`.
+- `e000236N` – Night Punk doplněn na tři doložené kapely; na plakátu zůstává další nejasná stopa „Braig Punk – Ostrožská Nová Ves“, proto bez `ok`.
 - `e000237P` – Punkáči deťom Winter Edition 2023 doplněn na sedm kapel, `ok`.
 - `e000238N` – Klub Lúč 2023 doplněn na Načo Názov, Začiatok Konca a TPS Crew, `ok`.
 - `e000239D` – Detonator Fest 2023 doplněn na sedm kapel včetně nových profilů PVA a Spots, `ok`.
