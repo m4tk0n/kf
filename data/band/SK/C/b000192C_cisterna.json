@@ -1,0 +1,159 @@
+{
+  "id": "b000192C",
+  "name": "Cisterna",
+  "genres": [],
+  "country": "Slovensko",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Název Cisterna je uveden v Databáze slovenského punku mezi kapelami z Bratislavy. Použitý zdroj potvrzuje pouze existenci názvu v katalogu a lokalizaci; další identifikační a biografické údaje nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S55",
+      "title": "22.10.2010 Cisterna, Nekultúra, Načo Názov – report z Randal Clubu",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=239",
+      "accessed_at": "2026-12-09",
+      "type": "concert_report",
+      "notes": "Report publikovaný 12. 2. 2011 popisuje koncert v Bratislavě, Randal; autor potvrzuje účast kapel Cisterna, Nekultúra a Načo Názov."
+    },
+    {
+      "id": "S2",
+      "title": "Databáza slovenského punku – přehled kapel na C",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-c/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Přehled slovenských punkových kapel na písmeno C uvádí Cisterna – Bratislava. Jde pouze o doklad názvu a města, nikoli o biografii nebo potvrzení žánru, sestavy či diskografie."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S55"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
