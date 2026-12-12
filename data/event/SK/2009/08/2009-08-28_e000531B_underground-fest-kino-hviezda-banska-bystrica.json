@@ -1,0 +1,148 @@
+{
+  "id": "e000531B",
+  "name": "Underground fest – ŠHT / Davová psychóza / Načo Názov / Chiky-Liky-Tua – Kino Hviezda, Banská Bystrica",
+  "datum_od": "2009-08-28",
+  "datum_do": "2009-08-28",
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "venue_id": null,
+  "band_ids": [
+    "b000290S",
+    "b000046D",
+    "b000069N"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Chronologie vlastních vystoupení ŠHT (Šľak Ho Traf); archivní řádek uvádí tuto akci a případné spoluúčinkující. Jde o retrospektivní kapelní archiv. Archiv ŠHT uvádí 28. 8. 2009 Underground fest v Banské Bystrici, Kino Hviezda a spoluúčinkující Davovou psychózu, Načo Názov a Chiky-Liky-Tua. Bandzone profil ŠHT v dobové diskusi potvrzuje, že ŠHT skutečně vystoupili jako druhá kapela večera v časovém slotu 18:10–18:40."
+    },
+    {
+      "id": "S2",
+      "title": "ŠHT – dobová diskuse k Underground festu",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/sht?at=postList&mainTabs-postList-pg=9",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile_post",
+      "notes": "V příspěvcích 27.–28. 8. 2009 člen ŠHT potvrzuje účast na akci následující den, pořadí druhé kapely a čas vystoupení 18:10–18:40. Jde o přímé dobové potvrzení účasti."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-08-28",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum je uvedeno v oficiální koncertní chronologii ŠHT."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
