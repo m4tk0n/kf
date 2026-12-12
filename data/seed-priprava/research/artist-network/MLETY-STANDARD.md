@@ -333,3 +333,36 @@ Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely.
 - Scéna v areálu TJ Slezan; venue `v000157S`.
 - Zdroj: https://uarnosta.cz/program.htm
 - Programový archiv; samostatný report faktického odehrání zatím chybí.
+
+
+## Doplnění všech doložených účinkujících – 12. 12. 2026
+
+Při následné kontrole line-upů byly založeny evidenční profily i pro účinkující, u nichž je zatím bezpečně doloženo pouze jméno v koncertním programu. Neověřená země, město a žánr zůstávají prázdné; tyto profily se nesmějí zaměňovat za úplně identifikované kapely.
+
+Nové profily:
+- `b000599T` The Lights Of Reims
+- `b000600T` Trochumoc
+- `b000601R` Rusty Fox
+- `b000602B` Bidon
+- `b000603P` Parkinson
+- `b000604C` Cod Livers
+- `b000605E` Existenc
+- `b000606L` Líheň
+- `b000607D` Deverova chyba
+- `b000608H` Human Puppet
+- `b000609I` Illinoise
+- `b000610R` Rattle Bucket
+- `b000611S` Social Party
+- `b000612S` Stone Free
+- `b000613B` Behind the Door
+- `b000614D` Dolls in the Factory
+- `b000615O` Ohlašovna
+
+Doplněné eventy:
+- `e000360E` DOBRfest 2012: The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Jakoby Nic není přidáno, protože obecní report výslovně říká, že Mletý Standard vystoupil místo původně plánované kapely Jakoby Nic.
+- `e000367E` Odhalení Občana: Parkinson, Cod Livers, Existenc a Líheň.
+- `e000332E` Oakfest: Deverova chyba, Human Puppet, Illinoise, Rattle Bucket a Social Party vedle Aqva Silentia.
+- `e000379E` Sweetsen Fest 011 – Stoun Stage: Líheň, Stone Free, Behind the Door a Dolls in the Factory.
+- `e000334E` Zelesa Fest: The Fialky (`b000349T`) a Ohlašovna doplněny vedle Aqva Silentia.
+
+Uvedené nové profily jsou zapsány také do odpovídajících indexů kapel. Profily bez nezávislé biografie jsou evidenční minimum založené na primárním koncertním programu; další práce musí dohledat jejich původ, město, žánr, historii a případné již existující alternativní názvy.
