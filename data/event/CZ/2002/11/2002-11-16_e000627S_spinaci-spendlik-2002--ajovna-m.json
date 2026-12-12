@@ -8,7 +8,8 @@
   "venue_id": null,
   "band_ids": [
     "b000080T",
-    "b000341S"
+    "b000341S",
+    "b000589D"
   ],
   "tour_id": null,
   "sources": [
@@ -42,7 +43,7 @@
       "notes": "Datum a místo podle retrospektivního koncertního archivu účinkující kapely."
     }
   ],
-  "notes": "Dva nezávislé kapelní archivy se doplňují: Totální nasazení uvádí Spínací špendlík a Deratizéry; archiv Deratizérů uvádí Totální nasazení (TN) a Spínací špendlík. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID.",
+  "notes": "Dva nezávislé kapelní archivy se doplňují: Totální nasazení uvádí Spínací špendlík a Deratizéry; archiv Deratizérů uvádí Totální nasazení (TN) a Spínací špendlík. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID. Doplněny existující katalogové profily všech dalších účinkujících, jejichž identita byla ověřena samostatnými prameny.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -90,8 +91,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S1"
       ]
     },
     "/band_ids/0": {
@@ -152,6 +152,12 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
       ]
     }
   }
