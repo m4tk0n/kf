@@ -21,7 +21,8 @@
     "b000444A",
     "b000313F",
     "b000690R",
-    "b000691B"
+    "b000691B",
+    "b000486T"
   ],
   "tour_id": null,
   "sources": [
@@ -60,6 +61,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Koncertní archiv Nežfaleš uvádí 20.–22. 4. 2018 v Modré Vopici 14 konkrétně vyjmenovaných hostujících kapel; samotná Nežfaleš je pořadí koncertu, dohromady tedy 15 doložených kapel. Archiv výslovně doplňuje „a 10 dalších“, takže zveřejněný soupis je neúplný. Druhý archiv P.U.M. potvrzuje další průběžný program. Event nesmí být označen ok, dokud nebude dohledáno zbývajících deset kapel."
+    },
+    {
+      "id": "S5",
+      "title": "Číro fest 2018: Číra a skvělé počasí podruhé",
+      "publisher": "iREPORT",
+      "url": "https://www.ireport.cz/fotoreporty/ciro-fest-2018-cira-a-skvele-pocasi-podruhe",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_festival_report",
+      "notes": "Report z 22. 4. 2018 potvrzuje druhý den Číro Festu v pražské Modré Vopici a jmenuje Apple Juice, Tragedis, Rozpor, Muerti, P.U.M. a Plexis. Pět jmen již v lineup bylo; doplněn Tragedis (b000486T). Nejde o kompletní program festivalu."
     }
   ],
   "date_claims": [
@@ -70,6 +80,14 @@
         "S49"
       ],
       "notes": "Festivaly.eu uvádí interval 20.–22. 4. 2018 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+    },
+    {
+      "date": "2018-04-22",
+      "precision": "day",
+      "source_ids": [
+        "S5"
+      ],
+      "notes": "Dobový fotoreport iREPORT potvrzuje konání druhého dne Číro Festu 22. 4. 2018 v Modré Vopici."
     }
   ],
   "field_verification": {
@@ -84,15 +102,18 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S4"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/country": {
@@ -110,7 +131,10 @@
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/band_ids": {
@@ -118,7 +142,8 @@
       "source_ids": [
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/tour_id": {
@@ -128,9 +153,11 @@
       ]
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/band_ids/0": {
@@ -275,6 +302,36 @@
         "S2",
         "S3",
         "S4"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
