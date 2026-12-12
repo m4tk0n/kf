@@ -1,6 +1,6 @@
 {
   "id": "b000096H",
-  "name": "Hororrock",
+  "name": "Horrock",
   "genres": [],
   "country": "CZ",
   "city": "Děčín",
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "personal_band_chronicle",
       "notes": "Kronika uvádí účinkující na regionálních akcích v Děčínsku a Ústecku v letech 1993–1995. Děčínská skupina doložená na minirockfestu v Harold Clubu dne 28. října 1993. Podrobná kronika Led Sezelim uvádí podobu názvu Hororrock, zatímco souhrnný seznam koncertů píše Horrock. Sestava, žánr a další historie zatím nejsou ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Koncerty odehrané – Led Sezelim",
+      "publisher": "Led Sezelim – oficiální archiv kapely",
+      "url": "https://ledsezelim.estranky.cz/clanky/koncerty-odehrane.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Led Sezelim uvádí na minirockfestu v Harold Clubu 28. 10. 1993 účast skupiny přesně zapsané jako „Horrock“. Oprava názvu z dřívějšího chybného zápisu Hororrock."
     }
   ],
   "field_verification": {
@@ -36,7 +45,7 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/genres": {
