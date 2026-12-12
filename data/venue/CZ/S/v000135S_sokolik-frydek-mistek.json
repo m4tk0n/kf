@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-11",
       "type": "municipal_bulletin",
       "notes": "V kulturním programu je uveden Klub a divadélko Sokolík, adresa Dlouhá 109, Frýdek-Místek."
+    },
+    {
+      "id": "S2",
+      "title": "Reverend Backflash – setlist and gig timeline",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlist/reverend-backflash/2016/kramladen-vienna-austria-734d3695.html",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Koncertní timeline uvádí koncert Reverend Backflash 1. 4. 2016 v klubu Sokolík ve Frýdku-Místku; dokládá využití již evidovaného místa."
     }
   ],
   "field_verification": {
@@ -75,6 +84,13 @@
     "/urls/web": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   }
 }
