@@ -1,0 +1,196 @@
+{
+  "id": "b000476H",
+  "name": "The Higgins",
+  "genres": [
+    "punk rock",
+    "street punk",
+    "hardcore punk"
+  ],
+  "country": "DE",
+  "city": "Aalen",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá punková kapela z Aalenu. Vlastní profil na Bandcampu uvádí, že The Higgins hrají od roku 1997; kapela svůj styl popisuje jako punk rock, streetpunk a hardcore. V roce 2017 vystoupila s Degradací, The Zsa Zsa Gabor's a The Black Tape ve vídeňském Weberknechtu. V roce 2019 se znovu objevila na koncertě k 20 letům Degradace v ostravském BrickHouse a v roce 2021 na Punkovém Dýchánku v pražské Modré Vopici.",
+  "rok-od": 1997,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Crack Attack",
+      "year": 2007,
+      "type": "EP"
+    },
+    {
+      "title": "Sad Boy",
+      "year": 2003,
+      "type": "EP"
+    },
+    {
+      "title": "Who the fuck are you?!",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "Fire in the city",
+      "year": 2007,
+      "type": "EP"
+    },
+    {
+      "title": "You die today",
+      "year": 2015,
+      "type": "release"
+    },
+    {
+      "title": "Leave me alone",
+      "year": 2017,
+      "type": "release"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Degradace oslaví 20 let kapely a 30 let od sametové revoluce",
+      "publisher": "LaCultura.cz",
+      "url": "https://www.lacultura.cz/degradace-oslavi-20-let-kapely-a-30-let-od-sametove-revoluce/tiskova-zprava/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Oznámení z 2. 11. 2019 uvádí The Higgins na koncertě 16. 11. 2019 v ostravském BrickHousu."
+    },
+    {
+      "id": "S2",
+      "title": "Program Ostrava – listopad 2019",
+      "publisher": "Ostrava!!!",
+      "url": "https://digiport.digitania.eu/download/353/411516/Program%20OV%2011-2019.pdf",
+      "accessed_at": "2026-12-12",
+      "type": "venue_program",
+      "notes": "Městský program uvádí The Higgins na akci 16. 11. 2019."
+    },
+    {
+      "id": "S3",
+      "title": "The Higgins – Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://thehiggins.bandcamp.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Vlastní profil uvádí Aalen, Německo, aktivitu od roku 1997 a styl punk rock/streetpunk/hardcore."
+    },
+    {
+      "id": "S4",
+      "title": "Early punk show / The Zsa Zsa Gabor's Album Release",
+      "publisher": "Volume.at",
+      "url": "https://www.volume.at/events/early-punk-show-the-zsa-zsa-gabors-album-release-2017-12-09/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pozvánka na 9. 12. 2017 ve Weberknechtu uvádí The Higgins (D) mezi účinkujícími."
+    },
+    {
+      "id": "S5",
+      "title": "The Higgins – diskografie",
+      "publisher": "Musik-Sammler",
+      "url": "https://www.musik-sammler.de/artist/the-higgins/",
+      "accessed_at": "2026-12-12",
+      "type": "discography_database",
+      "notes": "Uvádí založení v Aalenu roku 1997, EP Sad Boy (2003) a album Who The Fuck Are You?! (2004)."
+    },
+    {
+      "id": "S6",
+      "title": "The Higgins – Leave me alone",
+      "publisher": "Bandcamp",
+      "url": "https://thehiggins.bandcamp.com/merch",
+      "accessed_at": "2026-12-12",
+      "type": "official_discography",
+      "notes": "Bandcamp diskografie uvádí vydání Leave me alone (2017), You die today (2015), Fire in the city (2007) a Who the fuck are you?! (2004)."
+    },
+    {
+      "id": "S7",
+      "title": "Punkový Dýchánek 2020 + 2021",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/koncerty/koncerty-2021/punkovy-dychanek-2020-2021/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pozvánka uvádí The Higgins na Punkovém Dýchánku v Modré Vopici 22. 10. 2021."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4",
+        "S7"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    }
+  }
+}
