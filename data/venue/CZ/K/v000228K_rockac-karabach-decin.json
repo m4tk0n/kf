@@ -1,0 +1,82 @@
+{
+  "id": "v000228K",
+  "name": "Rockáč Karabach",
+  "country": "CZ",
+  "city": "Děčín",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Historické místo konání koncertu doložené prameny uvedenými v záznamech. Přesná adresa není v dostupných pramenech uvedena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "4 Promile",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5541",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Vzpomínka Michala Pauliho uvádí poslední společný koncert 4 Promile a Tei Purinui 1. 1. 1994 v děčínském rockáči Karabach."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
