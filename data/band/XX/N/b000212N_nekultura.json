@@ -1,22 +1,45 @@
 {
   "id": "b000212N",
   "name": "Nekultúra",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Hlohovec",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/nekultura",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Punková kapela z Hlohovce. Profil Bandzone uvádí alba Nie som z umeliny (2007), Konský naviják (2011), Slováci (2016) a Nepatrím do davu (2018); kapela přispěla také na různé punkové kompilace.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Nie som z umeliny",
+      "year": 2007,
+      "type": "album"
+    },
+    {
+      "title": "Konský naviják",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Slováci",
+      "year": 2016,
+      "type": "album"
+    },
+    {
+      "title": "Nepatrím do davu",
+      "year": 2018,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S54",
@@ -62,6 +85,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Chronologie ŠHT uvádí Nekultúru jako spoluúčinkující na koncertě 15. 6. 2012 v Kaktus Music Baru v Žiaru nad Hronom."
+    },
+    {
+      "id": "S2",
+      "title": "Nekultúra – profil kapely na Bandzone",
+      "publisher": "Nekultúra",
+      "url": "https://bandzone.cz/nekultura",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkovou kapelu z Hlohovce. Diskografie v profilu: Nie som z umeliny (2007), Konský naviják (2011), Slováci (2016), Nepatrím do davu (2018)."
     }
   ],
   "field_verification": {
@@ -77,24 +109,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S2"
       ]
     },
     "/urls": {
@@ -105,10 +134,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -147,10 +175,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S2"
       ]
     },
     "/sources": {
@@ -168,8 +195,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
