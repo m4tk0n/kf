@@ -1,0 +1,147 @@
+{
+  "id": "b000459B",
+  "name": "Beautiful Bastards",
+  "genres": [
+    "punk rock",
+    "punk'n'roll"
+  ],
+  "country": "SK",
+  "city": "Topoľčany",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.sk/beautifulbastards",
+    "facebook": "https://www.facebook.com/Beautiful-Ba...",
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková kapela z Topoľčan, založená v roce 2014 Harwym (Pavol Mečár). Původní název byl Beautiful Beasts; po změně sestavy se kapela přesunula z Nitry do Topoľčan. V sestavě od roku 2017 jsou Harwy, Rasťo, Boro a Mayo. Vlastní profil uvádí účast na TOHC Fest Music 2017 a listopadové vystoupení v Martině s Degradací a The Zsa Zsa Gabor's.",
+  "rok-od": 2014,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2015,
+      "nazev": "Gentlemen on Hunt",
+      "nosic": "album"
+    },
+    {
+      "rok": 2020,
+      "nazev": "S krvou Bastarda",
+      "nosic": "album"
+    },
+    {
+      "rok": 2025,
+      "nazev": "Dokonalý svet",
+      "nosic": "EP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Beautiful Bastards – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.sk/beautifulbastards",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Topoľčany, Nitriansky kraj, vznik 2014, punkrockový styl, historii kapely, sestavu od roku 2017, album Gentlemen on Hunt (2015), S krvou Bastarda (2020) a EP Dokonalý svet (2025). Popisuje také účast na TOHC Fest Music a koncert v listopadu 2017 v Martině s Degradací a Zsa Zsa Gabor's."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2017",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2017",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "U pátku 10. 11. 2017, 20:00, Martin @ Včelín uvádí Degradace (CZ), Zsa Zsa Gabor's (Rakousko) a Beautiful Bastards (SK)."
+    },
+    {
+      "id": "S3",
+      "title": "Predstavujeme Vám topoľčiansko-nitrianske zoskupenie BEAUTIFUL BASTARDS!",
+      "publisher": "funartmusic",
+      "url": "https://funartmusic.webnode.sk/l/predstavujeme-vam-topolciansko-nitrianske-zoskupenie-beautiful-bastards/",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview_profile",
+      "notes": "Rozhovorový profil z 15. 4. 2020 popisuje původ kapely, vznik 2014, členy, vývoj sestavy a vystoupení v Martině v listopadu 2017."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
