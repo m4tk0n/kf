@@ -666,3 +666,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - Doloženy dva konkrétní účinkující: Mletý Standard (archiv kapely uvádí 3. 7. 2009) a Mentálně narušená moucha (její koncertní archiv potvrzuje 4. 7. 2009 v Dřeveši, ranči u Pecy). Potvrzeno, že šlo o první dvoudenní ročník festivalu.
 - Založen venue profil v000245R „Ranč u Pecy“ a propojen s eventem. Event pokrývá 3.–4. 7. 2009; úplný lineup pořadatelův archiv nezveřejňuje, proto zůstává bez ok.
+
+
+### Revize eventu e000393H – Collosseum, Košice, 30. 4. 2006
+
+- Znovu ověřen dobový report PUNKGEN: skutečně vystoupili Hasiaci prístroj, australské Ramonettes a S.P.S. Ramonettes již mají ověřený kanonický profil b000373R; odstraněna zastaralá poznámka, že profil chybí.
+- Punkreas byli pouze v kalendářové pozvánce, ale podle reportu z Moldavy nedorazili. Nejsou proto v band_ids. Lineup tří skutečných účinkujících je kompletní; event označen ok.
