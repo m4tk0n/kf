@@ -8,7 +8,8 @@
   "venue_id": null,
   "band_ids": [
     "b000080T",
-    "b000341S"
+    "b000341S",
+    "b000588J"
   ],
   "tour_id": null,
   "sources": [
@@ -32,7 +33,7 @@
       "notes": "Datum a místo podle retrospektivního koncertního archivu účinkující kapely."
     }
   ],
-  "notes": "Archiv Totálního nasazení uvádí Jaksi Taksi a Spínací špendlík jako spoluúčinkující. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID.",
+  "notes": "Archiv Totálního nasazení uvádí Jaksi Taksi a Spínací špendlík jako spoluúčinkující. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID. Doplněny existující katalogové profily všech dalších účinkujících, jejichž identita byla ověřena samostatnými prameny.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -125,6 +126,12 @@
       ]
     },
     "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S1"
