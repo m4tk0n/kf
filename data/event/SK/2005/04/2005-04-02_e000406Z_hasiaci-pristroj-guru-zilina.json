@@ -1,11 +1,11 @@
 {
   "id": "e000406Z",
-  "name": "Hasiaci prístroj / Sitňan",
+  "name": "Hasiaci prístroj / Sitňan – Guru Club, Žilina",
   "datum_od": "2005-04-02",
   "datum_do": "2005-04-02",
   "country": "SK",
   "city": "Žilina",
-  "venue_id": null,
+  "venue_id": "v000251G",
   "band_ids": [
     "b000164H",
     "b000270S"
@@ -29,6 +29,24 @@
       "accessed_at": "2026-12-12",
       "type": "band_biography",
       "notes": "Biografie potvrzuje, že společné koncerty Hasiaci prístroj a Sitňan v roce 2005 byly označovány jako Uhaste smäd tour 2005."
+    },
+    {
+      "id": "S3",
+      "title": "Žilinský clubbing sa vráti do Guru!",
+      "publisher": "Drom.sk",
+      "url": "https://www.drom.sk/clanky/zilinsky-clubbing-sa-vrati-do-guru",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_venue_reference",
+      "notes": "Článek z listopadu 2005 označuje Guru za vyhlášený party prostor v Žilině a uvádí, že sídlil v podzemním krytu."
+    },
+    {
+      "id": "S4",
+      "title": "Slovak Deathfest – Guru klub, Žilina",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/617/zilina-guru-klub-slovak-deathfest-23-10-2004",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Report z října 2004 popisuje Guru klub v Žilině jako koncertní prostor s dvěma místnostmi a pódiem."
     }
   ],
   "date_claims": [
@@ -49,7 +67,9 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3",
+        "S4"
       ]
     },
     "/datum_od": {
@@ -77,8 +97,12 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -133,7 +157,19 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
-  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu."
+  "notes": "PUNKGEN potvrzuje 2. 4. 2005 v Guru Clubu v Žilině společný koncert Hasiaci prístroj a Sitňan. Dobové reporty FOBIAZINE a Drom potvrzují Guru Club jako koncertní prostor v Žilině, umístěný v podzemním krytu; přesná adresa nebyla spolehlivě dohledána. Event je součástí Uhaste smäd tour 2005 (t000005U), lineup dvou kapel je úplný, venue propojeno a event označen ok."
 }
