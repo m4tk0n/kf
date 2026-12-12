@@ -2,23 +2,45 @@
   "id": "b000240V",
   "name": "Vysoké Napětí",
   "genres": [
-    "ska punk"
+    "ska punk",
+    "punk rock"
   ],
   "country": "CZ",
   "city": "Vsetín",
   "urls": {
-    "web": null,
+    "web": "https://www.vysokenapeti.cz/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká kapela z Vsetína. Vlastní koncertní archiv uvádí její účast na koncertě s Načo Názov a Odpad 26. 12. 2009 v Púchově.",
-  "rok-od": null,
+  "description": "Vsetínská ska-punková kapela založená v létě 1999. Původně hrála melodický punk rock v tříčlenné sestavě; v roce 2006 rozšířila obsazení o dechovou sekci a posunula zvuk ke ska-punku. Později přidala akordeon, tubu a ukulele a také akustické punkové prvky. Oficiální historie uvádí téměř 200 koncertů do roku 2006 a pokračující koncertní činnost.",
+  "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2002,
+      "nazev": "Každý to vidí jinak",
+      "nosic": "album"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Punk's not business",
+      "nosic": "album"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Na druhou dobu",
+      "nosic": "album"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Jedna scéna",
+      "nosic": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S57",
@@ -37,6 +59,24 @@
       "accessed_at": "2026-12-09",
       "type": "band_concert_archive",
       "notes": "Vlastní archiv kapely uvádí koncert 26. 12. 2009 v Púchově společně s Načo Názov a Odpad; kontaktní část uvádí Vsetín, Česká republika."
+    },
+    {
+      "id": "S60",
+      "title": "O kapele",
+      "publisher": "Vysoké Napětí – oficiální web",
+      "url": "https://www.vysokenapeti.cz/kapela",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální historie uvádí vznik v létě 1999, ranou sestavu kytara/basa/bicí, přidání dechové sekce v roce 2006, téměř 200 koncertů do roku 2006 a pozdější rozšíření nástrojového obsazení v roce 2021; uvádí také současnou sestavu."
+    },
+    {
+      "id": "S61",
+      "title": "Diskografie",
+      "publisher": "Vysoké Napětí – oficiální web",
+      "url": "https://www.vysokenapeti.cz/diskografie",
+      "accessed_at": "2026-12-12",
+      "type": "official_discography",
+      "notes": "Oficiální diskografie uvádí alba Každý to vidí jinak (2002), Punk's not business (2003), Na druhou dobu (2008), Jedna scéna (2013) a Demo 2015."
     }
   ],
   "field_verification": {
@@ -54,8 +94,8 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S57",
-        "S59"
+        "S60",
+        "S61"
       ]
     },
     "/country": {
@@ -79,15 +119,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S57",
-        "S59"
+        "S60"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S57",
-        "S59"
+        "S60"
       ]
     },
     "/rok-do": {
@@ -113,17 +151,24 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S57",
-        "S59"
+        "S61"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S57",
-        "S59"
+        "S59",
+        "S60",
+        "S61"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S60"
       ]
     }
   }
