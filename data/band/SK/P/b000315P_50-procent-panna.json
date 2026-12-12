@@ -1,0 +1,131 @@
+{
+  "id": "b000315P",
+  "name": "50% Panna",
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Prešov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/50panna",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela z Prešova. Bandzone uvádza kapelu 50% Panna ako punkový projekt z Prešova; PUNKGEN ju v koncertných programoch roku 2012 opakovane označuje (SK), vrátane vystúpení vo Vranove nad Topľou a v Martině.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S74",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu 50% Panna v programu 8. 12. 2012 v Kocka rock pubu, Martin."
+    },
+    {
+      "id": "S2",
+      "title": "50% Panna – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/50panna",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí 50% Panna, punk, Prešov. Zobrazuje sestavu a další informace o kapele."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN opakovaně označuje 50% Panna jako slovenskou kapelu (SK): 7. 1. 2012 ve Vranově nad Topľou, 23. 3. 2012 v Martině a 24. 3. 2012 ve Stříbrné Skalici."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S74",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
