@@ -1,0 +1,133 @@
+{
+  "id": "b000954M",
+  "name": "Mr. Teddy and the Sidekicks",
+  "genres": [
+    "rockabilly"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská rockabilly kapela vzniklá v srpnu 2015 propojením členů skupin Vaudeville a Teddy Toys.",
+  "rok-od": 2015,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mr. Teddy and the Sidekicks – About",
+      "publisher": "Mr. Teddy and the Sidekicks",
+      "url": "https://mrteddyanddsidekicks.wixsite.com/officialwebsite/about",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Oficiální web uvádí vznik v srpnu 2015 a historii kapely."
+    },
+    {
+      "id": "S2",
+      "title": "Rozhovor s Mr. Teddy and the Sidekicks",
+      "publisher": "Rockabilly.cz",
+      "url": "https://www.rockabilly.cz/novinky/news-mr-teddy-and-the-sidekicks/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Rozhovor vysvětluje vznik názvu spojením Teddy Toys a Vaudeville a hudební zaměření."
+    },
+    {
+      "id": "S3",
+      "title": "Fest Fajný Fest 2024",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/fest-fajny-fest-2024/ezlwlsh/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Festival uvádí Mr. Teddy and the Sidekicks (v programu zkráceně Ms. Teddy and The Sidekicks)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
