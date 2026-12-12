@@ -1,0 +1,182 @@
+{
+  "id": "b000385P",
+  "name": "Peshata",
+  "genres": [
+    "zoopunk",
+    "melodic punk rock"
+  ],
+  "country": "Česko",
+  "city": "Tábor",
+  "urls": {
+    "web": "https://www.peshata.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Táborská zoopunková kapela založená na jaře 1997 původně jako krátkodobý recesistický projekt. Nečekaný ohlas prvního dema proměnil projekt v regulérní kapelu. Hraje melodický punk rock s veselými texty o zvířatech a bohatými dechovými aranžemi. Zakládající sestavu tvořili Martin Mareda (kytara), Petr Bína (zpěv), Láďa Benák (bicí), Roman Mašát (zpěv) a Mirek Trpák (basa).",
+  "rok-od": 1997,
+  "rok-do": null,
+  "prvni koncert": "1997",
+  "email": "maredis@volny.cz",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Ze života zvířat",
+      "year": 1997,
+      "type": "demo"
+    },
+    {
+      "title": "Zvířátka nemohou zasadit kouzelný strom",
+      "year": 1998,
+      "type": "demo"
+    },
+    {
+      "title": "Děti ze stanice ZOO",
+      "year": 2000,
+      "type": "demo"
+    },
+    {
+      "title": "Hra na doktora",
+      "year": 2006,
+      "type": "album"
+    },
+    {
+      "title": "Peshata na Krmelci aneb Sürový zážitek",
+      "year": 2006,
+      "type": "DVD"
+    },
+    {
+      "title": "Svět za sifonem",
+      "year": 2010,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Totální nasazení – koncertní archiv",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní archiv Totální nasazení uvádí Peshatu jako spoluúčinkující s Hasiacím prístrojom na koncertě 20. 4. 2007 v pražském Rock Café."
+    },
+    {
+      "id": "S2",
+      "title": "Peshata – oficiální historie kapely",
+      "publisher": "Peshata",
+      "url": "https://www.peshata.cz/cz/kapela",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální web uvádí vznik Peshaty na jaře 1997 v Táboře, původně jako jednorázový projekt. První demo Ze života zvířat nahráno v květnu 1997. Další dema Zvířátka nemohou zasadit kouzelný strom a Děti ze stanice ZOO. První regulérní CD Hra na doktora vydáno 1. 4. 2006; DVD Peshata na Krmelci (2006); album Svět za sifonem vyšlo 13. 3. 2010. Styl zoopunk – melodický punk rock s dechovými aranžemi a humornými texty."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
