@@ -1,0 +1,96 @@
+{
+  "id": "v000225H",
+  "name": "Hostinec U Drobečka",
+  "country": "CZ",
+  "city": "Hříměždice",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Hostinec v Hříměždicích, kde 9. května 1992 odehrála skupina A bude hůř svůj první koncert. Přesná adresa historického hostince není v dostupných pramenech uvedena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie",
+      "publisher": "A bude hůř – oficiální web",
+      "url": "https://abudehur.com/historie.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Výslovně uvádí první koncert A bude hůř dne 9. 5. 1992 v hostinci U Drobečka v Hříměždicích."
+    },
+    {
+      "id": "S2",
+      "title": "A Bude hůř",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5099",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Nezávisle potvrzuje, že první koncert se konal 9. 5. 1992 v hostinci U Drobečka."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
