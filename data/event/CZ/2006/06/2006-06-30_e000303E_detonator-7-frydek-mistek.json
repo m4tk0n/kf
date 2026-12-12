@@ -1,0 +1,224 @@
+{
+  "id": "e000303E",
+  "name": "Detonator 7 – Punk & Oi! & Ska Music Open Air Fest",
+  "datum_od": "2006-06-30",
+  "datum_do": "2006-07-01",
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "venue_id": "v000135S",
+  "band_ids": [
+    "b000111Z",
+    "b000067E",
+    "b000022Z",
+    "b000134N",
+    "b000278D",
+    "b000070A",
+    "b000164H",
+    "b000341S",
+    "b000230Z",
+    "b000243R",
+    "b000314W"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Festivalový plakát – DETONATOR 7",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2006.pdf#page=15",
+      "accessed_at": "2026-12-11",
+      "type": "concert_poster",
+      "notes": "Dobový plakát zveřejněný v městském PDF archivu. Areál Sokolík, Sady B. Smetany, Frýdek-Místek. Dvoudenní program 30. 6.–1. 7. 2006. 30. 6. vystoupili mimo jiné Zeměžluč, E!E, Zóna A, N.V.Ú. a Degradace. Dne 1. 7. vystoupili mimo jiné Aqva Silentia (20:15–21:15), Hasiaci Prístroj, Spínací špendlík, Začiatok Konca, Rozpor a Werglův Pjos. Další jména přepsaná z plakátu, pro která zatím není bezpečně ověřen profil, zůstávají pouze v poznámce."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2006-06-30",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "První den dvoudenního festivalu; plakát uvádí mimo jiné Zeměžluč, E!E, Zónu A, N.V.Ú. a Degradaci."
+    },
+    {
+      "date": "2006-07-01",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Druhý den festivalu; plakát uvádí čas Aqva Silentia 20:15–21:15 a další účinkující."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
