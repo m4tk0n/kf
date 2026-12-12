@@ -30,6 +30,15 @@
       "accessed_at": "2026-12-12",
       "type": "venue_listing",
       "notes": "Profil uvádí adresu Komenského 31, Olomouc, a historii klubu: v roce 2009 se přestěhoval do současných prostor."
+    },
+    {
+      "id": "S3",
+      "title": "Reverend Backflash – setlist and gig timeline",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlist/reverend-backflash/2016/kramladen-vienna-austria-734d3695.html",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Koncertní timeline uvádí koncert Reverend Backflash 2. 4. 2016 v 15 Minut Music Clubu v Olomouci."
     }
   ],
   "field_verification": {
@@ -95,7 +104,11 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
