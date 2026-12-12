@@ -1,0 +1,96 @@
+{
+  "id": "v000229R",
+  "name": "RC Hrob",
+  "country": "CZ",
+  "city": "Hrob",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Historické místo konání koncertu doložené prameny uvedenými v záznamech. Přesná adresa není v dostupných pramenech uvedena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Odehrané koncerty: 1997–2000",
+      "publisher": "Terra Ignota – oficiální web",
+      "url": "https://www.terraignota.cz/koncerty/odehrane-koncerty-1997-2000/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí koncert Terra Ignota 19. 6. 1998 v RC Hrob společně s A bude hůř."
+    },
+    {
+      "id": "S2",
+      "title": "Odehrané koncerty: 1997–2000",
+      "publisher": "Terra Ignota – oficiální web",
+      "url": "https://www.terraignota.cz/koncerty/odehrane-koncerty-1997-2000/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Potvrzuje název klubu a obec Hrob."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
