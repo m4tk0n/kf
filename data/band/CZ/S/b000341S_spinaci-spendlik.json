@@ -7,7 +7,7 @@
   "country": "Česko",
   "city": "Most",
   "urls": {
-    "web": null,
+    "web": "http://www.spendlik.wz.cz/",
     "bandzone": "https://bandzone.cz/spendlik",
     "facebook": null,
     "spotify": null
@@ -131,6 +131,42 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkové archivy uvádějí Spínací špendlík v programu koncertu 19. 11. 2010 v Klub 77, Banská Bystrica (G.B.H. / Spínací špendlík / Hasiaci prístroj) a 9. 3. 2012 v Tirish pubu, Banská Bystrica (Spínací špendlík / Hasiaci prístroj / Punkrádio / Minimálna trvanlivosť)."
+    },
+    {
+      "id": "S10",
+      "title": "Z.N.K., Spínací Špendlík a další…",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/14045-odolena-voda-opera-z-n-k-spinaci-spendlik-a-dalsi",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Dobový koncertní záznam z 28. 5. 2011 v Opeře v Odolené Vodě uvádí Spínací Špendlík a další kapely."
+    },
+    {
+      "id": "S11",
+      "title": "Legalizace – archiv koncertů 2013",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/legalizace?at=gig&gy=2013",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv Legalizace uvádí 9. 2. 2013 v Lounách Spínací špendlík, Barruth a Legalizaci a 17. 5. 2013 v klubu GeTiToN Spínací špendlík a Nick Cash (999, UK)."
+    },
+    {
+      "id": "S12",
+      "title": "Koncert: Barb Wire Dolls, Nick Cash a Spínací špendlík",
+      "publisher": "Hudební klub Ponorka Litvínov",
+      "url": "https://bandzone.cz/fan/hudebniklubponorka?at=blog&bp=59",
+      "accessed_at": "2026-12-12",
+      "type": "venue_concert_announcement",
+      "notes": "Oznámení z 24. 9. 2013 avizuje koncert 28. 9. 2013 v Ponorce s Barb Wire Dolls, Nick Cash a Spínacím špendlíkem."
+    },
+    {
+      "id": "S13",
+      "title": "Výstraha – koncerty 2013",
+      "publisher": "Výstraha",
+      "url": "https://bandzone.cz/vystraha?at=gig&cd=1&gy=2013",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv Výstrahy uvádí 5. 10. 2013 v Novém Meste nad Váhom na Happy Punk kapely Karpina, Barb Wire Dolls, Spínací špendlík, Ilegality, Barbar Punk, Nekultura, The Wilderness a Analical destroy."
     }
   ],
   "field_verification": {
@@ -186,7 +222,11 @@
         "S5",
         "S7",
         "S8",
-        "S9"
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
       ]
     },
     "/rok-od": {
@@ -222,11 +262,15 @@
         "S6",
         "S7",
         "S8",
-        "S9"
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
       ]
     },
     "/urls/web": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1"
       ]
