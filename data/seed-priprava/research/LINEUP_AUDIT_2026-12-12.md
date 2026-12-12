@@ -693,3 +693,15 @@ U eventů `e000251K` a `e000254P`–`e000259K` odpovídají současná ID všem 
 - Založen venue profil v000246K „Kultúrny dom Podlavice“, adresa Jaseňová 1, Banská Bystrica; propojeno s eventem.
 - Ramonettes již mají ověřený profil b000373R. Skutečně potvrzení účinkující jsou Ramonettes, Hasiaci prístroj a ŠHT podle koncertního archivu ŠHT a PUNKGEN.
 - PUNKGEN uvádí také ONP, ale skutečné vystoupení ONP nebylo nezávisle potvrzeno; ponecháno pouze v poznámce, ne v band_ids. Event zůstává bez ok.
+
+
+### Pokračování oprav eventů e000260K–e000265K
+
+- `e000260K` – RC Tartaros, Banská Bystrica (31. 3. 2007): Operace Artaban, Načo Názov a Streetfight; odstraněn duplicitní záznam zdroje, název a index uvádějí kompletní lineup.
+- `e000261K` – Mood bar, Smolenice (20. 4. 2007): Načo Názov, Street Spirit a Zdanie klame; odstraněn duplicitní záznam zdroje, název a index sjednoceny.
+- `e000262K` – World Club, Zvolen (21. 3. 2008): Načo Názov, Minimálna trvanlivosť, Streetfight, Prípad pre Samantu a T.Z.B.; odstraněn duplicitní záznam zdroje, název a index sjednoceny.
+- `e000263K` – Mír, Uherské Hradiště (19. 4. 2008): Houba, Vision Days, Načo Názov, Tryskáči a Bačkůrky z mechu; odstraněn duplicitní záznam zdroje, název a index sjednoceny.
+- `e000264K` – XXX, Púchov (6. 12. 2008): Loikaemie, Thunderbirds, Načo Názov a D.N.S.J. crew; Munícia je v programu přeškrtnutá jako odpadlá, proto není evidována jako vystupující. Odstraněn duplicitní záznam zdroje, název a index sjednoceny.
+- `e000265K` – Nové Mesto nad Váhom (1. 11. 2007): Konflikt a Načo Názov; konkrétní venue není v prameni pojmenováno, proto `venue_id` zůstává `null`. Odstraněn duplicitní záznam zdroje, název a index sjednoceny.
+
+U všech šesti eventů odpovídají aktuální `band_ids` jmenovaným účinkujícím v archivu PUNKGEN. Druhé zdrojové záznamy byly odstraněny, protože odkazovaly na stejnou URL téhož ročníkového archivu.
