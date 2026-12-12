@@ -38,6 +38,24 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Uvádí 11. 8. 1984 České Meziříčí – první koncert Plexis a mezi účinkujícími také Visací zámek."
+    },
+    {
+      "id": "S4",
+      "title": "Plexis P.M. 1984–85",
+      "publisher": "DWD.cz",
+      "url": "https://www.dwd.cz/article/plexis-p-m-1984-85",
+      "accessed_at": "2026-12-12",
+      "type": "historical_article",
+      "notes": "Uvádí koncertní premiéru Plexis 11. 8. 1984 na letním festivalu ve Velkém Meziříčí; tím vzniká rozpor s prameny uvádějícími České Meziříčí."
+    },
+    {
+      "id": "S5",
+      "title": "Kapitoly o punku v Československu",
+      "publisher": "Univerzita Jana Evangelisty Purkyně",
+      "url": "https://portal.ujep.cz/StagPortletsJSR168/PagesDispatcherServlet?pp_destElement=%23ssSouboryStudentuDivId_167&pp_locale=en&pp_nameSpace=G233937&pp_page=souboryStudentuDownloadPage&pp_portlet=souboryStudentuPagesPortlet&pp_reqType=render&soubidno=69430#page=50",
+      "accessed_at": "2026-12-12",
+      "type": "academic_study",
+      "notes": "Uvádí 11. 8. 1984 festival v Českém Meziříčí a zmiňuje Visací zámek pod krycím názvem Traktor."
     }
   ],
   "date_claims": [
@@ -48,7 +66,7 @@
         "S1",
         "S2"
       ],
-      "notes": "Datum je doloženo. Místní název se v sekundárních pramenech rozchází (České vs. Velké Meziříčí); město a venue zůstávají nevyplněné."
+      "notes": "Datum 11. 8. 1984 je doloženo. Místní název se v pramenech rozchází: České Meziříčí (Punk.cz, oficiální archiv Plexis a akademická práce UJEP) versus Velké Meziříčí (DWD.cz). Město a venue zůstávají nevyplněné."
     }
   ],
   "field_verification": {
@@ -89,7 +107,13 @@
     },
     "/city": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/venue_id": {
       "verified": false,
@@ -138,7 +162,10 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/band_ids/0": {
@@ -152,6 +179,16 @@
       "verified": true,
       "source_ids": [
         "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     }
   }
