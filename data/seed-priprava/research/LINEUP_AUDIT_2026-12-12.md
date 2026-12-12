@@ -186,3 +186,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000227E` – Ekofest, Mestský amfiteáter Trnava (16. 7. 2010); ověřeno všech osm kapel včetně Načo Názov; `ok`.
 - `e000228K` – Branišovice (24. 7. 2010); doplněno 14 účinkujících podle PUNKGEN, venue není v prameni pojmenováno; `ok`.
 - `e000229K` – Kompas, Zlaté Moravce (27. 8. 2010); lineup Načo Názov, Punkreas, Vysoké napětí a Bez ladu a skladu; venue `v000103K`; `ok`.
+
+- `e000230K` – Randal Club, Bratislava (22. 10. 2010); poslední koncert Načo Názov, doloženi Cisterna a Nekultúra; zachován rozdíl v zápisu Nekultúra/Nekultura; `ok`.
+- `e000231U` – Urpín Fest 2017; rozšířen lineup na 17 ověřených kapel, další zdroj výslovně uvádí ještě osm neuvedených kapel; bez `ok`.
+- `e000232P` – Punkáči deťom 2017; ověřen interval 31. 8.–2. 9. 2017 a areál Rybníky Opatovce, ale pořadatel uvádí téměř 50 kapel a kompletní program zatím není doplněn; bez `ok`.
+- `e000233X` – XII. Punk Fest, Havlíčkův Brod (24.–25. 2. 2018); report z 24. 2. výslovně odmítá vypisovat kapely, lineup zůstává neúplný; bez `ok`.
+- `e000234C` – Číro Fest 2018 (20.–22. 4. 2018); zatím doložena účast Načo Názov, kompletní program chybí; bez `ok`.
+- `e000235P` – Punkáči deťom 2022 (24.–27. 8. 2022); ověřen festivalový interval a místo letiště Trenčín, program obsahuje přes 50 jmen, která je třeba postupně propojit s profily; bez `ok`.
+- `e000236N` – Night Punk, Uherské Hradiště (3. 9. 2022); potvrzeni Hlavní Jistič, VPV a Načo Názov. Text „Braig Punk – Ostrožská Nová Ves“ na plakátu může označovat další kapelu, ale identita a role nejsou zatím potvrzeny; bez `ok`.
+- `e000237P` – Punkáči deťom Winter Edition, Smer Klub 77, Žilina (18. 2. 2023); doplněno všech sedm kapel Hoten Toten, Muerti, Načo Názov, Vision Days, V.V.Ú., 29. august a Bombs from Heaven; zachován rozpor v čase začátku 17:00/20:00; `ok`.
+- `e000238N` – Klub Lúč, Trenčín (25. 2. 2023); Načo Názov, Začiatok Konca a TPS Crew; `ok`.
+- `e000239D` – Detonator Fest 2023, Frýdek-Místek (15. 4. 2023); kompletní sedmičlenný lineup Čertůf punk, Načo Názov, PVA, Rozpor, Spots, TASS a Zeměžluč; `ok`.
