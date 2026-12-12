@@ -93,3 +93,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000148K` – Praha, Lidový dům (8. 6. 1988); oficiální archiv Zóny A uvádí pouze Zónu A (`b000022Z`), venue `v000067L` existuje; označeno `ok`.
 - `e000149K` – Bratislava, DK Ovsište (6. 5. 1988); oficiální archiv Zóny A uvádí pouze Zónu A (`b000022Z`), venue `v000030D` existuje; označeno `ok`.
 - `e000147K` – Bratislava, DK Ružinov (18. 6. 1988), obvodné kolo politickej piesne. Archiv potvrzuje Zónu A (`b000022Z`), ale vzhledem k charakteru soutěžní přehlídky není doložena úplnost účinkujících; ponecháno bez `ok` do dohledání programu.
+
+- `e000150K` – Mladá Garda, Bratislava (23. 4. 1988); Zóna A, Visací zámek (`b000011V`), Tři sestry (`b000013T`) a Masomlejn (`b000123M`) odpovídají oficiálnímu archivu; označeno `ok`.
+- `e000151K` – DK Vajnorská, Bratislava (9. 4. 1988); doplněna Mandragora (`b000648M`), profil založen podle biografických pramenů k Marcelu Palonderovi; označeno `ok`.
+- `e000152K` – Drahovce, Dom kultúry (březen 1988); ověřeni Zóna A, Krach, Bez ladu a skladu, Slniečko, Karpatské chrbáty a Lord Alex; lineup už byl kompletní, označeno `ok`.
+- `e000154K` – Amfiteáter Rača (srpen 1988); doplněn Progres 2 (`b000139P`); označeno `ok`.
+- `e000155K` – Drahovce, Dom kultúry (listopad 1987); Zóna A a HNF (`b000001H`) jsou doloženi archivem; označeno `ok`.
+- `e000157K` – DK Vajnorská, Bratislava (25. 6. 1987); doplněny Agenda (`b000154A`) a Dereš (`b000647D`); profil Dereš založen z oficiální historie; označeno `ok`.
+- `e000158K` – Mladá Garda, Bratislava (11. 4. 1987); doplněn Masomlejn (`b000123M`); označeno `ok`.
+- `e000156K` – Čertovo kolo, Pasienky (26. 10. 1987); rozšířen lineup o BLaS (`b000119B`), Krásné nové stroje (`b000634K`), Tublatanku (`b000649T`), P.V.O./Psí vojáky (`b000633P`) a Dunaj (`b000153D`). Dobová reportáž dále jmenuje Krokoband, Ciment, Z kopce a Laura a její tygři; profily/vazby těchto čtyř účinkujících je třeba ještě doplnit, proto bez `ok`.
+- `e000159K` – Šanca 86, Mladá Garda, Bratislava (říjen 1986); doplněni Bez ladu a skladu (`b000119B`); Bubu je v oficiálním archivu uvedeno, ale zatím není bezpečně identifikováno, proto bez `ok`.
+- `e000147K` a `e000153K` – obvodní/městské kolo politické písně; ponecháno bez `ok`, protože archivní záznamy neuvádějí úplné seznamy účinkujících.
