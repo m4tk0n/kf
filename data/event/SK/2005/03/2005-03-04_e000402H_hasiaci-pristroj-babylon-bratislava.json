@@ -1,11 +1,11 @@
 {
   "id": "e000402H",
-  "name": "Hasiaci prístroj / S.P.S. / Sitňan / Imunita / Good reason",
+  "name": "S.P.S. / Sitňan / Hasiaci prístroj / Imunita / Good Reason – Babylon Club, Bratislava",
   "datum_od": "2005-03-04",
   "datum_do": "2005-03-04",
   "country": "SK",
   "city": "Bratislava",
-  "venue_id": null,
+  "venue_id": "v000248B",
   "band_ids": [
     "b000164H",
     "b000021S",
@@ -30,6 +30,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_biography",
       "notes": "Biografie potvrzuje, že společné koncerty Hasiaci prístroj a Sitňan v roce 2005 byly označovány jako Uhaste smäd tour 2005."
+    },
+    {
+      "id": "S3",
+      "title": "Klub Babylon – historické umiestnenie",
+      "publisher": "Kamnapivo.sk",
+      "url": "https://www.kamnapivo.sk/bratislava/stare-mesto/babylon/PJa8Y/",
+      "accessed_at": "2026-12-12",
+      "type": "historical_venue_directory",
+      "notes": "Historický profil uvádza klub Babylon v objekte bývalého kina YMCA na Karpatskej/Šancovej; od augusta 2007 bol zrušený a nahradil ho Randall klub."
     }
   ],
   "date_claims": [
@@ -50,7 +59,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/datum_od": {
@@ -78,8 +88,11 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -134,7 +147,25 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
-  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu."
+  "notes": "PUNKGEN uvádí 4. 3. 2005 v klubu Babylon v Bratislavě pět kapel: S.P.S., Sitňan, Hasiaci prístroj, Imunita a Good Reason. Historický klub Babylon se nacházel v bývalém kině YMCA na Karpatské 2; v roce 2006 byl z objektu vystěhován a v srpnu 2007 zrušen. Venue propojeno s profilem v000248B. Event je součástí Uhaste smäd tour 2005 (t000005U); lineup pěti kapel je kompletní a event označen ok."
 }
