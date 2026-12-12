@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí koncert Načo Názov 2. 5. 2009 v Košicích a další akce v roce 2009."
+    },
+    {
+      "id": "S2",
+      "title": "Punkgen – koncerty 2009",
+      "publisher": "Punkgen.sk",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_punk_concert_archive",
+      "notes": "Punkgen uvádí 2. 5. 2009 v košickém Collosseu přesně Rozpor a Načo Názov."
     }
   ],
   "date_claims": [
@@ -77,7 +86,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S57"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -97,13 +106,13 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S57"
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S57"
+        "S2"
       ]
     },
     "/date_claims/0/date": {
