@@ -1,6 +1,6 @@
 # K&F – artist network research checkpoint
 
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 ## Active branch
 HNF / Jihlava – connected Czech punk and underground network, 1985–1988.
@@ -3220,13 +3220,13 @@ Zdroj: https://totaci.cz/koncerty (archiv koncertů Totálního nasazení; pří
 - `e000319E` – 2001-11-10, Klub Millenium, Slaný; Aqva Silentia.
 - `e000320E` – 2002-09-14, Tančírna, Ostrava; Aqva Silentia, Model 77, Šanov.
 - `e000321E` – 2002-12-06, Rock Café, Jablunkov; Aqva Silentia, Model 77.
-- `e000322E` – 2002-12-07, Hangár, Opava; Aqva Silentia, Šanov I.
-- `e000323E` – 2002-12-13, Vagon, Praha; Aqva Silentia, Zeměžluč.
-- `e000324E` – 2003-08-08, Kravál fest No. 3, hřiště Kunčice, Čermná u Letohradu; Aqva Silentia, Kohout plaší smrt, Tass a další.
-- `e000325E` – 2006-03-18, Národní dům, Frýdek-Místek; Znouzectnost, Aqva Silentia.
-- `e000326E` – 2006-10-20, Simona fest, hospoda Na Pasekách, Frýdlant nad Ostravicí; Aqva Silentia, Proti směru, Degradace, Public Scandall.
+- `e000322E` – 2002-12-07, Hangár, Opava; Aqva Silentia, Šanov I. Oficiální archiv Totálního nasazení uvádí oba účinkující; A2 nezávisle potvrzuje existenci klubu Hangár v Opavě. Lineup nemá druhé nezávislé potvrzení, bez `ok`.
+- `e000323E` – 2002-12-13, Vagon, Praha; Aqva Silentia, Zeměžluč. Oficiální archiv Totálního nasazení uvádí obě kapely; MF DNES nezávisle potvrzuje existenci a umístění Vagonu na Národní třídě. Lineup nemá druhé nezávislé potvrzení, bez `ok`.
+- `e000324E` – 2003-08-08, Kravál fest No. 3, hřiště Kunčice, Čermná u Letohradu. Dobový report uvádí 11 skutečně vystupujících: Nakopnu Tě Bruce Lí, Promítací Kabina, Hibakusha, Abruptly Dissection, Němá Barikáda, Kohout plaší smrt, Tass, Totální nasazení, The Klemone's, P.V.A. a Aqva Silentia. Do `band_ids` jsou zatím propojena jen čtyři bezpečně identifikovaná kanonická ID; sedm identit zůstává k dořešení. Bez `ok`.
+- `e000325E` – 2006-03-18, **Punk Picnic 10**, Národní dům, Frýdek-Místek. Dobový městský zpravodaj uvádí Znouzectnost, Totální nasazení, Aqva Silentia a O.A.M.V.Z. První tři mají kanonická ID; O.A.M.V.Z. zatím nemá bezpečně identifikovaný profil. Venue je doloženo na adrese Palackého 134. Bez `ok`.
+- `e000326E` – 2006-10-20, Simona fest, hospoda Na Pasekách, Frýdlant nad Ostravicí; Aqva Silentia, Proti směru, Degradace, Public Scandall. Všechna čtyři jména mají existující kanonické profily, ale konkrétní akci dokládá zatím jen archiv Totálního nasazení; identita venue a úplnost lineupu nejsou nezávisle potvrzeny. Bez `ok`.
 
-Ke všem devíti akcím byly založeny venue záznamy `v000148L` až `v000156H`; přesné adresy zatím zůstávají neověřené. Archivní záznamy jsou sekundární retrospektivní evidence; datum, město a uvedené účinkující je třeba pokud možno potvrdit dobovými plakáty, místními zpravodaji nebo reporty. Model 77, We-me-no, Kohout plaší smrt, Tass, Proti směru a Public Scandall vyžadují kontrolu identity v katalogu a samostatné band záznamy, pokud dosud neexistují.
+Venue IDs `v000148L` až `v000156H` zůstávají v katalogu; přesná adresa je ověřena u Národního domu (Palackého 134), zatímco u Hangáru, Vagonu a hřiště Kunčice zůstává přesná adresa neznámá. U eventů s jediným zdrojem není přítomnost v archivu sama o sobě dostatečná pro `ok`.
 
 ### Další ověřovací priority
 1. Získat původní plakáty / dobové záznamy k výše uvedeným devíti koncertům a doplnit chybějící spoluúčinkující.
