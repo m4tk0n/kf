@@ -7,7 +7,8 @@
   "city": "Frýdek-Místek",
   "venue_id": null,
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000606L"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -84,6 +85,12 @@
     "/url_plakat": {
       "verified": false,
       "source_ids": []
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
   "notes": "Archiv výslovně potvrzuje vystoupení v klubu MT u příležitosti jeho narozenin; před Mletým Standardem vystoupila Líheň. Přesná identifikace a adresa klubu není ověřena. Ostatní kapely zatím nejsou propojeny s katalogovými ID, dokud nebude ověřena jejich identita."
