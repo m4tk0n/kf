@@ -1,0 +1,185 @@
+{
+  "id": "b000337B",
+  "name": "Búrka",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Zvolen",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/burka",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková kapela ze Zvolena, jejíž oficiální vznik Bandzone datuje do února 2009. Původní sestavu tvořili Blato (bicí), Jano/John Paul (basa), Pablo a Sedliak (kytary). Později profil uvádí Matúše (basa, zpěv), Mata „Blata“ (bicí, zpěv) a Sedliaka (kytara, zpěv). V roce 2013 zveřejnila singly Právo na život a Som aký som; další skladby pocházejí ze splitu s Violent Orchestra.",
+  "rok-od": 2009,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Raj na zemi",
+      "year": null,
+      "type": "split_track",
+      "notes": "Split s Violent Orchestra."
+    },
+    {
+      "title": "Bezvýznamný",
+      "year": null,
+      "type": "split_track",
+      "notes": "Split s Violent Orchestra."
+    },
+    {
+      "title": "Pekný deň",
+      "year": null,
+      "type": "split_track",
+      "notes": "Split s Violent Orchestra."
+    },
+    {
+      "title": "Miss November",
+      "year": null,
+      "type": "split_track",
+      "notes": "Split s Violent Orchestra."
+    },
+    {
+      "title": "Právo na život",
+      "year": 2013,
+      "type": "single"
+    },
+    {
+      "title": "Som aký som",
+      "year": 2013,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Búrka“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Búrka – profil kapely na Bandzone",
+      "publisher": "Búrka",
+      "url": "https://bandzone.cz/burka?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkrockovou kapelu ze Zvolena, oficiálně vzniklou v únoru 2009. Uváděná sestava: Matúš (basa/zpěv), Mato „Blato“ (bicí/zpěv), Sedliak (kytara/zpěv); původní sestava Blato (bicí), Jano/John Paul (basa), Pablo a Sedliak (kytary). Profil uvádí singly Právo na život a Som aký som (2013) a skladby ze splitu s Violent Orchestra."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
