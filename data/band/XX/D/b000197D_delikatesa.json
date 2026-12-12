@@ -1,16 +1,19 @@
 {
   "id": "b000197D",
   "name": "Delikatesa",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "hip hop",
+    "funk"
+  ],
+  "country": "Slovensko",
+  "city": "Trnava",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů. Ověřené doplnění: původ v lokalitě Trnava. Hudební styl: hip hop, funk.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +29,24 @@
       "accessed_at": "2026-12-09",
       "type": "festival_report",
       "notes": "Potvrzuje konání Ekofestu 16. 7. 2010 v Mestskom amfiteátri v Trnave a účast Načo Názov v programu. Stejnou sestavu uvádí také Trnava-live.sk."
+    },
+    {
+      "id": "S53",
+      "title": "V piatok bude žiť Trnava 3. ročníkom EKOFEST-u",
+      "publisher": "trnava-live.sk",
+      "url": "https://www.trnava-live.sk/2010/07/15/v-piatok-bude-zit-trnava-3-rocnym-ekofest-u-headlinerom-festivalu-bude-cechomor/",
+      "accessed_at": "2026-12-12",
+      "type": "event_preview",
+      "notes": "Text výslovne označuje Delikatesu za mladú trnavskú kapelu a opisuje jej hudbu ako live hip hop a funky."
+    },
+    {
+      "id": "S54",
+      "title": "Ekofest 2010 – program a report",
+      "publisher": "Ekofest",
+      "url": "https://www.ekofest.sk/ekofest-2010/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_report",
+      "notes": "Potvrzuje účast Delikatesy v programu Ekofestu 16. 7. 2010 v Trnavě."
     }
   ],
   "field_verification": {
@@ -40,21 +61,24 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S53",
+        "S54"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S53",
+        "S54"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S53",
+        "S54"
       ]
     },
     "/urls": {
@@ -108,7 +132,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S52"
+        "S52",
+        "S53",
+        "S54"
       ]
     },
     "/urls/web": {
