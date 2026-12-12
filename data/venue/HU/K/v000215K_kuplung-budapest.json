@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_address_record",
       "notes": "Městský dokument identifikuje prostor Kuplung v objektu na Király utca 46."
+    },
+    {
+      "id": "S4",
+      "title": "Kuplung – Budapest guide",
+      "publisher": "Think Budapest",
+      "url": "https://www.think.cz/pdfs/think-budapest-01.pdf#page=29",
+      "accessed_at": "2026-12-12",
+      "type": "venue_guide",
+      "notes": "Průvodce uvádí Kuplung na Király utca 46 a historický web klubu www.kuplung.net."
     }
   ],
   "field_verification": {
@@ -108,7 +117,7 @@
     "/urls/web": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S4"
       ]
     },
     "/urls/facebook": {
@@ -120,7 +129,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0/id": {
