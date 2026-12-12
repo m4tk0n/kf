@@ -1,22 +1,65 @@
 {
   "id": "b000209K",
   "name": "Konflikt",
-  "genres": [],
-  "country": null,
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
   "city": null,
   "urls": {
-    "web": null,
+    "web": "https://www.konflikt.sk/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Slovenská punkrocková kapela založená v dubnu 1990 pod názvem Azyl. V roce 1992 používala název Konflikt A a od roku 1998 vystupuje jako Konflikt. Oficiální web uvádí současné členy Jury, Kristián, Tomax a Laco a diskografii od alba Takí sme (1995).",
+  "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Takí sme",
+      "year": 1995,
+      "type": "album"
+    },
+    {
+      "title": "Mea culpa",
+      "year": 1999,
+      "type": "album"
+    },
+    {
+      "title": "No return",
+      "year": 2001,
+      "type": "album"
+    },
+    {
+      "title": "To protect and serve",
+      "year": 2000,
+      "type": "EP"
+    },
+    {
+      "title": "Sapere Aude",
+      "year": 2006,
+      "type": "album"
+    },
+    {
+      "title": "Konfliktology",
+      "year": 2008,
+      "type": "album/DVD"
+    },
+    {
+      "title": "Somnium",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Mŕtva planéta 3",
+      "year": 2014,
+      "type": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S52",
@@ -62,6 +105,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Chronologie ŠHT uvádí Konflikt jako spoluúčinkující na Punkáči deťom festu 1. 9. 2016 v Opatovcích u Trenčína."
+    },
+    {
+      "id": "S2",
+      "title": "Konflikt – oficiální web kapely",
+      "publisher": "Konflikt",
+      "url": "https://www.konflikt.sk/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Oficiální web uvádí slovenskou punkrockovou skupinu založenou v dubnu 1990 pod názvem Azyl; později Konflikt A a od roku 1998 Konflikt. Uvádí alba Takí sme (1995), Mea culpa (1999), No return (2001), Sapere Aude (2006), Konfliktology (2008), Somnium (2011); také EP To protect and serve (2000), DVD Konfliktology 1990–2008 a singl Mŕtva planéta 3 (2014). Aktuální členové na stránce: Jury, Kristián, Tomax, Laco."
     }
   ],
   "field_verification": {
@@ -77,17 +129,15 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52",
-        "S47"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52",
-        "S47"
+        "S2"
       ]
     },
     "/city": {
@@ -105,17 +155,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52",
-        "S47"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52",
-        "S47"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -147,10 +195,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52",
-        "S47"
+        "S2"
       ]
     },
     "/sources": {
@@ -164,8 +211,10 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
