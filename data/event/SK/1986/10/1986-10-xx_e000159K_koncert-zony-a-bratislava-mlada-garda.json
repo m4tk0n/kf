@@ -7,7 +7,8 @@
   "city": "Bratislava",
   "venue_id": "v000068M",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000119B"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1986-10-xx, Bratislava, Mladá Garda. Akce Šanca 86; hosté Bez ladu a skladu a Bubu; archiv uvádí pouze říjen 1986."
+    },
+    {
+      "id": "S2",
+      "title": "Ověření doplněných účinkujících",
+      "publisher": "Zóna A – oficiální koncertní archiv / ověřená historie kapely",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_archive",
+      "notes": "Doplněn host Bez ladu a skladu (`b000119B`). Bubu je uvedeno v archivu, ale identita zatím není bezpečně ověřena; event proto zůstává bez `ok`."
     }
   ],
   "date_claims": [
@@ -73,15 +83,17 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -128,6 +140,13 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
