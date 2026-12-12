@@ -1,22 +1,45 @@
 {
   "id": "b000205H",
   "name": "Hlavní Jistič",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Česko",
+  "city": "Uherské Hradiště",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/hlavnijistic",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Punková kapela z Uherského Hradiště, založená v roce 2007. Hraje vlastní tvorbu na pomezí hardcoru a punku, kterou označuje jako brajgl punk. Profil Bandzone uvádí také novější skladby a singly z roku 2025.",
+  "rok-od": 2007,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Mediální tlaky",
+      "year": 2025,
+      "type": "single"
+    },
+    {
+      "title": "Jsem nasraný",
+      "year": 2025,
+      "type": "single"
+    },
+    {
+      "title": "Růžové brýle",
+      "year": 2025,
+      "type": "single"
+    },
+    {
+      "title": "Nepij nekuř",
+      "year": 2025,
+      "type": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S45",
@@ -35,6 +58,15 @@
       "accessed_at": "2026-12-09",
       "type": "event_poster",
       "notes": "Přímá URL obrazového souboru plakátu Night Punk 3. 9. 2022 v klubu Mír, Uherské Hradiště. Na plakátu je uvedena Načo Názov a další účinkující. Odkaz patří do event.url_plakat, nikoli do band.url_logo."
+    },
+    {
+      "id": "S2",
+      "title": "Hlavní jistič – profil kapely na Bandzone",
+      "publisher": "Hlavní jistič",
+      "url": "https://bandzone.cz/hlavnijistic",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkovou kapelu z Uherského Hradiště, založenou v roce 2007, s vlastní tvorbou na pomezí hardcoru a punku; sama svůj styl označuje jako brajgl punk. Profil obsahuje vydání/singly včetně Mediální tlaky, Jsem nasraný, Růžové brýle a Nepij nekuř (2025)."
     }
   ],
   "field_verification": {
@@ -50,24 +82,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S45",
-        "S46"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S45",
-        "S46"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S45",
-        "S46"
+        "S2"
       ]
     },
     "/urls": {
@@ -78,17 +107,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S45",
-        "S46"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S45",
-        "S46"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -120,10 +147,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S45",
-        "S46"
+        "S2"
       ]
     },
     "/sources": {
@@ -138,8 +164,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
