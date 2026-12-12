@@ -126,7 +126,7 @@ Předchozí tabulky uváděly, že v `band_ids` jsou jen dříve známá katalog
 - `b000592P` PSOH – Malešov/Polepy/Štětí; propojeno s oběma záznamy `e000634S`.
 - `b000593Z` Žabí Majer – propojeno s oběma záznamy `e000632S`.
 - `b000594M` Model 77 – Teplice; propojeno s oběma záznamy `e000632S`.
-- `b000595V` V.T.Marvin – propojeno s oběma záznamy `e000632S`.
+- `b000071V` V.T.Marvin – propojeno s oběma záznamy `e000632S`.
 - `b000596F` Funkce šroubu – Blatná; propojeno s oběma záznamy `e000632S`.
 - `b000597B` Barruth – Louny; propojeno s `e000639S`.
 - `b000598Z` Země na Kabel (Z.N.K.) – Kralupy nad Vltavou/Nelahozeves; propojeno s `e000636S`.
