@@ -1,15 +1,16 @@
 {
   "id": "e000063K",
-  "name": "Koncert Zóna A – Leoncavallo, Milano",
+  "name": "Koncert Zóna A a Zaita Babongo – Leoncavallo, Milano",
   "datum_od": "1990-05-12",
   "datum_do": "1990-05-12",
   "country": "IT",
   "city": "Milano",
   "venue_id": "v000018L",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000641Z"
   ],
-  "tour_id": null,
+  "tour_id": "t000004Z",
   "sources": [
     {
       "id": "S1",
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 12. 5. 1990, Milano, Leoncavallo; jako host je uvedena Zaita Babongo."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – história",
+      "publisher": "Zóna A (oficiální web / Bandzone)",
+      "url": "https://bandzone.cz/zonaa?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Kapela uvádí, že v květnu až prosinci 1990 odehrála své první zahraniční koncerty a absolvovala třídenní turné v Itálii."
     }
   ],
   "date_claims": [
@@ -81,8 +91,11 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/date_claims": {
       "verified": true,
@@ -118,6 +131,19 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
