@@ -1,0 +1,231 @@
+{
+  "id": "b000344N",
+  "name": "Nežfaleš",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Česko",
+  "city": "Praha",
+  "urls": {
+    "web": "https://www.nezfales.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punkrocková kapela založená v létě 2002 v Modřanech. První koncert odehrála 13. prosince 2002 v Grandhotelu v Řevnicích. Oficiální web uvádí současnou sestavu Radek (zpěv), Kráťa (kytara), Moucha (basa) a Petr (bicí), vedle ní také přehled bývalých členů a podrobnou diskografii.",
+  "rok-od": 2002,
+  "rok-do": null,
+  "prvni koncert": "2002-12-13",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Pozor na uchy!",
+      "year": 2003,
+      "type": "demo"
+    },
+    {
+      "title": "Prosek live",
+      "year": 2004,
+      "type": "live_album"
+    },
+    {
+      "title": "…Jak za války",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Není čas na hrdinství",
+      "year": 2006,
+      "type": "album"
+    },
+    {
+      "title": "Ber dokud dávám",
+      "year": 2008,
+      "type": "album"
+    },
+    {
+      "title": "Podtrženo/sečteno: výběr 2005–2007",
+      "year": 2009,
+      "type": "compilation"
+    },
+    {
+      "title": "Pár lacinejch triků",
+      "year": 2010,
+      "type": "album"
+    },
+    {
+      "title": "Každej klub i bar",
+      "year": 2012,
+      "type": "album"
+    },
+    {
+      "title": "SPS vs. Nežfaleš",
+      "year": 2014,
+      "type": "split"
+    },
+    {
+      "title": "Best of Cecek years 2008–2012",
+      "year": 2015,
+      "type": "compilation"
+    },
+    {
+      "title": "Zločin z vášně",
+      "year": 2017,
+      "type": "album"
+    },
+    {
+      "title": "Split Nežfaleš / Supertesla",
+      "year": 2018,
+      "type": "split"
+    },
+    {
+      "title": "Šminky padlejch královen",
+      "year": 2021,
+      "type": "album"
+    },
+    {
+      "title": "Dvě desítky let",
+      "year": 2022,
+      "type": "compilation"
+    },
+    {
+      "title": "…Jak za války / Není čas na hrdinství (retro reedice)",
+      "year": 2024,
+      "type": "reissue"
+    },
+    {
+      "title": "Dávka štěstí",
+      "year": 2026,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Nežfaleš“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Nežfaleš – oficiální historie kapely",
+      "publisher": "Nežfaleš",
+      "url": "https://www.nezfales.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální web uvádí pražskou punkrockovou kapelu založenou v létě 2002 v Modřanech. První koncert 13. 12. 2002 v Grandhotelu v Řevnicích. Aktuální sestava na webu: Radek (zpěv), Kráťa (kytara), Moucha (basa), Petr (bicí). Diskografie zahrnuje Pozor na uchy! (demo, 2003), Prosek live (2004), ...Jak za války (2005), Není čas na hrdinství (2006), Ber dokud dávám (2008), Pár lacinejch triků (2010), Každej klub i bar (2012), Zločin z vášně (2017), Šminky padlejch královen (2021), Dávka štěstí (2026) a další."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
