@@ -1,10 +1,7 @@
 {
   "id": "b000444A",
   "name": "Apple Juice",
-  "genres": [
-    "punk rock",
-    "punk big-beat"
-  ],
+  "genres": ["punk rock", "punk big-beat"],
   "country": "CZ",
   "city": "Praha",
   "urls": {
@@ -20,16 +17,8 @@
   "email": null,
   "url_logo": null,
   "diskografie": [
-    {
-      "title": "Apple Juice",
-      "year": 2003,
-      "type": "album"
-    },
-    {
-      "title": "Tenhlesong",
-      "year": 2004,
-      "type": "album"
-    }
+    {"rok": 2003, "nazev": "Apple Juice", "nosic": "album"},
+    {"rok": 2004, "nazev": "Tenhlesong", "nosic": "album"}
   ],
   "sources": [
     {
@@ -73,6 +62,12 @@
     "/prvni koncert": {"verified": false, "source_ids": []},
     "/email": {"verified": false, "source_ids": []},
     "/url_logo": {"verified": false, "source_ids": []},
-    "/diskografie": {"verified": true, "source_ids": ["S3"]}
+    "/diskografie": {"verified": true, "source_ids": ["S3"]},
+    "/diskografie/0/rok": {"verified": true, "source_ids": ["S3"]},
+    "/diskografie/0/nazev": {"verified": true, "source_ids": ["S3"]},
+    "/diskografie/0/nosic": {"verified": true, "source_ids": ["S3"]},
+    "/diskografie/1/rok": {"verified": true, "source_ids": ["S3"]},
+    "/diskografie/1/nazev": {"verified": true, "source_ids": ["S3"]},
+    "/diskografie/1/nosic": {"verified": true, "source_ids": ["S3"]}
   }
 }
