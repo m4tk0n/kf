@@ -1,8 +1,11 @@
 {
   "id": "b000226V",
   "name": "Vandali",
-  "genres": [],
-  "country": null,
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "Slovensko",
   "city": null,
   "urls": {
     "web": null,
@@ -10,8 +13,8 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Slovenská punková kapela, která podle rozhovoru PUNKGEN hrála přibližně od roku 2003; některé skladby vznikly už kolem roku 1999. Vznikla jako vedlejší projekt skupiny CAD. Název se krátce změnil z Vandali na Butt Spencer a poté se kapela vrátila k názvu Vandali. Sestava v rozhovoru z roku 2007: Pišta Vandal Wilson (zpěv, kytara), Basia Vandal Noiseovna (basa, občas zpěv) a Valer Vandal Tornad (bicí).",
+  "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -35,6 +38,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_lineup_archive",
       "notes": "Archivní festivalová stránka uvádí Hasiaci prístroj mezi účinkujícími 8. 7. 2006 v Elefant klubu v Martině. Line-up dále zahrnuje Absurdita, Atentat, Chov-hro-chov, Ježišovi Pivo Nelej, Kaktus, Maso, Nulove spojenie, N.V.Ú., Rozpor, Sitňan, Soukromey pozemek a Vandali."
+    },
+    {
+      "id": "S2",
+      "title": "Vandali – rozhovor na PUNKGEN",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/interview.php?with=vandali",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor z 1. 1. 2007 uvádí členy Pišta Vandal Wilson (zpěv/kytara), Basia Vandal Noiseovna (basa, občas zpěv) a Valer Vandal Tornad (bicí). Kapela hrála přibližně od roku 2003, některé písně vznikly už kolem 1999. Původně se jmenovala Vandali, krátce Butt Spencer, poté se vrátila k názvu Vandali. Vznikla jako vedlejší projekt skupiny CAD."
     }
   ],
   "field_verification": {
@@ -49,15 +61,15 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/city": {
@@ -73,15 +85,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-do": {
