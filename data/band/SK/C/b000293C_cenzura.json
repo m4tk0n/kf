@@ -1,0 +1,146 @@
+{
+  "id": "b000293C",
+  "name": "Cenzúra",
+  "genres": [
+    "Oi! punk"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
+  "urls": {
+    "web": "http://www.cenzuraband.szm.sk",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská Oi! punková kapela založená 6. června 2000. Punk.cz uvádí první koncert v roce 2001 v Labyrint Pube v Bratislavě a sestavu Roman (kytara, zpěv), Neupi (basa), Andrej (bicí), Zelo (harmonika, kytara, zpěv, klávesy) a Pista (zpěv).",
+  "rok-od": 2000,
+  "rok-do": null,
+  "prvni koncert": "2001",
+  "email": "cenzura@atlas.sk",
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S62",
+      "title": "ŠHT – koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí Cenzúru jako účinkující na Sitňan festu 11. 8. 2007 v Revištském Podzámčí."
+    },
+    {
+      "id": "S63",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí Cenzúru v line-upu Punk Islandu v Dohrohošti 18.–19. 7. 2008 a koncertu 14. 3. 2008 v KD Podlavice, Banská Bystrica."
+    },
+    {
+      "id": "S2",
+      "title": "Cenzúra – profil kapely na Punk.cz",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5144",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Punk.cz uvádí bratislavskou Oi! punkovou kapelu založenou 6. 6. 2000, první koncert v roce 2001 v Labyrint Pube v Bratislavě. Profil uvádí sestavu Roman (kytara/zpěv), Neupi (basa), Andrej (bicí), Zelo (harmonika/kytara/zpěv/klávesy), Pista (zpěv) a e-mail cenzura@atlas.sk."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S62",
+        "S63"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
