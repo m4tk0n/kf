@@ -9,7 +9,8 @@
   "band_ids": [
     "b000070A",
     "b000111Z",
-    "b000240V"
+    "b000240V",
+    "b000768B"
   ],
   "tour_id": "t000004A",
   "sources": [
@@ -87,7 +88,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -106,19 +108,29 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
