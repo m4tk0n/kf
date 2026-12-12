@@ -75,3 +75,11 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - Další na řadě: `e000002P`.
 
 - `e000002P` – prověřen event „Premiéra Hrdinů nové fronty – přehlídka punkových skupin ve Zborné“ (2. 11. 1985). HNF (`b000001H`) potvrzují iDNES a Česká televize; ČT u dochovaného audia „Zborná 1985“ výslovně uvádí koncert několika skupin, mj. HNF, ale další účinkující nejmenuje. Vyhledání dalších dobových a archivních pramenů zatím nepřineslo spolehlivý kompletní program. `band_ids` proto zůstává neúplné a event **není označen jako ok**. V rekurzivním stromu je pouze jeden soubor s ID `e000002P`, duplicita nenalezena.
+
+
+## Pokračování opravy eventů v okolí ID 140 – 12. 12. 2026
+
+- `e000140K` – opraven chybějící účinkující Šanov I (`b000008S`); původně byl v `band_ids` pouze headliner Zóna A. Doplněna vazba a ověřovací metadata podle oficiálního archivu Zóny A, který výslovně uvádí hosty Šanov I. V `event_oprava.json` označeno `ok`.
+- `e000141K` – lineup Zóna A (`b000022Z`), Tři sestry (`b000013T`), Šanov 1 (`b000008S`), Aku-Aku (`b000109A`) a Rozmazané děti (`b000145R`) odpovídá uvedeným zdrojům. Paměť národa dokládá Sokolovnu v Bohdanči, ale v katalogu zatím nebyl nalezen odpovídající profil venue; proto zatím neoznačeno `ok`.
+- `e000142K` – lineup Zóna A (`b000022Z`) a Progres 2 (`b000139P`) je již správně uložen podle oficiálního archivu Zóny A. V `event_oprava.json` označeno `ok`.
+
