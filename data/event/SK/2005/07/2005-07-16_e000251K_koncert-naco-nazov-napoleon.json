@@ -1,6 +1,6 @@
 {
   "id": "e000251K",
-  "name": "Koncert Načo Názov – Napoleon",
+  "name": "Načo Názov, Stres – Napoleon",
   "datum_od": "2005-07-16",
   "datum_do": "2005-07-16",
   "country": "SK",
@@ -13,15 +13,6 @@
   "tour_id": null,
   "url_plakat": null,
   "sources": [
-    {
-      "id": "S56",
-      "title": "PUNKGEN – koncerty 2005",
-      "publisher": "PUNKGEN",
-      "url": "https://punkgen.sk/koncerty.php?year=2005",
-      "accessed_at": "2026-12-09",
-      "type": "concert_archive",
-      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 16. 7. 2005 ve Zlatých Moravcích (Napoleon), 14. 9. 2005 v Košicích (Collosseum) a 8. 10. 2005 v Dolném Kubíně (Tata pub), včetně dalších účinkujících."
-    },
     {
       "id": "S2",
       "title": "Punkgen – koncerty 2005",
@@ -37,9 +28,9 @@
       "date": "2005-07-16",
       "precision": "day",
       "source_ids": [
-        "S56"
+        "S2"
       ],
-      "notes": "PUNKGEN uvádí Načo Názov a Stres v klubu Napoleon. Přesný čas není uveden."
+      "notes": "Punkgen uvádí 16. 7. 2005 ve Zlatých Moravcích v klubu Napoleon kapely Načo Názov a Stres. Přesný čas není uveden."
     }
   ],
   "field_verification": {
@@ -50,19 +41,19 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/country": {
@@ -100,7 +91,7 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -118,25 +109,25 @@
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     }
   }
