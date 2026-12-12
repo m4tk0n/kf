@@ -1,0 +1,133 @@
+{
+  "id": "b000962P",
+  "name": "111. Pivní peruť",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punkrocková kapela. Vystupuje s vlastním repertoárem; Bandzone uvádí skladby jako Karel, Alkoholická a Peklo a ráj.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "111. Pivní peruť – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/111pivniperut?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí punk-rockový žánr, Prahu, členy a vlastní repertoár."
+    },
+    {
+      "id": "S2",
+      "title": "Zatrest Fest vol. 4",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/548922-olomouc-chomoutov-u-olomouce-fotbalove-hriste-tj-sokol-zatrest-fest-vol-4",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Potvrzuje účast 111. Pivní peruti na punkovém festivalu 21. 6. 2025."
+    },
+    {
+      "id": "S3",
+      "title": "111. Pivní peruť – koncertní profil",
+      "publisher": "Klub 007 Strahov",
+      "url": "https://klub007strahov.cz/program/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pořadatel uvádí kapelu v programu ska/punk večera a označuje její koncert za punkový."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
