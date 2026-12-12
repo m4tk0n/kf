@@ -1,16 +1,18 @@
 {
   "id": "b000312C",
   "name": "Cliftons",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Spišská Nová Ves",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/cliftons",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN: 7. 4. 2012 v Jazz rock café, Bardejov. Původ, sestava a diskografie zatím nejsou ověřeny.",
+  "description": "Punková kapela ze Spišské Nové Vsi. Profil Bandzone uvádí sestavu Stephan (bicí, doprovodný zpěv), Ogy (kytara, doprovodný zpěv), Simon (basa, doprovodný zpěv) a Palino (zpěv). V repertoáru jsou skladby z nahrávek Zatnime päsť! a ...a iný nebudem!.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí kapelu Cliftons v programu 7. 4. 2012 v Jazz rock café, Bardejov."
+    },
+    {
+      "id": "S2",
+      "title": "Cliftons – profil kapely na Bandzone",
+      "publisher": "Cliftons",
+      "url": "https://bandzone.cz/cliftons?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone označuje Cliftons jako punkovou kapelu ze Spišské Nové Vsi. Uvádí členy Stephan (bicí/doprovodný zpěv), Ogy (kytara/doprovodný zpěv), Simon (basa/doprovodný zpěv) a Palino (zpěv); zveřejněné skladby pocházejí mimo jiné z nahrávek Zatnime päsť! a ...a iný nebudem!."
     }
   ],
   "field_verification": {
@@ -40,16 +51,22 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -58,7 +75,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S74"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -89,6 +106,12 @@
       "verified": true,
       "source_ids": [
         "S74"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
