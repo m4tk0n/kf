@@ -312,6 +312,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí punkrockovou skupinu ze Žiaru nad Hronom, založenou v roce 1992. Starší diskografie z Hudební skupiny: IV. cenová (1994), Každému, čo jeho je (1997), Horská liga (1999), Pevne veríme (2002), Nemravné závislosti (2004). Bandzone eviduje singly a nahrávky 2008–2020: VÚBéčka, Diagnoza smäd, Ukáž bobra, O nás, Veci čo sa nedejú, Nevolník, Prečo chlap, Pogo, 2013 singles Nestíham, Buď fit, Kanál boy, Moja mánia, dále Som aký som, O nás dva, Dr. Paster, Podľa zvyku, Stratená generácia, Niekto, Kolotoč, Dynamit a Jubilejná."
+    },
+    {
+      "id": "S37",
+      "title": "Sitňan – profil a diskografie na Hudební skupiny.cz",
+      "publisher": "Hudební skupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/sitnan",
+      "accessed_at": "2026-12-12",
+      "type": "music_reference_discography",
+      "notes": "Profil uvádí vznik v roce 1992 v Žiaru nad Hronom, první demo IV. cenová nahrané v roce 1995 ve studiu v Lučenci a diskografii: IV. Cenová (1994), Každému, čo jeho je (1997), Horská liga (1999), Pevne veríme (2002), Nemravné závislosti (2004)."
     }
   ],
   "field_verification": {
@@ -328,22 +337,19 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S24"
+        "S36"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S24"
+        "S36"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S24"
+        "S36"
       ]
     },
     "/urls": {
@@ -353,15 +359,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S24"
+        "S36"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S24"
+        "S36"
       ]
     },
     "/rok-do": {
@@ -387,8 +391,8 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S24"
+        "S36",
+        "S37"
       ]
     },
     "/sources": {
@@ -512,8 +516,7 @@
     "/urls/bandzone": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S24"
+        "S36"
       ]
     }
   }
