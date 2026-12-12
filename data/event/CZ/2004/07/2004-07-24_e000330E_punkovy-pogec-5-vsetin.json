@@ -7,7 +7,11 @@
   "city": "Vsetín",
   "venue_id": null,
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000240V",
+    "b000411K",
+    "b000270S",
+    "b000281B"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +23,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv uvádí 24. 7. 2004, Vsetín – Sandrik, Punkový pogec č. 5; mezi účinkujícími Vysoké napětí, Kohout plaší smrt, Sitňan (SK), Aqua Silentia a Bessar Unggas. Identifikace Aqua Silentia s Aqva Silentia vychází z kontextu kapely."
+    },
+    {
+      "id": "S2",
+      "title": "Kapelní koncertní archiv",
+      "publisher": "Punk Floid – archiv koncertů 2004",
+      "url": "https://punkfloid.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_or_label_archive",
+      "notes": "Archiv Punk Floid uvádí 24. 7. 2004 na Punkovém Pogeci č. 5 ve Vsetíně kompletní pětici: Vysoké Napětí, Kohout plaší smrt, Sitňan, Aqva Silentia a Bessare Ungas."
     }
   ],
   "date_claims": [
@@ -71,9 +84,9 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -84,6 +97,36 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
