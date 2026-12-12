@@ -1,0 +1,126 @@
+{
+  "id": "b000639R",
+  "name": "Rio",
+  "genres": [],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká skupina vedená Otou Kottem, doložená na festivalu v Meziříčí 11. srpna 1984. Další biografické údaje, sestava a samostatná diskografie zatím nejsou v dostupných pramenech spolehlivě doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pro pamětníky: Punk Made In Czechoslovakia? 2. díl",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=9696",
+      "accessed_at": "2026-12-12",
+      "type": "historical_interview",
+      "notes": "Plexis uvádí mezi účinkujícími festivalu 11. 8. 1984 v Českém Meziříčí kapely Rio, Frou Frou a Visací zámek."
+    },
+    {
+      "id": "S2",
+      "title": "Nátěrová Hmota – vzpomínka na koncerty roku 1984",
+      "publisher": "Zdeněk Fikar / Vimeo",
+      "url": "https://vimeo.com/1006256487",
+      "accessed_at": "2026-12-12",
+      "type": "historical_reminiscence",
+      "notes": "Identifikuje skupinu jako RIO Oty Kotta a uvádí ji mezi kapelami, které 11. 8. 1984 hrály v Českém Meziříčí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
