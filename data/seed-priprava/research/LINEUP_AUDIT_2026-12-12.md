@@ -147,3 +147,7 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000191P` – první koncert 4 Promile; doplněni Thonax a Kabát, místo konání není v dostupných zdrojích identifikováno; bez `ok`.
 - `e000195C` – Cela pro Klárku + Plexis, Volenice; lineup potvrzen, ale zdroj neuvádí konkrétní venue; bez `ok`.
 - `e000197C` – Cela pro Klárku, Volyně; lineup potvrzen, ale zdroj neuvádí konkrétní venue; bez `ok`.
+
+- Kontrola konzistence trackeru: `e000147K`, `e000153K`, `e000166K` a `e000168K` jsou soutěžní přehlídky politické písně; dostupný archiv neprokazuje úplné programy (u `e000168K` navíc uvádí další neuvedené účinkující), proto byly chybně připojené značky `ok` odebrány.
+- `e000159K` – potvrzen host Bubu a existuje minimální profil `b000655B`; event zůstává `ok` jako kompletní seznam archivem jmenovaných účinkujících, další biografická identifikace Bubu je samostatně neověřená.
+- `e000191P`, `e000195C` a `e000197C` – značky `ok` odebrány, protože u těchto záznamů zatím není doložen konkrétní venue profil; lineups jsou ověřené, venue zůstává neidentifikované.
