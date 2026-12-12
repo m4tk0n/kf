@@ -478,3 +478,11 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Ověřeny koncertní archivy Nežfaleš/P.U.M. a oba dobové fotoreporty iREPORT: první den (https://www.ireport.cz/ciro-fest-2018-punk-cira-a-skvele-pocasi) a druhý den (https://www.ireport.cz/fotoreporty/ciro-fest-2018-cira-a-skvele-pocasi-podruhe).
 - Druhý den 22. 4. 2018 iREPORT výslovně jmenuje Apple Juice, Tragedis, Rozpor, Muerti, P.U.M. a Plexis. Pět kapel už v eventu bylo; doplněn chybějící Tragedis (b000486T) pod existujícím profilem.
 - Potvrzen interval 20.–22. 4. 2018 a venue Modrá Vopice. Aktuální lineup má 16 identifikovaných kapel, ale archiv Nežfaleš/P.U.M. stále výslovně uvádí dalších deset nejmenovaných kapel. Event zůstává bez ok; žádná z těchto deseti se nesmí domýšlet.
+
+
+### Opětovná kontrola eventu e000235P – Punkáči deťom 2022
+
+- Znovu přečten oficiální program pořadatele (https://www.inviton.eu/e-11976/festival-punkaci-detom-2022): potvrzuje 24.–27. 8. 2022, letiště Trenčín, 52 jmenovaných interpretů a současně uvádí „a další“ a téměř 70 účinkujících. Datum i venue jsou nyní ověřeny přímo pořadatelem.
+- Zkontrolován seznam Darkzin (https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2022/). Doplněn chybějící Pentagramček (b000696P) pod již existujícím profilem. Aktuální lineup obsahuje 57 identifikovaných kapel: 52 jmen z oficiálního programu a další jména doložená GoOut/Darkzin.
+- The Adicts zůstávají správně vynecháni, protože Darkzin je uvádí jako odpadlou kapelu. Organizátor přesto uvádí téměř 70 interpretů; nejméně několik jmen tedy stále chybí. Event zůstává bez ok.
+- Aktualizován také profil venue v000098L Letiště Trenčín o přímý zdroj pořadatele.
