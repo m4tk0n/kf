@@ -1,22 +1,35 @@
 {
   "id": "b000300N",
   "name": "Nad Vecou",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Čadca",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/nadvecou",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující s Načo Názov a Proti srsti 23. 3. 2013 v Banské Bystrici. Samostatná identita, původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Punkrocková kapela z Čadce, jejíž členové se začali dávat dohromady v létě 2009. Bandzone popisuje původní sestavu Mišo Mlakyta (zpěv), Paťo Kubištel/Patreas (kytara), Lubo/Blinkoo (kytara, vokály) a Braňo Truchlík (bicí); pozdější sestavu tvořili Trojan69 (zpěv, kytara), Patreas (kytara), Marek (basa) a Voicer (bicí). Profil dokládá skladby z alba PunkOi!-united (2011) a demo Amerika (2013).",
+  "rok-od": 2009,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "PunkOi!-united",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Amerika",
+      "year": 2013,
+      "type": "demo"
+    }
+  ],
   "sources": [
     {
       "id": "S70",
@@ -26,6 +39,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 23. 3. 2013 v klubu Kaktus v Banské Bystrici Načo Názov, Proti srsti a Nad Vecou. Dále 28. 3. 2013 ve Smerru v Žilině Načo Názov, Pelikanos a Odpal Prerum; a 20. 4. 2013 v bratislavském Randalu Načo Názov, Odpal a Prerum. Zrušený koncert v Košicích 15. 3. 2013 je v archivu výslovně označen jako zrušený a není zahrnut mezi odehrané akce."
+    },
+    {
+      "id": "S2",
+      "title": "Nad Vecou – profil kapely na Bandzone",
+      "publisher": "Nad Vecou",
+      "url": "https://bandzone.cz/nadvecou?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkrockovou kapelu z Čadce, jejíž členové se začali dávat dohromady v létě 2009. Historie popisuje původní sestavu Mišo Mlakyta (zpěv), Paťo Kubištel/Patreas (kytara), Lubo/Blinkoo (kytara, vokály), Braňo Truchlík (bicí); pozdější sestava Trojan69 (zpěv/kytara), Patreas (kytara), Marek (basa), Voicer (bicí). Profil uvádí skladby z alba PunkOi!-united (2011) a demo Amerika (2013)."
     }
   ],
   "field_verification": {
@@ -40,16 +62,22 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -58,12 +86,14 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S70"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -82,13 +112,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S70"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
