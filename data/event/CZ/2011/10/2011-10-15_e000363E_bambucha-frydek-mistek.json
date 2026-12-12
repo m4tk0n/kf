@@ -7,7 +7,9 @@
   "city": "Frýdek-Místek",
   "venue_id": null,
   "band_ids": [
-    "b000334M"
+    "b000600T",
+    "b000334M",
+    "b000606L"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +21,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv uvádí koncert v Bambucha ve Frýdku-Místku a účinkující Trochumoc, Mletý Standard a Líheň. Přesná identita/adresa prostoru není doložena."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard – oficiální archiv",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Mletého Standardu uvádí kompletní trojici Bambucha: Trochumoc, Mletý Standard a Líheň."
     }
   ],
   "date_claims": [
@@ -73,7 +84,25 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
