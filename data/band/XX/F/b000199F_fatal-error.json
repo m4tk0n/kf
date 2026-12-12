@@ -1,22 +1,35 @@
 {
   "id": "b000199F",
   "name": "Fatal Error",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Holíč",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/errorholic",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Punkrocková kapela z Holíče, založená v roce 2004 pod původním názvem U.V.N. Později působila jako Fatal Error a v roce 2006 ukončila činnost. Bandzone uvádí album Nikto nič netuší a demo Unter Vogel Nachmitag.",
+  "rok-od": 2004,
+  "rok-do": 2006,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Unter Vogel Nachmitag",
+      "year": null,
+      "type": "demo"
+    },
+    {
+      "title": "Nikto nič netuší",
+      "year": null,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S35",
@@ -26,6 +39,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    },
+    {
+      "id": "S2",
+      "title": "Error (Holíč) / Fatal Error – profil kapely na Bandzone",
+      "publisher": "Error (Holíč)",
+      "url": "https://bandzone.cz/errorholic",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkrockovou kapelu z Holíče, založenou v roce 2004 pod názvem U.V.N., později působící jako Fatal Error. V roce 2006 ukončila činnost. Nahrávky zahrnují album Nikto nič netuší a demo Unter Vogel Nachmitag; profil zveřejňuje také skladby z roku 2008."
     }
   ],
   "field_verification": {
@@ -40,21 +62,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,21 +86,21 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2"
       ]
     },
     "/rok-do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2"
       ]
     },
     "/prvni koncert": {
@@ -100,9 +122,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2"
       ]
     },
     "/sources": {
@@ -116,8 +138,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
