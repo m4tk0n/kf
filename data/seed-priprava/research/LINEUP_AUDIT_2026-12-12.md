@@ -573,3 +573,11 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - Archiv Vysokého Napětí potvrzuje 26. 6. 2010 Brněnec fest s Aqva Silentia, Vision Days, Vysokým Napětím a dalšími. Další kapely ani přesné místo v obci nejsou pojmenovány; příznak úplnosti /band_ids zůstává false.
 - Odstraněn duplicitní zdroj S2 se stejnou URL jako S1. Event bez ok.
+
+
+### Rozšíření lineupu e000342E – Sweetsen fest 008, Frýdek-Místek
+
+- Nalezen podrobný oficiální program v červnovém Zpravodaji města (https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12). K dosavadním 17 kapelám doplněni Hanka/Hana Kopřivová, Chvilka poezie, Koistinen a Slepí Křováci; Slepí Křováci používají existující profil b000880S. Doplněn také hip-hopový projekt Silezja Unja.
+- Na Stoun Stage doplněni Khomator, Sektor III, Turt, Paya, Fatal Error, Kenta/KattyGyal Kenta a Gabriell Money. Kenta je propojena s profilem KattyGyal Kenta; Silezja Unja je jeden projekt, i když se v programu objevuje na obou scénách.
+- Doplněno všech osm pojmenovaných DJs/MCs: DJ Burchak, DJ Daniell, DJ Lowa, DJ Wenca, DJ Smario, DJ Pickfick, DJ Wenia a MC Corehard. Pro interprety bez dalších biografických pramenů byly založeny minimální profily s neznámými údaji ponechanými jako null.
+- Celkem je nyní propojeno 37 unikátních jmen. Pořadatel uvádí „na 40 kapel a DJs“, proto lineup zůstává označen jako neúplný; několik dalších účinkujících může být nejmenovaných. Opraven duplicitní zdroj S2 a doplněn oficiální zdroj S3.
