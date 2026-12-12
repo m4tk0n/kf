@@ -1,0 +1,160 @@
+{
+  "id": "b000363S",
+  "name": "Slovanský kríž",
+  "genres": [
+    "punk",
+    "folk",
+    "bigbeat",
+    "rock",
+    "metal"
+  ],
+  "country": "Slovensko",
+  "city": "Zvolen",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská undergroundová skupina ze Zvolena, oficiálně založená v roce 2009. Její hudbu nelze jednoznačně zařadit; kombinuje punk, folk, bigbeat, rock a metal. První album Podsvetie vyšlo v roce 2012. Na nahrávání zakladateli a zpěvákovi Rasťovi pomohli hosté z kapel Náhodní známi a Mäso.",
+  "rok-od": 2009,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Podsvetie",
+      "year": 2012,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Slovanský kríž“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Slovanský kríž – recenze alba Podsvetie",
+      "publisher": "Metalmania-Magazín",
+      "url": "https://www.metalmania-magazin.eu/2012/05/10/slovansky-kriz-podsvetie/",
+      "accessed_at": "2026-12-12",
+      "type": "album_review_and_band_biography",
+      "notes": "Článek z 10. 5. 2012 uvádí Slovanský kríž jako slovenskou undergroundovou skupinu ze Zvolena, oficiálně vzniklou v roce 2009. Styl nelze přesně zařadit; kombinuje punk, folk, bigbeat, rock a metal. První album Podsvetie vyšlo v roce 2012; na nahrávání zakladateli a zpěvákovi Rasťovi pomohli hosté z Náhodných známych a Mäso."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
