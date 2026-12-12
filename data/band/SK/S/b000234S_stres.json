@@ -1,0 +1,124 @@
+{
+  "id": "b000234S",
+  "name": "Stres",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Zlaté Moravce",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková skupina Stres spojená se Zlatými Moravcemi. Profil navazující kapely ZtreZ uvádí, že Stres vznikl 28. dubna 2001; původní sestavu tvořili Tibor (kytara a zpěv), Zetoon (basa a vokál) a Potkan (bicí). Koncertní archiv PUNKGEN zachycuje kapelu Stres v programu v Zlatých Moravcích v roce 2005.",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S56",
+      "title": "PUNKGEN – koncerty 2005",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 16. 7. 2005 ve Zlatých Moravcích (Napoleon), 14. 9. 2005 v Košicích (Collosseum) a 8. 10. 2005 v Dolném Kubíně (Tata pub), včetně dalších účinkujících."
+    },
+    {
+      "id": "S1",
+      "title": "ZtreZ – profil a historie předchozí kapely Stres",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/ztrez?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile_and_predecessor_history",
+      "notes": "Profil uvádí, že STRES vznikl 28. 4. 2001; zakládající sestava Tibor (kytara/zpěv), Zetoon (basa/vokál) a Potkan (bicí). Profil ZtreZ uvádí Zlaté Moravce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S56"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S56"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S56"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S56"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S56"
+      ]
+    }
+  }
+}
