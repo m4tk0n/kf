@@ -1,22 +1,46 @@
 {
   "id": "b000340R",
   "name": "Ranná nevoľnosť",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "rock",
+    "metalcore"
+  ],
+  "country": "Slovensko",
+  "city": "Nitra",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/rannanevolnost",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Ranná nevoľnosť“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Nitrianská rock/metalcore kapela, která podle Hudba.sk vznikla přibližně v roce 2008. Bandzone uvádí sestavu Miro Ružička (basa, zpěv), Juraj Štefánik (kytara, vokály), Martin Daru (kytara) a Róbert Tóth (bicí). Album Stratený v čase vyšlo v roce 2014; profil obsahuje také starší singly a skladbu Už dávno mám (2016).",
+  "rok-od": 2008,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Ranná Nevoľnosť – Viem",
+      "year": 2012,
+      "type": "single"
+    },
+    {
+      "title": "Ranná Nevoľnosť – Na dosah",
+      "year": 2013,
+      "type": "single"
+    },
+    {
+      "title": "Stratený v čase",
+      "year": 2014,
+      "type": "album"
+    },
+    {
+      "title": "Už dávno mám",
+      "year": 2016,
+      "type": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +50,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Ranná nevoľnosť“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Ranná Nevoľnosť – profil kapely na Bandzone",
+      "publisher": "Ranná Nevoľnosť",
+      "url": "https://bandzone.cz/rannanevolnost?at=dashboard",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí nitrianskou rock/metalcore kapelu a sestavu Miro Ružička (basa/zpěv), Juraj Štefánik (kytara/vokály), Martin Daru (kytara), Róbert Tóth (bicí). Vydání: Stratený v čase (2014), Už dávno mám (2016), starší singly 2012–2013. Hudba.sk uvádí vznik kolem roku 2008."
     }
   ],
   "field_verification": {
@@ -40,21 +73,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +97,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +133,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -118,9 +151,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
