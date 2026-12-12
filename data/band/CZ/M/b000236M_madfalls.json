@@ -1,0 +1,162 @@
+{
+  "id": "b000236M",
+  "name": "Madfalls",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Česko",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/madfalls",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela z Frýdku-Místku, založená v zimě 2005 původně pod názvem Last Star Motion. Vydala alba Catch This! (2008) a Love Inspires, Death Solves (2010), následovaná singly v češtině od roku 2012.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Catch This!",
+      "year": 2008,
+      "type": "album"
+    },
+    {
+      "title": "Love Inspires, Death Solves",
+      "year": 2010,
+      "type": "album"
+    },
+    {
+      "title": "Jeden z nás",
+      "year": 2012,
+      "type": "single"
+    },
+    {
+      "title": "Nedokončená",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Hip Hop song",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Začni žít",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "MADŠLÁGR",
+      "year": 2015,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S58",
+      "title": "Zpravodaj Rady města Frýdku-Místku – duben 2009, program klubu Stoun",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-4-2009.pdf#page=15",
+      "accessed_at": "2026-12-09",
+      "type": "venue_program",
+      "notes": "Městský zpravodaj uvádí program Hudebního klubu Stoun na 1. 5. 2009: Punkrock Night, Madfalls, NSOS, Criminal Colecti-on a Načo Názov (SK). Uvádí adresu Jiřího z Poděbrad 3109 a začátek koncertů ve 21:00."
+    },
+    {
+      "id": "S2",
+      "title": "Madfalls – profil kapely na Bandzone",
+      "publisher": "Madfalls",
+      "url": "https://bandzone.cz/madfalls",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkrockovou kapelu z Frýdku-Místku, vznik v zimě 2005 pod názvem Last Star Motion. Alba Catch This! (2008) a Love Inspires, Death Solves (2010), v roce 2012 české singly; profil uvádí další singly v letech 2014–2015."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
