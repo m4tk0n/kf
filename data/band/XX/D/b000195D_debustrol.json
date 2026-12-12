@@ -1,9 +1,11 @@
 {
   "id": "b000195D",
   "name": "Debustrol",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "thrash metal"
+  ],
+  "country": "Česko",
+  "city": "Mladá Boleslav",
   "urls": {
     "web": null,
     "bandzone": null,
@@ -11,7 +13,7 @@
     "spotify": null
   },
   "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "rok-od": 1986,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "Debustrol – profil kapely",
+      "publisher": "Encyclopaedia Metallum / Česká televize",
+      "url": "https://www.metal-archives.com/bands/Debustrol/10335",
+      "accessed_at": "2026-12-12",
+      "type": "music_database",
+      "notes": "Encyclopaedia Metallum uvádí country of origin Czechia, lokaci Mladá Boleslav a vznik 1986; Česká televize nezávisle popisuje vznik v Mladé Boleslavi v prosinci 1986."
     }
   ],
   "field_verification": {
@@ -40,21 +51,24 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S54",
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S54",
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S54",
+        "S2"
       ]
     },
     "/urls": {
@@ -70,9 +84,10 @@
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S54",
+        "S2"
       ]
     },
     "/rok-do": {
@@ -108,7 +123,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S54",
+        "S2"
       ]
     },
     "/urls/web": {
