@@ -1,6 +1,6 @@
 {
   "id": "e000216K",
-  "name": "Koncert Načo Názov – XXX klub",
+  "name": "Koncert Totální nasazení, Načo Názov, Ilegality a S.N.T.! – Púchov, XXX klub",
   "datum_od": "2006-05-13",
   "datum_do": "2006-05-13",
   "country": "SK",
@@ -8,8 +8,9 @@
   "venue_id": "v000095X",
   "band_ids": [
     "b000080T",
-    "b000221S",
-    "b000208I"
+    "b000069N",
+    "b000208I",
+    "b000221S"
   ],
   "tour_id": null,
   "sources": [
@@ -20,7 +21,7 @@
       "url": "https://totaci.cz/koncerty",
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
-      "notes": "Archiv kapely uvádí 13. 5. 2006 Púchov, XXX klub; společně s Načo Názov, Ilegality a S.N.T.!."
+      "notes": "Oficiální archiv Totálního nasazení uvádí 13. 5. 2006 Púchov, XXX klub a mezi dalšími účinkujícími Načo Názov, Ilegality a S.N.T.!; samotné Totální nasazení je hlavním interpretem záznamu."
     },
     {
       "id": "S2",
@@ -29,7 +30,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2006",
       "accessed_at": "2026-12-12",
       "type": "contemporary_punk_concert_archive",
-      "notes": "Punkgen uvádí 13. 5. 2006 v Púchově v klubu XXX kapely Totální nasazení, SNT a Ilegality. Původní vazba Načo Názov byla chybná a byla nahrazena Totálním nasazením."
+      "notes": "Punkgen uvádí 13. 5. 2006 v Púchově v klubu XXX kapely Totální nasazení, SNT a Ilegality. Načo Názov ve svém výčtu neuvádí; jeho účast však potvrzuje oficiální archiv Totálního nasazení. Kombinací obou pramenů je doložen čtyřkapelový lineup."
     }
   ],
   "date_claims": [
@@ -50,19 +51,22 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S36"
+        "S36",
+        "S2"
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S36"
+        "S36",
+        "S2"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S36"
+        "S36",
+        "S2"
       ]
     },
     "/country": {
@@ -86,6 +90,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
+        "S36",
         "S2"
       ]
     },
@@ -94,26 +99,29 @@
       "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S36"
+        "S36",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
+        "S36",
         "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S36"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
+        "S36",
         "S2"
       ]
     },
@@ -139,6 +147,13 @@
       "verified": true,
       "source_ids": [
         "S36"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S36",
+        "S2"
       ]
     }
   }
