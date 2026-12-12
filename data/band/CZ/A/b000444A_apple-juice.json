@@ -1,0 +1,78 @@
+{
+  "id": "b000444A",
+  "name": "Apple Juice",
+  "genres": [
+    "punk rock",
+    "punk big-beat"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": "http://www.applejuice.cz",
+    "bandzone": "https://bandzone.cz/applejuice",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punková skupina spojená s Dušanem Léblem a dalšími bývalými členy Plexis. Punk.cz uvádí založení v roce 1999, zatímco Bandzone a Český rozhlas datují vznik do roku 2001; rok založení proto zůstává sporný a není nastaven jako jediná ověřená hodnota. Český rozhlas uvádí původní zakladatelské spojení Dušana Lébla a bubeníka Martina Švece a alba Apple Juice (2003) a Tenhlesong (2004).",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Apple Juice",
+      "year": 2003,
+      "type": "album"
+    },
+    {
+      "title": "Tenhlesong",
+      "year": 2004,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Apple Juice – oficiální profil kapely na Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/applejuice",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí pražskou punkovou kapelu, vznik v roce 2001, spojení zakladatelů s Plexis a žánrové zařazení punk/big-beat."
+    },
+    {
+      "id": "S2",
+      "title": "Apple Juice",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5103",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí město Praha, punk-rockové zaměření a rok založení 1999; popisuje založení Dušanem Léblem a Martinem Švecem z Plexis a následný vývoj sestavy."
+    },
+    {
+      "id": "S3",
+      "title": "Apple Juice slavili 5 let kapely",
+      "publisher": "Český rozhlas – Radio Wave",
+      "url": "https://wave.rozhlas.cz/apple-juice-slavili-5-let-kapely-5299083",
+      "accessed_at": "2026-12-12",
+      "type": "radio_interview",
+      "notes": "Pořad z 26. 10. 2006 uvádí páté výročí kapely, vznik v roce 2001, zakladatele Dušana Lébla a Martina Švece a alba Apple Juice (2003) a Tenhlesong (2004)."
+    }
+  ],
+  "field_verification": {
+    "/id": {"verified": true, "source_ids": []},
+    "/name": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
+    "/genres": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/country": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/city": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/urls": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/description": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
+    "/rok-od": {"verified": false, "source_ids": ["S1", "S2", "S3"]},
+    "/rok-do": {"verified": false, "source_ids": []},
+    "/prvni koncert": {"verified": false, "source_ids": []},
+    "/email": {"verified": false, "source_ids": []},
+    "/url_logo": {"verified": false, "source_ids": []},
+    "/diskografie": {"verified": true, "source_ids": ["S3"]}
+  }
+}
