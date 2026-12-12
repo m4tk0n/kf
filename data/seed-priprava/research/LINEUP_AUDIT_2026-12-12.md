@@ -605,3 +605,11 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - Vlastní archiv Mletého Standardu potvrzuje 28. 6. 2012 ve 20:00 vystoupení na scéně „Šapitó Pavlač“. Katalog Muzikus potvrzuje termín festivalu 28.–30. 6. 2012.
 - Šapitó Pavlač je zatím doloženo pouze jako název scény/tentu, nikoli jako samostatná budova nebo přesná adresa; venue_id zůstává null. Další účinkující na této scéně nejsou ověřeni, proto /band_ids není úplné a event bez ok.
+
+
+### Oprava eventu e000369E – Sweetsen fest 007, Frýdek-Místek
+
+- Opraven zásadní chybný měsíc v eventu: Mletý Standard ve vlastním archivu uvádí 30. 7. 2007, ale oficiální program města, oficiální archiv Kajkery, Tomáš Kočko a Muzikus jednoznačně potvrzují konání Sweetsen festu 007 ve dnech 29.–30. 6. 2007 na stadionu TJ Slezan. Datum v archivu Mletého Standardu je zaznamenáno jako rozpor/pravděpodobný překlep; přesný den jeho vystoupení není znám.
+- Event přesunut z července do června, opraveny datum 29.–30. 6. 2007 a venue v000157S (stadion TJ Slezan). Název sjednocen na „Sweetsen fest 007 – Frýdek-Místek“.
+- Doplněno 19 jmenovaných účinkujících: Tomáš Kočko & Orchestra, Downbelow, Najzar, Kajkery, Sektor III, Prouza, Hanka Kopřivová, Stone Free, TUT, RK130, Slepí Křováci, Chvilka poezie, Garlands, Dobráci od kosti, Almára, Čadi, Die Biene Maja, The Witness a Mletý Standard. Pro Dobráky od kosti, Almáru, Die Biene Maja a The Witness založeny profily b000813D–b000816T; Garlands sjednoceni s existujícím profilem b000829G.
+- Oficiální program uvádí ještě řadu nejmenovaných MCs a DJs; /band_ids proto zůstává neúplné a event bez ok.
