@@ -1,0 +1,180 @@
+{
+  "id": "b000522B",
+  "name": "The Black Tape",
+  "genres": [
+    "punk rock",
+    "old-school punk",
+    "street punk"
+  ],
+  "country": "DE",
+  "city": "Kronach",
+  "urls": {
+    "web": "https://theblacktape.jimdofree.com/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/theblacktape.punkrock",
+    "spotify": null
+  },
+  "description": "Německá punkrocková kapela z Kronachu v Bavorsku. Zdroje se rozcházejí v dataci vzniku: dobové profily z roku 2015 uvádějí založení původní trojice Duff, Paul a Chris v roce 2014 a doplnění sestavy o Bennyho v roce 2015; pozvánka na vídeňský koncert v prosinci 2017 uvádí vznik kapely v roce 2015. V roce 2017 vystoupila ve Weberknechtu ve Vídni společně s Degradací, The Zsa Zsa Gabor's a The Higgins.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Corrupt Philosophy",
+      "year": 2015,
+      "type": "EP"
+    },
+    {
+      "title": "Split 7 inch (The Black Tape / The Zsa Zsa Gabor's)",
+      "year": 2016,
+      "type": "split"
+    },
+    {
+      "title": "Where The Action Is…",
+      "year": 2018,
+      "type": "album"
+    },
+    {
+      "title": "old school punk rock poetry",
+      "year": 2019,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "THE BLACK TAPE mit Debut-EP Corrupted Philosophy",
+      "publisher": "Haiangriff",
+      "url": "https://www.hai-angriff.de/the-black-tape-mit-debut-ep-corrupted-philosophy",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile_article",
+      "notes": "Článek z 14. 11. 2015 identifikuje The Black Tape jako punkovou kapelu z Kronachu, uvádí založení v roce 2014 trojicí Duff, Paul a Chris a doplnění Bennyho v roce 2015; popisuje EP Corrupt Philosophy."
+    },
+    {
+      "id": "S2",
+      "title": "THE BLACK TAPE – Corrupted Philosophy",
+      "publisher": "Underdog Fanzine",
+      "url": "https://www.underdog-fanzine.de/2015/10/31/the-black-tape-corrupted-philosophy/",
+      "accessed_at": "2026-12-12",
+      "type": "review",
+      "notes": "Recenze z 31. 10. 2015 potvrzuje původ v Kronachu, vznik v roce 2014 a sestavu doplněnou o Bennyho v roce 2015."
+    },
+    {
+      "id": "S3",
+      "title": "Early punk show / The Zsa Zsa Gabor's Album Release",
+      "publisher": "Volume.at",
+      "url": "https://www.volume.at/events/early-punk-show-the-zsa-zsa-gabors-album-release-2017-12-09/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pozvánka na 9. 12. 2017 ve Weberknechtu uvádí The Black Tape (D), označuje ji jako punkrockovou kapelu z Kronachu a uvádí rok založení 2015; lineup zahrnuje Degradaci, The Zsa Zsa Gabor's a The Higgins."
+    },
+    {
+      "id": "S4",
+      "title": "The Black Tape – oficiální web",
+      "publisher": "The Black Tape",
+      "url": "https://theblacktape.jimdofree.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Web kapely archivuje novinky a koncertní aktivity, včetně koncertních oznámení z let 2017 a následujících."
+    },
+    {
+      "id": "S5",
+      "title": "Split: The Black Tape / The Zsa Zsa Gabor's",
+      "publisher": "Away From Life",
+      "url": "https://www.awayfromlife.com/split-the-black-tape-the-zsa-zsa-gabors-review-2016/",
+      "accessed_at": "2026-12-12",
+      "type": "release_review",
+      "notes": "Recenze z roku 2017 popisuje společný split obou kapel a znovu potvrzuje The Black Tape jako punkrockovou kapelu z Kronachu, založenou roku 2014."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S5",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
