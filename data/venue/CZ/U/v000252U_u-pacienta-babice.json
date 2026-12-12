@@ -1,0 +1,55 @@
+{
+  "id": "v000252U",
+  "name": "U Pacienta",
+  "country": "CZ",
+  "city": "Babice u Havlíčkova Brodu",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Koncertní hospoda U Pacienta v Babicích u Havlíčkova Brodu. Cecek Records uvádí koncert 20. 4. 2002 a archiv Houby potvrzuje opakované koncertní využití stejného místa v obci. Přesná adresa není doložena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cecek Records – archiv koncertů",
+      "publisher": "Cecek Records",
+      "url": "https://cecek.com/main.php3?id=2",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí 20. 4. 2002, Babice u Havlíčkova Brodu, U Pacienta; zveřejněný program devíti kapel."
+    },
+    {
+      "id": "S2",
+      "title": "Houba – archiv odehraných koncertů",
+      "publisher": "Houba",
+      "url": "https://archiv.houba.info/koncerty.php?odehrane=ano",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Opakovaně uvádí U Pacienta v Babicích u Havlíčkova Brodu, včetně punkfestu 17. 8. 2002 a dalších historických akcí."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
