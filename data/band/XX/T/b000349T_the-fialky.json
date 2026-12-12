@@ -1,22 +1,126 @@
 {
   "id": "b000349T",
   "name": "The Fialky",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk",
+    "punk rock 77"
+  ],
+  "country": "Česko",
+  "city": "Praha",
   "urls": {
-    "web": null,
+    "web": "https://thefialky.cz/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „The Fialky“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Pražská punková kapela The Fialky, založená v únoru 2000. Hlásí se k punku 77 a navazuje na první vlnu punkrocku. Oficiální web dokumentuje sestavy, vývoj kapely a diskografii od raných demo CD po novější studiová a vinylová vydání.",
+  "rok-od": 2000,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Komu se co",
+      "year": 2002,
+      "type": "demo"
+    },
+    {
+      "title": "O něco jde...",
+      "year": 2003,
+      "type": "demo"
+    },
+    {
+      "title": "Nezlob",
+      "year": 2005,
+      "type": "demo"
+    },
+    {
+      "title": "United",
+      "year": 2006,
+      "type": "EP"
+    },
+    {
+      "title": "Průser",
+      "year": 2007,
+      "type": "album"
+    },
+    {
+      "title": "Šance",
+      "year": 2008,
+      "type": "album"
+    },
+    {
+      "title": "7 EP",
+      "year": 2010,
+      "type": "EP"
+    },
+    {
+      "title": "Kapitán77",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "No School!",
+      "year": 2013,
+      "type": "EP"
+    },
+    {
+      "title": "15 let co krok to punkrock!",
+      "year": 2015,
+      "type": "compilation"
+    },
+    {
+      "title": "Stínadla",
+      "year": 2015,
+      "type": "EP"
+    },
+    {
+      "title": "Je ti to málo",
+      "year": 2017,
+      "type": "album"
+    },
+    {
+      "title": "Punk rock rádio",
+      "year": 2020,
+      "type": "release"
+    },
+    {
+      "title": "Bez proudu",
+      "year": 2020,
+      "type": "EP"
+    },
+    {
+      "title": "Punk rock story",
+      "year": 2020,
+      "type": "digital_audio_book"
+    },
+    {
+      "title": "Starý demáče",
+      "year": 2021,
+      "type": "compilation"
+    },
+    {
+      "title": "Chuligáni II.",
+      "year": 2023,
+      "type": "EP"
+    },
+    {
+      "title": "Punks Not Dead",
+      "year": 2024,
+      "type": "flexi_disc"
+    },
+    {
+      "title": "Vykřičníky !!!!",
+      "year": 2025,
+      "type": "album"
+    },
+    {
+      "title": "United (20 years)",
+      "year": 2026,
+      "type": "EP"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +130,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „The Fialky“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "The Fialky – oficiální diskografie",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/diskografie/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_discography",
+      "notes": "Oficiální diskografie The Fialky uvádí vydání od demo CD Komu se co (2002), O něco jde... (2003), Nezlob (2005), United (2006), Průser (2007), Šance (2008), 7 EP (2010), Kapitán77 (2011), No School! (2013), 15 let co krok to punkrock! (2015), Stínadla (2015), Je ti to málo (2017), Punk rock rádio (2020), Bez proudu (2020), Punk rock story (2020), Starý demáče (2021), Chuligáni II. (2023), Punks Not Dead (2024), Vykřičníky !!!! (2025), United (20 years) (2026). Oficiální biografie uvádí vznik v únoru 2000 v Praze a styl punk 77."
     }
   ],
   "field_verification": {
@@ -40,21 +153,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +177,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +213,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -112,9 +225,9 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/bandzone": {
