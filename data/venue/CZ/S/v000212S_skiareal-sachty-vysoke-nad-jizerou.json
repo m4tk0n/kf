@@ -1,0 +1,155 @@
+{
+  "id": "v000212S",
+  "name": "Skiareál Šachty",
+  "country": "CZ",
+  "city": "Vysoké nad Jizerou",
+  "address": {
+    "street": "Lyžařská",
+    "number": "379"
+  },
+  "description": "Místo konání koncertu nebo festivalu Degradace podle archivního programu.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Program festivalu Keltská noc 2026",
+      "publisher": "Keltská noc",
+      "url": "https://www.keltskanoc.cz/program-keltska-noc/program-festivalu-keltska-noc-2026",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_program",
+      "notes": "Festival 13.–16. 8. 2026; Degradace 15. 8. 19:05–19:45 na Vrbatově stage."
+    },
+    {
+      "id": "S2",
+      "title": "Keltská noc 2026",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/keltska-noc-2026/szaarxx/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_listing",
+      "notes": "13.–16. 8. 2026, Skiareál Šachty, Lyžařská 379; seznam 23 účinkujících včetně Degradace."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

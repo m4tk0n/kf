@@ -1,0 +1,182 @@
+{
+  "id": "e000617D",
+  "name": "PUNK v Záhrade vol. III – Sistem Erorr / Degradace / Zeměžluč / The Wilderness",
+  "datum_od": "2026-07-17",
+  "datum_do": "2026-07-17",
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "venue_id": "v000210Z",
+  "band_ids": [
+    "b000386S",
+    "b000278D",
+    "b000111Z",
+    "b000575T"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNK v Záhrade vol. III",
+      "publisher": "Záhrada CNK",
+      "url": "https://zahradacnk.sk/en/eventdetailen/6996f6469147e1d06bdabcd9/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_event_page",
+      "notes": "17. 7. 2026: Sistem Erorr 18:00, Degradace 19:00, Zeměžluč 20:00, The Wilderness 21:00."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2026-07-17",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum podle koncertního programu."
+    }
+  ],
+  "notes": "Program: Sistem Erorr 18:00, Degradace 19:00, Zeměžluč 20:00, The Wilderness 21:00.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "v000210Z",
+  "name": "Záhrada CNK",
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Místo konání koncertu nebo festivalu Degradace podle archivního programu.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNK v Záhrade vol. III",
+      "publisher": "Záhrada CNK",
+      "url": "https://zahradacnk.sk/en/eventdetailen/6996f6469147e1d06bdabcd9/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_event_page",
+      "notes": "17. 7. 2026: Sistem Erorr 18:00, Degradace 19:00, Zeměžluč 20:00, The Wilderness 21:00."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
