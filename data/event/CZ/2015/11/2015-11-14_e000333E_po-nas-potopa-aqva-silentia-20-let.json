@@ -7,7 +7,11 @@
   "city": "Ostrava",
   "venue_id": "v000140B",
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000776M",
+    "b000111Z",
+    "b000103D",
+    "b000791A"
   ],
   "tour_id": null,
   "sources": [
@@ -28,6 +32,15 @@
       "accessed_at": "2026-12-11",
       "type": "event_listing",
       "notes": "Nezávislý koncertní přehled uvádí 14. 11. 2015 akci Po nás potopa: Aqva Silentia 20 let od vzniku a 5 let od rozpadu v Ostravě."
+    },
+    {
+      "id": "S3",
+      "title": "Lineup – dobový program nebo archiv",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/historie/2015",
+      "accessed_at": "2026-12-12",
+      "type": "event_lineup_archive",
+      "notes": "Oficiální historie Barráku uvádí 14. 11. 2015 kompletní pětici: Aqva Silentia, Malomocnost prázdnoty, Zeměžluč, Do řady! a A co jako?."
     }
   ],
   "date_claims": [
@@ -86,9 +99,9 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/tour_id": {
@@ -100,6 +113,36 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
