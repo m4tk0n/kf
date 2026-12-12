@@ -1,0 +1,105 @@
+{
+  "id": "v000230O",
+  "name": "Ostrov 1415",
+  "country": "CZ",
+  "city": "Strakonice",
+  "address": {
+    "street": "Na Ostrově",
+    "number": "1415"
+  },
+  "description": "Historické místo konání koncertu doložené prameny uvedenými v záznamech. Doložená adresa: Na Ostrově 1415, Strakonice.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Prostor 1415",
+      "publisher": "Prostor 1415 – oficiální web",
+      "url": "https://prostor1415.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_profile",
+      "notes": "Uvádí adresu Na Ostrově 1415, Strakonice 386 01 a popisuje sál jako kulturní prostor v areálu bývalé textilky Fezko."
+    },
+    {
+      "id": "S2",
+      "title": "ZNIČEHO NIC + Bajadéra Joy",
+      "publisher": "Kalendárium Píseckem",
+      "url": "https://kalendarium.piseckem.cz/cs/akce/zniceho-nic-bajadera-joy/",
+      "accessed_at": "2026-12-12",
+      "type": "event_listing",
+      "notes": "Potvrzuje, že koncert 16. 5. 2025 se konal na adrese Na Ostrově 1415 ve Strakonicích."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
