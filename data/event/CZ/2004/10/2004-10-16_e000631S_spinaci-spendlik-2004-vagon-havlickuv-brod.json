@@ -8,7 +8,8 @@
   "venue_id": null,
   "band_ids": [
     "b000080T",
-    "b000341S"
+    "b000341S",
+    "b000587T"
   ],
   "tour_id": null,
   "sources": [
@@ -32,7 +33,7 @@
       "notes": "Datum a místo podle retrospektivního koncertního archivu."
     }
   ],
-  "notes": "Archiv uvádí Spínací špendlík, Čertůf punk, Tass a Ilegality jako účinkující. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID.",
+  "notes": "Archiv uvádí Spínací špendlík, Čertůf punk, Tass a Ilegality jako účinkující. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID. Tass je identifikován jako česká punkrocková kapela ze Dvora Králové nad Labem (profil b000587T); identitu potvrzují Bandzone a nezávislé kapelní profily. Účast na této události uvádí koncertní archiv Totálního nasazení.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -101,6 +102,12 @@
       ]
     },
     "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S1"
