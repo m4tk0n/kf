@@ -445,3 +445,11 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - `e000202K` – znovu ověřena oficiální historie Našrotu (https://www.nasrot.cz/page/historie-1988-1992/s43.aspx). Potvrzuje Našrot, Zpupný potomek, Veselé potápěče, Urnový háj a Atomovou mihuli, ale výslovně dodává „a další“. Pět evidovaných kapel je potvrzených, úplný lineup nikoli; nepřidávat domnělá jména a ponechat bez `ok`.
 - `e000204R` – znovu ověřen oficiální archiv Zóny A (https://www.zonaa.sk/koncerty.html). Pro březen 1989 ve Svitavách uvádí Zónu A a za ní Aku-Aku, Rozmazané děti, Oscar Band a výpustku. Čtyři evidované vazby jsou potvrzené, ale výpustka značí další nejmenované účinkující. Datum ponechat pouze na úrovni měsíce, venue neidentifikováno, event bez `ok`.
 - U těchto tří eventů nebyl nalezen spolehlivý pramen, který by doplnil chybějící identifikaci venue nebo úplný lineup. Neoznačovat je jako opravené jen na základě neúplných údajů.
+
+
+### Opětovná kontrola eventu e000219F – Fest Pod Parou 2007
+
+- Ověřen oficiální archiv Leniwiec (https://leniwiec.eu/koncerty_arch_e.html), oficiální archiv Volantu (https://www.volant.cz/konc_main.php?year=2007), festivalový archiv (https://festivaly.eu/fest-pod-parou-2007), městská kronika Moravské Třebové (https://www.moravskatrebova.cz/filemanager/files/198857.pdf#page=7) a dobová zpráva ČTK (https://www.lidovky.cz/domov/the-exploited-miri-do-trebove.A070817_000090_ln_noviny_sko).
+- Aktuální `band_ids` obsahuje 29 identifikovaných kapel. Festivaly.eu uvádí 28 jmen, oficiální archiv Leniwiec přidává Oranžovej vykřičník a Volant potvrzuje vlastní vystoupení 18. 8. 2007 i další účinkující.
+- Městská kronika uvádí 33 kapel, dobová zpráva ČTK 35. Rozdíl oproti 29 identifikovaným kapelám znamená, že lineup zůstává neúplný; další jména nelze doplňovat odhadem. Datum 17.–18. 8. 2007 a areál Na Liščí stezce jsou doloženy. Event zůstává bez `ok`.
+- Odstraněn duplicitní zdrojový záznam S65 z eventu; S50 zůstává jediným zdrojem festivalového seznamu 28 jmen. Přidán dobový článek ČTK jako S67 a opravena chybná formulace počtu v poznámce k městské kronice (33, nikoli přibližně 35).
