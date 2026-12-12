@@ -2,7 +2,7 @@
   "id": "b000382C",
   "name": "Chov-hro-chov",
   "genres": [],
-  "country": null,
+  "country": "Slovensko",
   "city": null,
   "urls": {
     "web": null,
@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Účinkující doložený v archivním prameni pod názvem „Chov-hro-chov“. Identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil zachycuje pouze doloženou koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Slovenský hudební profil Chov-hro-chov je evidován v katalogu SuperMusic, který uvádí 13 skladeb. Mezi názvy jsou Konope, Oblina, Ken - Hom - Wok, Kozmodisk, Kráľovstvo snov, Ťažké záhady, Lightening conductor, 4 svišti, Ou, Pod spôsobom, Punkohol a Progresija. Zdroj neuvádí město, žánr, sestavu ani konkrétní alba, proto tyto údaje zůstávají nevyplněné.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_lineup_archive",
       "notes": "Festivalový archiv uvádí Chov-hro-chov mezi účinkujícími Underground festu 8. 7. 2006 v Martině."
+    },
+    {
+      "id": "S2",
+      "title": "Chov-hro-chov – profil na SuperMusic",
+      "publisher": "SuperMusic",
+      "url": "https://www.supermusic.cz/skupina.php?idskupiny=21682&name=Chov-hro-chov",
+      "accessed_at": "2026-12-12",
+      "type": "music_reference_profile",
+      "notes": "SuperMusic eviduje Chov-hro-chov jako slovenského interpreta (SK) a uvádí 13 písní: Konope, Oblina, Ken - Hom - Wok, Kozmodisk, Kráľovstvo snov, Ťažké záhady, Lightening conductor, 4 svišti, Ou, Pod spôsobom, Punkohol a Progresija (jeden název se v katalogu opakuje). Profil neuvádí město, žánr, členy ani diskografické nosiče; písně proto nejsou převáděny na alba."
     }
   ],
   "field_verification": {
@@ -46,9 +55,9 @@
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
@@ -64,9 +73,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
