@@ -1,0 +1,153 @@
+{
+  "id": "b000221S",
+  "name": "S.N.T.!",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S36",
+      "title": "Totální nasazení – archiv koncertů",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv kapely uvádí 13. 5. 2006 Púchov, XXX klub; společně s Načo Názov, Ilegality a S.N.T.!."
+    },
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/description": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
