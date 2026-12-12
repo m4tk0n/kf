@@ -1,19 +1,21 @@
 {
   "id": "b000248O",
   "name": "Operace Artaban",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "Oi!"
+  ],
+  "country": "Česko",
+  "city": "Brno",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov. Samostatný profil, původ, sestava a další diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Brněnská Oi! kapela vzniklá kolem roku 1997. Punk.cz uvádí zakládající sestavu Kabanos (basa, zpěv), Hodnej Pepa (zpěv), Ned (kytara) a Beňo (bicí). První koncert se uskutečnil v roce 1998 v klubu Boomerang společně s Monkey Shop.",
+  "rok-od": 1997,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "1998",
   "email": null,
   "url_logo": null,
   "diskografie": [],
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 17. 2. 2007 v Kolotočovu, 31. 3. 2007 v RC Tartaros, 20. 4. 2007 v Mood baru ve Smolenicích a další akce v průběhu roku 2007."
+    },
+    {
+      "id": "S2",
+      "title": "Operace Artaban – Punk.cz",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=12460",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Punk.cz uvádí vznik brněnské kapely kolem roku 1997. Zakládající sestava Kabanos (basa/zpěv), Hodnej Pepa (zpěv), Ned (kytara), Beňo (bicí); první koncert v roce 1998 v klubu Boomerang společně s Monkey Shop."
     }
   ],
   "field_verification": {
@@ -40,21 +51,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,13 +75,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -80,9 +91,9 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/email": {
