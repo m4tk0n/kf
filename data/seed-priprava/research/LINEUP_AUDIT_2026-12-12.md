@@ -779,3 +779,10 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Doplněna třetí kapela MF (`b000818M`), identifikovaná jako punkrocková skupina z Nového Mesta nad Váhom působící od roku 2002.
 - Topvar Club z PUNKGEN sjednocen s Topvar Pub uváděným v archivech Zóny A a Pala Chodelky. Založen venue profil v000249T bez domýšlení nedoložené adresy.
 - Kompletní lineup Hasiaci prístroj, Sitňan a MF; event je zastávkou Uhaste smäd tour 2005 (t000005U), venue i lineup ověřeny, označeno ok.
+
+
+### Oprava kolizí ID profilů kapel
+
+- Zjištěna kolize `b000793H`: nový profil Hana Kopřivová kolidoval s dřívějším profilem Havárie. Hana Kopřivová přečíslována na `b000913H`; opraveny reference v eventech e000342E a e000369E a český index H. Původní `b000793H` zůstává vyhrazeno Havárii.
+- Zjištěna kolize `b000817V`: nový profil Verejná Bezpečnosť kolidoval s dřívějším profilem Výpadok Prúdu. Verejná Bezpečnosť přečíslována na `b000914V`; opraven tour t000005U a slovenský index V. Původní `b000817V` zůstává vyhrazeno Výpadku Prúdu.
+- Čítač kapel opraven na 914 podle nejvyššího přiděleného ID.
