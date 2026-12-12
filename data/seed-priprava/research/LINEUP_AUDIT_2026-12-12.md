@@ -625,3 +625,11 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - Označení „Arnošt“ v koncertním archivu Mletého Standardu propojeno s Hudební hospůdkou U Arnošta v areálu TJ Slezan, Těšínská, Frýdek-Místek. Založen venue profil v000244U a doplněna vazba do eventu.
 - Datum 23. 8. 2008 a účast Mletého Standardu zůstávají doloženy; další účinkující nejsou známi, proto event bez ok.
+
+
+### Revize eventu e000228K – Nezávislý festival XIV., Branišovice (24. 7. 2010)
+
+- Dobový archiv PUNKGEN uvádí přesně 14 účinkujících: Cyness, Pigsty, Davová psychóza, Mizar, X-Core, Načo Názov, Čertůf punk, Ybca, Harmony Bay, Mr. Dynaboom, Idiots Parade, Cop de Fona, Portia a Sakumprásk. Všech 14 jmen odpovídá existujícím kanonickým profilům a vazbám v `band_ids` (https://punkgen.sk/koncerty.php?year=2010).
+- Nezávislé koncertní archivy kapel Mizar, Sakumprásk a X-Core potvrzují Branišovice a datum 24. 7. 2010; festival je uváděn jako Nezávislý festival XIV. / Branišovice Fest (https://bandzone.cz/mizar?at=info; https://bandzone.cz/sakumprask?at=gig&gy=2010; https://bandzone.cz/xcore?at=gig&gy=2010).
+- Opraveno ověření `datum_od`, `datum_do` a `date_claims`, které bylo chybně ponecháno jako neověřené. Čas 13:00 z archivu PUNKGEN je čas uvedený u festivalové položky, nikoli doložený čas setu Načo Názov.
+- `venue_id` zůstává `null`: prameny potvrzují obec Branišovice a festival, nikoli bezpečně identifikovaný konkrétní areál/venue profil. Úplnost lineupů je potvrzena pro 14 jmenovaných kapel; další samostatná kontrola venue zůstává otevřená.
