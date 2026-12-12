@@ -1,22 +1,50 @@
 {
   "id": "b000189B",
   "name": "Brainscan",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "alternative metal"
+  ],
+  "country": "Slovensko",
+  "city": "Banská Bystrica",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/brainscan",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Alternative-metalová kapela z Banské Bystrice, založená v květnu 2008. První koncert odehrála 22. září 2008 v Klubu 77. Dobová biografie uvádí sestavu Martin Androvič (zpěv), Tomáš Smida (zpěv), Peter Rusnák (basa), Filip Glocko (kytara) a Marek Pecník (bicí).",
+  "rok-od": 2008,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "2008-09-22",
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Scan My Brain",
+      "year": 2009,
+      "type": "EP"
+    },
+    {
+      "title": "Breaking Down Your Mind",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Tribute To Testimony",
+      "year": 2012,
+      "type": "album"
+    },
+    {
+      "title": "Reflections",
+      "year": 2013,
+      "type": "album"
+    },
+    {
+      "title": "Incompatible",
+      "year": 2015,
+      "type": "EP"
+    }
+  ],
   "sources": [
     {
       "id": "S54",
@@ -26,6 +54,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "Brainscan – profil kapely na Bandzone",
+      "publisher": "Brainscan",
+      "url": "https://bandzone.cz/brainscan?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí alternative-metal kapelu z Banské Bystrice, založenou v květnu 2008. Členové v bio: Martin Androvič (zpěv), Tomáš Smida (zpěv), Peter Rusnák (basa), Filip Glocko (kytara), Marek Pecník (bicí). První koncert 22. 9. 2008 v Klubu 77. Diskografie: Scan My Brain (EP, 2009), Breaking Down Your Mind (2011), Tribute To Testimony (2012), Reflections (2013), Incompatible (EP, 2015)."
     }
   ],
   "field_verification": {
@@ -40,21 +77,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +101,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -82,9 +119,9 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/email": {
@@ -100,9 +137,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/sources": {
@@ -116,8 +153,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
