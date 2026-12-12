@@ -1,0 +1,161 @@
+{
+  "id": "t000004A",
+  "name": "Aqva Silentia – 15 let proti zkáze tour 2010",
+  "start_date": "2010-02-27",
+  "end_date": "2010-10-15",
+  "country_codes": [
+    "CZ"
+  ],
+  "band_ids": [
+    "b000070A"
+  ],
+  "event_ids": [
+    "e000339E",
+    "e000304E",
+    "e000305E",
+    "e000306E",
+    "e000307E",
+    "e000316E"
+  ],
+  "description": "Výroční koncertní turné skupiny Aqva Silentia k 15. výročí. Dobová oznámení z dubna 2010 výslovně nesou název „15 let proti zkáze tour 2010“; zářijové a říjnové koncertní záznamy používají zkrácené označení „15 LET TOUR“ a „tour k 15. výročí“. Zahrnuty jsou pouze zastávky s doloženou vazbou na toto turné.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR 2010 – Melodka",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=10490",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_tour_announcement",
+      "notes": "Výslovně pojmenovává výroční tour a koncert 10. 4. 2010 v Melodce, Brno."
+    },
+    {
+      "id": "S2",
+      "title": "AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR 2010 – Sokolík",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=10880",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_tour_announcement",
+      "notes": "Výslovně pojmenovává tour a zastávku 24. 4. 2010 v Sokolíku, Frýdek-Místek; komentář pořadatele doplňuje Criminal Mind."
+    },
+    {
+      "id": "S3",
+      "title": "AQVA SILENTIA NAPOSLEDY V PRAZE!",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=11930",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_event_announcement",
+      "notes": "Označuje pražské vystoupení 17. 9. 2010 jako tour k 15. výročí."
+    },
+    {
+      "id": "S4",
+      "title": "15 LET TOUR Stodola",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/koncert/54487-kladno-15-let-tour-stodola-punkus-humbertos",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_event_listing",
+      "notes": "Výslovně uvádí 15 LET TOUR dne 18. 9. 2010 v Kladně."
+    },
+    {
+      "id": "S5",
+      "title": "Aqva Silentia – 15 LET TOUR / U Tetoura",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/koncert/54479-zlin-malenovice-15-let-tour-u-tetoura-aqva-silentia",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_event_listing",
+      "notes": "Výslovně uvádí 15 LET TOUR dne 15. 10. 2010 ve Zlíně-Malenovicích."
+    },
+    {
+      "id": "S6",
+      "title": "Koncerty – archiv Volant 2010",
+      "publisher": "Volant",
+      "url": "https://www.volant.cz/konc_main.php?year=2010",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "U koncertu 27. 2. 2010 v Opavě výslovně uvádí společné vystoupení s Aqva Silentia v rámci 15 let tour."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/start_date": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/end_date": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/country_codes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/event_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    }
+  }
+}
