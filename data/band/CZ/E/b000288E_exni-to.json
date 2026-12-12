@@ -1,0 +1,164 @@
+{
+  "id": "b000288E",
+  "name": "Exni! to",
+  "genres": [
+    "punk"
+  ],
+  "country": "Česko",
+  "city": "České Budějovice",
+  "urls": {
+    "web": "http://www.exnito.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Českých Budějovic, založená v roce 1999. První koncert odehrála na konci dubna 2000 v Mladošovicích. Punk.cz uvádí sestavu Michal „Ježík“ Školka (zpěv), Míra „Mürüs“ Novotný (kytara, zpěv), Míra „Čuki“ Prokop (kytara, zpěv), Míra „Losoň“ Losos (basa, zpěv) a Lukáš „Woflus“ Wölfl (bicí).",
+  "rok-od": 1999,
+  "rok-do": null,
+  "prvni koncert": "2000-04",
+  "email": "jezik1@seznam.cz",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Demo 2003",
+      "year": 2003,
+      "type": "demo"
+    },
+    {
+      "title": "Live in Mo-Do",
+      "year": 2004,
+      "type": "live_album"
+    },
+    {
+      "title": "Proti vám!",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Plnou parou",
+      "year": 2008,
+      "type": "album"
+    },
+    {
+      "title": "Prostě takovej",
+      "year": 2014,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S2",
+      "title": "Exni!to – profil kapely na Punk.cz",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5212",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Punk.cz uvádí punkovou kapelu z Českých Budějovic, založenou v roce 1999. První koncert na konci dubna 2000 v Mladošovicích. Sestava: Michal „Ježík“ Školka (zpěv), Míra „Mürüs“ Novotný (kytara/zpěv), Míra „Čuki“ Prokop (kytara/zpěv), Míra „Losoň“ Losos (basa/zpěv), Lukáš „Woflus“ Wölfl (bicí)."
+    },
+    {
+      "id": "S3",
+      "title": "Exni!To – diskografie",
+      "publisher": "Hudebniskupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/exnito",
+      "accessed_at": "2026-12-12",
+      "type": "music_database_discography",
+      "notes": "Uvádí žánr punk a nahrávky Demo 2003 (2003), Live in Mo-Do (2004), Proti vám! (2005), Plnou parou (2008) a Prostě takovej (2014)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
