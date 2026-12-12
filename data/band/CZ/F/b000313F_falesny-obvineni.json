@@ -1,0 +1,132 @@
+{
+  "id": "b000313F",
+  "name": "Falešný Obvinění",
+  "genres": [],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela doložená v koncertním archivu PUNKGEN: 8. 12. 2012 v Kocka rock pubu, Martin. Archiv u jejího jména výslovně uvádí označení (CZ). Profil Punk.cz popisuje stejnojmennou kladenskou punkrockovou kapelu; další shodu podporují nezávislé profily Bandzone a CS MUSIC. Kladenský původ je tedy podložen, město však zůstává odděleně ověřováno vůči konkrétnímu účinkujícímu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S74",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Falešný Obvinění v programu 8. 12. 2012 v Kocka rock pubu, Martin."
+    },
+    {
+      "id": "S75",
+      "title": "Falešný Obvinění – profil kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=13005",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Punk.cz popisuje kapelu Falešný Obvinění z Kladna, založenou 2003, punk-rock. Není zatím doloženo, že jde o totožnou kapelu jako účinkující stejného jména uvedená v PUNKGEN 8. 12. 2012 v Martině; proto nebyla země ani město profilu doplněna."
+    },
+    {
+      "id": "S76",
+      "title": "Falešný Obvinění – Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/fo",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí Falešný Obvinění jako punkrockovou kapelu z Kladna, Středočeský kraj."
+    },
+    {
+      "id": "S77",
+      "title": "Falešný obvinění – CS MUSIC",
+      "publisher": "CS MUSIC",
+      "url": "https://www.csmusic.sk/skup-556-falesny-obvineni",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Profil uvádí Česko, Kladno a historii kapely; odpovídá názvu a charakteristice kladenského projektu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S74",
+        "S75",
+        "S76",
+        "S77"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S75",
+        "S76",
+        "S77"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S74",
+        "S75"
+      ]
+    }
+  }
+}
