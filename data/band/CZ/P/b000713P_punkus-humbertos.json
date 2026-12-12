@@ -1,0 +1,140 @@
+{
+  "id": "b000713P",
+  "name": "Punkus Humbertos",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Hořovice",
+  "urls": {
+    "web": "https://bandzone.cz/punkushumbertos",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punková skupina z Hořovic. Bandzone archiv uvádí její vlastní repertoár a koncertní záznamy; vystoupila na koncertě Aqva Silentia – 15 let tour ve Stodole v Kladně dne 18. 9. 2010.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkus Humbertos – profil kapely",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/punkushumbertos",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí punkový styl a původ v Hořovicích."
+    },
+    {
+      "id": "S2",
+      "title": "15 LET TOUR Stodola",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/koncert/54487-kladno-15-let-tour-stodola-punkus-humbertos",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Koncertní záznam uvádí Punkus Humbertos, Aqva Silentia, Spínací špendlík a Soukromey pozemek dne 18. 9. 2010."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
