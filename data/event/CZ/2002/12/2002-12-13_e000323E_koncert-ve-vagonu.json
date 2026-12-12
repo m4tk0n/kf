@@ -19,7 +19,16 @@
       "url": "https://totaci.cz/koncerty",
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
-      "notes": "Archiv uvádí 2002-12-13, Vagon, Praha. Účinkující dle archivu: Aqva Silentia, Zeměžluč."
+      "notes": "Oficiální koncertní archiv Totálního nasazení uvádí 13. 12. 2002, Praha, Vagon a jmenuje Aqva Silentia a Zeměžluč. Jde o jediný nalezený konkrétní pramen k line-upu této akce; úplnost programu není nezávisle potvrzena."
+    },
+    {
+      "id": "S2",
+      "title": "Klub Vagon na Národní třídě patří rocku i kuželkám",
+      "publisher": "MF DNES / iDNES.cz",
+      "url": "https://www.idnes.cz/zpravy/domaci/klub-vagon-na-narodni-tride-patri-rocku-i-kuzelkam.A001212_124901_praha_kultura_lin",
+      "accessed_at": "2026-12-12",
+      "type": "venue_history",
+      "notes": "Článek z 12. 12. 2000 popisuje klub Vagon jako fungující hudební klub ve sklepě Paláce Metro na Národní třídě v Praze; potvrzuje identitu místa a jeho existenci před koncertem v roce 2002. Neuvádí koncert 13. 12. 2002."
     }
   ],
   "date_claims": [
@@ -42,14 +51,16 @@
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": false,
       "source_ids": [
         "S1"
-      ]
+      ],
+      "notes": "Archiv Totálního nasazení uvádí Aqva Silentia a Zeměžluč. Profily obou kapel ověřují jejich identitu, ale nezávislé potvrzení jejich účasti na tomto konkrétním koncertě ani úplnosti line-upu nebylo nalezeno."
     }
   }
 }
