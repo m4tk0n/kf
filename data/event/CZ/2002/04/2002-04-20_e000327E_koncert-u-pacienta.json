@@ -12,6 +12,7 @@
     "b000072V",
     "b000623A",
     "b000624N",
+    "b000780S",
     "b000625P",
     "b000626K",
     "b000627S"
@@ -26,6 +27,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv Cecek Records uvádí 20. 4. 2002 v Babicích u Havlíčkova Brodu, U Pacienta, line-up Ilegality (SK), Aggressive Tyrants, Vision Days, Nuit, Aqva Silentia, Svině!, Primitiv Plebs, K.Z.O. a S.P.D. Zatím je propojena pouze Aqva Silentia; ostatní účinkující vyžadují kontrolu katalogu."
+    },
+    {
+      "id": "S2",
+      "title": "Kapelní koncertní archiv",
+      "publisher": "Cecek Records",
+      "url": "https://www.cecek.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_or_label_archive",
+      "notes": "Cecek Records uvádí 20. 4. 2002 u Pacienta v Babicích kompletních devět kapel: Ilegality, Aggressive Tyrants, Vision Days, Nuit, Aqva Silentia, Svině!, Primitiv Plebs, K.Z.O. a S.P.D."
     }
   ],
   "date_claims": [
@@ -80,7 +90,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -96,43 +106,55 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/6": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/7": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
