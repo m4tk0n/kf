@@ -1,0 +1,98 @@
+{
+  "id": "v000249T",
+  "name": "Topvar Pub",
+  "country": "SK",
+  "city": "Moravany nad Váhom",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Koncertní hospoda/klub v Moravanech nad Váhom, dobově uváděný jako Topvar Pub i Topvar Club. Přesná ulice a číslo popisné nejsou doloženy.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty – Zóna A",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí 25. 2. 2005 koncert v Moravanech nad Váhom, Topvar Pub."
+    },
+    {
+      "id": "S2",
+      "title": "Koncerty – Palo Chodelka & Liquid Boogie Roll",
+      "publisher": "Palo Chodelka – oficiální web",
+      "url": "https://www.palochodelka.com/?where=11",
+      "accessed_at": "2026-12-12",
+      "type": "official_artist_concert_archive",
+      "notes": "Archiv uvádí 5. 11. 2005 a další koncerty v Topvar Pub, Moravany nad Váhom."
+    },
+    {
+      "id": "S3",
+      "title": "Koncerty 2005 – PUNKGEN",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN používá pro koncert Hasiaci prístroj / Sitňan / MF dne 5. 3. 2005 variantní označení Topvar Club."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
