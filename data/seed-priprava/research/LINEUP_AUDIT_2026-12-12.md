@@ -527,3 +527,11 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Oficiální městský program Trenčína (https://visit.trencin.sk/wp-content/uploads/2021/01/KAM-v-Trencine-03-2007.pdf#page=9) potvrzuje 23. 3. 2007 v Piano Clubu „Noc punku vol. 2“ a čtyři jmenované kapely: Konflikt, Grobiani, Načo Názov a Fatal Error; text pokračuje výpustkou, proto lineup zůstává otevřený.
 - Doplněn Fatal Error jako účinkující pod novým profilem b000790F, nikoli pod existujícím b000199F (Fatal Error z Holíče, jehož činnost skončila v roce 2006). Bandzone a Databáza punku dokládají samostatnou punkovou kapelu Fatal Error z Dubnice nad Váhom/Nové Dubnice; její totožnost s kapelou v programu 2007 je pravděpodobná, ale ne zcela prokázaná, proto je vazba v eventu označena jako neověřená.
 - Venue Piano Club (v000099P) a datum potvrzuje městský program. Event zůstává bez ok kvůli výpustce v programu a neuzavřené identitě Fatal Error.
+
+
+### Oprava chybně přiřazeného lineupu eventu e000274K – Bar Laguna, Vranov-Lomnica
+
+- Zjištěna zásadní chyba v původním eventu: lineup Načo Názov / Deformácia / Problém byl převzat z jiné akce 1. 12. 2007 v Žilině (Honey Bunny, e000269K). Pro 29. 9. 2007 ve Vranově-Lomnici PUNKGEN uvádí Mad Pigs, Risposta a Hippie Killer.
+- Dobový plakát (https://punkgen.sk/plagaty/madpigsrispostavt.jpg) nezávisle potvrzuje datum, Bar Laguna a přesně tyto tři kapely. Event přejmenován na „Distort and Raw – Mad Pigs / Risposta / Hippie Killer“, opraveny band_ids a doplněn přímý odkaz na plakát.
+- Odstraněna chybná koncertní položka e000274K z profilu Načo Názov; správný koncert Načo Názov / Deformácia / Problém zůstává u eventu e000269K v Žilině.
+- Mad Pigs propojeno s existujícím profilem b000407M. Založeny samostatné profily Risposta (b000791R; crust/punk z Přísnotic) a Hippie Killer (b000792H; slovenská crustová kapela, místo původu se v pramenech rozchází mezi Vranovem a Prešovem). Event označen ok.
