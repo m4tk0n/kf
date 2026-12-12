@@ -8,7 +8,9 @@
   "venue_id": null,
   "band_ids": [
     "b000022Z",
-    "b000044E"
+    "b000044E",
+    "b000023S",
+    "b000164H"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +22,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1992-07-15, Martin, SOU Strojárske – Festival slovenskej mládeže; Zóna A, hosté: Slobodná Európa, Ex Tip, Hasiaci prístroj."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – oficiální koncertní archiv",
+      "publisher": "Zóna A",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A výslovně uvádí jako hosty Slobodná Európa, Ex Tip a Hasiaci prístroj. Dosavadní band_ids postrádaly Slobodnú Európu a Hasiaci prístroj; oba profily existují."
     }
   ],
   "date_claims": [
@@ -76,7 +87,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
