@@ -7,7 +7,8 @@
   "city": "Bratislava",
   "venue_id": "v000028K",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000361K"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1991-12-18, Bratislava, Kamel Karlova Ves; Zóna A; další uvedení účinkující: Karpina."
+    },
+    {
+      "id": "S2",
+      "title": "Karpina – profil kapely",
+      "publisher": "Karpina / Bandzone",
+      "url": "https://bandzone.cz/karpina",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Identifikace účinkující Karpina uvedené v oficiálním koncertním archivu Zóny A; profil kapely dohledán v databázi."
     }
   ],
   "date_claims": [
@@ -119,6 +129,13 @@
     "/tour_id": {
       "verified": false,
       "source_ids": []
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   }
 }
