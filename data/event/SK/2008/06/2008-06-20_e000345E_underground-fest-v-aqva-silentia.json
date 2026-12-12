@@ -1,6 +1,6 @@
 {
   "id": "e000345E",
-  "name": "Underground Fest V – Aqva Silentia / Hasiaci prístroj",
+  "name": "Underground Fest V – Martin",
   "datum_od": "2008-06-20",
   "datum_do": "2008-06-21",
   "country": "SK",
@@ -65,7 +65,7 @@
       "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
       "accessed_at": "2026-12-11",
       "type": "festival_announcement",
-      "notes": "Oznámení uvádí 20.–21. 6. 2008, Amfiteáter Martin a rozsáhlý line-up včetně AQVA SILENTIA. Zdroj nedává jednotlivým kapelám přesný den vystoupení."
+      "notes": "Oficiální festivalové oznámení potvrzuje 20.–21. 6. 2008, Amfiteáter Martin a rozsáhlý program na dvou scénách včetně Aqva Silentia. Program jmenuje 48 konkrétních kapel a pokračuje dalšími jmény, takže zveřejněný výčet není úplný."
     },
     {
       "id": "S2",
@@ -75,15 +75,6 @@
       "accessed_at": "2026-12-11",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí Underground Fest v Martině 20.–21. 6. 2008 a v line-upu Aqva silentia i Hasiaci prístroj. Potvrzuje festivalový rozsah a účast v programu, nikoli konkrétní den vystoupení."
-    },
-    {
-      "id": "S2",
-      "title": "Underground Fest V – dobový program obou scén",
-      "publisher": "FOBIAZINE",
-      "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
-      "accessed_at": "2026-12-12",
-      "type": "contemporary_festival_program",
-      "notes": "Dobový program festivalu Underground Fest V uvádí 48 konkrétně jmenovaných kapel na dvou scénách 20.–21. 6. 2008 v Martině. Všech 48 jmen bylo spárováno s existujícími záznamy nebo nově založeno. Článek pokračuje výpustkou („HOW?NO!CUC...“) a uvádí další kapely, proto lineup zůstává neúplný a nesmí být označen ok."
     }
   ],
   "date_claims": [
@@ -136,6 +127,7 @@
     "/band_ids": {
       "verified": false,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
@@ -426,6 +418,14 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
-  }
+  },
+  "notes": "Propojeno všech 48 jmenovaných kapel z dobového programu s existujícími nebo nově založenými profily. Oznámení však pokračuje dalšími účinkujícími (výpustka „HOW?NO!CUC...“); lineup zůstává neúplný a nesmí být označen ok. Název eventu sjednocen na Underground Fest V – Martin."
 }
