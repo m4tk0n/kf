@@ -1,0 +1,189 @@
+{
+  "id": "b000472R",
+  "name": "Reverend Backflash",
+  "genres": [
+    "rock'n'roll",
+    "hard rock",
+    "punk rock",
+    "power pop"
+  ],
+  "country": "AT",
+  "city": "Vídeň",
+  "urls": {
+    "web": "https://www.reverendbackflash.com/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/reverendbackflash",
+    "spotify": null
+  },
+  "description": "Rakouská rock'n'rollová kapela z Vídně, založená roku 2003. Kombinuje klasický hard rock s punkem 70. let, power popem a rock'n'rollem. V říjnu 2017 vystoupila na oslavě 18 let Degradace v ostravském Barráku společně s The Trousers, N.V.Ú. a Znouzectností; dobový rozhovor Ostravanu potvrzuje její rakouský původ a přátelské i koncertní vazby na Degradaci a The Trousers.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Crack Attack",
+      "year": 2007,
+      "type": "EP"
+    },
+    {
+      "title": "Who's The Man?!",
+      "year": 2010,
+      "type": "album"
+    },
+    {
+      "title": "Down With The Heat",
+      "year": 2011,
+      "type": "single"
+    },
+    {
+      "title": "Been There Done That & Sorry",
+      "year": 2012,
+      "type": "single"
+    },
+    {
+      "title": "Every Night",
+      "year": 2013,
+      "type": "album"
+    },
+    {
+      "title": "Holy Shit",
+      "year": 2016,
+      "type": "EP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bude to pekelný koncert, láká frontman maďarské kapely The Trousers na narozeniny ostravské Degradace",
+      "publisher": "Ostravan.cz",
+      "url": "https://www.ostravan.cz/43365/bude-to-pekelny-koncert-laka-frontman-madarske-kapely-the-trousers-na-narozeniny-ostravske-degradace/",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview_and_concert_announcement",
+      "notes": "Článek z 4. 10. 2017 výslovně označuje Reverend Backflash jako kapelu z Rakouska a potvrzuje účast na koncertě Degradace 21. 10. 2017 v Barráku."
+    },
+    {
+      "id": "S2",
+      "title": "REVEREND BACKFLASH – Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://reverendbackflash.bandcamp.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Vlastní profil uvádí Vídeň, Rakousko, rock'n'roll s kořeny v hard rocku a punku 77 a odkaz na oficiální web."
+    },
+    {
+      "id": "S3",
+      "title": "Every Night – REVEREND BACKFLASH",
+      "publisher": "Bandcamp",
+      "url": "https://reverendbackflash.bandcamp.com/album/every-night-album-cd",
+      "accessed_at": "2026-12-12",
+      "type": "official_discography",
+      "notes": "Oficiální Bandcamp uvádí kompletní digitální diskografii včetně Crack Attack (2007), Who's The Man?! (2010), Down With The Heat (2011), Been There Done That & Sorry (2012), Every Night (2013) a Holy Shit (2016)."
+    },
+    {
+      "id": "S4",
+      "title": "REVEREND BACKFLASH – profil kapely",
+      "publisher": "LiveTrigger",
+      "url": "https://www.livetrigger.com/profile/157/reverend-backflash/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí vznik kapely ve Vídni roku 2003 a její rock'n'rollové kořeny v hard rocku a punku 77."
+    },
+    {
+      "id": "S5",
+      "title": "Reverend Backflash – rozhovor",
+      "publisher": "RPM Online",
+      "url": "https://rpmonline.co.uk/?p=1264",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor s kapelou potvrzuje původ ve Vídni a popisuje sestavu a hudební vlivy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
