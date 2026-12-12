@@ -1,17 +1,19 @@
 {
   "id": "b000219P",
   "name": "Punkreas",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk metal"
+  ],
+  "country": "Slovensko",
+  "city": "Moldava nad Bodvou",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/punkreas",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Punk-metalová kapela z Moldavy nad Bodvou, vzniklá v polovině 90. let a vycházející z punku 77. Bandzone uvádí sestavu Špako (basa, zpěv), Rastík (kytara, zpěv), Dani (kytara, zpěv) a Dávid (bicí). Mezi uváděné nahrávky patří Hnusný štát, Krutá realita a Systemus abortus.",
+  "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -71,6 +73,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Chronologie ŠHT uvádí Punkreas jako spoluúčinkující na United party vol. 6 v Prešově 4. 11. 2016 a na Punkáči deťom festu v Opatovcích 1. 9. 2016."
+    },
+    {
+      "id": "S2",
+      "title": "Punkreas – profil kapely na Bandzone",
+      "publisher": "Punkreas",
+      "url": "https://bandzone.cz/punkreas",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punk-metalovou kapelu z Moldavy nad Bodvou, vznik v polovině 90. let, vycházející z punku 77. Aktuální sestava Špako (basa/zpěv), Rastík (kytara/zpěv), Dani (kytara/zpěv), Dávid (bicí). Uváděné nahrávky Hnusný štát, Krutá realita, Systemus abortus; skladby z profilu z roku 2014."
     }
   ],
   "field_verification": {
@@ -85,21 +96,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S53"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S53"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S53"
+        "S2"
       ]
     },
     "/urls": {
@@ -109,15 +120,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S53"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S53"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -166,8 +177,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
