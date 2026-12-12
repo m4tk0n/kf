@@ -7,10 +7,13 @@
   "city": "Praha",
   "venue_id": "v000002P",
   "band_ids": [
-    "b000001H",
-    "b000022Z",
+    "b000019R",
+    "b000007F",
+    "b000116M",
     "b000011V",
-    "b000013T"
+    "b000022Z",
+    "b000001H",
+    "b000631U"
   ],
   "tour_id": null,
   "date_claims": [
@@ -41,7 +44,7 @@
       "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf",
       "accessed_at": "2026-12-08",
       "type": "archival_document",
-      "notes": "Reprodukce programu Rockfestu ’88; 1. dubna 1988, Malý sál, program Tvrdé jádro, mezi účinkujícími HNF."
+      "notes": "Dobový program Rockfestu ’88: 1. dubna 1988, Malý sál, program Tvrdé jádro. Uvádí v pořadí Radegast, FPB, Majklův strýček, VZ, Zóna A, HNF a Už jsme doma."
     },
     {
       "id": "S10",
@@ -51,6 +54,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 01.04.1988, Praha, Palác kultury – Rockfest."
+    },
+    {
+      "id": "S11",
+      "title": "Hymna šibeničních bratří / Podvedení kameloti (SP)",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/3248-hymna-sibenicnich-bratri-podvedeni-kameloti-sp",
+      "accessed_at": "2026-12-12",
+      "type": "label_catalogue",
+      "notes": "Vydavatelský popis výslovně rozepisuje zkratku VZ jako kapelu Visací zámek; podporuje identifikaci zkratky VZ v programu Rockfestu ’88."
     }
   ],
   "field_verification": {
@@ -105,13 +117,13 @@
       "source_ids": [
         "S1",
         "S6",
-        "S10"
+        "S10",
+        "S11"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S6"
       ]
     },
@@ -121,7 +133,12 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S6",
+        "S10",
+        "S11"
+      ]
     },
     "/date_claims": {
       "verified": true,
@@ -168,19 +185,40 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S10"
+        "S6"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S6"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S6",
+        "S11"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S6",
+        "S10"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S6"
       ]
     }
   }
