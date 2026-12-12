@@ -1,0 +1,54 @@
+# Kontrola a doplňování účinkujících – 12. 12. 2026
+
+## Rozsah katalogu
+- Rekurzivní strom repozitáře `m4tk0n/kf` obsahoval při zahájení kontroly **658 eventových JSON souborů**.
+- Tento dokument zaznamenává průběžnou dávkovou kontrolu; není tvrzením, že všech 658 akcí už bylo prověřeno.
+- Postup: kontrola event JSON a zdrojových poznámek, identifikace každého jména, hledání existujícího band ID, založení profilu pouze pro doložené jméno, aktualizace indexu a event `band_ids`, následná kontrola zápisu.
+
+## Eventy, u kterých byly doplněny nebo opraveny lineupy
+
+### Síť Spínacího špendlíku
+- `e000626S` Jaksi Taksi – `b000588J`
+- `e000627S` Deratizéři – `b000589D`
+- `e000628S` Destroyself – `b000076D`; Hysterics zůstává identitně nevyřešeno.
+- `e000629S` Tass `b000587T`, N.V.Ú. `b000134N`, Konflikt `b000209K`; dva duplicitní event JSON soubory sjednoceny.
+- `e000630S` IN Public iLL `b000487I`
+- `e000631S` Čertůf punk `b000191C`, Tass `b000587T`, Ilegality `b000208I`; duplicitní soubory sjednoceny.
+- `e000632S` Deratizéři `b000589D`, V.T.Marvin `b000595V`, Žabí Majer `b000593Z`, IN Public iLL `b000487I`, Model 77 `b000594M`, Kohout plaší smrt `b000411K`, Funkce šroubu `b000596F`; duplicitní soubory sjednoceny.
+- `e000635S` VHS `b000455V`, Kohout plaší smrt `b000411K`; duplicitní soubory sjednoceny.
+- `e000636S` Zkorodované potrubí `b000590Z`, Družba `b000282D`, Punk Floid `b000371P`, Země na Kabel (Z.N.K.) `b000598Z`.
+- `e000637S` Barb Wire Dolls `b000452B`; Nick Cash je sólový účinkující, ne kapelní profil.
+- `e000638S` Karpina `b000361K`, Ilegality `b000208I`, Barbar Punk `b000516B`, Nekultura `b000212N`, Barb Wire Dolls `b000452B`, The Wilderness `b000575T`; Analical destroy zůstává neidentifikováno.
+- `e000639S` Barruth `b000597B`; Legalizace zůstává bez ověřeného profilu.
+- `e000640S` Nick Cash (999) – sólový účinkující, zachován v eventu jako host, ne jako kapela.
+
+### Další historické akce z archivů
+- `e000318E` We-me-no `b000622W`
+- `e000320E` Model 77 `b000594M`, Šanov 1 `b000008S`
+- `e000321E` Model 77 `b000594M`
+- `e000325E` Znouzectnost `b000014Z`
+- `e000327E` Ilegality `b000208I`, Vision Days `b000072V`, Aggressive Tyrants `b000623A`, Nuit `b000624N`, Primitiv Plebs `b000625P`, K.Z.O. `b000626K`, S.P.D. `b000627S`
+- `e000326E` Public Scandall `b000616P`
+- `e000332E` Deverova chyba `b000607D`, Human Puppet `b000608H`, Illinoise `b000609I`, Rattle Bucket `b000610R`, Social Party `b000611S`
+- `e000334E` The Fialky `b000349T`, Ohlašovna `b000615O`
+- `e000356E` Zatracená generace `b000618Z`, Parkinson `b000603P`, MadFalls `b000236M`
+- `e000358E` Plexis `b000012P`
+- `e000360E` The Lights Of Reims `b000599T`, Trochumoc `b000600T`, Rusty Fox `b000601R`, Bidon `b000602B`; Jakoby Nic není přidáno, protože zdroj výslovně říká, že bylo nahrazeno Mletým Standardem.
+- `e000365E` Zatracená generace `b000618Z`, Spiritus `b000619S`, Cross of Darkness `b000620C`, Snowblind `b000621S`
+- `e000367E` Parkinson `b000603P`, Cod Livers `b000604C`, Existenc `b000605E`, Líheň `b000606L`
+- `e000368E` Nausea `b000617N`, Cod Livers `b000604C`, Existenc `b000605E`
+- `e000370E` Zatracená generace `b000618Z`, Spiritus `b000619S`; Myšlenková Křeč a Crooked Beats čekají na identifikaci.
+- `e000372E` Líheň `b000606L`
+- `e000379E` Líheň `b000606L`, Stone Free `b000612S`, Behind the Door `b000613B`, Dolls in the Factory `b000614D`
+
+## Nové profily a rejstříky
+Nové profily byly založeny v `data/band` a doplněny do odpovídajících `data/index/indexb_*.json`. Profily založené pouze z koncertního programu mají neznámou zemi, město, žánr a diskografii ponechané jako null/prázdné; nejde o domyšlené údaje. Identita těchto záznamů vyžaduje další rešerši.
+
+## Prohlédnuté, ale v této dávce nezměněné záznamy
+- `e000319E`, `e000322E`, `e000323E`, `e000324E`, `e000471Z`, `e000213K`, `e000210K`, `e000205D`, `e000423D`, `e000350E`, `e000220F`.
+- U některých je doložen pouze jeden účinkující nebo chybí kompletní line-up; u dalších je třeba získat primární program/plakát před rozšířením.
+
+## Otevřené identity a další úkoly
+- Hysterics, PTV, Demontáž, Analical destroy, Legalizace, Myšlenková Křeč, Crooked Beats a další nejasné názvy je třeba ověřit samostatně.
+- Zkontrolovat všechny duplicity event ID a sjednotit `band_ids` ve všech souborech.
+- Pokračovat v systematickém procházení zbývajících eventových JSON; prioritou jsou akce, kde zdrojová poznámka uvádí více kapel, než kolik jich je v `band_ids`.
