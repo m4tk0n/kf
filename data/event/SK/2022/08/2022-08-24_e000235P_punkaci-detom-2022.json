@@ -7,7 +7,62 @@
   "city": "Trenčín",
   "venue_id": "v000098L",
   "band_ids": [
-    "b000069N"
+    "b000027T",
+    "b000746T",
+    "b000469T",
+    "b000470B",
+    "b000521M",
+    "b000747T",
+    "b000748I",
+    "b000749M",
+    "b000733H",
+    "b000555J",
+    "b000023S",
+    "b000046D",
+    "b000077P",
+    "b000209K",
+    "b000021S",
+    "b000750M",
+    "b000069N",
+    "b000349T",
+    "b000534S",
+    "b000344N",
+    "b000243R",
+    "b000751I",
+    "b000072V",
+    "b000343P",
+    "b000536K",
+    "b000213O",
+    "b000456D",
+    "b000486T",
+    "b000527B",
+    "b000706M",
+    "b000120C",
+    "b000571Z",
+    "b000739M",
+    "b000260G",
+    "b000543U",
+    "b000752V",
+    "b000753E",
+    "b000459B",
+    "b000754O",
+    "b000718P",
+    "b000479P",
+    "b000755F",
+    "b000756T",
+    "b000444B",
+    "b000757K",
+    "b000758H",
+    "b000759K",
+    "b000760B",
+    "b000761B",
+    "b000762T",
+    "b000763D",
+    "b000549T",
+    "b000764L",
+    "b000765F",
+    "b000766N",
+    "b000767T"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +74,33 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom 2022 – oficiální festivalový lineup",
+      "publisher": "Inviton / organizátor festivalu",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_lineup",
+      "notes": "Oficiální stránka zveřejňuje 52 konkrétně jmenovaných interpretů a výslovně doplňuje „a další“. Všech 52 zveřejněných jmen bylo spárováno s existujícími záznamy nebo nově založeno."
+    },
+    {
+      "id": "S3",
+      "title": "Punkáči deťom 2022 – seznam vystupujících",
+      "publisher": "GoOut",
+      "url": "https://goout.net/en/punkaci-detom-2022/ezgrsjf/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_artist_listing",
+      "notes": "Doplňkový seznam potvrzuje další účinkující, mimo jiné The Baboon Show, Lomnické Čháve, Fraktúru a Noeho Kanoe. Záznam obsahuje více jmen než původní oficiální text."
+    },
+    {
+      "id": "S4",
+      "title": "Punkáči deťom 2022 – archiv kapel",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2022/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_archive",
+      "notes": "Archiv potvrzuje další názvy a upozorňuje, že The Adicts z programu vypadli. The Adicts proto nejsou v band_ids zahrnuti. Zdroj rovněž uvádí další nejmenované interprety; kompletní lineup stále není doložen."
     }
   ],
   "date_claims": [
@@ -73,9 +155,11 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/tour_id": {
@@ -93,7 +177,9 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/date_claims/0/date": {
@@ -118,6 +204,446 @@
       "verified": true,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/19": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/20": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/21": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/22": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/23": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/24": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/25": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/26": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/27": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/28": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/29": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/30": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/31": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/32": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/33": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/34": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/35": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/36": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/37": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/38": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/39": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/40": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/41": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/42": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/43": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/44": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/45": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/46": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/47": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/48": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/49": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/50": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/51": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/52": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/53": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/54": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/band_ids/55": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
