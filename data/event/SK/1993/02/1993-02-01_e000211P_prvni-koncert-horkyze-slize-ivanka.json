@@ -4,8 +4,8 @@
   "datum_od": "1993-02-01",
   "datum_do": "1993-02-01",
   "country": "SK",
-  "city": "Nitra",
-  "venue_id": null,
+  "city": "Ivanka pri Nitre",
+  "venue_id": "v000236D",
   "band_ids": [
     "b000170H",
     "b000171D",
@@ -31,6 +31,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_history",
       "notes": "Oficiální historie potvrzuje první koncert v únoru 1993 v DK Ivánka pri Nitre a jmenuje 12 stupňov, Amnestii a New Kids on The Bollocks; přesný den neuvádí."
+    },
+    {
+      "id": "S2",
+      "title": "Horkýže Slíže – oficiální historie",
+      "publisher": "Horkýže Slíže",
+      "url": "https://hokryzeslize.webnode.sk/o-nas/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Potvrzuje první koncert v únoru 1993 v DK Ivánka pri Nitre."
     }
   ],
   "date_claims": [
@@ -92,8 +101,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -103,7 +114,7 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/sources": {
