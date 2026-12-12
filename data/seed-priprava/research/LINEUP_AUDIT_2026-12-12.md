@@ -646,3 +646,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Dobový report PUNKGEN uvádí přesně tři vystupující kapely a popisuje jejich pořadí: Cisterna, Nekultúra a Načo Názov. Zároveň potvrzuje, že šlo o poslední koncert Načo Názov před přerušením činnosti (https://www.punkgen.sk/reporty.php?id=239).
 - Všechna tři kanonická ID v `band_ids` odpovídají reportu: Cisterna (`b000192C`), Nekultúra (`b000212N`) a Načo Názov (`b000069N`). Venue Randal Club (`v000089R`) je uvedeno přímo v záhlaví reportu.
 - Odstraněn duplicitní zdroj `S3`, protože odkazoval na stejný report jako `S55`. Název eventu a měsíční index byly sjednoceny na celý lineup. Opraveny chybné příznaky ověření přesného data a `date_claims`; event zůstává `ok`.
+
+
+### Kontrola eventu e000235P – Punkáči deťom 2022, Trenčín (24.–27. 8. 2022)
+
+- Event obsahuje 57 různých kanonických `band_ids`; kontrola rekurzivního stromu repozitáře potvrdila, že všech 57 profilů existuje a žádné ID se v seznamu neopakuje.
+- Oficiální stránka pořadatele uvádí 52 jmenovaných interpretů a výslovně doplňuje „a ďalší“, přičemž avizuje téměř 70 interpretů. GoOut a Darkzin doplňují další jména; Darkzin zároveň uvádí změnu programu, kdy The Adicts odpadli, a další nejmenované interprety. Stávající lineup proto nelze považovat za úplný a event správně zůstává bez `ok` (https://www.inviton.eu/e-11976/festival-punkaci-detom-2022; https://goout.net/en/punkaci-detom-2022/ezgrsjf/; https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2022/).
+- Datum 24.–27. 8. 2022, Trenčín a letiště Trenčín jsou potvrzeny oficiálním programem. Žádné další kapely nebyly domýšleny; otevřeným úkolem je dohledat zbývající účinkující z téměř sedmdesáti avizovaných interpretů.
