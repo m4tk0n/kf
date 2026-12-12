@@ -2,15 +2,15 @@
   "id": "b000260G",
   "name": "Grobiani",
   "genres": [],
-  "country": null,
-  "city": null,
+  "country": "Slovensko",
+  "city": "Bratislava",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě s Načo Názov v roce 2007. Další identifikační údaje zatím nejsou ověřeny.",
+  "description": "Kapela Grobiani, v databázovém přehledu uvedená také s aliasem Delirium Tremens, je lokalizována do Bratislavy. Zatím není doloženo, zda jde o původní nebo pozdější název, proto je zachováno přesné označení zdroje.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov v listopadu a prosinci 2007 v Novém Městě nad Váhom, Košicích, Svidníku, Púchově a Žilině."
+    },
+    {
+      "id": "S61",
+      "title": "Databáza slovenského punku – kapitola G",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-g/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Grobiani“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
     }
   ],
   "field_verification": {
@@ -46,15 +55,15 @@
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S61"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S61"
       ]
     },
     "/urls": {
@@ -64,7 +73,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61"
       ]
     },
     "/rok-od": {
