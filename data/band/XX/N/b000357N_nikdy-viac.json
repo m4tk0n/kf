@@ -1,22 +1,35 @@
 {
   "id": "b000357N",
   "name": "Nikdy Viac",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Bánovce nad Bebravou",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/nikdyviac",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Nikdy Viac“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Punková kapela z Bánovců nad Bebravou, založená v roce 2002. Vydala dema Človek v ohrození (2003) a Máme Toho Dosť! (2004). Po personálních změnách pokračovala jako trio, v němž si zpěv rozdělují všichni tři členové.",
+  "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Človek v ohrození",
+      "year": 2003,
+      "type": "demo"
+    },
+    {
+      "title": "Máme Toho Dosť!",
+      "year": 2004,
+      "type": "demo"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +39,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Nikdy Viac“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Nikdy Viac – profil kapely na Bandzone",
+      "publisher": "Nikdy Viac",
+      "url": "https://bandzone.cz/nikdyviac",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkovou kapelu z Bánovců nad Bebravou, založenou v roce 2002. Dema Človek v ohrození (2003) a Máme Toho Dosť! (2004). Po personálních změnách pokračovala jako trio, v němž si zpěv dělí všichni tři členové."
     }
   ],
   "field_verification": {
@@ -40,21 +62,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +86,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +122,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -118,9 +140,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
