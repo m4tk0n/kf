@@ -1,0 +1,118 @@
+{
+  "id": "b000329H",
+  "name": "High Society",
+  "genres": [],
+  "country": "DE",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela doložená na plakátu XII. Punk Fest 24. 2. 2018 v Hale Bodus v Havlíčkově Brodě. Další biografické údaje, sestava a diskografie zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S77",
+      "title": "PUNKGEN – koncerty 2018; XII. Punk Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Plakát XII. Punk Fest uvádí kapelu High Society."
+    },
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2018",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN u XII. Punk Festu 24. 2. 2018 uvádí HIGH SOCIETY (Nemecko)."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2019",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2019",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN 30. 3. 2019 v Havlíčkově Brodě znovu označuje HIGH SOCIETY jako německou kapelu (Nemecko)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S77"
+      ]
+    }
+  }
+}
