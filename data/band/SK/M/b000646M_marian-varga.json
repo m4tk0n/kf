@@ -1,0 +1,138 @@
+{
+  "id": "b000646M",
+  "name": "Marián Varga",
+  "genres": [
+    "art rock",
+    "progressive rock"
+  ],
+  "country": "SK",
+  "city": "Skalica",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenský klávesista, skladatel a hudebník. Po působení ve skupině Prúdy založil Collegium Musicum, jednu z klíčových československých artrockových skupin, a později spolupracoval s Pavolem Hammelom. Na Rockfestu v Praze 1. dubna 1989 zastupoval slovenskou scénu.",
+  "rok-od": 1969,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Marián Varga – životopis",
+      "publisher": "Oficiální web Mariána Vargy",
+      "url": "https://marianvarga.sk/sk/zivotopis.php",
+      "accessed_at": "2026-12-12",
+      "type": "official_artist_biography",
+      "notes": "Uvádí narození ve Skalici, členství v Prúdy, založení Collegium Musicum a jeho artrockové zaměření."
+    },
+    {
+      "id": "S2",
+      "title": "Rockfest 89 – história CHVM",
+      "publisher": "CHVM (oficiální web)",
+      "url": "https://www.chvm.sk/bio/historia/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Uvádí Mariána Vargu jako jednoho z hudebníků, kteří spolu s Vidiekem, BLaS a Zónou A zastupovali slovenskou scénu na Rockfestu 1989."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
