@@ -1,17 +1,20 @@
 {
   "id": "b000281B",
   "name": "Bessare Ungas",
-  "genres": [],
-  "country": null,
+  "genres": [
+    "punk",
+    "surf punk"
+  ],
+  "country": "Česko",
   "city": null,
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/bessarunggas",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Kapela doložená v pramenech pod variantami názvu Bessar Unggas a Bessare Ungas. Bandzone uvádí brněnskou punk/surf skupinu založenou v březnu 2003 pod pracovním názvem PSHP; zakládající členové Jack (saxofon), Johnny (basa), Proch (kytara) a Kubin (zpěv, texty). Punk.cz uvádí město Uherské Hradiště, zatímco Bandzone Brno. PUNKGEN používá v koncertním archivu 2008 variantu Bessare Ungas. Propojení všech záznamů a rozdíl v lokalizaci zůstávají nevyřešené.",
+  "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -26,6 +29,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí koncerty Načo Názov 1. 3. 2008 v klubu Beseda (Hodonín), 13. 6. 2008 v Tančírně (Ostrava), 1.–2. 8. 2008 na festivalu Punkáči deťom (Belan pub, Brezová pod Bradlom) a 9. 8. 2008 v Trnavé hoře."
+    },
+    {
+      "id": "S2",
+      "title": "Bessar Unggas – profil kapely na Bandzone",
+      "publisher": "Bessar Unggas",
+      "url": "https://bandzone.cz/bessarunggas",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone označuje Bessar Unggas jako brněnskou punk/surf kapelu založenou v březnu 2003 pod pracovním názvem PSHP. Zakládající členové: Jack (saxofon), Johnny (basa), Proch (kytara), Kubin (zpěv a texty). Punk.cz uvádí stejný název a vznik 2003, ale město Uherské Hradiště. PUNKGEN používá variantu „Bessare Ungas“ v kalendáři 2008; propojení varianty a identity není definitivně prokázáno a rozpor města zůstává."
     }
   ],
   "field_verification": {
@@ -40,21 +52,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/city": {
       "verified": false,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,13 +76,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -101,6 +113,12 @@
       "verified": true,
       "source_ids": [
         "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
