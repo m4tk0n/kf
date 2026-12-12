@@ -1,0 +1,110 @@
+{
+  "id": "e000629S",
+  "name": "Totální nasazení / Spínací špendlík / Tass / N.V.Ú. / Konflikt / další – Na Bojišti – Summer Pogo Fest, Trutnov",
+  "datum_od": "2003-06-28",
+  "datum_do": "2003-06-28",
+  "country": "CZ",
+  "city": "Trutnov",
+  "venue_id": null,
+  "band_ids": [
+    "b000080T",
+    "b000341S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Totální nasazení – koncertní archiv",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Retrospektivní archiv odehraných koncertů uvádí 2003-06-28, Trutnov, Na Bojišti – Summer Pogo Fest; mezi spoluúčinkujícími je Spínací špendlík. Archiv uvádí Spínací špendlík, Tass, N.V.Ú. a Konflikt jako spoluúčinkující."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2003-06-28",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a místo podle retrospektivního koncertního archivu."
+    }
+  ],
+  "notes": "Archiv uvádí Spínací špendlík, Tass, N.V.Ú. a Konflikt jako spoluúčinkující. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
