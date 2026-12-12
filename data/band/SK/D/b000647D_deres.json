@@ -1,0 +1,127 @@
+{
+  "id": "b000647D",
+  "name": "Dereš",
+  "genres": [
+    "hard rock"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": "https://www.deres.sk/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská rocková skupina založená v roce 1986 po odchodu Radovana Ortha a Martina Uherčíka z formace Spray. V roce 1987 se rozšířila o Vlada Šešeru; v roce 1988 odešel Orth a kapela pokračovala s novou sestavou. Oficiální historie dokládá působení skupiny v 80. letech.",
+  "rok-od": 1986,
+  "rok-do": 1990,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "História skupiny Dereš",
+      "publisher": "Dereš – oficiální web",
+      "url": "https://www.deres.sk/historia/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik v roce 1986, sestavy v letech 1986–1989 a vývoj skupiny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
