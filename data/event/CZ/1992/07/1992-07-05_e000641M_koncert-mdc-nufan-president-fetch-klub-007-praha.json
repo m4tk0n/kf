@@ -1,0 +1,150 @@
+{
+  "id": "e000641M",
+  "name": "Koncert MDC, Nufan (No Use For A Name) a President Fetch – Klub 007, Praha",
+  "datum_od": "1992-07-05",
+  "datum_do": "1992-07-05",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000006K",
+  "band_ids": [
+    "b000028M",
+    "b000037N",
+    "b000039P"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Prague – flyers and concert history",
+      "publisher": "ShowSpace",
+      "url": "https://www.showspace.org/locations/prague-cz",
+      "accessed_at": "2026-12-12",
+      "type": "concert_flyer_archive",
+      "notes": "Archiv plakátů uvádí MDC, Nufan a President Fetch v klubu 007 v Praze dne 5. 7. 1992. Nufan je zkrácené označení skupiny No Use For A Name."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1992-07-05",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Archiv plakátů uvádí přesný den a klub."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
