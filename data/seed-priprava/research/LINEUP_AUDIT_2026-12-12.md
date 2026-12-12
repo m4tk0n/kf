@@ -417,3 +417,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - `e000319E` – Millenium, Slaný (10. 11. 2001); archiv Totálního nasazení uvádí Aqva Silentia, ale úplnost samostatného koncertu zatím není potvrzena; bez `ok`.
 
 - Turné `t000004A` „Aqva Silentia – 15 let proti zkáze tour 2010“: doplněno `tour_id` u zastávek `e000304E`, `e000305E`, `e000306E`, `e000307E` a `e000316E`. Tour record už všechny tyto eventy evidoval v `event_ids`.
+
+
+### Revize eventů e000224P–e000226K – duben až červen 2010
+
+- `e000224P` – ponechán jediný záznam dobové pozvánky SIGI agency; odstraněna duplicitní kopie téhož URL. Pozvánka potvrzuje 30. 4. 2010, velký sál kulturního domu v Moravanech nad Váhom a čtyři kapely Načo Názov, Začiatok Konca, Punkreas a Odpad. Čas 19:00 v textu pořadatele se liší od 21:00 v záhlaví Szene1.at; tento rozpor zůstává zaznamenán, datum je ověřeno (https://www.szene1.at/event/punk_show_kulturny_dom_moravany_nad_vahom_30-4-2010-eid252278).
+- `e000225K` – Punkgen potvrzuje 22. 5. 2010, Klub Dreváreň, Považská Bystrica, a kompletní lineup Načo Názov, Ilegality a Fight4life. Odstraněna duplicitní kopie stejného zdroje, opraven název eventu a index, datum a všechny tři vazby ověřeny (https://punkgen.sk/koncerty.php?year=2010).
+- `e000226K` – Punkgen potvrzuje 12. 6. 2010, Bunker, Prešov, a lineup Načo Názov, Alerta a Deformácia. Odstraněna duplicitní kopie stejného zdroje, opraven název eventu a index, datum a všechny tři vazby ověřeny (https://punkgen.sk/koncerty.php?year=2010).
