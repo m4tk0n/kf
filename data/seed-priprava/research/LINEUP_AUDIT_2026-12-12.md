@@ -437,3 +437,11 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - `e000317E` – Sokolík, Frýdek-Místek (7. 3. 2009); doplněn The Perdition (ex Rev Ulice). Program je doložen městským zpravodajem, skutečné odehrání není potvrzeno následným reportem; `ok` pro úplnost lineup.
 - `e000318E` – Detonator Fest No. 4, Lesopark Ostrava (18. 5. 2001); potvrzeni Aqva Silentia, Zeměžluč a We-me-no, archiv uvádí i další neuvedené kapely; bez `ok`.
 - `e000319E` – Klub Millenium, Slaný (10. 11. 2001); archiv Totálního nasazení uvádí pouze Aqva Silentia; lineup ověřen; `ok`.
+
+
+### Opětovná kontrola navazujících eventů e000200S, e000202K a e000204R
+
+- `e000200S` – znovu ověřena oficiální kronika Led Sezelim (https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/). Potvrzuje 18. 9. 1993, místní kulturák ve Starém Šachově a sedm skutečně vystupujících kapel: Lunch Beat, Starý dobrý cirkus, Tei Purinui, Fuck Off, Tupá parta, Velvet Canibals a Ješitný Jolan (vystoupení Richny s Ješitným Jolanem). Led Sezelim nevystoupili. Konkrétní název/adresa kulturáku z pramene určit nejde; `venue_id` zůstává `null`, event bez `ok`.
+- `e000202K` – znovu ověřena oficiální historie Našrotu (https://www.nasrot.cz/page/historie-1988-1992/s43.aspx). Potvrzuje Našrot, Zpupný potomek, Veselé potápěče, Urnový háj a Atomovou mihuli, ale výslovně dodává „a další“. Pět evidovaných kapel je potvrzených, úplný lineup nikoli; nepřidávat domnělá jména a ponechat bez `ok`.
+- `e000204R` – znovu ověřen oficiální archiv Zóny A (https://www.zonaa.sk/koncerty.html). Pro březen 1989 ve Svitavách uvádí Zónu A a za ní Aku-Aku, Rozmazané děti, Oscar Band a výpustku. Čtyři evidované vazby jsou potvrzené, ale výpustka značí další nejmenované účinkující. Datum ponechat pouze na úrovni měsíce, venue neidentifikováno, event bez `ok`.
+- U těchto tří eventů nebyl nalezen spolehlivý pramen, který by doplnil chybějící identifikaci venue nebo úplný lineup. Neoznačovat je jako opravené jen na základě neúplných údajů.
