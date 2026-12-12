@@ -815,3 +815,12 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 
 - PUNKGEN potvrzuje čtyři účinkující: Hasiaci prístroj, Sitňan, Pexeso a Paralýza. Doplněny profily Pexeso (`b000916P`) a Paralýza (`b000917P`) jako minimální identity bez domýšlené biografie.
 - Založen venue profil v000250A „Atlantis – Breznička“; přesná adresa zůstává nedoložená. Event je zastávkou Uhaste smäd tour 2005 (t000005U), lineup je úplný podle PUNKGEN a event označen ok.
+
+
+### Revize eventu e000324E – Kravál fest No. 3, hřiště Kunčice (8. 8. 2003)
+
+- Oficiální archiv Totálního nasazení potvrzuje datum 8. 8. 2003, hřiště Kunčice a festival Kravál fest No. 3; původní lineup v databázi byl neúplný.
+- Dobový report Němé barikády z třetího Kunčického Kraválu uvádí 11 skutečně vystupujících kapel: Nakopnu Tě Bruce Lí, Promítací Kabina, Hibakusha, Abruptly Dissection, Němá Barikáda, Kohout plaší smrt, Tass, Totální nasazení, The Klemone's, P.V.A. a Aqva Silentia. Výslovně uvádí, že Cerebral Turbulency nedorazili a Abruptly Dissection je nahradili.
+- Do `band_ids` byly doplněny bezpečně identifikované existující profily Totálního nasazení (`b000080T`), Aqva Silentia (`b000070A`), Tass (`b000587T`) a Kohout plaší smrt (`b000411K`). Zbývajících sedm kapel vyžaduje samostatnou identifikaci a kontrolu duplicitních profilů; jejich názvy a stav jsou zapsány v eventu. Event proto zůstává bez `ok`.
+- Venue je potvrzeno archivem Totálního nasazení a dobovým reportem. Přesná adresa hřiště nebyla doložena.
+- Zdroje: https://totaci.cz/koncerty ; https://nemabarikada.czechcore.cz/archiv3.html ; https://nemabarikada.czechcore.cz/rozimpregnate.html ; https://www.czechcore.cz/Abruptly-Dissection-Liquid-Pus-Inkogruence-BY-XsinnerX-P1077450.html ; https://www.czechcore.cz/Hibakusha-P1077601.html .
