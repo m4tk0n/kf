@@ -22,6 +22,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Vlastní archiv kapely uvádí 27. 10. 2007 – DOUŠI BUŠI v Sokolíku ve Frýdku-Místku. Výslovně píše, že Mletý Standard vystoupil na soutěži amatérských skupin společně s kapelami Zatracená generace, Parkinson a MadFalls; kapela uvádí konečné 7. místo s 15 hlasy."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard – oficiální archiv",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Mletého Standardu potvrzuje kompletní čtveřici Mletý Standard, Zatracená generace, Parkinson a MadFalls; záznam soutěže navíc uvádí konečné 7. místo."
     }
   ],
   "date_claims": [
@@ -78,25 +87,31 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
