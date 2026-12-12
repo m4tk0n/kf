@@ -9,7 +9,7 @@
   "band_ids": [
     "b000006T"
   ],
-  "tour_id": null,
+  "tour_id": "t000003T",
   "sources": [
     {
       "id": "S1",
@@ -28,6 +28,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_database",
       "notes": "Nezávislý pomocný záznam potvrzuje datum 30. dubna 1987, The Ex, KS Sezepka a Brno; místo je identifikováno jako Šelepka na Šelepově ulici."
+    },
+    {
+      "id": "S3",
+      "title": "The Ex – Concerts Archive 1987",
+      "publisher": "The Ex – official website",
+      "url": "https://theex.nl/concerts-archive.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_concert_archive",
+      "notes": "Chronologie potvrzuje brněnskou zastávku 30. 4. 1987 v souvislé východoevropské koncertní sérii mezi polskými a maďarsko-jugoslávskými zastávkami."
     }
   ],
   "date_claims": [
@@ -92,8 +101,11 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
     },
     "/band_ids/0": {
       "verified": true,
@@ -134,6 +146,14 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
       ]
     }
   }
