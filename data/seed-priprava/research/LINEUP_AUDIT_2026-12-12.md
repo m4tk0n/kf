@@ -660,3 +660,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Přímá kontrola archivní stránky Darkzin potvrzuje datum 3. 9. 2022, začátek v 18:30, klub Mír na náměstí Míru 765 a tři jmenované kapely: Hlavní Jistič (`b000205H`), VPV (`b000227V`) a Načo Názov (`b000069N`) (https://www.darkzin.cz/archiv-probehlych-akci/night-punk/).
 - Plakát obsahuje navíc text „Braig Punk – Ostrožská Nová Ves“. Vyhledání přesného názvu nepřineslo spolehlivou identifikaci; není jasné, zda jde o další kapelu, nebo jinou informaci na grafice. Žádný profil ani vazba nebyly vytvořeny odhadem. Úplnost lineupů proto zůstává neověřená a event bez `ok`.
 - Opraveny chybné odkazy `S1`/`S2` v `field_verification` `/band_ids` na skutečné zdroje `S45`/`S46`; datum a jeho rozsah jsou nyní označeny jako ověřené.
+
+
+### Revize eventu e000378E – Lesní PUnK 2009, Ranč u Pecy
+
+- Doloženy dva konkrétní účinkující: Mletý Standard (archiv kapely uvádí 3. 7. 2009) a Mentálně narušená moucha (její koncertní archiv potvrzuje 4. 7. 2009 v Dřeveši, ranči u Pecy). Potvrzeno, že šlo o první dvoudenní ročník festivalu.
+- Založen venue profil v000245R „Ranč u Pecy“ a propojen s eventem. Event pokrývá 3.–4. 7. 2009; úplný lineup pořadatelův archiv nezveřejňuje, proto zůstává bez ok.
