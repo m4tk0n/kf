@@ -9,7 +9,11 @@
   "band_ids": [
     "b000080T",
     "b000341S",
-    "b000411K"
+    "b000411K",
+    "b000595V",
+    "b000593Z",
+    "b000594M",
+    "b000596F"
   ],
   "tour_id": null,
   "sources": [
@@ -33,7 +37,7 @@
       "notes": "Datum a místo podle retrospektivního koncertního archivu účinkující kapely."
     }
   ],
-  "notes": "Archiv Totálního nasazení uvádí Spínací špendlík mezi účinkujícími festivalu. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID. Doplněny existující katalogové profily všech dalších účinkujících, jejichž identita byla ověřena samostatnými prameny.",
+  "notes": "Archiv Totálního nasazení uvádí Spínací špendlík mezi účinkujícími festivalu. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID. Doplněny existující katalogové profily všech dalších účinkujících, jejichž identita byla ověřena samostatnými prameny. Doplněny další identifikované kapely a jejich katalogová ID podle samostatných kapelních profilů; zbývající účinkující vyžadují další ověření identity.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -132,6 +136,30 @@
       ]
     },
     "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/6": {
       "verified": true,
       "source_ids": [
         "S1"
