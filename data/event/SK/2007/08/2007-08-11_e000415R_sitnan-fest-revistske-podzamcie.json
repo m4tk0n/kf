@@ -10,10 +10,26 @@
     "b000164H",
     "b000270S",
     "b000209K",
-    "b000293C"
+    "b000293C",
+    "b000290S",
+    "b000198E",
+    "b000295H",
+    "b000048S",
+    "b000212N",
+    "b000306J",
+    "b000252P"
   ],
   "tour_id": null,
   "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí 13. 8. 2007 Revištské Podzámčie a lineup Konflikt, Volant (CZ), Editor, Hasiaci prístroj, Hospital bukra, ŠHT, Sitňan, Cenzúra, Spray, Nekultúra, Jediná možnosť, Prípad pre Samantu a ZNT."
+    },
     {
       "id": "S2",
       "title": "ŠHT – koncertní archiv",
@@ -21,7 +37,7 @@
       "url": "https://sht.szm.sk/koncerty.htm",
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
-      "notes": "Archiv ŠHT uvádí 11. 8. 2007 Sitňan fest – 15 punkrockových skupin v Revištském Podzámčí a mezi účinkujícími Sitňan, Konflikt, Hasiaci prístroj, Volant a Cenzúra. Úplný lineup není uveden; Volant nemá v katalogu ověřené band_id."
+      "notes": "Archiv ŠHT uvádí Sitňan fest – 15 punkrockových skupin v Revištském Podzámčí dne 11. 8. 2007 a mezi účinkujícími Sitňan, Konflikt, Hasiaci prístroj, Volant a Cenzúra. Datum se liší od PUNKGEN (13. 8. 2007)."
     }
   ],
   "date_claims": [
@@ -31,7 +47,15 @@
       "source_ids": [
         "S2"
       ],
-      "notes": "Datum, místo a část lineupu pocházejí z retrospektivního koncertního archivu kapely ŠHT. Úplný program není doložen; venue_id zůstává null."
+      "notes": "Datum uvádí archiv ŠHT."
+    },
+    {
+      "date": "2007-08-13",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum uvádí ročníkový koncertní přehled PUNKGEN; shoduje se místo a podstatná část lineupu, takže jde pravděpodobně o tutéž akci, ale datum nelze bez dalšího pramene rozhodnout."
     }
   ],
   "field_verification": {
@@ -46,14 +70,16 @@
       ]
     },
     "/datum_od": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
     "/datum_do": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
@@ -76,6 +102,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
@@ -86,12 +113,14 @@
     "/sources": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
@@ -123,6 +152,30 @@
       "verified": true,
       "source_ids": [
         "S2"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
       ]
     }
   }
