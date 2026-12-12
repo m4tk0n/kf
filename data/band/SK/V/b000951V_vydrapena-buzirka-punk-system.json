@@ -1,0 +1,118 @@
+{
+  "id": "b000951V",
+  "name": "Vydrapená Bužírka Punk System",
+  "genres": [
+    "punk"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková skupina založená v roce 2000. Frontmanem je Michal Kaščák.",
+  "rok-od": 2000,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Vydrapená Bužírka Punk System – profil",
+      "publisher": "GoOut",
+      "url": "https://goout.net/sk/vydrapena-buzirka-punk-system/pzibead/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí slovenskou punkovou skupinu a vznik v roce 2000."
+    },
+    {
+      "id": "S2",
+      "title": "Fest Fajný Fest 2024",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/fest-fajny-fest-2024/ezlwlsh/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Uvádí skupinu v line-upu festivalu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
