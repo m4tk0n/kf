@@ -5,7 +5,7 @@
   "datum_do": "2015-02-20",
   "country": "CZ",
   "city": "Písek",
-  "venue_id": null,
+  "venue_id": "v000232P",
   "band_ids": [
     "b000066C"
   ],
@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_archive",
       "notes": "Oficiální chronologie/fotogalerie uvádí konkrétní koncerty a jejich data."
+    },
+    {
+      "id": "S2",
+      "title": "Divadlo Pod čarou – adresa",
+      "publisher": "Divadlo Pod čarou",
+      "url": "https://podcarou.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_profile",
+      "notes": "Potvrzuje identitu a adresu místa Pod čarou v Písku."
     }
   ],
   "date_claims": [
@@ -67,8 +76,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -77,7 +88,7 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/date_claims": {
