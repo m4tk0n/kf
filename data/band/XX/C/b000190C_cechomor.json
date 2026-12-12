@@ -1,22 +1,46 @@
 {
   "id": "b000190C",
   "name": "Čechomor",
-  "genres": [],
-  "country": null,
+  "genres": [
+    "folk rock",
+    "world music"
+  ],
+  "country": "Česko",
   "city": null,
   "urls": {
-    "web": null,
+    "web": "https://www.cechomor.cz/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Česká hudební skupina, která osobitě zpracovává české, moravské a slovenské lidové písně. Vznikla na jaře 1988 pod názvem I. Českomoravská nezávislá hudební společnost. Později vystupovala jako Českomoravská hudební společnost a od roku 2000 používá název Čechomor. Oficiální web uvádí současné členy František Černý, Karel Holas, Jan Kolář, Matěj Lienert a Lukáš Čunta.",
+  "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Dověcnosti",
+      "year": 1990,
+      "type": "album"
+    },
+    {
+      "title": "Mezi horami",
+      "year": 1996,
+      "type": "album"
+    },
+    {
+      "title": "Čechomor",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "Proměny",
+      "year": 2001,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S52",
@@ -26,6 +50,15 @@
       "accessed_at": "2026-12-09",
       "type": "festival_report",
       "notes": "Potvrzuje konání Ekofestu 16. 7. 2010 v Mestskom amfiteátri v Trnave a účast Načo Názov v programu. Stejnou sestavu uvádí také Trnava-live.sk."
+    },
+    {
+      "id": "S2",
+      "title": "Čechomor – oficiální historie kapely",
+      "publisher": "Čechomor",
+      "url": "https://www.cechomor.cz/kapela/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální web uvádí vznik skupiny na jaře 1988 jako I. Českomoravská nezávislá hudební společnost. V roce 1990 vyšlo debutové album Dověcnosti; po přechodném názvu Českomoravská hudební společnost se v roce 2000 název zkrátil na Čechomor. Žánrově jde o českou hudební skupinu originálně zpracovávající české, moravské a slovenské lidové písně. Web uvádí aktuální členy František Černý, Karel Holas, Jan Kolář, Matěj Lienert a Lukáš Čunta."
     }
   ],
   "field_verification": {
@@ -40,15 +73,15 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/city": {
@@ -64,15 +97,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +133,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/sources": {
@@ -112,8 +145,10 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
