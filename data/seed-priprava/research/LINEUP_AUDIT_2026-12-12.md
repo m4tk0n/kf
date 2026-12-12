@@ -14,7 +14,7 @@
 - `e000629S` Tass `b000587T`, N.V.Ú. `b000134N`, Konflikt `b000209K`; dva duplicitní event JSON soubory sjednoceny.
 - `e000630S` IN Public iLL `b000487I`
 - `e000631S` Čertůf punk `b000191C`, Tass `b000587T`, Ilegality `b000208I`; duplicitní soubory sjednoceny.
-- `e000632S` Deratizéři `b000589D`, V.T.Marvin `b000595V`, Žabí Majer `b000593Z`, IN Public iLL `b000487I`, Model 77 `b000594M`, Kohout plaší smrt `b000411K`, Funkce šroubu `b000596F`; duplicitní soubory sjednoceny.
+- `e000632S` Deratizéři `b000589D`, V.T.Marvin `b000071V`, Žabí Majer `b000593Z`, IN Public iLL `b000487I`, Model 77 `b000594M`, Kohout plaší smrt `b000411K`, Funkce šroubu `b000596F`; duplicitní soubory sjednoceny.
 - `e000635S` VHS `b000455V`, Kohout plaší smrt `b000411K`; duplicitní soubory sjednoceny.
 - `e000636S` Zkorodované potrubí `b000590Z`, Družba `b000282D`, Punk Floid `b000371P`, Země na Kabel (Z.N.K.) `b000598Z`.
 - `e000637S` Barb Wire Dolls `b000452B`; Nick Cash je sólový účinkující, ne kapelní profil.
