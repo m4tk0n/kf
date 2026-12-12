@@ -5,7 +5,7 @@
   "datum_do": "1993-10-28",
   "country": "CZ",
   "city": "Děčín",
-  "venue_id": null,
+  "venue_id": "v000233H",
   "band_ids": [
     "b000081T",
     "b000083J",
@@ -25,6 +25,15 @@
       "notes": "Kronika Led Sezelim uvádí přesné datum, místo a účinkující festivalu ŠAHUN '93 a minirockfestu v Harold Clubu Děčín; potvrzuje účast Tei Purinui a Ješitného Jolanu. Kronika uvádí také Krvavé stroje, V.O.I.D, Horrock a Rollnamol; do vazeb jsou zatím zařazeny Tei Purinui a Ješitný Jolan.",
       "id": "S1",
       "accessed_at": "2026-12-09"
+    },
+    {
+      "id": "S2",
+      "title": "Harold Club – doložení místa",
+      "publisher": "Led Sezelim – oficiální kronika",
+      "url": "https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/",
+      "accessed_at": "2026-12-12",
+      "type": "band_chronicle",
+      "notes": "Potvrzuje Harold Club v Děčíně jako místo konání Minirockfestu 28. 10. 1993."
     }
   ],
   "date_claims": [
@@ -115,11 +124,14 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/band_ids/0": {
