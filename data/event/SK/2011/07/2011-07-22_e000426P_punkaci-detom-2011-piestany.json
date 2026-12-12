@@ -1,0 +1,130 @@
+{
+  "id": "e000426P",
+  "name": "Punkáči deťom 2011 – Hasiaci prístroj / SPS / Lord Alex / N.V.Ú. / Odpad / další účinkující",
+  "datum_od": "2011-07-22",
+  "datum_do": "2011-07-23",
+  "country": "SK",
+  "city": "Piešťany",
+  "venue_id": null,
+  "band_ids": [
+    "b000164H",
+    "b000021S",
+    "b000045L",
+    "b000134N",
+    "b000213O"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2011",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2011",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí festival Punkáči deťom 2011 v Piešťanech 22.–23. 7. 2011 a mezi účinkujícími Hasiaci prístroj, SPS, Lord Alex, N.V.Ú. a Odpad. Neuvádí přesné místo konání ani konkrétní den vystoupení kapely."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2011-07-22",
+      "precision": "range",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "PUNKGEN uvádí festival v rozsahu 2011-07-22 až 2011-07-23; přesný den vystoupení Hasiaci prístroj není určen."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
