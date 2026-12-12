@@ -1,17 +1,20 @@
 {
   "id": "b000225S",
   "name": "Suburban Terrorist",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "death metal",
+    "hardcore"
+  ],
+  "country": "Slovensko",
+  "city": "Beluša",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Slovenská kapela z Beluše, aktivní od května 2001. Začínala jako old-school hardcore; první demo nahrála na jaře 2002 a druhé promo v roce 2003. Po personálních odchodech obnovila činnost na konci roku 2004 v pozměněné sestavě a hudebně se posunula směrem k death metalu. Dostupné profily dokumentují členy To2my, Matej Bírošík a Šimon Španihel a řadu bývalých členů.",
+  "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -26,6 +29,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "Suburban Terrorist – profil kapely na Obscene Extreme",
+      "publisher": "Obscene Extreme",
+      "url": "https://obsceneextreme.cz/cs/bands/detail/id/suburban-terrorist",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Profil uvádí slovenskou kapelu z Beluše, hrající od května 2001. Začínala jako old-school hardcore; demo nahrála na jaře 2002, druhé promo o rok později. Po personálních odchodech se vrátila na konci roku 2004 v pozměněné sestavě. Metal Archives ji řadí k death metal/hardcore, uvádí vznik 2001 a členy To2my, Matej Bírošík, Šimon Španihel; historicky mimo jiné Ľuboš Bača, Soty, Bongo, Rado, Macej, Miso a Martin Valkár."
     }
   ],
   "field_verification": {
@@ -40,21 +52,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +76,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-do": {
