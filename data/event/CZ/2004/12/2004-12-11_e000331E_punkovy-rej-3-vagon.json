@@ -7,15 +7,20 @@
   "city": "Havlíčkův Brod",
   "venue_id": null,
   "band_ids": [
-    "b000070A",
     "b000134N",
+    "b000787P",
     "b000550S",
+    "b000664G",
     "b000071V",
+    "b000070A",
     "b000254H",
     "b000442T",
     "b000371P",
-    "b000625P",
-    "b000022Z"
+    "b000788Z",
+    "b000659S",
+    "b000789R",
+    "b000790M",
+    "b000625P"
   ],
   "tour_id": null,
   "sources": [
@@ -36,6 +41,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Retrospektivní archiv Punk Floid potvrzuje záznam 11. 12. 2004 Havlíčkův Brod – Vagon – Punkový Rej č. 3 a výslovně uvádí Aqva Silentia v line-upu. Doplňuje Zónu A, Plus Mínus, N.V.Ú., Sex Deviants, Gaunery, Houbu, Zpraku!, Thalidomide, Sicherhatesystem, Rude Guerilla, Primitiv Plebs a Mimoritmus. Konání je tedy doloženo i archivem účinkující kapely, nikoli pouze dobovým oznámením."
+    },
+    {
+      "id": "S3",
+      "title": "Lineup – dobový program nebo archiv",
+      "publisher": "FOBIAZINE / Punk Floid",
+      "url": "https://www.fobiazine.net/article/2190/punkovy-rej-c-3/",
+      "accessed_at": "2026-12-12",
+      "type": "event_lineup_archive",
+      "notes": "Dobové oznámení FOBIAZINE a retrospektivní archiv Punk Floid potvrzují lineup 14 kapel. Opraven chybný záznam Zóna A, který v programu nebyl; doplněny Plus Mínus, Gauneři, Zpraku!, Sicherhatesystem, Rude Guerilla a Mimoritmus."
     }
   ],
   "date_claims": [
@@ -92,8 +106,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/tour_id": {
@@ -109,64 +122,85 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/6": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/7": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/8": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   },
