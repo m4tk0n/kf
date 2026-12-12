@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S9",
+      "title": "Underground fest 2006 – line-up",
+      "publisher": "Last.fm",
+      "url": "https://www.last.fm/festival/3337763+Underground+fest+2006/lineup",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Archivní festivalová stránka uvádí Hasiaci prístroj mezi účinkujícími 8. 7. 2006 v Elefant klubu v Martině. Line-up dále zahrnuje Absurdita, Atentat, Chov-hro-chov, Ježišovi Pivo Nelej, Kaktus, Maso, Nulove spojenie, N.V.Ú., Rozpor, Sitňan, Soukromey pozemek a Vandali."
     }
   ],
   "field_verification": {
@@ -100,8 +109,41 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S9"
       ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
