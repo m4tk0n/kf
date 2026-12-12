@@ -5,7 +5,7 @@
   "datum_do": "2017-09-03",
   "country": "SK",
   "city": "Opatovce",
-  "venue_id": "v000091F",
+  "venue_id": "v000241K",
   "band_ids": [
     "b000732G",
     "b000733H",
@@ -63,7 +63,7 @@
       "url": "https://festivaly.eu/sk/interpreti/naco-nazov/2426/uskutocnene-akcie",
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
-      "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+      "notes": "Sekundární archiv uvádí interval 31. 8.–3. 9. 2017 a účast Načo Názov. Rozdíl oproti oficiálnímu programu (31. 8.–2. 9.) odpovídá ranním odjezdům kyvadlové dopravy 3. 9.; datum ukončení festivalového hraní je 2. 9., odjezd návštěvníků pokračoval 3. 9."
     },
     {
       "id": "S2",
@@ -72,7 +72,16 @@
       "url": "https://www.inviton.eu/e-8890/festival-punkaci-detom-2017",
       "accessed_at": "2026-12-12",
       "type": "official_festival_lineup",
-      "notes": "Oficiální festivalová stránka uvádí 46 interpretů 7. ročníku Punkáči deťom, 31. 8.–2. 9. 2017 v Opatovcích u Trenčína. Všech 46 jmen z publikovaného seznamu bylo přiřazeno k existujícím záznamům nebo založeno jako nový band/interpret. Festivalový zdroj uvádí téměř 50 kapel; počet 46 odpovídá zveřejněnému seznamu."
+      "notes": "Oficiální stránka organizátora uvádí 46 konkrétně pojmenovaných interpretů, 31. 8.–2. 9. 2017 a místo „areál rybníkov v obci Opatovce“. Text uvádí tři hrací dny; 3. 9. jsou v programu pouze ranní kyvadlové odjezdy z festivalového parkoviště. Zápatí stránky uvádí Letisko Trenčín, což odporuje hlavnímu textu; pro místo konání je upřednostněn hlavní text a doprava do Opatovců."
+    },
+    {
+      "id": "S3",
+      "title": "Kontakt pre Kemping Rybníky Opatovce",
+      "publisher": "Kemping Rybníky Opatovce",
+      "url": "https://www.campingopatovce.sk/contact.asp",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální provozovatel pojmenovává kemp jako Kemping Rybníky Opatovce v katastru Opatovce. V kombinaci s textem organizátora o areálu rybníků v Opatovcích identifikuje areál festivalu."
     }
   ],
   "date_claims": [
@@ -80,9 +89,19 @@
       "date": "2017-08-31",
       "precision": "day",
       "source_ids": [
+        "S2",
         "S49"
       ],
-      "notes": "Festivaly.eu uvádí interval 31. 8.–3. 9. 2017 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Začátek festivalu potvrzuje oficiální program a archiv Načo Názov."
+    },
+    {
+      "date": "2017-09-03",
+      "precision": "day",
+      "source_ids": [
+        "S49",
+        "S2"
+      ],
+      "notes": "Festivaly.eu uvádí konec intervalu 3. 9.; oficiální program uvádí tři hrací dny 31. 8.–2. 9. a ranní kyvadlové odjezdy z areálu 3. 9. Datum do je proto zachováno jako konec pobytu/odjezdu, nikoli jako další hrací den."
     }
   ],
   "field_verification": {
@@ -93,37 +112,41 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids": {
@@ -139,8 +162,9 @@
       ]
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
@@ -153,24 +177,28 @@
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
@@ -441,6 +469,34 @@
     "/band_ids/45": {
       "verified": true,
       "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S49",
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S49",
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S49",
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S49",
         "S2"
       ]
     }
