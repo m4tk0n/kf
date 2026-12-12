@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská kapela z městské části Trnávka, aktivní v letech 2003–2017. Vznikla koncem srpna 2003; založili ji sourozenci Jan a Jakub Hrčkovi a Rišo „Šuky“ Progner. V roce 2005 nahrála třískladbové demo a vydala neoficiální album Mexico. V roce 2006 se připojil Leďo, později v krátké sestavě hráli Randy a Stenli. Po návratu Šukyho v roce 2014 usedl za bicí Šteffi „Buben“ Kovalčík. Kolem roku 2017 kapela utlumila koncertní činnost.",
+  "description": "Bratislavská kapela z městské části Trnávka, aktivní v letech 2003–2017. Vznikla koncem srpna 2003; založili ji sourozenci Jan a Jakub Hrčkovi a Rišo „Šuky“ Progner. V roce 2005 nahrála třískladbové demo a vydala neoficiální album Mexico. V roce 2006 se připojil Leďo, později v krátké sestavě hráli Randy a Stenli. Po návratu Šukyho v roce 2014 usedl za bicí Šteffi „Buben“ Kovalčík. Kolem roku 2017 kapela utlumila koncertní činnost. Dne 23. 10. 2015 vystoupil Kaktus v bratislavském Randal Clubu jako místní podpora turné Monarchy Madness kapel The Trousers, Reverend Backflash a Degradace.",
   "rok-od": 2003,
   "rok-do": 2017,
   "prvni koncert": null,
@@ -87,6 +87,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_history_profile",
       "notes": "Profil uvádí bratislavskou kapelu z Trnávky, aktivní 2003–2017, vznik koncem srpna 2003. Zakladatelé Jan a Jakub Hrčkovi a Rišo „Šuky“ Progner. V roce 2005 demo a neoficiální album Mexico; dále Rocking Village (2009), Mária (2011), split s Degradace (2012), V správnom lokále (2014). V roce 2014 návrat Šukyho a bubeník Šteffi „Buben“ Kovalčík; od cca 2017 útlum koncertní činnosti."
+    },
+    {
+      "id": "S63",
+      "title": "Miniturnén a The Trousers",
+      "publisher": "MyMusic.hu",
+      "url": "https://mymusic.hu/20151012_miniturnen_a_the_trousers",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Dobové oznámení z 12. 10. 2015 potvrzuje třízastávkové turné Monarchy Madness: 23. 10. Bratislava/Randal Club, 24. 10. Budapest/Kuplung a 25. 10. Graz/Wakuum Club. Na všech třech zastávkách hrály Degradace, Reverend Backflash a The Trousers; místní podporu tvořili Kaktus, Baby on the Woods a Löve Icons podle jednotlivých měst."
     }
   ],
   "field_verification": {
@@ -125,7 +134,11 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S61",
+        "S9",
+        "S62",
+        "S3",
+        "S63"
       ]
     },
     "/rok-od": {
@@ -164,7 +177,10 @@
       "verified": true,
       "source_ids": [
         "S61",
-        "S9"
+        "S9",
+        "S62",
+        "S3",
+        "S63"
       ]
     },
     "/sources/1": {
