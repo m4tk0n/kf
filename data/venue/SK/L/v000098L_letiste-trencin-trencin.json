@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "description": "Letiště Trenčín – festivalový areál v Trenčíně. Oficiální stránka pořadatele festivalu Punkáči deťom 2022 výslovně uvádí místo konání jako letiště Trenčín.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom 2022 – oficiální festivalový lineup",
+      "publisher": "Inviton / organizátor festivalu",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_lineup",
+      "notes": "Oficiální stránka pořadatele uvádí konání festivalu 24.–27. 8. 2022 na letišti Trenčín."
     }
   ],
   "field_verification": {
@@ -31,19 +40,22 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S2"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S2"
       ]
     },
     "/address": {
@@ -53,9 +65,10 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S2"
       ]
     },
     "/urls": {
