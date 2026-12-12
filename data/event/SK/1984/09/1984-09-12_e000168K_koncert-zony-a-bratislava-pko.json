@@ -18,9 +18,9 @@
       "title": "Zóna A – koncerty",
       "publisher": "Zóna A (official website)",
       "url": "https://www.zonaa.sk/koncerty.html",
-      "accessed_at": "2026-12-08",
+      "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
-      "notes": "Oficiální archiv Zóny A uvádí 1984-09-12, Bratislava, PKO. Obvodná súťaž politickej piesne; hosté Acylpirin a Rabat. Pro Rabat zatím není dohledána další identifikační stopa."
+      "notes": "Oficiální archiv Zóny A uvádí 1984-09-12, Bratislava, PKO. Obvodná súťaž politickej piesne; hosté Acylpirin a Rabat. Výpustka za Rabat signalizuje další neuvedené účinkující, takže současný seznam není úplný."
     }
   ],
   "date_claims": [
@@ -75,12 +75,24 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1"
       ]
     },
     "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S1"
@@ -127,18 +139,6 @@
       ]
     },
     "/date_claims/0/notes": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/band_ids/1": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S1"
