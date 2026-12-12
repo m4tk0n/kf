@@ -1,0 +1,163 @@
+{
+  "id": "e000396H",
+  "name": "Uhaste smäd tour – Hasiaci prístroj / Sitňan / Norton",
+  "datum_od": "2005-03-12",
+  "datum_do": "2005-03-12",
+  "country": "SK",
+  "city": "Poprad",
+  "venue_id": null,
+  "band_ids": [
+    "b000164H",
+    "b000270S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Real Enemy č. 3 – koncertní report 12. 3. 2005",
+      "publisher": "Real Enemy",
+      "url": "https://knihovna.skinhead.cz/real_enemy/re_3.pdf#page=6",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_fanzine_concert_report",
+      "notes": "Dobový report popisuje uskutečněný koncert v Popradu 12. 3. 2005 v rámci Uhaste smäd tour. Výslovně jmenuje Hasiaci prístroj, Sitňan a Norton a popisuje vystoupení všech tří kapel. Místo uvádí jako KC Poprad / klub C."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2005",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí 12. 3. 2005 Poprad @ DK a kapely Hasiaci prístroj a Sitňan. Rozdíl KC Poprad / klub C vs. DK Poprad zůstává nevyřešen; venue_id proto není přiřazeno."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2005-03-12",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Přesné datum uvádí dobový report i ročníkový archiv."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
