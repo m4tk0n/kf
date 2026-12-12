@@ -1,0 +1,105 @@
+{
+  "id": "v000252M",
+  "name": "Metro Club",
+  "country": "SK",
+  "city": "Šaľa",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Hudební klub v Šali, doložený v koncertních archivech v roce 2005. Pozdější adresáře uvádějí rozdílné adresy (Kpt. Jaroša 2 a Námestie Alexandra Dubčeka); přesné umístění pro rok 2005 proto zůstává neověřené.",
+  "urls": {
+    "web": "http://metroklub.sk/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Metro Club – profil klubu",
+      "publisher": "SZM.sk",
+      "url": "https://www.szm.sk/sala/metro-club",
+      "accessed_at": "2026-12-12",
+      "type": "venue_directory",
+      "notes": "Adresář uvádí Metro Club v Šali na Kpt. Jaroša 2."
+    },
+    {
+      "id": "S2",
+      "title": "Metro Club – koncertní prostor",
+      "publisher": "Resident Advisor",
+      "url": "https://ra.co/clubs/metroclubsala",
+      "accessed_at": "2026-12-12",
+      "type": "venue_directory",
+      "notes": "Pozdější klubový přehled uvádí Metro Club v Šali; adresa se liší od staršího adresáře."
+    },
+    {
+      "id": "S3",
+      "title": "Koncerty 2005 – PUNKGEN",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí 8. 4. 2005 koncert v Metro Klubu v Šali."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
