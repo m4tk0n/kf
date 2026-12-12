@@ -1,0 +1,166 @@
+{
+  "id": "e000548T",
+  "name": "25 let narozeniny Kečupa, Oty a Toma – The Fialky / Degradace, XT3, Praha",
+  "datum_od": "2008-05-03",
+  "datum_do": "2008-05-03",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000167X",
+  "band_ids": [
+    "b000349T",
+    "b000278D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv The Fialky uvádí 3. 5. 2008 narozeninovou akci v pražském XT3, kde vystoupila Degradace; uveden je také host a afterparty DJ Street Selectors."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-05-03",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum, místo a účast Degradace uvedeny v retrospektivním archivu The Fialky."
+    }
+  ],
+  "notes": "Retrospektivní archiv The Fialky uvádí narozeninovou akci v XT3 s Degradací a dalším hostem. Neznámého hosta a DJ Street Selectors nevedu jako kapely.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
