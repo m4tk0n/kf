@@ -1,0 +1,82 @@
+{
+  "id": "v000233H",
+  "name": "Harold Club",
+  "country": "CZ",
+  "city": "Děčín",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Hudební klub v Děčíně, v němž se 28. října 1993 konal Minirockfest s účastí Tei Purinui, Ješitného Jolanu, Led Sezelim, Rollnamol, Krvavých strojů, V.O.I.D a Horrocku. Přesná adresa není v použité kronice uvedena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Den po dni (z kroniky kapely) – 1993–1995",
+      "publisher": "Led Sezelim – oficiální kronika",
+      "url": "https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/",
+      "accessed_at": "2026-12-12",
+      "type": "band_chronicle",
+      "notes": "Uvádí přesné datum, místo Harold Club v Děčíně a účinkující Minirockfestu 28. 10. 1993."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
