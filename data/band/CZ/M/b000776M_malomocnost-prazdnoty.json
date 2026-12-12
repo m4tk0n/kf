@@ -5,20 +5,66 @@
     "punk"
   ],
   "country": "CZ",
-  "city": null,
+  "city": "Most",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/malomocnostprazdnoty",
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punková kapela Malomocnost prázdnoty. Její účast na koncertě v Barrák Music Clubu v Ostravě 25. 9. 2020 je doložena oficiálním programem klubu; další údaje o původu, sestavě a diskografii zde nejsou doplňovány bez samostatného ověření.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Mostecká česká punková kapela založená v roce 1995. Původní sestavu tvořili Zvíře (kytara), Kouba (baskytara), Pisky (bicí) a Filda (zpěv); Kouba byl později nahrazen Peprníkem (Pepr). Po personálních a organizačních problémech a odchodu Peprníka se kapela v srpnu 1998 rozpadla. V roce 2003 obnovila činnost pro koncertní turné, při němž za Piskyho nastoupil Šípus; po turné byl oznámen konec, přesto se kapela ještě příležitostně objevila na pódiu v letech 2005 a 2006. V roce 2015 se vrátila v původní sestavě, odehrála další koncerty a vydala CD Petroleus Mostensis, které znovu zpracovalo starší demosnímky a raritní skladby. Bandzone uvádí ukončení činnosti v roce 2022. Malomocnost prázdnoty je samostatná kapela; její personální a historická návaznost na Spínací špendlík neznamená totožnost obou projektů.",
+  "rok-od": 1995,
+  "rok-do": 2022,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1996,
+      "nazev": "Zkurvená generace",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1996,
+      "nazev": "Pátek 13.",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Přestaň věřit",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1998,
+      "nazev": "Děti země",
+      "nosic": "MC"
+    },
+    {
+      "rok": 2009,
+      "nazev": "Jsem zlomenej",
+      "nosic": null
+    },
+    {
+      "rok": 2009,
+      "nazev": "Fuck šos",
+      "nosic": null
+    },
+    {
+      "rok": 2009,
+      "nazev": "Discofilie",
+      "nosic": null
+    },
+    {
+      "rok": 2009,
+      "nazev": "Zpátky na stromy",
+      "nosic": null
+    },
+    {
+      "rok": 2015,
+      "nazev": "Petroleus Mostensis",
+      "nosic": "CD"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -28,6 +74,69 @@
       "accessed_at": "2026-12-12",
       "type": "official_venue_event_listing",
       "notes": "Oficiální program klubu potvrzuje účast Malomocnosti prázdnoty na koncertě 25. 9. 2020 společně s N.V.Ú. a Aqva Silentia."
+    },
+    {
+      "id": "S2",
+      "title": "Malomocnost Prázdnoty – profil a historie kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/malomocnost-prazdnoty/pzirwrf/",
+      "accessed_at": "2026-12-12",
+      "type": "band_history_profile",
+      "notes": "Uvádí vznik v roce 1995 v Mostě, původní sestavu Zvíře (kytara), Kouba (basa), Pisky (bicí), Filda (zpěv), příchod Peprníka místo Kouby, rozpad v srpnu 1998, turné 2003 se Šípusem místo Piskyho a vystoupení v letech 2005 a 10. 6. 2006 v Modré Vopici."
+    },
+    {
+      "id": "S3",
+      "title": "Malomocnost Prázdnoty – oficiální profil",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/malomocnostprazdnoty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Most, punk/rock, ukončení činnosti v roce 2022, koncertní archiv se 70 položkami, nahrávky Petroleus Mostensis (2015; samostatně evidováno i vydání 2017) a singly z roku 2009."
+    },
+    {
+      "id": "S4",
+      "title": "Malomocnost prázdnoty – profil kapely",
+      "publisher": "CSMUSIC",
+      "url": "https://www.csmusic.cz/skup-573-malomocnost-prazdnoty",
+      "accessed_at": "2026-12-12",
+      "type": "band_history_profile",
+      "notes": "Uvádí českou punkovou kapelu založenou v Mostě roku 1995, rozpad v roce 1998 a definitivní ukončení působení 12. 9. 2003; uvádí nahrávky Děti země (1998), Přestaň věřit (1997) a Zkurvená generace (1996)."
+    },
+    {
+      "id": "S5",
+      "title": "Malomocnost prázdnoty, demáče a raritky na novém albu",
+      "publisher": "Full Moon",
+      "url": "https://www.fullmoonzine.cz/malomocnost-prazdnoty-demace-a-raritky-na-novem-albu/",
+      "accessed_at": "2026-12-12",
+      "type": "music_press_release",
+      "notes": "Článek z 20. 7. 2015 popisuje návrat mostecké kapely v původní sestavě a vydání CD Petroleus Mostensis, které znovu nahrává starší demáče a doplňuje raritní skladby."
+    },
+    {
+      "id": "S6",
+      "title": "Malomocnost prázdnoty",
+      "publisher": "iReferaty.cz",
+      "url": "https://ireferaty.cz/318/2699/Malomocnost-prazdnoty",
+      "accessed_at": "2026-12-12",
+      "type": "historical_band_profile",
+      "notes": "Text vložený 10. 7. 2006 popisuje vznik v Mostě v roce 1995, členy, změnu baskytaristy a čtyři rané nahrávky. Jde o sekundární uživatelský referát; jeho tvrzení jsou použita jen v rozsahu shody s dalšími prameny."
+    },
+    {
+      "id": "S7",
+      "title": "Rozhovor: Spínací špendlík",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=13373",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor s Fildou popisuje obnovení Malomocnosti prázdnoty v roce 2003 a souběžné fungování s kapelou Spínací špendlík v následujících letech; vysvětluje, že šlo o samostatné projekty."
+    },
+    {
+      "id": "S8",
+      "title": "Malomocnost prázdnoty – koncertní archiv",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=2546",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Koncertní přehled uvádí vystoupení 2. 9. 2011 v Neutralu (Plzeň), 22. 5. 2015 v Moskyto (Domažlice), 6. 6. 2015 a 12. 6. 2015 v Pohoda Music Clubu (Plzeň) a festival Jsme v hajzlu fest vol. IV v listopadu 2015."
     }
   ],
   "field_verification": {
@@ -38,24 +147,34 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S4"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -64,16 +183,28 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
     },
     "/rok-do": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -88,13 +219,26 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/urls/web": {
@@ -102,8 +246,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -112,6 +258,195 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
     }
   }
 }
