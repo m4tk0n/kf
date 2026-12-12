@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1993-09-04, Skalica, Amfiteáter; Zóna A; další hosté nejsou v archivním řádku uvedeni."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – História",
+      "publisher": "Zóna A (official website)",
+      "url": "https://bandzone.cz/zonaa?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Historický profil kapely poskytuje kontext její koncertní činnosti v daném období; nepředstavuje samostatné potvrzení úplného lineupu ani místa tohoto konkrétního koncertu."
     }
   ],
   "date_claims": [
@@ -75,9 +84,10 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
