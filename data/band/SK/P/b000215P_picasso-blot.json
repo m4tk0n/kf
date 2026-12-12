@@ -1,0 +1,174 @@
+{
+  "id": "b000215P",
+  "name": "Picasso Blot",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": "Púchov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hardcore-punková kapela původem z Púchova na Slovensku, aktivní v letech 1998–2007. Od roku 2013 působí po obnovení ve Stoke-on-Trent ve Velké Británii. V původní sestavě hráli Milan (kytara a řev), Marek (basa) a Peter (bicí a řev).",
+  "rok-od": 1998,
+  "rok-do": 2007,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    },
+    {
+      "id": "S37",
+      "title": "20.10.2006 Bariéra, Načo Názov, Ilegality, Zeměžluč; Púchov, XXL",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=66",
+      "accessed_at": "2026-12-09",
+      "type": "concert_report",
+      "notes": "Dobový report návštěvníka koncertu potvrzuje vystoupení Načo Názov 20. 10. 2006 v Púchově. V textu je klub označen jako XXX, nadpis reportu uvádí XXL. Zmiňuje také Joskův obchod Stopa."
+    },
+    {
+      "id": "S1",
+      "title": "Picasso Blot – oficiální Bandcamp",
+      "publisher": "Picasso Blot",
+      "url": "https://picassoblot.bandcamp.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Kapela sama uvádí, že jde o HC punk z Púchova (Slovensko), aktivní 1998–2007, a poté od roku 2013 ve Stoke-on-Trent."
+    },
+    {
+      "id": "S2",
+      "title": "Predstavujeme: skupina PICASSO BLOT",
+      "publisher": "Rádio Rock SV",
+      "url": "https://www.radiorocksv.eu/index.php/2026/02/19/predstavujeme-skupina-picasso-blot/",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Biografie potvrzuje původ v Púchově na Slovensku, aktivitu 1998–2007 a obnovení od roku 2013 ve Stoke-on-Trent; popisuje také ranou historii a členy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S35",
+        "S37"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S35",
+        "S37"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
