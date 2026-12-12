@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina nebo účinkující uvedený v oficiálním koncertním archivu Zóny A jako host na Obvodnej súťaži politickej piesne v bratislavském PKO dne 12. 9. 1984. Název je v archivu zapsán jako „Rabat“. Zatím nebyly nalezeny nezávislé prameny, které by upřesnily totožnost, původ, žánr, sestavu nebo diskografii; tyto údaje zůstávají neověřené. Záznam se nesmí spojovat s pozdějšími kapelami stejného jména bez důkazu.",
+  "description": "Hudební skupina nebo účinkující uvedený v oficiálním koncertním archivu Zóny A jako host na Obvodnej súťaži politickej piesne v bratislavském PKO dne 12. 9. 1984. Název je v archivu zapsán jako „Rabat“. Další prameny dokládají dobový kontext bratislavské amatérské a punkové scény: Acylpirin se objevuje i na dalších akcích v PKO a Domě lodníků; Zóna A vznikla spojením členů Paradoxu a Ex Tipu a vystupovala na obvodních přehlídkách i v Lamači. Tyto souvislosti však nedokládají, že Rabat patřil do stejného personálního či hudebního okruhu. Totožnost, původ, sestava, žánr a diskografie Rabatu zůstávají neověřené. Záznam se nesmí spojovat s pozdějšími kapelami stejného jména bez důkazu.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": "1984-09-12",
@@ -25,7 +25,25 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
-      "notes": "Jediná nalezená stopa: oficiální chronologický koncertní archiv Zóny A (zonaa.sk/koncerty.html) uvádí 12. 9. 1984, Bratislava, PKO – Obvodná súťaž politickej piesne, mezi hosty Acylpirin a „Rabat“. Odtud je převzat samotný název Rabat. Web neuvádí původní dobový podklad tohoto historického zápisu; nezávislé potvrzení jména ani bližší identita kapely zatím nalezeny nebyly."
+      "notes": "Jediná přímá stopa k názvu: oficiální chronologický koncertní archiv Zóny A (zonaa.sk/koncerty.html) uvádí 12. 9. 1984, Bratislava, PKO – Obvodná súťaž politickej piesne, mezi hosty Acylpirin a „Rabat“. Odtud je převzat samotný název Rabat. Web neuvádí původní dobový podklad historického zápisu; nezávislé potvrzení jména ani bližší identita kapely zatím nalezeny nebyly."
+    },
+    {
+      "id": "S2",
+      "title": "Trváme na budúcnosti – rozhovor s Petrem Schredlem (Koňýkem)",
+      "publisher": ".týždeň",
+      "url": "https://www.tyzden.sk/casopis/4439/trvame-na-buducnosti/",
+      "accessed_at": "2026-12-12",
+      "type": "interview",
+      "notes": "Kontext bratislavské scény: Koňýk popisuje spojení Paradoxu a Ex Tipu při vzniku Zóny A a rozlišuje punkové koncerty v Lamači a přehlídky obvodních kapel. Rozhovor Rabat nezmiňuje."
+    },
+    {
+      "id": "S3",
+      "title": "História punku na Slovensku – akademická štúdia",
+      "publisher": "Historická revue / Dejiny kultúry (PDF)",
+      "url": "https://ler.letras.up.pt/uploads/ficheiros/14045.pdf#page=6",
+      "accessed_at": "2026-12-12",
+      "type": "academic_study",
+      "notes": "Akademický kontext: v roce 1984 se členové Ex Tipu a Paradoxu spojili a vytvořili Zónu A; veřejné koncertování Zóny A bylo omezeno na bratislavský Lamač. Studie neposkytuje žádný doklad o Rabatu."
     }
   ],
   "field_verification": {
@@ -58,7 +76,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -90,7 +110,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls/web": {
