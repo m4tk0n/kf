@@ -7,7 +7,12 @@
   "city": "Praha",
   "venue_id": null,
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b0007812",
+    "b000782M",
+    "b000552D",
+    "b000349T",
+    "b000783F"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +24,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv kapely MHD uvádí 30. 8. 2002 v Praze, RC Mlejn, Aqua Silentia, 2v1, Mimo Prowoz, Dukla Vozovna, The Fialky a Fousatey hat. Název Aqua Silentia je ponechán jako varianta zápisu; identifikace s Aqva Silentia je silná, ale vázaná na kontext archivů."
+    },
+    {
+      "id": "S2",
+      "title": "Kapelní koncertní archiv",
+      "publisher": "MHD – archiv koncertů",
+      "url": "https://bandzone.cz/mhd",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_or_label_archive",
+      "notes": "Archiv MHD uvádí 30. 8. 2002 v pražském RC Mlejn kompletní sedmici: Aqva Silentia (v archivu varianta Aqua Silentia), 2v1, Mimo Prowoz, Dukla Vozovna, The Fialky a Fousatey Hat. V eventu je šest kapel včetně Aqva; zdroj uvádí celkem šest jmen, proto šest vazeb."
     }
   ],
   "date_claims": [
@@ -71,9 +85,9 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -84,6 +98,42 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
