@@ -10,7 +10,7 @@
     "b000022Z",
     "b000630O"
   ],
-  "tour_id": null,
+  "tour_id": "t000005Z",
   "sources": [
     {
       "id": "S1",
@@ -20,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 25. 8. 1990, Schaffhausen, Fasskeller; jako host je uvedena skupina Odds."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – história",
+      "publisher": "Zóna A (oficiální web / Bandzone)",
+      "url": "https://bandzone.cz/zonaa?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Kapela uvádí, že mezi prvními zahraničními vystoupeními v roce 1990 byly dva koncerty ve Švýcarsku."
     }
   ],
   "date_claims": [
@@ -82,8 +91,11 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/date_claims": {
       "verified": true,
@@ -125,6 +137,13 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
