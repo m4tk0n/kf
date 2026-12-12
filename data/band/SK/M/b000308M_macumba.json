@@ -1,0 +1,124 @@
+{
+  "id": "b000308M",
+  "name": "Macumba",
+  "genres": [
+    "power violence hardcore",
+    "crust",
+    "grindcore"
+  ],
+  "country": "Slovensko",
+  "city": "Púchov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/macumba",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská power-violence hardcoreová kapela z Púchova s prvky crustu a grindcore. Hraje od 13. 4. 2012. V sestavě byli Exo (zpěv), Štoty (kytara) a Macej (bicí); členové dříve působili mimo jiné v Recidíva a Načo Názov.",
+  "rok-od": 2012,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S73",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Macumba v programu 20. 10. 2012 v Bar baru, Topoľčany."
+    },
+    {
+      "id": "S1",
+      "title": "Predstavujeme: MACUMBA (SLOVENSKO)",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/predstavujeme.php?kapela=macumba",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "PUNKGEN 1. 11. 2012 výslovně označuje Macumbu jako slovenskou kapelu z Púchova, uvádí power-violence hardcore s crust/grind prvky, sestavu Exo, Štoty, Macej a datum začátku činnosti 13. 4. 2012."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S73"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S73"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
