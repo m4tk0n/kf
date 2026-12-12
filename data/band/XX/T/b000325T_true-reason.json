@@ -1,22 +1,40 @@
 {
   "id": "b000325T",
   "name": "True Reason",
-  "genres": [],
-  "country": "SK",
-  "city": null,
+  "genres": [
+    "hardcore"
+  ],
+  "country": "Slovensko",
+  "city": "Topoľčany",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/truereason",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená na plakátu Sloboda Fest 28. 5. 2016 v Urban spote v Banské Bystrici. Další biografické údaje, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Slovenská hardcore kapela z Topoľčan, založená na začátku roku 2010. Vznikla kolem hudebníků, kteří odešli z Godnoise. Bandzone dokumentuje personální změny v letech 2010–2021 a uvádí sestavu Lukas (zpěv), Emil a Fuxo (kytary), Shibri (basa) a Palo (bicí).",
+  "rok-od": 2010,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Talk to My Hand!",
+      "year": 2013,
+      "type": "album"
+    },
+    {
+      "title": "Bez strachu",
+      "year": 2018,
+      "type": "album"
+    },
+    {
+      "title": "Z moci nám danej",
+      "year": 2021,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S76",
@@ -26,6 +44,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Plakát Sloboda Fest uvádí kapelu True Reason."
+    },
+    {
+      "id": "S2",
+      "title": "True Reason – profil kapely na Bandzone",
+      "publisher": "True Reason",
+      "url": "https://bandzone.cz/truereason",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí slovenskou hardcore kapelu z Topoľčan, založenou na začátku roku 2010. Zaznamenává sestavy a změny 2010–2021, debut Talk to My Hand! (2013), album Bez strachu (2018) a třetí studiové album Z moci nám danej (2021). Sestava v profilu: Lukas (zpěv), Emil a Fuxo (kytary), Shibri (basa), Palo (bicí)."
     }
   ],
   "field_verification": {
@@ -40,18 +67,22 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S76"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -60,12 +91,14 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S76"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -84,13 +117,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S76"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
