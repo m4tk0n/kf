@@ -1,11 +1,11 @@
 {
   "id": "e000409L",
-  "name": "Hasiaci prístroj / Sitňan",
+  "name": "Hasiaci prístroj / Sitňan / ŠHT – Dom kultúry, Liptovský Mikuláš",
   "datum_od": "2005-04-15",
   "datum_do": "2005-04-15",
   "country": "SK",
   "city": "Liptovský Mikuláš",
-  "venue_id": null,
+  "venue_id": "v000254D",
   "band_ids": [
     "b000164H",
     "b000270S",
@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_biography",
       "notes": "Biografie potvrzuje, že společné koncerty Hasiaci prístroj a Sitňan v roce 2005 byly označovány jako Uhaste smäd tour 2005."
+    },
+    {
+      "id": "S4",
+      "title": "Kontakt – Dom kultúry Liptovský Mikuláš",
+      "publisher": "Dom kultúry Liptovský Mikuláš – oficiální web",
+      "url": "https://www.dklm.sk/kontakt",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální web potvrzuje adresu Domu kultúry na Hollého 4, Liptovský Mikuláš."
     }
   ],
   "date_claims": [
@@ -67,7 +76,9 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S4"
       ]
     },
     "/datum_od": {
@@ -95,8 +106,12 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -184,7 +199,28 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   },
-  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu."
+  "notes": "PUNKGEN a oficiální koncertní archiv ŠHT potvrzují 15. 4. 2005 v Dome kultúry v Liptovském Mikuláši účast Hasiaci prístroj, Sitňan a ŠHT. Oficiální web DK potvrzuje adresu Hollého 4. Event je součástí Uhaste smäd tour 2005 (t000005U); lineup i venue ověřeny a event označen ok."
 }
