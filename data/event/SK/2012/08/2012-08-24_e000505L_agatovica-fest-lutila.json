@@ -1,6 +1,6 @@
 {
   "id": "e000505L",
-  "name": "Agátovica fest – ŠHT / Slobodná Európa / The Fialky / Degradace / Staré pušky",
+  "name": "Agátovica fest – ŠHT / Slobodná Európa / The Fialky / Degradace / Staré pušky / Sitňan",
   "datum_od": "2012-08-24",
   "datum_do": "2012-08-24",
   "country": "SK",
@@ -11,7 +11,8 @@
     "b000023S",
     "b000349T",
     "b000278D",
-    "b000350S"
+    "b000350S",
+    "b000270S"
   ],
   "tour_id": null,
   "sources": [
@@ -23,6 +24,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Chronologie vlastních vystoupení ŠHT (Šľak Ho Traf); archivní řádek uvádí tuto akci a případné spoluúčinkující. Jde o retrospektivní kapelní archiv. Archiv uvádí 24. 8. 2012 Lutila, Ihrisko Agátovica fest a další účinkující Slobodná Európa, The Fialky, Degradace a Staré pušky."
+    },
+    {
+      "id": "S2",
+      "title": "The Fialky – koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní archiv The Fialky uvádí 24. 8. 2012 Agatovica fest v Lutile, místo označuje jako staré ihrisko. Ve výčtu spoluúčinkujících uvádí Slobodnú Európu, Staré Pušky, Sitňan a Degradaci. Tím potvrzuje Sitňan jako další účinkující; ŠHT je doložena samostatně zdrojem S1."
     }
   ],
   "date_claims": [
@@ -30,9 +40,10 @@
       "date": "2012-08-24",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
-      "notes": "Datum je uvedeno v oficiální koncertní chronologii ŠHT."
+      "notes": "Datum je uvedeno v oficiálních koncertních archivech ŠHT a The Fialky."
     }
   ],
   "field_verification": {
@@ -42,33 +53,23 @@
     },
     "/name": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/datum_od": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/datum_do": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/country": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/city": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/venue_id": {
       "verified": false,
@@ -76,9 +77,7 @@
     },
     "/band_ids": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/tour_id": {
       "verified": false,
@@ -86,45 +85,31 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/date_claims": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/date_claims/0": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/date_claims/0/date": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/date_claims/0/precision": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     },
     "/date_claims/0/notes": {
       "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": ["S1", "S2"]
     }
   }
 }
