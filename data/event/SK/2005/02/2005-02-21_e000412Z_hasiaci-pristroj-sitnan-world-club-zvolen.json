@@ -11,7 +11,7 @@
     "b000270S",
     "b000290S"
   ],
-  "tour_id": null,
+  "tour_id": "t000005U",
   "sources": [
     {
       "id": "S1",
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Archiv kapely ŠHT v oddílu 2005 výslovně uvádí 21.02.2005 Zvolen, World Club a jako spoluúčinkující Hasiaci Prístroj a Sitňan. Jde o retrospektivní kapelní archiv; přesný průběh a úplný lineup nejsou samostatně doloženy."
+    },
+    {
+      "id": "S2",
+      "title": "Sitňan – biografia kapely",
+      "publisher": "CS Music",
+      "url": "https://www.csmusic.cz/skup-494-sitnan",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Biografie potvrzuje, že společné koncerty Hasiaci prístroj a Sitňan v roce 2005 byly označovány jako Uhaste smäd tour 2005."
     }
   ],
   "date_claims": [
@@ -79,8 +88,10 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -124,5 +135,6 @@
         "S1"
       ]
     }
-  }
+  },
+  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu."
 }
