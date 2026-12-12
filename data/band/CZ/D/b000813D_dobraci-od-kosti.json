@@ -1,0 +1,148 @@
+{
+  "id": "b000813D",
+  "name": "Dobráci od kosti",
+  "genres": [
+    "blues",
+    "rock"
+  ],
+  "country": "Česko",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Blues-rocková skupina z Frýdku-Místku a Ostravy, doložená v místních kulturních archivech od roku 2006.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sweetsen fest 007 – oficiální program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-5-2007.pdf#page=11",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_festival_program",
+      "notes": "Oficiální městský program uvádí 29.–30. 6. 2007 na stadionu TJ Slezan mimo jiné kapelu uvedenou v profilu."
+    },
+    {
+      "id": "S2",
+      "title": "Nic hrozného se neděje",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-2-2006.pdf#page=12",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_music_profile",
+      "notes": "Městský článek z února 2006 popisuje bluesovou formaci Dobráci od Kosti, členy kapely a vydání alba."
+    },
+    {
+      "id": "S3",
+      "title": "Zpívání pod lípou",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/zpivani-pod-lipou/",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_event_archive",
+      "notes": "Městský program z roku 2008 označuje Dobráky od kosti za ostravsko-frýdecko-místeckou kapelu hrající vlastní tvorbu ve stylu blues a rocku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
