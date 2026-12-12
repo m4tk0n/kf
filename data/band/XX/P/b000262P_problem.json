@@ -12,13 +12,39 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Hardcore-punková kapela z Martina. Podle profilu Bandzone vznikla v roce 1995 a po delší pauze obnovila činnost v roce 2006. Profil uvádí členy HORSo, Brian B, Sojana a Johny a skladby zveřejněné v roce 2016.",
+  "description": "Punková/hardcore-punková kapela z Martina, založená v roce 1995. Prošla několika personálními změnami. Bandzone uvádí alba Len neži nemo, Pozri na nás, Problem a Skončil sa deň a skladby z nahrávky Victims of Reality (2016). Sestavu a její proměny dokládají také profily kapely z různých období; jednotlivé seznamy členů se proto neslučují do jediné současné sestavy.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Len neži nemo",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "Pozri na nás",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "Problem",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "Skončil sa deň",
+      "year": 2007,
+      "type": "album"
+    },
+    {
+      "title": "Victims of Reality",
+      "year": 2016,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S60",
@@ -37,6 +63,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone označuje Problem jako hardcore-punkovou kapelu z Martina. Profil uvádí členy HORSo, Brian B, Sojana a Johny; historie uvádí vznik v roce 1995, po pauze obnovení v roce 2006. Skladby z roku 2016."
+    },
+    {
+      "id": "S3",
+      "title": "Problem – rozšířený profil kapely na Bandzone",
+      "publisher": "Problem",
+      "url": "https://bandzone.cz/problem?at=postList&cd=1&mainTabs-postList-pg=4",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone upřesňuje, že punková kapela Problem z Martina vznikla v roce 1995 a prošla personálními změnami. Uvádí alba Len neži nemo, Pozri na nás, Problem a Skončil sa deň; v roce 2016 zveřejnila skladby z nahrávky Victims of Reality."
     }
   ],
   "field_verification": {
@@ -75,7 +110,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -105,9 +141,9 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S3"
       ]
     },
     "/sources": {
