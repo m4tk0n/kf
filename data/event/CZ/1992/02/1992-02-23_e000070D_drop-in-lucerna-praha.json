@@ -1,6 +1,6 @@
 {
   "id": "e000070D",
-  "name": "Drop-In – Lucerna, Praha",
+  "name": "Drop-In – Zóna A, Plexis a Jim Čert, Lucerna, Praha",
   "datum_od": "1992-02-23",
   "datum_do": "1992-02-23",
   "country": "CZ",
@@ -8,7 +8,8 @@
   "venue_id": "v000001L",
   "band_ids": [
     "b000022Z",
-    "b000012P"
+    "b000012P",
+    "b000643J"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 23. 2. 1992, Praha, Lucerna – Drop-In; mezi hosty Plexis a Jim Čert."
+    },
+    {
+      "id": "S2",
+      "title": "Jim Čert",
+      "publisher": "Český hudební slovník osob a institucí",
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002136&task=record.record_detail",
+      "accessed_at": "2026-12-12",
+      "type": "music_encyclopedia",
+      "notes": "Potvrzuje identitu Jima Čerta jako sólového písničkáře a akordeonisty; oficiální archiv Zóny A uvádí jeho účast na Drop-In."
     }
   ],
   "date_claims": [
@@ -78,7 +88,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -125,6 +136,20 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
