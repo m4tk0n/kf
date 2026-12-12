@@ -2,8 +2,8 @@
   "id": "b000259D",
   "name": "D.N.S.J. crew",
   "genres": [],
-  "country": null,
-  "city": null,
+  "country": "Slovensko",
+  "city": "Topoľčany",
   "urls": {
     "web": null,
     "bandzone": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX."
+    },
+    {
+      "id": "S2",
+      "title": "Databáza slovenského punku – kapitola D",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-d/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Abecední katalog uvádí D.N.S.J. Crew – Topoľčany. Lokalizace a slovenský katalogový kontext dokládají slovenský původ."
     }
   ],
   "field_verification": {
@@ -42,19 +51,22 @@
     "/genres": {
       "verified": false,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2"
       ]
     },
     "/urls": {
@@ -70,7 +82,8 @@
     "/rok-od": {
       "verified": false,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2"
       ]
     },
     "/rok-do": {
@@ -102,7 +115,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2"
       ]
     }
   }
