@@ -401,3 +401,19 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - `e000221K` – Punkgen uvádí 23. 1. 2010 v KD Beluša šest kapel: Debustrol, Načo Názov, Suburban Terrorist (USA), Flessless, Brainscan a Editor. Zachována samostatná minimální identita americky označeného Suburban Terrorist (`b000657S`), bez sloučení se slovenskou stejnojmennou kapelou. Odstraněny duplicitní kopie téhož zdroje, opraven název eventu a index, všechny vazby ověřeny (https://punkgen.sk/koncerty.php?year=2010).
 - `e000222K` – Punkgen potvrzuje 13. 2. 2010, Barbar, Topoľčany a tři kapely: Načo Názov, Sixth Sense a Fight 4 Life. Odstraněna duplicitní kopie stejného zdroje, opraven název eventu a index i nepravdivé příznaky neověřeného data (https://punkgen.sk/koncerty.php?year=2010).
 - `e000223K` – Punkgen potvrzuje 27. 3. 2010, Smerr Pub, Žilina a lineup Zeměžluč, Načo Názov a Potulný orchester. Odstraněna duplicitní kopie stejného zdroje, opraven název eventu a index i příznaky ověření data a lineupů (https://punkgen.sk/koncerty.php?year=2010).
+
+
+## Další dávka – eventy 310–319
+
+- `e000310E` – Cidre Punk Fest vol. 5, Újezd u Chanovic (16. 7. 2022); doplněny Piknik (`b000769P`), Ty Zmrde! (`b000770T`), Problems! (`b000771P`), Volant, Nízká úroveň (`b000772N`) a Aqva Silentia; úplný lineup potvrzuje report Hudební knihovny, `ok`.
+- `e000311E` – Extreme MTB Race & Rock Festival, Hukvaldy (23. 7. 2022); doplněny Critical Acclaim (`b000773C`), Hell Paso (`b000774H`), Bikkinyshop (`b000775B`) a Nomura (`b000776N`) k Degradaci a Aqva Silentia; kompletní oficiální program KTK Studio, `ok`.
+- `e000312E` – Punk Picnic 15, Kamenité, Vyšní Lhoty (6. 8. 2022); doplněni HNF (`b000001H`) k Davové psychóze, Šanovu 1, Hasiacímu prístroji, Nekultuře a Aqva Silentia; úplnou šestici potvrzují Darkzin i PUNKGEN, `ok`.
+- `e000313E` – Trampled Boot Fest 2, Velká Bíteš (7. 5. 2005); doplněni Hoten Toten (`b000183H`), Mawataki (`b000777M`) a Karel Kryl revival (`b000778K`) k Aqva Silentia; čtyři účinkující potvrzují dva městské zpravodaje, `ok`.
+- `e000314E` – Punk Picnic 45, Detonátor, Frýdlant nad Ostravicí (9. 8. 2008); zdroj Vysokého Napětí uvádí šest kapel a další dva účinkující, kteří zatím nejsou identifikováni; bez `ok`.
+- `e000315E` – Punk Picnic 14, Lubina (9. 10. 2010); lineup je doložen pouze dobovým oznámením, uskutečnění akce zatím nepotvrzeno; bez `ok`.
+- `e000316E` – U Tetoura, Zlín-Malenovice (15. 10. 2010); lineup Aqva Silentia, Spínací špendlík, Degradace, Vysoké Napětí a Anti-Covers; propojeno s turné `t000004A`, `ok`.
+- `e000317E` – Sokolík, Frýdek-Místek (7. 3. 2009); doplněn The Perdition (`b000779T`) k Znouzectnosti a Aqva Silentia. Městský zpravodaj koncert pouze avizuje a existují rozpory v čase; bez `ok`.
+- `e000318E` – Detonator Fest No. 4 (18. 5. 2001); zdroj uvádí Zeměžluč, We-me-no, Aqva Silentia a další; bez úplného programu, bez `ok`.
+- `e000319E` – Millenium, Slaný (10. 11. 2001); archiv Totálního nasazení uvádí Aqva Silentia, ale úplnost samostatného koncertu zatím není potvrzena; bez `ok`.
+
+- Turné `t000004A` „Aqva Silentia – 15 let proti zkáze tour 2010“: doplněno `tour_id` u zastávek `e000304E`, `e000305E`, `e000306E`, `e000307E` a `e000316E`. Tour record už všechny tyto eventy evidoval v `event_ids`.
