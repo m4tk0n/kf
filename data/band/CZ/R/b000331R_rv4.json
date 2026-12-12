@@ -1,0 +1,159 @@
+{
+  "id": "b000331R",
+  "name": "RV-4",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Česko",
+  "city": "Benešov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/rv4",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Benešovská punk-hardcorová kapela RV-4 (RV4), vzniklá na začátku roku 2001. Bandzone uvádí alba V rytmu punku, Svou cestou a Chladnokrevně (2012); další doložená vydání zahrnují Lidskej svět?! (2005), Nasrat (2003), Názor (2018) a Split K.O. (2022).",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Nasrat",
+      "year": 2003,
+      "type": "demo"
+    },
+    {
+      "title": "Lidskej svět?!",
+      "year": 2005,
+      "type": "demo"
+    },
+    {
+      "title": "V rytmu punku",
+      "year": 2007,
+      "type": "album"
+    },
+    {
+      "title": "Svou cestou",
+      "year": 2009,
+      "type": "album"
+    },
+    {
+      "title": "Chladnokrevně",
+      "year": 2012,
+      "type": "album"
+    },
+    {
+      "title": "Názor",
+      "year": 2018,
+      "type": "album"
+    },
+    {
+      "title": "Split K.O.",
+      "year": 2022,
+      "type": "split"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S77",
+      "title": "PUNKGEN – koncerty 2018; XII. Punk Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Plakát XII. Punk Fest uvádí kapelu RV-4."
+    },
+    {
+      "id": "S1",
+      "title": "RV4 – profil kapely na Bandzone",
+      "publisher": "RV4",
+      "url": "https://bandzone.cz/rv4",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí benešovskou punk-hardcorovou kapelu, vznik na začátku roku 2001 a alba V rytmu punku, Svou cestou a Chladnokrevně (2012). Přehled vydání dále uvádí Nasrat (2003), Lidskej svět?! (2005), Názor (2018) a Split K.O. (2022)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S77"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
