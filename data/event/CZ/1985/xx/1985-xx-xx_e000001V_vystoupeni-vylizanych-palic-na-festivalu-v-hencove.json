@@ -46,7 +46,7 @@
       "url": "https://www.memoryofnations.eu/en/stepan-pavel-20260719-0",
       "accessed_at": "2026-12-12",
       "type": "oral_history",
-      "notes": "Aktualizovaný životopis uvádí, že v roce 1985 vznikli HNF po jednorázovém vystoupení Vylízaných palic na festivalu v Henčově; neuvádí přesný měsíc."
+      "notes": "Paměť národa potvrzuje jednorázové vystoupení Vylízaných palic na malém festivalu; kompletní festivalový lineup neuvádí."
     },
     {
       "id": "S6",
@@ -55,7 +55,7 @@
       "url": "https://www.pribehynasichsousedu.cz/media/Pavel-%C5%A1t%C4%9Bp%C3%A1n-%C5%BEivotopis.pdf",
       "accessed_at": "2026-12-12",
       "type": "oral_history_biographical_project",
-      "notes": "Životopis výslovně uvádí festival v Henčově v létě 1985 a vznik jednorázové sestavy Vylízaný palice."
+      "notes": "Příběhy našich sousedů potvrzují festival v Henčově v létě 1985, plánované vystoupení Sidolu a náhradní jednorázovou sestavu Vylízané palice (bratři Štěpánovi a Leoš Kostelecký). Neuvádějí kompletní seznam všech kapel festivalu."
     }
   ],
   "field_verification": {
@@ -108,17 +108,19 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/tour_id": {
