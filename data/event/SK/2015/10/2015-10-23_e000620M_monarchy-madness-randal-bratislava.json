@@ -1,0 +1,186 @@
+{
+  "id": "e000620M",
+  "name": "Monarchy Madness – Degradace / Reverend Backflash / The Trousers / Kaktus – Randal Club, Bratislava",
+  "datum_od": "2015-10-23",
+  "datum_do": "2015-10-23",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "v000089R",
+  "band_ids": [
+    "b000278D",
+    "b000472R",
+    "b000473T",
+    "b000287K"
+  ],
+  "tour_id": "t000001M",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Miniturnén a The Trousers",
+      "publisher": "MyMusic.hu",
+      "url": "https://mymusic.hu/20151012_miniturnen_a_the_trousers",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Článek z 12. 10. 2015 potvrzuje třízastávkové turné Monarchy Madness a uvádí data, místa i lokální hosty: 23. 10. Bratislava/Randal Club – Kaktus; 24. 10. Budapest/Kuplung – Baby on the Woods; 25. 10. Graz/Wakuum Club – Löve Icons."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2015-10-23",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a místo podle dobového turné oznámení MyMusic z 12. 10. 2015."
+    }
+  ],
+  "notes": "Zastávka třízastávkového turné Monarchy Madness. Společně vystoupily Degradace, Reverend Backflash a The Trousers; místní podporou byli Kaktus. Kompletní data a lineup zastávky uvádí dobové oznámení MyMusic.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
