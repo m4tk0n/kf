@@ -1,0 +1,119 @@
+{
+  "id": "b000584L",
+  "name": "Löve Icons",
+  "genres": [
+    "glam rock",
+    "hard rock",
+    "punk rock"
+  ],
+  "country": "AT",
+  "city": "Graz",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rakouská rocková kapela z Grazu. Dobový program Monarchy Madness z října 2015 ji uvádí jako místní podporu koncertu The Trousers, Reverend Backflash a Degradace v klubu Wakuum. Festivalový profil ROSTFEST popisuje Löve Icons jako grazer rockovou kapelu s prvky punk rocku, hard rocku a glam rocku. Rok založení ani diskografie nejsou z dostupných zdrojů bezpečně doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Miniturnén a The Trousers",
+      "publisher": "MyMusic.hu",
+      "url": "https://mymusic.hu/20151012_miniturnen_a_the_trousers",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Dobové oznámení uvádí Löve Icons (A) jako místní kapelu na zastávce Monarchy Madness 25. 10. 2015 v Grazu, Wakuum Club."
+    },
+    {
+      "id": "S2",
+      "title": "ROSTFEST 2018 – Programm",
+      "publisher": "ROSTFEST",
+      "url": "https://rostfest.at/wp-content/uploads/2022/03/ROSTFEST-Programm-2018.pdf#page=9",
+      "accessed_at": "2026-12-12",
+      "type": "festival_profile",
+      "notes": "Festivalový program označuje Löve Icons za rockovou kapelu z Grazu a popisuje vlivy punk rocku, hard rocku a glam rocku."
+    },
+    {
+      "id": "S3",
+      "title": "Glam Rock im JUZ Wolfsberg",
+      "publisher": "MeinBezirk.at",
+      "url": "https://www.meinbezirk.at/lavanttal/c-ungelistet/glam-rock-im-juz-wolfsberg_a4626653",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Zpráva z roku 2017 znovu označuje Löve Icons jako kapelu z Grazu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
