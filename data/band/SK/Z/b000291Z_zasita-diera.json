@@ -1,0 +1,140 @@
+{
+  "id": "b000291Z",
+  "name": "Zašitá Diera",
+  "genres": [
+    "power-pop"
+  ],
+  "country": "Slovensko",
+  "city": "Nové Mesto nad Váhom",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/zasitadiera",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská power-popová kapela Zašitá Diera z Nového Mesta nad Váhom, založená v roce 2000. Bandzone uvádí sestavu Macko (basa, zpěv), Mišo (kytara, zpěv), Červík (kytara), Roman (bicí) a Maťa (klávesy). PUNKGEN ji dokládá na koncertech v letech 2005–2011 a Music Press o ní píše jako o mladé punkrock'n'rollové kapele.",
+  "rok-od": 2000,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S1",
+      "title": "Zašitá Diera – profil kapely na Bandzone",
+      "publisher": "Zašitá Diera",
+      "url": "https://bandzone.cz/zasitadiera",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí power-popovou kapelu z Nového Mesta nad Váhom, skladby z let 2006 a 2012 a kontakt kapely."
+    },
+    {
+      "id": "S2",
+      "title": "Nové Mesto nad Váhom – kultura, hudební skupiny",
+      "publisher": "Město Nové Mesto nad Váhom",
+      "url": "https://www.nmnv.sk/omeste_kultura_hudobne.html",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_cultural_directory",
+      "notes": "Městský přehled uvádí vznik kapely v roce 2000, členy a žánr power-pop."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
