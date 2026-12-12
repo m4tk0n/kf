@@ -1,6 +1,6 @@
 {
   "id": "e000271K",
-  "name": "Koncert Načo Názov – Piano Club",
+  "name": "Noc punku vol. 2 – Konflikt / Grobiani / Načo Názov / Fatal Error – Piano Club, Trenčín",
   "datum_od": "2007-03-23",
   "datum_do": "2007-03-23",
   "country": "SK",
@@ -9,7 +9,8 @@
   "band_ids": [
     "b000069N",
     "b000209K",
-    "b000260G"
+    "b000260G",
+    "b000790F"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -22,6 +23,42 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí koncerty Načo Názov v březnu, dubnu, září, listopadu a prosinci 2007; u akcí jsou uvedeny další kapely a podle dostupnosti také kluby."
+    },
+    {
+      "id": "S61",
+      "title": "KAM v Trenčíne – marec 2007",
+      "publisher": "Mesto Trenčín / Kultúrno-informačné centrum",
+      "url": "https://visit.trencin.sk/wp-content/uploads/2021/01/KAM-v-Trencine-03-2007.pdf#page=9",
+      "accessed_at": "2026-12-12",
+      "type": "official_city_event_programme",
+      "notes": "Městský program uvádí 23. 3. 2007 v Piano Clubu akci „Noc punku vol. 2“ s kapelami Konflikt, Grobiani, Načo Názov a Fatal Error, následovanými výpustkou. Potvrzuje venue i čtvrtého jmenovaného účinkujícího; úplnost programu není doložena."
+    },
+    {
+      "id": "S62",
+      "title": "KONFLIKT, GROBIANI, FATAL ERROR – Piano Club",
+      "publisher": "Bandzone – koncertní archiv",
+      "url": "https://bandzone.cz/koncert/4921-trencin-piano-club-konflikt-grobiani-fatal-error",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Pozdější koncert 28. 1. 2011 v Piano Clubu uvádí Fatal Error jako punk-rockovou kapelu z Dubnice nad Váhom společně s Konflikt a Grobiani. Podporuje identifikaci názvu Fatal Error z městského programu, ale přímo nepotvrzuje totožnost pro rok 2007."
+    },
+    {
+      "id": "S63",
+      "title": "Fatal Error – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/fatalerr0r",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil identifikuje punkrockovou kapelu Fatal Error z Dubnice nad Váhom; na Bandzone je od 11. 11. 2007."
+    },
+    {
+      "id": "S64",
+      "title": "Kapitola F – Databáza slovenského punku",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-f/",
+      "accessed_at": "2026-12-12",
+      "type": "music_scene_database",
+      "notes": "Databáza uvádí Fatal Error z Nové Dubnice; podporuje existenci samostatné západoslovenské kapely, ale neprokazuje její totožnost s holíčskou kapelou Fatal Error."
     }
   ],
   "date_claims": [
@@ -29,9 +66,10 @@
       "date": "2007-03-23",
       "precision": "day",
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ],
-      "notes": "PUNKGEN uvádí Konflikt, Načo názov a Grobiani v Piano klubu."
+      "notes": "PUNKGEN a oficiální městský program Trenčína potvrzují 23. 3. 2007 v Piano Clubu."
     }
   ],
   "field_verification": {
@@ -42,43 +80,47 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/tour_id": {
@@ -92,7 +134,8 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/band_ids/0": {
@@ -116,25 +159,38 @@
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": false,
+      "source_ids": [
+        "S61",
+        "S62",
+        "S63",
+        "S64"
       ]
     }
   },
