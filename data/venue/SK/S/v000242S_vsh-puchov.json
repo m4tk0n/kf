@@ -1,0 +1,95 @@
+{
+  "id": "v000242S",
+  "name": "VŠH Púchov",
+  "country": "SK",
+  "city": "Púchov",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Veľká športová hala v Púchově. Dobové zdroje uvádějí místo Rockového mrazenia 2007 jako VŠH Púchov / Športová hala; přesnou ulici a číslo popisné se nepodařilo spolehlivě ověřit.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Rockové mrazenie 2007",
+      "publisher": "Metalopolis",
+      "url": "https://www.metalopolis.net/news/18263/Rockove-mrazenie-2007/",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_event_preview",
+      "notes": "Dobová pozvánka uvádí místo konání Rockového mrazenia 2007 jako VŠH Púchov."
+    },
+    {
+      "id": "S2",
+      "title": "Headlinerom Rockového mrazenia bude Nazareth",
+      "publisher": "TopStar / SITA",
+      "url": "https://topstar.noviny.sk/33023-headlinerom-rockoveho-mrazenia-bude-nazareth",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_news_report",
+      "notes": "Dobová zpráva potvrzuje festival Rockové mrazenie 2007 v Púchově."
+    },
+    {
+      "id": "S3",
+      "title": "Palo Chodelka – koncertní archiv 2007",
+      "publisher": "Palo Chodelka – oficiální web",
+      "url": "https://www.palochodelka.com/index.php?where=11",
+      "accessed_at": "2026-12-12",
+      "type": "official_artist_concert_archive",
+      "notes": "Oficiální archiv uvádí 30. 11. 2007 Púchov – Športová hala, Rockové Mrazenie."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
