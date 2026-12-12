@@ -555,3 +555,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Oficiální web obce potvrzuje současný název „Kamýk nad Vltavou“; archiv The Fialky používá podobu „Kamejk nad Vltavou“. Opraveno pole city na Kamýk nad Vltavou.
 - Zachována pracovní podoba názvu „Zelesa Fest“, ale zdrojový archiv píše „Zalesa fest“; pravopisný rozpor zůstává zaznamenán.
 - Archiv uvádí Aqva Silentia, Ohlašovnu a výpustku „…“. Příznak úplnosti /band_ids opraven na false; konkrétní venue ani další účinkující nejsou doloženi. Event bez ok.
+
+
+### Revize eventu e000337E – U Slunka, Jeseník
+
+- Archiv Vysokého Napětí potvrzuje 30. 1. 2010 v Jeseníku (U Slunka) Aqva Silentia, Vysoké Napětí, Vision Days a další. Žádné další jméno se nepodařilo doložit; příznak úplnosti /band_ids zůstává false.
+- Odstraněn duplicitní zdroj S2, který odkazoval na stejnou URL jako S1. Konkrétní venue profil ani další účinkující nejsou doloženi; event bez ok.
