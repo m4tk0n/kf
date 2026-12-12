@@ -1,14 +1,16 @@
 {
   "id": "e000407S",
-  "name": "Hasiaci prístroj / Sitňan / Pandana / Punkhart",
+  "name": "Hasiaci prístroj / Sitňan / Pandana / Punkhart – Metro Club, Šaľa",
   "datum_od": "2005-04-08",
   "datum_do": "2005-04-08",
   "country": "SK",
   "city": "Šaľa",
-  "venue_id": null,
+  "venue_id": "v000252M",
   "band_ids": [
     "b000164H",
-    "b000270S"
+    "b000270S",
+    "b000918P",
+    "b000919P"
   ],
   "tour_id": "t000005U",
   "sources": [
@@ -29,6 +31,24 @@
       "accessed_at": "2026-12-12",
       "type": "band_biography",
       "notes": "Biografie potvrzuje, že společné koncerty Hasiaci prístroj a Sitňan v roce 2005 byly označovány jako Uhaste smäd tour 2005."
+    },
+    {
+      "id": "S3",
+      "title": "Metro Club – profil klubu",
+      "publisher": "SZM.sk",
+      "url": "https://www.szm.sk/sala/metro-club",
+      "accessed_at": "2026-12-12",
+      "type": "venue_directory",
+      "notes": "Adresář uvádí Metro Club v Šali na Kpt. Jaroša 2; další pozdější přehledy uvádějí Námestie Alexandra Dubčeka, proto přesná adresa pro rok 2005 zůstává neuzavřená."
+    },
+    {
+      "id": "S4",
+      "title": "Metro Club – koncertní prostor",
+      "publisher": "Resident Advisor",
+      "url": "https://ra.co/clubs/metroclubsala",
+      "accessed_at": "2026-12-12",
+      "type": "venue_directory",
+      "notes": "Pozdější klubový přehled potvrzuje Metro Club v Šali; adresa se liší od staršího adresáře."
     }
   ],
   "date_claims": [
@@ -49,7 +69,9 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3",
+        "S4"
       ]
     },
     "/datum_od": {
@@ -77,8 +99,12 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -133,7 +159,31 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
-  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu."
+  "notes": "PUNKGEN uvádí 8. 4. 2005 v Metro Klubu v Šali čtyři kapely: Hasiaci prístroj, Sitňan, Pandana a Punkhart. Metro Club propojen s profilem v000252M; zdroje se rozcházejí v přesné adrese, proto zůstává adresa venue null. Event je součástí Uhaste smäd tour 2005 (t000005U); lineup čtyř kapel je úplný, event označen ok."
 }
