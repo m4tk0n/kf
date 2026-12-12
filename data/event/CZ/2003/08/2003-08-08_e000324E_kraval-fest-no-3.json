@@ -7,7 +7,8 @@
   "city": "Čermná u Letohradu",
   "venue_id": "v000154H",
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000587T"
   ],
   "tour_id": null,
   "sources": [
@@ -45,10 +46,17 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
       "source_ids": [
         "S1"
       ]
     }
-  }
+  },
+  "notes": "Tass je identifikován jako česká punkrocková kapela ze Dvora Králové nad Labem (profil b000587T); identitu potvrzují Bandzone a nezávislé kapelní profily. Účast na této události uvádí koncertní archiv Totálního nasazení."
 }
