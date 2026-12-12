@@ -1,0 +1,208 @@
+{
+  "id": "b000420T",
+  "name": "The Bullboxers",
+  "genres": [
+    "punk rock",
+    "punk rock'n'roll"
+  ],
+  "country": "SK",
+  "city": "Poprad",
+  "urls": {
+    "web": "http://www.bullboxers.wz.cz",
+    "bandzone": "https://bandzone.cz/thebullboxers",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela z Popradu, založená na přelomu let 2004 a 2005. Dobová pozvánka ji uvádí mezi účinkujícími Punk 77 Show v Moravanech nad Váhom 18. 9. 2010.",
+  "rok-od": 2004,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Profil týždňa: The Bullboxers!",
+      "publisher": "GREGI.NET",
+      "url": "https://www.gregi.net/clanky/profil-tyzdna-the-bullboxers/",
+      "accessed_at": "2026-12-12",
+      "type": "band_history_profile",
+      "notes": "Profil uvádí vznik v Popradu na přelomu let 2004 a 2005, punkové zaměření a historii kapely."
+    },
+    {
+      "id": "S2",
+      "title": "PUNK 77 SHOW (MINIFEST – 9 kapiel)",
+      "publisher": "Uclassic",
+      "url": "https://uclassic.blogspot.com/2010/09/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Dobová pozvánka z 17. 9. 2010 uvádí 18. 9. 2010 v KD Moravany nad Váhom a kapely The Fialky, Degradace, Street Spirit, Kaktus, Zašitá Diera, Devil Street 13, The Bullboxers a Comédya. Uvádí, že jde o minifest s devíti kapelami, ale jmenuje pouze osm."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

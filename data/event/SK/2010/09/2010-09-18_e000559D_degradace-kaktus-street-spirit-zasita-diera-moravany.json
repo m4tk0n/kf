@@ -1,16 +1,20 @@
 {
   "id": "e000559D",
-  "name": "Degradace / Kaktus / Street Spirit / Zašitá diera / Comedya – Moravany nad Váhom",
+  "name": "Punk 77 Show – The Fialky / Degradace / Kaktus / Street Spirit / Zašitá Diera / Devil Street 13 / The Bullboxers / Comédya – KD Moravany nad Váhom",
   "datum_od": "2010-09-18",
   "datum_do": "2010-09-18",
   "country": "SK",
   "city": "Moravany nad Váhom",
-  "venue_id": null,
+  "venue_id": "v000179K",
   "band_ids": [
+    "b000349T",
     "b000278D",
     "b000287K",
     "b000250S",
-    "b000291Z"
+    "b000291Z",
+    "b000419D",
+    "b000420T",
+    "b000418C"
   ],
   "tour_id": null,
   "sources": [
@@ -22,6 +26,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Archiv The Fialky uvádí 18. 9. 2010 Moravany nad Váhom a spoluúčinkující Degradaci, Kaktus, Street Spirit, Comedya a Zašitou dieru."
+    },
+    {
+      "id": "S2",
+      "title": "PUNK 77 SHOW (MINIFEST – 9 kapiel)",
+      "publisher": "Uclassic",
+      "url": "https://uclassic.blogspot.com/2010/09/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Dobová pozvánka z 17. 9. 2010 uvádí 18. 9. 2010 v KD Moravany nad Váhom a kapely The Fialky, Degradace, Street Spirit, Kaktus, Zašitá Diera, Devil Street 13, The Bullboxers a Comédya. Uvádí, že jde o minifest s devíti kapelami, ale jmenuje pouze osm."
     }
   ],
   "date_claims": [
@@ -34,7 +47,7 @@
       "notes": "Datum 18. 9. 2010 uvedené v archivu The Fialky."
     }
   ],
-  "notes": "Retrospektivní archiv The Fialky uvádí Degradaci, Kaktus, Street Spirit, Comedya a Zašitú dieru v Moravanoch nad Váhom. Přesné venue není uvedeno; Comedya zatím nemá bezpečně identifikovaný profil.",
+  "notes": "Dobová pozvánka z 17. 9. 2010 uvádí Punk 77 Show dne 18. 9. 2010 od 17:00 v KD Moravany nad Váhom. Jmenuje The Fialky, Degradaci, Street Spirit, Kaktus, Zašitou dieru, Devil Street 13, The Bullboxers a Comédya. Uvádí minifest s devíti kapelami, ale jmenuje pouze osm; devátý účinkující není identifikován. Archiv The Fialky nezávisle uvádí Degradaci, Kaktus, Street Spirit, Comédyu a Zašitou dieru. Jde o dobovou pozvánku a retrospektivní archiv, nikoli následný report.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -43,7 +56,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
@@ -71,37 +85,44 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -139,12 +160,16 @@
     "/notes": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -171,6 +196,62 @@
       "source_ids": []
     },
     "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
       "verified": true,
       "source_ids": []
     }
