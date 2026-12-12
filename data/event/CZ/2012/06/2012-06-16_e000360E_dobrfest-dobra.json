@@ -7,7 +7,11 @@
   "city": "Dobrá",
   "venue_id": null,
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000599T",
+    "b000600T",
+    "b000601R",
+    "b000602B"
   ],
   "tour_id": null,
   "sources": [
@@ -71,6 +75,30 @@
       "source_ids": []
     },
     "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
       "verified": true,
       "source_ids": [
         "S1"
