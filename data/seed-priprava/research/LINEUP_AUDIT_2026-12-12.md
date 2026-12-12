@@ -705,3 +705,9 @@ U eventů `e000251K` a `e000254P`–`e000259K` odpovídají současná ID všem 
 - `e000265K` – Nové Mesto nad Váhom (1. 11. 2007): Konflikt a Načo Názov; konkrétní venue není v prameni pojmenováno, proto `venue_id` zůstává `null`. Odstraněn duplicitní záznam zdroje, název a index sjednoceny.
 
 U všech šesti eventů odpovídají aktuální `band_ids` jmenovaným účinkujícím v archivu PUNKGEN. Druhé zdrojové záznamy byly odstraněny, protože odkazovaly na stejnou URL téhož ročníkového archivu.
+
+
+### Revize eventu e000395E – Underground Fest 2006, Martin
+
+- Všech 16 jmenovaných kapel z archivu PUNKGEN je propojeno s existujícími profily; rozdíl proti kratšímu výpisu Last.fm je zaznamenán, ale primární koncertní archiv PUNKGEN uvádí 16 jmen.
+- Elefant klub v Martine byl dobově označován také jako Elefant Music Arena (potvrzuje Drom.sk a dobové profily kapel). Založen venue v000247E, přesná adresa zůstává neznámá; event propojen s venue a označen ok.
