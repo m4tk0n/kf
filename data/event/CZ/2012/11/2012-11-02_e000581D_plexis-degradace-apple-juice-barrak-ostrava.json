@@ -24,15 +24,6 @@
     },
     {
       "id": "S2",
-      "title": "Plexis – koncertní archiv",
-      "publisher": "Plexis",
-      "url": "https://plexis.ic.cz/koncerty.htm",
-      "accessed_at": "2026-12-12",
-      "type": "official_band_concert_archive",
-      "notes": "Oficiální koncertní přehled Plexis řadí do odehraných koncertů roku 2012 položku 2. 11. Ostrava, Barrák, s Degradací jako spoluúčinkující kapelou. Oddělená dobová novinka z 28. 10. 2012 uvádí plánovaný koncert; položka v koncertním archivu je retrospektivní."
-    },
-    {
-      "id": "S3",
       "title": "Historie 2013 – Barrák Music Club",
       "publisher": "Barrák Music Club",
       "url": "https://www.barrak-club.cz/cz/historie/2013",
@@ -45,23 +36,23 @@
     {
       "date": "2012-11-02",
       "precision": "day",
-      "source_ids": ["S1", "S2"],
-      "notes": "Datum je uvedeno v dobovém čísle Mighty Fine 10/2012 a v oficiálním koncertním archivu Plexis."
+      "source_ids": ["S1"],
+      "notes": "Datum je uvedeno v dobovém čísle Mighty Fine 10/2012."
     }
   ],
-  "notes": "Dobový koncertní program uvádí Plexis, Degradace a Apple Juice. Retrospektivní archiv Plexis dokládá koncert jako odehranou položku.",
+  "notes": "Dobový program uvádí Plexis, Degradace a Apple Juice. Otevřený zdroj dokládá naplánovaný koncert; samostatný následný report potvrzující skutečné odehrání zatím nebyl nalezen. Retrospektivní archiv Plexis je dohledán jako další stopa, ale jeho stránku se nepodařilo otevřít, proto není započítán jako ověřovací zdroj.",
   "field_verification": {
     "/id": {"verified": true, "source_ids": []},
-    "/name": {"verified": true, "source_ids": ["S1", "S2"]},
-    "/datum_od": {"verified": true, "source_ids": ["S1", "S2"]},
-    "/datum_do": {"verified": true, "source_ids": ["S1", "S2"]},
-    "/country": {"verified": true, "source_ids": ["S1", "S3"]},
-    "/city": {"verified": true, "source_ids": ["S1", "S3"]},
-    "/venue_id": {"verified": true, "source_ids": ["S1", "S3"]},
-    "/band_ids": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/name": {"verified": true, "source_ids": ["S1"]},
+    "/datum_od": {"verified": true, "source_ids": ["S1"]},
+    "/datum_do": {"verified": true, "source_ids": ["S1"]},
+    "/country": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/city": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/venue_id": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/band_ids": {"verified": true, "source_ids": ["S1"]},
     "/tour_id": {"verified": false, "source_ids": []},
-    "/sources": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
-    "/date_claims": {"verified": true, "source_ids": ["S1", "S2"]},
-    "/notes": {"verified": true, "source_ids": ["S1", "S2"]}
+    "/sources": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/date_claims": {"verified": true, "source_ids": ["S1"]},
+    "/notes": {"verified": true, "source_ids": ["S1"]}
   }
 }
