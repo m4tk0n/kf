@@ -1,0 +1,98 @@
+{
+  "id": "v000251G",
+  "name": "Guru Club",
+  "country": "SK",
+  "city": "Žilina",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Bývalý hudební a klubový prostor v Žilině, sídlící v podzemním krytu. Dobové reporty jej popisují jako vyhlášený klub s dvěma místnostmi a koncertním pódiem; přesná adresa není z dostupných zdrojů bezpečně potvrzena.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Žilinský clubbing sa vráti do Guru!",
+      "publisher": "Drom.sk",
+      "url": "https://www.drom.sk/clanky/zilinsky-clubbing-sa-vrati-do-guru",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_venue_reference",
+      "notes": "Článek z listopadu 2005 označuje Guru za vyhlášený party prostor v Žilině a uvádí, že sídlil v podzemním krytu."
+    },
+    {
+      "id": "S2",
+      "title": "Slovak Deathfest – Guru klub, Žilina",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/617/zilina-guru-klub-slovak-deathfest-23-10-2004",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Report z října 2004 popisuje Guru klub v Žilině jako koncertní prostor s dvěma místnostmi a pódiem."
+    },
+    {
+      "id": "S3",
+      "title": "Finntroll, Naglfar, Amoral – Guru Club",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/1024/finntroll-naglfar-amoral-13-4-2005-zilina-guru-club/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Dobový report potvrzuje fungování Guru Clubu v Žilině v dubnu 2005."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
