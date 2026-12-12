@@ -5,7 +5,7 @@
   "datum_do": "1990-09-03",
   "country": "CZ",
   "city": "Strakonice",
-  "venue_id": null,
+  "venue_id": "v000226N",
   "band_ids": [
     "b000066C"
   ],
@@ -87,8 +87,11 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -105,7 +108,7 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/date_claims": {
