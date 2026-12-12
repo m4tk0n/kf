@@ -1,0 +1,246 @@
+{
+  "id": "b000440A",
+  "name": "Anti-Covers",
+  "genres": [
+    "punk",
+    "hardcore"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela z Frýdku-Místku, katalog Bandzone ji řadí do punk-hardcore. Koncertní záznam z 15. 10. 2010 v U Tetoura ve Zlíně a archiv Vysokého Napětí ji uvádějí mezi účinkujícími.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Anti-Covers – katalog kapel",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kapely.html?g=26.35.46&p=468",
+      "accessed_at": "2026-12-12",
+      "type": "artist_directory",
+      "notes": "Katalog Bandzone uvádí Anti-Covers jako punk-hardcore kapelu z Frýdku-Místku."
+    },
+    {
+      "id": "S2",
+      "title": "Aqva Silentia – 15 LET TOUR / U Tetoura",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/54479-2010-10-15-aqvasilentia-15-let-tour-u-tetoura",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Koncertní záznam z 15. 10. 2010 uvádí Anti-Covers mezi účinkujícími."
+    },
+    {
+      "id": "S3",
+      "title": "Koncerty – archiv Vysoké Napětí",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí Anti-Covers na akci Péťa má narozeniny 7. 8. 2010 v Hukvaldech."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

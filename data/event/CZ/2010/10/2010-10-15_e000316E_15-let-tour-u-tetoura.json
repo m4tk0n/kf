@@ -1,6 +1,6 @@
 {
   "id": "e000316E",
-  "name": "Aqva Silentia – 15 let tour / U Tetoura",
+  "name": "15 LET TOUR – Aqva Silentia / Spínací špendlík / Degradace / Vysoké Napětí / Anti-Covers – U Tetoura, Zlín-Malenovice",
   "datum_od": "2010-10-15",
   "datum_do": "2010-10-15",
   "country": "CZ",
@@ -8,8 +8,10 @@
   "venue_id": "v000147U",
   "band_ids": [
     "b000070A",
+    "b000341S",
     "b000278D",
-    "b000240V"
+    "b000240V",
+    "b000440A"
   ],
   "tour_id": null,
   "sources": [
@@ -21,6 +23,15 @@
       "accessed_at": "2026-12-11",
       "type": "concert_listing",
       "notes": "U Tetoura, Zlín-Malenovice; Aqva Silentia, Spínací špendlík, Degradace, Vysoké napětí, Anti-Covers."
+    },
+    {
+      "id": "S2",
+      "title": "Koncerty – archiv Vysoké Napětí",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí 15. 10. 2010 ve Zlíně/U Tetoura Vysoké Napětí, Aqva Silentia a Spínací špendlík."
     }
   ],
   "date_claims": [
@@ -41,9 +52,10 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
@@ -51,6 +63,119 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
     }
-  }
+  },
+  "notes": "Koncertní záznam Bandzone z 15. 10. 2010 uvádí jako účinkující Aqva Silentia, Spínací špendlík, Degradaci, Vysoké Napětí a Anti-Covers. Archiv Vysokého Napětí samostatně potvrzuje účast Vysokého Napětí, Aqva Silentia a Spínacího špendlíku. Jde o koncertní listingy, nikoli následný report."
 }

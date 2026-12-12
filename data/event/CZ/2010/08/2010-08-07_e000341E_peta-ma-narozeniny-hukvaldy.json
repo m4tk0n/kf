@@ -1,6 +1,6 @@
 {
   "id": "e000341E",
-  "name": "Péťa má narozeniny",
+  "name": "Péťa má narozeniny – Vysoké Napětí / Degradace / Anti-Covers / Pokustone / Aqva Silentia – Hukvaldy",
   "datum_od": "2010-08-07",
   "datum_do": "2010-08-07",
   "country": "CZ",
@@ -8,6 +8,10 @@
   "venue_id": "v000142K",
   "tour_id": null,
   "band_ids": [
+    "b000240V",
+    "b000278D",
+    "b000440A",
+    "b000441P",
     "b000070A"
   ],
   "sources": [
@@ -73,7 +77,7 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1"
       ]
@@ -87,6 +91,43 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
-  }
+  },
+  "notes": "Archiv Vysokého Napětí uvádí 7. 8. 2010 narozeninovou akci v Hukvaldech s Vysokým Napětím, Degradací, Anti-Covers, Pokustone a Aqva Silentia. V původním záznamu byl v band_ids připojen pouze profil Aqva Silentia; nyní jsou doplněni všichni doložení účinkující."
 }
