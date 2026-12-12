@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_database",
       "notes": "Archiv koncertní historie Roxy uvádí 5. 7. 1992 v Roxy No Use For A Name, Rorschach a President Fetch. MDC je v témže archivu veden jako samostatný záznam, nikoli jako účinkující této akce."
+    },
+    {
+      "id": "S2",
+      "title": "Roxy's 1992 Concert History",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/venues/roxy-bc8bfbde-af26-48a6-8704-115e91a0a227?year=1992",
+      "accessed_at": "2026-12-12",
+      "type": "venue_concert_archive",
+      "notes": "Aktuálně dostupný archiv uvádí u 5. 7. 1992 lineup No Use For A Name / Rorschach / President Fetch / Ambush; MDC uvádí jako samostatný záznam téhož dne. Původní tři band_ids tedy nejsou úplné; identita a profil účinkujícího Ambush musí být ještě jednoznačně ověřeny."
     }
   ],
   "date_claims": [
@@ -82,9 +91,10 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
