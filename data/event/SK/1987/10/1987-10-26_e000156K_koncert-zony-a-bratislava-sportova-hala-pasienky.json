@@ -8,7 +8,12 @@
   "venue_id": "v000057S",
   "band_ids": [
     "b000022Z",
-    "b000001H"
+    "b000001H",
+    "b000119B",
+    "b000634K",
+    "b000649T",
+    "b000633P",
+    "b000153D"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +25,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1987-10-26, Bratislava, Športová hala Pasienky. Akce Čertovo kolo; hosté HNF, Tublatanka, PVO a Bez ladu a skladu."
+    },
+    {
+      "id": "S2",
+      "title": "Čertovo kolo – reportáž z koncertu",
+      "publisher": "Západočeskej průser – dobová reportáž",
+      "url": "https://files.scriptum.cz/scriptum/zapadoceskej-pruser/zapadoceskej-pruser_2_ocr.pdf#page=23",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_concert_report",
+      "notes": "Doplněni doložení účinkující Bez ladu a skladu (`b000119B`), Krásné nové stroje (`b000634K`), Tublatanka (`b000649T`), P.V.O. / Psí vojáci (`b000633P`) a Dunaj (`b000153D`). Retrospektivní reportáž z akce dále uvádí Krokoband, Ciment, Z kopce a Laura a její tygři; pro tyto čtyři účinkující zatím nejsou v katalogu ověřené profily, proto event zůstává neuzavřený."
     }
   ],
   "date_claims": [
@@ -74,15 +88,17 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -134,7 +150,43 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
