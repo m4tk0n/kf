@@ -23,7 +23,16 @@
       "url": "https://punkgen.sk/koncerty.php?year=2008",
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
-      "notes": "Archivní přehled uvádí mimo jiné koncert Načo Názov 4. 10. 2008 v klubu Lúč v Trenčíně společně s Náhodným výskytem, Street Spirit, Peter Nať a Anonym kids."
+      "notes": "Archivní přehled uvádí 4. 10. 2008 v klubu Lúč v Trenčíně Načo Názov, Náhodný výskyt, Street Spirit, Peter Nať a Anonym kids. Druhý zdroj (Punk.cz) umožňuje identifikovat položku Náhodný výskyt jako trenčianskou kapelu Náhodný wískit."
+    },
+    {
+      "id": "S64",
+      "title": "Náhodný wískit (SK) – profil a história kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10909",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil dokládá, že kapela z Trenčína založená v roce 2002 používala stylizovaný název Náhodný wískit, který se postupným skomolením ustálil v októbri 2002. Zápis Náhodný výskyt v PUNKGEN pro tento trenčiansky koncert je veden jako běžný přepis téhož názvu."
     }
   ],
   "date_claims": [
@@ -80,7 +89,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S64"
       ]
     },
     "/tour_id": {
@@ -106,7 +116,8 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S64"
       ]
     },
     "/band_ids/2": {
