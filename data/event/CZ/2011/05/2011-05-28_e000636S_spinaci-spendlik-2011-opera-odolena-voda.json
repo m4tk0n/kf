@@ -9,7 +9,9 @@
   "band_ids": [
     "b000341S",
     "b000282D",
-    "b000371P"
+    "b000371P",
+    "b000590Z",
+    "b000598Z"
   ],
   "tour_id": null,
   "sources": [
@@ -33,7 +35,7 @@
       "notes": "Datum a místo podle koncertního archivu nebo dobového oznámení."
     }
   ],
-  "notes": "Bandzone uvádí Spínací špendlík a čtyři spoluúčinkující. Z.N.K. a Zkorodované potrubí zatím nemají ověřené katalogové ID. Venue zatím není propojeno s katalogovým ID.",
+  "notes": "Bandzone uvádí Spínací špendlík a čtyři spoluúčinkující. Z.N.K. a Zkorodované potrubí zatím nemají ověřené katalogové ID. Venue zatím není propojeno s katalogovým ID. Doplněny další identifikované kapely a jejich katalogová ID podle samostatných kapelních profilů; zbývající účinkující vyžadují další ověření identity.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -108,6 +110,18 @@
       ]
     },
     "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
       "verified": true,
       "source_ids": [
         "S1"
