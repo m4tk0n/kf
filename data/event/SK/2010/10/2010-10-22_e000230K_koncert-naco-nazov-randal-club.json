@@ -30,6 +30,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_report",
       "notes": "Report publikovaný 12. 2. 2011 popisuje koncert v Bratislavě, Randal; autor potvrzuje účast kapel Cisterna, Nekultúra a Načo Názov."
+    },
+    {
+      "id": "S3",
+      "title": "22.10.2010 Cisterna, Nekultúra, Načo Názov – Bratislava, Randal",
+      "publisher": "Punkgen.sk",
+      "url": "https://www.punkgen.sk/reporty.php?id=239",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_concert_report",
+      "notes": "Dobový report z koncertu 22. 10. 2010 v Randal Clubu uvádí přesně tři kapely: Cisterna, Nekultúra a Načo Názov. Report potvrzuje, že šlo o poslední koncert Načo Názov; všechny tři názvy odpovídají band_ids."
     }
   ],
   "date_claims": [
@@ -93,8 +102,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S3"
       ]
     },
     "/tour_id": {
@@ -111,22 +119,19 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S3"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S3"
       ]
     },
     "/date_claims/0/date": {
