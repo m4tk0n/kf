@@ -7,7 +7,11 @@
   "city": "Havlíčkův Brod",
   "venue_id": null,
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000663P",
+    "b000784I",
+    "b000785S",
+    "b000786D"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +23,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv Cecek Records uvádí 28. 9. 2002 v Havlíčkově Brodě, Roxor, kapely Prawda (PL), Innoxia Corpora, Status Praesents, Aqva Silentia a D.A.D. Propojena pouze Aqva Silentia."
+    },
+    {
+      "id": "S2",
+      "title": "Kapelní koncertní archiv",
+      "publisher": "Cecek Records",
+      "url": "https://www.cecek.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_or_label_archive",
+      "notes": "Cecek Records uvádí 28. 9. 2002 v Roxoru v Havlíčkově Brodě pět kapel: Prawda, Innoxia Corpora, Status Praesents, Aqva Silentia a D.A.D."
     }
   ],
   "date_claims": [
@@ -71,9 +84,9 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -84,6 +97,36 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
