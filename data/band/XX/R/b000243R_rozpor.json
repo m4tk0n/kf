@@ -1,22 +1,66 @@
 {
   "id": "b000243R",
-  "name": "Rozpor",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "name": "RozpoR",
+  "genres": [
+    "Oi!",
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
   "urls": {
-    "web": null,
+    "web": "https://rozpor.sk/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující s Načo Názov 2. 5. 2009 v Košicích. Samostatná identita, země původu, město, žánr a sestava zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Bratislavská Oi!/hardcore-punková skupina RozpoR (stylizovaná také jako ЯozpoR), založená v květnu 1999. Zakládajícími členy byli Walter a Filip; k ranému jádru patřili také Lupes a Datra. První demo Nezabudneme! nahrála kapela 6.–8. května 2000 a obsahovalo 17 skladeb. První koncert odehrála 2. října 1999 v garážích na Pionierskej ulici v Bratislavě. Kapela vydává DIY pod označením Žiadna značka – No Label.",
+  "rok-od": 1999,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "1999-10-02",
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Nezabudneme!",
+      "year": 2000,
+      "type": "demo"
+    },
+    {
+      "title": "Ilegálna spravodlivosť",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Organizovaný punk",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "RozpoR... su uchilny zido bolsevycky fetaci!!!",
+      "year": 2009,
+      "type": "album"
+    },
+    {
+      "title": "V lete oi, v zime crust...",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Soundtrack out of the Box",
+      "year": 2014,
+      "type": "split"
+    },
+    {
+      "title": "Radikálna ľudskosť",
+      "year": 2016,
+      "type": "album"
+    },
+    {
+      "title": "Hrubá sila",
+      "year": 2022,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S57",
@@ -53,6 +97,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_lineup_archive",
       "notes": "Archivní festivalová stránka uvádí Hasiaci prístroj mezi účinkujícími 8. 7. 2006 v Elefant klubu v Martině. Line-up dále zahrnuje Absurdita, Atentat, Chov-hro-chov, Ježišovi Pivo Nelej, Kaktus, Maso, Nulove spojenie, N.V.Ú., Rozpor, Sitňan, Soukromey pozemek a Vandali."
+    },
+    {
+      "id": "S78",
+      "title": "RozpoR – oficiální biografie",
+      "publisher": "RozpoR",
+      "url": "https://rozpor.sk/biografia",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální biografie uvádí Bratislavu, žánry Oi! a hardcore/punk, vznik v květnu 1999. Zakládající členové Walter a Filip; dalšími ranými členy Lupes a Datra. První demo Nezabudneme! nahráno 6.–8. 5. 2000, 17 skladeb. První veřejný koncert 2. 10. 1999 v garážích na Pionierskej ulici v Bratislavě. Diskografie: Nezabudneme! (2000), Ilegálna spravodlivosť (2002), Organizovaný punk (2004), RozpoR... su uchilny zido bolsevycky fetaci!!! (2009), V lete oi, v zime crust... (2011), Soundtrack out of the Box (2014), Radikálna ľudskosť (2016), Hrubá sila (2022)."
     }
   ],
   "field_verification": {
@@ -63,25 +116,25 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S57"
+        "S6"
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S57"
+        "S6"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S57"
+        "S6"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S57"
+        "S6"
       ]
     },
     "/urls": {
@@ -91,13 +144,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S57"
+        "S6"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S57"
+        "S6"
       ]
     },
     "/rok-do": {
@@ -107,9 +160,9 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S57"
+        "S6"
       ]
     },
     "/email": {
@@ -121,9 +174,9 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S57"
+        "S6"
       ]
     },
     "/sources": {
@@ -166,6 +219,12 @@
     "/sources/3/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
     }
   }
 }
