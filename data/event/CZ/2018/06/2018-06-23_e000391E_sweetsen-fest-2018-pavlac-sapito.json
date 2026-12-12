@@ -7,6 +7,11 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000157S",
   "band_ids": [
+    "b000907M",
+    "b000891A",
+    "b000908P",
+    "b000600T",
+    "b000894C",
     "b000334M"
   ],
   "tour_id": null,
@@ -57,6 +62,15 @@
       "accessed_at": "2026-12-11",
       "type": "official_festival_program",
       "notes": "Oficiální městský program uvádí Mletý Standard v sobotu 23. 6. 2018 na Pavlač Šapitó v čase 23:40–00:40. Kompletní line-up této scény v sobotu: Moonshye 17:00–17:40, Attack.Co 18:10–18:50, Pleasure Without Problems 19:20–20:10, Trochumoc 20:40–21:40, Chessneck 22:10–23:10, Mletý Standard 23:40–00:40. Předběžný program, nikoli samostatný důkaz faktického odehrání."
+    },
+    {
+      "id": "S2",
+      "title": "Lineup – oficiální program / koncertní záznam",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_program_or_concert_listing",
+      "notes": "Oficiální městský program uvádí kompletní šestici Pavlač Šapitó 23. 6. 2018: Moonshye, Attack.Co, Pleasure Without Problems, Trochumoc, Chessneck a Mletý Standard."
     }
   ],
   "date_claims": [
@@ -113,13 +127,49 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/lineup": {
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
