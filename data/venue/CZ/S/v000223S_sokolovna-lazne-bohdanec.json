@@ -1,0 +1,121 @@
+{
+  "id": "v000223S",
+  "name": "Sokolovna – Lázně Bohdaneč",
+  "country": "CZ",
+  "city": "Lázně Bohdaneč",
+  "address": {
+    "street": "Dr. Tyrše",
+    "number": "262"
+  },
+  "description": "Sokolovna postavená v letech 1929–1930 podle návrhu architekta Oldřicha Šmídy. V roce 1989 zde proběhl koncert doložený archivní fotografií s popiskem „Bohdaneč – Sokolovna, 19. 2. 1989“.",
+  "urls": {
+    "facebook": null,
+    "web": "https://www.sokol.eu/sokolovna/tj-sokol-lazne-bohdanec"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lázně Bohdaneč opraví sokolovnu z roku 1930",
+      "publisher": "ČTK / Archiweb",
+      "url": "https://www.archiweb.cz/n/domaci/lazne-bohdanec-opravi-sokolovnu-z-roku-1930-bude-mit-solarni-panely",
+      "accessed_at": "2026-12-12",
+      "type": "news_article",
+      "notes": "Potvrzuje existenci sokolovny v Lázních Bohdanči, vznik v letech 1929–1930, návrh Oldřicha Šmídy a kulturní funkci budovy."
+    },
+    {
+      "id": "S2",
+      "title": "Netradiční historická pohlednice Bohdanče okolo r. 1930",
+      "publisher": "Klub přátel Pardubicka",
+      "url": "https://pratelepardubicka.cz/netradicni-historicka-pohlednice-bohdance-okolo-r-1930/",
+      "accessed_at": "2026-12-12",
+      "type": "historical_local_history",
+      "notes": "Historický popis lokalizuje Sokolovnu na čp. 262 v ulici Přeloučská, dnešní Dr. Tyrše."
+    },
+    {
+      "id": "S3",
+      "title": "T. J. Sokol Lázně Bohdaneč",
+      "publisher": "Česká obec sokolská",
+      "url": "https://www.sokol.eu/sokolovna/tj-sokol-lazne-bohdanec",
+      "accessed_at": "2026-12-12",
+      "type": "official_organization_profile",
+      "notes": "Oficiální profil jednoty uvádí adresu Dr. Tyrše 262, 533 41 Lázně Bohdaneč a odkazuje na místní sokolovnu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
+  }
+}
