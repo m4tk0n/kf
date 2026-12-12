@@ -2,15 +2,15 @@
   "id": "b000149N",
   "name": "No a čo",
   "genres": [],
-  "country": "SK",
-  "city": "Bratislava",
+  "country": null,
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími koncertu v Dome lodníkov v Bratislavě dne 3. 4. 1984. Identita, sestava, žánr a diskografie nejsou zatím ověřeny. Tento záznam je vymezen pouze koncertní stopou z roku 1984; nesmí být automaticky ztotožňován s jinými pozdějšími skupinami používajícími podobný název.",
+  "description": "Hudební skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími koncertu v Dome lodníkov dne 3. 4. 1984. Archivní záznam potvrzuje pouze účast na akci, nikoli původ kapely. Sestava, žánr, období činnosti a diskografie zůstávají neověřené. Tento profil se vztahuje pouze k historickému bratislavskému koncertnímu záznamu z roku 1984 a nesmí být slučován s púchovskou kapelou No a čo? (b000241N) ani s jinými pozdějšími skupinami stejného názvu bez důkazu.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Uvádí No a čo mezi účinkujícími koncertu 3. 4. 1984 v Bratislavě, Dom lodníkov."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – koncerty (3. 4. 1984)",
+      "publisher": "Zóna A (oficiální koncertní archiv)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí Acylpirin a No a čo na koncertě v Dome lodníkov dne 3. 4. 1984. Neposkytuje sestavu ani původ skupiny."
     }
   ],
   "field_verification": {
@@ -44,16 +53,12 @@
       "source_ids": []
     },
     "/country": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls": {
       "verified": false,
@@ -62,7 +67,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -92,7 +98,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/field_verification": {
