@@ -4,12 +4,12 @@
   "country": "AT",
   "city": "St. Pölten",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Herzogenburger Straße",
+    "number": "12"
   },
-  "description": "Koncertní místo uvedené v koncertním archivu Degradace pro rok 2017 jako místo vystoupení v St. Pölten. Přesná adresa nebyla v použitém prameni ověřena.",
+  "description": "Kulturní a koncertní prostor města St. Pölten, zaměřený mimo jiné na mládežnickou a subkulturní scénu. Současný Frei.Raum na adrese Herzogenburger Straße 12 byl otevřen v roce 2014 jako nová budova po zbourání původního místa na Herzogenburgerstraße 18. Koncertní archiv Degradace eviduje vystoupení v tomto prostoru 8. 12. 2017.",
   "urls": {
-    "web": null,
+    "web": "https://www.freiraum-stp.at/",
     "facebook": null
   },
   "sources": [
@@ -21,6 +21,24 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 21. 10. Ostrava/Barrák, 10. 11. Martin/Včelín music bar, 17. 11. Jablunkov/Southock Rock Café, 18. 11. Frenštát pod Radhoštěm/Lubina, 8. 12. St. Pölten/Frei.Raum a 9. 12. Vídeň/Weberknecht, včetně dalších účinkujících."
+    },
+    {
+      "id": "S2",
+      "title": "Freiraum STP – Veranstaltungsort",
+      "publisher": "Freiraum St. Pölten",
+      "url": "https://www.freiraum-stp.at/locations/freiraum-stp/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální web uvádí adresu Herzogenburger Straße 12, 3100 St. Pölten."
+    },
+    {
+      "id": "S3",
+      "title": "Location – Freiraum St. Pölten",
+      "publisher": "Freiraum St. Pölten",
+      "url": "https://www.freiraum-stp.at/location/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_history",
+      "notes": "Oficiální historie uvádí, že původní Freiraum vznikl v roce 2005 na Herzogenburgerstraße 18, byl zbourán a nový prostor na Herzogenburger Straße 12 byl otevřen na jaře 2014."
     }
   ],
   "field_verification": {
@@ -47,30 +65,42 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -78,7 +108,11 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
