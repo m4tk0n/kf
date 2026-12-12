@@ -1,0 +1,130 @@
+{
+  "id": "b000298D",
+  "name": "Definičný Obor",
+  "genres": [],
+  "country": "Slovensko",
+  "city": "Žiar nad Hronom",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny. Ověřené doplnění: původ v lokalitě Žiar nad Hronom. ",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S62",
+      "title": "Kapitola D – Databáza punku",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-d/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Katalog uvádí Definičný obor – Žiar nad Hronom. Jednoznačně jej řadí mezi slovenské kapely."
+    },
+    {
+      "id": "S63",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Záznam koncertu v Žiaru nad Hronom 23. 11. 2007 uvádí Definicny obor v programu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S62",
+        "S63"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S62",
+        "S63"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S62",
+        "S63"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S62",
+        "S63"
+      ]
+    }
+  }
+}
