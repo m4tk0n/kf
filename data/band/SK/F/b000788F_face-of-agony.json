@@ -1,0 +1,159 @@
+{
+  "id": "b000788F",
+  "name": "Face of Agony",
+  "genres": [
+    "thrash metal"
+  ],
+  "country": "Slovensko",
+  "city": "Púchov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/faceofagony",
+    "facebook": "https://www.facebook.com/FACE-OF-AGONY-270889138062",
+    "spotify": null
+  },
+  "description": "Slovenská thrashmetalová skupina z Púchova, vznikla kolem let 1995–1996 a činnost ukončila v roce 2018.",
+  "rok-od": 1995,
+  "rok-do": 2018,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Face Of Agony – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/faceofagony",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí thrashmetalovou skupinu z Púchova, vznik kolem let 1995–1996 a nahrávky z let 2005, 2015 a 2017."
+    },
+    {
+      "id": "S2",
+      "title": "Face of Agony",
+      "publisher": "Encyclopaedia Metallum",
+      "url": "https://www.metal-archives.com/bands/Face_of_Agony/59630",
+      "accessed_at": "2026-12-12",
+      "type": "metal_band_database",
+      "notes": "Uvádí původ Slovensko, lokalitu Púchov, thrash metal, vznik 1995 a aktivitu 1995–2018."
+    },
+    {
+      "id": "S3",
+      "title": "Face of Agony – koniec kapely",
+      "publisher": "Metalmania-Magazín",
+      "url": "https://www.metalmania-magazin.eu/2018/11/03/novinky-z-prostredia-interpretov-novembers-doom-john-garcia-heterogeneous-andead-face-of-agony/",
+      "accessed_at": "2026-12-12",
+      "type": "music_news",
+      "notes": "Zpráva z 28. 10. 2018 uvádí ukončení činnosti púchovské thrashmetalové kapely Face of Agony."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
