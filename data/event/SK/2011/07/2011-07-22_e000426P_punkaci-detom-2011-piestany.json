@@ -33,6 +33,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Vlastní koncertní chronologie kapely ŠHT (Šľak Ho Traf); archivní řádek uvádí tuto akci. Označení dalších účinkujících za znaménkem + je line-up uvedený vedle domácí kapely ŠHT."
+    },
+    {
+      "id": "S2",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv ŠHT uvádí 22. 7. 2011 Piešťany, Lodenica, Punkáči deťom fest a další desítky kapel. Potvrzuje vlastní účast ŠHT; PUNKGEN eviduje festival v rozsahu 22.–23. 7. 2011."
     }
   ],
   "date_claims": [
@@ -43,6 +52,14 @@
         "S1"
       ],
       "notes": "PUNKGEN uvádí festival v rozsahu 2011-07-22 až 2011-07-23; přesný den vystoupení Hasiaci prístroj není určen."
+    },
+    {
+      "date": "2011-07-22",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Archiv ŠHT uvádí 22. 7. 2011; PUNKGEN eviduje festival v rozsahu 22.–23. 7. 2011."
     }
   ],
   "field_verification": {
@@ -105,7 +122,8 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0": {
@@ -136,6 +154,36 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
