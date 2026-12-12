@@ -1,0 +1,84 @@
+{
+  "id": "v000245R",
+  "name": "Ranč u Pecy",
+  "country": "CZ",
+  "city": "Dřeveš",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Ranč a venkovní areál v Dřeveši, místo konání Lesního PUnKu 2009. Koncertní archiv Mentálně narušené mouchy výslovně uvádí 4. 7. 2009 „Dřeveš, ranč u Pecy“; přesná adresa není doložena.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mentálně narušená moucha – koncertní historie 2009",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/mentalnenarusenamoucha?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv kapely uvádí 4. 7. 2009 Dřeveš, ranč u Pecy – Lesní punk 2009."
+    },
+    {
+      "id": "S2",
+      "title": "Lesní PUnK – fan profil pořadatele",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/fan/lesnipunk",
+      "accessed_at": "2026-12-12",
+      "type": "festival_archive",
+      "notes": "Profil pořadatele uvádí Dřeveš a LP2009 jako druhý oficiální ročník, poprvé dvoudenní."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
