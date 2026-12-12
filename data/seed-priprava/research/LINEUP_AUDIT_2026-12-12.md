@@ -731,3 +731,16 @@ U všech šesti eventů odpovídají aktuální `band_ids` jmenovaným účinkuj
 - `e000279K` – Hasičáreň, Stará Turá (30. 5. 2009): Načo Názov, Rozpor, Stavebný materiál, Poďme do práce a Zotrwačnosť; odstraněna duplicitní kopie zdroje, název a index sjednoceny.
 
 U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e000279K` byly potvrzeny všechny jmenované kapely a odstraněny duplicitní záznamy téhož ročníkového archivu. `e000271K` zůstává otevřený kvůli neúplnému programu a nevyřešené identitě Fatal Error.
+
+
+### Pokračování oprav eventů e000280K–e000288K
+
+- `e000280K` – Queens pub, Púchov (10. 10. 2009): Načo Názov a Slobodná Európa; odstraněn duplicitní záznam stejného ročníkového archivu, opraven název a index.
+- `e000281K` – Depo klub, Turzovka (31. 10. 2009): Suffering Mind, Lycantrophy, Idiots Parade a Načo Názov; odstraněn duplicitní zdroj, opraven název a index.
+- `e000282K` – Klub 69, Martin (21. 11. 2009): Načo Názov, The Crooked Beats a Degradace; další dvě položky v dobovém seznamu jsou přeškrtnuté a nejsou vedeny jako odehrané. Odstraněn duplicitní zdroj, opraven název a index.
+- `e000283K` – Kocka Rock café, Martin (1. 11. 2008): Degradace, Načo Názov, Street Spirit a Jelly Babies; potvrzeno archivem i reportem, název a index doplněny o celý lineup.
+- `e000284K` – Klub Beseda, Hodonín (1. 3. 2008): Načo Názov, Zdanie Klame, DPH, Bessare Ungas a Anonym kids; odstraněna duplicitní kopie stejného zdroje, název a index sjednoceny.
+- `e000285K` – Tančírna, Ostrava (13. 6. 2008): NVÚ, Čertůf punk, Družba, Načo Názov, The Neunikneš, Backflipping Dog a ČSTV; odstraněna duplicitní kopie stejného zdroje, název a index sjednoceny.
+- `e000286K` – Punkáči deťom, Belan pub, Brezová pod Bradlom (1.–2. 8. 2008): PUNKGEN uvádí přesně 17 jmenovaných kapel bez výpustky. Ověření lineupů zpřesněno a duplicitní kopie zdroje odstraněna. Archiv neurčuje přesný den vystoupení Načo Názov.
+- `e000287K` – Sitňan Fest vol. 2, Trnavá hora (9. 8. 2008): 15 kapel z PUNKGENu zahrnuje Houba, Punk Floid, Sakumprásk, Načo Názov, Hospital Bukra, Editor, Tri Groše, Punkreas, Sitňan, ŠHT, PPS, Grobiani, Agáta, Definičný Obor a Skapela. Přidán samostatný skutečný zdroj Bandzone Agáty (`https://bandzone.cz/agata?at=info`), který potvrzuje její účast a část sestavy; odstraněn chybně duplicitní zdrojový záznam s URL PUNKGENu. Venue zůstává neidentifikováno.
+- `e000288K` – Queens pub, Púchov (4. 6. 2011): Extip a Načo Názov; datum, venue a oba účinkující potvrzuje PUNKGEN. Stávající záznam odpovídá zdroji, bez nutnosti změny lineupů.
