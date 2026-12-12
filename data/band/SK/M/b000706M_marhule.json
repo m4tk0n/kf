@@ -1,0 +1,154 @@
+{
+  "id": "b000706M",
+  "name": "Marhule",
+  "genres": [
+    "punk",
+    "antipunk"
+  ],
+  "country": "SK",
+  "city": "Nitra",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Nitrianská DIY punková skupina označující svůj styl jako antipunk. Funguje od roku 2017 a tvoří ji trio kolem zpěváka a baskytaristy Bilba, kytaristy Ondra Vydareného a bubeníka vystupujícího anonymně.",
+  "rok-od": 2017,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Marhule",
+      "publisher": "Pohoda Festival",
+      "url": "https://www.pohodafestival.sk/sk/artist/marhule",
+      "accessed_at": "2026-12-12",
+      "type": "festival_band_profile",
+      "notes": "Uvádí původ v Nitře, antipunkový styl a působení na slovenské alternativní scéně."
+    },
+    {
+      "id": "S2",
+      "title": "Marhule – profil kapely",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/marhule?at=info&cd=1",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí punkový profil a člena Bilba z Nitry."
+    },
+    {
+      "id": "S3",
+      "title": "Kapela Marhule funguje od roku 2017",
+      "publisher": "Denník N",
+      "url": "https://dennikn.sk/5317813/kapela-marhule-pocuvaju-nas-mentalni-dobrodruhovia-ktori-maju-zvlastny-problem/",
+      "accessed_at": "2026-12-12",
+      "type": "interview",
+      "notes": "Potvrzuje vznik v roce 2017, původ v Nitře a základní sestavu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
