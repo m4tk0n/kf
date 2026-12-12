@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 21. 10. Ostrava/Barrák, 10. 11. Martin/Včelín music bar, 17. 11. Jablunkov/Southock Rock Café, 18. 11. Frenštát pod Radhoštěm/Lubina, 8. 12. St. Pölten/Frei.Raum a 9. 12. Vídeň/Weberknecht, včetně dalších účinkujících."
+    },
+    {
+      "id": "S2",
+      "title": "Bratrova Svatba – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/bratrovasvangtba",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil potvrzuje, že Bratrova Svatba je punkrocková kapela z Frýdku-Místku; jde o identifikaci účinkujícího uvedeného v archivu Degradace."
     }
   ],
   "date_claims": [
@@ -33,7 +42,7 @@
       "notes": "Datum podle koncertního archivu Degradace."
     }
   ],
-  "notes": "Archiv Degradace uvádí 18. 11. 2017 v Lubině ve Frenštátě pod Radhoštěm Bratrovu Svatbu, Degradaci a The Zsa Zsa Gabor's.",
+  "notes": "Archiv Degradace uvádí 18. 11. 2017 v Lubině ve Frenštátě pod Radhoštěm Bratrovu Svatbu, Degradaci a The Zsa Zsa Gabor's. Identita Bratrovy Svatby je doplněna podle jejího vlastního profilu na Bandzone (Frýdek-Místek, punkrock, činnost od roku 1985); profil slouží k identifikaci kapely, zatímco konkrétní účast na tomto koncertě dokládá archiv Degradace.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -136,12 +145,16 @@
     "/notes": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
