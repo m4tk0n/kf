@@ -1,0 +1,128 @@
+{
+  "id": "b000253T",
+  "name": "T.Z.B.",
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/tzb",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela TZB – To Zas Bude z Bratislavy, založená v roce 2007. Bandzone uvádí členy Cmoro (kytara, zpěv), Tomáš (basa, zpěv), Zsíros (bicí) a Jaro (maskot). Kapela je doložena v koncertních archivech od roku 2008; její vlastní koncertní historie potvrzuje vystoupení v Bratislavě, Zvolenu a dalších městech.",
+  "rok-od": 2007,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX."
+    },
+    {
+      "id": "S1",
+      "title": "TZB – To Zas Bude, profil a koncertní historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/tzb?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile_and_concert_history",
+      "notes": "Profil uvádí punkovou kapelu z Bratislavy, vznik v roce 2007, členy Cmoro, Tomáš, Zsíros a Jaro a koncertní historii včetně akce 21. 3. 2008 ve World Klubu ve Zvolenu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S61"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
