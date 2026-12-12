@@ -7,7 +7,14 @@
   "city": "Frenštát pod Radhoštěm",
   "venue_id": "v000146H",
   "band_ids": [
-    "b000070A"
+    "b000780T",
+    "b000343P",
+    "b000070A",
+    "b000781Z",
+    "b000782B",
+    "b000783N",
+    "b000784S",
+    "b000785C"
   ],
   "tour_id": null,
   "sources": [
@@ -28,7 +35,7 @@
       "source_ids": [
         "S1"
       ],
-      "notes": "Plánované datum dle dobového oznámení; skutečné odehrání zatím nepotvrzeno."
+      "notes": "Punk.cz oznámil osm účinkujících: The Rumones, Proti směru, Aqva Silentia, Zelené zlato, BFD, Non Code, SPT a Čuráčí hlavy. Jde o programové oznámení bez následného reportu."
     }
   ],
   "field_verification": {
@@ -39,7 +46,7 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1"
       ]
@@ -49,6 +56,58 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
