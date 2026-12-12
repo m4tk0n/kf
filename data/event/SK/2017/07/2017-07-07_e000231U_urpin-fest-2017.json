@@ -14,7 +14,16 @@
     "b000067E",
     "b000628R",
     "b000629A",
-    "b000371P"
+    "b000371P",
+    "b000027T",
+    "b000682V",
+    "b000369A",
+    "b000683C",
+    "b000270S",
+    "b000684A",
+    "b000685D",
+    "b000198E",
+    "b000686A"
   ],
   "tour_id": null,
   "sources": [
@@ -35,6 +44,24 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Archiv ŠHT uvádí 7. 7. 2017 Urpín Fest v Banské Bystrici a lineup Total Chaos, E!E, Resistance 77, Acidez, Konflikt a Punk Floid. Vlastní účast ŠHT vyplývá z umístění akce v jeho koncertní chronologii."
+    },
+    {
+      "id": "S3",
+      "title": "Urpín Fest 2017 – festivalový přehled",
+      "publisher": "BBonline.sk",
+      "url": "https://bystrica.dnes24.sk/okres/revuca/letny-tahak-pre-milovnikov-hudby-podrobny-zoznam-festivalov-v-banskobystrickom-kraji-274100",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_festival_preview",
+      "notes": "Dobový přehled uvádí Urpín Fest 7.–9. 7. 2017 v Banské Bystrici–Šalkové a jmenuje The Exploited, Resistance ZZ, Total Chaos, Konflikt, Vlastný názor a Načo Názov."
+    },
+    {
+      "id": "S4",
+      "title": "Urpín Fest 2017 – koncertní záznam",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/attackofrage?at=gig&gy=2017",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Koncertní přehled kapely Attack of Rage uvádí 7.–9. 7. 2017 Urpín Fest a dále jmenuje Abstract, The Exploited, Total Chaos, E!E, Resistance 77, Acidez, Konflikt, ABBa, Čad, Sitňan, Punk Floid, ŠHT, Attack of Rage, Depresy a Editor, plus dalších osm kapel. Záznam potvrzuje doplněné účinkující, ale výslovně upozorňuje, že sestava je neúplná."
     }
   ],
   "date_claims": [
@@ -87,9 +114,12 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/tour_id": {
