@@ -1,0 +1,196 @@
+{
+  "id": "e000395E",
+  "name": "Underground fest 2006 – Elefant klub",
+  "datum_od": "2006-07-08",
+  "datum_do": "2006-07-08",
+  "country": "SK",
+  "city": "Martin",
+  "venue_id": null,
+  "band_ids": [
+    "b000164H",
+    "b000134N",
+    "b000243R",
+    "b000226V",
+    "b000270S",
+    "b000287K"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí 8. 7. 2006 od 13:00 v Martině na Elefant music arena festival UNDERGROUND FEST 2006. Program uvádí NVÚ, Hasiaci prístroj, Rozpor, Do řady!, Soukromey pozemek, Vandali, Sitňan, Nulové spojenie, Ježišovi pivo nelej, Mäso, Blasfemmia, Kaktus, Absurdita, Atentát, Chov-hro-chov a Kaly-yuga."
+    },
+    {
+      "id": "S2",
+      "title": "Underground fest 2006 – line-up",
+      "publisher": "Last.fm",
+      "url": "https://www.last.fm/festival/3337763+Underground+fest+2006/lineup",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Festivalový archiv uvádí 8. 7. 2006, Elefant klub, Martin a mezi účinkujícími Hasiaci prístroj, Absurdita, Atentat, Chov-hro-chov, Ježišovi Pivo Nelej, Kaktus, Maso, Nulove spojenie, N.V.Ú., Rozpor, Sitňan, Soukromey pozemek a Vandali. Potvrzuje festival a účast Hasiaci prístroj; pořadí ani úplnost line-upu se mezi zdroji neshodují."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2006-07-08",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum uvádí ročníkový archiv PUNKGEN i festivalový archiv Last.fm."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
