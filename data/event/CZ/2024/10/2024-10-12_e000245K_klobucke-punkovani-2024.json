@@ -1,6 +1,6 @@
 {
   "id": "e000245K",
-  "name": "Klobucké punkování 2024 – Konflikt / N.V.Ú. / Načo Názov / Degradace / The Minority / Vysoké Napětí – KD Klobučan, Valašské Klobouky",
+  "name": "Klobucké punkování 2024 – Konflikt / N.V.Ú. / Načo Názov / Degradace / The Minority / Hrubý domáci produkt / Vysoké Napětí – KD Klobučan, Valašské Klobouky",
   "datum_od": "2024-10-12",
   "datum_do": "2024-10-12",
   "country": "CZ",
@@ -43,6 +43,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_lineup",
       "notes": "Festivaly.eu uvádí šest kapel: Degradace, Hrubý domáci produkt, Konflikt, N.V.Ú., Načo Názov a Vysoké Napětí. Jiný archiv (Darkzin) a název eventu v databázi uvádějí místo Hrubého domáceho produktu The Minority. Oba záznamy jsou proto zachovány jako doložené, ale rozpor je nevyřešen a event se nesmí označit ok."
+    },
+    {
+      "id": "S4",
+      "title": "The Minority – oficiální koncertní archiv 2024",
+      "publisher": "The Minority",
+      "url": "https://www.theminority.sk/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní archiv kapely uvádí 12. 10. 2024 Klobucké Punkování, Valašské Klobouky, start 19:00. Tím nezávisle potvrzuje The Minority; tento údaj se nevylučuje s Hrubým domácím produktem uvedeným ve Festivaly.eu."
     }
   ],
   "date_claims": [
@@ -50,10 +59,12 @@
       "date": "2024-10-12",
       "precision": "day",
       "source_ids": [
-        "S49",
-        "S1"
+        "S1",
+        "S3",
+        "S4",
+        "S49"
       ],
-      "notes": "Datum, místo a celý seznam šesti účinkujících potvrzuje archiv Darkzin; Festivaly.eu potvrzuje účast Načo Názov."
+      "notes": "Datum 12. 10. 2024 potvrzuje archiv Darkzin, Festivaly.eu a oficiální koncertní archiv The Minority."
     }
   ],
   "field_verification": {
@@ -64,22 +75,25 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S49",
-        "S1"
+        "S1",
+        "S3",
+        "S4"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S49",
-        "S1"
+        "S1",
+        "S3",
+        "S4"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S49",
-        "S1"
+        "S1",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
@@ -104,8 +118,8 @@
       "verified": false,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/tour_id": {
@@ -115,8 +129,10 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S49",
-        "S1"
+        "S1",
+        "S3",
+        "S4",
+        "S49"
       ]
     },
     "/band_ids/0": {
@@ -130,25 +146,37 @@
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3",
+        "S4",
+        "S49"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3",
+        "S4",
+        "S49"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3",
+        "S4",
+        "S49"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3",
+        "S4",
+        "S49"
       ]
     },
     "/band_ids/1": {
@@ -179,8 +207,7 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S4"
       ]
     },
     "/band_ids/5": {
@@ -205,8 +232,6 @@
     "/band_ids/6": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
         "S3"
       ]
     }
