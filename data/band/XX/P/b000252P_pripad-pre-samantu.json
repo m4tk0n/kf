@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX."
+    },
+    {
+      "id": "S62",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí Prípad pre Samantu jako účinkující na akci 16. 3. 2007 v KD Podlavice, Banská Bystrica."
     }
   ],
   "field_verification": {
@@ -102,7 +111,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S62"
       ]
     }
   }
