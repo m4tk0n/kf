@@ -8,7 +8,9 @@
   "venue_id": null,
   "band_ids": [
     "b000012P",
-    "b000011V"
+    "b000011V",
+    "b000638F",
+    "b000639R"
   ],
   "tour_id": null,
   "sources": [
@@ -46,7 +48,7 @@
       "url": "https://www.dwd.cz/article/plexis-p-m-1984-85",
       "accessed_at": "2026-12-12",
       "type": "historical_article",
-      "notes": "Uvádí koncertní premiéru Plexis 11. 8. 1984 na letním festivalu ve Velkém Meziříčí; tím vzniká rozpor s prameny uvádějícími České Meziříčí."
+      "notes": "DWD.cz uvádí 11. 8. 1984. Článek je v místopisném označení vnitřně nejednoznačný: v citovaném přímém svědectví se objevuje České Meziříčí, zatímco v přehledové části se uvádí Velké Meziříčí. Rozpor proto zůstává otevřený."
     },
     {
       "id": "S5",
@@ -56,6 +58,33 @@
       "accessed_at": "2026-12-12",
       "type": "academic_study",
       "notes": "Uvádí 11. 8. 1984 festival v Českém Meziříčí a zmiňuje Visací zámek pod krycím názvem Traktor."
+    },
+    {
+      "id": "S6",
+      "title": "Pro pamětníky: Punk Made In Czechoslovakia? 2. díl",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=9696",
+      "accessed_at": "2026-12-12",
+      "type": "historical_interview",
+      "notes": "Přímé svědectví Petra Hoška uvádí festival 11. 8. 1984 v Českém Meziříčí a jmenuje Rio, Frou Frou, Visací zámek a další kapely."
+    },
+    {
+      "id": "S7",
+      "title": "Nátěrová Hmota – vzpomínka na koncerty roku 1984",
+      "publisher": "Zdeněk Fikar / Vimeo",
+      "url": "https://vimeo.com/1006256487",
+      "accessed_at": "2026-12-12",
+      "type": "historical_reminiscence",
+      "notes": "Uvádí Traktor, Frou-Frou Petra Kumandžase, RIO Oty Kotta a jednu další nejmenovanou pražskou kapelu. Traktor je v profilu Visacího zámku doložen jako název, pod kterým část sestavy vystupovala; nejde o další samostatnou kapelu."
+    },
+    {
+      "id": "S8",
+      "title": "Echt! – profil Karla Malíka a jeho předchozích kapel",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2997-echt/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Potvrzuje existenci Frou Frou v roce 1984, její novovlnné zaměření a vazbu na Karla Malíka, Petra Kumandžase a M. Grůšu."
     }
   ],
   "date_claims": [
@@ -126,7 +155,12 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/tour_id": {
@@ -184,13 +218,18 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S6"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S3",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/sources": {
@@ -200,7 +239,25 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S6",
+        "S7",
+        "S8"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S6",
+        "S7"
       ]
     }
   }
