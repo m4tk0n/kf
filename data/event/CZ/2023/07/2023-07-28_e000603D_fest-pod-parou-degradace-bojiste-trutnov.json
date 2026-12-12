@@ -1,0 +1,376 @@
+{
+  "id": "e000603D",
+  "name": "Fest Pod Parou 2023 – Démophobia / Barbar Punk / Bez Šance / Apple Juice / E!E / Ostrov P. / Rumkicks / The Ruffianz / Public Serpents / SPS / Mad Sin / Non Servium / Colah Colah / N.T.Ä. / Degradace – Bojiště, Trutnov",
+  "datum_od": "2023-07-28",
+  "datum_do": "2023-07-28",
+  "country": "CZ",
+  "city": "Trutnov",
+  "venue_id": "v000201B",
+  "band_ids": [
+    "b000515D",
+    "b000516B",
+    "b000444B",
+    "b000517A",
+    "b000067E",
+    "b000165O",
+    "b000518R",
+    "b000519T",
+    "b000520P",
+    "b000021S",
+    "b000521M",
+    "b000522N",
+    "b000523C",
+    "b000524N",
+    "b000278D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Fest Pod Parou 2023 - Trutnov",
+      "publisher": "Atlas Česka",
+      "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+      "accessed_at": "2026-12-12",
+      "type": "festival_schedule",
+      "notes": "Program uvádí 28. 7. 2023 na 1. stage Degradaci v čase 01:10–01:55, po N.T.Ä. (00:05–00:55). Uvádí denní sestavu dalších 14 kapel. Časový slot po půlnoci je přiřazen k programovému dni 28. 7.; skutečný kalendářní den po půlnoci může být 29. 7."
+    },
+    {
+      "id": "S2",
+      "title": "FEST POD PAROU 2023 (vol. 20)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/fest-pod-parou-2023-vol-20-/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_archive",
+      "notes": "Archiv uvádí festival 27.–29. 7. 2023 v areálu na Bojišti, Královédvorská 90, Trutnov, a celkový line-up včetně Degradace."
+    },
+    {
+      "id": "S3",
+      "title": "Degradace's 2023 Concert History",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/bands/degradace?year=2023",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Agregátor uvádí Degradaci na Pod Parou 28. 7. 2023 v areálu Bojiště, Trutnov."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2023-07-28",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Atlas Česka řadí vystoupení Degradace do programu 28. 7. 2023 a uvádí čas 01:10–01:55; Concert Archives rovněž uvádí datum 28. 7. 2023. Časový slot je po půlnoci a může fakticky spadat do 29. 7.; programové datum je zachováno."
+    }
+  ],
+  "notes": "Degradace je v programu festivalu Pod Parou 2023 uvedena v denním bloku 28. 7. 2023 na 1. stage v čase 01:10–01:55. Před ní je v témže programu N.T.Ä. od 00:05 do 00:55. Protože vystoupení následuje po půlnoci, skutečný kalendářní den může být 29. 7.; Atlas Česka i Concert Archives však akci přiřazují k 28. 7. a tento programový údaj je zachován. Festival probíhal 27.–29. 7. 2023. V band_ids jsou všechny kapely z programu 28. 7.; další festivalové kapely z 27. a 29. 7. nejsou do tohoto koncertu zahrnuty.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
