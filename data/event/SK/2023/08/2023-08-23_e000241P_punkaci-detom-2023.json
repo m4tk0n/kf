@@ -5,7 +5,7 @@
   "datum_do": "2023-08-26",
   "country": "SK",
   "city": "Opatovce",
-  "venue_id": "v000091F",
+  "venue_id": "v000241K",
   "band_ids": [
     "b000026U",
     "b000467C",
@@ -79,7 +79,7 @@
       "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2023/",
       "accessed_at": "2026-12-12",
       "type": "festival_lineup_archive",
-      "notes": "Archiv uvádí 53 konkrétně pojmenovaných interpretů včetně dalších neuvedených. Všech 53 doložených jmen bylo doplněno do band_ids; protože zdroj výslovně přidává „a další“, lineup zůstává neúplný."
+      "notes": "Darkzinův archiv uvádí 53 konkrétně pojmenovaných interpretů a další nejmenované. The Baboon Show je v archivu výslovně uveden jako odpadlý účinkující a není v band_ids."
     },
     {
       "id": "S3",
@@ -88,25 +88,16 @@
       "url": "https://goout.net/en/punkaci-detom-2023/ezhkhxg/",
       "accessed_at": "2026-12-12",
       "type": "festival_lineup_archive",
-      "notes": "GoOut potvrzuje festival 23.–26. 8. 2023, více než 60 interpretů na dvou pódiích a uvádí rozsáhlý seznam účinkujících. I jeho seznam končí formulací „and others“, proto nelze považovat lineup za úplný."
+      "notes": "GoOut potvrzuje festival 23.–26. 8. 2023, více než 60 interpretů na dvou pódiích a uvádí rozsáhlý seznam účinkujících. I jeho seznam končí formulací „and others“, takže lineup není úplný."
     },
     {
-      "id": "S2",
-      "title": "Punkáči deťom 2023 – archiv kapel a kompletní program",
-      "publisher": "Darkzin",
-      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2023/",
+      "id": "S4",
+      "title": "Festival Punkáči deťom sa vracia do kempingu Rybníky Opatovce",
+      "publisher": "Netky.sk / TASR",
+      "url": "https://www.netky.sk/clanok/festival-punkaci-detom-sa-vracia-do-kempingu-rybniky-opatovce",
       "accessed_at": "2026-12-12",
-      "type": "festival_archive",
-      "notes": "Archiv uvádí 53 konkrétně jmenovaných interpretů; všech 53 odpovídá aktuálním band_ids. Současně končí „a další“, takže lineup je neúplný a nesmí být označen ok. Archiv uvádí jako odpadlého účinkujícího The Baboon Show; tento interpret není v band_ids."
-    },
-    {
-      "id": "S3",
-      "title": "Punkáči deťom 2023 – festivalový program",
-      "publisher": "GoOut",
-      "url": "https://goout.net/en/punkaci-detom-2023/ezhkhxg/",
-      "accessed_at": "2026-12-12",
-      "type": "festival_artist_listing",
-      "notes": "GoOut potvrzuje vícedenní festival na dvou scénách s více než 60 interprety. Jmenuje mimo jiné U.K. Subs, Cockney Rejects, The Baboon Show, Lion's Law, The Hillbilly Moon Explosion, Los Fastidios, Maid of Ace, Crim, Konflikt, Staré Pušky, Hoten Toten, Totální Nasazení, Nežfaleš, Karpina, Čad, Houba, Vision Days, Degradace, Muerti, Berlin Manson, Driák, Bratislavské dievčatá, Supertesla, RROR a Dead Rats; zbývající lineup není úplně zveřejněn."
+      "type": "contemporary_news_report",
+      "notes": "Dobová zpráva z 23. 8. 2023 cituje zakladatele festivalu Andreje Sigeta; potvrzuje 23.–26. 8. 2023, kemping Rybníky Opatovce a více než 60 kapel."
     }
   ],
   "date_claims": [
@@ -114,9 +105,22 @@
       "date": "2023-08-23",
       "precision": "day",
       "source_ids": [
+        "S2",
+        "S3",
+        "S4",
         "S49"
       ],
-      "notes": "Festivaly.eu uvádí interval 23.–26. 8. 2023 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Začátek festivalu potvrzuje archiv i dobová zpráva citující organizátora."
+    },
+    {
+      "date": "2023-08-26",
+      "precision": "day",
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "notes": "Konec čtyřdenního festivalu potvrzuje dobová zpráva a festivalové archivy."
     }
   ],
   "field_verification": {
@@ -127,44 +131,51 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S4"
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S4",
+        "S2",
+        "S3"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S4",
+        "S2",
+        "S3"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S4"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S4",
+        "S2"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S4",
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": false,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/tour_id": {
@@ -174,8 +185,11 @@
       ]
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S2",
+        "S3",
+        "S4",
         "S49"
       ]
     },
@@ -188,24 +202,36 @@
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
+        "S2",
+        "S3",
+        "S4",
         "S49"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
+        "S2",
+        "S3",
+        "S4",
         "S49"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
+        "S2",
+        "S3",
+        "S4",
         "S49"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
+        "S2",
+        "S3",
+        "S4",
         "S49"
       ]
     },
@@ -519,6 +545,38 @@
       "verified": true,
       "source_ids": [
         "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
