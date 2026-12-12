@@ -7,7 +7,14 @@
   "city": "Bošany",
   "venue_id": "v000087F",
   "band_ids": [
-    "b000069N"
+    "b000069N",
+    "b000698P",
+    "b000457H",
+    "b000699M",
+    "b000700C",
+    "b000701S",
+    "b000702E",
+    "b000703K"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +26,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "Bošianská Metelica 2024 (vol. 6) – lineup",
+      "publisher": "Darkzin.cz",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/bosianska-metelica-2024-vol-6-/",
+      "accessed_at": "2026-12-12",
+      "type": "event_archive",
+      "notes": "Archiv akce uvádí kompletní osmici účinkujících: Načo Názov, Performed, Head2Down, Migrain, Coldblooded, Sunset Trail, Exorcizphobia a Korn SK Revival."
+    },
+    {
+      "id": "S3",
+      "title": "Performed – Live Shows",
+      "publisher": "Performed – oficiální web kapely",
+      "url": "https://performed.wbl.sk/Live-Shows.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní archiv Performed potvrzuje vystoupení v Bošanech na Bošianské Metelici 24. 8. 2024."
     }
   ],
   "date_claims": [
@@ -75,7 +100,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/tour_id": {
@@ -93,7 +119,7 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/date_claims/0/date": {
@@ -118,6 +144,48 @@
       "verified": true,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
