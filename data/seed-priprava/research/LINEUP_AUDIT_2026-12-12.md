@@ -830,3 +830,11 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 
 - PUNKGEN potvrzuje společný koncert Hasiaci prístroj a Sitňan; jde o zastávku Uhaste smäd tour 2005 (t000005U).
 - Guru Club potvrzen dobovými reporty Drom a FOBIAZINE jako žilinský koncertní prostor v podzemním krytu. Založen venue profil v000251G; přesná adresa zůstává neznámá. Lineup dvou kapel je úplný, event označen ok.
+
+
+### Revize eventu e000325E – Punk Picnic 10, Národní dům, Frýdek-Místek (18. 3. 2006)
+
+- Dobový Frýdecko-místecký zpravodaj (únor 2006, program Národního domu) výslovně uvádí sobotu 18. března ve 20:00, Národní dům, název **PUNK PICNIC 10** a čtyři účinkující: Znouzectnost, Totální nasazení, Aqva Silentia a O.A.M.V.Z. Tím je potvrzen kompletní zveřejněný program; oficiální archiv Totálního nasazení samostatně potvrzuje Znouzectnost a Aqva Silentia.
+- Název eventu a měsíční index byly opraveny na Punk Picnic 10. Do `band_ids` bylo doplněno Totální nasazení (`b000080T`); O.A.M.V.Z. je potvrzeným účinkujícím, ale jeho kanonická identita a profil zatím nebyly bezpečně ověřeny, proto zůstává bez ID a event bez `ok`.
+- Venue Národní dům je doloženo dobovým programem a oficiálním profilem KulturaFM/VisitFM, který uvádí adresu Palackého 134. Doplněna adresa a zdroje do profilu venue.
+- Zdroje: https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-2-2006.pdf#page=10 ; https://totaci.cz/koncerty ; https://www.visitfm.cz/cz/subjekt/narodni-dum-617 ; https://www.kulturafm.cz/kontakty/kulturafm/historie .
