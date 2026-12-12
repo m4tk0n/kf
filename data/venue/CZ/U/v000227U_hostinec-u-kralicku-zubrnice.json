@@ -1,0 +1,82 @@
+{
+  "id": "v000227U",
+  "name": "Hostinec U Králíčků",
+  "country": "CZ",
+  "city": "Zubrnice",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Historické místo konání koncertu doložené prameny uvedenými v záznamech. Přesná adresa není v dostupných pramenech uvedena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Odehrané koncerty – Led Sezelim",
+      "publisher": "Led Sezelim – kronika kapely",
+      "url": "https://ledsezelim.estranky.cz/clanky/koncerty-odehrane.html",
+      "accessed_at": "2026-12-12",
+      "type": "band_chronicle",
+      "notes": "Uvádí festival Zubrštok III dne 4. 12. 1993 v hostinci U Králíčků v Zubrnicích."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
