@@ -1,22 +1,53 @@
 {
   "id": "b000250S",
   "name": "Street Spirit",
-  "genres": [],
-  "country": null,
+  "genres": [
+    "punk’n’roll",
+    "post-punk",
+    "gothic punk"
+  ],
+  "country": "Slovensko",
   "city": null,
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/streetspirit",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov. Samostatný profil, původ, sestava a další diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Slovenská kapela Street Spirit vznikla na přelomu let 1999 a 2000. Hraje punk’n’roll ovlivněný první vlnou punku, post-punkem a gothic punkem. Bandzone uvádí původ v Trnavě, starší profil však uvádí Myjavu; přesné město proto zůstává nevyřešené. V roce 2008 vydala album Kamene padajú.",
+  "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Clockwork Action",
+      "year": 2003,
+      "type": "demo"
+    },
+    {
+      "title": "Hľadám",
+      "year": 2004,
+      "type": "EP"
+    },
+    {
+      "title": "Víkend",
+      "year": 2004,
+      "type": "single"
+    },
+    {
+      "title": "Ready Steady Go! for Dirty Play",
+      "year": 2006,
+      "type": "split",
+      "notes": "Split s italskou kapelou The Twinkles."
+    },
+    {
+      "title": "Kamene padajú",
+      "year": 2008,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S60",
@@ -26,6 +57,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 17. 2. 2007 v Kolotočovu, 31. 3. 2007 v RC Tartaros, 20. 4. 2007 v Mood baru ve Smolenicích a další akce v průběhu roku 2007."
+    },
+    {
+      "id": "S2",
+      "title": "Street Spirit – profil kapely na Bandzone",
+      "publisher": "Street Spirit",
+      "url": "https://bandzone.cz/streetspirit?at=dashboard&np=1",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí trnavskou kapelu vzniklou na přelomu 1999/2000, hrající punk’n’roll s vlivy první vlny punku, post-punku a gothic punku. Album Kamene padajú vydala v roce 2008. Starší profil uvádí Myjavu a punk’n’roll, demo Clockwork Action (2003), EP Hľadám (2004), singl Víkend (2004), split s The Twinkles (2006) a album vydané 19. 4. 2008; městský údaj se tedy mezi zdroji liší a je ponechán jako rozpor."
     }
   ],
   "field_verification": {
@@ -40,21 +80,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/city": {
       "verified": false,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,13 +104,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -94,15 +134,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S60"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
