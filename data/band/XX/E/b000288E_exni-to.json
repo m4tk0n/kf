@@ -1,20 +1,22 @@
 {
   "id": "b000288E",
   "name": "Exni! to",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk"
+  ],
+  "country": "Česko",
+  "city": "České Budějovice",
   "urls": {
-    "web": null,
+    "web": "http://www.exnito.com/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Punková kapela z Českých Budějovic, založená v roce 1999. První koncert odehrála na konci dubna 2000 v Mladošovicích. Punk.cz uvádí sestavu Michal „Ježík“ Školka (zpěv), Míra „Mürüs“ Novotný (kytara, zpěv), Míra „Čuki“ Prokop (kytara, zpěv), Míra „Losoň“ Losos (basa, zpěv) a Lukáš „Woflus“ Wölfl (bicí).",
+  "rok-od": 1999,
   "rok-do": null,
-  "prvni koncert": null,
-  "email": null,
+  "prvni koncert": "2000-04",
+  "email": "jezik1@seznam.cz",
   "url_logo": null,
   "diskografie": [],
   "sources": [
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S2",
+      "title": "Exni!to – profil kapely na Punk.cz",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5212",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Punk.cz uvádí punkovou kapelu z Českých Budějovic, založenou v roce 1999. První koncert na konci dubna 2000 v Mladošovicích. Sestava: Michal „Ježík“ Školka (zpěv), Míra „Mürüs“ Novotný (kytara/zpěv), Míra „Čuki“ Prokop (kytara/zpěv), Míra „Losoň“ Losos (basa/zpěv), Lukáš „Woflus“ Wölfl (bicí)."
     }
   ],
   "field_verification": {
@@ -40,21 +51,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,13 +75,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -80,14 +91,16 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/email": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/url_logo": {
       "verified": false,
@@ -101,6 +114,12 @@
       "verified": true,
       "source_ids": [
         "S61"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
