@@ -12,7 +12,7 @@
     "b000072V",
     "b000240V"
   ],
-  "tour_id": null,
+  "tour_id": "t000004A",
   "sources": [
     {
       "id": "S1",
@@ -82,8 +82,11 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/date_claims": {
       "verified": true,
