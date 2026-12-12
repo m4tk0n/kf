@@ -1,14 +1,16 @@
 {
   "id": "e000596D",
-  "name": "Degradace / The Zsa Zsa Gabor's – Weberknecht, Vídeň",
+  "name": "The Zsa Zsa Gabor's / The Higgins / The Black Tape / Degradace – Weberknecht, Vídeň",
   "datum_od": "2017-12-09",
   "datum_do": "2017-12-09",
   "country": "AT",
   "city": "Vídeň",
   "venue_id": "v000196W",
   "band_ids": [
-    "b000278D",
-    "b000474Z"
+    "b000474Z",
+    "b000521H",
+    "b000522B",
+    "b000278D"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +22,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 21. 10. Ostrava/Barrák, 10. 11. Martin/Včelín music bar, 17. 11. Jablunkov/Southock Rock Café, 18. 11. Frenštát pod Radhoštěm/Lubina, 8. 12. St. Pölten/Frei.Raum a 9. 12. Vídeň/Weberknecht, včetně dalších účinkujících."
+    },
+    {
+      "id": "S2",
+      "title": "Early punk show / The Zsa Zsa Gabor's Album Release",
+      "publisher": "Volume.at",
+      "url": "https://www.volume.at/events/early-punk-show-the-zsa-zsa-gabors-album-release-2017-12-09/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Dobová pozvánka uvádí 9. 12. 2017 ve Weberknechtu, Lerchenfelder Gürtel 49, 1160 Wien; vstup od 18:00, začátek 19:00. Lineup: The Zsa Zsa Gabor's, The Higgins (D), The Black Tape (D), Degradace (CZ). Jde o album release koncert desky Black Roads Blank Thoughts."
     }
   ],
   "date_claims": [
@@ -27,12 +38,13 @@
       "date": "2017-12-09",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
-      "notes": "Datum podle koncertního archivu Degradace."
+      "notes": "Datum potvrzuje koncertní archiv Degradace a dobová pozvánka Volume.at."
     }
   ],
-  "notes": "Archiv Degradace uvádí 9. 12. 2017 koncert v klubu Weberknecht ve Vídni s The Zsa Zsa Gabor's.",
+  "notes": "Archiv Degradace eviduje 9. 12. 2017 koncert ve Weberknechtu ve Vídni. Dobová pozvánka Volume.at doplňuje kompletní lineup The Zsa Zsa Gabor's, The Higgins, The Black Tape a Degradace a uvádí začátek v 19:00. Šlo o album release koncert The Zsa Zsa Gabor's k desce Black Roads Blank Thoughts.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -41,7 +53,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
@@ -77,19 +90,21 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -129,12 +144,16 @@
     "/notes": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -163,6 +182,26 @@
     "/sources/0/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
-  }
+  },
+  "time_start": "19:00"
 }
