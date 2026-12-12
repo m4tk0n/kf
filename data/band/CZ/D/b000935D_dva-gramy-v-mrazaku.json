@@ -1,0 +1,158 @@
+{
+  "id": "b000935D",
+  "name": "Dva Gramy v Mrazáku",
+  "genres": [
+    "hardcore punk",
+    "drugpunk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/dgvm",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská hardcore-punková kapela, která funguje od roku 2018 a hlásí se k DIY přístupu. Vydala debut Každej den umře jedno kotě, singl Tragéd a sedmipalcovou desku Škrrrr z roku 2023. Vystoupila 22. 8. 2026 v Praze na společném koncertě s Ježišovi pivo nelej, Vichr a The Pau.",
+  "rok-od": 2018,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2018,
+      "nazev": "Každej den umře jedno kotě",
+      "nosic": "album"
+    },
+    {
+      "rok": 2020,
+      "nazev": "Tragéd",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Škrrrr",
+      "nosic": "7\""
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Dva Gramy v Mrazáku – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/dgvm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Prahu a vlastní hudební tvorbu kapely."
+    },
+    {
+      "id": "S2",
+      "title": "Dva Gramy v Mrazáku – profil a diskografie",
+      "publisher": "Kdykam",
+      "url": "https://kdykam.com/cs/event/97857/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí pražský hardcore-punkový kvartet fungující od roku 2018, DIY způsob práce, debut Každej den umře jedno kotě, singl Tragéd a 7\" Škrrrr z roku 2023."
+    },
+    {
+      "id": "S3",
+      "title": "DGVM, Ježišovi pivo nelej, Vichr, The Pau!",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/562024-2026-08-22-jezisovipivonelej-time-out",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Koncertní listing potvrzuje společné vystoupení Dva Gramy v Mrazáku (DGVM) a Ježišovi pivo nelej, Vichr a The Pau v Praze 22. 8. 2026."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
