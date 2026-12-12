@@ -7,7 +7,40 @@
   "city": "Moravská Třebová",
   "venue_id": "v000082A",
   "band_ids": [
-    "b000069N"
+    "b000662B",
+    "b000669C",
+    "b000046D",
+    "b000067E",
+    "b000445E",
+    "b000313F",
+    "b000670G",
+    "b000671J",
+    "b000411K",
+    "b000209K",
+    "b000672L",
+    "b000458M",
+    "b000134N",
+    "b000069N",
+    "b000344N",
+    "b000666P",
+    "b000065#",
+    "b000679P",
+    "b000673Q",
+    "b000674S",
+    "b000675S",
+    "b000341S",
+    "b000021S",
+    "b000676S",
+    "b000677T",
+    "b000349T",
+    "b000678T",
+    "b000080T",
+    "b000072V",
+    "b000360V",
+    "b000668V",
+    "b000314W",
+    "b000111Z",
+    "b000022Z"
   ],
   "tour_id": null,
   "sources": [
@@ -28,6 +61,24 @@
       "accessed_at": "2026-12-09",
       "type": "festival_program",
       "notes": "Článek publikovaný 20. 8. 2009 uvádí sobotní program festivalu Pod Parou; Načo Názov mají podle programu vystoupit ve 23:45 dne 22. 8. 2009."
+    },
+    {
+      "id": "S50",
+      "title": "Fest Pod Parou 2009 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/fest-pod-parou-2009",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Festivalový archiv uvádí 34 účinkujících ročníku 20.–22. 8. 2009 v areálu Na Liščí stezce, Moravská Třebová. Všech 34 názvů bylo zaneseno do band_ids."
+    },
+    {
+      "id": "S51",
+      "title": "Víkendový punkový festival v Moravské Třebové přivítá GBH, Damned i Skarface",
+      "publisher": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/kultura-vikendovy-punkovy-festival-v-moravske-trebove-privita-gbh-damned-i-skarface-40234551",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_festival_preview",
+      "notes": "Dobový programový článek uvádí čtvrteční, páteční a sobotní rozpis. Načo Názov má vystoupit v sobotu 22. 8. 2009 ve 23:45; článek potvrzuje i další části lineupů, např. Crushing Caspars, Werglův Pjos, GBH, Konflikt, Ilegality, Davovou psychózu, Skarface, Zónu A a The Damned."
     }
   ],
   "date_claims": [
@@ -47,6 +98,14 @@
         "S64"
       ],
       "notes": "Novinky.cz uvádějí Načo Názov v sobotním programu 22. 8. 2009 ve 23:45; jde o doložený den a čas vystoupení kapely."
+    },
+    {
+      "date": "2009-08-22",
+      "precision": "day",
+      "source_ids": [
+        "S51"
+      ],
+      "notes": "Dobový rozpis uvádí vystoupení Načo Názov v sobotu 22. 8. 2009 ve 23:45. Datum eventu zůstává intervalem celého festivalu 20.–22. 8. 2009."
     }
   ],
   "field_verification": {
@@ -95,7 +154,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S50",
+        "S51"
       ]
     },
     "/tour_id": {
@@ -108,13 +168,13 @@
       "verified": true,
       "source_ids": [
         "S49",
-        "S64"
+        "S51"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S50"
       ]
     },
     "/date_claims/0/date": {
@@ -144,7 +204,7 @@
     "/date_claims/1/date": {
       "verified": true,
       "source_ids": [
-        "S64"
+        "S51"
       ]
     },
     "/date_claims/1/precision": {
@@ -163,6 +223,204 @@
       "verified": true,
       "source_ids": [
         "S64"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/19": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/20": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/21": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/22": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/23": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/24": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/25": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/26": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/27": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/28": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/29": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/30": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/31": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/32": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/33": {
+      "verified": true,
+      "source_ids": [
+        "S50"
       ]
     }
   }
