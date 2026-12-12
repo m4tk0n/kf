@@ -1,0 +1,96 @@
+{
+  "id": "b000586P",
+  "name": "Positive",
+  "genres": [
+    "punk rock",
+    "punk'n'roll"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/positivefm",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punk-rock'n'rollová kapela z Frýdku-Místku. Její profil na Bandzone obsahuje oficiální videoklip „Jsme jenom my!“ věnovaný české části Monarchy Madness Tour 2016. Ve videu kapela děkuje Degradaci, Reverend Backflash a The Trousers a lidem zapojeným do českých koncertů. Video potvrzuje vazbu Positive na českou část turné, ale nerozlišuje, zda kapela hrála na obou konkrétních zastávkách 1. a 2. dubna; proto není zatím přidána do lineupů jednotlivých koncertů.",
+  "rok-od": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Positive – Jsme jenom my! (Monarchy Madness Tour 2016)",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/positivefm/video/47429-positive-jsme-jenom-my-monarchy-madness-tour-2016.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_video_and_profile",
+      "notes": "Profil identifikuje Positive jako punk-rock'n'rollovou kapelu z Frýdku-Místku. Oficiální videoklip z 21. 4. 2016 dokumentuje českou část Monarchy Madness Tour 2016 a děkuje Degradaci, Reverend Backflash, The Trousers a lidem zapojeným do českých koncertů. Neuvádí přesné zastávky, na kterých Positive hráli."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
