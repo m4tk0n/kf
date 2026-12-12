@@ -7,7 +7,34 @@
   "city": "Moravská Třebová",
   "venue_id": "v000082A",
   "band_ids": [
-    "b000069N"
+    "b000067E",
+    "b000209K",
+    "b000134N",
+    "b000663P",
+    "b000027T",
+    "b000011V",
+    "b000662B",
+    "b000282D",
+    "b000664G",
+    "b000208I",
+    "b000411K",
+    "b000665K",
+    "b000322L",
+    "b000069N",
+    "b000666P",
+    "b000371P",
+    "b000219P",
+    "b000008S",
+    "b000667S",
+    "b000341S",
+    "b000021S",
+    "b000080T",
+    "b000072V",
+    "b000360V",
+    "b000668V",
+    "b000314W",
+    "b000410Z",
+    "b000111Z"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +46,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S50",
+      "title": "Fest Pod Parou 2007 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/fest-pod-parou-2007",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Festivalový archiv uvádí 28 interpretů v programu ročníku 17.–18. 8. 2007 v areálu Na Liščí stezce, Moravská Třebová. Všech 28 doložených názvů bylo doplněno do band_ids. Archiv však není primární plakát."
+    },
+    {
+      "id": "S51",
+      "title": "Kronika města Moravské Třebové 2007",
+      "publisher": "Město Moravská Třebová",
+      "url": "https://www.moravskatrebova.cz/filemanager/files/499341.pdf#page=32",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_chronicle",
+      "notes": "Městská kronika potvrzuje konání V. ročníku 17.–18. 8. 2007 a uvádí přibližně 35 tuzemských i zahraničních kapel. Její počet je vyšší než 28 interpretů v dostupném festivalovém archivu; lineup proto zůstává neúplný a event se nesmí označit ok."
     }
   ],
   "date_claims": [
@@ -73,9 +118,10 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S49"
+        "S50",
+        "S51"
       ]
     },
     "/tour_id": {
@@ -93,7 +139,7 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S50"
       ]
     },
     "/date_claims/0/date": {
@@ -118,6 +164,168 @@
       "verified": true,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/19": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/20": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/21": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/22": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/23": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/24": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/25": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/26": {
+      "verified": true,
+      "source_ids": [
+        "S50"
+      ]
+    },
+    "/band_ids/27": {
+      "verified": true,
+      "source_ids": [
+        "S50"
       ]
     }
   }
