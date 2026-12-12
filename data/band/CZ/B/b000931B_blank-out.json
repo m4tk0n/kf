@@ -1,0 +1,196 @@
+{
+  "id": "b000931B",
+  "name": "Blank Out",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Kolín",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/blankout",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punkrocková kapela z Kolína, založená v roce 2011. Vydává vlastní nahrávky a koncertuje v Česku i zahraničí. Na koncertě Třebíčská punková resuscitace 27. 1. 2024 vystoupila společně s VPV a Bermudským kvádrem; s Bermudským kvádrem má také společné split vydání Ruku v ruce.",
+  "rok-od": 2011,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2012,
+      "nazev": "Do Vesmíru",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Díky Vole",
+      "nosic": "album"
+    },
+    {
+      "rok": 2015,
+      "nazev": "Začíná noc",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Ruku v ruce (split w/ VPV, Bermudskej kvádr)",
+      "nosic": "split"
+    },
+    {
+      "rok": 2020,
+      "nazev": "Ticho nebudem",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2022,
+      "nazev": "Split K.O.",
+      "nosic": "split"
+    },
+    {
+      "rok": 2025,
+      "nazev": "Spánková paralýza",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2026,
+      "nazev": "ALL IN",
+      "nosic": "singl"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Blank Out – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/blankout",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Kolín, punkrock, aktuální členy a rozsáhlou diskografii; mezi vydáními jsou Do Vesmíru, Díky Vole, Začíná noc, Ruku v ruce, Ticho nebudem, Split K.O. a singly 2025–2026."
+    },
+    {
+      "id": "S2",
+      "title": "Blank Out – profil kapely",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/shlednute-kapely/blank-out/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí vznik v roce 2011, Kolín, punkový žánr a koncert 27. 1. 2024 na Třebíčské punkové resuscitaci."
+    },
+    {
+      "id": "S3",
+      "title": "Třebíčská punková resuscitace 2024",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/klubove-akce/trebicska-punkova-resuscitace-2024-report/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Report uvádí Blank Out z Kolína jako účinkující kapelu 27. 1. 2024 společně s VPV a Bermudským kvádrem."
+    },
+    {
+      "id": "S4",
+      "title": "Blank Out – Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://blankout.bandcamp.com/community",
+      "accessed_at": "2026-12-12",
+      "type": "official_bandcamp_profile",
+      "notes": "Profil kapely uvádí Kolín, Czechia a vznik v roce 2011."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
