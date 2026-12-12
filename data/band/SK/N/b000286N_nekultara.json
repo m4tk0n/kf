@@ -1,0 +1,149 @@
+{
+  "id": "b000286N",
+  "name": "Nekultúra",
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Hlohovec",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/nekultura",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela Nekultúra z Hlohovce. Vydala nahrávky Nie som z umeliny (2007), Konský naviják (2011), Slováci (2016) a Nepatrím do davu (2018); podílela se také na punkových kompilacích.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Nie som z umeliny",
+      "year": 2007,
+      "type": "album"
+    },
+    {
+      "title": "Konský naviják",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Slováci",
+      "year": 2016,
+      "type": "album"
+    },
+    {
+      "title": "Nepatrím do davu",
+      "year": 2018,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S1",
+      "title": "Nekultúra – profil kapely na Bandzone",
+      "publisher": "Nekultúra",
+      "url": "https://bandzone.cz/nekultura",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí punkovou kapelu z Hlohovce, Trnavský kraj, a diskografii Nie som z umeliny (2007), Konský naviják (2011), Slováci (2016) a Nepatrím do davu (2018)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S61"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
