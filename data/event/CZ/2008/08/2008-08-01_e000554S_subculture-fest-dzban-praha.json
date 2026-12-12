@@ -1,0 +1,247 @@
+{
+  "id": "e000554S",
+  "name": "Subculture Fest – Degradace / Los Fastidios / The Fialky / N.V.Ú. / Nežfaleš / Proti směru / Volant, Džbán, Praha",
+  "datum_od": "2008-08-01",
+  "datum_do": "2008-08-02",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000169D",
+  "band_ids": [
+    "b000278D",
+    "b000239L",
+    "b000349T",
+    "b000134N",
+    "b000344N",
+    "b000343P",
+    "b000360V",
+    "b000080T",
+    "b000209K"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí 1.–2. 8. 2008 Praha/Džbán, Subculture Fest; Degradace je v programu uvedena mezi účinkujícími."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-08-01",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "První den dvoudenního festivalu uvedený v archivu PUNKGEN."
+    },
+    {
+      "date": "2008-08-02",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Druhý den festivalu uvedený v archivu PUNKGEN."
+    }
+  ],
+  "notes": "PUNKGEN uvádí dvoudenní Subculture Fest 1.–2. 8. 2008 v areálu Džbán. V poznámce programu jsou mimo jiné Misfits, The Lurkers, Agitators, Mouthguard, The Corps, Rico Rodriguez, Hotknives, Deadline, Los Fastidios, Evil Conduct, 999, Astro Zombies, Riddimstix, Gangnails, Konflikt, Les Skalopes, Charge 69, Church of Confidence, Spicy Root, Sto Zvířat, Spankers, Ultimo Asalto, Skampararas, Discoballs, Pipes and Pints, The Fialky, Die Outsiders, Last Minute, Vespa, Riot Company, N.V.Ú., Streetmachine, Totální nasazení, Holly B., Degradace, Clockwork Rebels, Krawallbrüder, Sakra, Nežfaleš, Proti směru, Volant, Green Smatroll a Carlos and His Howling Coyotes. Do band_ids jsou připojeny pouze kapely s odpovídajícím profilem v katalogu; u ostatních zatím není ověřen profil. PUNKGEN dokládá program, nikoli nezávislé odehrání.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
