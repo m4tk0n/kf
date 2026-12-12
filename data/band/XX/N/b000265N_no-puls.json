@@ -1,22 +1,60 @@
 {
   "id": "b000265N",
   "name": "No puls",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Trenčín",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/nopuls",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov v Trenčíně 28. 9. 2007. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Punkrocková kapela z Trenčína. Podle profilu Bandzone obnovila činnost v roce 2010. Uváděná sestava: Patrik (zpěv, kytara), Roman (basa), Holup (bicí) a Tomáš (kytara). V roce 2014 zveřejnila řadu singlů.",
+  "rok-od": 2010,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Hviezda",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Jeseň",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Koniec",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Kríza",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Najbližší",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Priatelia",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Sen",
+      "year": 2014,
+      "type": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S60",
@@ -26,6 +64,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí koncerty Načo Názov v březnu, dubnu, září, listopadu a prosinci 2007; u akcí jsou uvedeny další kapely a podle dostupnosti také kluby."
+    },
+    {
+      "id": "S2",
+      "title": "No Puls – profil kapely na Bandzone",
+      "publisher": "No Puls",
+      "url": "https://bandzone.cz/nopuls?at=postList&mainTabs-postList-pg=2",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkrockovou kapelu z Trenčína, obnovenou v roce 2010. Sestava Patrik (zpěv/kytara), Roman (basa), Holup (bicí), Tomáš (kytara). Singly z roku 2014: Hviezda, Jeseň, Koniec, Kríza, Najbližší, Priatelia, Sen."
     }
   ],
   "field_verification": {
@@ -40,19 +87,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/urls": {
@@ -62,13 +111,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -92,13 +141,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S60"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
