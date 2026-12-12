@@ -1,0 +1,167 @@
+{
+  "id": "b000475B",
+  "name": "Bratrova Svatba",
+  "genres": [
+    "punk rock",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/bratrovasvangtba",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela z Frýdku-Místku, která podle vlastního profilu na Bandzone působí s přestávkami od roku 1985. Bandzone uvádí tříčlennou sestavu Sancho Panzer, Marqueez de Harťas a Tommy Trump. Profil a diskografie potvrzují totožnost účinkující kapely uvedené v koncertním archivu Degradace pro 17. a 18. 11. 2017.",
+  "rok-od": 1985,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Frýdecký špitál",
+      "year": 2008,
+      "type": "singl"
+    },
+    {
+      "title": "Kulturní dům, otrok-pokrok",
+      "year": 2008,
+      "type": "singl"
+    },
+    {
+      "title": "Country",
+      "year": 2008,
+      "type": "singl"
+    },
+    {
+      "title": "potřeštěný",
+      "year": 2011,
+      "type": "singl"
+    },
+    {
+      "title": "když",
+      "year": 2011,
+      "type": "singl"
+    },
+    {
+      "title": "Tanky",
+      "year": 2011,
+      "type": "singl"
+    },
+    {
+      "title": "motýli",
+      "year": 2011,
+      "type": "singl"
+    },
+    {
+      "title": "Tinka",
+      "year": 2011,
+      "type": "singl"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bratrova Svatba – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/bratrovasvangtba",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Frýdek-Místek, punkrock, přerušovanou činnost od roku 1985, tříčlennou sestavu Sancho Panzer, Marqueez de Harťas a Tommy Trump a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Bratrova Svatba – koncerty",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/bratrovasvangtba?at=gig&cd=1",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Koncertní archiv kapely; konkrétní záznamy koncertů 17. a 18. 11. 2017 nejsou ve výpisu otevřené stránky zobrazeny."
+    },
+    {
+      "id": "S3",
+      "title": "Jak to bylo, jak to je?!",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=12819",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile_article",
+      "notes": "Článek z roku 2011 uvádí Bratrovu svatbu jako kapelu z Frýdku-Místku, která přerušovaně působí od roku 1985 a hraje punkrock."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
