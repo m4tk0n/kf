@@ -1,0 +1,152 @@
+{
+  "id": "b000458M",
+  "name": "Mentálně narušená moucha",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Polička",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/mentalnenarusenamoucha?at=info",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Poličky, vzniklá v roce 2007. Oficiální profil Bandzone uvádí, že kapela používala iniciály MNM a původně název Materiální ne materiálno; v koncertním archivu eviduje vystoupení na Brněnecfestu XIV dne 29. 6. 2013. Plzeňská hudba potvrzuje žánr punk a město Polička.",
+  "rok-od": 2007,
+  "rok-do": 2017,
+  "prvni koncert": "2007-10-27",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2008,
+      "nazev": "Den chovu prasat",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2011,
+      "nazev": "...Anebo nasrat na sebe ?!",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2012,
+      "nazev": "D.I.Y.",
+      "nosic": "mini CD"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mentálně narušená moucha – oficiální profil a koncertní archiv",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/mentalnenarusenamoucha?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile_and_concert_archive",
+      "notes": "Uvádí punkovou kapelu z Poličky, vznik 2007, první koncert 27. 10. 2007, iniciály MNM a původní označení Materiální ne materiálno. Koncertní archiv uvádí 29. 6. 2013 Brněnec, areál – Brněnec fest XIV."
+    },
+    {
+      "id": "S2",
+      "title": "Mentálně narušená moucha",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=3808",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí žánr punk a místo Polička."
+    },
+    {
+      "id": "S3",
+      "title": "Mentálně narušená moucha – Den chovu prasat",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=9036",
+      "accessed_at": "2026-12-12",
+      "type": "album_profile",
+      "notes": "Uvádí punkovou kapelu z Poličky a její debutové DIY album."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  }
+}
