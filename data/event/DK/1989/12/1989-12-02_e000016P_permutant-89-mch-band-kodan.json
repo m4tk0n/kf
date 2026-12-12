@@ -5,7 +5,7 @@
   "datum_do": "1989-12-02",
   "country": "DK",
   "city": "Kodaň",
-  "venue_id": null,
+  "venue_id": "v000220D",
   "band_ids": [
     "b000009M"
   ],
@@ -18,7 +18,25 @@
       "url": "https://www.mchband.cz/archiv_koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "official_concert_archive",
-      "notes": "Oficiální archiv uvádí 2. 12. 1989 festival Permutant ’89 a první vystoupení MCH Bandu na Západě v Den Gra Hall, Christiania, Kodaň."
+      "notes": "Oficiální archiv uvádí 2. 12. 1989 festival Permutant ’89 a první vystoupení MCH Bandu na Západě v Den Gra Hall, Christiania, Kodaň; název prostoru odpovídá dnešnímu oficiálnímu názvu Den Grå Hal."
+    },
+    {
+      "id": "S2",
+      "title": "Kontakt – Den Grå Hal",
+      "publisher": "Den Grå Hal (oficiální web)",
+      "url": "https://dengraahal.dk/kontakt/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_contact",
+      "notes": "Potvrzuje standardizovaný název Den Grå Hal a adresu Refshalevej 2, 1436 København, Christiania."
+    },
+    {
+      "id": "S3",
+      "title": "Den Grå Hal",
+      "publisher": "Christiania",
+      "url": "https://www.christiania.org/find/den-gra-hal/",
+      "accessed_at": "2026-12-12",
+      "type": "official_local_venue_profile",
+      "notes": "Potvrzuje kulturní a koncertní funkci haly v Christianii."
     }
   ],
   "date_claims": [
@@ -69,8 +87,12 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -116,6 +138,14 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
       ]
     }
   }
