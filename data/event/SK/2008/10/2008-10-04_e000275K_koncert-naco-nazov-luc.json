@@ -1,6 +1,6 @@
 {
   "id": "e000275K",
-  "name": "Koncert Načo Názov – Lúč",
+  "name": "Načo Názov, Náhodný wískit, Street Spirit, Peter Nať, Anonym kids – Lúč",
   "datum_od": "2008-10-04",
   "datum_do": "2008-10-04",
   "country": "SK",
@@ -23,7 +23,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2008",
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
-      "notes": "Archivní přehled uvádí 4. 10. 2008 v klubu Lúč v Trenčíně Načo Názov, Náhodný výskyt, Street Spirit, Peter Nať a Anonym kids. Druhý zdroj (Punk.cz) umožňuje identifikovat položku Náhodný výskyt jako trenčianskou kapelu Náhodný wískit."
+      "notes": "PUNKGEN uvádí 4. 10. 2008 v klubu Lúč v Trenčíně pět účinkujících: Načo Názov, Náhodný výskyt, Street Spirit, Peter Nať a Anonym kids. Profil Punk.cz dokládá, že zápis Náhodný výskyt je přepis kanonického názvu trenčianské kapely Náhodný wískit."
     },
     {
       "id": "S64",
@@ -33,15 +33,6 @@
       "accessed_at": "2026-12-12",
       "type": "band_profile",
       "notes": "Profil dokládá, že kapela z Trenčína založená v roce 2002 používala stylizovaný název Náhodný wískit, který se postupným skomolením ustálil v októbri 2002. Zápis Náhodný výskyt v PUNKGEN pro tento trenčiansky koncert je veden jako běžný přepis téhož názvu."
-    },
-    {
-      "id": "S3",
-      "title": "Punkgen – koncerty 2008",
-      "publisher": "Punkgen.sk",
-      "url": "https://punkgen.sk/koncerty.php?year=2008",
-      "accessed_at": "2026-12-12",
-      "type": "contemporary_punk_concert_archive",
-      "notes": "Punkgen uvádí 4. 10. 2008 v Trenčíně v Lúči přesně Načo Názov, Náhodný výskyt, Street Spirit, Peter Nať a Anonym kids."
     }
   ],
   "date_claims": [
@@ -62,7 +53,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S64"
       ]
     },
     "/datum_od": {
@@ -98,7 +90,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S61",
+        "S64"
       ]
     },
     "/tour_id": {
@@ -118,31 +111,32 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S61"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S61",
+        "S64"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S61"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S61"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S61"
       ]
     },
     "/date_claims/0/date": {
