@@ -1,0 +1,136 @@
+{
+  "id": "b000333T",
+  "name": "T.D.O.",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Znojmo",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/tdo",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punková kapela T.D.O. (Tuhý Domovní Odpad) ze Znojma, založená koncem roku 1992. Po rozpadu v roce 1996 se část sestavy vrátila k hraní v roce 1998; po další pauze se kapela znovu dala dohromady v roce 2012. Bandzone popisuje personální vývoj až do roku 2021. V březnu 2026 vydala u Cecek Records své první oficiální CD složené ze starších i nových skladeb.",
+  "rok-od": 1992,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S77",
+      "title": "PUNKGEN – koncerty 2018; XII. Punk Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Plakát XII. Punk Fest uvádí kapelu T.D.O.."
+    },
+    {
+      "id": "S1",
+      "title": "T.D.O. – profil kapely na Bandzone",
+      "publisher": "T.D.O.",
+      "url": "https://bandzone.cz/tdo",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí punkovou kapelu ze Znojma, vznik na konci roku 1992, původní zakládající sestavu a další vývoj; popisuje obnovení činnosti v letech 1998 a 2012."
+    },
+    {
+      "id": "S2",
+      "title": "T.D.O. – nové CD CR 256",
+      "publisher": "Cecek Records",
+      "url": "https://www.cecek.com/main.php3?id=1",
+      "accessed_at": "2026-12-12",
+      "type": "record_label_catalog",
+      "notes": "Zpráva z 15. 3. 2026 uvádí T.D.O. (Tuhý Domovní Odpad), punkovou kapelu pocházející ze Znojma, s historií přes 30 let a nové CD CR 256."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S77"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
