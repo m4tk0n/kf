@@ -1,0 +1,99 @@
+{
+  "id": "b000589D",
+  "name": "Deratizéři",
+  "genres": [
+    "folk punk",
+    "folk rock",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Slaný",
+  "urls": {
+    "web": "https://deratizeri.cz/der08/index.php?show=kapela",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká folk-punkrocková skupina ze Slaného, vzniklá v roce 1999 jako vedlejší projekt Sváti, zpěváka a baskytaristy Totálního nasazení. Původně doprovodný soubor k nahrávání projektu Slánské pověsti se proměnil v regulérní kapelu.",
+  "rok-od": 1999,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Deratizéři – oficiální historie kapely",
+      "publisher": "Deratizéři",
+      "url": "https://deratizeri.cz/der08/index.php?show=kapela",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální web uvádí vznik v roce 1999 ve Slaném a vznik jako vedlejší projekt Sváti z Totálního nasazení."
+    },
+    {
+      "id": "S2",
+      "title": "Deratizéři",
+      "publisher": "Hudební knihovna",
+      "url": "https://www.hudebniknihovna.cz/deratizeri.html",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Potvrzuje vznik 1999, Českou republiku, žánry rock/punk/folk a původ ve Slaném."
+    },
+    {
+      "id": "S3",
+      "title": "Totální nasazení – koncerty",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv potvrzuje spoluúčast Deratizérů na koncertě v Čajovně Óm 16. 11. 2002."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
