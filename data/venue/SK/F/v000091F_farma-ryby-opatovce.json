@@ -7,10 +7,10 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "description": "Farma Ryby je samostatný rybářský a rekreační provoz v Opatovcích. Není totožná s festivalovým areálem Kemping Rybníky Opatovce: oficiální pořadatel Punkáči deťom výslovně varuje, že zadání Farma Ryby zavede návštěvníky na druhou stranu kanálu, nikoli k festivalovému areálu.",
   "urls": {
     "facebook": null,
-    "web": null
+    "web": "https://www.farmaryby.sk/"
   },
   "sources": [
     {
@@ -21,6 +21,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S1",
+      "title": "Farma Ryby – oficiální informace o areálu",
+      "publisher": "Farma Ryby Opatovce",
+      "url": "https://www.farmaryby.sk/onas.php",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální web popisuje samostatný rybářský a rekreační provoz Farma Ryby v Opatovcích."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom – oficiální pokyny k příjezdu",
+      "publisher": "Punkáči deťom – organizátor",
+      "url": "https://punkaci2024.dvebe.sk/",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_venue_information",
+      "notes": "Oficiální pořadatel upozorňuje, že zadání Farma Ryby Opatovce zavede návštěvníky na druhou stranu kanálu od festivalového areálu Kemping Rybníky Opatovce."
     }
   ],
   "field_verification": {
@@ -31,19 +49,19 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/address": {
@@ -53,15 +71,16 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ]
     },
     "/urls": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/address/street": {
@@ -83,9 +102,9 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     }
   }
