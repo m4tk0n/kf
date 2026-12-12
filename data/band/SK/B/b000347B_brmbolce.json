@@ -1,0 +1,166 @@
+{
+  "id": "b000347B",
+  "name": "Brmbolce",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Martin",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/brmbolce",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela z Martina, založená v létě 2003. Bandzone uvádí demo Démol a alba Od podlahy na hrane (2011) a Asi sotva! (2017). V roce 2011 zveřejnila řadu skladeb a v roce 2017 vydala album Asi sotva!.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Démol",
+      "year": null,
+      "type": "demo"
+    },
+    {
+      "title": "Od podlahy na hrane",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Asi sotva!",
+      "year": 2017,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Brmbolce“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Brmbolce – profil kapely na Bandzone",
+      "publisher": "Brmbolce",
+      "url": "https://bandzone.cz/brmbolce",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkrockovou kapelu z Martina, založenou v létě 2003. Demo Démol a alba Od podlahy na hrane (2011) a Asi sotva! (2017); skladby z roku 2011 a 2017."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
