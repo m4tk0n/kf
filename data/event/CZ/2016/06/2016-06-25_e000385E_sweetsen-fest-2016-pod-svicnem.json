@@ -7,8 +7,16 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000157S",
   "band_ids": [
+    "b000891A",
+    "b000892F",
     "b000334M",
-    "b000336B"
+    "b000600T",
+    "b000893Z",
+    "b000336B",
+    "b000883C",
+    "b000819D",
+    "b000866D",
+    "b000719H"
   ],
   "tour_id": null,
   "lineup": [
@@ -82,6 +90,15 @@
       "accessed_at": "2026-12-11",
       "type": "official_event_program",
       "notes": "Dobový městský program uvádí Mletý Standard v sobotu 25. 6. 2016 na Pod Svícnem Stage, stadion TJ Slezan, v čase 15:30–16:10. Kompletní line-up této scény: Attack!Co., Fell on Mad Days, Mletý Standard, Trochumoc, Zpocený Voko, Bad Joker's Cream, Coin, Downbelow, David Stypka & Bandjeez a Hell Paso. Program je předběžně zveřejněný; samostatný důkaz faktického odehrání zatím není připojen."
+    },
+    {
+      "id": "S2",
+      "title": "Sweetsen Fest – oficiální program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_program",
+      "notes": "Oficiální městský program uvádí kompletní desítku Pod Svícnem Stage 25. 6. 2016: Attack!Co., Fell on Mad Days, Mletý Standard, Trochumoc, Zpocený Voko, Bad Joker's Cream, Coin, Downbelow, David Stypka & Bandjeez a Hell Paso."
     }
   ],
   "date_claims": [
@@ -138,13 +155,73 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/lineup": {
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
