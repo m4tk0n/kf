@@ -1,16 +1,18 @@
 {
   "id": "b000206H",
   "name": "Hrubý Domáci Produkt",
-  "genres": [],
-  "country": null,
+  "genres": [
+    "rock"
+  ],
+  "country": "Slovensko",
   "city": null,
   "urls": {
-    "web": null,
+    "web": "https://www.hrubydomaciprodukt.sk/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Slovenská rocková kapela s koncertní činností na Slovensku a v Česku. Oficiální web uvádí skladby Fakt dobrý plán a Priesečník času a přípravu třetího studiového alba. Přesné město původu a rok založení nejsou v použitém zdroji doloženy.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-09",
       "type": "event_listing",
       "notes": "Archivní stránka pořadatele/prodejce uvádí 19. 12. 2025 od 18:00, Majestic Music Club, Bratislava; v časovém programu Načo Názov ve 23:25. Uvádí festival k 35. výročí Konfliktu a lineup včetně Zputnik, Hrubý Domáci Produkt, ZakázanÝovoce, Aurora, Konflikt a Fishing Strip."
+    },
+    {
+      "id": "S2",
+      "title": "Hrubý domáci produkt – oficiální web kapely",
+      "publisher": "Hrubý domáci produkt",
+      "url": "https://www.hrubydomaciprodukt.sk/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Oficiální web označuje skupinu jako rockovou kapelu, potvrzuje koncertní činnost na Slovensku a v Česku a připravovaný třetí studiový album. Na webu jsou zveřejněny skladby Fakt dobrý plán a Priesečník času; koncertní kalendář pro rok 2026."
     }
   ],
   "field_verification": {
@@ -40,15 +51,15 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S2"
       ]
     },
     "/city": {
@@ -64,9 +75,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -112,8 +123,10 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
