@@ -1,0 +1,156 @@
+{
+  "id": "b000185A",
+  "name": "Arzén",
+  "genres": [
+    "rock",
+    "folk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Terchová",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská rocková a folk-rocková kapela Arzén z Terchovej. Dobové a kapelní zdroje ji popisují jako terchovskou formaci, která do rockové tvorby vkládá prvky slovenského folklóru; její rané období je spojováno také s heavy metalem. Profil je pravděpodobně totožný s dalším katalogovým záznamem Arzén b000261A, který vznikl z koncertního archivu PUNKGEN; záznamy zatím neslučuji a zachovávám obě ID.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S52",
+      "title": "Ekofest 2010 – program a report",
+      "publisher": "Ekofest",
+      "url": "https://www.ekofest.sk/ekofest-2010/",
+      "accessed_at": "2026-12-09",
+      "type": "festival_report",
+      "notes": "Potvrzuje konání Ekofestu 16. 7. 2010 v Mestskom amfiteátri v Trnave a účast Načo Názov v programu. Stejnou sestavu uvádí také Trnava-live.sk."
+    },
+    {
+      "id": "S2",
+      "title": "Ekofest 2010 – program a report, charakteristika Arzén",
+      "publisher": "Trnava-live.sk",
+      "url": "https://www.trnava-live.sk/2010/07/15/v-piatok-bude-zit-trnava-3-rocnikom-ekofest-u-headlinerom-festivalu-bude-cechomor/",
+      "accessed_at": "2026-12-12",
+      "type": "band_and_event_profile",
+      "notes": "Text označuje Arzén jako terchovskou formaci a popisuje folklorní prvky v její rockové tvorbě; program Ekofestu 2010 uvádí kapelu Arzén."
+    },
+    {
+      "id": "S3",
+      "title": "Jánošíkove dni – skupina Arzén",
+      "publisher": "Jánošíkove dni",
+      "url": "https://www.janosikovedni.sk/archiv-jd/rok-2019?start=10",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil označuje Arzén jako terchovsko-žilinskou skupinu a uvádí její počátky v první polovině 80. let; 35. výročí připomněla v roce 2018."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
