@@ -2,7 +2,7 @@
   "id": "b000287K",
   "name": "Kaktus",
   "genres": [],
-  "country": null,
+  "country": "Slovensko",
   "city": null,
   "urls": {
     "web": null,
@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
+  "description": "Účinkující doložený v koncertních archivech pod názvem Kaktus. Databáza slovenského punku uvádí kapelu Kaktus z Bratislavy. Protože jde o obecný název a zatím chybí nezávislý identifikační údaj propojující obě zmínky, bratislavská lokalizace zůstává pouze kandidátní a není přiřazena jako ověřený údaj.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +35,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_lineup_archive",
       "notes": "Archivní festivalová stránka uvádí Hasiaci prístroj mezi účinkujícími 8. 7. 2006 v Elefant klubu v Martině. Line-up dále zahrnuje Absurdita, Atentat, Chov-hro-chov, Ježišovi Pivo Nelej, Kaktus, Maso, Nulove spojenie, N.V.Ú., Rozpor, Sitňan, Soukromey pozemek a Vandali."
+    },
+    {
+      "id": "S62",
+      "title": "Databáza slovenského punku – kapitola K",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-k/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Kaktus“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
     }
   ],
   "field_verification": {
@@ -55,15 +64,15 @@
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S62"
       ]
     },
     "/city": {
       "verified": false,
       "source_ids": [
-        "S61"
+        "S62"
       ]
     },
     "/urls": {
@@ -73,7 +82,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S62"
       ]
     },
     "/rok-od": {
