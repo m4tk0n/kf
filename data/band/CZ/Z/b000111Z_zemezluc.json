@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Brněnská punková skupina, která vystupovala mimo jiné na koncertech Zóny A v Brně-Křenové a Brně-Tuřanech v roce 1989. V květnu 1989 hrála v Tuřanech společně s Nicotou, Velkým problémem, Vzorem 60, S.R.K. a Zónou A. Další sestava a úplná diskografie budou doplněny po samostatné rešerši.",
+  "description": "Brněnská punková kapela založená v říjnu nebo listopadu 1986 Pavlem „Šotym“ Zachovalem, Romanem Kubíkem a Tomášem Bělkou. V únoru 1987 se sestava rozšířila o bubeníka Martina „Malceva“ Malečka. První veřejný koncert odehrála 17. června 1988 v brněnském klubu Křenka společně se S.R.K. a Insanií. Kapela pokračuje v činnosti; její raná historie a diskografie jsou podrobně zachyceny v profilu České televize a v dalších hudebních přehledech.",
   "rok-od": 1986,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,24 @@
       "accessed_at": "2026-12-09",
       "type": "contemporary_concert_report",
       "notes": "Dobový report uvádí účinkující Nicota, Velký Problém, Vzor 60, S.R.K., Zóna A a Zeměžluč."
+    },
+    {
+      "id": "S3",
+      "title": "Zeměžluč – profil kapely",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/",
+      "accessed_at": "2026-12-12",
+      "type": "band_history_profile",
+      "notes": "Profil uvádí vznik v Brně v říjnu/listopadu 1986, zakladatele Pavla „Šotyho“ Zachovala, Romana Kubíka a Tomáše Bělku a příchod bubeníka Martina „Malceva“ Malečka v únoru 1987."
+    },
+    {
+      "id": "S4",
+      "title": "Zeměžluč – diskografie a historie",
+      "publisher": "Písničky-akordy.cz",
+      "url": "https://pisnicky-akordy.cz/diskografie/zemezluc",
+      "accessed_at": "2026-12-12",
+      "type": "discography_profile",
+      "notes": "Přehled uvádí první koncert 17. 6. 1988 v klubu Křenka v Brně se S.R.K. a Insanií, raná dema a vybraná alba a EP. Použit jako doplňkový zdroj; diskografie nebyla kompletně přepsána."
     }
   ],
   "field_verification": {
@@ -96,8 +114,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -134,7 +152,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
