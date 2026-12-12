@@ -8,15 +8,15 @@
   "city": null,
   "urls": {
     "web": "https://starepusky.cz/",
-    "bandzone": null,
-    "facebook": null,
+    "bandzone": "https://bandzone.cz/starepusky",
+    "facebook": "https://www.facebook.com/starepusky",
     "spotify": null
   },
-  "description": "Česká severomoravská punkrocková kapela Staré Pušky, jejíž historie sahá ke konci roku 2010. Založil ji zpěvák a kytarista Sydney po odchodu z Degradace; připojili se Bart, bubeník Standa a později multiinstrumentalista Špony. PUNKGEN ji v roce 2011 výslovně označuje jako českou kapelu.",
+  "description": "Česká severomoravská punkrocková kapela založená podle vlastního životopisu na konci roku 2010 Petrem „Sydney“ Matějem po jeho odchodu z ostravské Degradace, v níž působil deset let. Původní sestavu tvořili Sydney, Martin „Bart“ Hájek (baskytara, zpěv) a Stanislav Hanák (bicí); pro živé hraní se následně připojil Zdeněk „Špony“ Šponar (saxofon, kytara, harmonika, klavír). Kapela vydala alba Sladkých 11 (2010) a Stálo to za to (2014) a kompilaci Zlatá kolekce 2010–2021. Bandzone uvádí archiv 180 koncertních záznamů za období 2010–2026. Údaj o vzniku v roce 2005, uváděný některými katalogy, je v rozporu s oficiální historií kapely a zůstává nevyřešen; může jít o raný nápad či počátek příprav, nikoli doložené zahájení činnosti současné sestavy.",
   "rok-od": 2010,
   "rok-do": null,
   "prvni koncert": null,
-  "email": null,
+  "email": "stare.pusky@seznam.cz",
   "url_logo": null,
   "diskografie": [],
   "sources": [
@@ -27,7 +27,7 @@
       "url": "https://sht.szm.sk/koncerty.htm",
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
-      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Staré pušky“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí Staré pušky jako účinkující na akci Agátovica fest 24. 8. 2012 v Lutili. Záznam akce e000505L propojuje kapelu b000350S."
     },
     {
       "id": "S2",
@@ -36,7 +36,7 @@
       "url": "https://starepusky.cz/starepusky/",
       "accessed_at": "2026-12-12",
       "type": "official_band_biography",
-      "notes": "Oficiální web uvádí vznik na konci roku 2010, zakladatele Sydneyho, Barta a Standu a pozdější příchod Šponyho."
+      "notes": "Oficiální web uvádí vznik na konci roku 2010, odchod Sydneyho po deseti letech z Degradace, zakladatele Sydneyho, Barta a Standu a pozdější příchod Šponyho. Uvádí přes 180 koncertů od konce roku 2010, dvě řadová alba a trojvinylovou Zlatou kolekci."
     },
     {
       "id": "S3",
@@ -46,6 +46,60 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Archiv uvádí 7. 6. 2011 v Košicích Staré pušky a označuje je výslovně „pop, CZ“."
+    },
+    {
+      "id": "S4",
+      "title": "Staré Pušky – Bandzone, koncertní archiv a profil",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/starepusky",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile_and_concert_archive",
+      "notes": "Profil uvádí působiště Jeseník/Opava/Ostrava, sestavu Sidney (kytara, zpěv, harmonika, piano), Bart (basa, zpěv), Standa (bicí, zpěv), původní vazbu na Degradaci, Proti směru a Naarden a koncertní archiv po jednotlivých rocích: 2010 (3), 2011 (32), 2012 (21), 2013 (16), 2014 (13), 2015 (20), 2016 (22), 2017 (14), 2018 (9), 2019 (1), 2020 (1), 2021 (2), 2022 (13), 2023 (3), 2024 (3), 2025 (3), 2026 (1). Jde o archivní evidenci/listing; jednotlivé akce je třeba ověřovat a převádět samostatně, nelze z počtu automaticky dovodit skutečné odehrání."
+    },
+    {
+      "id": "S5",
+      "title": "Staré Pušky – oficiální kontakt",
+      "publisher": "Staré Pušky",
+      "url": "https://starepusky.cz/starepusky/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_contact",
+      "notes": "Oficiální web uvádí kontakt stare.pusky@seznam.cz a telefon 732 929 492."
+    },
+    {
+      "id": "S6",
+      "title": "STARÉ PUŠKY – Stálo to za to",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/8153/stare-pusky--stalo-to-za-to/",
+      "accessed_at": "2026-12-12",
+      "type": "album_review",
+      "notes": "Recenze z 17. 10. 2014 potvrzuje album Stálo to za to, vydání Cecek Records a 13 skladeb; uvádí vazby členů na Degradaci, Proti směru a Naarden."
+    },
+    {
+      "id": "S7",
+      "title": "STARÁ PUŠKA – oficiální profil interpreta",
+      "publisher": "Stará puška / Petr Matěj",
+      "url": "https://starepusky.cz/starapuska/",
+      "accessed_at": "2026-12-12",
+      "type": "official_solo_artist_biography",
+      "notes": "Samostatná stránka jasně popisuje sólového interpreta; uvádí sólové album Maminko, vzbuďte mě, až bude vidět moře (prosinec 2020), koncerty v roce 2021, album Děkuji, jsem syt! (červen 2024) a příležitostné recitály. Nezaměňovat s kapelou Staré pušky."
+    },
+    {
+      "id": "S8",
+      "title": "Stará puška – Český rozhlas Ostrava, Harenda",
+      "publisher": "Český rozhlas",
+      "url": "https://ostrava.rozhlas.cz/stara-puska-neni-az-tak-stara-a-hraje-a-zpiva-stale-skvele-8871543",
+      "accessed_at": "2026-12-12",
+      "type": "radio_interview_and_session",
+      "notes": "Pořad z 17. 11. 2022 výslovně označuje Starou pušku za komornější podobu projektu Staré pušky a uvádí album Maminko, vzbuďte mě, až bude vidět moře; playlist dokládá živé provedení několika skladeb."
+    },
+    {
+      "id": "S9",
+      "title": "Staré Pušky – archiv koncertů 2011",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/starepusky?at=gig&gy=2011",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archivní stránka zobrazuje koncertní položky z roku 2011 včetně data, místa, názvů akcí a některých spoluúčinkujících. Ověřená konkrétní položka musí být samostatně zpracována do event souboru; samotný archivní listing není potvrzením odehrání."
     }
   ],
   "field_verification": {
@@ -56,40 +110,48 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S6"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/city": {
       "verified": false,
       "source_ids": [
-        "S1"
+        "S4"
       ]
     },
     "/urls": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S4"
       ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S4",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
@@ -101,38 +163,45 @@
     "/rok-do": {
       "verified": false,
       "source_ids": [
-        "S1"
+        "S4"
       ]
     },
     "/prvni koncert": {
       "verified": false,
       "source_ids": [
-        "S1"
+        "S4",
+        "S9"
       ]
     },
     "/email": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S5"
       ]
     },
     "/url_logo": {
       "verified": false,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": []
     },
     "/diskografie": {
       "verified": false,
       "source_ids": [
-        "S1"
+        "S2",
+        "S6"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/urls/web": {
@@ -142,22 +211,20 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S4"
       ]
     },
     "/urls/facebook": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/spotify": {
       "verified": false,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": []
     }
   }
 }
