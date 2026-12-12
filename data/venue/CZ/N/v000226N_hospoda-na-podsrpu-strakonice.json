@@ -1,0 +1,96 @@
+{
+  "id": "v000226N",
+  "name": "Hospoda Na Podsrpu",
+  "country": "CZ",
+  "city": "Strakonice",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Historické místo konání koncertu doložené prameny uvedenými v záznamech. Přesná adresa není v dostupných pramenech uvedena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cela pro Klárku",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=17014",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí první koncert kapely 3. 9. 1990 v hospodě Na Podsrpu ve Strakonicích."
+    },
+    {
+      "id": "S2",
+      "title": "Cela pro Klárku – fotogalerie a historie",
+      "publisher": "Cela pro Klárku – oficiální web",
+      "url": "https://www.celaproklarku.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_archive",
+      "notes": "Potvrzuje první koncert v září 1990 v hostinci Na Podsrpu ve Strakonicích."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
