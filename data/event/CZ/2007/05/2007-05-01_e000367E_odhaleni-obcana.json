@@ -7,7 +7,11 @@
   "city": "Frýdek-Místek",
   "venue_id": null,
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000603P",
+    "b000604C",
+    "b000605E",
+    "b000606L"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -84,6 +88,30 @@
     "/url_plakat": {
       "verified": false,
       "source_ids": []
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
   "notes": "Archiv uvádí akci od cca 11:00 na plácku před 4. ZŠ (místo někdejší Fučíkovy busty); účinkující Parkinson, Cod Livers, Existenc, Líheň a Mletý Standard. Ostatní kapely zatím nejsou propojeny s katalogovými ID, dokud nebude ověřena jejich identita."
