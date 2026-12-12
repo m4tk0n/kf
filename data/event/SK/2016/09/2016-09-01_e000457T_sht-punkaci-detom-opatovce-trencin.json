@@ -1,0 +1,128 @@
+{
+  "id": "e000457T",
+  "name": "Punkáči deťom fest – ŠHT / Konflikt / Karpina / Punkreas, Opatovce",
+  "datum_od": "2016-09-01",
+  "datum_do": "2016-09-01",
+  "country": "SK",
+  "city": "Opatovce",
+  "venue_id": null,
+  "band_ids": [
+    "b000290S",
+    "b000209K",
+    "b000219P"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Chronologie vlastních vystoupení ŠHT (Šľak Ho Traf); archivní řádek uvádí tuto akci a případné spoluúčinkující. Jde o retrospektivní kapelní archiv. Archiv uvádí 1. 9. 2016 Opatovce u Trenčína, Punkáči deťom fest a jako další účinkující Konflikt, Karpinu a Punkreas."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2016-09-01",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum je uvedeno v oficiální koncertní chronologii ŠHT."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
