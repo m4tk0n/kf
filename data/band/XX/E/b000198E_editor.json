@@ -100,6 +100,24 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí slovenskou metalovou kapelu z Martina, jednu z průkopnických thrashmetalových kapel na Slovensku, později směřující k hardcoru a crossoveru. Hudba.sk uvádí roky činnosti 1988–současnost, město Martin a sestavu Doctor (zpěv), Emil (kytara), Stanley (basa), Prochy (bicí). Diskografie: Shut Up (1994), Zero Option (1996), Game Over (2002), Realita? (2004), Svet je proti nám (2006), Pod Parou (2008), Dovidenia v pekle (2011), Old School (2017), Cesta do pekla (2025). Dema: The Flood After Us (1989), World Decay (1990)."
+    },
+    {
+      "id": "S56",
+      "title": "Editor – profil interpreta",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/editor/",
+      "accessed_at": "2026-12-12",
+      "type": "music_database_profile",
+      "notes": "Potvrzuje slovenský původ, město Martin, aktivitu od roku 1988, žánrové zařazení a sestavu Doctor, Emil, Stanley a Prochy."
+    },
+    {
+      "id": "S57",
+      "title": "Editor – Old School",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/10334/editor-old-school",
+      "accessed_at": "2026-12-12",
+      "type": "album_review",
+      "notes": "Potvrzuje slovenský původ kapely, martinský původ, historii od roku 1988 a žánrový posun od thrash metalu k hardcoru a punku."
     }
   ],
   "field_verification": {
@@ -116,19 +134,25 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S55"
+        "S55",
+        "S56",
+        "S57"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S55"
+        "S55",
+        "S56",
+        "S57"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S55"
+        "S55",
+        "S56",
+        "S57"
       ]
     },
     "/urls": {
@@ -182,7 +206,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S54",
+        "S56",
+        "S57"
       ]
     },
     "/urls/web": {
