@@ -1,0 +1,105 @@
+{
+  "id": "v000232P",
+  "name": "Divadlo Pod čarou",
+  "country": "CZ",
+  "city": "Písek",
+  "address": {
+    "street": "Tyršova",
+    "number": "28"
+  },
+  "description": "Historické místo konání koncertu doložené prameny uvedenými v záznamech. Doložená adresa: Tyršova 28, Písek.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Divadlo Pod čarou – adresa",
+      "publisher": "Divadlo Pod čarou",
+      "url": "https://podcarou.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_profile",
+      "notes": "Oficiální profil uvádí adresu Tyršova 28, 397 01 Písek."
+    },
+    {
+      "id": "S2",
+      "title": "Písek – program Divadla Pod čarou",
+      "publisher": "Zpravodaj Písek",
+      "url": "https://zakrasnejsivimperk.cz/wp-content/uploads/2025/01/31/zpravodaj-pisek-0225-1.pdf#page=12",
+      "accessed_at": "2026-12-12",
+      "type": "official_local_publication",
+      "notes": "Uvádí adresu Divadla Pod čarou Tyršova 28, Písek."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
