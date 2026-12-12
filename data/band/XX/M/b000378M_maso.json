@@ -76,6 +76,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí Mäso jako hardcore-electronica kapelu ze Zvolena. Diskografie: Virtual Void (1997), Garage Experience (1998), Insanity's Demos (1999), Insanity Over Reality (2000), split The Ball Season / Under Pressure (2005), Potopa (2005/2006), Súkromný život bohov (2009). Metal Archives uvádí vznik 1992, Zvolen a žánr groove/thrash metal/crossover; starší stylové zařazení se liší."
+    },
+    {
+      "id": "S3",
+      "title": "Mäso – Encyclopaedia Metallum",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/bands/M%C3%A4so/78161",
+      "accessed_at": "2026-12-12",
+      "type": "metal_band_reference_profile",
+      "notes": "Metal Archives uvádí slovenskou kapelu Mäso ze Zvolena, vznik 1992, žánr groove/thrash metal/crossover a diskografii Virtual Void (demo, 1997), Insanity over Reality (2000), The Ball Season / Under Pressure (split, 2005), Potopa (EP, 2006), Súkromný život bohov (2009). Uvádí také členy Manïo, Majo, Don Roberto a Ľuboš Kubiš."
     }
   ],
   "field_verification": {
@@ -92,19 +101,22 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
@@ -116,13 +128,15 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-do": {
@@ -152,7 +166,8 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources": {
