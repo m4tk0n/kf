@@ -1,0 +1,171 @@
+{
+  "id": "b000220R",
+  "name": "Recidiva",
+  "genres": [
+    "hardcore"
+  ],
+  "country": "Slovensko",
+  "city": "Púchov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/recidiva",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hardcoreová kapela Recidiva z Púchova, vzniklá v květnu 2004. Po personálních změnách nahrála ve studiu Loco první demo, které pokřtila v únoru 2008. Bandzone uvádí sestavu Stoty (basa, zpěv), Galocha (bicí), Suno (basa, zpěv), Yofa (kytara) a pozdějšího člena Marka. Kapela odehrála koncerty na Slovensku.",
+  "rok-od": 2004,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "vrazda",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "pritomna zlost",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "nie sme oni",
+      "year": 2008,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    },
+    {
+      "id": "S60",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov v listopadu a prosinci 2007 v Novém Městě nad Váhom, Košicích, Svidníku, Púchově a Žilině."
+    },
+    {
+      "id": "S1",
+      "title": "Recidiva – profil kapely na Bandzone",
+      "publisher": "Recidiva",
+      "url": "https://bandzone.cz/recidiva",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí hardcoreovou kapelu z Púchova, vznik v květnu 2004, sestavu Stoty, Galocha, Suno, Yofa a pozdějšího Marka; první demo pokřtěno v únoru 2008. Uvádí skladby vrazda, pritomna zlost a nie sme oni z roku 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S60",
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
