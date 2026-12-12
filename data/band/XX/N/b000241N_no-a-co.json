@@ -1,16 +1,18 @@
 {
   "id": "b000241N",
   "name": "No a čo?",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Púchov",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující s Načo Názov a S.N.T.! 12. 2. 2005 v Banské Bystrici. Další identifikační údaje nejsou ověřeny.",
+  "description": "Punková kapela z Púchova, doložená v dobovém scene reportu fanzinu Real Enemy č. 2 mezi skupinami, které na začátku 90. let rozvíjely místní punkovou scénu. Zdroj uvádí název No a čo? vedle Punkhard a Načo názov, ale neposkytuje sestavu, diskografii ani přesný rok založení. Pozdější projekt či kapela stejného jména v materiálech z roku 2006 není bez dalšího důkazu slučována.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +37,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí No a čo? v programu koncertu 25. 11. 2005 v KD Podlavice v Banské Bystrici společně s Totálním nasazením, Lord Alex, Karpina, Hasiaci prístroj a Sitňan. Jde o archivní program; pro tuto akci existuje také oficiální koncertní chronologie Totálního nasazení."
+    },
+    {
+      "id": "S57",
+      "title": "Real Enemy č. 2 – scéna v Púchově",
+      "publisher": "Real Enemy",
+      "url": "https://knihovna.skinhead.cz/real_enemy/re_2.pdf#page=17",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_fanzine_scene_report",
+      "notes": "Dobový scene report o Púchově popisuje punkovou scénu od počátku 90. let a výslovně jmenuje kapelu No a čo? mezi tehdejšími punkovými skupinami spolu s Punkhard a Načo názov. Zdroj nedokládá sestavu, diskografii ani přesný rok založení. Pozdější název No A čo? se objevuje také u splitu s kapelou Bez súhlasu! (2006), ale propojení se skupinou z Púchova není doloženo."
     }
   ],
   "field_verification": {
@@ -49,21 +60,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/urls": {
@@ -73,7 +84,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/rok-od": {
