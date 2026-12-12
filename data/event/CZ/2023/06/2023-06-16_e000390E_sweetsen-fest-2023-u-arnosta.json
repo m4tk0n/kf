@@ -7,7 +7,11 @@
   "city": "Frýdek-Místek",
   "venue_id": null,
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000904C",
+    "b000905R",
+    "b000906R",
+    "b000770M"
   ],
   "tour_id": null,
   "lineup": [
@@ -51,6 +55,15 @@
       "accessed_at": "2026-12-11",
       "type": "concert_listing_or_program",
       "notes": "Archiv programu U Arnošta uvádí pátek 16. 6. 2023, Sweetsen Fest 023, U Arnošta stage: Mletý Standard 17:00–17:50, CI3 18:20–19:10, Rybí Kino 19:40–20:30, René Souček Trio 21:00–22:00, Marxova tchýně 22:30–23:30. Záznam se vztahuje pouze na tuto scénu; není to kompletní festivalový line-up. Programový archiv je pořadatelský, ale samostatné doložení skutečného odehrání jednotlivých setů nebylo nalezeno."
+    },
+    {
+      "id": "S2",
+      "title": "Lineup – oficiální program / koncertní záznam",
+      "publisher": "U Arnošta",
+      "url": "https://www.uarnošta.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_program_or_concert_listing",
+      "notes": "Archiv U Arnošta uvádí kompletní pětici U Arnošta Stage 16. 6. 2023: Mletý Standard, CI3, Rybí Kino, René Souček Trio a Marxova tchýně."
     }
   ],
   "date_claims": [
@@ -105,13 +118,43 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/lineup": {
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
