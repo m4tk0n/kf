@@ -9,7 +9,8 @@
   "band_ids": [
     "b000109A",
     "b000141O",
-    "b000145R"
+    "b000145R",
+    "b000022Z"
   ],
   "tour_id": null,
   "sources": [
@@ -97,7 +98,7 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/sources": {
@@ -131,6 +132,12 @@
       ]
     },
     "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
       "verified": true,
       "source_ids": [
         "S1"
