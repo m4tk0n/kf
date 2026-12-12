@@ -1,0 +1,111 @@
+{
+  "id": "b000263R",
+  "name": "Recidiva",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela uvedená v koncertním archivu Punkgen jako spoluúčinkující s Načo Názov, Ilegality a Odpad 22. 12. 2007 v klubu XXX v Púchově. Další identifikační údaje nejsou v použitém zdroji doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkgen – koncerty 2007",
+      "publisher": "Punkgen.sk",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_punk_concert_archive",
+      "notes": "Punkgen uvádí 22. 12. 2007 v Púchově v XXX club přesně Načo Názov, Ilegality, Odpad a Recidiva."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
