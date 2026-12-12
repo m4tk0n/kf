@@ -136,3 +136,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000189A` – první koncert A bude hůř (9. 5. 1992); založen profil Hostinec U Drobečka (`v000225H`), propojen s eventem; přesná adresa zůstává nedoložená, `ok`.
 - `e000180K` – PKO, obvodná súťaž politickej piesne; archiv uvádí ExTip, Brutus, Acylpirin, Mona Líza a další neuvedené; event bez `ok` do dohledání úplného programu.
 - `e000187H` – veřejná zkouška v Horském parku; skutečně vystoupili Barbus a Krach podle chronologie Zóny A, ale prameny se rozcházejí v datu a dalších plánovaných účinkujících; ponecháno bez `ok`.
+
+- `e000190C` – první koncert Cela pro Klárku, Hospoda Na Podsrpu, Strakonice (3. 9. 1990); založen profil venue `v000226N`; `ok`.
+- `e000192Z` – Zubrštok III, Hostinec U Králíčků, Zubrnice (4. 12. 1993); propojeno všech devět doložených kapelních profilů, zachován rozpor R.P.T.B./R.B.T.B.; založen venue `v000227U`; `ok`.
+- `e000193P` – poslední koncert 4 Promile a Tei Purinui, Rockáč Karabach, Děčín (1. 1. 1994); založen venue `v000228K`; `ok`.
+- `e000194A` – A bude hůř + Terra Ignota, RC Hrob (19. 6. 1998); založen profil Terra Ignota (`b000655T`) a venue `v000229R`; odstraněn souběžně vzniklý duplicitní profil `b000656T`; `ok`.
+- `e000196C` – Cela pro Klárku, Divadlo Pod čarou, Písek (20. 2. 2015); založen a propojen venue `v000232P`; `ok`.
+- `e000198Z` – Z ničeho nic + Bajadéra Joy, Ostrov 1415, Strakonice (16. 5. 2025); založen venue `v000230O` s adresou Na Ostrově 1415; `ok`.
+- `e000199B` – E!E + Bajadéra Joy, Hard Rock Bar, Blatná (17. 2. 2012); založen venue `v000231H`; `ok`.
+- `e000191P` – první koncert 4 Promile; doplněni Thonax a Kabát, místo konání není v dostupných zdrojích identifikováno; bez `ok`.
+- `e000195C` – Cela pro Klárku + Plexis, Volenice; lineup potvrzen, ale zdroj neuvádí konkrétní venue; bez `ok`.
+- `e000197C` – Cela pro Klárku, Volyně; lineup potvrzen, ale zdroj neuvádí konkrétní venue; bez `ok`.
