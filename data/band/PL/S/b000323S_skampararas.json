@@ -1,0 +1,122 @@
+{
+  "id": "b000323S",
+  "name": "Skampararas",
+  "genres": [
+    "ska",
+    "ska-punk"
+  ],
+  "country": "Polsko",
+  "city": "Jastrzębie-Zdrój",
+  "urls": {
+    "web": "https://www.skampararas.pl/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Polská ska a ska-punková kapela z Jastrzębia-Zdroju, založená v březnu 1997. První zkoušky probíhaly v klubu Metronom a první koncert odehrála v místním klubu Spider. Debutové album Jedność i zwycięstwo vyšlo na začátku roku 2000; novější vydání zahrnují United (2019).",
+  "rok-od": 1997,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S76",
+      "title": "PUNKGEN – koncerty 2016; Sloboda Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2016",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Plakát Sloboda Fest uvádí kapelu Skampararas."
+    },
+    {
+      "id": "S1",
+      "title": "Skampararas – dobová zpráva o kapele",
+      "publisher": "Nowiny",
+      "url": "https://sbc.org.pl/Content/779626/Nowiny_2012_30.pdf#page=13",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_band_biography",
+      "notes": "Dobový regionální článek uvádí vznik kapely v březnu 1997 v Jastrzębiu, první zkoušky v klubu Metronom, první koncert v klubu Spider a vydání alba Jedność i zwycięstwo na začátku roku 2000."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S76"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
