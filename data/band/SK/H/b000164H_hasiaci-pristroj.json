@@ -142,6 +142,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_report",
       "notes": "Dobový report z koncertu v Collosseu v Košicích 30. 4. 2006. Uvádí Hasiaci prístroj jako první vystupující kapelu, následovali australské Ramonettes a české S.P.S. Report popisuje přibližně 45minutové vystoupení Hasiaci prístroj. Potvrzuje uskutečnění akce, datum, město, venue a účast kapely."
+    },
+    {
+      "id": "S81",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí 1. 5. 2006 v KD Podlavice, Banská Bystrica, program Ramonettes (Austrálie), Hasiaci prístroj, ŠHT a zkratku „ONP“. Jde o archivní položku programu; bez samostatného reportu není potvrzeno, že se akce uskutečnila ani že všichni uvedení účinkující vystoupili. Zkratka ONP zůstává nerozklíčována."
     }
   ],
   "field_verification": {
@@ -364,10 +373,12 @@
         "S2",
         "S3",
         "S4",
+        "S76",
         "S77",
         "S78",
         "S79",
-        "S80"
+        "S80",
+        "S81"
       ]
     },
     "/sources/0": {
@@ -749,6 +760,38 @@
       "source_ids": []
     },
     "/sources/8/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/notes": {
       "verified": true,
       "source_ids": []
     }
