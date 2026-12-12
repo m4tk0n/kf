@@ -1,0 +1,175 @@
+{
+  "id": "e000578D",
+  "name": "Return of the Living Dead minitour – Degradace / Kaktus / The Crooked Beats – Marley, Ostrava",
+  "datum_od": "2011-03-11",
+  "datum_do": "2011-03-11",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000185M",
+  "band_ids": [
+    "b000278D",
+    "b000287K",
+    "b000277C"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "RETURN OF THE LIVING DEAD minitour 2011",
+      "publisher": "Degradace / Bandzone",
+      "url": "https://bandzone.cz/degradace?at=news&ni=337109&np=28",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Dobové oznámení z 23. 1. 2011 uvádí společné minitour Degradace a Kaktus: 26. 2. Bratislava/Randal Club; 4. 3. Hlohovec/Brooklyn; 5. 3. Prievidza/Element Music Club; 11. 3. Ostrava/klub Marley; 12. 3. Olomouc/klub 15 minut. Speciální hosté: Zašitá Diera v Bratislavě, The Crooked Beats a americký kytarista Adam Bomb v Ostravě, Barockers v Olomouci. Hosté pro Hlohovec a Prievidzu nejsou jmenováni."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2011-03-11",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a místo podle dobového oznámení minitour z 23. 1. 2011."
+    }
+  ],
+  "notes": "Dobové oznámení uvádí v Ostravě speciální hosty The Crooked Beats a amerického kytaristu Adama Bomba. Adam Bomb je individuální hudebník, nikoli kapela, proto není přidán do band_ids.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

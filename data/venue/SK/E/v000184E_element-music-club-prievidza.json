@@ -1,0 +1,112 @@
+{
+  "id": "v000184E",
+  "name": "Element Music Club",
+  "country": "SK",
+  "city": "Prievidza",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Hudební klub Element v Prievidzi, uvedený v dobovém oznámení minitour Degradace a Kaktus na 5. 3. 2011. Přesná adresa nebyla ověřena.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "RETURN OF THE LIVING DEAD minitour 2011",
+      "publisher": "Degradace / Bandzone",
+      "url": "https://bandzone.cz/degradace?at=news&ni=337109&np=28",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Dobové oznámení z 23. 1. 2011 uvádí společné minitour Degradace a Kaktus: 26. 2. Bratislava/Randal Club; 4. 3. Hlohovec/Brooklyn; 5. 3. Prievidza/Element Music Club; 11. 3. Ostrava/klub Marley; 12. 3. Olomouc/klub 15 minut. Speciální hosté: Zašitá Diera v Bratislavě, The Crooked Beats a americký kytarista Adam Bomb v Ostravě, Barockers v Olomouci. Hosté pro Hlohovec a Prievidzu nejsou jmenováni."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
