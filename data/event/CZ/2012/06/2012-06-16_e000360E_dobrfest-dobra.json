@@ -5,8 +5,9 @@
   "datum_do": "2012-06-16",
   "country": "CZ",
   "city": "Dobrá",
-  "venue_id": null,
+  "venue_id": "v000243C",
   "band_ids": [
+    "b000812F",
     "b000334M",
     "b000599T",
     "b000600T",
@@ -31,7 +32,16 @@
       "url": "https://bandzone.cz/mletystandard?at=gig",
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
-      "notes": "Doberské listy 6/2012 potvrzují kompletní pětici DOBRfestu: Mletý Standard, The Lights of Reims, Trochumoc, Rusty Fox a Bidon. Mletý Standard nahradil původně plánované Jakoby Nic."
+      "notes": "Oficiální archiv Mletého Standardu potvrzuje vystoupení kapely na DOBRfestu 16. 6. 2012; současně na stejný den eviduje také FM OPEN FEST v Sokolíku (samostatný event e000359E). Oba záznamy jsou ponechány jako dvě samostatné doložené akce, časy vystoupení nejsou známy."
+    },
+    {
+      "id": "S3",
+      "title": "Třetí ročník DOBRfestu – oficiální pozvánka",
+      "publisher": "Obec Dobrá / Doberské listy 5/2012",
+      "url": "https://www.dobra.cz/files/doberske-listy/1205.pdf#page=22",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_event_announcement",
+      "notes": "Předkoncertní obecní pozvánka potvrzuje 16. 6. 2012, areál Cyklobaru v Dobré a plánovaný program: Final Destiny, The Lights of Reims, Jakoby Nic, Trochumoc, Rusty Fox a Bidon. Následná červnová reportáž S1 potvrzuje, že Jakoby Nic bylo nahrazeno Mletým Standardem."
     }
   ],
   "date_claims": [
@@ -39,7 +49,8 @@
       "date": "2012-06-16",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ],
       "notes": "Datum konání třetího ročníku DOBRfestu výslovně uvedeno v obecním zpravodaji."
     }
@@ -80,45 +91,69 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S3"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S3"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S3"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
       ]
     }
   },
-  "notes": "Třetí ročník festivalu amatérských kapel DOBRfest. Mletý Standard podle dobového obecního zpravodaje nahradil původně plánovanou kapelu Jakoby Nic. Další program: Final Destiny, The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Přesné místo konání v obci Dobrá nebylo v použitém článku jednoznačně pojmenováno, venue_id zůstává null. POZOR: tentýž den vlastní archiv Mletého Standardu uvádí také jeho vystoupení na FM OPEN FEST v Sokolíku ve Frýdku-Místku. Obě tvrzení jsou zachována jako souběžné zdrojové údaje; není zatím jasné, zda kapela zvládla obě akce, nebo zda je v jednom zdroji chyba."
+  "notes": "Třetí ročník festivalu amatérských kapel DOBRfest proběhl 16. 6. 2012 v areálu Cyklobaru v Dobré. Skutečný lineup podle následné obecní reportáže: Final Destiny, Mletý Standard (náhrada za původně plánované Jakoby Nic), The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Duo Tom&Vojta večer moderovalo a představovalo kapely; nejde o další kapelní účinkující. Mletý Standard má ve vlastním archivu také FM OPEN FEST v Sokolíku ve stejný den; jde o samostatnou událost, oba záznamy jsou ponechány."
 }
