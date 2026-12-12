@@ -753,3 +753,9 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Rozsah zastávek zůstává otevřený, protože prameny popisují sérii koncertů a nemusí zachycovat všechny termíny. Všechny uvedené eventy dostanou povinné `tour_id`; neúplnost lineupu jednotlivých akcí zůstává samostatně označena.
 
 - Propojeno `tour_id: t000005U` se všemi 13 známými zastávkami Uhaste smäd tour 2005 (e000412Z, e000402H, e000403E, e000396H, e000404N, e000405A, e000406Z, e000407S, e000408N, e000409L, e000410P, e000411R, e000397E). U e000397E doplněno venue v000246K a kompletní lineup šesti kapel; event označen ok.
+
+
+### Revize eventu e000402H – Babylon Club, Bratislava, 4. 3. 2005
+
+- Ověřen kompletní lineup pěti kapel podle PUNKGEN: S.P.S., Sitňan, Hasiaci prístroj, Imunita a Good Reason. Event je součástí Uhaste smäd tour 2005 (t000005U).
+- Babylon identifikován jako historický klub v bývalém kině YMCA na Karpatské 2. Založen venue profil v000248B, propojen s eventem; koncertní záznam označen ok.
