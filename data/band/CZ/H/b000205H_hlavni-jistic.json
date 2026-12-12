@@ -1,0 +1,181 @@
+{
+  "id": "b000205H",
+  "name": "Hlavní Jistič",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Česko",
+  "city": "Uherské Hradiště",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/hlavnijistic",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Uherského Hradiště, založená v roce 2007. Hraje vlastní tvorbu na pomezí hardcoru a punku, kterou označuje jako brajgl punk. Profil Bandzone uvádí také novější skladby a singly z roku 2025.",
+  "rok-od": 2007,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Mediální tlaky",
+      "year": 2025,
+      "type": "single"
+    },
+    {
+      "title": "Jsem nasraný",
+      "year": 2025,
+      "type": "single"
+    },
+    {
+      "title": "Růžové brýle",
+      "year": 2025,
+      "type": "single"
+    },
+    {
+      "title": "Nepij nekuř",
+      "year": 2025,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S45",
+      "title": "Night Punk – archiv události",
+      "publisher": "Darkzin.cz",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/night-punk/",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Záznam uvádí akci 3. 9. 2022 od 18:30 v klubu Mír, náměstí Míru 765, Uherské Hradiště, Česko; účinkující Hlavní Jistič, VPV a Načo Názov; vstupné 150 Kč. Samostatný plakát dohledán na https://www.darkzin.cz/data_4/7503normal.jpg."
+    },
+    {
+      "id": "S46",
+      "title": "Night Punk – plakát akce",
+      "publisher": "Darkzin.cz",
+      "url": "https://www.darkzin.cz/data_4/7503normal.jpg",
+      "accessed_at": "2026-12-09",
+      "type": "event_poster",
+      "notes": "Přímá URL obrazového souboru plakátu Night Punk 3. 9. 2022 v klubu Mír, Uherské Hradiště. Na plakátu je uvedena Načo Názov a další účinkující. Odkaz patří do event.url_plakat, nikoli do band.url_logo."
+    },
+    {
+      "id": "S2",
+      "title": "Hlavní jistič – profil kapely na Bandzone",
+      "publisher": "Hlavní jistič",
+      "url": "https://bandzone.cz/hlavnijistic",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkovou kapelu z Uherského Hradiště, založenou v roce 2007, s vlastní tvorbou na pomezí hardcoru a punku; sama svůj styl označuje jako brajgl punk. Profil obsahuje vydání/singly včetně Mediální tlaky, Jsem nasraný, Růžové brýle a Nepij nekuř (2025)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
