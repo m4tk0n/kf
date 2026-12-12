@@ -1,0 +1,185 @@
+{
+  "id": "b000477R",
+  "name": "Robi & The HallucinatorZ",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Název účinkujícího je uveden v dobovém koncertním programu nebo reportu z roku 2019. Použité prameny zatím neověřují jeho zemi původu, město, žánr, sestavu ani diskografii; profil slouží pouze k evidenci doloženého účinkujícího.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Degradace oslaví 20 let kapely a 30 let od sametové revoluce",
+      "publisher": "LaCultura.cz",
+      "url": "https://www.lacultura.cz/degradace-oslavi-20-let-kapely-a-30-let-od-sametove-revoluce/tiskova-zprava/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Oznámení z 2. 11. 2019 uvádí koncert 16. 11. 2019 v ostravském BrickHousu od 19:00 s Degradací, Plexis, The Higgins, Robi & The HallucinatorZ a Positive."
+    },
+    {
+      "id": "S2",
+      "title": "Program Ostrava – listopad 2019",
+      "publisher": "Ostrava!!!",
+      "url": "https://digiport.digitania.eu/download/353/411516/Program%20OV%2011-2019.pdf",
+      "accessed_at": "2026-12-12",
+      "type": "venue_program",
+      "notes": "Městský program uvádí 16. 11. 2019 v BrickHouse DOV akci 20 let Degradace, 35 let Plexis, The Higgins, Robi & The HallucinatorZ a Positive; adresa BrickHouse DOV je Vítkovická 3365, Ostrava."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

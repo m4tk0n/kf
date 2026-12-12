@@ -1,0 +1,354 @@
+{
+  "id": "e000598D",
+  "name": "Pod Parou 2019 – Degradace / Nežfaleš / P.U.M. / Barricade / Soukromey Pozemek / Jednota Kolín / Šanov 1 / Do Řady / Znouzectnost / Totální nasazení / Slobodná Európa / Konflikt / NH3 / Less Than Jake – Letiště Marchanice, Vyškov",
+  "datum_od": "2019-08-15",
+  "datum_do": "2019-08-18",
+  "country": "CZ",
+  "city": "Vyškov",
+  "venue_id": "v000198M",
+  "band_ids": [
+    "b000278D",
+    "b000344N",
+    "b000479P",
+    "b000075B",
+    "b000375S",
+    "b000480J",
+    "b000008S",
+    "b000103D",
+    "b000014Z",
+    "b000080T",
+    "b000023S",
+    "b000209K",
+    "b000481N",
+    "b000482L"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "FOTO: Pod Parou, den I.",
+      "publisher": "Fakker.cz",
+      "url": "https://www.fakker.cz/clanek/14205/pod-parou-less-than-jake-barricade-soukromey-pozemek-degradace-sanov-1-znouzectnost-totalni-nasazeni-slobodna-europa-konflikt-vyskov-15-8-2019-fotogalerie/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_report",
+      "notes": "Report z 19. 8. 2019 potvrzuje, že Degradace vystoupila první den festivalu Pod Parou ve Vyškově 15. 8. 2019. Jmenuje Nežfaleš, P.U.M., Barricade, Soukromey Pozemek, Degradaci, Jednotu Kolín, Šanov 1, Do Řady, Znouzectnost, Totální nasazení, Slobodnou Európu, Konflikt a NH3; dále zmiňuje Less Than Jake. V textu je zmíněn také člen kapely Gum Bleed, ale není potvrzeno, že Gum Bleed vystoupili."
+    },
+    {
+      "id": "S2",
+      "title": "Plexis – koncertní archiv 2019",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/plexis?at=gig&gy=2019&np=4",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv Plexis uvádí PodParou fest ve Vyškově 15.–18. 8. 2019."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2019-08-15",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Den vystoupení Degradace potvrzen reportem Fakker.cz."
+    },
+    {
+      "date": "2019-08-18",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Festivalový rozsah 15.–18. 8. potvrzuje archiv Plexis."
+    }
+  ],
+  "notes": "Report Fakker.cz potvrzuje vystoupení Degradace první den festivalu 15. 8. 2019 a jmenuje Nežfaleš, P.U.M., Barricade, Soukromey Pozemek, Degradaci, Jednotu Kolín, Šanov 1, Do Řady, Znouzectnost, Totální nasazení, Slobodnou Európu, Konflikt a NH3; dále zmiňuje Less Than Jake. Archiv Plexis potvrzuje festivalový rozsah 15.–18. 8. 2019. Článek zmiňuje člena kapely Gum Bleed, ale nepotvrzuje vystoupení této kapely, proto není zařazena do band_ids.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "v000199D",
+  "name": "Dolní oblast Vítkovice",
+  "country": "CZ",
+  "city": "Ostrava",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Industriální areál Dolní oblasti Vítkovice v Ostravě, dějiště festivalu Colours of Ostrava. Degradace zde vystoupila na Drive Stage 17. 7. 2019.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Jak jsme viděli a slyšeli první den Colours 2019",
+      "publisher": "Ostravan.cz",
+      "url": "https://www.ostravan.cz/57698/jak-jsme-videli-a-slyseli-prvni-den-colours-2019-levitujici-vila-florence-si-omotala-ostravu-kolem-prstu/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Report potvrzuje, že Degradace vystoupila 17. 7. 2019 na Drive Stage Colours of Ostrava v areálu Dolní oblasti Vítkovice."
+    },
+    {
+      "id": "S2",
+      "title": "Colours of Ostrava 2019 – program Drive Stage",
+      "publisher": "Clashfinder",
+      "url": "https://clashfinder.com/s/coloursofostrava2019/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_schedule",
+      "notes": "Program pro 17. 7. 2019 uvádí na Drive Stage Degradaci, Red Baraat a Moonlight Benjamin; Degradace je uvedena v čase 16:35–17:35."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

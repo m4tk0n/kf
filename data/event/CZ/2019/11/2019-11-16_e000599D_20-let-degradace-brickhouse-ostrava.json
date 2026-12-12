@@ -1,0 +1,245 @@
+{
+  "id": "e000599D",
+  "name": "20 let Degradace / 35 let Plexis – Degradace / Plexis / The Higgins / Robi & The HallucinatorZ / Positive – BrickHouse DOV, Ostrava",
+  "datum_od": "2019-11-16",
+  "datum_do": "2019-11-16",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000197B",
+  "band_ids": [
+    "b000278D",
+    "b000012P",
+    "b000476H",
+    "b000477R",
+    "b000447P"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Degradace oslaví 20 let kapely a 30 let od sametové revoluce",
+      "publisher": "LaCultura.cz",
+      "url": "https://www.lacultura.cz/degradace-oslavi-20-let-kapely-a-30-let-od-sametove-revoluce/tiskova-zprava/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Oznámení z 2. 11. 2019 uvádí koncert 16. 11. 2019 v ostravském BrickHousu od 19:00 s Degradací, Plexis, The Higgins, Robi & The HallucinatorZ a Positive."
+    },
+    {
+      "id": "S2",
+      "title": "Program Ostrava – listopad 2019",
+      "publisher": "Ostrava!!!",
+      "url": "https://digiport.digitania.eu/download/353/411516/Program%20OV%2011-2019.pdf",
+      "accessed_at": "2026-12-12",
+      "type": "venue_program",
+      "notes": "Městský program uvádí 16. 11. 2019 v BrickHouse DOV akci 20 let Degradace, 35 let Plexis, The Higgins, Robi & The HallucinatorZ a Positive; adresa BrickHouse DOV je Vítkovická 3365, Ostrava."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2019-11-16",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum uvádí tisková zpráva a městský program."
+    }
+  ],
+  "notes": "Koncert k 20. výročí Degradace a 35. výročí Plexis. Tisková zpráva a městský program uvádějí 16. 11. 2019 v BrickHouse DOV od 19:00 kapely Degradace, Plexis, The Higgins, Robi & The HallucinatorZ a Positive.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

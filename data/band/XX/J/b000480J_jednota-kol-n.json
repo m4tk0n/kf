@@ -1,0 +1,185 @@
+{
+  "id": "b000480J",
+  "name": "Jednota Kolín",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Název účinkujícího je uveden v dobovém koncertním programu nebo reportu z roku 2019. Použité prameny zatím neověřují jeho zemi původu, město, žánr, sestavu ani diskografii; profil slouží pouze k evidenci doloženého účinkujícího.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "FOTO: Pod Parou, den I.",
+      "publisher": "Fakker.cz",
+      "url": "https://www.fakker.cz/clanek/14205/pod-parou-less-than-jake-barricade-soukromey-pozemek-degradace-sanov-1-znouzectnost-totalni-nasazeni-slobodna-europa-konflikt-vyskov-15-8-2019-fotogalerie/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_report",
+      "notes": "Report z 19. 8. 2019 potvrzuje, že Degradace vystoupila první den festivalu Pod Parou ve Vyškově 15. 8. 2019. Jmenuje Nežfaleš, P.U.M., Barricade, Soukromey Pozemek, Degradaci, Jednotu Kolín, Šanov 1, Do Řady, Znouzectnost, Totální nasazení, Slobodnou Európu, Konflikt a NH3; dále zmiňuje Less Than Jake. V textu je zmíněn také člen kapely Gum Bleed, ale není potvrzeno, že Gum Bleed vystoupili."
+    },
+    {
+      "id": "S2",
+      "title": "Plexis – koncertní archiv 2019",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/plexis?at=gig&gy=2019&np=4",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv Plexis uvádí PodParou fest ve Vyškově 15.–18. 8. 2019."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
