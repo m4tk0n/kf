@@ -1,22 +1,46 @@
 {
   "id": "b000232Z",
   "name": "Zotrwačnosť",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "melodic punk",
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Trnava",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/zwc",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Trnavská punková kapela založená v roce 2000. Hraje převážně rychlý melodický punk s metalovou kytarou a texty zaměřenými na reálné problémy. Profil Bandzone uvádí alba Dohodli sme sa, že se dohodnem (2012), Vnitřní Faktor (2015), XX (2020) a Strmhlavý Let (2025).",
+  "rok-od": 2000,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Dohodli sme sa, že se dohodnem",
+      "year": 2012,
+      "type": "album"
+    },
+    {
+      "title": "Vnitřní Faktor",
+      "year": 2015,
+      "type": "album"
+    },
+    {
+      "title": "XX",
+      "year": 2020,
+      "type": "album"
+    },
+    {
+      "title": "Strmhlavý Let",
+      "year": 2025,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S52",
@@ -26,6 +50,15 @@
       "accessed_at": "2026-12-09",
       "type": "festival_report",
       "notes": "Potvrzuje konání Ekofestu 16. 7. 2010 v Mestskom amfiteátri v Trnave a účast Načo Názov v programu. Stejnou sestavu uvádí také Trnava-live.sk."
+    },
+    {
+      "id": "S2",
+      "title": "Zotrwačnosť – profil kapely na Bandzone",
+      "publisher": "Zotrwačnosť",
+      "url": "https://bandzone.cz/zwc?cd=1",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí trnavskou kapelu založenou v roce 2000, hrající rychlý melodický punk s metalovou kytarou. Diskografie v profilu zahrnuje Strmhlavý Let (2025), XX (2020), Vnitřní Faktor (2015) a Dohodli sme sa, že se dohodnem (2012)."
     }
   ],
   "field_verification": {
@@ -40,21 +73,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +97,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +133,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52"
+        "S2"
       ]
     },
     "/sources": {
@@ -116,8 +149,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
