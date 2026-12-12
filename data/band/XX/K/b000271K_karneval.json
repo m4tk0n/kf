@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov v roce 2006. Původ, sestava a diskografie zatím nejsou ověřeny.",
+  "description": "Kapela Karneval doložená v koncertním archivu PUNKGEN nejméně v letech 2006 a 2008. Vystoupila 9. 12. 2006 a 10. 5. 2008 v Hurbanově, U Aničky. Opakovaná místní koncertní aktivita je doložena, ale země původu, město původu, sestava a diskografie zatím ověřeny nejsou.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 11. 8. 2006 koncert Načo názov, S.N.T.! a NPK v RC Naozzay v Nitře a 9. 12. 2006 koncert Načo názov, Sitňan a Karneval v Hurbanově, U Aničky."
+    },
+    {
+      "id": "S36",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Karneval na koncertě 10. 5. 2008 v Hurbanově, U Aničky, společně s Problém 5, TVT a ZSO. Spolu se záznamem z 9. 12. 2006 potvrzuje opakovanou koncertní aktivitu kapely v Hurbanově, nikoli však její původ."
     }
   ],
   "field_verification": {
@@ -64,7 +73,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S35"
+        "S35",
+        "S36"
       ]
     },
     "/rok-od": {
@@ -100,7 +110,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S35"
+        "S35",
+        "S36"
       ]
     }
   }
