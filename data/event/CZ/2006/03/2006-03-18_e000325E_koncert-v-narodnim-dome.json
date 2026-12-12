@@ -1,6 +1,6 @@
 {
   "id": "e000325E",
-  "name": "Koncert v Národním domě",
+  "name": "Punk Picnic 10",
   "datum_od": "2006-03-18",
   "datum_do": "2006-03-18",
   "country": "CZ",
@@ -8,7 +8,8 @@
   "venue_id": "v000155N",
   "band_ids": [
     "b000070A",
-    "b000014Z"
+    "b000014Z",
+    "b000080T"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +21,24 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv uvádí 2006-03-18, Národní dům, Frýdek-Místek. Účinkující dle archivu: Znouzectnost, Aqva Silentia."
+    },
+    {
+      "id": "S2",
+      "title": "Frýdecko-místecký zpravodaj – únor 2006, program Národního domu",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-2-2006.pdf#page=10",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_event_listing",
+      "notes": "Dobový městský zpravodaj uvádí sobotu 18. března ve 20:00, Národní dům, akci PUNK PICNIC 10 a čtyři skupiny: Znouzectnost, Totální nasazení, Aqva Silentia a O.A.M.V.Z. Je to nezávislý dobový program, který doplňuje oficiální archiv Totálního nasazení."
+    },
+    {
+      "id": "S3",
+      "title": "Národní dům – oficiální historie a adresa",
+      "publisher": "KulturaFM / Visit Frýdek-Místek",
+      "url": "https://www.visitfm.cz/cz/subjekt/narodni-dum-617",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_profile",
+      "notes": "Oficiální turistický profil uvádí Národní dům, Palackého 134, Frýdek-Místek; potvrzuje identitu a adresu venue."
     }
   ],
   "date_claims": [
@@ -36,26 +55,38 @@
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
-      ]
+        "S1",
+        "S2"
+      ],
+      "notes": "Dobový městský program uvádí čtyři kapely: Znouzectnost, Totální nasazení, Aqva Silentia a O.A.M.V.Z. První tři mají kanonická ID; O.A.M.V.Z. zatím nemá bezpečně dohledaný profil/ID. Lineup proto není kompletně propojen."
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1"
       ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
-  }
+  },
+  "notes": "Dobový městský program potvrzuje název Punk Picnic 10, datum, začátek ve 20:00, Národní dům a čtyři kapely: Znouzectnost, Totální nasazení, Aqva Silentia a O.A.M.V.Z. O.A.M.V.Z. je doloženo jako účinkující, ale jeho identita a kanonické ID zůstávají otevřené. Event neoznačovat ok, dokud nebude kapela bezpečně identifikována a profil propojen."
 }
