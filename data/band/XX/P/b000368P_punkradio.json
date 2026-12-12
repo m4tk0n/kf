@@ -1,22 +1,40 @@
 {
   "id": "b000368P",
-  "name": "Punkradio",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "name": "Punkrádio",
+  "genres": [
+    "punk rock'n'roll"
+  ],
+  "country": "Slovensko",
+  "city": "Banská Bystrica",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/punkradio",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Punkradio“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Punk'n'rollová kapela z Banské Bystrice, která podle vlastního profilu hraje k pivu a dalším společenským příležitostem. Bandzone eviduje singly Alko Song (2010), Takéto ženy (2014) a Banská Bystrica – feat. Šopén (2014) a 34 odehraných koncertů.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Alko Song",
+      "year": 2010,
+      "type": "single"
+    },
+    {
+      "title": "Takéto ženy",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Banská Bystrica – feat. Šopén",
+      "year": 2014,
+      "type": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +44,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Punkradio“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Punkrádio – profil kapely na Bandzone",
+      "publisher": "Punkrádio",
+      "url": "https://bandzone.cz/punkradio",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punk'n'rollovou kapelu z Banské Bystrice. Zveřejněné nahrávky: Alko Song (2010), Takéto ženy (2014), Banská Bystrica – feat. Šopén (2014). Profil uvádí 34 odehraných koncertů."
     }
   ],
   "field_verification": {
@@ -36,25 +63,25 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,9 +91,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -100,9 +127,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -118,9 +145,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
