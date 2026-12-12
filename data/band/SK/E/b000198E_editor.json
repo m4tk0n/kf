@@ -1,0 +1,235 @@
+{
+  "id": "b000198E",
+  "name": "Editor",
+  "genres": [
+    "thrash metal",
+    "hardcore",
+    "crossover"
+  ],
+  "country": "Slovensko",
+  "city": "Martin",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/editor",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská metalová kapela z Martina, založená v roce 1988 a patřící mezi průkopníky thrash metalu na Slovensku. Později se její tvorba posunula k hardcoru a crossoveru. Hudba.sk uvádí sestavu Doctor (zpěv), Emil (kytara), Stanley (basa) a Prochy (bicí); během existence kapela prošla řadou personálních změn.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "The Flood After Us",
+      "year": 1989,
+      "type": "demo"
+    },
+    {
+      "title": "World Decay",
+      "year": 1990,
+      "type": "demo"
+    },
+    {
+      "title": "Shut Up",
+      "year": 1994,
+      "type": "album"
+    },
+    {
+      "title": "Zero Option",
+      "year": 1996,
+      "type": "album"
+    },
+    {
+      "title": "Game Over",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Realita?",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "Svet je proti nám",
+      "year": 2006,
+      "type": "album"
+    },
+    {
+      "title": "Pod Parou",
+      "year": 2008,
+      "type": "album"
+    },
+    {
+      "title": "Dovidenia v pekle",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Old School",
+      "year": 2017,
+      "type": "album"
+    },
+    {
+      "title": "Cesta do pekla",
+      "year": 2025,
+      "type": "album"
+    },
+    {
+      "title": "Temple Of Abomination / Testimony Of Suffering",
+      "year": 2024,
+      "type": "split"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S55",
+      "title": "Editor – profil kapely na Bandzone",
+      "publisher": "Editor",
+      "url": "https://bandzone.cz/editor",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí slovenskou metalovou kapelu z Martina, jednu z průkopnických thrashmetalových kapel na Slovensku, později směřující k hardcoru a crossoveru. Hudba.sk uvádí roky činnosti 1988–současnost, město Martin a sestavu Doctor (zpěv), Emil (kytara), Stanley (basa), Prochy (bicí). Diskografie: Shut Up (1994), Zero Option (1996), Game Over (2002), Realita? (2004), Svet je proti nám (2006), Pod Parou (2008), Dovidenia v pekle (2011), Old School (2017), Cesta do pekla (2025). Dema: The Flood After Us (1989), World Decay (1990)."
+    },
+    {
+      "id": "S56",
+      "title": "Editor – profil interpreta",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/editor/",
+      "accessed_at": "2026-12-12",
+      "type": "music_database_profile",
+      "notes": "Potvrzuje slovenský původ, město Martin, aktivitu od roku 1988, žánrové zařazení a sestavu Doctor, Emil, Stanley a Prochy."
+    },
+    {
+      "id": "S57",
+      "title": "Editor – Old School",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/10334/editor-old-school",
+      "accessed_at": "2026-12-12",
+      "type": "album_review",
+      "notes": "Potvrzuje slovenský původ kapely, martinský původ, historii od roku 1988 a žánrový posun od thrash metalu k hardcoru a punku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S55"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S55",
+        "S56",
+        "S57"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S55",
+        "S56",
+        "S57"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S55",
+        "S56",
+        "S57"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S55"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S55"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S55"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S55"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S56",
+        "S57"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S55"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S55"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
