@@ -639,3 +639,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - PUNKGEN uvádí čtyři konkrétní kapely: Pants of fire (`b000214P`), Načo Názov (`b000069N`), Vandali (`b000226V`) a Bačova fujara (`b000187B`), ale seznam končí výpustkou `..`; archiv tedy výslovně naznačuje další účinkující, jejichž jména nejsou uvedena (https://punkgen.sk/koncerty.php?year=2010).
 - Datum, město, venue Kompas a čtyři jmenované kapely zůstávají doložené. `band_ids` obsahují všechny čtyři jmenované kapely, ale úplnost lineupů není prokázána. Opraveny zdrojové poznámky a příznak `/band_ids` na neověřenou úplnost; z `event_oprava.json` odstraněno chybné `ok`.
+
+
+### Revize eventu e000230K – Randal Club, Bratislava (22. 10. 2010)
+
+- Dobový report PUNKGEN uvádí přesně tři vystupující kapely a popisuje jejich pořadí: Cisterna, Nekultúra a Načo Názov. Zároveň potvrzuje, že šlo o poslední koncert Načo Názov před přerušením činnosti (https://www.punkgen.sk/reporty.php?id=239).
+- Všechna tři kanonická ID v `band_ids` odpovídají reportu: Cisterna (`b000192C`), Nekultúra (`b000212N`) a Načo Názov (`b000069N`). Venue Randal Club (`v000089R`) je uvedeno přímo v záhlaví reportu.
+- Odstraněn duplicitní zdroj `S3`, protože odkazoval na stejný report jako `S55`. Název eventu a měsíční index byly sjednoceny na celý lineup. Opraveny chybné příznaky ověření přesného data a `date_claims`; event zůstává `ok`.
