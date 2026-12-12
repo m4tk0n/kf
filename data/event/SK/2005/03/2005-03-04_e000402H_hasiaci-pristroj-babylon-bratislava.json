@@ -11,7 +11,7 @@
     "b000021S",
     "b000270S"
   ],
-  "tour_id": null,
+  "tour_id": "t000005U",
   "sources": [
     {
       "id": "S1",
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový koncertní přehled uvádí tuto akci, datum, město, prostor a uvedený program. Jde o archivní kalendářní položku; bez samostatného dobového reportu, plakátu nebo jiné nezávislé evidence není potvrzeno, že se akce uskutečnila ani že všichni uvedení účinkující skutečně vystoupili. Venue není propojeno s ID katalogu, protože přesná identita prostoru nebyla v datech ověřena. Archiv uvádí prostor pod názvem „Babylon“."
+    },
+    {
+      "id": "S2",
+      "title": "Sitňan – biografia kapely",
+      "publisher": "CS Music",
+      "url": "https://www.csmusic.cz/skup-494-sitnan",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Biografie potvrzuje, že společné koncerty Hasiaci prístroj a Sitňan v roce 2005 byly označovány jako Uhaste smäd tour 2005."
     }
   ],
   "date_claims": [
@@ -79,8 +88,10 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -124,5 +135,6 @@
         "S1"
       ]
     }
-  }
+  },
+  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu."
 }
