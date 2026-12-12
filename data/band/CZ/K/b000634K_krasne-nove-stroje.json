@@ -1,0 +1,125 @@
+{
+  "id": "b000634K",
+  "name": "Krásné nové stroje",
+  "genres": [
+    "new wave",
+    "funk",
+    "jazz rock"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/1179-krasne-nove-stroje/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Český rockový big band vznikl kolem roku 1982. Působil v Kutné Hoře, Kolíně a Praze; jeho hudba spojovala novou vlnu, funk a jazz. V roce 1988 se skupina odmlčela a od roku 1991 se vracela s přestávkami.",
+  "rok-od": 1982,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Krásné nové stroje",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/1179-krasne-nove-stroje/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí vznik kolem roku 1982, působení v Kutné Hoře, Kolíně a Praze, stylovou fúzi nové vlny, funku a jazzu a období činnosti 1982–1988 s obnovením od roku 1991."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
