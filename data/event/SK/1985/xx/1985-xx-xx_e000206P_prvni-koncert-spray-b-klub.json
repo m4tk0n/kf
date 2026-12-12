@@ -5,7 +5,7 @@
   "datum_do": "1985-xx-xx",
   "country": "SK",
   "city": "Bratislava",
-  "venue_id": null,
+  "venue_id": "v000234B",
   "band_ids": [
     "b000048S"
   ],
@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_biography",
       "notes": "Kapelní biografie uvádí koncertní debut Spray v roce 1985 na bratislavském festivalu v B klubu. Přesné datum a oficiální název festivalu nejsou uvedeny."
+    },
+    {
+      "id": "S2",
+      "title": "B klub – doložení místa",
+      "publisher": "Bandzone.cz / Spray",
+      "url": "https://bandzone.cz/spray?at=info&np=1&vc=1",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Potvrzuje B klub v Bratislavě jako místo koncertního debutu Spray v roce 1985."
     }
   ],
   "date_claims": [
@@ -67,8 +76,11 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -77,7 +89,7 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/sources": {
