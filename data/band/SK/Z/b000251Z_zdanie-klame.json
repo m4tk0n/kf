@@ -1,0 +1,132 @@
+{
+  "id": "b000251Z",
+  "name": "Zdanie klame",
+  "genres": [
+    "punk-rock'n'roll"
+  ],
+  "country": "Slovensko",
+  "city": "Senica",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrock'n'rollová kapela Zdanie Klame ze Senice. Bandzone ji uvádí v seznamu kapel se sídlem v Senici; PUNKGEN dokládá její účast na koncertě Načo Názov a Street Spirit v roce 2007. Kytarista Stenli ze Zdanie Klame později nastoupil do Street Spirit.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S60",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 17. 2. 2007 v Kolotočovu, 31. 3. 2007 v RC Tartaros, 20. 4. 2007 v Mood baru ve Smolenicích a další akce v průběhu roku 2007."
+    },
+    {
+      "id": "S1",
+      "title": "Bandzone – přehled kapel podle popularity, strana 10",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kapely/podle-popularity.html?g=45&p=10",
+      "accessed_at": "2026-12-12",
+      "type": "band_directory",
+      "notes": "Seznam uvádí „Zdanie Klame punk-rock'n'roll / Senica“ a označuje kapelu jako neaktivní."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Zdanie klame v programu společně s Načo názov a Street Spirit 20. 4. 2007."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S60"
+      ]
+    }
+  }
+}
