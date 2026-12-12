@@ -110,25 +110,25 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S55"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S55"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S55"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S55"
       ]
     },
     "/urls": {
@@ -140,13 +140,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S55"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S55"
       ]
     },
     "/rok-do": {
@@ -156,9 +156,9 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S55"
       ]
     },
     "/email": {
@@ -176,7 +176,7 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S55"
       ]
     },
     "/sources": {
@@ -186,13 +186,15 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S55"
+      ]
     },
     "/urls/bandzone": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S55"
       ]
     },
     "/urls/facebook": {
