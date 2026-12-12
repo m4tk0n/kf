@@ -599,3 +599,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Z e000359E odstraněn nesouvisející zdroj Doberských listů, který popisuje jinou akci v Dobré. Záznam FM OPEN FEST zůstává s jedním doloženým účinkujícím a bez příznaku ok, protože úplný festivalový program není doložen.
 - e000360E doplněn o Final Destiny (`b000812F`), čímž skutečný lineup podle obecní reportáže obsahuje šest kapel: Final Destiny, Mletý Standard, The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Jakoby Nic bylo pouze původně plánované a Mletý Standard je nahradil.
 - Založen venue `v000243C` „Cyklobar – Dobrá“ podle obecní pozvánky a následné reportáže. e000360E zůstává `ok`.
+
+
+### Revize eventu e000364E – Sweetsen Fest 012, Šapitó Pavlač
+
+- Vlastní archiv Mletého Standardu potvrzuje 28. 6. 2012 ve 20:00 vystoupení na scéně „Šapitó Pavlač“. Katalog Muzikus potvrzuje termín festivalu 28.–30. 6. 2012.
+- Šapitó Pavlač je zatím doloženo pouze jako název scény/tentu, nikoli jako samostatná budova nebo přesná adresa; venue_id zůstává null. Další účinkující na této scéně nejsou ověřeni, proto /band_ids není úplné a event bez ok.
