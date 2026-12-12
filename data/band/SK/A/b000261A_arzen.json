@@ -1,0 +1,132 @@
+{
+  "id": "b000261A",
+  "name": "Arzén",
+  "genres": [
+    "rock",
+    "folk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Terchová",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská rocková a folk-rocková kapela Arzén z Terchovej. Profil vznikl z koncertního archivu PUNKGEN, který uvádí Arzén na festivalu v Bytči 14. 7. 2007; městská kronika potvrzuje stejné datum, festival Rockstone Fest a účast Arzénu mezi regionálními kapelami. Další dobový zdroj identifikuje Arzén jako terchovskou formaci. Tento záznam je pravděpodobně totožný s katalogovým profilem b000185A; obě ID zatím zachovávám bez sloučení.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S60",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov v listopadu a prosinci 2007 v Novém Městě nad Váhom, Košicích, Svidníku, Púchově a Žilině."
+    },
+    {
+      "id": "S2",
+      "title": "Rockstone Fest 2007 – kronika mesta Bytča",
+      "publisher": "Mesto Bytča",
+      "url": "https://old2.bytca.sk/materials/files/kronika/kronika2007.pdf#page=86",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_chronicle",
+      "notes": "Kronika města potvrzuje konání festivalu Rockstone Fest v Bytči dne 14. 7. 2007 a uvádí Arzén mezi vystupujícími kapelami; lineup odpovídá záznamu PUNKGEN."
+    },
+    {
+      "id": "S3",
+      "title": "Terchovská formace Arzén – profil a historie",
+      "publisher": "Trnava-live.sk",
+      "url": "https://www.trnava-live.sk/2010/07/15/v-piatok-bude-zit-trnava-3-rocnikom-ekofest-u-headlinerom-festivalu-bude-cechomor/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Text označuje Arzén jako terchovskou formaci a popisuje folklorní prvky v její rockové tvorbě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S60"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S60"
+      ]
+    }
+  }
+}
