@@ -1,0 +1,134 @@
+{
+  "id": "b000474Z",
+  "name": "The Zsa Zsa Gabor's",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "AT",
+  "city": "St. Pölten",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rakouská punkrocková kapela ze St. Pöltenu. V rozhovoru člen Mots T. Sux uvádí původ kapely ve St. Pöltenu, old-school punkrockové zaměření a historii koncertování v Rakousku, Německu a České republice. PUNKGEN ji v listopadu 2017 výslovně označuje jako rakouskou kapelu; profil Beautiful Bastards potvrzuje společné vystoupení v Martině, Jablunkově, Frenštátě pod Radhoštěm, St. Pöltenu a Vídni.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Music Explosion from Austria! THE ZSA ZSA GABOR’S and SALAMI SUX",
+      "publisher": "AthensCalling.gr",
+      "url": "https://athenscalling.gr/music-explosion-from-austria-the-zsa-zsa-gabors-and-salami-sux/",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor s členem Mots T. Sux uvádí, že The Zsa Zsa Gabor's pocházejí ze St. Pöltenu v Rakousku, hrají old-school punk rock a mají zkušenosti s koncertováním v ČR, Německu a Rakousku."
+    },
+    {
+      "id": "S2",
+      "title": "ZSA ZSA GABORS kommer från Öster",
+      "publisher": "Skrutt Magazine",
+      "url": "https://www.skruttmagazine.se/zsazsagaborseng.htm",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor uvádí členy kapely, jejich předchozí působení v EXEED EXCESS a dalších skupinách a rakouské zázemí."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – koncerty 2017",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2017",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "U koncertu 10. 11. 2017 v Martině uvádí Zsa Zsa Gabor's (Rakousko) společně s Degradací a Beautiful Bastards."
+    },
+    {
+      "id": "S4",
+      "title": "Beautiful Bastards – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.sk/beautifulbastards",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Historie Beautiful Bastards potvrzuje společné koncerty s The Zsa Zsa Gabor's v listopadu a prosinci 2017, včetně koncertů v Martině, Jablunkově, Frenštátě, St. Pöltenu a Vídni."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
