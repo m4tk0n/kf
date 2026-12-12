@@ -1,0 +1,197 @@
+{
+  "id": "b000364Z",
+  "name": "Zvlášňý škola",
+  "genres": [
+    "punk rock",
+    "knajp'n'roll"
+  ],
+  "country": "Česko",
+  "city": "Kdyně",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/zvlasnyskola",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kdyňská punkrocková kapela Zvlášňý škola, která svůj styl označuje jako knajp'n'roll, vznikla 5. ledna 1992. Charakteristickým prvkem je akordeon. Zakládající sestavu tvořili Tomáš Linkeš (zpěv), Martin Anderle (harmonika), Jiří Mezník (basa), Miroslav Hranáč (kytara) a Karel Jakuš (bicí).",
+  "rok-od": 1992,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Na české záchytce I",
+      "year": 1993,
+      "type": "album"
+    },
+    {
+      "title": "Na eskymáckém pohřbu III",
+      "year": 1995,
+      "type": "album"
+    },
+    {
+      "title": "Z kola ven",
+      "year": 1997,
+      "type": "album"
+    },
+    {
+      "title": "Modrobílá",
+      "year": 1998,
+      "type": "album"
+    },
+    {
+      "title": "Správná pětka",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "Desítka",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Modrobílá",
+      "year": 2003,
+      "type": "reissue"
+    },
+    {
+      "title": "Do roka a do dne",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "Šesté slunce",
+      "year": 2013,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Zvlášňý škola“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Zvlášňý škola – profil kapely na Bandzone",
+      "publisher": "Zvlášňý škola",
+      "url": "https://bandzone.cz/zvlasnyskola?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí kdyňskou punkrockovou kapelu založenou 5. 1. 1992, styl knajp'n'roll a výrazný akordeon. Zakládající sestava Tomáš Linkeš (zpěv), Martin Anderle (harmonika), Jiří Mezník (basa), Miroslav Hranáč (kytara), Karel Jakuš (bicí). Diskografie: Na české záchytce I (1993), Na eskymáckém pohřbu (1995), Z kola ven (1997), Modrobílá (1998/2003), Správná pětka (2000), Desítka (2002), Do roka a do dne (2004), Šesté slunce (2013)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
