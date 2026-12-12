@@ -759,3 +759,16 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 
 - Ověřen kompletní lineup pěti kapel podle PUNKGEN: S.P.S., Sitňan, Hasiaci prístroj, Imunita a Good Reason. Event je součástí Uhaste smäd tour 2005 (t000005U).
 - Babylon identifikován jako historický klub v bývalém kině YMCA na Karpatské 2. Založen venue profil v000248B, propojen s eventem; koncertní záznam označen ok.
+
+
+### Kontrola a opravy eventů e000300N–e000309E
+
+- `e000300N` – Oko, Havlíčkův Brod (25. 4. 2015): plakát PUNKGENu potvrzuje osm kapel: Total Chaos, Načo Názov, Začiatok Konca, N.V.Ú., Do Řady!, Čertůf Punk, Just Wär a Angry Brigade. Data odpovídají osmi kanonickým ID.
+- `e000301N` – Sloboda Fest, Urban Spot, Banská Bystrica (28. 5. 2016): plakát potvrzuje deset kapel: Načo Názov, Dimenzia X, Leniwiec, Skampararas, Just War, The Rockefellas, True Reason, Pivnica, Hasiaci Prístroj a Paskuda. Název eventu opraven z neurčitého „a další“ na celý lineup; duplicitní date claim pro stejné datum sloučen do jednoho záznamu.
+- `e000303E` – Detonator 7, Sokolík, Frýdek-Místek (30. 6.–1. 7. 2006): oficiální plakát obsahuje přesně 25 kapel rozdělených po dnech: pátek 10 kapel (Vysoké Napětí, Proti Směru, Degradace, Operace Artaban, All Ska Pone's, E!E, Zóna A, N.V.Ú., Do Řady!, Marxova tchýně), sobota 15 kapel (Public Scandal, Werglův Pjos, Gauneři, Pilsner Oiquell, Začiatok Konca, Rozpor, Gentlemen's Club, Ska'N'Daal, Red Insect, Spínací špendlík, Hoten Toten, Aqva Silentia, Hasiaci Prístroj, Konflikt, Bulbulators). Opraveny zastaralé poznámky, date claims a zdrojové vazby na jediný kanonický zdroj S2. Zjištěna kolize ID: `b000775B` bylo současně použito pro Bulbulators i Bikkinyshop. Zachováno `b000775B` pro Bulbulators; Bikkinyshop přesunut na nové unikátní ID `b000912B`, opraveny indexy CZ/XX, odstraněny dvě duplicitní soubory Bikkinyshop. Zeměžluč nebyla na plakátu a není v lineupu.
+- `e000304E` – Melodka, Brno (10. 4. 2010): tour `t000004A` správně propojena; čtyři účinkující Aqva Silentia, Zeměžluč, Vysoké Napětí a Bumbala jsou doloženi oznámením a koncertním archivem Vysokého Napětí.
+- `e000305E` – Sokolík, Frýdek-Místek (24. 4. 2010): šest účinkujících Aqva Silentia, Neznalost Neomlouvá, Spínací špendlík, Vision Days, Vysoké Napětí a Criminal Mind. Ověřeny profily Neznalost Neomlouvá (`b000711N`) a Criminal Mind (`b000712C`); odstraněn zastaralý text, že nemají bezpečná ID, a duplicitní záznam téhož zdroje. Tour `t000004A` ponechána.
+- `e000306E` – Klub 007, Praha (17. 9. 2010): Aqva Silentia, Spínací špendlík a Družba; opraven chybný odkaz na neexistující zdroj `S2` u `tour_id` na platný `S1`. Tour `t000004A` ponechána.
+- `e000307E` – Stodola, Kladno (18. 9. 2010): Aqva Silentia, Spínací špendlík, Soukromey pozemek a Punkus Humbertos. Profil `b000713P` potvrzuje totožnost a původ kapely; odstraněna zastaralá poznámka o chybějícím ID a duplicitní zdroj se stejnou URL. Tour `t000004A` ponechána.
+- `e000308E` – Chlív, Ostrava (13. 11. 2010): sedm účinkujících Aqva Silentia, Hasiaci Prístroj, Zeměžluč, Volant, Mad Pigs, Degradace a Vysoké Napětí; stávající lineup odpovídá oznámení.
+- `e000309E` – Barrák, Ostrava (25. 9. 2020): Malomocnost prázdnoty, N.V.Ú. a Aqva Silentia; odstraněna duplicitní kopie stejného oficiálního programu a zdrojové vazby lineupu sjednoceny na S1.
