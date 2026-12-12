@@ -1,0 +1,152 @@
+{
+  "id": "b000390S",
+  "name": "ShowYourTeeth",
+  "genres": [
+    "hardcore",
+    "punk",
+    "metalcore",
+    "metal"
+  ],
+  "country": "Rakousko",
+  "city": "Vídeň",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hardcoreová/punková kapela z Rakouska, jejíž domovské město je podle Bandsintown Vídeň. Kapela uvádí působení přibližně od poloviny roku 2008; další profil ji popisuje jako pětici z Perchtoldsdorfu v Rakousku, aktivní od jara 2008. PUNKGEN ji uvádí jako rakouského účinkujícího na koncertě v Martině 28. 12. 2012.",
+  "rok-od": 2008,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí SHOWYOURTEETH (Rakúsko) v programu koncertu 28. 12. 2012 v Kocka rock pubu v Martině."
+    },
+    {
+      "id": "S2",
+      "title": "ShowYourTeeth – profil interpreta",
+      "publisher": "Bandsintown",
+      "url": "https://www.bandsintown.com/a/758431-showyourteeth",
+      "accessed_at": "2026-12-12",
+      "type": "artist_profile",
+      "notes": "Profil uvádí Vídeň, Rakousko, působení přibližně od poloviny roku 2008 a žánry hardcore, punk, metalcore a metal."
+    },
+    {
+      "id": "S3",
+      "title": "ShowYourTeeth – biografický profil",
+      "publisher": "Babysharks",
+      "url": "https://babysharks.app/artists/showyourteeth",
+      "accessed_at": "2026-12-12",
+      "type": "artist_biography",
+      "notes": "Profil uvádí pětici z Perchtoldsdorfu v Rakousku, působící od jara 2008; žánry metalcore, melodic metalcore a hardcore."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
