@@ -1,27 +1,36 @@
 {
   "id": "e000274K",
-  "name": "Koncert Načo Názov – Bar Laguna",
+  "name": "Distort and Raw – Mad Pigs / Risposta / Hippie Killer – Bar Laguna, Vranov-Lomnica",
   "datum_od": "2007-09-29",
   "datum_do": "2007-09-29",
   "country": "SK",
   "city": "Vranov - Lomnica",
   "venue_id": "v000116L",
   "band_ids": [
-    "b000069N",
-    "b000196D",
-    "b000262P"
+    "b000407M",
+    "b000791R",
+    "b000792H"
   ],
   "tour_id": null,
-  "url_plakat": null,
+  "url_plakat": "https://punkgen.sk/plagaty/madpigsrispostavt.jpg",
   "sources": [
     {
       "id": "S60",
       "title": "PUNKGEN – koncerty 2007",
       "publisher": "PUNKGEN",
       "url": "https://punkgen.sk/koncerty.php?year=2007",
-      "accessed_at": "2026-12-09",
+      "accessed_at": "2026-12-12",
       "type": "concert_archive",
-      "notes": "Archivní přehled uvádí koncerty Načo Názov v březnu, dubnu, září, listopadu a prosinci 2007; u akcí jsou uvedeny další kapely a podle dostupnosti také kluby."
+      "notes": "Archiv výslovně uvádí 29. 9. 2007 v 19:00, Vranov-Lomnica, Bar Laguna a tři kapely: Mad Pigs (CZ), Risposta (CZ), Hippie Killer."
+    },
+    {
+      "id": "S61",
+      "title": "Distort and Raw – Brno Bombing Vranov (dobový plakát)",
+      "publisher": "PUNKGEN / pořadatelé",
+      "url": "https://punkgen.sk/plagaty/madpigsrispostavt.jpg",
+      "accessed_at": "2026-12-12",
+      "type": "event_poster",
+      "notes": "Dobový plakát potvrzuje datum 29. 9. 2007, Bar Laguna ve Vranově-Lomnici a přesně tři kapely: Mad Pigs, Risposta a Hippie Killer. Uvádí Mad Pigs a Risposta jako kapely z Brna a Hippie Killer jako crust z Vranova."
     }
   ],
   "date_claims": [
@@ -29,9 +38,10 @@
       "date": "2007-09-29",
       "precision": "day",
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ],
-      "notes": "PUNKGEN uvádí Načo Názov, Deformáciu a Problém v baru Laguna; městský údaj zachován podle zápisu archivu."
+      "notes": "Datum a začátek v 19:00 potvrzuje PUNKGEN a dobový plakát."
     }
   ],
   "field_verification": {
@@ -42,43 +52,50 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/tour_id": {
@@ -86,57 +103,67 @@
       "source_ids": []
     },
     "/url_plakat": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61"
       ]
     }
   },
-  "research_notes": "PUNKGEN uvádí Načo Názov, Deformáciu a Problém v baru Laguna; městský údaj zachován podle zápisu archivu."
+  "research_notes": "Původní lineup Načo Názov / Deformácia / Problém byl chybně převzat z jiné akce 1. 12. 2007 v Žilině (Honey Bunny, event e000269K). Pro Vranov-Lomnici 29. 9. 2007 potvrzuje archiv i plakát výhradně Mad Pigs, Risposta a Hippie Killer."
 }
