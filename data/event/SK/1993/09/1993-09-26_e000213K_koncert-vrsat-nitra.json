@@ -5,7 +5,7 @@
   "datum_do": "1993-09-26",
   "country": "SK",
   "city": "Nitra",
-  "venue_id": null,
+  "venue_id": "v000238R",
   "band_ids": [
     "b000169N",
     "b000180B",
@@ -69,8 +69,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -79,7 +81,7 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/sources": {
