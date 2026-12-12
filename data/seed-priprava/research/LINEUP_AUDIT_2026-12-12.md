@@ -230,3 +230,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000267K` – Holíčstvo (3. 11. 2007); Načo Názov a Konflikt; venue `v000114H`; `ok`.
 - `e000268K` – Rock in Brno, Brno (30. 11. 2007); Načo Názov, Konflikt a Aneurysm; přesné venue není v dostupném záznamu pojmenováno; `ok`.
 - `e000269K` – Honey Bunny, Trenčín (1. 12. 2007); Načo Názov, Mladé rozlety a Punkreas; `ok`.
+
+- `e000270K` – XXX, Púchov (22. 12. 2007); Načo Názov, Ilegality, Odpad a Recidiva; `ok`.
+- `e000271K` – Piano Club, Trenčín (23. 3. 2007); Načo Názov, Konflikt a Grobiani; `ok`.
+- `e000272K` – Bunker, Prešov (24. 3. 2007); Broken Breed, Načo Názov a Deformácia. Saprophyte bylo avizováno jako křest CD, ale není potvrzeno jako skutečně vystupující, proto není v `band_ids`; `ok`.
+- `e000273K` – Piano Club, Trenčín (28. 9. 2007); Načo Názov, Zóna A, Problém 5 a No puls; `ok`.
+- `e000274K` – Bar Laguna, Vranov–Lomnica (29. 9. 2007); Načo Názov, Deformácia a Problém; zachován archivní zápis lokality; `ok`.
+- `e000275K` – Klub Lúč, Trenčín (4. 10. 2008); Načo Názov, Náhodný wískit, Street Spirit, Peter Nať a Anonym kids; rozlišen běžný přepis „Náhodný výskyt“ od stylizovaného názvu Náhodný wískit; `ok`.
+- `e000276K` – RC Naozzay, Nitra (11. 8. 2006); Načo Názov, S.N.T.! a NPK; `ok`.
+- `e000277K` – U Aničky, Hurbanovo (9. 12. 2006); Načo Názov, Sitňan a Karneval; `ok`.
+- `e000278K` – Smerr, Žilina (18. 4. 2009); Načo Názov, Rozpor a Proti srsti; `ok`.
+- `e000279K` – Hasičáreň, Stará Turá (30. 5. 2009); Načo Názov, Rozpor, Stavebný materiál, Poďme do práce a Zotrwačnosť; `ok`.
