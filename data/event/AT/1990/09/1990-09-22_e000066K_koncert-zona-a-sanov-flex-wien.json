@@ -10,7 +10,7 @@
     "b000022Z",
     "b000008S"
   ],
-  "tour_id": null,
+  "tour_id": "t000006Z",
   "sources": [
     {
       "id": "S1",
@@ -20,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 22. 9. 1990, Wien, Flex a jako hosta Šanov."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – koncertní archiv",
+      "publisher": "Zóna A (oficiální web)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv dokládá návaznost koncertů 22. 9. 1990 ve Vídni, 24. 9. ve Zvolenu a 25. 9. v Bratislavě; ve Zvolenu a Bratislavě uvádí hosty Anhrefn a Šanov."
     }
   ],
   "date_claims": [
@@ -82,8 +91,11 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/date_claims": {
       "verified": true,
@@ -125,6 +137,13 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
