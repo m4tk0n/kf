@@ -22,7 +22,7 @@
       "publisher": "Led Sezelim – oficiální kronika",
       "url": "https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/",
       "type": "band_chronicle",
-      "notes": "Kronika Led Sezelim uvádí přesné datum, místo a účinkující festivalu ŠAHUN '93 a minirockfestu v Harold Clubu Děčín; potvrzuje účast Tei Purinui a Ješitného Jolanu. Kronika uvádí také Lunch Beat, Starý dobrý cirkus, Fuck Off, Tupou partu a Velvet Canibals; v databázových vazbách jsou zatím pouze Tei Purinui a Ješitný Jolan.",
+      "notes": "Kronika Led Sezelim uvádí 18. 9. 1993 festival ŠAHUN '93 v místním kulturáku ve Starém Šachově. Jmenuje šest regionálních kapel: Lunch Beat, Starý dobrý cirkus, Tei Purinui, Fuck Off, Tupá parta a Velvet Canibals. Dále výslovně uvádí, že Led Sezelim kvůli nemoci kytaristy nevystoupili, ale vystoupil Richna s Ješitným Jolanem. Jde tedy o sedm skutečně doložených kapel; Led Sezelim do lineup nepřidávat.",
       "id": "S1",
       "accessed_at": "2026-12-09"
     },
@@ -43,7 +43,7 @@
       "source_ids": [
         "S1"
       ],
-      "notes": "Kronika uvádí také Lunch Beat, Starý dobrý cirkus, Fuck Off, Tupou partu a Velvet Canibals; v databázových vazbách jsou zatím pouze Tei Purinui a Ješitný Jolan."
+      "notes": "Kronika datuje ŠAHUN '93 na 18. 9. 1993 a výslovně jmenuje šest festivalových kapel plus vystoupení Richny s Ješitným Jolanem. Led Sezelim byli na plakátech, ale nevystoupili."
     }
   ],
   "field_verification": {
@@ -84,8 +84,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S1"
       ]
     },
     "/date_claims": {
@@ -127,7 +126,9 @@
     },
     "/venue_id": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1"
+      ]
     },
     "/tour_id": {
       "verified": true,
