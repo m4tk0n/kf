@@ -5,7 +5,7 @@
   "datum_do": "2002-09-28",
   "country": "CZ",
   "city": "Havlíčkův Brod",
-  "venue_id": null,
+  "venue_id": "v000254R",
   "band_ids": [
     "b000070A",
     "b000663P",
@@ -26,12 +26,12 @@
     },
     {
       "id": "S2",
-      "title": "Kapelní koncertní archiv",
-      "publisher": "Cecek Records",
-      "url": "https://www.cecek.com/",
+      "title": "Fousatej Hat – historie kapely",
+      "publisher": "HBHistory",
+      "url": "https://www.hbhistory.cz/fousatej-hat-havlickuv-brod-historie-kapely/",
       "accessed_at": "2026-12-12",
-      "type": "official_band_or_label_archive",
-      "notes": "Cecek Records uvádí 28. 9. 2002 v Roxoru v Havlíčkově Brodě pět kapel: Prawda, Innoxia Corpora, Status Praesents, Aqva Silentia a D.A.D."
+      "type": "local_music_history",
+      "notes": "Místní hudební historie Havlíčkova Brodu zmiňuje klub Roxor jako pozdější významné centrum koncertního života města. Nepotvrzuje konkrétní koncert 28. 9. 2002."
     }
   ],
   "date_claims": [
@@ -80,14 +80,19 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/band_ids": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
-      ]
+      ],
+      "notes": "Cecek Records uvádí 28. 9. 2002 v Roxoru v Havlíčkově Brodě; místní historie nezávisle potvrzuje Roxor jako koncertní klub ve městě. Přesná adresa je podložena samostatným katalogovým záznamem."
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Cecek Records uvádí pět kapel: Prawda (PL), Innoxia Corpora, Status Praesents, Aqva Silentia a D.A.D. Všechna jména mají přiřazené existující profily, ale konkrétní line-up a jeho úplnost jsou doloženy pouze jedním eventovým zdrojem."
     },
     "/tour_id": {
       "verified": false,
