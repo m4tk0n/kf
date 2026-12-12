@@ -14,7 +14,7 @@
     "facebook": "https://www.facebook.com/thetrousers",
     "spotify": null
   },
-  "description": "Maďarská čtyřčlenná garage-rocková a hardrocková kapela z Budapešti, kterou založil zpěvák a kytarista Zoltán Kőváry. Zdroje uvádějí začátek činnosti v letech 2005–2006; v rozhovoru z roku 2017 Kőváry vzpomíná, že po odchodu z Amber Smith v roce 2009 založil vlastní kapelu, což může označovat novou etapu projektu. V roce 2017 kapela vystoupila na oslavě 18 let Degradace v Ostravě. Hudebně vychází z garážového rocku, hard rocku a rock'n'rollu. V dubnu 2016 absolvovala společné čtyřzastávkové Monarchy Madness Tour II s Degradací a Reverend Backflash.",
+  "description": "Maďarská čtyřčlenná garage-rocková a hardrocková kapela z Budapešti, kterou založil zpěvák a kytarista Zoltán Kőváry. Zdroje uvádějí začátek činnosti v letech 2005–2006; v rozhovoru z roku 2017 Kőváry vzpomíná, že po odchodu z Amber Smith v roce 2009 založil vlastní kapelu, což může označovat novou etapu projektu. V roce 2017 kapela vystoupila na oslavě 18 let Degradace v Ostravě. Hudebně vychází z garážového rocku, hard rocku a rock'n'rollu. V dubnu 2016 absolvovala společné čtyřzastávkové Monarchy Madness Tour II s Degradací a Reverend Backflash. V říjnu 2015 se podílela na prvním třízastávkovém turné Monarchy Madness s Degradací a Reverend Backflash; na zastávkách v Bratislavě, Budapešti a Grazu vystupovaly místní podpůrné kapely.",
   "rok-od": 2005,
   "rok-do": null,
   "prvni koncert": null,
@@ -148,6 +148,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Koncertní timeline uvádí 1. 4. Sokolík, 2. 4. 15 Minut, 29. 4. Kramladen a 30. 4. Showbarlang."
+    },
+    {
+      "id": "S10",
+      "title": "Miniturnén a The Trousers",
+      "publisher": "MyMusic.hu",
+      "url": "https://mymusic.hu/20151012_miniturnen_a_the_trousers",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Dobové oznámení z 12. 10. 2015 potvrzuje třízastávkové turné Monarchy Madness: 23. 10. Bratislava/Randal Club, 24. 10. Budapest/Kuplung a 25. 10. Graz/Wakuum Club. Na všech třech zastávkách hrály Degradace, Reverend Backflash a The Trousers; místní podporu tvořili Kaktus, Baby on the Woods a Löve Icons podle jednotlivých měst."
     }
   ],
   "field_verification": {
@@ -214,7 +223,9 @@
         "S4",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9",
+        "S10"
       ]
     },
     "/rok-od": {
@@ -243,7 +254,8 @@
         "S6",
         "S7",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     }
   }
