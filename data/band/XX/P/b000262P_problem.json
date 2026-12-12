@@ -1,17 +1,19 @@
 {
   "id": "b000262P",
   "name": "Problém",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": "Martin",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/problem",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě s Načo Názov v roce 2007. Další identifikační údaje zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Hardcore-punková kapela z Martina. Podle profilu Bandzone vznikla v roce 1995 a po delší pauze obnovila činnost v roce 2006. Profil uvádí členy HORSo, Brian B, Sojana a Johny a skladby zveřejněné v roce 2016.",
+  "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov v listopadu a prosinci 2007 v Novém Městě nad Váhom, Košicích, Svidníku, Púchově a Žilině."
+    },
+    {
+      "id": "S2",
+      "title": "Problem – profil kapely na Bandzone",
+      "publisher": "Problem",
+      "url": "https://bandzone.cz/problem?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone označuje Problem jako hardcore-punkovou kapelu z Martina. Profil uvádí členy HORSo, Brian B, Sojana a Johny; historie uvádí vznik v roce 1995, po pauze obnovení v roce 2006. Skladby z roku 2016."
     }
   ],
   "field_verification": {
@@ -40,21 +51,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,13 +75,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -103,6 +114,12 @@
       "verified": true,
       "source_ids": [
         "S60"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
