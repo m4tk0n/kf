@@ -5,14 +5,14 @@
     "punk rock"
   ],
   "country": "Slovensko",
-  "city": null,
+  "city": "Šamorín",
   "urls": {
     "web": "https://www.konflikt.sk/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková kapela založená v dubnu 1990 pod názvem Azyl. V roce 1992 používala název Konflikt A a od roku 1998 vystupuje jako Konflikt. Oficiální web uvádí současné členy Jury, Kristián, Tomax a Laco a diskografii od alba Takí sme (1995).",
+  "description": "Slovenská punkrocková kapela založená v dubnu 1990 pod názvem Azyl. V roce 1992 používala název Konflikt A a od roku 1998 vystupuje jako Konflikt. Oficiální web uvádí současné členy Jury, Kristián, Tomax a Laco. Databáza slovenského punku lokalizuje kapelu do Šamorína.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": null,
@@ -114,6 +114,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_website",
       "notes": "Oficiální web uvádí slovenskou punkrockovou skupinu založenou v dubnu 1990 pod názvem Azyl; později Konflikt A a od roku 1998 Konflikt. Uvádí alba Takí sme (1995), Mea culpa (1999), No return (2001), Sapere Aude (2006), Konfliktology (2008), Somnium (2011); také EP To protect and serve (2000), DVD Konfliktology 1990–2008 a singl Mŕtva planéta 3 (2014). Aktuální členové na stránce: Jury, Kristián, Tomax, Laco."
+    },
+    {
+      "id": "S56",
+      "title": "Databáza slovenského punku – kapitola K",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-k/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Konflikt“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
     }
   ],
   "field_verification": {
@@ -141,10 +150,9 @@
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S52",
-        "S47"
+        "S56"
       ]
     },
     "/urls": {
@@ -157,7 +165,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S56"
       ]
     },
     "/rok-od": {
