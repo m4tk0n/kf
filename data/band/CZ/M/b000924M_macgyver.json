@@ -1,0 +1,317 @@
+{
+  "id": "b000924M",
+  "name": "MacGyver",
+  "genres": [
+    "punk",
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": "http://www.macgyverpunk.com",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská melodická punk/hardcore kapela navazující na brněnskou skupinu Pazi Snajper. Dobové texty ji popisují jako místní kapelu s výrazným vlivem anglického punku, která koncertovala spíše příležitostně. V roce 2012 vyšlo její album Panthalassa na vinylu. PUNKGEN ji uvádí na koncertě v Žilině 11. 10. 2008 společně s Inner Terrestrials, Turtle Fighters a Škoda reči.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2012,
+      "nazev": "Panthalassa",
+      "nosic": "LP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Benefit na ProtestFest – Mac Gyver",
+      "publisher": "Anarchistická federace",
+      "url": "https://afed.cz/text/1210/benefit-na-protestfest",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Oznámení koncertu 30. 4. 2011 v Brně uvádí místní kapelu Mac Gyver a popisuje její návaznost na anglický punk; na akci hráli také La Fraction, Thalidomide a Ilúzia."
+    },
+    {
+      "id": "S2",
+      "title": "Macgyver právě vychází na vinylu!",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=15542",
+      "accessed_at": "2026-12-12",
+      "type": "music_press_article",
+      "notes": "Článek z 27. 12. 2012 označuje Macgyver za brněnskou kapelu vzniklou na troskách Pazi Snajper a potvrzuje vydání alba Panthalassa na vinylu."
+    },
+    {
+      "id": "S3",
+      "title": "Těžká jízda temnotou: Cross Stitched Eyes",
+      "publisher": "Full Moon",
+      "url": "https://www.fullmoonzine.cz/tezka-jizda-temnotou-cross-stitched-eyes/",
+      "accessed_at": "2026-12-12",
+      "type": "music_press_article",
+      "notes": "Článek z 3. 9. 2015 popisuje MacGyver jako pokračovatele brněnských Pazi Snajper a uvádí jejich melodický punk."
+    },
+    {
+      "id": "S4",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 11. 10. 2008 v Žilině (Fancy Molock club) sestavu Inner Terrestrials (UK), Macgyver (CZ), Turtle Fighters a Škoda reči."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
