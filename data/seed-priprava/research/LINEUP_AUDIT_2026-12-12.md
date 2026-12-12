@@ -503,3 +503,12 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Rozpor The Minority versus Hrubý domáci produkt byl znovu ověřen. Darkzin (stav k 3. 10. 2024) uvádí The Minority; Festivaly.eu v následném záznamu uvádí Hrubý domáci produkt. Oficiální koncertní archiv The Minority (https://www.theminority.sk/koncerty) výslovně potvrzuje vystoupení The Minority 12. 10. 2024 ve Valašských Kloboukách. Obě kapely proto zůstávají v band_ids; nejde o vzájemně se vylučující varianty.
 - Název eventu a měsíční index rozšířeny o Hrubý domáci produkt. Aktuálně je doloženo sedm kapel: Konflikt, N.V.Ú., Načo Názov, Degradace, The Minority, Hrubý domáci produkt a Vysoké Napětí.
 - Festivaly.eu v popisu uvádí „a další interpreti“, proto nelze prohlásit úplnost programu; event zůstává bez ok.
+
+
+### Opětovná kontrola eventu e000250P – Punkáči deťom: Winter Edition 2026
+
+- Oficiální web pořadatele (https://punkacidetom.sk/koncerty/) potvrzuje 28. 2. 2026 v Smer Klubu 77 v Žilině.
+- Předkoncertní archiv Darkzin a GoOut uvádí shodně pět kapel: Načo Názov, Punk Floid, Nekultura, Štamgasti a Rumaska.
+- Video z 1. 3. 2026 (https://www.youtube.com/watch?v=ChOYABFCv8o) přímo potvrzuje vystoupení Načo Názov, Nekultura, Štamgasti a Punk Floid. Rumaska zůstává pouze v předkoncertních seznamech bez nezávislého potvrzení skutečného vystoupení.
+- Festivaly.eu a LiveMusic uvádějí navíc Driák, ale Darkzin ani GoOut jej v předkoncertním programu nemají a video jeho vystoupení nepotvrzuje. Driák proto zůstává v band_ids jako sporný účinkující, s neověřenou vazbou; doprovodný anglický text Festivaly.eu navíc kopíruje program Winter Edition 2025 (Muerti, Bratislavské Dievčatá, RROR), takže tato tři jména se do eventu nepřidávají.
+- Aktuální lineup zůstává šesti jmény, ale úplnost a skutečné vystoupení Rumasky/Driáku nejsou uzavřeny. Event bez ok.
