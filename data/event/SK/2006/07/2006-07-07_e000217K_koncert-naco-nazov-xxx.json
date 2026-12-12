@@ -1,6 +1,6 @@
 {
   "id": "e000217K",
-  "name": "Koncert Načo Názov – XXX",
+  "name": "Koncert Načo Názov, Picasso Blot, S.N.T.!, Recidiva a Fatal Error – XXX, Púchov",
   "datum_od": "2006-07-07",
   "datum_do": "2006-07-07",
   "country": "SK",
@@ -22,16 +22,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2006",
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
-      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
-    },
-    {
-      "id": "S2",
-      "title": "Koncertní archiv Punkgen – rok 2006",
-      "publisher": "Punkgen.sk",
-      "url": "https://punkgen.sk/koncerty.php?year=2006",
-      "accessed_at": "2026-12-12",
-      "type": "contemporary_punk_concert_archive",
-      "notes": "Punkgen uvádí 7. 7. 2006 v Púchově v klubu XXX kompletní pětici Načo Názov, Picasso Blot, SNT!, Recidiva a Fatal Error; všechny vazby odpovídají."
+      "notes": "Punkgen uvádí 7. 7. 2006 v Púchově v klubu XXX kompletní pětici Načo Názov, Picasso Blot, S.N.T.!, Recidiva a Fatal Error. Stejná stránka uvádí také koncert 20. 10. 2006; jde o dvě samostatné akce."
     }
   ],
   "date_claims": [
@@ -56,13 +47,13 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S35"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S35"
       ]
@@ -88,7 +79,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S35"
       ]
     },
     "/tour_id": {
@@ -96,7 +87,7 @@
       "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S35"
       ]
@@ -104,31 +95,31 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S35"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S35"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S35"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S35"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S35"
       ]
     },
     "/date_claims/0/date": {
