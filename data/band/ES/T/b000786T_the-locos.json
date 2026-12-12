@@ -1,0 +1,154 @@
+{
+  "id": "b000786T",
+  "name": "The Locos",
+  "genres": [
+    "ska-punk"
+  ],
+  "country": "Španělsko",
+  "city": "Madrid",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/The-Locos-24426698422/",
+    "spotify": null
+  },
+  "description": "Španělská ska-punková kapela založená v roce 2005 Pipi, dřívějším členem Ska-P. Účast The Locos na Punkáči deťom 2024 potvrzuje oficiální retrospektiva pořadatele; profil festivalu Mighty Sounds uvádí zemi původu, rok vzniku a žánr.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkáči deťom – oficiální retrospektiva ročníku 2024",
+      "publisher": "Punkáči deťom – organizátor",
+      "url": "https://punkaci2024.dvebe.sk/",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_archive",
+      "notes": "Oficiální retrospektiva ročníku 2024 jmenuje The Locos mezi vystupujícími kapelami."
+    },
+    {
+      "id": "S2",
+      "title": "THE LOCOS – profil kapely",
+      "publisher": "Mighty Sounds",
+      "url": "https://www.mightysounds.cz/en/kapela/the-locos",
+      "accessed_at": "2026-12-12",
+      "type": "festival_artist_profile",
+      "notes": "Profil uvádí španělský původ, vznik v roce 2005 a žánr ska/skapunk; odkazuje na oficiální facebookovou stránku kapely."
+    },
+    {
+      "id": "S3",
+      "title": "The Locos – artist entry",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/5aed651f-3103-4fee-9ec1-f21efbda4cb3",
+      "accessed_at": "2026-12-12",
+      "type": "music_database",
+      "notes": "Databázový záznam identifikuje The Locos jako španělskou skupinu z Madridu založenou v roce 2005."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
