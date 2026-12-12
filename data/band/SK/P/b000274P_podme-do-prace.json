@@ -1,0 +1,141 @@
+{
+  "id": "b000274P",
+  "name": "Poďme do práce",
+  "genres": [
+    "punk rock'n'roll"
+  ],
+  "country": "Slovensko",
+  "city": "Prešov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/podmedoprace",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrock'n'rollová kapela Poďme do práce (PDP), založená v roce 1992 v Banské Bystrici; po obnovení v roce 1997 se její základna přesunula do Prešova. V roce 1993 nahrála demo Ideál, následovala dema Nečum, lebo ti vypadnú oči (1998) a Smäd not dead (1999), album Moment prekvapenia (2004) a Doo boo boo (2007/2008).",
+  "rok-od": 1992,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S62",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov 19. 4. v Žilině, 30. 5. ve Staré Turé, 10. 10. v Púchově, 31. 10. v Turzovce a 21. 11. v Martině; u každé akce uvádí spoluúčinkující."
+    },
+    {
+      "id": "S1",
+      "title": "Poďme do práce – profil kapely na Bandzone",
+      "publisher": "Poďme do práce",
+      "url": "https://bandzone.cz/podmedoprace",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí Prešov, punk-rock'n'roll a vznik v roce 1992; uvádí také alba a dema."
+    },
+    {
+      "id": "S2",
+      "title": "FHE: Poďme do práce",
+      "publisher": "PIS.sk",
+      "url": "https://pis.sk/clanok/4722/fhe-podme_do_prace.html",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Článek uvádí vznik v roce 1992 v Banské Bystrici, první demo Ideál (1993), obnovení v Prešově roku 1997, dema 1998 a 1999 a album Moment prekvapenia (2004)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S62"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S62"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S62"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
