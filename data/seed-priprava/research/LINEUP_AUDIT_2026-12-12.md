@@ -619,3 +619,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - Datum, Sokolík a účast Mletého Standardu potvrzuje vlastní archiv kapely. Samotný název je však uveden pouze jako odhad („akce se asi jmenovala Kubův koncert rokenrol“); pole /name proto opraveno na neověřené a do názvu přidáno upozornění na nejistotu.
 - Další účinkující se nepodařilo doložit. Event zůstává bez ok.
+
+
+### Revize eventu e000375E – Punk-Rock show, U Arnošta
+
+- Označení „Arnošt“ v koncertním archivu Mletého Standardu propojeno s Hudební hospůdkou U Arnošta v areálu TJ Slezan, Těšínská, Frýdek-Místek. Založen venue profil v000244U a doplněna vazba do eventu.
+- Datum 23. 8. 2008 a účast Mletého Standardu zůstávají doloženy; další účinkující nejsou známi, proto event bez ok.
