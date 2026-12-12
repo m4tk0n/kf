@@ -496,3 +496,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - e000241P – přidán dobový článek Netky/TASR citující zakladatele festivalu; potvrzuje 23.–26. 8. 2023 a kemping Rybníky Opatovce. Duplicity zdrojů S2/S3 odstraněny; 53 identifikovaných kapel zůstává neúplných, protože pořadatel/GoOut uvádí přes 60 účinkujících.
 - e000244P – oficiální retrospektiva pořadatele potvrzuje 29.–31. 8. 2024 a doplňuje The Locos, The Skinflicks, Punk Floid a Stará Puška. Pro The Locos (b000786T) a The Skinflicks (b000787T) založeny samostatné profily; ostatní dvě kapely použily existující kanonická ID. „Gulatax“ v retrospektivě je přepis Gutalaxu, nikoli nová kapela. Zdroj končí „a další“, event zůstává bez ok.
 - e000246P – oficiální web potvrzuje termín 28.–30. 8. 2025 a Kemping Rybníky Opatovce. Denní event e000607D (30. 8. 2025) obsahoval pouze 16 kapel, které jsou všechny již v 45členném lineupu e000246P; nešlo o samostatnou akci. e000607D byl sloučen do e000246P, jeho JSON a indexová položka odstraněny, tracker označen dup->e000246P.
+
+
+### Revize eventu e000245K – Klobucké punkování 2024
+
+- Rozpor The Minority versus Hrubý domáci produkt byl znovu ověřen. Darkzin (stav k 3. 10. 2024) uvádí The Minority; Festivaly.eu v následném záznamu uvádí Hrubý domáci produkt. Oficiální koncertní archiv The Minority (https://www.theminority.sk/koncerty) výslovně potvrzuje vystoupení The Minority 12. 10. 2024 ve Valašských Kloboukách. Obě kapely proto zůstávají v band_ids; nejde o vzájemně se vylučující varianty.
+- Název eventu a měsíční index rozšířeny o Hrubý domáci produkt. Aktuálně je doloženo sedm kapel: Konflikt, N.V.Ú., Načo Názov, Degradace, The Minority, Hrubý domáci produkt a Vysoké Napětí.
+- Festivaly.eu v popisu uvádí „a další interpreti“, proto nelze prohlásit úplnost programu; event zůstává bez ok.
