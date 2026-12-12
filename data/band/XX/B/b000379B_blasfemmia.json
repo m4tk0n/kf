@@ -1,16 +1,19 @@
 {
   "id": "b000379B",
   "name": "Blasfemmia",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "metal",
+    "crossover"
+  ],
+  "country": "Slovensko",
+  "city": "Trnava",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/blasfemmia",
     "facebook": null,
     "spotify": null
   },
-  "description": "Účinkující doložený v archivním prameni pod názvem „Blasfemmia“. Identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil zachycuje pouze doloženou koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Slovenská metal-crossoverová kapela z Trnavy. Profil Bandzone potvrzuje město a žánrové zařazení; rok založení, sestava a úplná diskografie zatím nejsou v použitých pramenech ověřeny.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +29,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí Blasfemmia v programu Underground festu 8. 7. 2006 v Martině."
+    },
+    {
+      "id": "S2",
+      "title": "Blasfemmia – profil kapely na Bandzone",
+      "publisher": "Blasfemmia",
+      "url": "https://bandzone.cz/blasfemmia",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí metal-crossoverovou kapelu z Trnavy. Profil dokládá město a styl, ale neposkytuje spolehlivě ověřený rok založení, sestavu ani kompletní diskografii."
     }
   ],
   "field_verification": {
@@ -40,21 +52,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,9 +76,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -118,9 +130,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
