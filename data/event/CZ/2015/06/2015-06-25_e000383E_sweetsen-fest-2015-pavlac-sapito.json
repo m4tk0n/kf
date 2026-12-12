@@ -7,7 +7,13 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000157S",
   "band_ids": [
-    "b000334M"
+    "b000886V",
+    "b000887N",
+    "b000719H",
+    "b000882D",
+    "b000586P",
+    "b000334M",
+    "b000888J"
   ],
   "tour_id": null,
   "lineup": [
@@ -63,6 +69,15 @@
       "accessed_at": "2026-12-11",
       "type": "official_festival_program",
       "notes": "Městský archivní článek zveřejněný 11. 6. 2015 uvádí 12. ročník festivalu 24.–27. 6. 2015. Pro Pavlač Šapitó na stadionu TJ Slezan uvádí ve čtvrtek 25. 6. program: Všehomír 17:00–17:35, No Doe 17:55–18:35, Hell Paso 18:55–19:35, Die Biene Maja 20:00–20:40, Positive 21:00–21:45, Mletý Standard 22:05–22:50 a Jo Riittää! 23:10–00:00. Jde o předběžně zveřejněný program; samostatný důkaz faktického odehrání zatím není připojen."
+    },
+    {
+      "id": "S2",
+      "title": "Oficiální program – koncert / festival",
+      "publisher": "Statutární město Frýdek-Místek / NašePraha.cz",
+      "url": "https://www.frydekmistek.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_contemporary_program",
+      "notes": "Oficiální městský program uvádí kompletní sedmičku Pavlač Šapitó 25. 6. 2015: Všehomír, No Doe, Hell Paso, Die Biene Maja, Positive, Mletý Standard a Jo Riittää!."
     }
   ],
   "date_claims": [
@@ -119,13 +134,55 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/lineup": {
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
