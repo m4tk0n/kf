@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí kapelu Jediná Možnosť v programu 22. 3. 2013 v Diwadlu, Prievidza."
+    },
+    {
+      "id": "S73",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí Jedinou možnosť jako účinkující na akci 10. 2. 2007 v S klubu v Prievidzi. Archiv ŠHT na stejném datu uvádí Sitňan místo ŠHT/Jediné možnosti; rozpor je zaznamenán v eventu e000413P."
     }
   ],
   "field_verification": {
@@ -88,7 +97,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S72"
+        "S72",
+        "S73"
       ]
     }
   }
