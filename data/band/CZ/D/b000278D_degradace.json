@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Ostravská punkrock'n'rollová kapela. Podle profilu Bandzone vznikla v roce 1999 a pod názvem Degradace vystupuje od roku 2001. Petr „Sydney“ Matěj v ní podle oficiální historie Starých pušek působil deset let, než na konci roku 2010 odešel a založil Staré pušky. Degradace pokračovala v činnosti i po jeho odchodu; Český rozhlas v roce 2021 uvádí sestavu Rudee, Tommy, Alec a Rob. Neztotožňovat tuto ostravskou kapelu s jinými interprety stejného názvu bez dalšího důkazu.",
+  "description": "Ostravská punkrock'n'rollová kapela. Podle profilu Bandzone vznikla v roce 1999 a pod názvem Degradace vystupuje od roku 2001. Petr „Sydney“ Matěj v ní podle oficiální historie Starých pušek působil deset let, než na konci roku 2010 odešel a založil Staré pušky. Degradace pokračovala v činnosti i po jeho odchodu; Český rozhlas v roce 2021 uvádí sestavu Rudee, Tommy, Alec a Rob. Neztotožňovat tuto ostravskou kapelu s jinými interprety stejného názvu bez dalšího důkazu. V roce 2016 absolvovala společné čtyřzastávkové turné Monarchy Madness Tour II s rakouskými Reverend Backflash a maďarskými The Trousers; turné vedlo přes Frýdek-Místek, Olomouc, Vídeň a Budapešť.",
   "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
@@ -56,6 +56,33 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_biography",
       "notes": "Oficiální životopis Starých pušek uvádí, že Petr „Sydney“ Matěj odešel na konci roku 2010 po deseti letech ze své tehdejší kapely Degradace; Standa se s ním znal z dřívějšího hostování v Degradaci."
+    },
+    {
+      "id": "S6",
+      "title": "THE TROUSERS – Ismét külföldi utakon a garázs rock formáció",
+      "publisher": "Felvidéki ROCK",
+      "url": "https://felvidekirockmagazin.blog.hu/page/40?layout=5&token=635292edd0444c9e44d76ec8ac46ab3b",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Dobové oznámení potvrzuje společné turné s Degradací a The Trousers v dubnu 2016 a čtyři zastávky ve Frýdku-Místku, Olomouci, Vídni a Budapešti."
+    },
+    {
+      "id": "S7",
+      "title": "Nézd meg a The Trousers monarchiás turnévideóját!",
+      "publisher": "Shock!",
+      "url": "https://www.shockmagazin.hu/hirek/nezd-meg-a-the-trousers-monarchias-turnevidejat",
+      "accessed_at": "2026-12-12",
+      "type": "tour_report",
+      "notes": "Report potvrzuje Monarchy Madness Tour II, tři kapely a čtyři zastávky v dubnu 2016."
+    },
+    {
+      "id": "S8",
+      "title": "Reverend Backflash – setlist and gig timeline",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlist/reverend-backflash/2016/kramladen-vienna-austria-734d3695.html",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Koncertní timeline uvádí 1. 4. Sokolík, 2. 4. 15 Minut, 29. 4. Kramladen a 30. 4. Showbarlang."
     }
   ],
   "field_verification": {
@@ -102,7 +129,9 @@
       "source_ids": [
         "S63",
         "S64",
-        "S65"
+        "S65",
+        "S66",
+        "S67"
       ]
     },
     "/rok-od": {
@@ -144,7 +173,10 @@
         "S62",
         "S63",
         "S64",
-        "S65"
+        "S65",
+        "S6",
+        "S7",
+        "S8"
       ]
     }
   }
