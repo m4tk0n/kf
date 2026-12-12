@@ -1,0 +1,170 @@
+{
+  "id": "b000229Y",
+  "name": "Ybca",
+  "genres": [
+    "rock'n'roll",
+    "punk rock",
+    "metal"
+  ],
+  "country": "Česko",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/ybca",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká brněnská kapela YBCA, rock'n'rollově laděná skupina s příměsí metalu. Rozhovor uvádí vznik jako studentské zábavy v roce 1993; Bandzone ji popisuje jako brněnskou „loupežnickou bandu“. Debutové album Loupežníci vyšlo v roce 2019 po přibližně dvaceti letech existence.",
+  "rok-od": 1993,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S1",
+      "title": "YBCA – profil kapely na Bandzone",
+      "publisher": "YBCA",
+      "url": "https://bandzone.cz/ybca",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil označuje YBCA jako brněnskou kapelu a popisuje její rock'n'rollový zvuk s příměsí metalu."
+    },
+    {
+      "id": "S2",
+      "title": "Loupežníci přepadli Rockpalace – rozhovor s YBCA",
+      "publisher": "Rockpalace",
+      "url": "https://www.rockpalace.cz/rozhovory/loupeznici-prepadli-rockpalace",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor uvádí, že YBCA vznikla jako studentská zábava v roce 1993."
+    },
+    {
+      "id": "S3",
+      "title": "YBCA – Loupežníci (2019)",
+      "publisher": "Sahaweb",
+      "url": "https://sahaweb.cz/ybca-loupeznici/",
+      "accessed_at": "2026-12-12",
+      "type": "album_review",
+      "notes": "Text zmiňuje debutovou desku Loupežníci z roku 2019 a přibližně dvacetiletou existenci kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
