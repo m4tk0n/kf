@@ -11,7 +11,9 @@
     "b000361K",
     "b000208I",
     "b000516B",
-    "b000212N"
+    "b000212N",
+    "b000452B",
+    "b000575T"
   ],
   "tour_id": null,
   "sources": [
@@ -35,7 +37,7 @@
       "notes": "Datum a místo podle dobového oznámení nebo koncertního archivu."
     }
   ],
-  "notes": "Archiv Výstrahy uvádí festival Happy Punk a kompletní program. V band_ids jsou propojeny pouze kapely s již ověřeným katalogovým ID; Barb Wire Dolls, The Wilderness a Analical destroy zatím zůstávají bez katalogového ID. Venue zatím není propojeno s katalogovým ID.",
+  "notes": "Archiv Výstrahy uvádí festival Happy Punk a kompletní program. V band_ids jsou propojeny pouze kapely s již ověřeným katalogovým ID; Barb Wire Dolls, The Wilderness a Analical destroy zatím zůstávají bez katalogového ID. Venue zatím není propojeno s katalogovým ID. Doplněny existující katalogové profily všech dalších účinkujících, jejichž identita byla ověřena samostatnými prameny.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -122,6 +124,18 @@
       ]
     },
     "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/6": {
       "verified": true,
       "source_ids": [
         "S1"
