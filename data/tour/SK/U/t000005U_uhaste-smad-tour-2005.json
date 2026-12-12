@@ -1,0 +1,151 @@
+{
+  "id": "t000005U",
+  "name": "Uhaste smäd tour 2005",
+  "country": "SK",
+  "year": 2005,
+  "start_date": "2005-02-21",
+  "end_date": "2005-11-25",
+  "band_ids": [
+    "b000164H",
+    "b000270S",
+    "b000817V"
+  ],
+  "event_ids": [
+    "e000412Z",
+    "e000402H",
+    "e000403E",
+    "e000396H",
+    "e000404N",
+    "e000405A",
+    "e000406Z",
+    "e000407S",
+    "e000408N",
+    "e000409L",
+    "e000410P",
+    "e000411R",
+    "e000397E"
+  ],
+  "description": "Série společných koncertů slovenských punkových kapel Hasiaci prístroj a Sitňan v roce 2005, označovaná jako Uhaste smäd tour 2005. Podle biografie Sitňanu se jednalo o společnou koncertní sérii; biografie Verejné Bezpečnosti výslovně potvrzuje její účast. V katalogu je nyní propojeno 13 doložených zastávek od února do listopadu 2005; další zastávky mohou být dosud nedohledané. Jednotlivé akce měly vlastní hosty a předkapely.",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sitňan – biografia kapely",
+      "publisher": "CS Music",
+      "url": "https://www.csmusic.cz/skup-494-sitnan",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Biografie uvádí, že Hasiaci prístroj a Sitňan absolvovali v roce 2005 sérii společných koncertů označenou Uhaste smäd tour 2005."
+    },
+    {
+      "id": "S2",
+      "title": "Verejná Bezpečnosť – O kapele",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/psvb?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Vlastní biografie Verejné Bezpečnosti výslovně uvádí účast kapely na Uhaste smäd Tour 2005."
+    },
+    {
+      "id": "S3",
+      "title": "Koncerty 2005 – archiv",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový archiv dokládá řadu společných koncertů Hasiaci prístroj a Sitňan v březnu až květnu 2005 a také 25. 11. 2005."
+    },
+    {
+      "id": "S4",
+      "title": "Poprad – Uhaste smäd tour",
+      "publisher": "Real Enemy",
+      "url": "https://knihovna.skinhead.cz/real_enemy/re_3.pdf#page=6",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_concert_report",
+      "notes": "Dobový report z 12. 3. 2005 výslovně označuje popradský koncert Hasiaci prístroj a Sitňan za součást Uhaste smäd tour."
+    },
+    {
+      "id": "S5",
+      "title": "Koncerty – ŠHT",
+      "publisher": "ŠHT – oficiální archiv",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_archive",
+      "notes": "Oficiální archiv ŠHT potvrzuje některé společné termíny Hasiaci prístroj a Sitňan v roce 2005, včetně 21. 2. a 15. 4."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/start_date": {
+      "verified": false,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    "/end_date": {
+      "verified": false,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/event_ids": {
+      "verified": false,
+      "source_ids": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
