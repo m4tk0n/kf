@@ -7,7 +7,9 @@
   "city": "Frenštát pod Radhoštěm",
   "venue_id": "v000146H",
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000618Z",
+    "b000619S"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -86,6 +88,18 @@
     "/url_plakat": {
       "verified": false,
       "source_ids": []
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
   "notes": "Jubilejní desátý koncert kapely v restauraci Lubina. Spoluúčinkující Zatracená generace, Spiritus, Myšlenková Křeč a Crooked Beats. Ostatní kapely zatím nejsou propojeny s katalogovými ID, dokud nebude ověřena jejich identita."
