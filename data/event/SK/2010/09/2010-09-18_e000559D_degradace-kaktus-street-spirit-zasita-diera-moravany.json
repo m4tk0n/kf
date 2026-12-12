@@ -1,0 +1,178 @@
+{
+  "id": "e000559D",
+  "name": "Degradace / Kaktus / Street Spirit / Zašitá diera / Comedya – Moravany nad Váhom",
+  "datum_od": "2010-09-18",
+  "datum_do": "2010-09-18",
+  "country": "SK",
+  "city": "Moravany nad Váhom",
+  "venue_id": null,
+  "band_ids": [
+    "b000278D",
+    "b000287K",
+    "b000250S",
+    "b000291Z"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv The Fialky uvádí 18. 9. 2010 Moravany nad Váhom a spoluúčinkující Degradaci, Kaktus, Street Spirit, Comedya a Zašitou dieru."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-09-18",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum 18. 9. 2010 uvedené v archivu The Fialky."
+    }
+  ],
+  "notes": "Retrospektivní archiv The Fialky uvádí Degradaci, Kaktus, Street Spirit, Comedya a Zašitú dieru v Moravanoch nad Váhom. Přesné venue není uvedeno; Comedya zatím nemá bezpečně identifikovaný profil.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
