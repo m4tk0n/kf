@@ -1,0 +1,137 @@
+{
+  "id": "b000707G",
+  "name": "Gutalax",
+  "genres": [
+    "goregrind"
+  ],
+  "country": "CZ",
+  "city": "Křemže",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká goregrindová skupina z Křemže založená v roce 2009. Vystoupila na festivalu Punkáči deťom 2024.",
+  "rok-od": 2009,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Gutalax",
+      "publisher": "MetalGate Czech Death Fest",
+      "url": "https://arch.czechdeathfest.cz/archiv11/cs/k-gutalax.php",
+      "accessed_at": "2026-12-12",
+      "type": "festival_band_biography",
+      "notes": "Uvádí původ v Křemži, vznik začátkem roku 2009 a grind-rock'n'rollový styl."
+    },
+    {
+      "id": "S2",
+      "title": "Gutalax",
+      "publisher": "Encyclopaedia Metallum – The Metal Archives",
+      "url": "https://www.metal-archives.com/bands/gutalax",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Potvrzuje původ Křemže, rok vzniku 2009 a goregrindový žánr."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
