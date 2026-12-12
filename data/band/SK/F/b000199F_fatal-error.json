@@ -1,0 +1,165 @@
+{
+  "id": "b000199F",
+  "name": "Fatal Error",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Holíč",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/errorholic",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela z Holíče, založená v roce 2004 pod původním názvem U.V.N. Později působila jako Fatal Error a v roce 2006 ukončila činnost. Bandzone uvádí album Nikto nič netuší a demo Unter Vogel Nachmitag.",
+  "rok-od": 2004,
+  "rok-do": 2006,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Unter Vogel Nachmitag",
+      "year": null,
+      "type": "demo"
+    },
+    {
+      "title": "Nikto nič netuší",
+      "year": null,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    },
+    {
+      "id": "S2",
+      "title": "Error (Holíč) / Fatal Error – profil kapely na Bandzone",
+      "publisher": "Error (Holíč)",
+      "url": "https://bandzone.cz/errorholic",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkrockovou kapelu z Holíče, založenou v roce 2004 pod názvem U.V.N., později působící jako Fatal Error. V roce 2006 ukončila činnost. Nahrávky zahrnují album Nikto nič netuší a demo Unter Vogel Nachmitag; profil zveřejňuje také skladby z roku 2008."
+    },
+    {
+      "id": "S3",
+      "title": "Editor kapely Fatal Error – Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/errorholic",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil identifikuje kapelu z Holíče, vznik 2004 pod názvem U.V.N., pozdější název Fatal Error a ukončení činnosti v roce 2006."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S35",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
