@@ -1,0 +1,144 @@
+{
+  "id": "b000318N",
+  "name": "N.V.Ú.",
+  "genres": [
+    "punk"
+  ],
+  "country": "Česko",
+  "city": "Hradec Králové",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/nvu",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punková kapela N.V.Ú. z Hradce Králové. Její kořeny sahají k novovlnné skupině Kmitací Adapter; název N.V.Ú. používá od roku 1988. Kapela vznikla z prostředí hradecké punkové scény a vydala mimo jiné alba 14 dní (1994), A v noci je tma… (1996), Čáry, máry, fuck (1998), Vzorek bez ceny (2004) a Nikdy nebo navždy (2009).",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S75",
+      "title": "PUNKGEN – koncerty 2015",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2015",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu N.V.Ú. v programu 25. 4. 2015 v klubu Oko, Havlíčkův Brod."
+    },
+    {
+      "id": "S77",
+      "title": "PUNKGEN – koncerty 2018; XII. Punk Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 24. 2. 2018 od 16:00 v Hale Bodus v Havlíčkově Brodě program Purgen, High Society, Rozpor, Načo Názov, Rúbanisko, N.V.Ú., Do Řady!, P.S., Čertůf Punk, Just War, RV-4, Zputnik a T.D.O. Dobový plakát XII. Punk Fest potvrzuje datum, čas, místo a program. Přímý soubor plakátu: https://punkgen.sk/plagaty/punkfest12.jpg."
+    },
+    {
+      "id": "S1",
+      "title": "N.V.Ú. – profil kapely na Bandzone",
+      "publisher": "N.V.Ú.",
+      "url": "https://bandzone.cz/nvu",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Bandzone uvádí punkrockovou kapelu z Hradce Králové a její dlouhou koncertní historii."
+    },
+    {
+      "id": "S2",
+      "title": "N.V.Ú. – oficiální profil Obscene Extreme",
+      "publisher": "Obscene Extreme",
+      "url": "https://obsceneextreme.cz/cs/bands/detail/id/nvu/2019",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Profil uvádí českou kapelu s kořeny v roce 1986 a podrobnou historii názvů Manichinace, Kmitací Adapter a N.V.Ú.; současný název vznikl v roce 1988."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S75",
+        "S77"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
