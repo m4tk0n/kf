@@ -9,7 +9,8 @@
   "band_ids": [
     "b000070A",
     "b000587T",
-    "b000411K"
+    "b000411K",
+    "b000080T"
   ],
   "tour_id": null,
   "sources": [
@@ -21,6 +22,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv uvádí 2003-08-08, hřiště Kunčice, Čermná u Letohradu. Účinkující dle archivu: Aqva Silentia, Kohout plaší smrt, Tass a další."
+    },
+    {
+      "id": "S2",
+      "title": "Report z třetího Kunčického Kraválu",
+      "publisher": "Němá barikáda / Czechcore",
+      "url": "https://nemabarikada.czechcore.cz/archiv3.html",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_event_report",
+      "notes": "Dobový report z třetího Kunčického Kraválu na fotbalovém hřišti v Kunčicích jmenuje 11 účinkujících: Nakopnu Tě Bruce Lí, Promítací Kabina, Hibakusha, Abruptly Dissection, Němá Barikáda, Kohout plaší smrt, Tass, Totální nasazení, The Klemone's, P.V.A. a Aqva Silentia. Report popisuje skutečně odehraná vystoupení; uvádí také, že Cerebral Turbulency nedorazili a byli nahrazeni Abruptly Dissection."
     }
   ],
   "date_claims": [
@@ -49,8 +59,10 @@
     "/band_ids": {
       "verified": false,
       "source_ids": [
-        "S1"
-      ]
+        "S1",
+        "S2"
+      ],
+      "notes": "Dobový report S2 rozšiřuje lineup z původních tří na 11 skutečně vystupujících kapel. Do band_ids byly doplněny čtyři bezpečně identifikované existující profily (Aqva Silentia, Tass, Kohout plaší smrt, Totální nasazení). Profily Nakopnu Tě Bruce Lí, Promítací Kabina, Hibakusha, Abruptly Dissection, Němá Barikáda, The Klemone's a P.V.A. je nutné dohledat/založit a zkontrolovat proti duplicitám; lineup proto zatím není kompletně propojen."
     },
     "/band_ids/1": {
       "verified": true,
@@ -65,5 +77,5 @@
       ]
     }
   },
-  "notes": "Archiv Totálního nasazení uvádí 8. 8. 2003 na hřišti v Kunčicích Kravál fest No. 3 a jmenuje Aqva Silentia, Kohout plaší smrt, Tass a další. Tři propojené kapely jsou doloženy; další účinkující zůstávají neidentifikovaní a lineup není úplný."
+  "notes": "Dobový report třetího Kunčického Kraválu uvádí 11 skutečně vystupujících: Nakopnu Tě Bruce Lí, Promítací Kabina, Hibakusha, Abruptly Dissection, Němá Barikáda, Kohout plaší smrt, Tass, Totální nasazení, The Klemone's, P.V.A. a Aqva Silentia. Cerebral Turbulency nedorazili; Abruptly Dissection byli narychlo sehnanou náhradou. V band_ids jsou zatím pouze bezpečně identifikované kanonické profily čtyř kapel. Neoznačovat ok, dokud nebudou zbývající kapely identifikovány a propojeny."
 }
