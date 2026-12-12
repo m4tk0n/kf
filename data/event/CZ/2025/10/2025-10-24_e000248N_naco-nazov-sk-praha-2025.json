@@ -31,6 +31,15 @@
       "accessed_at": "2026-12-12",
       "type": "event_archive",
       "notes": "Archiv akce potvrzuje přesné datum 24. 10. 2025, Modrou Vopici v Praze a kompletní čtveřici účinkujících: Načo Názov, Vysoké Napětí, Poslední Tažení a Výblitek."
+    },
+    {
+      "id": "S2",
+      "title": "Načo Názov (SK) – Praha 2025",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/naco-nazov-sk-praha-2025/",
+      "accessed_at": "2026-12-12",
+      "type": "event_listing",
+      "notes": "Potvrzuje kompletní lineup Načo Názov, Vysoké Napětí, Poslední Tažení a Výblitek; začátek 19:00 v Modré Vopici."
     }
   ],
   "date_claims": [
@@ -40,7 +49,7 @@
       "source_ids": [
         "S51"
       ],
-      "notes": "Festivaly.eu uvádí interval 24. 10. 2025 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Darkzin uvádí Načo Názov v programu akce."
+      "notes": "Darkzin potvrzuje 24. 10. 2025, Modrou Vopici v Praze, začátek 19:00 a všechny čtyři účinkující."
     }
   ],
   "field_verification": {
@@ -55,15 +64,17 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S51"
+        "S1",
+        "S2"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S51"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
@@ -87,24 +98,25 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": [
-        "S51"
-      ]
+      "verified": true,
+      "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S51"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
@@ -135,18 +147,21 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     }
