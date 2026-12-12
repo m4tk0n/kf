@@ -7,7 +7,8 @@
   "city": "Bratislava",
   "venue_id": "v000065D",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000654K"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1986-09-xx, Bratislava, Dom ROH. Hosté Kern; archiv uvádí pouze září 1986."
+    },
+    {
+      "id": "S2",
+      "title": "Historie",
+      "publisher": "Kern – oficiální web",
+      "url": "https://kernrock.cz/historie",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Potvrzuje identitu brněnské skupiny Kern a její aktivní koncertní činnost v roce 1986."
     }
   ],
   "date_claims": [
@@ -75,13 +85,15 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -128,6 +140,13 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
