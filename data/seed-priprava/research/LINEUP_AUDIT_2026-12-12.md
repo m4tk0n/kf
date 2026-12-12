@@ -838,3 +838,11 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Název eventu a měsíční index byly opraveny na Punk Picnic 10. Do `band_ids` bylo doplněno Totální nasazení (`b000080T`); O.A.M.V.Z. je potvrzeným účinkujícím, ale jeho kanonická identita a profil zatím nebyly bezpečně ověřeny, proto zůstává bez ID a event bez `ok`.
 - Venue Národní dům je doloženo dobovým programem a oficiálním profilem KulturaFM/VisitFM, který uvádí adresu Palackého 134. Doplněna adresa a zdroje do profilu venue.
 - Zdroje: https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-2-2006.pdf#page=10 ; https://totaci.cz/koncerty ; https://www.visitfm.cz/cz/subjekt/narodni-dum-617 ; https://www.kulturafm.cz/kontakty/kulturafm/historie .
+
+
+### Revize eventu e000326E – Simona fest, hospoda Na Pasekách (20. 10. 2006)
+
+- Oficiální koncertní archiv Totálního nasazení uvádí 20. 10. 2006, hospodu Na Pasekách ve Frýdlantu nad Ostravicí a čtyři účinkující: Aqva Silentia, Proti směru, Degradace a Public Scandall. Všechna čtyři jména odpovídají existujícím kanonickým profilům v katalogu.
+- V této rešerši nebyl nalezen nezávislý dobový program ani druhý koncertní archiv potvrzující konkrétní akci. Účast i úplnost line-upu proto zatím stojí na jediném prameni. Identita venue a její přesná adresa rovněž nejsou nezávisle doloženy.
+- V eventu bylo opraveno nadhodnocené `verified: true` u `/band_ids` a `/venue_id`; obě pole jsou nyní otevřená. Záznam nesmí být označen `ok`.
+- Zdroj: https://totaci.cz/koncerty .
