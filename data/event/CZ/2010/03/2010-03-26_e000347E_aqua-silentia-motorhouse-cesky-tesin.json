@@ -7,7 +7,10 @@
   "city": "Český Těšín",
   "venue_id": "v000160M",
   "band_ids": [
-    "b000070A"
+    "b000773R",
+    "b000070A",
+    "b000796E",
+    "b000797P"
   ],
   "tour_id": null,
   "sources": [
@@ -28,6 +31,15 @@
       "accessed_at": "2026-12-11",
       "type": "concert_poster",
       "notes": "Plakát uvádí 26. 3. 2010 od 18:00, Český Těšín, klub Motorhouse a line-up. Název kapely je zapsán jako Aqua Silentia."
+    },
+    {
+      "id": "S3",
+      "title": "Lineup – koncertní archiv / dobový plakát",
+      "publisher": "Punkgen",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive_or_poster",
+      "notes": "Punkgen a dobový plakát uvádějí 26. 3. 2010 v Českém Těšíně v Motorhouse kompletní čtveřici Red Insect, Aqua Silentia, Estar Alerta a Papa Furat La Muerte. Zdroje dokládají program, nikoli následným reportem uskutečnění."
     }
   ],
   "date_claims": [
@@ -71,10 +83,33 @@
       ]
     },
     "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
