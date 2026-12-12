@@ -1,22 +1,31 @@
 {
   "id": "b000376N",
   "name": "Nulove spojenie",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "street punk",
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": "Martin",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Účinkující doložený v archivním prameni pod názvem „Nulove spojenie“. Identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil zachycuje pouze doloženou koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Slovenská street-punková kapela z Martina, doložená dobovým rozhovorem ve fanzinu Real Enemy č. 2. V roce 2004 měla šest členů, dvě kytary, basu, bicí a dva zpěváky. Rozhovor popisuje změny sestavy: Mišo dříve hrál na bicí, Juraj na kytaru a Peťo na basu; později se přidali Aďo (kytara) a Ringo (bicí). Kapela vydala debutové CD Nezmyselné veci.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Nezmyselné veci",
+      "year": 2004,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +35,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí Nulové spojenie v programu Underground festu 8. 7. 2006 v Martině; festivalový archiv Last.fm potvrzuje variantu názvu Nulove spojenie."
+    },
+    {
+      "id": "S2",
+      "title": "Real Enemy č. 2 – rozhovor s Nulovým Spojením",
+      "publisher": "Real Enemy",
+      "url": "https://knihovna.skinhead.cz/real_enemy/re_2.pdf#page=13",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_fanzine_interview",
+      "notes": "Dobový rozhovor ve fanzinu Real Enemy č. 2, str. 13, identifikuje Nulové Spojenie jako street-punkovou kapelu z Martina se šesti členy, dvěma zpěvy, dvěma kytarami, basou a bicími. Uvádí změny sestavy: Mišo dříve hrál na bicí, Juraj na kytaru, Peťo na basu; později přibyli Aďo (kytara) a Ringo (bicí). Zmiňuje debutové CD Nezmyselné veci."
     }
   ],
   "field_verification": {
@@ -40,21 +58,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,9 +82,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -100,9 +118,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
