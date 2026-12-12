@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Martinská punk-rocková kapela založená v roce 2002. Zakládajícími členy byli zpěvák a kytarista Martin Vantúch a bubeník Miroslav Liška; Pavol Majerčák se připojil v roce 2002 a baskytarista Ján Čižniar v roce 2004. Dostupné profily uvádějí alba H.CH. (2004), Ľudia vedia lietať (2006), Inou cestou (2009) a 4 (2011). PUNKGEN dokládá její vystoupení v Žilině v prosinci 2006.",
+  "description": "Martinská punk-rocková kapela založená v roce 2002. Zakládajícími členy byli zpěvák a kytarista Martin Vantúch a bubeník Miroslav Liška; Pavol Majerčák se připojil v roce 2002 a baskytarista Ján Čižniar v roce 2004. Dostupné profily uvádějí alba H.CH. (2004), Ľudia vedia lietať (2006), Inou cestou (rok vydání se v pramenech rozchází: 2008 podle Hudba.sk, 2009 podle CSMUSIC) a 4 (2011). PUNKGEN dokládá její vystoupení v Žilině v prosinci 2006.",
   "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": null,
@@ -30,11 +30,6 @@
       "nosic": null
     },
     {
-      "rok": 2009,
-      "nazev": "Inou cestou",
-      "nosic": null
-    },
-    {
       "rok": 2011,
       "nazev": "4",
       "nosic": null
@@ -48,7 +43,7 @@
       "url": "https://www.csmusic.sk/skup-637-horska-chata",
       "accessed_at": "2026-12-12",
       "type": "band_profile",
-      "notes": "Profil uvádí slovenskou punk-rockovou kapelu z Martina, vznik v roce 2002, zakládající členy, personální vývoj a diskografii."
+      "notes": "Profil uvádí slovenskou punk-rockovou kapelu z Martina, vznik v roce 2002, zakládající členy, personální vývoj a diskografii; Inou cestou uvádí s rokem 2009."
     },
     {
       "id": "S2",
@@ -57,7 +52,7 @@
       "url": "https://hudba.zoznam.sk/horska-chata/",
       "accessed_at": "2026-12-12",
       "type": "band_profile",
-      "notes": "Profil potvrzuje Martin, Slovensko, členy kapely, vznik v roce 2002 a rockové/alternativně-rockové žánrové zařazení."
+      "notes": "Profil potvrzuje Martin, Slovensko, členy kapely, vznik v roce 2002 a rockové/alternativně-rockové žánrové zařazení; Inou cestou uvádí s rokem 2008."
     },
     {
       "id": "S3",
@@ -161,7 +156,8 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
@@ -207,22 +203,6 @@
       ]
     },
     "/diskografie/1/nosic": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/diskografie/2/rok": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/2/nazev": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/2/nosic": {
       "verified": false,
       "source_ids": []
     },
@@ -325,6 +305,18 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   }
 }
