@@ -7,7 +7,8 @@
   "city": "Litvínov",
   "venue_id": null,
   "band_ids": [
-    "b000341S"
+    "b000341S",
+    "b000452B"
   ],
   "tour_id": null,
   "sources": [
@@ -31,7 +32,7 @@
       "notes": "Datum a místo podle dobového oznámení nebo koncertního archivu."
     }
   ],
-  "notes": "Ponorka oznámila koncert s Barb Wire Dolls, Nick Cash a Spínacím špendlíkem. Barb Wire Dolls a Nick Cash nejsou v tomto záznamu vedeny jako katalogové kapely. Venue zatím není propojeno s katalogovým ID.",
+  "notes": "Ponorka oznámila koncert s Barb Wire Dolls, Nick Cash a Spínacím špendlíkem. Barb Wire Dolls a Nick Cash nejsou v tomto záznamu vedeny jako katalogové kapely. Venue zatím není propojeno s katalogovým ID. Doplněny existující katalogové profily všech dalších účinkujících, jejichž identita byla ověřena samostatnými prameny.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -94,6 +95,12 @@
       ]
     },
     "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1"
