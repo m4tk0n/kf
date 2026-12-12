@@ -1,16 +1,20 @@
 {
   "id": "b000211M",
   "name": "Mr. Dynaboom",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "crossover",
+    "hardcore",
+    "metalcore"
+  ],
+  "country": "Česko",
+  "city": "Žabčice",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Kapela Mr. DynaBoom je v hudební databázi Muzimax zařazena ke crossoveru, hardcoru a metalcoru a lokalizována do Žabčic v Jihomoravském kraji.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +30,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "Mr. DynaBoom – profil v databázi Muzimax",
+      "publisher": "Muzimax",
+      "url": "https://www.muzimax.cz/hudebni-databaze/mr-dynaboom-1390.html",
+      "accessed_at": "2026-12-12",
+      "type": "music_reference_profile",
+      "notes": "Databáze uvádí Mr. DynaBoom jako kapelu z Žabčic v Jihomoravském kraji, Česká republika, se žánry crossover, hardcore a metalcore."
     }
   ],
   "field_verification": {
@@ -40,21 +53,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,9 +77,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-od": {
