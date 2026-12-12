@@ -672,3 +672,17 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - Znovu ověřen dobový report PUNKGEN: skutečně vystoupili Hasiaci prístroj, australské Ramonettes a S.P.S. Ramonettes již mají ověřený kanonický profil b000373R; odstraněna zastaralá poznámka, že profil chybí.
 - Punkreas byli pouze v kalendářové pozvánce, ale podle reportu z Moldavy nedorazili. Nejsou proto v band_ids. Lineup tří skutečných účinkujících je kompletní; event označen ok.
+
+
+## Navazující kontrola eventů e000244P a e000251K–e000259K
+
+- `e000244P` – Punkáči deťom 2024: 23 různých kapelních ID, všech 23 profilů existuje. Darkzin i oficiální retrospektiva pořadatele uvádějí „a další“, proto úplnost lineupů není prokázána a event zůstává bez `ok`. Oficiální retrospektiva potvrzuje 29.–31. 8. 2024, Kemping Rybníky Opatovce; „Gulatax“ je přepis Gutalaxu (https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2024/; https://punkaci2024.dvebe.sk/).
+- `e000251K` – Napoleon, Zlaté Moravce (16. 7. 2005): potvrzeny Načo Názov a Stres; odstraněna druhá kopie téhož zdroje, název eventu a index doplněny o oba účinkující.
+- `e000254P` – Punkrock Night, Stoun, Frýdek-Místek (1. 5. 2009): čtyři účinkující Načo Názov, MadFalls, NSOS a Criminal Collection potvrzuje městský zpravodaj; odstraněn duplicitní záznam téhož zdroje a opraveny zdrojové vazby pro `band_ids`.
+- `e000255K` – XXX club, Púchov (26. 12. 2009): pět kapel Načo Názov, Ilegality, Odpad, Vysoké Napětí a Fight4life potvrzuje PUNKGEN; odstraněn duplicitní zdroj, název eventu a index sjednoceny na celý lineup.
+- `e000256K` – RC Tartaros, Banská Bystrica (12. 2. 2005): potvrzeny Načo Názov, S.N.T.!, No a čo? a Minimálna trvanlivosť; odstraněn duplicitní zdroj a opraveny vazby zdrojů.
+- `e000257K` – Béčko, Trebišov (15. 4. 2005): potvrzeny Načo Názov a S.N.T.; odstraněn duplicitní zdroj a opraveny vazby zdrojů.
+- `e000258K` – Collosseum, Košice (2. 5. 2009): potvrzeny Rozpor a Načo Názov; odstraněn duplicitní zdroj a opraveny vazby zdrojů.
+- `e000259K` – Kolotočovo, Liptovský Mikuláš (17. 2. 2007): potvrzeny Antipatia, Dies irae, Načo Názov, Ilúzia a Godnoise; odstraněn duplicitní zdroj a opraveny vazby zdrojů.
+
+U eventů `e000251K` a `e000254P`–`e000259K` odpovídají současná ID všem jmenovaným účinkujícím v příslušném archivním programu. Názvy eventů a měsíční indexy byly sjednoceny; žádná nová kapela nebyla vytvořena bez potřeby.
