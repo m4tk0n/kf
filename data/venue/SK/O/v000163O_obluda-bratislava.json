@@ -1,13 +1,13 @@
 {
   "id": "v000163O",
-  "name": "Klub Obluda",
+  "name": "Obluda",
   "country": "SK",
   "city": "Bratislava",
   "address": {
     "street": null,
     "number": null
   },
-  "description": "Bratislavský klub uváděný také jako Obluda nebo Intergalaktická Obluda Klub; přesná adresa není doložena.",
+  "description": "Bratislavský klub Obluda, uváděný také jako Klub Obluda, Intergalaktická Obluda Klub a v dobovém programu jako Obluda (ex Hopa); přesná adresa není doložena.",
   "urls": {
     "facebook": null,
     "web": null
@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Archiv ŠHT uvádí 25. 1. 2013 Klub Obluda, Bratislava."
+    },
+    {
+      "id": "S4",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí Bratislava @ Obluda (ex Hopa), čímž dokládá, že historické označení Hopa patří k později uváděné Obludě."
     }
   ],
   "field_verification": {
@@ -49,7 +58,9 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/country": {
@@ -79,7 +90,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
@@ -179,6 +192,34 @@
       "source_ids": []
     },
     "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
       "verified": true,
       "source_ids": []
     }
