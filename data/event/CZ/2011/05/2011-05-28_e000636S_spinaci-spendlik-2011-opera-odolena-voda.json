@@ -1,0 +1,117 @@
+{
+  "id": "e000636S",
+  "name": "Z.N.K. / Spínací špendlík / Zkorodované potrubí / Družba / Punk Floid – Opera, Odolena Voda",
+  "datum_od": "2011-05-28",
+  "datum_do": "2011-05-28",
+  "country": "CZ",
+  "city": "Odolena Voda",
+  "venue_id": null,
+  "band_ids": [
+    "b000341S",
+    "b000282D",
+    "b000371P"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Z.N.K., Spínací Špendlík a další…",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/14045-odolena-voda-opera-z-n-k-spinaci-spendlik-a-dalsi",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Bandzone uvádí 28. 5. 2011 v 20:00 v Opeře, Náměstí Vítězslava Hálka 90, Odolena Voda, kapely Z.N.K., Spínací Špendlík, Zkorodované potrubí, Družba a Punk Floid. Z katalogových ID jsou zatím ověřeny Spínací špendlík, Družba a Punk Floid."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2011-05-28",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a místo podle koncertního archivu nebo dobového oznámení."
+    }
+  ],
+  "notes": "Bandzone uvádí Spínací špendlík a čtyři spoluúčinkující. Z.N.K. a Zkorodované potrubí zatím nemají ověřené katalogové ID. Venue zatím není propojeno s katalogovým ID.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
