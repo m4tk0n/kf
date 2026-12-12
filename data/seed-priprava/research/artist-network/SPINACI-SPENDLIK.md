@@ -91,3 +91,25 @@ Událost `e000627S` má navíc druhý nezávislý archivní doklad Deratizérů:
 3. Identifikovat profily a katalogová ID spoluúčinkujících, kteří zatím zůstali pouze v názvech/poznámkách: Jaksi Taksi, Deratizéři, Destroyself, Hysterics, Tass, In Public Ill, Čertůf punk, PTV, Demontáž, PSOH, Splodina a další.
 4. Prověřit, zda jsou pro historické prostory Fan Favorit, Opera, Čajovna Óm, Podletná, Ulita a KD Harta již dohledatelné přesné venue profily.
 5. Oddělit oznámený konec v roce 2013 od Fildova retrospektivního údaje o definitivním ukončení v roce 2015 a přesně datovat příležitostný návrat.
+
+
+## Další koncertní záznamy – Bandzone a klubové archivy
+
+Doplněny další dobové záznamy z let 2011 a 2013:
+
+- `e000636S` – 28. 5. 2011, Opera, Odolena Voda. Bandzone uvádí Z.N.K., Spínací Špendlík, Zkorodované potrubí, Družbu a Punk Floid. V `band_ids` jsou propojeny Spínací špendlík, Družba a Punk Floid.
+- `e000639S` – 9. 2. 2013, Klub GeTiToN, Louny. Archiv Legalizace uvádí Spínací špendlík, Barruth a Legalizaci.
+- `e000640S` – 17. 5. 2013, Klub GeTiToN, Louny. Archiv Legalizace uvádí Spínací špendlík a Nick Cash (999, UK).
+- `e000637S` – 28. 9. 2013, Hudební klub Ponorka, Litvínov. Oznámení Ponorky uvádí Barb Wire Dolls, Nick Cash a Spínací špendlík.
+- `e000638S` – 5. 10. 2013, Happy Punk, Klub Za Rampami, Nové Mesto nad Váhom (SK). Archiv Výstrahy uvádí Karpinu, Barb Wire Dolls, Spínací špendlík, Ilegality, Barbar Punk, Nekulturu, The Wilderness a Analical destroy. Do `band_ids` jsou propojeny pouze kapely s již ověřeným ID.
+
+Zdroje:
+- Bandzone – Opera, Odolena Voda: https://bandzone.cz/koncert/14045-odolena-voda-opera-z-n-k-spinaci-spendlik-a-dalsi
+- Bandzone – archiv Legalizace 2013: https://bandzone.cz/legalizace?at=gig&gy=2013
+- Ponorka Litvínov – oznámení koncertu 28. 9. 2013: https://bandzone.cz/fan/hudebniklubponorka?at=blog&bp=59
+- Výstraha – koncertní archiv 2013: https://bandzone.cz/vystraha?at=gig&cd=1&gy=2013
+
+## Upřesnění
+
+- Bandzone uvádí celkem 254 archivních koncertních záznamů, avšak jejich úplný strojově dostupný výpis nebyl v této rešerši stažen. Výše uvedené termíny jsou jednotlivé dohledané a samostatně zapsané doklady; nejde o kompletní koncertní historii.
+- Oficiální web uvedený ve starším profilu Punk.cz je `http://www.spendlik.wz.cz/`; je uložen jako historický odkaz, nikoli jako potvrzení funkčnosti současného webu.
