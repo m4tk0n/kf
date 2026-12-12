@@ -7,7 +7,12 @@
   "city": "Praha",
   "venue_id": "v000083M",
   "band_ids": [
-    "b000069N"
+    "b000658H",
+    "b000540B",
+    "b000069N",
+    "b000008S",
+    "b000292D",
+    "b000659S"
   ],
   "tour_id": null,
   "sources": [
@@ -18,7 +23,7 @@
       "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punx-summer-2023/",
       "accessed_at": "2026-12-09",
       "type": "event_listing",
-      "notes": "Konání 12. 8. 2023 v Modré Vopici, Praha; Načo Názov uvedeni mezi kapelami a časový program uvádí jejich vystoupení ve 20:00."
+      "notes": "Archiv akce uvádí 12. 8. 2023 v Modré Vopici, Praha, kompletní šestici HADILOV, BERMUDSKEJ KVÁDR, NAČO NÁZOV, ŠANOV 1, DIMENZIA X a SICHERHATESYSTEM a časový rozpis všech šesti vystoupení."
     }
   ],
   "date_claims": [
@@ -75,7 +80,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S50"
+        "S1"
       ]
     },
     "/tour_id": {
@@ -93,7 +98,7 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S50"
+        "S1"
       ]
     },
     "/date_claims/0/date": {
@@ -118,6 +123,36 @@
       "verified": true,
       "source_ids": [
         "S50"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
       ]
     }
   }
