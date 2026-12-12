@@ -1,13 +1,15 @@
 {
   "id": "e000306E",
-  "name": "Aqva Silentia naposledy v Praze – Klub 007",
+  "name": "Aqva Silentia / Spínací špendlík / Družba – Klub 007, Praha",
   "datum_od": "2010-09-17",
   "datum_do": "2010-09-17",
   "country": "CZ",
   "city": "Praha",
   "venue_id": "v000137K",
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000341S",
+    "b000282D"
   ],
   "tour_id": null,
   "sources": [
@@ -73,7 +75,7 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1"
       ]
@@ -83,6 +85,24 @@
       "source_ids": []
     },
     "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S1"
