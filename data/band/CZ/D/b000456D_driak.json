@@ -1,0 +1,126 @@
+{
+  "id": "b000456D",
+  "name": "Driák",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Lánov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punkrocková kapela Driák, vznik 2003. Darkzin a městský informační web Vrchlabí ji spojují s Lánovem. Plakát Brněnecfest XIV z roku 2013 však uvádí Driák jako punkrock z Vrchlabí; rozdíl v uváděném městě je zachován jako rozpor zdrojů.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Driák – profil kapely",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/driak/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí českou kapelu, vznik v roce 2003, žánr punk rock a původ v Lánově."
+    },
+    {
+      "id": "S2",
+      "title": "20 let kapely Driák",
+      "publisher": "Vrchlabí žije – městský informační web",
+      "url": "https://www.mestovrchlabi.cz/events/20-let-kapely-driak",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_event_page",
+      "notes": "Program z roku 2023 označuje Driák jako harmonic punk z Lánova."
+    },
+    {
+      "id": "S3",
+      "title": "Brněnecfest XIV – festivalový plakát",
+      "publisher": "PUNKGEN / Brněnecfest",
+      "url": "https://punkgen.sk/plagaty/brnenec14.jpg",
+      "accessed_at": "2026-12-12",
+      "type": "festival_poster",
+      "notes": "Plakát z 29. 6. 2013 uvádí Driák jako punkrock Vrchlabí; ponecháno jako historický rozpor vůči novějším údajům Lánov."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
