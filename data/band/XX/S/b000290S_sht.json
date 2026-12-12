@@ -1,22 +1,76 @@
 {
   "id": "b000290S",
   "name": "ŠHT",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Žiar nad Hronom",
   "urls": {
-    "web": null,
-    "bandzone": null,
+    "web": "https://www.sht.szm.sk/",
+    "bandzone": "https://bandzone.cz/sht",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Slovenská punková kapela ze Žiaru nad Hronom, založená v září 1995 pod původním názvem Šľak Ho Traf. Zakladateli byli Fofo Giovanni a Frenky. Bandzone uvádí demo Starý dobrý punk (1997) a debutové CD Hosanna (2003). Kapela se objevila také na kompilaci Punk Rock Made in Slovakia vol. 4 a DVD Stop rasizmu (2005) a Brutal Scene vol. 1 (2006). V novější době vydala singly Divná doba (2014), Paraziti, Tibor, Až raz (2015) a Stále je to fajn (2023).",
+  "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Starý dobrý punk",
+      "year": 1997,
+      "type": "demo"
+    },
+    {
+      "title": "Hosanna",
+      "year": 2003,
+      "type": "album"
+    },
+    {
+      "title": "Punk Rock Made in Slovakia vol. 4",
+      "year": 2005,
+      "type": "compilation"
+    },
+    {
+      "title": "Stop rasizmu",
+      "year": 2005,
+      "type": "DVD"
+    },
+    {
+      "title": "Brutal Scene vol. 1",
+      "year": 2006,
+      "type": "DVD_compilation"
+    },
+    {
+      "title": "Divná doba",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Paraziti",
+      "year": 2015,
+      "type": "single"
+    },
+    {
+      "title": "Tibor",
+      "year": 2015,
+      "type": "single"
+    },
+    {
+      "title": "Až raz",
+      "year": 2015,
+      "type": "single"
+    },
+    {
+      "title": "Stále je to fajn",
+      "year": 2023,
+      "type": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S61",
@@ -116,6 +170,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Chronologie ŠHT uvádí vystoupení v roce 2010: 16. 1. a 28. 5. Žiar nad Hronom a Banská Bystrica, 9. 7. Hurhaj fest v Žiaru nad Hronom, 24. 7. Piešťany (Lodenica, Punkáči deťom fest), 14. 8. Ľadová fest v Dedinkách, 26. 8. Žiar nad Hronom (Áčko), 14. 9. Banská Bystrica (Tirish Alternatív fest 2) a 11. 12. Žiar nad Hronom (Kaktus Music Bar)."
+    },
+    {
+      "id": "S72",
+      "title": "ŠHT – profil kapely na Bandzone",
+      "publisher": "ŠHT",
+      "url": "https://bandzone.cz/sht",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkovou kapelu ze Žiaru nad Hronom, založenou v září 1995 pod názvem Šľak Ho Traf. Nahrávky: demo Starý dobrý punk (1997), debutové CD Hosanna (2003), kompilace Punk Rock Made in Slovakia vol.4 (2005), DVD Stop rasizmu (2005) a Brutal Scene vol.1 (2006). Bandzone uvádí také singly Divná doba (2014), Paraziti, Tibor a Až raz (2015) a Stále je to fajn (2023)."
     }
   ],
   "field_verification": {
@@ -130,21 +193,24 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2",
+        "S72"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2",
+        "S72"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2",
+        "S72"
       ]
     },
     "/urls": {
@@ -154,13 +220,15 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2",
+        "S72"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2",
+        "S72"
       ]
     },
     "/rok-do": {
@@ -184,8 +252,11 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S72"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -234,6 +305,20 @@
     "/sources/1/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S72"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S72"
+      ]
     }
   }
 }
