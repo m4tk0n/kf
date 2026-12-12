@@ -1,0 +1,146 @@
+{
+  "id": "e000530D",
+  "name": "Ľadová fest 2009 – ŠHT, parkovisko, Dobšinská Ľadová Jaskyňa",
+  "datum_od": "2009-09-05",
+  "datum_do": "2009-09-05",
+  "country": "SK",
+  "city": "Dobšinská Ľadová Jaskyňa",
+  "venue_id": null,
+  "band_ids": [
+    "b000290S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Chronologie vlastních vystoupení ŠHT (Šľak Ho Traf); archivní řádek uvádí tuto akci a případné spoluúčinkující. Jde o retrospektivní kapelní archiv. Archiv ŠHT uvádí 5. 9. 2009 Ľadová fest 2009. Profil ZoPsaHlava uvádí pro stejný festival datum 5. 9. 2009, Dobšinskou Ľadovou Jaskyňu a parkovisko; úplný lineup není v obou přehledech vypsán."
+    },
+    {
+      "id": "S2",
+      "title": "ZoPsaHlava – koncertní chronologie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zopsahlava1?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální profil ZoPsaHlava uvádí 5. 9. 2009 Dobšinská Ľadová Jaskyňa, parkovisko, Ľadová fest 2009 a velký počet dalších kapel. Podporuje identifikaci místa a data festivalu; účast ŠHT vychází z vlastního archivu ŠHT."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-09-05",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum je uvedeno v oficiální koncertní chronologii ŠHT."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
