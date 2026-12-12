@@ -878,3 +878,10 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Místní hudební historie HBHistory potvrzuje Roxor jako koncertní klub v Havlíčkově Brodě. Katalog Music Club Roxor uvádí adresu Masarykova 1283 a vznik provozovatele v roce 1998, ale přesné historické umístění v roce 2002 zůstává bez dobového potvrzení.
 - Založen venue profil `v000254R`, doplněn index a čítač. `/venue_id` je ověřeno na úrovni klubu a města; `/address` zůstává otevřené. `/band_ids` zůstává otevřené, protože konkrétní lineup je doložen jediným eventovým zdrojem Cecek Records. Event není `ok`.
 - Zdroje: https://cecek.com/main.php3?id=2 ; https://www.hbhistory.cz/fousatej-hat-havlickuv-brod-historie-kapely/ ; https://www.netkatalog.cz/firma/749618-music-club-roxor/ .
+
+
+### Revize eventu e000408N – Stará Pekáreň, Nitra, 9. 4. 2005
+
+- PUNKGEN potvrzuje kompletní čtveřici Hasiaci prístroj, Sitňan, Pandana a Punkhart; poslední dvě kapely mají nově založené minimální profily b000918P a b000919P.
+- Stará Pekáreň identifikována na adrese Rázusova 2, Nitra, podle městského měsíčníku a dalších dobových koncertních archivů. Založen venue profil v000253S.
+- Event je zastávkou Uhaste smäd tour 2005 (t000005U), lineup i venue ověřeny a označeno ok.
