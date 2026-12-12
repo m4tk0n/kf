@@ -20,6 +20,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí 1. 5. 2006 v KD Podlavice, Banská Bystrica, program Ramonettes (Austrálie), Hasiaci prístroj, ŠHT a „ONP“. Jde pouze o archivní stopu programu, nikoli doklad uskutečnění. Ramonettes zatím nemají ověřený katalogový identifikátor; „ONP“ není bez dalšího zdroje identifikováno. Proto jsou propojeny pouze kapely s existujícími a doloženými ID: Hasiaci prístroj a ŠHT."
+    },
+    {
+      "id": "S2",
+      "title": "ŠHT – koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí 1. 5. 2006 KD Podlavice a mezi účinkujícími Ramonettes (Austrálie) a Hasiaci prístroj. Potvrzuje, že se tato akce objevila i v retrospektivní chronologii kapely; neověřuje úplný lineup."
     }
   ],
   "date_claims": [
@@ -30,6 +39,14 @@
         "S1"
       ],
       "notes": "Datum je uvedeno v ročníkovém koncertním přehledu PUNKGEN."
+    },
+    {
+      "date": "2006-05-01",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Datum a místo jsou uvedeny také v koncertním archivu ŠHT."
     }
   ],
   "field_verification": {
@@ -84,13 +101,15 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0": {
@@ -133,6 +152,36 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
