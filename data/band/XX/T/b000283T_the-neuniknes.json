@@ -1,22 +1,41 @@
 {
   "id": "b000283T",
   "name": "The Neunikneš",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk",
+    "hardcore"
+  ],
+  "country": "Česko",
+  "city": "Ostrava",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/theneuniknes",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Ostravská punk-hardcoreová skupina založená v roce 1989 původně pod názvem OSM. Po přestávce obnovila činnost v roce 2002. Bandzone uvádí dema Prázdnota a Čas je čas a album Bez problému.",
+  "rok-od": 1989,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Prázdnota",
+      "year": null,
+      "type": "demo"
+    },
+    {
+      "title": "Čas je čas",
+      "year": null,
+      "type": "demo"
+    },
+    {
+      "title": "Bez problému",
+      "year": null,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S61",
@@ -26,6 +45,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S2",
+      "title": "The Neunikneš – profil kapely na Bandzone",
+      "publisher": "The Neunikneš",
+      "url": "https://bandzone.cz/theneuniknes",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí ostravskou punk-hardcore skupinu založenou v roce 1989 pod názvem OSM. Po pauze obnovila činnost v roce 2002. Vydala dema Prázdnota a Čas je čas a album Bez problému."
     }
   ],
   "field_verification": {
@@ -40,21 +68,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,13 +92,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -94,13 +122,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
