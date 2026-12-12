@@ -1,6 +1,6 @@
 {
   "id": "e000230K",
-  "name": "Koncert Načo Názov – Randal Club",
+  "name": "Cisterna, Nekultúra, Načo Názov – Randal Club",
   "datum_od": "2010-10-22",
   "datum_do": "2010-10-22",
   "country": "SK",
@@ -29,16 +29,7 @@
       "url": "https://www.punkgen.sk/reporty.php?id=239",
       "accessed_at": "2026-12-09",
       "type": "concert_report",
-      "notes": "Report publikovaný 12. 2. 2011 popisuje koncert v Bratislavě, Randal; autor potvrzuje účast kapel Cisterna, Nekultúra a Načo Názov."
-    },
-    {
-      "id": "S3",
-      "title": "22.10.2010 Cisterna, Nekultúra, Načo Názov – Bratislava, Randal",
-      "publisher": "Punkgen.sk",
-      "url": "https://www.punkgen.sk/reporty.php?id=239",
-      "accessed_at": "2026-12-12",
-      "type": "contemporary_concert_report",
-      "notes": "Dobový report z koncertu 22. 10. 2010 v Randal Clubu uvádí přesně tři kapely: Cisterna, Nekultúra a Načo Názov. Report potvrzuje, že šlo o poslední koncert Načo Názov; všechny tři názvy odpovídají band_ids."
+      "notes": "Dobový report z 22. 10. 2010 v Bratislavě, Randal Clubu, popisuje přesně tři vystupující: Cisterna, Nekultúra a Načo Názov. Report potvrzuje pořadí vystoupení i to, že šlo o poslední koncert Načo Názov před přerušením činnosti."
     }
   ],
   "date_claims": [
@@ -49,7 +40,7 @@
         "S54",
         "S55"
       ],
-      "notes": "PUNKGEN archiv označuje koncert jako poslední koncert Načo Názov; report potvrzuje účast Cisterna, Nekultúra a Načo Názov. V programu je rozdíl v zápisu Nekultúra/Nekultura."
+      "notes": "Datum 22. 10. 2010 a místo Bratislava, Randal potvrzuje dobový report i koncertní archiv. V reportu jsou výslovně popsány tři vystupující kapely."
     }
   ],
   "field_verification": {
@@ -60,19 +51,18 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S54",
         "S55"
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S54",
         "S55"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S54",
         "S55"
@@ -102,7 +92,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S55"
       ]
     },
     "/tour_id": {
@@ -110,7 +100,7 @@
       "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S54",
         "S55"
@@ -119,19 +109,19 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S55"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S55"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S55"
       ]
     },
     "/date_claims/0/date": {
