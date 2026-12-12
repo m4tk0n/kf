@@ -1,0 +1,218 @@
+{
+  "id": "b000473T",
+  "name": "The Trousers",
+  "genres": [
+    "garage rock",
+    "hard rock",
+    "rock'n'roll"
+  ],
+  "country": "HU",
+  "city": "Budapešť",
+  "urls": {
+    "web": "https://thetrousersband.com/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/thetrousers",
+    "spotify": null
+  },
+  "description": "Maďarská čtyřčlenná garage-rocková a hardrocková kapela z Budapešti, kterou založil zpěvák a kytarista Zoltán Kőváry. Zdroje uvádějí začátek činnosti v letech 2005–2006; v rozhovoru z roku 2017 Kőváry vzpomíná, že po odchodu z Amber Smith v roce 2009 založil vlastní kapelu, což může označovat novou etapu projektu. V roce 2017 kapela vystoupila na oslavě 18 let Degradace v Ostravě. Hudebně vychází z garážového rocku, hard rocku a rock'n'rollu.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Dive Insane",
+      "year": 2007,
+      "type": "EP"
+    },
+    {
+      "title": "Planetary Process",
+      "year": 2008,
+      "type": "album"
+    },
+    {
+      "title": "Soul Machine",
+      "year": 2010,
+      "type": "album"
+    },
+    {
+      "title": "Sister Sludge",
+      "year": 2012,
+      "type": "EP"
+    },
+    {
+      "title": "Freakbeat",
+      "year": 2013,
+      "type": "album"
+    },
+    {
+      "title": "Mother of Illusion",
+      "year": 2015,
+      "type": "album"
+    },
+    {
+      "title": "Invisible Darkness",
+      "year": 2018,
+      "type": "album"
+    },
+    {
+      "title": "Animal Gun",
+      "year": 2022,
+      "type": "album"
+    },
+    {
+      "title": "Necessary Evil",
+      "year": 2025,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bude to pekelný koncert, láká frontman maďarské kapely The Trousers na narozeniny ostravské Degradace",
+      "publisher": "Ostravan.cz",
+      "url": "https://www.ostravan.cz/43365/bude-to-pekelny-koncert-laka-frontman-madarske-kapely-the-trousers-na-narozeniny-ostravske-degradace/",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview_and_concert_announcement",
+      "notes": "Rozhovor z 4. 10. 2017 výslovně označuje The Trousers jako budapešťskou maďarskou kapelu, uvádí frontmana Zoltána Kőváryho a potvrzuje koncert 21. 10. 2017 v Barráku."
+    },
+    {
+      "id": "S2",
+      "title": "The Trousers – oficiální web",
+      "publisher": "The Trousers",
+      "url": "https://thetrousersband.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Oficiální web uvádí alba Planetary Process (2008), Soul Machine (2010), Freakbeat (2013), Mother of Illusion (2015), Invisible Darkness (2018) a Animal Gun (2022)."
+    },
+    {
+      "id": "S3",
+      "title": "The Trousers – 2012 interjú",
+      "publisher": "MyMusic.hu",
+      "url": "https://mymusic.hu/20121021_the_trousers_interju",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor z 21. 10. 2012 uvádí kapelu jako aktivní od roku 2005, její garage rock/hard rock/rock'n'rollový styl a vydání Dive Insane (2007), Planetary Process (2008), Soul Machine (2010) a Sister Sludge (2012)."
+    },
+    {
+      "id": "S4",
+      "title": "The Trousers – 2025 Interview",
+      "publisher": "Pete's Rock News and Views",
+      "url": "https://petesrocknewsandviews.com/the-trousers-2025-interview/",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor potvrzuje původ v Budapešti, Maďarsko, a popisuje sestavu stabilizovanou od roku 2017."
+    },
+    {
+      "id": "S5",
+      "title": "THE TROUSERS – release new album",
+      "publisher": "Eternal Terror Live",
+      "url": "https://eternal-terror.com/2026/02/11/the-trousers-release-new-album/",
+      "accessed_at": "2026-12-12",
+      "type": "release_announcement",
+      "notes": "Oznámení uvádí vydání sedmého alba Necessary Evil v listopadu 2025 a původ kapely v Budapešti."
+    },
+    {
+      "id": "S6",
+      "title": "The Trousers – rozhovor s frontmanem",
+      "publisher": "Music Media",
+      "url": "https://musicmedia.hu/rock-roll-es-tudomany-beszelgetes-kovary-zotannal-20170122",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor z ledna 2017 uvádí, že The Trousers začali v roce 2005, a popisuje sestavu i hudební vývoj."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4",
+        "S6"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S6"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    }
+  }
+}
