@@ -6,6 +6,7 @@
   "country": "SK",
   "city": "Martin",
   "venue_id": "v000193V",
+  "time_start": "20:00",
   "band_ids": [
     "b000278D",
     "b000474Z",
@@ -20,7 +21,34 @@
       "url": "https://bandzone.cz/degradace?at=gig&gy=2017",
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
-      "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 21. 10. Ostrava/Barrák, 10. 11. Martin/Včelín music bar, 17. 11. Jablunkov/Southock Rock Café, 18. 11. Frenštát pod Radhoštěm/Lubina, 8. 12. St. Pölten/Frei.Raum a 9. 12. Vídeň/Weberknecht, včetně dalších účinkujících."
+      "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 10. 11. Martin/Včelín music bar a další účinkující."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2017",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2017",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "U pátku 10. 11. 2017, 20:00, Martin @ Včelín, vstup 5 €, uvádí Degradace (CZ), Zsa Zsa Gabor's (Rakousko) a Beautiful Bastards (SK)."
+    },
+    {
+      "id": "S3",
+      "title": "Beautiful Bastards – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.sk/beautifulbastards",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Historie kapely výslovně uvádí, že v listopadu 2017 hrála v Martině s Degradačkou a Zsa Zsa Gabor's."
+    },
+    {
+      "id": "S4",
+      "title": "Predstavujeme Vám topoľčiansko-nitrianske zoskupenie BEAUTIFUL BASTARDS!",
+      "publisher": "funartmusic",
+      "url": "https://funartmusic.webnode.sk/l/predstavujeme-vam-topolciansko-nitrianske-zoskupenie-beautiful-bastards/",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview_profile",
+      "notes": "Profil kapely rovněž popisuje listopadové vystoupení v Martině s Degradací a Zsa Zsa Gabor's."
     }
   ],
   "date_claims": [
@@ -28,12 +56,15 @@
       "date": "2017-11-10",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ],
-      "notes": "Datum podle koncertního archivu Degradace."
+      "notes": "Datum potvrzují koncertní archiv Degradace, PUNKGEN a retrospektiva Beautiful Bastards."
     }
   ],
-  "notes": "Archiv Degradace uvádí 10. 11. 2017 v Martině ve Včelín music baru Degradaci, The Zsa Zsa Gabor's a Beautiful Bastards.",
+  "notes": "Line-up i místo jsou potvrzeny nezávislým koncertním archivem PUNKGEN a archivem Degradace; retrospektiva Beautiful Bastards potvrzuje společné odehrání. PUNKGEN uvádí začátek ve 20:00 a vstup 5 €. PUNKGEN označuje Zsa Zsa Gabor's jako rakouské a Beautiful Bastards jako slovenské; jejich původ je dále potvrzen profily kapel.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -42,134 +73,93 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
+      ]
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
-      ]
-    },
-    "/band_ids/0": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/band_ids/1": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/band_ids/2": {
-      "verified": true,
-      "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/tour_id": {
       "verified": false,
       "source_ids": []
     },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1"
-      ]
-    },
-    "/date_claims/0/date": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/date_claims/0/precision": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/date_claims/0/source_ids": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/date_claims/0/notes": {
-      "verified": true,
-      "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/notes": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
-    },
-    "/sources": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/id": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/title": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/publisher": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/url": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/accessed_at": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/type": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/notes": {
-      "verified": true,
-      "source_ids": []
     }
   }
 }
