@@ -7,9 +7,9 @@
   "city": "Frýdek-Místek",
   "venue_id": null,
   "band_ids": [
-    "b000334M",
     "b000606L",
     "b000612S",
+    "b000334M",
     "b000613B",
     "b000614D"
   ],
@@ -32,6 +32,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Vlastní koncertní archiv kapely není u této akce v současném výpisu uveden; zdroj slouží jako obecný archivní kontext, nikoli jako důkaz účasti na tomto ročníku."
+    },
+    {
+      "id": "S3",
+      "title": "Lineup – archiv kapely / festivalový program",
+      "publisher": "NašePraha.cz",
+      "url": "https://www.nasepraha.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_archive_or_contemporary_program",
+      "notes": "Dobový program Stoun Stage 30. 6. 2011 uvádí kompletní pětici Líheň, Stone Free, Mletý Standard, Behind the Door a Dolls in the Factory."
     }
   ],
   "date_claims": [
@@ -86,31 +95,37 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   },
