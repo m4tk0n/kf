@@ -1,0 +1,101 @@
+{
+  "id": "v000248B",
+  "name": "Babylon Club",
+  "country": "SK",
+  "city": "Bratislava",
+  "address": {
+    "street": "Karpatská",
+    "number": "2"
+  },
+  "description": "Bývalý hudební klub Babylon v Bratislavě, sídlící v objektu bývalého kina YMCA na Karpatské 2, v blízkosti Šancové. V květnu 2006 byl klub z objektu vystěhován a v srpnu 2007 zrušen; následně jej nahradil Randall klub.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lipov koncert sa sťahuje vedľa Incheby",
+      "publisher": "Pravda / TASR",
+      "url": "https://www.pravda.sk/spravy/kultura/clanok/35213-lipov-koncert-sa-stahuje-vedla-incheby",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_news",
+      "notes": "Zpráva z 9. 5. 2006 uvádí, že klub Babylon působil na Karpatskej 2 a kvůli výpovědi se přesouval do nových prostor."
+    },
+    {
+      "id": "S2",
+      "title": "Babylon – historický profil klubu",
+      "publisher": "Kamnapivo.sk",
+      "url": "https://www.kamnapivo.sk/bratislava/stare-mesto/babylon/PJa8Y/",
+      "accessed_at": "2026-12-12",
+      "type": "historical_venue_directory",
+      "notes": "Historický profil umisťuje Babylon do objektu bývalého kina YMCA na křižovatce Karpatská/Šancová; uvádí zrušení v srpnu 2007 a nástup Randall klubu."
+    },
+    {
+      "id": "S3",
+      "title": "Concert History of Babylon Club Bratislava",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/venues/babylon-club--1074948",
+      "accessed_at": "2026-12-12",
+      "type": "concert_venue_archive",
+      "notes": "Archiv eviduje koncertní provoz Babylon Clubu v Bratislavě v roce 2005."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
