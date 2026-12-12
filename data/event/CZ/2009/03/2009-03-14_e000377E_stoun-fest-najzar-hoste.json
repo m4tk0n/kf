@@ -7,7 +7,10 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000107S",
   "band_ids": [
-    "b000334M"
+    "b000822N",
+    "b000875N",
+    "b000334M",
+    "b000460Z"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -20,6 +23,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv uvádí sobotu 14. 3. 2009, Stoun Fest – Najzar + hosté; line-up Najzar, Next Page (SK), Mletý Standard (FM) a Nulová tolerance (FM/punk)."
+    },
+    {
+      "id": "S2",
+      "title": "Lineup – archiv kapely / festivalový program",
+      "publisher": "Mletý Standard – oficiální archiv",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "official_archive_or_contemporary_program",
+      "notes": "Archiv Mletého Standardu uvádí kompletní čtveřici Stoun Festu: Najzar, Next Page (SK), Mletý Standard a Nulová tolerance."
     }
   ],
   "date_claims": [
@@ -76,7 +88,31 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
