@@ -885,3 +885,9 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - PUNKGEN potvrzuje kompletní čtveřici Hasiaci prístroj, Sitňan, Pandana a Punkhart; poslední dvě kapely mají nově založené minimální profily b000918P a b000919P.
 - Stará Pekáreň identifikována na adrese Rázusova 2, Nitra, podle městského měsíčníku a dalších dobových koncertních archivů. Založen venue profil v000253S.
 - Event je zastávkou Uhaste smäd tour 2005 (t000005U), lineup i venue ověřeny a označeno ok.
+
+
+### Revize eventu e000409L – Dom kultúry Liptovský Mikuláš, 15. 4. 2005
+
+- Ověřen kompletní lineup Hasiaci prístroj, Sitňan a ŠHT podle PUNKGEN a oficiálního archivu ŠHT. Event je zastávkou Uhaste smäd tour 2005 (t000005U).
+- Založen venue profil v000254D „Dom kultúry Liptovský Mikuláš“, adresa Hollého 4 podle oficiálního webu a města. Event označen ok.
