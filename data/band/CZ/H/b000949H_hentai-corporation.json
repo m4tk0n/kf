@@ -1,0 +1,139 @@
+{
+  "id": "b000949H",
+  "name": "Hentai Corporation",
+  "genres": [
+    "thrash rock",
+    "rock'n'roll",
+    "crossover metal"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská thrash-rock’n’rollová kapela založená v roce 2005. Kombinuje thrash metal, rock’n’roll a crossover.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hentai Corporation – profil kapely",
+      "publisher": "SoundCzech",
+      "url": "https://www.soundczech.cz/en/artists/465-hentai-corporation",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí českou thrash-rock’n’rollovou kapelu z Prahy."
+    },
+    {
+      "id": "S2",
+      "title": "Hentai Corporation – presskit",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/hentaicorp/presskit/cs",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Kapela se sama popisuje jako česká thrash-rock’n’rollová kapela z Prahy."
+    },
+    {
+      "id": "S3",
+      "title": "Fest Fajný Fest 2024",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/fest-fajny-fest-2024/ezlwlsh/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Uvádí Hentai Corporation v line-upu festivalu, kde hrála také punková Zeměžluč a Vydrapená Bužírka Punk System."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
