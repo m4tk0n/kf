@@ -10,7 +10,8 @@
     "b000080T",
     "b000341S",
     "b000134N",
-    "b000209K"
+    "b000209K",
+    "b000587T"
   ],
   "tour_id": null,
   "sources": [
@@ -34,7 +35,7 @@
       "notes": "Datum a místo podle retrospektivního koncertního archivu."
     }
   ],
-  "notes": "Archiv uvádí Spínací špendlík, Tass, N.V.Ú. a Konflikt jako spoluúčinkující. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID. Katalogová identita N.V.Ú. je propojena přes existující profil b000134N a slovenský Konflikt přes b000209K. Tass zůstává bez katalogového ID: samotný název bez dalšího identifikátoru nestačí k bezpečnému přiřazení profilu.",
+  "notes": "Archiv uvádí Spínací špendlík, Tass, N.V.Ú. a Konflikt jako spoluúčinkující. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID. Katalogová identita N.V.Ú. je propojena přes existující profil b000134N a slovenský Konflikt přes b000209K. Tass zůstává bez katalogového ID: samotný název bez dalšího identifikátoru nestačí k bezpečnému přiřazení profilu. Tass je identifikován jako česká punkrocková kapela ze Dvora Králové nad Labem (profil b000587T); identitu potvrzují Bandzone a nezávislé kapelní profily. Účast na této události uvádí koncertní archiv Totálního nasazení.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -115,6 +116,12 @@
       ]
     },
     "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
       "verified": true,
       "source_ids": [
         "S1"
