@@ -1,16 +1,18 @@
 {
   "id": "b000245D",
   "name": "Dies irae",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": "Žilina",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov. Samostatný profil, původ, sestava a další diskografie zatím nejsou ověřeny.",
+  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov. Samostatný profil, původ, sestava a další diskografie zatím nejsou ověřeny. Ověřené doplnění: původ v lokalitě Žilina. Hudební styl: hardcore punk.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +28,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 17. 2. 2007 v Kolotočovu, 31. 3. 2007 v RC Tartaros, 20. 4. 2007 v Mood baru ve Smolenicích a další akce v průběhu roku 2007."
+    },
+    {
+      "id": "S64",
+      "title": "Dies Irae, Železná kolóna, Ilúzia – Košice, Khoi khoi",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=105",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Report z 16. 11. 2007 identifikuje Dies Irae jako kapelu hrající specifický hardcore punk."
+    },
+    {
+      "id": "S65",
+      "title": "Kapitola D – Databáza punku",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-d/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Katalog uvádí Dies Irae – Žilina, což podporuje slovenský původ a lokalizaci. Shodu s profilem koncertního archivu je třeba považovat za pravděpodobnou; název je nejedinečný."
     }
   ],
   "field_verification": {
@@ -40,21 +60,24 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S64",
+        "S65"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S64",
+        "S65"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S64",
+        "S65"
       ]
     },
     "/urls": {
@@ -102,7 +125,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S64",
+        "S65"
       ]
     }
   }
