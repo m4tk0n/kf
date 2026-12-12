@@ -1,0 +1,164 @@
+{
+  "id": "b000193C",
+  "name": "Cop de Fona",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Španělsko",
+  "city": "Palma de Mallorca",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Španělská hardcore-punková kapela Cop de Fona z Mallorky. Archiv PUNKGEN ji 24. 7. 2010 výslovně označuje jako španělskou kapelu; dobový popis z Tovarny Rog uvádí původ na Mallorce a následné přestěhování členů do Barcelony. V roce 2013 vydala EP Estafats i traïts.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Záznam z 24. 7. 2010 v Branišovicích uvádí Cop de Fona (Španielsko) mezi účinkujícími."
+    },
+    {
+      "id": "S3",
+      "title": "Cop de Fona – historie kapely",
+      "publisher": "Tovarna Rog",
+      "url": "https://tovarna.org/node?from=660",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Kapela sama v biografickém textu uvádí, že vznikla na Mallorce v roce 2003, hrála s místními mallorskými punkovými skupinami a v osmnácti letech se členové přestěhovali do Barcelony."
+    },
+    {
+      "id": "S4",
+      "title": "Cop de Fona – Estafats i traïts EP",
+      "publisher": "Metadona Records",
+      "url": "https://metadonarecords.bandcamp.com/album/cop-de-fona-estafats-i-traits-ep-met-01",
+      "accessed_at": "2026-12-12",
+      "type": "band_release",
+      "notes": "EP vydané 20. 12. 2013; label je z Mallorky a popis označuje kapelu jako španělskou hardcore punkovou."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
