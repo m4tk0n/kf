@@ -1,0 +1,162 @@
+{
+  "id": "b000227V",
+  "name": "VPV",
+  "genres": [
+    "punk"
+  ],
+  "country": "Česko",
+  "city": "Bystřice pod Hostýnem",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punková kapela VPV (Veteráni příští války) z Bystřice pod Hostýnem, aktivní od roku 2009. Darkzin uvádí její původ, rok vzniku a žánr; koncertní záznam z roku 2022 v Uherském Hradišti dokládá vystoupení pod zkratkou VPV.",
+  "rok-od": 2009,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S45",
+      "title": "Night Punk – archiv události",
+      "publisher": "Darkzin.cz",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/night-punk/",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Záznam uvádí akci 3. 9. 2022 od 18:30 v klubu Mír, náměstí Míru 765, Uherské Hradiště, Česko; účinkující Hlavní Jistič, VPV a Načo Názov; vstupné 150 Kč. Samostatný plakát dohledán na https://www.darkzin.cz/data_4/7503normal.jpg."
+    },
+    {
+      "id": "S46",
+      "title": "Night Punk – plakát akce",
+      "publisher": "Darkzin.cz",
+      "url": "https://www.darkzin.cz/data_4/7503normal.jpg",
+      "accessed_at": "2026-12-09",
+      "type": "event_poster",
+      "notes": "Přímá URL obrazového souboru plakátu Night Punk 3. 9. 2022 v klubu Mír, Uherské Hradiště. Na plakátu je uvedena Načo Názov a další účinkující. Odkaz patří do event.url_plakat, nikoli do band.url_logo."
+    },
+    {
+      "id": "S1",
+      "title": "VPV (Veteráni příští války) – profil kapely",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/vpv/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí plný název Veteráni příští války, Českou republiku, Bystřici pod Hostýnem, vznik v roce 2009 a punkový žánr."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S45",
+        "S46"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S45",
+        "S46"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S45",
+        "S46"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
