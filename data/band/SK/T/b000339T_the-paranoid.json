@@ -1,0 +1,157 @@
+{
+  "id": "b000339T",
+  "name": "The Paranoid",
+  "genres": [
+    "rock",
+    "screamo"
+  ],
+  "country": "Slovensko",
+  "city": "Šurany",
+  "urls": {
+    "web": "https://theparanoid1.webnode.sk/o-nas/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská rock/screamo kapela ze Šuran, založená v roce 2002; sestava v pozdější podobě fungovala od roku 2008. V roce 2008 zvítězila v národním finále soutěže BlastBeat. Debutové CD Posledný nádych vydala v roce 2010. Dobový profil uvádí sestavu Igor Belaj (zpěv), Roman Birkuš (kytara, zpěv), Patrik Sýkora (basa) a Pavol Buranský (bicí).",
+  "rok-od": 2002,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Posledný nádych",
+      "year": 2010,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí „The Paranoid“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "The Paranoid – oficiální historie kapely",
+      "publisher": "The Paranoid",
+      "url": "https://theparanoid1.webnode.sk/o-nas/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální web uvádí rock/screamo kapelu ze Šuran, vznik v roce 2002, sestavu ve známé podobě od 2008. Národní vítěz BlastBeat 2008; debutové CD Posledný nádych vydáno 2010. Hudba.sk uvádí sestavu Igor Belaj (zpěv), Roman Birkuš (kytara/zpěv), Patrik Sýkora (basa), Pavol Buranský (bicí)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
