@@ -1,0 +1,127 @@
+{
+  "id": "b000957C",
+  "name": "Čierna Luna",
+  "genres": [],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební projekt Čierna Luna z Bratislavy. Dostupný profil Bandcamp uvádí Sára Halíková (zpěv, kytara), Denise Pagáče (kontrabas) a Tona Gutha (cajon).",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Čierna Luna",
+      "publisher": "Bandcamp",
+      "url": "https://ciernaluna.bandcamp.com/",
+      "accessed_at": "2026-12-12",
+      "type": "artist_page",
+      "notes": "Bandcamp uvádí Čierna Luna, Bratislava, Slovakia a obsazení projektu."
+    },
+    {
+      "id": "S2",
+      "title": "Čierna Luna – profil interpreta",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/cierna-luna/pzdxkng/",
+      "accessed_at": "2026-12-12",
+      "type": "artist_page",
+      "notes": "Potvrzuje existenci interpreta Čierna Luna."
+    },
+    {
+      "id": "S3",
+      "title": "Fest Fajný Fest 2024",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/fest-fajny-fest-2024/ezlwlsh/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Festival uvádí Čierna Luna v doprovodném programu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
