@@ -786,3 +786,11 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Zjištěna kolize `b000793H`: nový profil Hana Kopřivová kolidoval s dřívějším profilem Havárie. Hana Kopřivová přečíslována na `b000913H`; opraveny reference v eventech e000342E a e000369E a český index H. Původní `b000793H` zůstává vyhrazeno Havárii.
 - Zjištěna kolize `b000817V`: nový profil Verejná Bezpečnosť kolidoval s dřívějším profilem Výpadok Prúdu. Verejná Bezpečnosť přečíslována na `b000914V`; opraven tour t000005U a slovenský index V. Původní `b000817V` zůstává vyhrazeno Výpadku Prúdu.
 - Čítač kapel opraven na 914 podle nejvyššího přiděleného ID.
+
+
+### Revize eventu e000322E – Hangár, Opava (7. 12. 2002)
+
+- Oficiální koncertní archiv Totálního nasazení uvádí přesné datum, Hangár v Opavě a dvě jmenované kapely: Aqva Silentia (`b000070A`) a Šanov I (`b000008S`). Je to jediný nalezený konkrétní pramen k této akci; samostatné profily ČT/Punk.cz a Bandzone/Punk.cz potvrzují identitu obou kapel, nikoli jejich účast na tomto konkrétním koncertě.
+- Identitu a existenci klubu Hangár v Opavě nezávisle potvrzuje retrospektivní článek A2 „Bezruč by se divil“; uvádí jeho polohu poblíž nádraží Opava-východ. Přesná adresa zůstává nedoložená.
+- Do eventu a profilu venue byl doplněn nezávislý historický zdroj A2. Ověření `/venue_id` je nyní podloženo dvěma zdroji. `/band_ids` zůstává `verified: false`, protože nebyl nalezen druhý nezávislý pramen ke konkrétnímu line-upu a jeho úplnosti. Event proto **není označen jako ok**. Žádné další kapely nebyly domýšleny.
+- Zdroje: https://totaci.cz/koncerty ; https://advojka.cz/a2-article/2006-14-bezruc-by-se-divil/ ; https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2616-sanov-1/ ; https://www.punk.cz/index.asp?menu=602&record=5104 ; https://www.punk.cz/index.asp?menu=602&pgf0=0&record=5532&tot0=76 .
