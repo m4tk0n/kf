@@ -7,7 +7,10 @@
   "city": "Orlová",
   "venue_id": null,
   "band_ids": [
-    "b000010T"
+    "b000010T",
+    "b000636P",
+    "b000124K",
+    "b000118P"
   ],
   "tour_id": null,
   "sources": [
@@ -18,7 +21,7 @@
       "url": "https://files.scriptum.cz/scriptum/masurkovske-podzemne/masurkovske-podzemne_1989_07_ocr.pdf",
       "accessed_at": "2026-12-08",
       "type": "primary_source_fanzine",
-      "notes": "Dobová reportáž uvádí datum 23. 9. 1989, Orlovou, venkovní zahradu a Trybuna Brudu jako první kapelu programu; koncert rozehnala policie."
+      "notes": "Dobová reportáž uvádí datum 23. 9. 1989, Orlovou, venkovní zahradu a Trybuna Brudu jako první kapelu programu. Dále uvádí Posádkovou hudbu, Umrový háj (OCR), Klec, Piráty klidných vod a Přesstitz; Elektrická svině byla teprve na cestě a Mrtvá děvče začala set po soutěži Miss Underground, ale nestihla dohrát. U některých názvů a skutečného odehrání zůstává nejistota."
     },
     {
       "id": "S2",
@@ -37,6 +40,42 @@
       "accessed_at": "2026-12-08",
       "type": "label_catalog",
       "notes": "Potvrzuje původ kapely v Polsku, hardcore-punkový žánr a období činnosti."
+    },
+    {
+      "id": "S4",
+      "title": "Kapitoly z undergroundu na severní Moravě",
+      "publisher": "Univerzita Palackého v Olomouci",
+      "url": "https://theses.cz/id/cv81ho/Luk_Haberland_Kapitoly_z_undergroundu_na_severn_Morav_197.pdf#page=111",
+      "accessed_at": "2026-12-12",
+      "type": "academic_study",
+      "notes": "Nezávisle shrnuje orlovskou akci 23. 9. 1989 a uvádí Elektrickou svini, Posádkovou hudbu, Urnový ráj a Piráty kladných vod; přepisy některých názvů se liší od dobového OCR."
+    },
+    {
+      "id": "S5",
+      "title": "Posádková Hudba Marného Slávy",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2647-posadkova-hudba-marneho-slavy/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Potvrzuje, že Posádková hudba je zkrácené označení vsetínské skupiny Posádková Hudba Marného Slávy."
+    },
+    {
+      "id": "S6",
+      "title": "Klec (P.O.K., Krach)",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2683-klec-p-o-k-krach/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Potvrzuje identitu a historii kapely Klec z Havířova."
+    },
+    {
+      "id": "S7",
+      "title": "Piráti klidných vod",
+      "publisher": "Projekt Punk",
+      "url": "https://www.projektpunk.cz/online/rejstrik-kapel-kapitoly",
+      "accessed_at": "2026-12-12",
+      "type": "band_registry",
+      "notes": "Uvádí kapelu pod podobou názvu Piráti klidných vod; akademický přepis používá variantu „Piráti kladných vod“."
     }
   ],
   "date_claims": [
@@ -108,7 +147,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/tour_id": {
@@ -156,6 +199,42 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S6"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S7"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     }
   }
