@@ -1,16 +1,15 @@
 {
   "id": "e000394E",
-  "name": "Ramonettes / Hasiaci prístroj / ŠHT – KD Podlavice",
+  "name": "Ramonettes / Hasiaci prístroj / ŠHT – Kultúrny dom Podlavice",
   "datum_od": "2006-05-01",
   "datum_do": "2006-05-01",
   "country": "SK",
   "city": "Banská Bystrica",
-  "venue_id": null,
+  "venue_id": "v000246K",
   "band_ids": [
     "b000373R",
     "b000164H",
-    "b000290S",
-    "b000374O"
+    "b000290S"
   ],
   "tour_id": null,
   "sources": [
@@ -21,7 +20,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2006",
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
-      "notes": "Ročníkový přehled uvádí 1. 5. 2006 v KD Podlavice, Banská Bystrica, program Ramonettes (Austrálie), Hasiaci prístroj, ŠHT a „ONP“. Jde pouze o archivní stopu programu, nikoli doklad uskutečnění. Ramonettes zatím nemají ověřený katalogový identifikátor; „ONP“ není bez dalšího zdroje identifikováno. Proto jsou propojeny pouze kapely s existujícími a doloženými ID: Hasiaci prístroj a ŠHT."
+      "notes": "Ročníkový přehled PUNKGEN uvádí 1. 5. 2006 v KD Podlavice, Banská Bystrica, program Ramonettes (Austrálie), Hasiaci prístroj, ŠHT a „ONP“. Ramonettes mají ověřený profil b000373R; ONP má pouze nerozvinutou pracovní identitu b000374O a jeho skutečné vystoupení není nezávisle potvrzeno."
     },
     {
       "id": "S2",
@@ -30,7 +29,16 @@
       "url": "https://sht.szm.sk/koncerty.htm",
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
-      "notes": "Archiv uvádí 1. 5. 2006 KD Podlavice a mezi účinkujícími Ramonettes (Austrálie) a Hasiaci prístroj. Potvrzuje, že se tato akce objevila i v retrospektivní chronologii kapely; neověřuje úplný lineup."
+      "notes": "Oficiální archiv ŠHT uvádí 1. 5. 2006 KD Podlavice a mezi účinkujícími Ramonettes (Austrálie) a Hasiaci prístroj. Potvrzuje uskutečnění akce a tři propojené kapely včetně samotné ŠHT; úplný program však neuzavírá."
+    },
+    {
+      "id": "S3",
+      "title": "Kultúrny dom Podlavice – oficiálna lokalizace",
+      "publisher": "Mesto Banská Bystrica",
+      "url": "https://www.banskabystrica.sk/podujatia/stkm-banska-bystrica-podlavice-keraming-trencin/",
+      "accessed_at": "2026-12-12",
+      "type": "official_municipal_venue_reference",
+      "notes": "Oficiální městská stránka uvádí Kultúrny dom Podlavice na adrese Jaseňová 1, Banská Bystrica."
     }
   ],
   "date_claims": [
@@ -59,7 +67,9 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/datum_od": {
@@ -83,15 +93,21 @@
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2"
@@ -148,13 +164,15 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/1": {
@@ -186,6 +204,14 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
-  }
+  },
+  "notes": "Uskutečnění koncertu potvrzuje oficiální archiv ŠHT. Tři propojení skuteční účinkující: Ramonettes (b000373R), Hasiaci prístroj (b000164H) a ŠHT (b000290S). PUNKGEN v programu uvádí také ONP, ale samostatný důkaz, že ONP skutečně vystoupili, nebyl nalezen; ONP proto zůstává pouze v poznámce a není zahrnuto v band_ids. Venue propojeno s Kultúrnym domom Podlavice, Jaseňová 1. Lineup zůstává bez ok."
 }
