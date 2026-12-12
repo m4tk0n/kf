@@ -1,0 +1,371 @@
+{
+  "id": "e000606D",
+  "name": "Staré pušky festival 2024 – Staré Pušky / The Fialky / Nežfaleš / Bratislavské Dievčatá / !V.V.Ú. / Ramones Bratislava / Zatrest / Dafy and the Rafters / Štamgasti / Copycats / Degradace / Princovia / Žádný Ostych – Hlučínská Štěrkovna, Hlučín",
+  "datum_od": "2024-07-12",
+  "datum_do": "2024-07-13",
+  "country": "CZ",
+  "city": "Hlučín",
+  "venue_id": "v000202H",
+  "band_ids": [
+    "b000350S",
+    "b000349T",
+    "b000344N",
+    "b000527B",
+    "b000528V",
+    "b000529R",
+    "b000410Z",
+    "b000530D",
+    "b000531S",
+    "b000532C",
+    "b000278D",
+    "b000417P",
+    "b000533Z"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Staré pušky festival 2024 (vol.1)",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/stare-pusky-festival-2024-vol-1-/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_archive",
+      "notes": "Archiv uvádí termín 12.–13. 7. 2024, Hlučínskou Štěrkovnu v Hlučíně a 14 jmen účinkujících včetně Degradace. V seznamu je uvedena také Stará puška a název VVÚ."
+    },
+    {
+      "id": "S2",
+      "title": "Staré pušky festival",
+      "publisher": "smsticket",
+      "url": "https://www.smsticket.cz/vstupenky/42424-stare-pusky-festival-hlucinska-sterkovna-hlucin-the-fialky-nezfales",
+      "accessed_at": "2026-12-12",
+      "type": "ticketing_event_page",
+      "notes": "Prodejní stránka uvádí termín 12.–13. 7. 2024, Hlučínskou Štěrkovnu a 13 účinkujících: Staré Pušky, The Fialky, Nežfaleš, Bratislavské Dievčatá, !V.V.Ú., Ramones Bratislava, Zatrest, Dafy and the Rafters, Štamgasti, Copycats, Degradace, Princovia a Žádný Ostych."
+    },
+    {
+      "id": "S3",
+      "title": "STARÁ PUŠKA",
+      "publisher": "Stará puška – oficiální web",
+      "url": "https://starepusky.cz/starapuska/",
+      "accessed_at": "2026-12-12",
+      "type": "official_artist_website",
+      "notes": "Oficiální stránka popisuje Starou pušku jako sólový autorský projekt Petra Matěje a uvádí alba z let 2020 a 2024. V přehledu koncertů uvádí Hlučín 11. 7. 2024 v souvislosti s festivalem Starých pušek."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2024-07-12",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Začátek festivalu podle Darkzin a ticketingové stránky."
+    },
+    {
+      "date": "2024-07-13",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Konec festivalu podle Darkzin a ticketingové stránky."
+    }
+  ],
+  "notes": "Festival se konal 12.–13. 7. 2024 na Hlučínské Štěrkovně. Ticketingová stránka uvádí 13 účinkujících zahrnutých v band_ids. Darkzin uvádí navíc Stará puška a název VVÚ; ticketingová stránka uvádí !V.V.Ú. a Stará puška chybí. Oficiální stránka projektu Stará puška uvádí koncert v Hlučíně 11. 7. 2024, tedy den před festivalem; není proto přidána do band_ids festivalu 12.–13. 7. Profil Stará puška je založen samostatně a zaznamenává tento rozpor. Varianta VVÚ v Darkzinu a !V.V.Ú. na ticketingové stránce není bez dalšího pramene považována za dvě odlišné kapely; v eventu je použito jméno z ticketingové stránky.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

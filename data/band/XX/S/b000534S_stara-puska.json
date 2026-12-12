@@ -1,0 +1,180 @@
+{
+  "id": "b000534S",
+  "name": "Stará puška",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Sólový autorský projekt Petra Matěje, odlišný od kapely Staré pušky. Oficiální stránka uvádí alba z let 2020 a 2024. Darkzin jej uvádí v seznamu účinkujících festivalu 2024, ticketingová stránka jej však vynechává; oficiální web uvádí Hlučín 11. 7. 2024, den před festivalem 12.–13. 7. Totožné vystoupení v rámci festivalového termínu není potvrzeno.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S3",
+      "title": "STARÁ PUŠKA",
+      "publisher": "Stará puška – oficiální web",
+      "url": "https://starepusky.cz/starapuska/",
+      "accessed_at": "2026-12-12",
+      "type": "official_artist_website",
+      "notes": "Oficiální stránka popisuje Starou pušku jako sólový autorský projekt Petra Matěje a uvádí alba z let 2020 a 2024. V přehledu koncertů uvádí Hlučín 11. 7. 2024 v souvislosti s festivalem Starých pušek."
+    },
+    {
+      "id": "S1",
+      "title": "Staré pušky festival 2024 (vol.1)",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/stare-pusky-festival-2024-vol-1-/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_archive",
+      "notes": "Archiv uvádí termín 12.–13. 7. 2024, Hlučínskou Štěrkovnu v Hlučíně a 14 jmen účinkujících včetně Degradace. V seznamu je uvedena také Stará puška a název VVÚ."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
