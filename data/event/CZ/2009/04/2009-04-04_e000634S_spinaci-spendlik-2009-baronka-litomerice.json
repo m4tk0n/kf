@@ -8,7 +8,9 @@
   "venue_id": null,
   "band_ids": [
     "b000080T",
-    "b000341S"
+    "b000341S",
+    "b000592P",
+    "b000591S"
   ],
   "tour_id": null,
   "sources": [
@@ -32,7 +34,7 @@
       "notes": "Datum a místo podle retrospektivního koncertního archivu."
     }
   ],
-  "notes": "Archiv uvádí Spínací špendlík, Demontáž, PSOH a Splodinu. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID.",
+  "notes": "Archiv uvádí Spínací špendlík, Demontáž, PSOH a Splodinu. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID. Doplněny další identifikované kapely a jejich katalogová ID podle samostatných kapelních profilů; zbývající účinkující vyžadují další ověření identity.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -101,6 +103,18 @@
       ]
     },
     "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
       "verified": true,
       "source_ids": [
         "S1"
