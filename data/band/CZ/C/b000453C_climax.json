@@ -1,0 +1,118 @@
+{
+  "id": "b000453C",
+  "name": "Climax",
+  "genres": [
+    "hardcore punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/climax",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská hardcore/punková kapela Climax. Bandzone datuje vznik na přelom let 2001 a 2002; rok založení proto není zúžen na jediný rok. Profil Bandzone uvádí alba První varování a Zločin bez trestu a EP No Time for Heroes. Plakát Brněnecfest XIV ji v roce 2013 označuje jako hc/punk Praha.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Climax – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/climax",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Uvádí Prahu, hardcore/punkové zaměření, vznik na přelomu 2001/2002 a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Brněnecfest XIV – festivalový plakát",
+      "publisher": "PUNKGEN / Brněnecfest",
+      "url": "https://punkgen.sk/plagaty/brnenec14.jpg",
+      "accessed_at": "2026-12-12",
+      "type": "festival_poster",
+      "notes": "Uvádí Climax jako hc/punk z Prahy v programu 29. 6. 2013."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
