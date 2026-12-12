@@ -1,6 +1,6 @@
 {
   "id": "e000408N",
-  "name": "Hasiaci prístroj / Sitňan / Pandana / Punkhart",
+  "name": "Hasiaci prístroj / Sitňan / Pandana / Punkhart – Stará Pekáreň, Nitra",
   "datum_od": "2005-04-09",
   "datum_do": "2005-04-09",
   "country": "SK",
@@ -8,7 +8,9 @@
   "venue_id": null,
   "band_ids": [
     "b000164H",
-    "b000270S"
+    "b000270S",
+    "b000918P",
+    "b000919P"
   ],
   "tour_id": "t000005U",
   "sources": [
@@ -133,7 +135,31 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
-  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu."
+  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu.\nPUNKGEN uvádí vedle Hasiaci prístroj a Sitňanu také Pandanu a Punkhart; doplněny minimální profily b000918P a b000919P. Event je součástí Uhaste smäd tour 2005 (t000005U)."
 }
