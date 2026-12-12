@@ -301,3 +301,16 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 
 ### Stav neúplných záznamů
 - Značky `ok` byly odstraněny u `e000147K`, `e000153K`, `e000166K`, `e000168K`, `e000191P`, `e000195C`, `e000197C` a `e000200S`, protože úplnost lineupů nebo venue není doložena.
+
+
+## Následná kontrola historických přehlídek – 12. 12. 2026
+
+Při navazující kontrole oficiálního koncertního archivu Zóny A (https://www.zonaa.sk/koncerty.html) byly znovu prověřeny soutěžní akce, u nichž archiv neuvádí úplný program. Záznamy byly porovnány s aktuálním `event_oprava.json`; u žádného z níže uvedených eventů se nyní nevyskytuje značka `ok`.
+
+- `e000147K` – 18. 6. 1988, DK Ružinov, obvodné kolo politickej piesne. Archiv uvádí Zónu A a název přehlídky, nikoli ostatní účinkující. Bez změny lineupů a bez `ok`.
+- `e000153K` – listopad 1988, PKO, mestské kolo politickej piesne. Archiv neuvádí den ani úplný seznam účinkujících. Zachována přesnost data na úrovni měsíce; bez `ok`.
+- `e000166K` – 4. 11. 1984, PKO, mestské kolo politickej piesne. Archiv potvrzuje Zónu A, ale neuvádí úplný program. Bez `ok`.
+- `e000168K` – 12. 9. 1984, PKO, obvodná súťaž politickej piesne. Archiv jmenuje Zónu A, Acylpirin a Rabat a pokračuje výpustkou; další účinkující nejsou identifikováni. Existující vazby zůstávají, bez `ok`.
+- `e000180K` – 15. 3. 1984, PKO, obvodná súťaž amatérskych skupín. Archiv jmenuje Paradox, Ex Tip, Brutus, Acylpirin a Mona Líza a pokračuje výpustkou. Aktuální `band_ids` obsahují těchto pět doložených kapel; úplnost programu není prokázána, bez `ok`.
+
+Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiální archiv je dostatečný pro potvrzení uvedených účastí, nikoli pro označení těchto přehlídek jako kompletně ověřených. Další postup vyžaduje samostatný dobový program, plakát nebo nezávislý pramen uvádějící úplný seznam.
