@@ -1,0 +1,130 @@
+{
+  "id": "b000304P",
+  "name": "Prerum",
+  "genres": [],
+  "country": "Slovensko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská kapela Prerum doložená v koncertním archivu PUNKGEN v roce 2013. Archiv ji uvádí jako samostatného účinkujícího „PRERUM (SK)“ vedle samostatné kapely „ODPAL (SK)“ na koncertě 22. 6. 2013 v Banské Bystrici; proto není slučována s profilem Odpal Prerum.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S70",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 23. 3. 2013 v klubu Kaktus v Banské Bystrici Načo Názov, Proti srsti a Nad Vecou. Dále 28. 3. 2013 ve Smerru v Žilině Načo Názov, Pelikanos a Odpal Prerum; a 20. 4. 2013 v bratislavském Randalu Načo Názov, Odpal a Prerum. Zrušený koncert v Košicích 15. 3. 2013 je v archivu výslovně označen jako zrušený a není zahrnut mezi odehrané akce. Dne 20. 4. 2013 v bratislavském Randalu archiv uvádí zvlášť položky ODPAL a PRERUM; proto je nelze bez dalšího důkazu ztotožnit s jedinou kapelou „Odpal Prerum“ z řádku 28. 3. 2013."
+    },
+    {
+      "id": "S71",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 22. 6. 2013 v Banské Bystrici v klubu Bosorka kapely Ilúzia, Pelikanos, Odpal a Prerum. Záznam je samostatný od koncertu 28. 3. 2013 ve Smerru, kde je uveden jediný nerozdělený zápis „ODPAL PRERUM“."
+    },
+    {
+      "id": "S72",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 22. 3. 2013 v Diwadlu v Prievidzi Načo Názov, Jediná Možnosť, Barney Gumble a Proti srsti; Wynston Smyth je přeškrtnutý a akci nelze považovat za účinkování této kapely. Dále 1. 6. 2013 v pivárni Šestka v Púchově uvádí Načo Názov, Odpal, Pre Rum, the Pelicanos a Kačakura."
+    },
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Záznam 22. 6. 2013 v Banské Bystrici uvádí ILÚZIA (SK), PELIKANOS (SK), ODPAL (SK), PRERUM (SK). Záznam 20. 4. 2013 v Bratislavě uvádí Odpal a Prerum jako samostatné účinkující."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S70"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S70",
+        "S71",
+        "S72"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S70",
+        "S71",
+        "S72"
+      ]
+    }
+  }
+}
