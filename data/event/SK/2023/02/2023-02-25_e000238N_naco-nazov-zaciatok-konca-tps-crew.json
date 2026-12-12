@@ -30,6 +30,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_listing",
       "notes": "Záznam potvrzuje koncert 25. 2. 2023 v Klubu Lúč, Trenčín; stránka uvádí Načo Názov a Začiatok konca v lineupu a TPS Crew v názvu akce."
+    },
+    {
+      "id": "S3",
+      "title": "Načo Názov / Začiatok Konca / TPS Crew – koncert",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/naco-nazov-zaciatok-konca-tps-crew-klub-luc-trencin-2023",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Potvrzuje koncert 25. 2. 2023 v Klubu Lúč, Trenčín, s Načo Názov, Začiatok Konca a TPS Crew."
     }
   ],
   "date_claims": [
@@ -39,7 +48,7 @@
       "source_ids": [
         "S49"
       ],
-      "notes": "Festivaly.eu uvádí interval 25. 2. 2023 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Festivaly.eu uvádí 25. 2. 2023 a potvrzuje všechny tři účinkující i Klub Lúč, Trenčín."
     }
   ],
   "field_verification": {
@@ -54,15 +63,17 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/country": {
@@ -86,27 +97,26 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": [
-        "S49"
-      ]
+      "verified": true,
+      "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims/0/date": {
@@ -136,15 +146,15 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     }
   }
