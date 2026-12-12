@@ -5,7 +5,7 @@
   "datum_do": "2005-11-25",
   "country": "SK",
   "city": "Banská Bystrica",
-  "venue_id": null,
+  "venue_id": "v000246K",
   "band_ids": [
     "b000080T",
     "b000164H",
@@ -14,7 +14,7 @@
     "b000270S",
     "b000241N"
   ],
-  "tour_id": null,
+  "tour_id": "t000005U",
   "sources": [
     {
       "id": "S1",
@@ -33,6 +33,24 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí 25. 11. 2005 od 17:30 v Banské Bystrici @ KD Podlavice program Totálne nasazení (CZ), Lord Alex, Karpina, Hasiaci prístroj, Sitňan a No a čo?."
+    },
+    {
+      "id": "S3",
+      "title": "Sitňan – biografia kapely",
+      "publisher": "CS Music",
+      "url": "https://www.csmusic.cz/skup-494-sitnan",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Biografie potvrzuje, že společné koncerty Hasiaci prístroj a Sitňan v roce 2005 byly označovány jako Uhaste smäd tour 2005."
+    },
+    {
+      "id": "S4",
+      "title": "Kultúrny dom Podlavice – oficiálna lokalizace",
+      "publisher": "Mesto Banská Bystrica",
+      "url": "https://www.banskabystrica.sk/podujatia/stkm-banska-bystrica-podlavice-keraming-trencin/",
+      "accessed_at": "2026-12-12",
+      "type": "official_municipal_venue_reference",
+      "notes": "Oficiální městská stránka uvádí Kultúrny dom Podlavice na adrese Jaseňová 1, Banská Bystrica."
     }
   ],
   "date_claims": [
@@ -87,8 +105,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -98,8 +118,10 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -178,5 +200,6 @@
         "S2"
       ]
     }
-  }
+  },
+  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu. Místo konání KD Podlavice propojeno s existujícím profilem v000246K."
 }
