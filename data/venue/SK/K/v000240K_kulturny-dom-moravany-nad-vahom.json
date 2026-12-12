@@ -1,0 +1,82 @@
+{
+  "id": "v000240K",
+  "name": "Kultúrny dom Moravany nad Váhom",
+  "country": "SK",
+  "city": "Moravany nad Váhom",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Kulturní dům v Moravanech nad Váhom, místo konání Punk Show dne 30. 4. 2010 s kapelami Načo Názov, Začiatok Konca, Punkreas a Odpad. Přesná adresa není v použitém archivním pozvání uvedena.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punk Show – Moravany nad Váhom 30. 4. 2010",
+      "publisher": "Szene1.at / SIGI agency",
+      "url": "https://www.szene1.at/event/punk_show_kulturny_dom_moravany_nad_vahom_30-4-2010-eid252278",
+      "accessed_at": "2026-12-12",
+      "type": "event_listing",
+      "notes": "Pozvánka pořadatele uvádí kulturní dům v Moravanech nad Váhom jako místo konání akce 30. 4. 2010."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
