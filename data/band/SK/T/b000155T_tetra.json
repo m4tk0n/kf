@@ -2,15 +2,15 @@
   "id": "b000155T",
   "name": "Tetra",
   "genres": [],
-  "country": "SK",
-  "city": "Bratislava",
+  "country": null,
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími na bratislavské akci v roce 1983. Identita, přesná sestava, žánr, období činnosti a diskografie zatím nebyly nezávisle ověřeny. Profil je založen jako minimální koncertně doložený záznam; nelze jej bez dalších pramenů ztotožňovat s jinými skupinami stejného nebo podobného názvu.",
+  "description": "Hudební skupina doložená v oficiálním koncertním archivu Zóny A na obvodní soutěži politické písně v PKO, Bratislava, dne 6. 10. 1983. Archivní záznam potvrzuje účast na této akci, nikoli původ kapely. Sestava, žánr, období činnosti a diskografie nejsou zatím ověřeny; nelze ji bez dalších důkazů ztotožňovat s jinými skupinami stejného názvu.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Oficiální chronologický koncertní archiv uvádí skupinu Tetra mezi účinkujícími na koncertě v Bratislavě v roce 1983."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – koncerty (6. 10. 1983)",
+      "publisher": "Zóna A (oficiální koncertní archiv)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí Ex Tip, Brutus, Ján Kuric a Tetra na obvodní soutěži politické písně v PKO dne 6. 10. 1983; výpustka značí další účinkující."
     }
   ],
   "field_verification": {
@@ -44,16 +53,12 @@
       "source_ids": []
     },
     "/country": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls": {
       "verified": false,
@@ -62,7 +67,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -90,8 +96,11 @@
       "source_ids": []
     },
     "/sources": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/field_verification": {
       "verified": false,
