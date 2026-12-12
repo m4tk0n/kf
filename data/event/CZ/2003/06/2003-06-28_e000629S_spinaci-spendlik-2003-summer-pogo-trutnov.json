@@ -8,7 +8,9 @@
   "venue_id": null,
   "band_ids": [
     "b000080T",
-    "b000341S"
+    "b000341S",
+    "b000134N",
+    "b000209K"
   ],
   "tour_id": null,
   "sources": [
@@ -32,7 +34,7 @@
       "notes": "Datum a místo podle retrospektivního koncertního archivu."
     }
   ],
-  "notes": "Archiv uvádí Spínací špendlík, Tass, N.V.Ú. a Konflikt jako spoluúčinkující. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID.",
+  "notes": "Archiv uvádí Spínací špendlík, Tass, N.V.Ú. a Konflikt jako spoluúčinkující. Záznam je založen podle retrospektivního archivu Totálního nasazení; přesná identita venue není zatím propojena s katalogovým ID. Katalogová identita N.V.Ú. je propojena přes existující profil b000134N a slovenský Konflikt přes b000209K. Tass zůstává bez katalogového ID: samotný název bez dalšího identifikátoru nestačí k bezpečnému přiřazení profilu.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -101,6 +103,18 @@
       ]
     },
     "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
       "verified": true,
       "source_ids": [
         "S1"
