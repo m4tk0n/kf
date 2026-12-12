@@ -141,7 +141,7 @@ Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu 
 - Doberské listy 6/2012 (obecní zpravodaj) potvrzují, že třetí ročník DOBRfestu proběhl v sobotu 16. 6. 2012 a Mletý Standard na něm vystoupil místo původně plánované kapely Jakoby Nic.
 - Další program podle zpravodaje: Final Destiny, The Lights Of Reims, Trochumoc, Rusty Fox a Bidon.
 - Přesné místo v obci Dobrá není v článku jasně specifikováno; `venue_id` zůstává null.
-- **Časový konflikt:** vlastní archiv Mletého Standardu uvádí na stejný den 16. 6. 2012 také FM OPEN FEST v Sokolíku ve Frýdku-Místku. Obě události jsou zdrojově doložené, ale není zatím jasné, zda kapela hrála na obou, nebo zda je jeden údaj chybný. Konflikt je poznamenán i v `e000359E`; žádný záznam nebyl bez důkazu odstraněn.
+- **Dvě samostatné akce téhož dne:** vlastní archiv Mletého Standardu uvádí 16. 6. 2012 také FM OPEN FEST v Sokolíku ve Frýdku-Místku (`e000359E`); obecní reportáž samostatně potvrzuje DOBRfest v Dobré (`e000360E`). Obě akce mají odlišná místa a vlastní zdroje. Časy koncertů nejsou doloženy, takže možnost vystoupení kapely na obou akcích zůstává otevřená; nejde o duplicitu eventů.
 
 
 ## Další potvrzené koncerty – březen 2011 až červen 2012
@@ -359,7 +359,7 @@ Nové profily:
 - `b000615O` Ohlašovna
 
 Doplněné eventy:
-- `e000360E` DOBRfest 2012: The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Jakoby Nic není přidáno, protože obecní report výslovně říká, že Mletý Standard vystoupil místo původně plánované kapely Jakoby Nic.
+- `e000360E` DOBRfest 2012: Final Destiny, Mletý Standard, The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Jakoby Nic není účinkující – obecní report výslovně říká, že Mletý Standard vystoupil místo původně plánované kapely Jakoby Nic.
 - `e000367E` Odhalení Občana: Parkinson, Cod Livers, Existenc a Líheň.
 - `e000332E` Oakfest: Deverova chyba, Human Puppet, Illinoise, Rattle Bucket a Social Party vedle Aqva Silentia.
 - `e000379E` Sweetsen Fest 011 – Stoun Stage: Líheň, Stone Free, Behind the Door a Dolls in the Factory.
@@ -396,7 +396,7 @@ Z koncertních archivů a dobových programů byly založeny evidenční profily
 - `b000621S` Snowblind
 
 Doplněné eventy:
-- `e000360E` DOBRfest 2012: The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Jakoby Nic není účinkující – obecní report výslovně říká, že Mletý Standard vystoupil místo původně plánované kapely Jakoby Nic.
+- `e000360E` DOBRfest 2012: Final Destiny, Mletý Standard, The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Jakoby Nic není účinkující – obecní report výslovně říká, že Mletý Standard vystoupil místo původně plánované kapely Jakoby Nic.
 - `e000367E` Odhalení Občana: Parkinson, Cod Livers, Existenc a Líheň.
 - `e000332E` Oakfest: Deverova chyba, Human Puppet, Illinoise, Rattle Bucket a Social Party vedle Aqva Silentia.
 - `e000379E` Sweetsen Fest 011 – Stoun Stage: Líheň, Stone Free, Behind the Door a Dolls in the Factory.
