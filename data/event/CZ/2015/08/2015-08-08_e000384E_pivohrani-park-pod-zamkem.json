@@ -7,7 +7,12 @@
   "city": "Frýdek-Místek",
   "venue_id": null,
   "band_ids": [
-    "b000334M"
+    "b000880S",
+    "b000334M",
+    "b000560P",
+    "b000632E",
+    "b000889T",
+    "b000890S"
   ],
   "tour_id": null,
   "lineup": [
@@ -57,6 +62,15 @@
       "accessed_at": "2026-12-11",
       "type": "official_event_program",
       "notes": "Městský článek z 4. 8. 2015 oznamuje Pivohraní na sobotu 8. 8. 2015 v Parku pod zámkem. Program: Slepí křováci 14:30–15:30, Mletý Standard 15:55–16:55, Prouza 17:20–18:20, Echt! 18:45–19:45, Tony Ducháček & Garage 20:10–21:10 a Sto zvířat 21:35–22:35. Programový zdroj předchází akci; faktické odehrání není samostatně potvrzeno."
+    },
+    {
+      "id": "S2",
+      "title": "Oficiální program – koncert / festival",
+      "publisher": "Statutární město Frýdek-Místek / NašePraha.cz",
+      "url": "https://www.frydekmistek.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_contemporary_program",
+      "notes": "Oficiální městský program Pivohraní 8. 8. 2015 uvádí kompletní šestici Slepí křováci, Mletý Standard, Prouza, Echt!, Tony Ducháček & Garage a Sto zvířat."
     }
   ],
   "date_claims": [
@@ -111,13 +125,49 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/lineup": {
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
