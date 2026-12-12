@@ -591,3 +591,11 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Název eventu sjednocen na „Underground Fest V – Martin“, aby odpovídal festivalu a měsíčnímu indexu, nikoli jen dvěma z jeho účinkujících.
 - Zachováno všech 48 propojených kapel z oficiálního programu. Oznámení pokračuje dalšími jmény („HOW?NO!CUC...“), proto zůstává /band_ids neúplné a event bez ok.
 - Odstraněna duplicitní kopie zdroje FOBIAZINE; zachováno jedno oficiální oznámení a samostatný archiv PUNKGEN.
+
+
+### Revize FM OPEN FEST a DOBRfest 2012 – e000359E / e000360E
+
+- Rozpor v koncertním archivu Mletého Standardu byl rozřešen jako dvě samostatné akce konané ve stejný den: FM OPEN FEST v Sokolíku, Frýdek-Místek (e000359E), a DOBRfest v areálu Cyklobaru, Dobrá (e000360E). Mletý Standard má vlastní archivní záznam pro FM OPEN FEST a dobový obecní report pro DOBRfest; časy vystoupení nejsou známy, takže obě účasti zůstávají evidovány.
+- Z e000359E odstraněn nesouvisející zdroj Doberských listů, který popisuje jinou akci v Dobré. Záznam FM OPEN FEST zůstává s jedním doloženým účinkujícím a bez příznaku ok, protože úplný festivalový program není doložen.
+- e000360E doplněn o Final Destiny (`b000812F`), čímž skutečný lineup podle obecní reportáže obsahuje šest kapel: Final Destiny, Mletý Standard, The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Jakoby Nic bylo pouze původně plánované a Mletý Standard je nahradil.
+- Založen venue `v000243C` „Cyklobar – Dobrá“ podle obecní pozvánky a následné reportáže. e000360E zůstává `ok`.
