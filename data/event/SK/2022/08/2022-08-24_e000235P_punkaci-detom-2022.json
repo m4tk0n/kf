@@ -62,7 +62,8 @@
     "b000764L",
     "b000765F",
     "b000766N",
-    "b000767T"
+    "b000767T",
+    "b000696P"
   ],
   "tour_id": null,
   "sources": [
@@ -82,7 +83,7 @@
       "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
       "accessed_at": "2026-12-12",
       "type": "official_festival_lineup",
-      "notes": "Oficiální stránka zveřejňuje 52 konkrétně jmenovaných interpretů a výslovně doplňuje „a další“. Všech 52 zveřejněných jmen bylo spárováno s existujícími záznamy nebo nově založeno."
+      "notes": "Oficiální stránka organizátora/pořadatele uvádí 52 konkrétně jmenovaných interpretů, interval 24.–27. 8. 2022 a letiště Trenčín; zároveň výslovně doplňuje „a ďalší“ a uvádí, že během čtyř hracích dnů vystoupí téměř 70 interpretů. Všech 52 zveřejněných jmen je v katalogu propojeno; další jména doplňují zdroje S3 a S4."
     },
     {
       "id": "S3",
@@ -100,7 +101,7 @@
       "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2022/",
       "accessed_at": "2026-12-12",
       "type": "festival_archive",
-      "notes": "Archiv potvrzuje další názvy a upozorňuje, že The Adicts z programu vypadli. The Adicts proto nejsou v band_ids zahrnuti. Zdroj rovněž uvádí další nejmenované interprety; kompletní lineup stále není doložen."
+      "notes": "Archiv Darkzin potvrzuje festivalový interval, letiště Trenčín, změnu programu (The Adicts odpadli) a další názvy. Z jeho seznamu doplněn Pentagramček (b000696P), který chyběl v původním eventu. Archiv rovněž uvádí další nejmenované interprety; kompletní lineup stále není doložen."
     }
   ],
   "date_claims": [
@@ -108,9 +109,18 @@
       "date": "2022-08-24",
       "precision": "day",
       "source_ids": [
+        "S2",
         "S49"
       ],
-      "notes": "Festivaly.eu uvádí interval 24.–27. 8. 2022 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Oficiální pořadatel potvrzuje začátek festivalu 24. 8. 2022; sekundární archiv Festivaly.eu potvrzuje stejný interval."
+    },
+    {
+      "date": "2022-08-27",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Oficiální pořadatel potvrzuje poslední den festivalu 27. 8. 2022."
     }
   ],
   "field_verification": {
@@ -121,37 +131,39 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S4"
       ]
     },
     "/band_ids": {
@@ -169,8 +181,9 @@
       ]
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
@@ -185,24 +198,28 @@
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S49"
       ]
     },
@@ -644,6 +661,36 @@
         "S2",
         "S3",
         "S4"
+      ]
+    },
+    "/band_ids/56": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
