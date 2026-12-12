@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání koncertu Aqva Silentia doložené archivem koncertů Totálního nasazení; přesná adresa zatím neověřena.",
+  "description": "Rockový klub Hangár v Opavě, poblíž nádraží Opava-východ. Existenci a umístění klubu potvrzuje retrospektivní článek A2; koncert Aqva Silentia a Šanov I dne 7. 12. 2002 uvádí archiv Totálního nasazení. Přesná adresa není ověřena.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,19 +21,30 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv koncertů Totálního nasazení retrospektivně uvádí účast Aqva Silentia na daném koncertě. Uvedené další kapely jsou převzaty pouze tam, kde je archiv výslovně jmenuje."
+    },
+    {
+      "id": "S2",
+      "title": "Bezruč by se divil – historie klubu Hangár",
+      "publisher": "A2",
+      "url": "https://advojka.cz/a2-article/2006-14-bezruc-by-se-divil/",
+      "accessed_at": "2026-12-12",
+      "type": "venue_history",
+      "notes": "Retrospektivní článek popisuje rockový klub Hangár v Opavě poblíž nádraží Opava-východ a jeho krátkou existenci; nepřináší přesnou adresu."
     }
   ],
   "field_verification": {
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/address": {
