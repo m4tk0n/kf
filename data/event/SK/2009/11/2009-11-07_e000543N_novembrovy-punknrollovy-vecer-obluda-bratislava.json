@@ -1,0 +1,234 @@
+{
+  "id": "e000543N",
+  "name": "Novembrový Punk'n'rollový večer – Degradace / Crooked Beats / Kaktus / The 77, Klub Obluda, Bratislava",
+  "datum_od": "2009-11-07",
+  "datum_do": "2009-11-07",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "v000163O",
+  "band_ids": [
+    "b000278D",
+    "b000277C",
+    "b000287K",
+    "b000396T"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 7. 11. 2009 Bratislava/Obluda a line-up Degradace, Crooked Beats, Kaktus a The 77."
+    },
+    {
+      "id": "S2",
+      "title": "The 77 – koncertní archiv",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/the77",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv The 77 uvádí 7. 11. 2009 Bratislava, listopadový punk'n'rollový večer v Obludě, společně s Kaktus, Degradací a Crooked Beats; komentář kapely zpětně hodnotí koncert."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-11-07",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Přesné datum uvádí PUNKGEN i retrospektivní koncertní archiv The 77."
+    }
+  ],
+  "notes": "Uskutečnění je podpořeno retrospektivním archivem The 77, který obsahuje komentář ke koncertu po jeho odehrání. Line-up se shoduje s PUNKGEN.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

@@ -5,7 +5,7 @@
   "datum_do": "2013-01-25",
   "country": "SK",
   "city": "Bratislava",
-  "venue_id": null,
+  "venue_id": "v000163O",
   "band_ids": [
     "b000290S",
     "b000343P",
@@ -69,8 +69,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
