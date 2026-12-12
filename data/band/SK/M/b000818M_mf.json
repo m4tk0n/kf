@@ -1,0 +1,144 @@
+{
+  "id": "b000818M",
+  "name": "MF",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Nové Mesto nad Váhom",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/mf1",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková kapela z Nového Mesta nad Váhom, působící od roku 2002. V roce 2005 vystoupila mimo jiné na koncertě Hasiaci prístroj / Sitňan v Moravanech nad Váhom.",
+  "rok-od": 2002,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    "Nabité (2009)"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MF – profil interpreta",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/mf/",
+      "accessed_at": "2026-12-12",
+      "type": "artist_profile",
+      "notes": "Profil uvádí MF jako punkrockovou kapelu ze Slovenska, z Nového Mesta nad Váhom, působící od roku 2002; uvádí album Nabité (2009)."
+    },
+    {
+      "id": "S2",
+      "title": "MF – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/mf1",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil kapely MF, odpovídající regionálnímu interpretovi z Nového Mesta nad Váhom."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
