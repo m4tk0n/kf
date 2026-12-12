@@ -15,7 +15,7 @@
     "facebook": "https://www.facebook.com/reverendbackflash",
     "spotify": null
   },
-  "description": "Rakouská rock'n'rollová kapela z Vídně, založená roku 2003. Kombinuje klasický hard rock s punkem 70. let, power popem a rock'n'rollem. V říjnu 2017 vystoupila na oslavě 18 let Degradace v ostravském Barráku společně s The Trousers, N.V.Ú. a Znouzectností; dobový rozhovor Ostravanu potvrzuje její rakouský původ a přátelské i koncertní vazby na Degradaci a The Trousers.",
+  "description": "Rakouská rock'n'rollová kapela z Vídně, založená roku 2003. Kombinuje klasický hard rock s punkem 70. let, power popem a rock'n'rollem. V říjnu 2017 vystoupila na oslavě 18 let Degradace v ostravském Barráku společně s The Trousers, N.V.Ú. a Znouzectností; dobový rozhovor Ostravanu potvrzuje její rakouský původ a přátelské i koncertní vazby na Degradaci a The Trousers. V dubnu 2016 absolvovala společné čtyřzastávkové Monarchy Madness Tour II s Degradací a The Trousers.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
@@ -98,6 +98,33 @@
       "accessed_at": "2026-12-12",
       "type": "band_interview",
       "notes": "Rozhovor s kapelou potvrzuje původ ve Vídni a popisuje sestavu a hudební vlivy."
+    },
+    {
+      "id": "S6",
+      "title": "THE TROUSERS – Ismét külföldi utakon a garázs rock formáció",
+      "publisher": "Felvidéki ROCK",
+      "url": "https://felvidekirockmagazin.blog.hu/page/40?layout=5&token=635292edd0444c9e44d76ec8ac46ab3b",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Dobové oznámení potvrzuje společné turné s Degradací a The Trousers v dubnu 2016 a čtyři zastávky ve Frýdku-Místku, Olomouci, Vídni a Budapešti."
+    },
+    {
+      "id": "S7",
+      "title": "Nézd meg a The Trousers monarchiás turnévideóját!",
+      "publisher": "Shock!",
+      "url": "https://www.shockmagazin.hu/hirek/nezd-meg-a-the-trousers-monarchias-turnevidejat",
+      "accessed_at": "2026-12-12",
+      "type": "tour_report",
+      "notes": "Report potvrzuje Monarchy Madness Tour II, tři kapely a čtyři zastávky v dubnu 2016."
+    },
+    {
+      "id": "S8",
+      "title": "Reverend Backflash – setlist and gig timeline",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlist/reverend-backflash/2016/kramladen-vienna-austria-734d3695.html",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Koncertní timeline uvádí 1. 4. Sokolík, 2. 4. 15 Minut, 29. 4. Kramladen a 30. 4. Showbarlang."
     }
   ],
   "field_verification": {
@@ -159,7 +186,10 @@
         "S1",
         "S2",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
@@ -182,7 +212,10 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     }
   }
