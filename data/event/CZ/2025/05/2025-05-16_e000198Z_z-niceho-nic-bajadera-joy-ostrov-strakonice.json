@@ -5,7 +5,7 @@
   "datum_do": "2025-05-16",
   "country": "CZ",
   "city": "Strakonice",
-  "venue_id": null,
+  "venue_id": "v000230O",
   "band_ids": [
     "b000015Z",
     "b000082B"
@@ -29,6 +29,15 @@
       "accessed_at": "2026-12-09",
       "type": "event_listing",
       "notes": "Potvrzuje datum 16. 5. 2025, místo Na ostrově 1415, Strakonice a časový rozpis vystoupení Bajadéra Joy a Z ničeho nic."
+    },
+    {
+      "id": "S3",
+      "title": "Prostor 1415",
+      "publisher": "Prostor 1415 – oficiální web",
+      "url": "https://prostor1415.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_profile",
+      "notes": "Potvrzuje adresu Na Ostrově 1415, Strakonice a kulturní sál v objektu Ostrov 1415."
     }
   ],
   "date_claims": [
@@ -83,8 +92,11 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -108,7 +120,7 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/date_claims": {
