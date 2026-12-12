@@ -1,0 +1,294 @@
+{
+  "id": "e000033K",
+  "name": "Koncertní premiéra Zóny A v Lamači s Problémem 5",
+  "datum_od": "1984-07-17",
+  "datum_do": "1984-07-17",
+  "country": "SK",
+  "city": "Bratislava",
+  "venue_id": "v000222O",
+  "band_ids": [
+    "b000022Z",
+    "b000050P"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zóna A – historický přehled kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=8301",
+      "accessed_at": "2026-12-08",
+      "type": "article",
+      "notes": "Punk.cz článek z roku 2008 obsahuje historický odstavec: plánovaný koncert 15. 6. 1984 byl zakázán a první skutečné vystoupení se konalo v červenci 1984 v Lamači. Název Nohama nad zemí patří k titulku samostatné akce z roku 2008, nikoli k sestavě koncertu v roce 1984."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (oficiální web)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv uvádí 17. 7. 1984, Bratislava, Osvetová beseda Lamač, host Problém 5."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – história",
+      "publisher": "Zóna A (oficiální web)",
+      "url": "https://www.zonaa.sk/historia.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Kapela potvrzuje první koncert v júli 1984 v Lamači."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "1984-07-17",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Oficiální koncertní archiv Zóny A uvádí přesný den 17. 7. 1984."
+    },
+    {
+      "date": "1984-07",
+      "precision": "month",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "notes": "Retrospektivní zdroje potvrzují červenec 1984 bez přesného dne."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/performances": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/0/band_id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/0/venue": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/0/time": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/performances/1/band_id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/1/venue": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/performances/1/time": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  },
+  "performances": [
+    {
+      "band_id": "b000022Z",
+      "date": "1984-07-17",
+      "time": null,
+      "venue": "Osvetová beseda Lamač",
+      "notes": "První koncert Zóny A."
+    },
+    {
+      "band_id": "b000050P",
+      "date": "1984-07-17",
+      "time": null,
+      "venue": "Osvetová beseda Lamač",
+      "notes": "Hosté podle oficiálního koncertního archivu Zóny A."
+    }
+  ]
+}
