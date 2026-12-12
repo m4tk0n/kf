@@ -1,22 +1,47 @@
 {
   "id": "b000361K",
   "name": "Karpina",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk",
+    "recessive punk",
+    "satirical rock"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/karpina",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Karpina“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Bratislavská recesisticko-punková formace založená koncem roku 1989. Vznik inicioval zpěvák Ľudovít „Elvis“ Gálka; první sestavu tvořili také Ivan Lacko, Matúš Porubjak, Peter Deák, Peter Guláš a Martin Števko. První větší koncert odehrála přibližně v roce 1991 jako předkapela Zóny A. Karpina kombinuje punkový a rockový základ se satirou, černým humorem a společenskou kritikou. V roce 2025 oznámila koncertní pauzu.",
+  "rok-od": 1989,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "1991",
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Demo pomsty",
+      "year": 1993,
+      "type": "demo"
+    },
+    {
+      "title": "Zlaté klince … do rakvy",
+      "year": 1993,
+      "type": "album"
+    },
+    {
+      "title": "Prievidza",
+      "year": 2006,
+      "type": "album"
+    },
+    {
+      "title": "3ptych.sk",
+      "year": 2009,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +51,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Karpina“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Karpina – Databáza slovenského punku",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapela/karpina/",
+      "accessed_at": "2026-12-12",
+      "type": "band_history_profile",
+      "notes": "Profil uvádí vznik Karpiny koncem roku 1989 v Bratislavě jako recesisticko-punkové formace. Zakladatelé: Ľudovít „Elvis“ Gálka, Ivan Lacko, Matúš Porubjak, Peter Deák, Peter Guláš a Martin Števko. První větší koncert kolem roku 1991 jako předkapela Zóny A. Diskografie: Demo pomsty (1993), Zlaté klince … do rakvy (1993), Prievidza (2006), 3ptych.sk (2009). V roce 2025 koncertní pauza."
     }
   ],
   "field_verification": {
@@ -40,21 +74,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +98,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -82,9 +116,9 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/email": {
@@ -100,9 +134,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -118,9 +152,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
