@@ -87,3 +87,5 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000143K` – září 1989, DK Trnávka, Bratislava; archiv uvádí diskotéku a Zónu A (`b000022Z`), venue `v000064D` existuje a vazby jsou úplné; označeno `ok`.
 - `e000144K` – Slovrock, Dom ROH, Bratislava (27. 11. 1988); ověřeni Zóna A (`b000022Z`), Bez ladu a skladu (`b000119B`), Vidiek (`b000121V`), Marián Varga (`b000646M`) a Chór vážskych muzikantov / CHVM (`b000120C`); všechny profily i venue `v000065D` existují; označeno `ok`.
 - `e000145K` – DK Nivy, Bratislava (19. 9. 1988); lineup Zóna A (`b000022Z`) a Synkopy (`b000138S`) je doložen oficiálním archivem Zóny A, venue `v000066D` existuje; označeno `ok`.
+
+- `e000146K` – Praha, Opatov (21. 6. 1988); dohledáno, že jde o Kulturní středisko Opatov (`v000224K`), potvrzeno Českou televizí, Městskou knihovnou v Praze a akademickou studií. Zóna A (`b000022Z`) je jediný účinkující uvedený v oficiálním archivu; venue propojeno a event označen `ok`.
