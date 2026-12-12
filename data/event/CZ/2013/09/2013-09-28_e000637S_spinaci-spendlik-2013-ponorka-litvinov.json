@@ -1,0 +1,103 @@
+{
+  "id": "e000637S",
+  "name": "Barb Wire Dolls / Nick Cash / Spínací špendlík – Ponorka, Litvínov",
+  "datum_od": "2013-09-28",
+  "datum_do": "2013-09-28",
+  "country": "CZ",
+  "city": "Litvínov",
+  "venue_id": null,
+  "band_ids": [
+    "b000341S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncert: Barb Wire Dolls, Nick Cash a Spínací špendlík",
+      "publisher": "Hudební klub Ponorka Litvínov",
+      "url": "https://bandzone.cz/fan/hudebniklubponorka?at=blog&bp=59",
+      "accessed_at": "2026-12-12",
+      "type": "venue_concert_announcement",
+      "notes": "Příspěvek Ponorky z 24. 9. 2013 avizuje koncert v sobotu 28. 9. 2013 s Barb Wire Dolls, Nick Cash a Spínacím špendlíkem."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2013-09-28",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a místo podle dobového oznámení nebo koncertního archivu."
+    }
+  ],
+  "notes": "Ponorka oznámila koncert s Barb Wire Dolls, Nick Cash a Spínacím špendlíkem. Barb Wire Dolls a Nick Cash nejsou v tomto záznamu vedeny jako katalogové kapely. Venue zatím není propojeno s katalogovým ID.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
