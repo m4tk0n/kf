@@ -1,0 +1,132 @@
+{
+  "id": "b000328P",
+  "name": "Purgen",
+  "genres": [
+    "hardcore punk",
+    "punk rock"
+  ],
+  "country": "RU",
+  "city": "Moskva",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ruská hardcore-punková kapela Purgen z Moskvy, založená v roce 1989 Ruslanem Gvozděvem a jeho spolužákem Čikatilem. Patří k výrazným představitelům ruského punku; později do jejího zvuku vstoupily thrash metalové a crossoverové prvky.",
+  "rok-od": 1989,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S77",
+      "title": "PUNKGEN – koncerty 2018; XII. Punk Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Plakát XII. Punk Fest uvádí kapelu Purgen."
+    },
+    {
+      "id": "S1",
+      "title": "PURGEN – profil kapely na Mighty Sounds",
+      "publisher": "Mighty Sounds",
+      "url": "https://www.mightysounds.cz/kapela/purgen",
+      "accessed_at": "2026-12-12",
+      "type": "festival_band_biography",
+      "notes": "Profil uvádí Rusko, Moskvu, vznik v roce 1989 a hardcore punk."
+    },
+    {
+      "id": "S2",
+      "title": "PURGEN – rozhovor na Punk.cz",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=1111&record=9265",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor popisuje založení skupiny v Moskvě roku 1989 a osobu frontmana Ruslana Gvozděva."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S77"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S77"
+      ]
+    }
+  }
+}
