@@ -394,3 +394,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - `e000217K` – sjednocen duplicitní záznam zdroje, protože oba záznamy odkazovaly na stejný koncertní archiv Punkgen. Archiv potvrzuje 7. 7. 2006, XXX klub v Púchově a kompletní pětici Načo Názov, Picasso Blot, S.N.T.!, Recidiva a Fatal Error. Opraven název eventu a jeho index tak, aby uváděly celý lineup; opraveny i příznaky ověření data a lineupů (https://punkgen.sk/koncerty.php?year=2006).
 - `e000218K` – sjednoceny duplicitní záznamy reportu z Punkgenu; ponechán archiv koncertů a samostatný dobový report. Kompletní lineup je Načo Názov, Zeměžluč, Picasso Blot, Bariéra, Scarto a Ilegality. Archiv uvádí XXX klub; nadpis reportu uvádí XXL, ale text reportu XXX. Zachován XXX podle koncertního archivu a textu reportu. Opraven název eventu, index a zdrojové vazby pro jednotlivé kapely; přesné datum 20. 10. 2006 potvrzují oba prameny (https://punkgen.sk/koncerty.php?year=2006; https://www.punkgen.sk/reporty.php?id=66).
+
+
+### Revize eventů e000221K–e000223K – leden až březen 2010
+
+- `e000221K` – Punkgen uvádí 23. 1. 2010 v KD Beluša šest kapel: Debustrol, Načo Názov, Suburban Terrorist (USA), Flessless, Brainscan a Editor. Zachována samostatná minimální identita americky označeného Suburban Terrorist (`b000657S`), bez sloučení se slovenskou stejnojmennou kapelou. Odstraněny duplicitní kopie téhož zdroje, opraven název eventu a index, všechny vazby ověřeny (https://punkgen.sk/koncerty.php?year=2010).
+- `e000222K` – Punkgen potvrzuje 13. 2. 2010, Barbar, Topoľčany a tři kapely: Načo Názov, Sixth Sense a Fight 4 Life. Odstraněna duplicitní kopie stejného zdroje, opraven název eventu a index i nepravdivé příznaky neověřeného data (https://punkgen.sk/koncerty.php?year=2010).
+- `e000223K` – Punkgen potvrzuje 27. 3. 2010, Smerr Pub, Žilina a lineup Zeměžluč, Načo Názov a Potulný orchester. Odstraněna duplicitní kopie stejného zdroje, opraven název eventu a index i příznaky ověření data a lineupů (https://punkgen.sk/koncerty.php?year=2010).
