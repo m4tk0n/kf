@@ -151,3 +151,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - Kontrola konzistence trackeru: `e000147K`, `e000153K`, `e000166K` a `e000168K` jsou soutěžní přehlídky politické písně; dostupný archiv neprokazuje úplné programy (u `e000168K` navíc uvádí další neuvedené účinkující), proto byly chybně připojené značky `ok` odebrány.
 - `e000159K` – potvrzen host Bubu a existuje minimální profil `b000655B`; event zůstává `ok` jako kompletní seznam archivem jmenovaných účinkujících, další biografická identifikace Bubu je samostatně neověřená.
 - `e000191P`, `e000195C` a `e000197C` – značky `ok` odebrány, protože u těchto záznamů zatím není doložen konkrétní venue profil; lineups jsou ověřené, venue zůstává neidentifikované.
+
+- `e000200S` – ŠAHUN ’93, Starý Šachov (18. 9. 1993); doplněna kontrola všech sedmi evidovaných kapel, ale kronika pokračuje formulací „a další“, takže seznam účinkujících není úplný; bez `ok`.
+- `e000201H` – Minirockfest, Harold Club, Děčín (28. 10. 1993); ověřeno sedm účinkujících, založen venue `v000233H`; `ok`.
+- `e000202K` – undergroundový koncert v Kolencích (říjen 1989); ověřeno pět jmenovaných kapel, kronika však uvádí i další neuvedené účinkující; bez `ok`.
+- `e000203P` – první koncert Slniečka (23. 12. 1983); jeden účinkující a přesné datum potvrzuje městská kronika Piešťan; místo konání nebylo uvedeno, `ok`.
+- `e000204R` – Ozvěny Rockfestu, Svitavy (březen 1989); doplněna Zóna A (`b000022Z`) k Aku-Aku, Oscar Band a Rozmazaným dětem; archiv používá výpustku pro další účinkující a venue není doloženo, bez `ok`.
+- `e000205D` – Diturvit – Live Nitra (1985); doložen jediný účinkující Diturvit a rok koncertního záznamu; místo konání není doloženo, `ok`.
+- `e000206P` – první koncert Spray (1985); založen profil B klub (`v000234B`) a propojen s eventem; `ok`.
+- `e000207K` – Spray + Kóta 22, Lamač, Bratislava (1986); oba účinkující propojeni, konkrétní prostor není v prameni pojmenován; `ok`.
+- `e000208P` – první veřejné vystoupení Containeru, Banská Bystrica (1989); propojeno pět doložených kapel: Container, Šanov, Hasiaci prístroj, Znouzectnost a Ostrov P; `ok`.
+- `e000209P` – první oficiální koncert Containeru, Banská Bystrica (2. 2. 1990); propojeny Container, Šanov a Ostrov P; odlišen od veřejného vystoupení z roku 1989; `ok`.
