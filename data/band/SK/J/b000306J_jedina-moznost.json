@@ -1,0 +1,136 @@
+{
+  "id": "b000306J",
+  "name": "Jediná Možnosť",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská hardcore-punková kapela z prievidzského okresu. První oficiální zkoušku odehrála 13. 3. 2004. V rozhovoru z roku 2017 členové popisují tříčlennou sestavu Peter (kytara a zpěv), Róbert (bicí) a Palo (basa).",
+  "rok-od": 2004,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S72",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Jediná Možnosť v programu 22. 3. 2013 v Diwadlu, Prievidza."
+    },
+    {
+      "id": "S73",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí Jedinou možnosť jako účinkující na akci 10. 2. 2007 v S klubu v Prievidzi. Archiv ŠHT na stejném datu uvádí Sitňan místo ŠHT/Jediné možnosti; rozpor je zaznamenán v eventu e000413P."
+    },
+    {
+      "id": "S74",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Chronologie ŠHT uvádí Jedinou možnosť jako spoluúčinkující na Halloween party 4. 11. 2017 v U Džajra v Žiaru nad Hronom."
+    },
+    {
+      "id": "S1",
+      "title": "Jediná Možnosť – rozhovor na PUNKGEN",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/interview.php?with=jedinamoznost",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor z 30. 1. 2017 popisuje kapelu jako hardcorem nasáklý punk z prievidzského okresu; Peter uvádí první oficiální zkoušku 13. 3. 2004 a sestavu Peter, Róbert, Palo."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S72",
+        "S73",
+        "S74"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S72",
+        "S73",
+        "S74"
+      ]
+    }
+  }
+}
