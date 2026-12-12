@@ -5,14 +5,14 @@
     "rock"
   ],
   "country": "Slovensko",
-  "city": null,
+  "city": "Bratislava",
   "urls": {
     "web": "https://www.hrubydomaciprodukt.sk/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská rocková kapela s koncertní činností na Slovensku a v Česku. Oficiální web uvádí skladby Fakt dobrý plán a Priesečník času a přípravu třetího studiového alba. Přesné město původu a rok založení nejsou v použitém zdroji doloženy.",
+  "description": "Slovenská rocková kapela s koncertní činností na Slovensku a v Česku. Oficiální web uvádí skladby Fakt dobrý plán a Priesečník času a přípravu třetího studiového alba. Databáza slovenského punku lokalizuje Hrubý domáci produkt do Bratislavy; přesný rok založení není v použitých zdrojích doložen.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -37,6 +37,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_website",
       "notes": "Oficiální web označuje skupinu jako rockovou kapelu, potvrzuje koncertní činnost na Slovensku a v Česku a připravovaný třetí studiový album. Na webu jsou zveřejněny skladby Fakt dobrý plán a Priesečník času; koncertní kalendář pro rok 2026."
+    },
+    {
+      "id": "S48",
+      "title": "Databáza slovenského punku – kapitola H",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-h/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Hrubý Domáci Produkt“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
     }
   ],
   "field_verification": {
@@ -63,9 +72,9 @@
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S48"
       ]
     },
     "/urls": {
@@ -77,7 +86,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S48"
       ]
     },
     "/rok-od": {
