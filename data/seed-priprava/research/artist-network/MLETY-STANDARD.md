@@ -366,3 +366,47 @@ Doplněné eventy:
 - `e000334E` Zelesa Fest: The Fialky (`b000349T`) a Ohlašovna doplněny vedle Aqva Silentia.
 
 Uvedené nové profily jsou zapsány také do odpovídajících indexů kapel. Profily bez nezávislé biografie jsou evidenční minimum založené na primárním koncertním programu; další práce musí dohledat jejich původ, město, žánr, historii a případné již existující alternativní názvy.
+
+
+## Doplnění line-upů dalších eventů – 12. 12. 2026
+
+Z koncertních archivů a dobových programů byly založeny evidenční profily pro dříve nezapojené účinkující:
+- `b000599T` The Lights Of Reims
+- `b000600T` Trochumoc
+- `b000601R` Rusty Fox
+- `b000602B` Bidon
+- `b000603P` Parkinson
+- `b000604C` Cod Livers
+- `b000605E` Existenc
+- `b000606L` Líheň
+- `b000607D` Deverova chyba
+- `b000608H` Human Puppet
+- `b000609I` Illinoise
+- `b000610R` Rattle Bucket
+- `b000611S` Social Party
+- `b000612S` Stone Free
+- `b000613B` Behind the Door
+- `b000614D` Dolls in the Factory
+- `b000615O` Ohlašovna
+- `b000616P` Public Scandall
+- `b000617N` Nausea
+- `b000618Z` Zatracená generace
+- `b000619S` Spiritus
+- `b000620C` Cross of Darkness
+- `b000621S` Snowblind
+
+Doplněné eventy:
+- `e000360E` DOBRfest 2012: The Lights Of Reims, Trochumoc, Rusty Fox a Bidon. Jakoby Nic není účinkující – obecní report výslovně říká, že Mletý Standard vystoupil místo původně plánované kapely Jakoby Nic.
+- `e000367E` Odhalení Občana: Parkinson, Cod Livers, Existenc a Líheň.
+- `e000332E` Oakfest: Deverova chyba, Human Puppet, Illinoise, Rattle Bucket a Social Party vedle Aqva Silentia.
+- `e000379E` Sweetsen Fest 011 – Stoun Stage: Líheň, Stone Free, Behind the Door a Dolls in the Factory.
+- `e000334E` Zelesa Fest: The Fialky (`b000349T`) a Ohlašovna vedle Aqva Silentia.
+- `e000326E` Simona fest: Public Scandall doplněn vedle Aqva Silentia, Proti směru a Degradace.
+- `e000368E` Frýdek-Místek sobě: Nausea, Cod Livers a Existenc doplněni vedle Mletého Standardu.
+- `e000358E` Plexis – koncert ve Stounu: doplněn Plexis (`b000012P`).
+- `e000320E` Tančírna: doplněny Model 77 (`b000594M`) a Šanov 1 (`b000008S`).
+- `e000365E` Raven fest: Zatracená generace, Spiritus, Cross of Darkness a Snowblind.
+- `e000356E` DOUŠI BUŠI: Zatracená generace, Parkinson a MadFalls.
+- `e000370E` Možná přijde i Batman: Zatracená generace a Spiritus doplněny; Myšlenková Křeč a Crooked Beats zůstávají bez bezpečně ověřeného profilu.
+
+U nových evidenčních profilů jsou nezjištěná pole ponechána prázdná. Jsou zapsány do rejstříků `indexb_XX_*`; další rešerše má rozšířit jejich identitu a ověřit, zda se některé názvy nevztahují k již existujícím profilům.
