@@ -34,7 +34,8 @@
     "b000668V",
     "b000314W",
     "b000410Z",
-    "b000111Z"
+    "b000111Z",
+    "b000681O"
   ],
   "tour_id": null,
   "sources": [
@@ -64,6 +65,15 @@
       "accessed_at": "2026-12-12",
       "type": "municipal_chronicle",
       "notes": "Městská kronika potvrzuje konání V. ročníku 17.–18. 8. 2007 a uvádí přibližně 35 tuzemských i zahraničních kapel. Její počet je vyšší než 28 interpretů v dostupném festivalovém archivu; lineup proto zůstává neúplný a event se nesmí označit ok."
+    },
+    {
+      "id": "S52",
+      "title": "Leniwiec – koncertní archiv",
+      "publisher": "Leniwiec – oficiální web kapely",
+      "url": "https://leniwiec.eu/koncerty_arch_e.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Leniwiec potvrzuje festival Pod Parou 17.–18. 8. 2007 a uvádí další účinkující: The Exploited, Paragraf 219, Konec konců, Vision Days, Družba, Benjaming Band, Speichelbroiss, Konflikt, Zeměžluč, Vyčůrat a spát, Punk Floid, Prawda a Oranžovej vykřičník. Tím je doložen další chybějící účinkující; celkový seznam zůstává neúplný, protože městská kronika uvádí přibližně 33 kapel a dostupný festivalový archiv 28."
     }
   ],
   "date_claims": [
@@ -121,7 +131,8 @@
       "verified": false,
       "source_ids": [
         "S50",
-        "S51"
+        "S51",
+        "S52"
       ]
     },
     "/tour_id": {
@@ -324,6 +335,12 @@
       "verified": true,
       "source_ids": [
         "S50"
+      ]
+    },
+    "/band_ids/28": {
+      "verified": true,
+      "source_ids": [
+        "S52"
       ]
     }
   }
