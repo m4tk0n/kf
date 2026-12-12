@@ -1,0 +1,128 @@
+{
+  "id": "e000428P",
+  "name": "Punkáči deťom 2012 – Hasiaci prístroj / N.V.Ú. / Odpad / Zhoda Náhod / další účinkující",
+  "datum_od": "2012-07-19",
+  "datum_do": "2012-07-21",
+  "country": "SK",
+  "city": "Piešťany",
+  "venue_id": null,
+  "band_ids": [
+    "b000164H",
+    "b000134N",
+    "b000213O"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí festival Punkáči deťom 19.–21. 7. 2012 v areálu Lodenica v Piešťanech. V line-upu jmenuje Hasiaci prístroj, N.V.Ú., Odpad a Zhoda Náhod; band ID jsou přiřazena pouze ověřeným profilům."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2012-07-19",
+      "precision": "range",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "PUNKGEN uvádí festival v rozsahu 2012-07-19 až 2012-07-21; přesný den vystoupení Hasiaci prístroj není určen."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
