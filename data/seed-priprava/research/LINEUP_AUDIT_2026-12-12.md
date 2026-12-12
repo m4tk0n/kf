@@ -263,3 +263,41 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000297N` – Bombura, Brezno (16. 11. 2012); Načo Názov, Rhodesian, Saprohyte a Godnoise; benefiční účel pro útulek Tuláčik zaznamenán; `ok`.
 - `e000298N` – Jazz rock café, Bardejov (7. 4. 2012); Načo Názov, Kamufláž a Cliftons; doložen začátek 19:30; `ok`.
 - `e000299N` – Kocka Rock Pub, Martin (8. 12. 2012); Odpad, Falešný Obvinění, Tri Groše, Načo Názov, Werglův Pjos, 50% Panna a Punktum; doložen začátek 17:00; `ok`.
+
+
+## Pokračování oprav a konsolidace kapel – 12. 12. 2026
+
+### Nové a rozšířené lineupy
+- `e000159K` – doplněn samostatný archivní profil Bubu (`b000655B`) a vazba do eventu; neověřená identita kapely zůstává výslovně oddělena od názvů podobných kapel.
+- `e000194A` – lineup A bude hůř + Terra Ignota je navázán na kanonický profil `b000655T`; duplicitní nově vzniklý profil `b000656T` byl odstraněn.
+- `e000200S` – znovu zkontrolováno sedm pojmenovaných kapel, ale kronika pokračuje formulací „a další“; značka `ok` byla odstraněna.
+- `e000201H` – opraven název kapely z chybného „Hororrock“ na doložené „Horrock“.
+- `e000219F` – lineup rozšířen z 28 na 29 pojmenovaných účinkujících: doplněn Oranžovej vykřičník (`b000681O`) podle oficiálního archivu Leniwiec. Městská kronika uvádí přibližně 33 kapel; čtyři další účinkující zatím nejsou identifikováni, bez `ok`.
+- `e000220F` – doplněn 34členný lineup Fest Pod Parou 2009; „Promile“ bylo odděleno od starší skupiny „4 Promile“ a dostalo samostatný profil `b000680P`; event `ok`.
+- `e000231U` – Urpín Fest 2017 rozšířen na 17 doložených kapel, včetně The Exploited, Vlastný názor, ABBa, Čad, Sitňan, Attack of Rage, Depresy, Editor a Abstract. Zdroj uvádí ještě osm dalších kapel, bez `ok`.
+- `e000233X` – XII. Punk Fest rozšířen o sedm dalších doložených účinkujících: Do řady!, Čertůf punk, Rozpor, Zputnik, N.V.Ú., P.S. a Purgen; report výslovně neposkytuje úplný seznam, bez `ok`.
+- `e000234C` – Číro Fest 2018 rozšířen na 15 pojmenovaných kapel podle koncertního archivu Nežfaleš; zdroj uvádí dalších deset, bez `ok`.
+- `e000236N` – Night Punk doplněn na tři doložené kapely, `ok`.
+- `e000237P` – Punkáči deťom Winter Edition 2023 doplněn na sedm kapel, `ok`.
+- `e000238N` – Klub Lúč 2023 doplněn na Načo Názov, Začiatok Konca a TPS Crew, `ok`.
+- `e000239D` – Detonator Fest 2023 doplněn na sedm kapel včetně nových profilů PVA a Spots, `ok`.
+- `e000240P` – Punx & Summer 2023 doplněn na šest kapel, `ok`.
+- `e000241P` – Punkáči deťom 2023 rozšířen na 53 pojmenovaných interpretů; oba použité programové zdroje uvádějí ještě další účinkující, bez `ok`.
+- `e000242N` – Načo Názov – 30 rokov doplněn na šest kapel včetně Loikaemie a RROR, `ok`.
+- `e000243B` – Bošianská metelica 2024 doplněna na osm kapel včetně Performed, Head2Down, Migrain, Coldblooded, Sunset Trail, Exorcizphobia a Korn SK Revival, `ok`.
+- `e000245K` – Klobucké punkování 2024 potvrzeno v šestici kapel, `ok`.
+- `e000246P` – Punkáči deťom 2025 má 45 propojených účinkujících a kompletní archivní program, `ok`.
+- `e000247N` – koncert v Žaláři rozšířen na čtyři kapely; založeny profily Hrdzavý nóž a Pentagramček, `ok`.
+- `e000248N` – pražský koncert Načo Názov doplněn na čtyři kapely; založeny Poslední Tažení a Výblitek, `ok`.
+- `e000249C` – Cestujúci Punk Island F(W)EST potvrzen v sedmi účinkujících, `ok`.
+- `e000250P` – doplněno šest jmen, ale GoOut/Darkzin uvádějí pět a Festivaly.eu šest; Driák zůstává sporný, bez `ok`.
+
+### Konsolidace duplicitních kapel
+- Čertůf punk: `b000319C` sloučen do kanonického `b000191C`; zdroje byly zachovány, eventy `e000300N` a `e000302N` přesměrovány, index `indexb_CZ_C.json` opraven a duplicitní soubor odstraněn.
+- Driák: `b000493D` sloučen do kanonického `b000456D`; zdroje byly zachovány, eventy `e000246P`, `e000607D`, `e000600D` a `e000620D` přesměrovány, index `indexb_XX_D.json` opraven a duplicitní soubor odstraněn.
+- Apple Juice: `b000517A` sloučen do kanonického `b000444A`; zdroj Fest Pod Parou 2023 byl připojen ke kanonickému profilu, event `e000603D` přesměrován, index `indexb_XX_A.json` opraven a duplicitní soubor odstraněn.
+- Terra Ignota: event `e000194A` používá kanonické `b000655T`; duplicitní `b000656T` odstraněn.
+- Opraveny také indexy `data/index/indexb_*.json` pro nově založené profily; neznámé biografické údaje zůstávají prázdné a nejsou domýšleny.
+
+### Stav neúplných záznamů
+- Značky `ok` byly odstraněny u `e000147K`, `e000153K`, `e000166K`, `e000168K`, `e000191P`, `e000195C`, `e000197C` a `e000200S`, protože úplnost lineupů nebo venue není doložena.
