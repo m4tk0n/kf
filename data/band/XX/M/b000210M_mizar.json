@@ -1,22 +1,50 @@
 {
   "id": "b000210M",
   "name": "Mizar",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "grindcore"
+  ],
+  "country": "Slovensko",
+  "city": "Banská Bystrica",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/mizar",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Grindová kapela z Banské Bystrice, založená v roce 2003 a aktivní do srpna 2011. Bandzone uvádí debutové album z roku 2008, několik split nahrávek a účast na festivalech Obscene Extreme a Fekal Party. Mezi zveřejněné skladby patří Balfaszok (national gaze), Dissapointment a Crust to Trust.",
+  "rok-od": 2003,
+  "rok-do": 2011,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "BALFASZOK (national gaze)",
+      "year": 2008,
+      "type": "release"
+    },
+    {
+      "title": "DISSAPOINTMENT",
+      "year": 2008,
+      "type": "release"
+    },
+    {
+      "title": "CRUST TO TRUST",
+      "year": 2008,
+      "type": "release"
+    },
+    {
+      "title": "Bushkaida (new song)",
+      "year": 2010,
+      "type": "single"
+    },
+    {
+      "title": "The Marco Polo Presencident - New Age",
+      "year": 2010,
+      "type": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S54",
@@ -26,6 +54,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "Mizar – profil kapely na Bandzone",
+      "publisher": "Mizar",
+      "url": "https://bandzone.cz/mizar",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí grindovou kapelu z Banské Bystrice, založenou v roce 2003 a aktivní do srpna 2011. Debutové album z roku 2008 a split nahrávky; skladby Balfaszok (national gaze), Dissapointment a Crust to Trust z roku 2008, singly z roku 2010."
     }
   ],
   "field_verification": {
@@ -40,21 +77,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,21 +101,21 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/prvni koncert": {
@@ -100,9 +137,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/sources": {
@@ -116,8 +153,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
