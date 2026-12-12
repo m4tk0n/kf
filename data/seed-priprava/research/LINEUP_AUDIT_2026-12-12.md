@@ -356,3 +356,11 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - `e000308E` – poslední koncert Aqva Silentia, Chlív (13. 11. 2010); všech sedm kapel doloženo oznámením a vyjádřením kapely, `ok`.
 - `e000309E` – Barrák Music Club, Ostrava (25. 9. 2020); Malomocnost prázdnoty, N.V.Ú. a Aqva Silentia podle oficiálního programu klubu, `ok`.
 - Eventy `e000304E`, `e000305E`, `e000306E` a `e000307E` byly propojeny s existujícím turné `t000004A` „Aqva Silentia – 15 let proti zkáze tour 2010“; tour už tyto čtyři zastávky evidovala ve svém `event_ids`.
+
+- `e000300N` – Oko, Praha (25. 4. 2015); Total Chaos a Načo Názov; `ok`.
+- `e000301N` – Sloboda Fest, Urban Spot Bratislava (28. 5. 2016); šest kapel propojeno podle programu; `ok`.
+- `e000302N` – XII. Punk Fest, Hala Bodus, Havlíčkův Brod (24. 2. 2018); doplněno šest účinkujících. Pravděpodobná duplicita s `e000233X` (festivalový záznam 24.–25. 2. 2018); ponecháno bez `ok` do rozhodnutí o sloučení záznamů.
+- `e000303E` – Detonator 7, Frýdek-Místek (30. 6. 2006); propojeno 11 doložených kapel, ale další jména z plakátu nejsou bezpečně identifikována; bez `ok`.
+- `e000304E`, `e000305E`, `e000306E`, `e000307E`, `e000316E`, `e000339E` – propojeno do výročního turné `t000004A` „Aqva Silentia – 15 let proti zkáze tour 2010“; vytvořen katalogový profil a pending seed `data/seed-priprava/tours.json`. Do `e000305E` doplněni Neznalost Neomlouvá (`b000711N`) a Criminal Mind (`b000712C`); do `e000307E` Punkus Humbertos (`b000713P`); do `e000339E` Volant (`b000360V`) a venue Music Bar Jam (`v000173M`). Všechny tyto zastávky označeny `ok`.
+- `e000308E` – poslední koncert Aqva Silentia, Chlívek, Praha (13. 11. 2010); samostatný závěrečný koncert, nepropojován do výročního turné; `ok`.
+- `e000309E` – Barrák, Ostrava (25. 9. 2020); Malomocnost prázdnoty, NVÚ, Aqva Silentia, Barrák a další doložení účinkující propojeni; `ok`.
