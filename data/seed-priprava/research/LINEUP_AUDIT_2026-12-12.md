@@ -542,3 +542,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - e000314E Punk Picnic 45: archiv Vysokého Napětí jmenuje pět kapel a pokračuje „a další“. Příznak úplnosti /band_ids opraven na false; další kapely nejsou doloženy.
 - e000318E Detonator Fest No. 4: archiv Totálního nasazení jmenuje Zeměžluč, We-me-no, Aqva Silentia a další. Příznak úplnosti /band_ids opraven na false; další kapely nejsou doloženy.
 - Oba eventy zůstávají bez ok.
+
+
+### Korekce úplnosti lineupu – e000324E Kravál fest No. 3
+
+- Archiv Totálního nasazení potvrzuje 8. 8. 2003 na hřišti Kunčice Aqva Silentia, Kohout plaší smrt, Tass a další kapely. Příznak úplnosti /band_ids opraven na false; další účinkující nejsou pojmenováni.
+- Event zůstává bez ok.
