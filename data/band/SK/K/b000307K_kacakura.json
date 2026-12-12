@@ -1,0 +1,148 @@
+{
+  "id": "b000307K",
+  "name": "Kačakura",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Hlohovec",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/kacakura",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková kapela Kačakura z Hlohovce, založená v roce 2001 Ivanem „Žabákem“ Sabem a Markem „Dukátem“ Grajciarem. Vydala koncertní CD Rock Cafe 2004 a EP Svätuškári (2022).",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Rock Cafe 2004",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "Svätuškári",
+      "year": 2022,
+      "type": "EP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S72",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Kačakura v programu 1. 6. 2013 v pivárni Šestka, Púchov."
+    },
+    {
+      "id": "S1",
+      "title": "Kačakura – profil kapely na Bandzone",
+      "publisher": "Kačakura",
+      "url": "https://bandzone.cz/kacakura",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí Hlohovec, vznik v roce 2001, zakladatele Ivana „Žabáka“ Saba a Marka „Dukáta“ Grajciara, žánr PunkRock a historii kapely."
+    },
+    {
+      "id": "S2",
+      "title": "Kačakura – Databáza punku",
+      "publisher": "Databáza punku",
+      "url": "https://www.databazapunku.sk/kapela/kacakura/",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography_and_discography",
+      "notes": "Biografie potvrzuje vznik v Hlohovci roku 2001, zakládající členy, album Rock Cafe 2004 a EP Svätuškári (2022)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S72"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S72"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
