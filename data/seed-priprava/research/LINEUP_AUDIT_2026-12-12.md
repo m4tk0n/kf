@@ -512,3 +512,11 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Video z 1. 3. 2026 (https://www.youtube.com/watch?v=ChOYABFCv8o) přímo potvrzuje vystoupení Načo Názov, Nekultura, Štamgasti a Punk Floid. Rumaska zůstává pouze v předkoncertních seznamech bez nezávislého potvrzení skutečného vystoupení.
 - Festivaly.eu a LiveMusic uvádějí navíc Driák, ale Darkzin ani GoOut jej v předkoncertním programu nemají a video jeho vystoupení nepotvrzuje. Driák proto zůstává v band_ids jako sporný účinkující, s neověřenou vazbou; doprovodný anglický text Festivaly.eu navíc kopíruje program Winter Edition 2025 (Muerti, Bratislavské Dievčatá, RROR), takže tato tři jména se do eventu nepřidávají.
 - Aktuální lineup zůstává šesti jmény, ale úplnost a skutečné vystoupení Rumasky/Driáku nejsou uzavřeny. Event bez ok.
+
+
+### Revize eventu e000268K – Rockové mrazenie 2007, Púchov
+
+- PUNKGEN uváděl pouze Konflikt, Načo Názov a Arzén s výpustkou. Dobové zdroje Metalopolis (https://www.metalopolis.net/news/18263/Rockove-mrazenie-2007/) a TopStar/SITA (https://topstar.noviny.sk/33023-headlinerom-rockoveho-mrazenia-bude-nazareth) potvrzují kompletní šestici: Arakain, Arzén, Konflikt, Načo Názov, Face of Agony a Nazareth. TopStar výslovně uvádí, že sestavu uzavírá Arzén.
+- Oficiální archiv Konfliktu/Pala Chodelky (https://www.palochodelka.com/index.php?where=11) potvrzuje 30. 11. 2007, Púchov a Športovou halu. Event přejmenován na Rockové mrazenie 2007 a doplněn na šest kapel.
+- Založen venue v000242S „VŠH Púchov“; přesná adresa zůstává neověřená.
+- Arakain propojen s existujícím profilem b000565A. Založeny chybějící profily Face of Agony (b000788F; thrash metal, Púchov, 1995–2018) a Nazareth (b000789N; skotský hard rock, Dunfermline, od 1968). Event označen ok.
