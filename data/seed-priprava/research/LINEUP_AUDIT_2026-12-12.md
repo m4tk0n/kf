@@ -67,3 +67,9 @@ Nové profily byly založeny v `data/band` a doplněny do odpovídajících `dat
 - `e000320E` Tančírna: doplněny Model 77 (`b000594M`) a Šanov 1 (`b000008S`).
 
 Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin. Opraveno: eventy používají existující kanonické ID `b000071V`; duplicitní profil `b000595V` a jeho indexový záznam byly odstraněny.
+
+
+## Navazující kontrola eventů od ID 1 – 12. 12. 2026
+
+- `e000001V` – znovu prověřen event i profil `b000002V`. Potvrzený účinkující: Vylízaný palice (jednorázové trio Petra Štěpána, Pavla Štěpána a Leoše Kosteleckého). Zdroje FOBIAZINE, Paměť národa a Příběhy našich sousedů potvrzují vystoupení na festivalu v Henčově; žádný z dostupných pramenů však neuvádí kompletní festivalový program ani další účinkující. Datum zůstává rozporné v přesnosti: září 1985 podle FOBIAZINE versus léto 1985 podle Příběhů našich sousedů. V katalogu je správně ponechán neúplný den/měsíc a neověřená úplnost `band_ids`; event proto **není označen jako ok**. V rekurzivním stromu je pouze jeden soubor s ID `e000001V`, duplicita tohoto ID nenalezena.
+- Další na řadě: `e000002P`.
