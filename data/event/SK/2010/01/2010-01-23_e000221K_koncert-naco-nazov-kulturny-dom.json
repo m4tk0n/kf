@@ -9,10 +9,10 @@
   "band_ids": [
     "b000069N",
     "b000195D",
+    "b000657S",
     "b000203F",
     "b000189B",
-    "b000198E",
-    "b000657S"
+    "b000198E"
   ],
   "tour_id": null,
   "sources": [
@@ -33,6 +33,15 @@
       "accessed_at": "2026-12-12",
       "type": "archival_band_record",
       "notes": "Vytvořen samostatný záznam pro účinkujícího označeného PUNKGEN jako Suburban terrorist (USA). Není ztotožněn se slovenskou kapelou Suburban Terrorist."
+    },
+    {
+      "id": "S3",
+      "title": "Koncertní archiv Punkgen – rok 2010",
+      "publisher": "Punkgen.sk",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_punk_concert_archive",
+      "notes": "Archiv pro rok 2010 uvádí přesné datum, místo a všechny účinkující této akce; záznam odpovídá všem kapelám v eventu."
     }
   ],
   "date_claims": [
@@ -89,7 +98,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/tour_id": {
@@ -105,37 +114,37 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S3"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S3"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S3"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S3"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/date_claims/0/date": {
