@@ -4,12 +4,12 @@
   "country": "AT",
   "city": "Vídeň",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Lerchenfelder Gürtel",
+    "number": "49"
   },
-  "description": "Koncertní místo uvedené v koncertním archivu Degradace pro rok 2017 jako místo vystoupení v Vídeň. Přesná adresa nebyla v použitém prameni ověřena.",
+  "description": "Hudební klub Weberknecht ve Vídni. Dobová pozvánka na koncert The Zsa Zsa Gabor's 9. 12. 2017 uvádí adresu Lerchenfelder Gürtel 49, 1160 Wien.",
   "urls": {
-    "web": null,
+    "web": "https://www.weberknecht.net",
     "facebook": null
   },
   "sources": [
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 21. 10. Ostrava/Barrák, 10. 11. Martin/Včelín music bar, 17. 11. Jablunkov/Southock Rock Café, 18. 11. Frenštát pod Radhoštěm/Lubina, 8. 12. St. Pölten/Frei.Raum a 9. 12. Vídeň/Weberknecht, včetně dalších účinkujících."
+    },
+    {
+      "id": "S2",
+      "title": "Early punk show / The Zsa Zsa Gabor's Album Release",
+      "publisher": "Volume.at",
+      "url": "https://www.volume.at/events/early-punk-show-the-zsa-zsa-gabors-album-release-2017-12-09/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pozvánka uvádí místo konání Weberknecht, Lerchenfelder Gürtel 49, 1160 Wien."
     }
   ],
   "field_verification": {
@@ -47,30 +56,41 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -78,7 +98,10 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
