@@ -1,0 +1,266 @@
+{
+  "id": "e000604M",
+  "name": "Monarchy Madness Tour II – Degradace / Reverend Backflash / The Trousers – 15 Minut Music Club, Olomouc",
+  "datum_od": "2016-04-02",
+  "datum_do": "2016-04-02",
+  "country": "CZ",
+  "city": "Olomouc",
+  "venue_id": "v000178M",
+  "band_ids": [
+    "b000278D",
+    "b000472R",
+    "b000473T"
+  ],
+  "tour_id": "t000001M",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "THE TROUSERS – Ismét külföldi utakon a garázs rock formáció",
+      "publisher": "Felvidéki ROCK",
+      "url": "https://felvidekirockmagazin.blog.hu/page/40?layout=5&token=635292edd0444c9e44d76ec8ac46ab3b",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Článek z 21. 4. 2016 potvrzuje společné turné The Trousers (HU), Reverend Backflash (AT) a Degradace (CZ), dvě české zastávky na začátku dubna ve Frýdku-Místku a Olomouci a následné koncerty 29. 4. ve Vídni a 30. 4. v Budapešti."
+    },
+    {
+      "id": "S2",
+      "title": "Reverend Backflash – setlist and gig timeline",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlist/reverend-backflash/2016/kramladen-vienna-austria-734d3695.html",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Koncertní timeline uvádí přesná data a místa: 1. 4. Sokolík, Frýdek-Místek; 2. 4. 15 Minut Music Club, Olomouc; 29. 4. Kramladen, Vídeň; 30. 4. Showbarlang, Budapešť."
+    },
+    {
+      "id": "S3",
+      "title": "Nézd meg a The Trousers monarchiás turnévideóját!",
+      "publisher": "Shock!",
+      "url": "https://www.shockmagazin.hu/hirek/nezd-meg-a-the-trousers-monarchias-turnevideojat",
+      "accessed_at": "2026-12-12",
+      "type": "tour_report",
+      "notes": "Článek z 31. 5. 2016 potvrzuje čtyřzastávkové turné Monarchy Madness Tour II, tři kapely a přesná data závěrečných koncertů: 29. 4. Vídeň a 30. 4. Budapešť."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2016-04-02",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Přesné datum a místo podle koncertního timeline Reverend Backflash na setlist.fm; širší itinerář a účast tří kapel potvrzují dobová turné oznámení."
+    }
+  ],
+  "notes": "Zastávka turné Monarchy Madness Tour II. Společně vystoupily Degradace (CZ), Reverend Backflash (AT) a The Trousers (HU). Turné a účast všech tří kapel potvrzuje dobové oznámení Felvidéki ROCK a report Shock!; přesné datum a místo dokládá koncertní timeline Reverend Backflash na setlist.fm.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
