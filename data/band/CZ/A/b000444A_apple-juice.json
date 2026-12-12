@@ -1,7 +1,10 @@
 {
   "id": "b000444A",
   "name": "Apple Juice",
-  "genres": ["punk rock", "punk big-beat"],
+  "genres": [
+    "punk rock",
+    "punk big-beat"
+  ],
   "country": "CZ",
   "city": "Praha",
   "urls": {
@@ -17,8 +20,16 @@
   "email": null,
   "url_logo": null,
   "diskografie": [
-    {"rok": 2003, "nazev": "Apple Juice", "nosic": "album"},
-    {"rok": 2004, "nazev": "Tenhlesong", "nosic": "album"}
+    {
+      "rok": 2003,
+      "nazev": "Apple Juice",
+      "nosic": "album"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Tenhlesong",
+      "nosic": "album"
+    }
   ],
   "sources": [
     {
@@ -47,27 +58,131 @@
       "accessed_at": "2026-12-12",
       "type": "radio_interview",
       "notes": "Pořad z 26. 10. 2006 uvádí páté výročí kapely, vznik v roce 2001, zakladatele Dušana Lébla a Martina Švece a alba Apple Juice (2003) a Tenhlesong (2004)."
+    },
+    {
+      "id": "S4",
+      "title": "Fest Pod Parou 2023 – denní program",
+      "publisher": "Atlas Česka",
+      "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+      "accessed_at": "2026-12-12",
+      "type": "festival_schedule",
+      "notes": "Program festivalu uvádí Apple Juice mezi účinkujícími 28. 7. 2023. Tím je doložena účast pražské kapely Apple Juice; samostatný záznam b000517A byl duplicitní."
     }
   ],
   "field_verification": {
-    "/id": {"verified": true, "source_ids": []},
-    "/name": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
-    "/genres": {"verified": true, "source_ids": ["S1", "S2"]},
-    "/country": {"verified": true, "source_ids": ["S1", "S2"]},
-    "/city": {"verified": true, "source_ids": ["S1", "S2"]},
-    "/urls": {"verified": true, "source_ids": ["S1", "S2"]},
-    "/description": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
-    "/rok-od": {"verified": false, "source_ids": ["S1", "S2", "S3"]},
-    "/rok-do": {"verified": false, "source_ids": []},
-    "/prvni koncert": {"verified": false, "source_ids": []},
-    "/email": {"verified": false, "source_ids": []},
-    "/url_logo": {"verified": false, "source_ids": []},
-    "/diskografie": {"verified": true, "source_ids": ["S3"]},
-    "/diskografie/0/rok": {"verified": true, "source_ids": ["S3"]},
-    "/diskografie/0/nazev": {"verified": true, "source_ids": ["S3"]},
-    "/diskografie/0/nosic": {"verified": true, "source_ids": ["S3"]},
-    "/diskografie/1/rok": {"verified": true, "source_ids": ["S3"]},
-    "/diskografie/1/nazev": {"verified": true, "source_ids": ["S3"]},
-    "/diskografie/1/nosic": {"verified": true, "source_ids": ["S3"]}
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
   }
 }
