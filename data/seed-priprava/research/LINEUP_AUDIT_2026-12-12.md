@@ -772,3 +772,10 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - `e000307E` – Stodola, Kladno (18. 9. 2010): Aqva Silentia, Spínací špendlík, Soukromey pozemek a Punkus Humbertos. Profil `b000713P` potvrzuje totožnost a původ kapely; odstraněna zastaralá poznámka o chybějícím ID a duplicitní zdroj se stejnou URL. Tour `t000004A` ponechána.
 - `e000308E` – Chlív, Ostrava (13. 11. 2010): sedm účinkujících Aqva Silentia, Hasiaci Prístroj, Zeměžluč, Volant, Mad Pigs, Degradace a Vysoké Napětí; stávající lineup odpovídá oznámení.
 - `e000309E` – Barrák, Ostrava (25. 9. 2020): Malomocnost prázdnoty, N.V.Ú. a Aqva Silentia; odstraněna duplicitní kopie stejného oficiálního programu a zdrojové vazby lineupu sjednoceny na S1.
+
+
+### Revize eventu e000403E – Topvar Pub, Moravany nad Váhom, 5. 3. 2005
+
+- Doplněna třetí kapela MF (`b000818M`), identifikovaná jako punkrocková skupina z Nového Mesta nad Váhom působící od roku 2002.
+- Topvar Club z PUNKGEN sjednocen s Topvar Pub uváděným v archivech Zóny A a Pala Chodelky. Založen venue profil v000249T bez domýšlení nedoložené adresy.
+- Kompletní lineup Hasiaci prístroj, Sitňan a MF; event je zastávkou Uhaste smäd tour 2005 (t000005U), venue i lineup ověřeny, označeno ok.
