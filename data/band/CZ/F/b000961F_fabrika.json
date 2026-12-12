@@ -1,0 +1,137 @@
+{
+  "id": "b000961F",
+  "name": "Fabrika",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Kladno",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Historická kladenská punková kapela působící na konci 80. let a na začátku 90. let. Veřejné zdroje uvádějí její vznik v roce 1988 a pozdější pokus o návrat; spojení sestavy z festivalového line-upu 2024 s původní kapelou je třeba považovat za neověřené.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Fabrika – profil kapely",
+      "publisher": "Česká televize, Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2673-fabrika/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí kladenskou punkovou kapelu z let 1988–1991."
+    },
+    {
+      "id": "S2",
+      "title": "Fabrika – seznam kapel",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5546",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Popisuje kladenskou punkovou skupinu z roku 1988 a její sestavu."
+    },
+    {
+      "id": "S3",
+      "title": "Zatrest Fest 2024",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/zatrest-fest-2024",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Uvádí Fabrika v line-upu punkového festivalu 15. 6. 2024. Identita festivalového interpreta vůči historické kapele není potvrzena."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
