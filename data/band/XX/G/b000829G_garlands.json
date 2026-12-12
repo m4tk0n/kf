@@ -2,15 +2,15 @@
   "id": "b000829G",
   "name": "Garlands",
   "genres": [],
-  "country": null,
-  "city": null,
+  "country": "Česko",
+  "city": "Frýdek-Místek",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v koncertním archivu PUNKGEN mezi účinkujícími Albánského DIY Festu 8 v Českém Těšíně 28.–29. 8. 2009. Další identifikační údaje nejsou z použitého zdroje doloženy.",
+  "description": "Kapela Garlands z frýdecko-místecké hudební scény; doložena v programu Sweetsen festu 007 (2007) a v koncertním archivu PUNKGEN na Albánském DIY Festu 8 (2009).",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí kapelu v seznamu 20 účinkujících Albánského DIY Festu 8, 28.–29. 8. 2009, areál na Válcovně, Český Těšín."
+    },
+    {
+      "id": "S2",
+      "title": "Sweetsen fest 007 – oficiální program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-5-2007.pdf#page=11",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_festival_program",
+      "notes": "Městský program uvádí Garlands mezi frýdecko-místeckými účinkujícími Sweetsen festu 007."
     }
   ],
   "field_verification": {
@@ -44,12 +53,16 @@
       "source_ids": []
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -58,7 +71,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -88,7 +102,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls/web": {
