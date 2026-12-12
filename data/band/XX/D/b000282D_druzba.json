@@ -1,22 +1,31 @@
 {
   "id": "b000282D",
   "name": "Družba",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "Česko",
+  "city": "Kralupy nad Vltavou",
   "urls": {
-    "web": null,
+    "web": "http://www.druzba.wz.cz/uvodni.php",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Punková kapela z Kralup nad Vltavou. Punk.cz popisuje její historii od roku 2000 do roku 2006 a první nahrávku Poslední punker z roku 2004. V repertoáru byly mimo jiné skladby Strach žít, Sobec, Cesta nikam 2, Schizofrenie, To se mi snad zdá a Arbeit macht frei.",
+  "rok-od": 2000,
+  "rok-do": 2006,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Poslední punker",
+      "year": 2004,
+      "type": "demo"
+    }
+  ],
   "sources": [
     {
       "id": "S61",
@@ -26,6 +35,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S2",
+      "title": "Družba – profil kapely na Punk.cz",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5182",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Punk.cz uvádí klasickou punkovou kapelu z Kralup nad Vltavou, historii 2000–2006. Text zmiňuje první nahrávku Poslední punker (2004), skladby Strach žít, Sobec, Cesta nikam 2, Schizofrenie, To se mi snad zdá a Arbeit macht frei. Členové a pozdější sestava jsou popisováni v biografii; kapela zkoušela a veřejně hrála."
     }
   ],
   "field_verification": {
@@ -40,21 +58,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,19 +82,19 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/prvni koncert": {
@@ -94,13 +112,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S61"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
