@@ -1,17 +1,19 @@
 {
   "id": "b000260G",
   "name": "Grobiani",
-  "genres": [],
+  "genres": [
+    "punk rock"
+  ],
   "country": "Slovensko",
-  "city": "Bratislava",
+  "city": null,
   "urls": {
-    "web": null,
+    "web": "https://grobiani.sk/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela Grobiani, v databázovém přehledu uvedená také s aliasem Delirium Tremens, je lokalizována do Bratislavy. Zatím není doloženo, zda jde o původní nebo pozdější název, proto je zachováno přesné označení zdroje.",
-  "rok-od": null,
+  "description": "Slovenská punkrocková kapela vznikla 30. června 2003 v Chorvátskom Grobe pod názvem Delirium Tremens. Po zjištění stejnojmenných skupin přijala název Grobiani. V roce 2006 začala intenzivněji koncertovat a 24.–25. května 2006 nahrála první demo ve studiu B&B. Bandzone ji lokalizuje do Bratislavy, oficiální historie však uvádí vznik v Chorvátskom Grobe; místo původu proto není zjednodušeno na jediné město.",
+  "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -35,6 +37,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_index",
       "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Grobiani“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
+    },
+    {
+      "id": "S62",
+      "title": "Grobiani – oficiální historie kapely",
+      "publisher": "Grobiani",
+      "url": "https://grobiani.sk/index.php/historia/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální historie uvádí, že kapela vznikla 30. 6. 2003 v Chorvátskom Grobe pod názvem Delirium Tremens; po zjištění stejnojmenných kapel změnila název na Grobiani. V roce 2006 začala více koncertovat a 24.–25. 5. 2006 nahrála první demo ve studiu B&B. Bandzone ji lokalizuje do Bratislavy; místo vzniku Chorvátsky Grob a katalogová lokalizace Bratislava jsou rozlišeny."
     }
   ],
   "field_verification": {
@@ -49,21 +60,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/city": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/urls": {
@@ -73,13 +84,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -112,6 +123,12 @@
       "verified": true,
       "source_ids": [
         "S60"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
