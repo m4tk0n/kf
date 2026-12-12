@@ -1,0 +1,141 @@
+{
+  "id": "b000301P",
+  "name": "Pelikanos",
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Košice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/thepelikanos",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Košic, jejíž počátky sahají do roku 2009. Podle biografického textu na Bandzone zkušebnu a první sestavu připravili Kajo (kytara) a Mišo (basa); později se přidali Tomi (bicí) a Pali (zpěv). Profil zveřejňuje skladby z roku 2012, mimo jiné Svet v ktorom žijem, Pravda života, Hnev, Druhá strana mince, Vtedy a spolu, Bez tváre a Staraj sa o seba.",
+  "rok-od": 2009,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "kapela.pelikanos@gmail.com",
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S70",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 23. 3. 2013 v klubu Kaktus v Banské Bystrici Načo Názov, Proti srsti a Nad Vecou. Dále 28. 3. 2013 ve Smerru v Žilině Načo Názov, Pelikanos a Odpal Prerum; a 20. 4. 2013 v bratislavském Randalu Načo Názov, Odpal a Prerum. Zrušený koncert v Košicích 15. 3. 2013 je v archivu výslovně označen jako zrušený a není zahrnut mezi odehrané akce."
+    },
+    {
+      "id": "S71",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 22. 6. 2013 v Banské Bystrici v klubu Bosorka kapely Ilúzia, Pelikanos, Odpal a Prerum. Záznam je samostatný od koncertu 28. 3. 2013 ve Smerru, kde je uveden jediný nerozdělený zápis „ODPAL PRERUM“."
+    },
+    {
+      "id": "S73",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 12. 10. 2012 v košickém Collosseu Načo Názov a the Pelikanos; 20. 10. 2012 ve 21:00 v Bar baru v Topoľčanech Rozpor, Načo Názov a Macumba; 16. 11. 2012 v klubu Bombura v Brezně Načo Názov, Rhodesian, Saprohyte a Godnoise. U koncertu 16. 11. archiv uvádí benefiční účel pro útulek Tuláčik."
+    },
+    {
+      "id": "S2",
+      "title": "The Pelikanos – profil kapely na Bandzone",
+      "publisher": "The Pelikanos",
+      "url": "https://bandzone.cz/thepelikanos",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkovou kapelu z Košic. Biografický text na koncertní stránce popisuje vznik v roce 2009: Kajo (kytara) a Mišo (basa) připravili zkušebnu, později se přidali Tomi (bicí) a Pali (zpěv). Profil uvádí nahrávky a skladby zveřejněné v roce 2012 a kontakt kapela.pelikanos@gmail.com."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S70"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S70",
+        "S71"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
