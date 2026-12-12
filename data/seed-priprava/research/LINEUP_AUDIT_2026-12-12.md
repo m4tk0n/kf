@@ -252,3 +252,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000287K` – Trnavá hora (9. 8. 2008); propojeno všech 15 kapel z PUNKGEN, venue není pojmenováno; `ok`.
 - `e000288K` – Queens Pub, Bratislava (4. 6. 2011); Načo Názov a ExTip; `ok`.
 - `e000289N` – Kaktus, Bratislava (23. 3. 2013); Načo Názov, Proti srsti, Nad Vecou a Kaktus; `ok`.
+
+- `e000290N` – Smerr, Žilina (28. 3. 2013); Načo Názov, the Pelikanos, Odpal, Pre Rum a Smerr; `ok`.
+- `e000291N` – Randal, Bratislava (20. 4. 2013); Načo Názov, Odpal, Pre Rum a Randal; `ok`.
+- `e000292N` – Bošorka, Banská Bystrica (22. 6. 2013); Ilúzia, the Pelikanos, Odpal, Pre Rum a Bošorka; `ok`.
+- `e000293N` – Diwadlo, Prievidza (22. 3. 2013); Načo Názov, Jediná Možnosť, Barney Gumble a Proti srsti; Wynston Smyth byl v archivu přeškrtnut a nebyl zahrnut; `ok`.
+- `e000294N` – Piváreň Šestka, Púchov (1. 6. 2013); Načo Názov, Odpal, Pre Rum, the Pelikanos, Kačakura a Šestka; `ok`.
+- `e000295N` – Collosseum, Košice (12. 10. 2012); Načo Názov a the Pelikanos; `ok`.
+- `e000296N` – Bar bar, Topoľčany (20. 10. 2012); Rozpor, Načo Názov a Macumba; `ok`.
+- `e000297N` – Bombura, Brezno (16. 11. 2012); Načo Názov, Rhodesian, Saprohyte a Godnoise; benefiční účel pro útulek Tuláčik zaznamenán; `ok`.
+- `e000298N` – Jazz rock café, Bardejov (7. 4. 2012); Načo Názov, Kamufláž a Cliftons; doložen začátek 19:30; `ok`.
+- `e000299N` – Kocka Rock Pub, Martin (8. 12. 2012); Odpad, Falešný Obvinění, Tri Groše, Načo Názov, Werglův Pjos, 50% Panna a Punktum; doložen začátek 17:00; `ok`.
