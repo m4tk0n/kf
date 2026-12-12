@@ -3,14 +3,14 @@
   "name": "A co jako?",
   "genres": [],
   "country": "CZ",
-  "city": null,
+  "city": "Kunčice pod Ondřejníkem",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v programu oslav 20. výročí Aqva Silentia v Barrák Music Clubu v Ostravě dne 14. 11. 2015. Další identifikační údaje nejsou z použitého klubového archivu doloženy.",
+  "description": "Kapela A co jako? z Kunčic pod Ondřejníkem, doložená v programu oslav 20. výročí Aqva Silentia v Barrák Music Clubu v Ostravě dne 14. 11. 2015. Žánr, období činnosti, sestava a další koncertní historie zatím nejsou spolehlivě identifikovány.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_venue_archive",
       "notes": "Oficiální historie Barráku uvádí 14. 11. 2015 lineup Aqva Silentia, Malomocnost prázdnoty, Zeměžluč, Do řady! a A co jako?."
+    },
+    {
+      "id": "S2",
+      "title": "Tipy Horníka – Aqva Silentia slaví 20 let",
+      "publisher": "Horník / archiv OKD",
+      "url": "https://archiv.okd.cz/cs/storage/download/838a5ed480c0114c05dd565a87e3f24493118b9a?uid=838a5ed480c0114c05dd565a87e3f24493118b9a#page=10",
+      "accessed_at": "2026-12-12",
+      "type": "regional_newspaper_listing",
+      "notes": "Regionální tisk uvádí kapelu A co jako? z Kunčic pod Ondřejníkem mezi účinkujícími akce Aqva Silentia 20 let v ostravském Barráku 14. 11. 2015. Zdroj dokládá město původu a účast na akci, nikoli žánr ani další historii kapely."
     }
   ],
   "field_verification": {
@@ -36,7 +45,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/genres": {
@@ -44,12 +54,16 @@
       "source_ids": []
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -58,7 +72,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -88,7 +103,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls/web": {
@@ -105,6 +121,34 @@
     },
     "/urls/spotify": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
