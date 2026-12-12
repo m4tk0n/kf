@@ -1,0 +1,135 @@
+{
+  "id": "b000768B",
+  "name": "Bumbala",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/bumbala",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská punk-rocková kapela Bumbala. Oficiální profil Bandzone uvádí původ v Brně a sestavu Vlk (kytara, zpěv), Polčík (baskytara) a Marek (bicí). Vystoupila také na koncertě Aqva Silentia – 15 let proti zkáze tour v brněnské Melodce 10. 4. 2010.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bumbala – oficiální profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/bumbala",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil označuje Bumbalu jako punk-rockovou kapelu z Brna a uvádí sestavu Vlk, Polčík a Marek."
+    },
+    {
+      "id": "S2",
+      "title": "AQVA SILENTIA: 15 LET PROTI ZKÁZE TOUR 2010",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=10490",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_event_announcement",
+      "notes": "Program koncertu 10. 4. 2010 v Melodce, Brno, uvádí Bumbalu mezi hostujícími kapelami."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
