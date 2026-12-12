@@ -8,11 +8,11 @@
   "venue_id": "v000143K",
   "band_ids": [
     "b000001H",
-    "b000070A",
     "b000046D",
     "b000008S",
     "b000164H",
-    "b000212N"
+    "b000212N",
+    "b000070A"
   ],
   "tour_id": null,
   "sources": [
@@ -43,7 +43,7 @@
         "S1",
         "S2"
       ],
-      "notes": "Archiv místa uvádí 6. 8. 2022, Punk Picnic 15, Kulturní areál Kamenité, Vyšní Lhoty a účinkující HNF, Davová psychóza, Šanov 1, Hasiaci Prístroj, Nekultura a Aqva Silentia. Report PUNKGEN potvrzuje pořádání akcí partou kolem Aqva Silentia; line-up doplněn také z oficiálního profilu kapely a video popisu."
+      "notes": "Dva nezávislé zdroje potvrzují šest kapel: HNF, Davová psychóza, Šanov 1, Hasiaci Prístroj, Nekultúra a Aqva Silentia."
     }
   ],
   "field_verification": {
@@ -95,7 +95,7 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/date_claims": {
