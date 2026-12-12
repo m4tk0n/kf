@@ -44,6 +44,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí ŠHT jako účinkující na akci 16. 3. 2007 v KD Podlavice, Banská Bystrica. U akce 10. 2. 2007 uvádí také ŠHT, zatímco archiv ŠHT na tomto datu uvádí Sitňan; rozdíl je zachován v eventu e000413P."
+    },
+    {
+      "id": "S64",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální chronologie Šľak Ho Traf (ŠHT) uvádí vystoupení a spoluúčinkující od roku 2004 do roku 2019. Byla použita pro doplnění koncertů v letech 2004–2019 a k rozlišení vlastního vystoupení ŠHT od hostujících kapel uváděných za znaménkem +."
     }
   ],
   "field_verification": {
@@ -120,7 +129,8 @@
       "source_ids": [
         "S61",
         "S62",
-        "S63"
+        "S63",
+        "S64"
       ]
     },
     "/sources/1": {
