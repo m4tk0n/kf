@@ -1,0 +1,225 @@
+{
+  "id": "b000418A",
+  "name": "The Adicts",
+  "genres": [
+    "punk"
+  ],
+  "country": "GB",
+  "city": "Ipswich",
+  "urls": {
+    "web": "https://theadicts.net/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Britská punková kapela založená v Ipswichi v druhé polovině 70. let. Oficiální web kapely a profil festivalu Brakrock potvrzují identitu a původ.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Adicts – oficiální web",
+      "publisher": "The Adicts",
+      "url": "https://theadicts.net/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Oficiální web kapely."
+    },
+    {
+      "id": "S2",
+      "title": "The Adicts – profil",
+      "publisher": "Brakrock",
+      "url": "https://www.brakrock.com/line-up/the-adicts",
+      "accessed_at": "2026-12-12",
+      "type": "artist_profile",
+      "notes": "Profil uvádí vznik v Ipswichi v Anglii v pozdních 70. letech."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – koncerty 2011",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2011",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí 13. 8. 2011 Brno/Favál: Adicts (UK), Radio Dead Ones (Německo), Degradace."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
