@@ -1,0 +1,191 @@
+{
+  "id": "b000345H",
+  "name": "Hovädá.sk",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Nitra",
+  "urls": {
+    "web": "https://hovada.sk/",
+    "bandzone": "https://bandzone.cz/hovadask",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková kapela z Nitry. Oficiální web uvádí členy Doxa, Sandokan, Filipko, Kečup a Marek. Bandzone zveřejňuje skladby z dema z roku 2010 (Prasatá, Štát, Jánošík, Sex áno) a singly z roku 2017 (Anjel, Bambaví, Rezeň, Had, Nitránska). Databáza slovenského punku používá pravopisnou variantu Hoväda.sk.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Demo 2010",
+      "year": 2010,
+      "type": "demo",
+      "notes": "Profil uvádí skladby Prasatá, Štát, Jánošík a Sex áno."
+    },
+    {
+      "title": "Anjel",
+      "year": 2017,
+      "type": "single"
+    },
+    {
+      "title": "Bambaví",
+      "year": 2017,
+      "type": "single"
+    },
+    {
+      "title": "Rezeň",
+      "year": 2017,
+      "type": "single"
+    },
+    {
+      "title": "Had",
+      "year": 2017,
+      "type": "single"
+    },
+    {
+      "title": "Nitránska",
+      "year": 2017,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Hovada.sk“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Databáza slovenského punku – kapitola H",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-h/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Hovada.sk“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
+    },
+    {
+      "id": "S3",
+      "title": "Hovädá.sk – profil kapely na Bandzone",
+      "publisher": "Hovädá.sk",
+      "url": "https://bandzone.cz/hovadask",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkrockovou kapelu z Nitry, kontakt DOXA. Zveřejněné skladby zahrnují Anjel, Bambaví, Rezeň, Had a Nitránska (2017), dále skladby z dema 2010: Prasatá, Štát, Jánošík a Sex áno. Oficiální web uvádí členy Doxa, Sandokan, Filipko, Kečup a Marek."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
