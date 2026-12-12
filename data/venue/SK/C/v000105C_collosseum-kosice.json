@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Klub uvedený v koncertním archivu PUNKGEN pro koncert Los Fastidios a Načo Názov 14. 9. 2005.",
+  "description": "Klub uvedený v koncertním archivu PUNKGEN pro koncert Los Fastidios a Načo Názov 14. 9. 2005. Report PUNKGEN dokládá koncert Hasiaci prístroj, Ramonettes a S.P.S. v Collosseu také 30. 4. 2006.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí mimo jiné koncerty Načo Názov 16. 7. 2005 ve Zlatých Moravcích (Napoleon), 14. 9. 2005 v Košicích (Collosseum) a 8. 10. 2005 v Dolném Kubíně (Tata pub), včetně dalších účinkujících."
+    },
+    {
+      "id": "S57",
+      "title": "30.4.2006 HASIACI PRISTROJ, RAMONETTES, SPS; Košice, Collosseum",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=51",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Report z uskutečněného koncertu 30. 4. 2006 potvrzuje použití názvu Collosseum pro klub v Košicích."
     }
   ],
   "field_verification": {
@@ -53,9 +62,10 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S56"
+        "S56",
+        "S57"
       ]
     },
     "/urls": {
@@ -86,6 +96,13 @@
       "verified": false,
       "source_ids": [
         "S56"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S56",
+        "S57"
       ]
     }
   }
