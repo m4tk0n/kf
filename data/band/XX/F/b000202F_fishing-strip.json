@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková/pop-punková kapela z Topoľčan, založená v únoru 2008. Profil kapely uvádí členy Štefan Valach, Matej Mervart, Palo Valach, Mišo Vincúr a Kamil Holoda. Debutové album Držíme spolu vyšlo v roce 2012, druhé album Párty*sex*a iné oné v roce 2014.",
+  "description": "Pop-punková kapela z Topoľčan, založená počátkem roku 2008. Zdroje se rozcházejí v uvedení členů: Bandzone uvádí Štefana Valacha (zpěv), Mateje Mervarta a Michala Vincúra (kytary), Pavla Valacha (basa) a Ota Paluše (bicí); Bandsintown uvádí Štefana Valacha, Mateje Mervarta, Pala Valacha, Miša Vincúra a Kamila Holodu. Rozpor v personálním obsazení není vyřešen.",
   "rok-od": 2008,
   "rok-do": null,
   "prvni koncert": null,
@@ -49,6 +49,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_profile_and_biography",
       "notes": "Profil uvádí topoľčianskou punkrock/pop-punk kapelu založenou v únoru 2008. Členové: Štefan Valach, Matej Mervart, Palo Valach, Mišo Vincúr, Kamil Holoda. Debut Držíme spolu (2012), druhé album Párty*sex*a iné oné (2014)."
+    },
+    {
+      "id": "S3",
+      "title": "Fishing Strip – profil kapely na Bandzone",
+      "publisher": "Fishing Strip",
+      "url": "https://bandzone.cz/fishingstrip",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí pop-punkovou kapelu z Topoľčan, založenou počátkem roku 2008. Sestava podle tohoto profilu: Štefan Valach (zpěv), Matej Mervart a Michal Vincúr (kytary), Pavel Valach (basa), Oto Paluš (bicí). To se liší od sestavy uváděné Bandsintown (Palo Valach a Kamil Holoda); rozdíl je ponechán nevyřešený."
     }
   ],
   "field_verification": {
@@ -87,9 +96,10 @@
       ]
     },
     "/description": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
