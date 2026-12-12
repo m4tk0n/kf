@@ -686,3 +686,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - `e000259K` – Kolotočovo, Liptovský Mikuláš (17. 2. 2007): potvrzeny Antipatia, Dies irae, Načo Názov, Ilúzia a Godnoise; odstraněn duplicitní zdroj a opraveny vazby zdrojů.
 
 U eventů `e000251K` a `e000254P`–`e000259K` odpovídají současná ID všem jmenovaným účinkujícím v příslušném archivním programu. Názvy eventů a měsíční indexy byly sjednoceny; žádná nová kapela nebyla vytvořena bez potřeby.
+
+
+### Revize eventu e000394E – Kultúrny dom Podlavice, 1. 5. 2006
+
+- Založen venue profil v000246K „Kultúrny dom Podlavice“, adresa Jaseňová 1, Banská Bystrica; propojeno s eventem.
+- Ramonettes již mají ověřený profil b000373R. Skutečně potvrzení účinkující jsou Ramonettes, Hasiaci prístroj a ŠHT podle koncertního archivu ŠHT a PUNKGEN.
+- PUNKGEN uvádí také ONP, ale skutečné vystoupení ONP nebylo nezávisle potvrzeno; ponecháno pouze v poznámce, ne v band_ids. Event zůstává bez ok.
