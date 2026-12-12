@@ -1,0 +1,157 @@
+{
+  "id": "b000231Z",
+  "name": "ZakázanÝovoce",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Česko",
+  "city": "Říčany",
+  "urls": {
+    "web": "https://www.zakazanyovoce.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punkrocková kapela zakázanÝovoce, původně ze středočeských Říčan, založená v roce 2005. Zakládajícími členy byli Jarda „Yaris“ Sládeček, Štěpán „Mejdlo“ Soukup, Jan „Hystrix“ Kinšt a Kryštof „Hefr“ Vondráček. První koncert pod novým názvem odehrála 28. 7. 2005 v ústeckém klubu Axel.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S47",
+      "title": "Cestujúci Punk Island F(W)EST – Bratislava 19. 12. 2025",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-f-w-est-bratislava-19-12-2025",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Archivní stránka pořadatele/prodejce uvádí 19. 12. 2025 od 18:00, Majestic Music Club, Bratislava; v časovém programu Načo Názov ve 23:25. Uvádí festival k 35. výročí Konfliktu a lineup včetně Zputnik, Hrubý Domáci Produkt, ZakázanÝovoce, Aurora, Konflikt a Fishing Strip."
+    },
+    {
+      "id": "S1",
+      "title": "zakázanÝovoce – oficiální web kapely",
+      "publisher": "zakázanÝovoce",
+      "url": "https://www.zakazanyovoce.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální web uvádí fungování kapely od roku 2005."
+    },
+    {
+      "id": "S2",
+      "title": "zakázanÝovoce – oficiální historie kapely",
+      "publisher": "zakázanÝovoce",
+      "url": "https://www.zakazanyovoce.cz/kapela/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální historie uvádí původ v Říčanech, založení v roce 2005, zakládající členy a první koncert 28. 7. 2005 v ústeckém klubu Axel."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S47"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
