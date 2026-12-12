@@ -1,0 +1,128 @@
+{
+  "id": "b000455V",
+  "name": "VHS",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Jilemnice",
+  "urls": {
+    "web": "https://vhspunk.eu/onas/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela VHS spojená s Jilemnicí. Vlastní web uvádí „Punk Rock Since 2005“ a popisuje zkušebnu kapely v Jilemnici i její ranou historii. Plakát Brněnecfest XIV ji v roce 2013 označuje jako punkrock Jilemnice.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2009,
+      "nazev": "Marakana nikdy víc",
+      "nosic": "album"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Brutální kost",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Jak to celé začalo",
+      "publisher": "VHS – oficiální web",
+      "url": "https://vhspunk.eu/onas/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Web uvádí punkrockovou identitu VHS, nápis Punk Rock Since 2005, zkušebnu v Jilemnici a alba Marakana nikdy víc (2009) a Brutální kost (2012)."
+    },
+    {
+      "id": "S2",
+      "title": "Brněnecfest XIV – festivalový plakát",
+      "publisher": "PUNKGEN / Brněnecfest",
+      "url": "https://punkgen.sk/plagaty/brnenec14.jpg",
+      "accessed_at": "2026-12-12",
+      "type": "festival_poster",
+      "notes": "Uvádí VHS jako punkrockovou kapelu z Jilemnice v programu 29. 6. 2013."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
