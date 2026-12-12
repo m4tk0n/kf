@@ -330,10 +330,12 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Zdroj neuvádí konkrétní děčínské místo konání. `venue_id` proto zůstává `null` a event zůstává bez `ok`; nebudu domýšlet klub ani sál.
 
 
-### Revize eventu e000197C – Volyně, 19. 5. 2015
+### Revize záznamu e000197C – Volyně, údaj 19. 5. 2015
 
-- Oficiální web Cely pro Klárku odkazuje v galerii samostatné album „Volyně – 19. 5. 2015“ (https://www.celaproklarku.cz/; album odkazované z galerie). Potvrzuje datum a vystoupení Cely pro Klárku (`b000066C`). Odkaz na album na Facebooku není nyní přístupný pro další ověření; jeho titulek neuvádí další účinkující.
-- Veřejné zdroje nalezené při této kontrole nedokládají konkrétní klub/areál ani další kapely. `venue_id` zůstává `null`, lineup zůstává jediná doložená kapela a event není označen `ok`.
+- **NEZVEŘEJŇOVAT. NEJDE O KONCERT.** Datum 19. 5. 2015 je datum zveřejnění/nahrání fotogalerie, nikoli datum vystoupení.
+- Galerie zachycuje jinou akci ve Volyni s hudebním doprovodem. Není doloženo, že Cela pro Klárku na této akci hrála jako koncertní účinkující.
+- Záznam `e000197C` nesmí být publikován ani znovu vytvořen jako koncert. Tuto stopu lze uchovávat pouze interně jako poznámku k jiné akci; nepřevádět ji do veřejného koncertního katalogu.
+- Původní interpretace galerie jako dokladu koncertu a datum 19. 5. 2015 jako datum koncertu jsou chybné a musí být považovány za neplatné.
 
 
 ### Revize eventu e000200S – ŠAHUN ’93, Starý Šachov
