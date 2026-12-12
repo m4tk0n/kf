@@ -7,7 +7,10 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000135S",
   "band_ids": [
-    "b000334M"
+    "b000423B",
+    "b000586P",
+    "b000334M",
+    "b000885O"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +22,15 @@
       "accessed_at": "2026-12-11",
       "type": "event_program",
       "notes": "Oznámený line-up koncertu 17. 10. 2015 od 20:00: Black and Blue, Positive, Mletý Standard a Otrávená Generace. Článek vyšel před akcí; jde o programové oznámení, nikoli důkaz faktického odehrání."
+    },
+    {
+      "id": "S2",
+      "title": "Oficiální program – koncert / festival",
+      "publisher": "Statutární město Frýdek-Místek / NašePraha.cz",
+      "url": "https://www.frydekmistek.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_contemporary_program",
+      "notes": "Dobový program koncertu 17. 10. 2015 uvádí kompletní čtveřici Black and Blue, Positive, Mletý Standard a Otrávená Generace."
     }
   ],
   "date_claims": [
@@ -75,7 +87,31 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
