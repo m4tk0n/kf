@@ -584,3 +584,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 
 - Kanonický název eventu e000342E sjednocen na oficiální podobu „Sweetsen fest 008“ (bez chybného spojovníku „Sweet-sen“); aktualizován také měsíční index.
+
+
+### Revize eventu e000345E – Underground Fest V, Martin
+
+- Název eventu sjednocen na „Underground Fest V – Martin“, aby odpovídal festivalu a měsíčnímu indexu, nikoli jen dvěma z jeho účinkujících.
+- Zachováno všech 48 propojených kapel z oficiálního programu. Oznámení pokračuje dalšími jmény („HOW?NO!CUC...“), proto zůstává /band_ids neúplné a event bez ok.
+- Odstraněna duplicitní kopie zdroje FOBIAZINE; zachováno jedno oficiální oznámení a samostatný archiv PUNKGEN.
