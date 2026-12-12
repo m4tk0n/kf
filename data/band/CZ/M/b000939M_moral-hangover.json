@@ -1,0 +1,134 @@
+{
+  "id": "b000939M",
+  "name": "Moral Hangover",
+  "genres": [
+    "raw punk",
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská raw punková kapela ovlivněná Mob 47, Wretched a Homo Consumens. Původ v Brně a žánrové zařazení dokládají profil GoOut a Bandcamp.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Moral Hangover – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/moral-hangover/pzvcasf/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí brněnskou raw punkovou kapelu a její žánrové vlivy."
+    },
+    {
+      "id": "S2",
+      "title": "Moral Hangover",
+      "publisher": "Bandcamp",
+      "url": "https://moralhangover.bandcamp.com/",
+      "accessed_at": "2026-12-12",
+      "type": "artist_page",
+      "notes": "Bandcamp uvádí Moral Hangover, Brno, Czech Republic."
+    },
+    {
+      "id": "S3",
+      "title": "22.11.2025 SPOTS tour – Benefice pro Solidarity Collectives",
+      "publisher": "SPOTS",
+      "url": "https://www.spots.cz/tourdates/20-11-2025-spots-tour-30-years-of-anarchopunk/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Potvrzuje účast Moral Hangover na punkové benefiční akci ve Vegalité v Brně."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
