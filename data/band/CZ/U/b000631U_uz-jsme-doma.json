@@ -1,0 +1,152 @@
+{
+  "id": "b000631U",
+  "name": "Už jsme doma",
+  "genres": [
+    "punk avant-garde",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Teplice",
+  "urls": {
+    "web": "https://uzjsmedoma.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká skupina založená v Teplicích roku 1985. Její vlastní historie ji charakterizuje jako punkovou avantgardu s trubkou; Česká televize popisuje její vznik z okruhu teplické skupiny A.S.P. a koncertní premiéru v létě 1985. Na Rockfestu ’88 vystoupila 1. dubna 1988 v programu Tvrdé jádro v pražském Paláci kultury.",
+  "rok-od": 1985,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie",
+      "publisher": "Už jsme doma – oficiální web",
+      "url": "https://uzjsmedoma.com/historie/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Potvrzuje vznik kapely v Teplicích roku 1985 a charakteristiku punkové avantgardy s trubkou."
+    },
+    {
+      "id": "S2",
+      "title": "Už jsme doma",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2617-uz-jsme-doma/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí období 1985–dodnes, Teplice, vznik z kapely A.S.P. a koncertní premiéru v létě 1985."
+    },
+    {
+      "id": "S3",
+      "title": "Plakát festivalu ROCKFEST ’88",
+      "publisher": "Ústav pro studium totalitních režimů",
+      "url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Kazdodenni-zivot_pdf.pdf#page=176",
+      "accessed_at": "2026-12-12",
+      "type": "archival_document",
+      "notes": "Program 1. dubna 1988, Malý sál – Tvrdé jádro, uvádí Už jsme doma mezi účinkujícími."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
