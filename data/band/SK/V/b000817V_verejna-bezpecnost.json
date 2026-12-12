@@ -1,0 +1,142 @@
+{
+  "id": "b000817V",
+  "name": "Verejná Bezpečnosť",
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Liptovský Mikuláš",
+  "urls": {
+    "web": "http://www.vbband.ic.cz",
+    "bandzone": "https://bandzone.cz/psvb?at=info",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela z Liptovského Mikuláša, vznikla v roce 2002. Vlastní biografie uvádí účast na Uhaste smäd Tour 2005.",
+  "rok-od": 2002,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "vbband@post.sk",
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Verejná Bezpečnosť – O kapele",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/psvb?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Kapela se sama označuje jako punk z Liptovského Mikuláše; v biografii uvádí vznik v roce 2002 a účast na Uhaste smäd Tour 2005."
+    },
+    {
+      "id": "S2",
+      "title": "Verejná Bezpečnosť – oficiální web",
+      "publisher": "Verejná Bezpečnosť",
+      "url": "http://www.vbband.ic.cz",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Oficiální web kapely uvedený v Bandzone profilu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
