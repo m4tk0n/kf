@@ -1,0 +1,106 @@
+{
+  "id": "v000219R",
+  "name": "Klub Remont",
+  "country": "PL",
+  "city": "Warszawa",
+  "address": {
+    "street": "Waryńskiego",
+    "number": "12a"
+  },
+  "description": "Varšavský studentský klub při Politechnice Warszawskiej, založený roku 1973. MCH Band zde 11. dubna 1988 vystoupil společně se seskupením Encore + Grande.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MCH Band – archiv koncertů",
+      "publisher": "MCH Band (oficiální web)",
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_concert_archive",
+      "notes": "Uvádí klub Remont ve Varšavě jako místo koncertu MCH Bandu a Encore+Grande dne 11. 4. 1988."
+    },
+    {
+      "id": "S2",
+      "title": "Klub Remont",
+      "publisher": "eBilet",
+      "url": "https://www.ebilet.pl/miejsce/klub-remont",
+      "accessed_at": "2026-12-12",
+      "type": "venue_profile",
+      "notes": "Uvádí adresu Waryńskiego 12a ve Varšavě a založení klubu v roce 1973."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
