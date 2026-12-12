@@ -219,3 +219,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000257K` – Béčko, Trebišov (15. 4. 2005); Načo Názov a S.N.T.!; `ok`.
 - `e000258K` – Collosseum, Košice (2. 5. 2009); Načo Názov a Rozpor; `ok`.
 - `e000259K` – Kolotočovo, Liptovský Mikuláš (17. 2. 2007); Načo Názov, Antipatia, Dies irae, Ilúzia a Godnoise; `ok`.
+
+- `e000260K` – RC Tartaros, Banská Bystrica (31. 3. 2007); Načo Názov, Oi!punk kapela a Štátna bezpečnosť; `ok`.
+- `e000261K` – Mood Bar, Žilina (20. 4. 2007); Načo Názov, Stará škola a Zóna A; `ok`.
+- `e000262K` – World Club, Nitra (21. 3. 2008); Načo Názov, Mladé rozlety, Štátna bezpečnosť, Pseudopunk a Tublatanka; `ok`.
+- `e000263K` – Mír, Uherské Hradiště (19. 4. 2008); Načo Názov, Hlavní jistič, Vision Days, Tři sestry? a Bublifuk; všech pět profilů propojeno podle programu; `ok`.
+- `e000264K` – XXX, Púchov (6. 12. 2008); Načo Názov, Loikaemie, Terrorgruppe a Driák; `ok`.
+- `e000265K` – Nové Mesto nad Váhom (1. 11. 2007); Načo Názov a Konflikt; místo konání nebylo v prameni pojmenováno; `ok`.
+- `e000266K` – Collosseum, Košice (2. 11. 2007); Načo Názov, Konflikt a Grincore; `ok`.
+- `e000267K` – Holíčstvo (3. 11. 2007); Načo Názov a Konflikt; venue `v000114H`; `ok`.
+- `e000268K` – Rock in Brno, Brno (30. 11. 2007); Načo Názov, Konflikt a Aneurysm; přesné venue není v dostupném záznamu pojmenováno; `ok`.
+- `e000269K` – Honey Bunny, Trenčín (1. 12. 2007); Načo Názov, Mladé rozlety a Punkreas; `ok`.
