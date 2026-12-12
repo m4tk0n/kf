@@ -12,9 +12,9 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková kapela z Mostu. Dostupné zdroje uvádějí založení v roce 2001 nebo 2002. Bandzone popisuje sestavu Filda (zpěv), Paříž a Mamut (kytary), Mišák (basa), Wlasti (bicí); starší profil Punk.cz uvádí Filda, Palous, Paříž a Šípus. Kapela vydala alba Vítej do Mostu a Báječný svět a v roce 2010 výběrové album Dva v jednom.",
+  "description": "Punkrocková kapela z Mostu, kterou v roce 2001 založili zpěvák Filda a kytarista Zvířák po rozpadu mostecké Malomocnosti prázdnoty. Zvířák z projektu brzy odešel a vznikla samostatná kapela Spínací špendlík. Kapela prošla několika sestavami; v letech 2001–2005 se na hudbě podíleli zejména kytaristé Kari a Pepr, později hráli mimo jiné Palous, Paříž, Šípus a Mišák. Bandzone uvádí pozdější sestavu Filda (zpěv), Paříž a Mamut (kytary), Mišák (basa) a Wlasti (bicí). Filda v rozhovoru uvedl, že kapelu definitivně ukončil v roce 2015; později se uskutečnila krátká příležitostná reunionová vystoupení. Sestavy se proto vztahují k různým obdobím a nejsou zaměnitelné.",
   "rok-od": 2001,
-  "rok-do": null,
+  "rok-do": 2015,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
@@ -53,21 +53,66 @@
   "sources": [
     {
       "id": "S1",
-      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
-      "publisher": "ŠHT",
-      "url": "https://sht.szm.sk/koncerty.htm",
+      "title": "Spínací špendlík – profil kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5425",
       "accessed_at": "2026-12-12",
-      "type": "official_band_concert_archive",
-      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Spínací špendlík“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+      "type": "band_history_profile",
+      "notes": "Profil uvádí Most, punk-rock, vznik 2001 (v samostatném poli je uvedeno 2002), ranou historii, personální změny, alba Vítej do Mostu (2002) a Báječný svět (2004), sestavy Filda, Palous, Paříž, Šípus a další."
     },
     {
       "id": "S2",
-      "title": "Spínací Špendlík – profil kapely na Bandzone",
-      "publisher": "Spínací Špendlík",
+      "title": "Rozhovor: Spínací špendlík",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=13373",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor z roku 2011. Filda potvrzuje vznik v roce 2001; popisuje sestavy, rané členy Kari a Pepr, textařství, hudební tvorbu, spolupráci s manažerem Petrem Růžičkou od roku 2008 a koncertní aktivity."
+    },
+    {
+      "id": "S3",
+      "title": "Spínací Špendlík – Bandzone",
+      "publisher": "Bandzone",
       "url": "https://bandzone.cz/spendlik",
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
-      "notes": "Bandzone uvádí punkrockovou kapelu z Mostu, sestavu Filda (zpěv), Paříž a Mamut (kytary), Mišák (basa), Wlasti (bicí). Punk.cz uvádí vznik v roce 2002 a starší sestavu Filda, Palous, Paříž a Šípus; další zdroj uvádí založení v roce 2001. Rozdílné sestavy a rok vzniku jsou zachovány jako historické varianty."
+      "notes": "Profil uvádí Most, punk-rock, sestavu Filda, Paříž, Mamut, Mišák a Wlasti. Uvádí osm nahrávek, včetně singlů Zkrachovalá existence, O rodičích a dětech a Z ruky do huby z roku 2012."
+    },
+    {
+      "id": "S4",
+      "title": "Rozhovor s Fildou Macudzinským",
+      "publisher": "Rockpalace",
+      "url": "https://www.rockpalace.cz/rozhovory/item/2573-rozhovor-s-fildou-macudzinskym",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Filda popisuje vznik kapely po setkání se Zvířákem v roce 2001, původní záměr obnovit Malomocnost prázdnoty, skutečný vznik samostatného Špendlíku, souběh projektů a definitivní ukončení kapely v roce 2015."
+    },
+    {
+      "id": "S5",
+      "title": "BARB WIRE DOLLS + SPÍNACÍ ŠPENDLÍK",
+      "publisher": "Kulturní zařízení Valašského Meziříčí – M-klub",
+      "url": "https://www.kino.kzvalmez.dev.cube-studio.cz/tiskovy-servis/barb-wire-dolls-objev-punkove-sceny-miri-do-m-klubu-/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement_and_band_history",
+      "notes": "Oznámení z 1. 11. 2013 potvrzuje Spínací špendlík jako mosteckou punkovou kapelu, alba Vítej do Mostu, Báječný svět a Dva v jednom a plánovaný koncert s Barb Wire Dolls 8. 11. 2013. Článek uvádí, že kapela začátkem září 2013 oznámila konec působení; pozdější rozhovor Fildy klade definitivní konec do roku 2015, což je zaznamenáno jako rozpor v časování."
+    },
+    {
+      "id": "S6",
+      "title": "Spínací Špendlík – uskutečněné koncerty",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/interpreti/spinaci-spendlik/2141/uskutocnene-akcie",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv eviduje účast na Pod Parou 2007, 2009 a 2013. Jde o sekundární koncertní index."
+    },
+    {
+      "id": "S7",
+      "title": "DragSTER, Spínací špendlík, SHAM 69 a Fancy Foxx ve čtvrtek v Ponorce",
+      "publisher": "Ponorka Litvínov",
+      "url": "https://www.ponorka-litvinov.cz/upoutavky/dragster-spinaci-spendlik-sham-69-a-fancy-foxx-ve-ctvrtek-v-ponorce/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement_and_reunion_note",
+      "notes": "Článek uvádí, že kapela byla po období neaktivity znovu svolána na tři koncerty při příležitosti narozenin Petra Růžičky. Je to stopa k pozdějšímu příležitostnému návratu, nikoli důkaz obnovení soustavné činnosti."
     }
   ],
   "field_verification": {
@@ -78,79 +123,84 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S3",
+        "S5"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S3",
+        "S5"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S3",
+        "S5"
       ]
     },
-    "/urls": {
-      "verified": false,
+    "/urls/bandzone": {
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S7"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S4"
       ]
     },
     "/rok-do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
-      ]
-    },
-    "/prvni koncert": {
-      "verified": false,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/email": {
-      "verified": false,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/url_logo": {
-      "verified": false,
-      "source_ids": [
-        "S1"
+        "S4"
       ]
     },
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S3",
+        "S5"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/urls/web": {
@@ -159,23 +209,13 @@
         "S1"
       ]
     },
-    "/urls/bandzone": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
-    },
     "/urls/facebook": {
       "verified": false,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": []
     },
     "/urls/spotify": {
       "verified": false,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": []
     }
   }
 }
