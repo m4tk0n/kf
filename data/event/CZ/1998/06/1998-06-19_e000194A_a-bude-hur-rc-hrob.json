@@ -7,7 +7,8 @@
   "city": "Hrob",
   "venue_id": null,
   "band_ids": [
-    "b000073A"
+    "b000073A",
+    "b000656T"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Seznam vystoupení uvádí 19. 6. 1998 v RC Hrob koncert Terra Ignota s A bude hůř."
+    },
+    {
+      "id": "S2",
+      "title": "Terra Ignota – nový archivní záznam kapely",
+      "publisher": "K&F database",
+      "url": "https://www.terraignota.cz/koncerty/odehrane-koncerty-1997-2000/",
+      "accessed_at": "2026-12-12",
+      "type": "archival_band_record",
+      "notes": "Vytvořen samostatný záznam Terra Ignota na základě jejich seznamu odehraných koncertů, který dokládá společné vystoupení s A bude hůř."
     }
   ],
   "date_claims": [
@@ -117,6 +127,12 @@
       ]
     },
     "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1"
