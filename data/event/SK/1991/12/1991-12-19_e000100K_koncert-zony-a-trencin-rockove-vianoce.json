@@ -22,6 +22,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1991-12-19, Trenčín, Rockové Vianoce; účinkující: Zóna A, Bez ladu a skladu, Mladé rozlety a Karpatské chrbáty."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – História",
+      "publisher": "Zóna A (official website)",
+      "url": "https://bandzone.cz/zonaa?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Historický profil kapely poskytuje kontext její koncertní činnosti v daném období; nepředstavuje samostatné potvrzení úplného lineupu ani místa tohoto konkrétního koncertu."
     }
   ],
   "date_claims": [
@@ -74,7 +83,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
