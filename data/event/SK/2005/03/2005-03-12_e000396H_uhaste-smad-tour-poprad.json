@@ -11,7 +11,7 @@
     "b000270S",
     "b000384N"
   ],
-  "tour_id": null,
+  "tour_id": "t000005U",
   "sources": [
     {
       "id": "S1",
@@ -30,6 +30,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí 12. 3. 2005 Poprad @ DK a kapely Hasiaci prístroj a Sitňan. Rozdíl KC Poprad / klub C vs. DK Poprad zůstává nevyřešen; venue_id proto není přiřazeno."
+    },
+    {
+      "id": "S3",
+      "title": "Sitňan – biografia kapely",
+      "publisher": "CS Music",
+      "url": "https://www.csmusic.cz/skup-494-sitnan",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Biografie potvrzuje, že společné koncerty Hasiaci prístroj a Sitňan v roce 2005 byly označovány jako Uhaste smäd tour 2005."
     }
   ],
   "date_claims": [
@@ -94,8 +103,10 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -160,5 +171,6 @@
         "S2"
       ]
     }
-  }
+  },
+  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu."
 }
