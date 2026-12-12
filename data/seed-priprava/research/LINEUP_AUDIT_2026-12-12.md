@@ -197,3 +197,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000237P` – Punkáči deťom Winter Edition, Smer Klub 77, Žilina (18. 2. 2023); doplněno všech sedm kapel Hoten Toten, Muerti, Načo Názov, Vision Days, V.V.Ú., 29. august a Bombs from Heaven; zachován rozpor v čase začátku 17:00/20:00; `ok`.
 - `e000238N` – Klub Lúč, Trenčín (25. 2. 2023); Načo Názov, Začiatok Konca a TPS Crew; `ok`.
 - `e000239D` – Detonator Fest 2023, Frýdek-Místek (15. 4. 2023); kompletní sedmičlenný lineup Čertůf punk, Načo Názov, PVA, Rozpor, Spots, TASS a Zeměžluč; `ok`.
+
+- `e000240P` – Punx Summer 2023 (12. 8. 2023); ověřeno všech šest kapel: Hadilov, Bermudskej kvádr, Načo Názov, Šanov 1, Dimenzia X a Sicherhatesystem; `ok`.
+- `e000241P` – Punkáči deťom 2023 (23.–26. 8. 2023); potvrzen festivalový interval a areál Rybníky Opatovce, ale pořadatel uvádí přes 60 kapel a kompletní program zatím není doplněn; bez `ok`.
+- `e000242N` – Načo Názov – 30 rokov, Piano Club Trenčín (20. 4. 2024); kompletní šestice Načo Názov, Loikaemie, TPS Crew, Čertůf punk, Picasso Blot a RROR; `ok`.
+- `e000243B` – Bošianská metelica 2024 (24. 8. 2024); ověřeno všech osm kapel Načo Názov, Performed, Head2Down, Migrain, Coldblooded, Sunset Trail, Exorcizphobia a Korn SK Revival; `ok`.
+- `e000244P` – Punkáči deťom 2024 (29.–31. 8. 2024); doplněno 19 ověřených profilů včetně Načo Názov, Znouzectnost, !V.V.Ú., Visací zámek, Tragedis, The Fialky, The Cloverhearts, Štamgasti, Slobodná Európa, Proti Směru, Nekultúra, Muerti, Municia, Marhule, Jaksi Taksi, Head2Down, Gutalax, Driák a Bratislavské Dievčatá. Darkzin výslovně uvádí „a další“, proto bez `ok`.
+- `e000245K` – Klobucké punkování 2024 (12. 10. 2024); ověřeno šest kapel a datum; `ok`.
+- `e000246P` – Punkáči deťom 2025 (28.–30. 8. 2025); ověřeno 45 účinkujících a celý festivalový interval; `ok`.
+- `e000247N` – Načo Názov + Hrdzavý Nóž, Žalár Bratislava (13. 9. 2025); doplněni Nekultúra a Pentagramček, kompletní čtveřice účinkujících; `ok`.
+- `e000248N` – Načo Názov (SK) – Praha 2025, Modrá Vopice (24. 10. 2025); doplněni Vysoké Napětí, Poslední Tažení a Výblitek; odstraněn duplicitní záznam zdroje S2; `ok`.
+- `e000249C` – Cestujúci Punk Island (19. 12. 2025); ověřeno sedm účinkujících včetně Načo Názov, Zputnik, Hrubý Domácí Produkt, ZakázanÝovoce, Aurora, Konflikt a Fishing Strip; `ok`.
