@@ -1,0 +1,122 @@
+{
+  "id": "b000269N",
+  "name": "NPK",
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Nitra",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela NPK z Nitry. Článek z roku 2018 o nitrianské punkové scéně označuje NPK za tehdejší vrcholovou kapelu a zmiňuje jejího frontmana Čuča; koncertní archiv PUNKGEN ji dokládá v Nitre v roce 2006.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 11. 8. 2006 koncert Načo názov, S.N.T.! a NPK v RC Naozzay v Nitře a 9. 12. 2006 koncert Načo názov, Sitňan a Karneval v Hurbanově, U Aničky."
+    },
+    {
+      "id": "S1",
+      "title": "Ako vrátiť rok 2006? – vzpomínka na nitrianskou punkovou scénu",
+      "publisher": "Kýbel Mačiek – blog",
+      "url": "https://kybelmaciek.blogspot.com/2018/10/",
+      "accessed_at": "2026-12-12",
+      "type": "local_scene_history",
+      "notes": "Autor píše o NPK jako o nitrianské vrcholové punkové kapele a zmiňuje jejího frontmana Čuča; v roce 2006 se hlásil na post bubeníka do nové punkové kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S35"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S35"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S35"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S35"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S35"
+      ]
+    }
+  }
+}
