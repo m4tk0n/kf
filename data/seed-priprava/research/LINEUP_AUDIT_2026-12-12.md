@@ -613,3 +613,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Event přesunut z července do června, opraveny datum 29.–30. 6. 2007 a venue v000157S (stadion TJ Slezan). Název sjednocen na „Sweetsen fest 007 – Frýdek-Místek“.
 - Doplněno 19 jmenovaných účinkujících: Tomáš Kočko & Orchestra, Downbelow, Najzar, Kajkery, Sektor III, Prouza, Hanka Kopřivová, Stone Free, TUT, RK130, Slepí Křováci, Chvilka poezie, Garlands, Dobráci od kosti, Almára, Čadi, Die Biene Maja, The Witness a Mletý Standard. Pro Dobráky od kosti, Almáru, Die Biene Maja a The Witness založeny profily b000813D–b000816T; Garlands sjednoceni s existujícím profilem b000829G.
 - Oficiální program uvádí ještě řadu nejmenovaných MCs a DJs; /band_ids proto zůstává neúplné a event bez ok.
+
+
+### Revize eventu e000374E – Sokolík, 31. 5. 2008
+
+- Datum, Sokolík a účast Mletého Standardu potvrzuje vlastní archiv kapely. Samotný název je však uveden pouze jako odhad („akce se asi jmenovala Kubův koncert rokenrol“); pole /name proto opraveno na neověřené a do názvu přidáno upozornění na nejistotu.
+- Další účinkující se nepodařilo doložit. Event zůstává bez ok.
