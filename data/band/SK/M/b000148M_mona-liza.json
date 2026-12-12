@@ -2,15 +2,15 @@
   "id": "b000148M",
   "name": "Mona Líza",
   "genres": [],
-  "country": "SK",
-  "city": "Bratislava",
+  "country": null,
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími obvodní soutěže amatérských skupin v Bratislavě, PKO, dne 15. 3. 1984. Další identifikační údaje, žánr, sestava a diskografie zatím nebyly nezávisle ověřeny.",
+  "description": "Hudební skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími obvodní soutěže amatérských skupin v Bratislavě, PKO, dne 15. 3. 1984. Archivní záznam potvrzuje pouze účast na této akci; neprokazuje, že kapela pocházela z Bratislavy. Sestava, žánr, období činnosti a diskografie zůstávají neověřené. Nelze ji bez dalších důkazů ztotožňovat s jinými skupinami stejného názvu.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Uvádí Mona Líza mezi účinkujícími akce 15. 3. 1984 v Bratislavě, PKO."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – koncerty (15. 3. 1984)",
+      "publisher": "Zóna A (oficiální koncertní archiv)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Záznam uvádí Ex Tip, Brutus, Acylpirin a Mona Líza na obvodní soutěži amatérských skupin v PKO dne 15. 3. 1984; výpustka značí další neuvedené účinkující. Neuvádí původ ani identitu Mona Lízy."
     }
   ],
   "field_verification": {
@@ -44,16 +53,12 @@
       "source_ids": []
     },
     "/country": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls": {
       "verified": false,
@@ -62,7 +67,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -92,7 +98,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/field_verification": {
