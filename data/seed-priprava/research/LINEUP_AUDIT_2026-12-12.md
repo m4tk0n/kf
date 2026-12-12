@@ -471,3 +471,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Přidán zdroj S77 (PUNKGEN, včetně plakátu https://punkgen.sk/plagaty/punkfest12.jpg), čas začátku 16:00 a potvrzené venue Hala Bodus. Report Punk.cz potvrzuje, že se akce 24. 2. uskutečnila.
 - Sekundární Festivaly.eu uvádí interval 24.–25. 2., ale plakát a report potvrzují pouze 24. 2.; druhý den se nepodařilo doložit, proto je event veden pouze na 24. 2.
 - Duplicitní soubor e000302N odstraněn, jeho položka odebrána z indexu, odkaz v profilu Načo Názov přesměrován na e000233X. Tracker: e000233X označen ok; e000302N zaznamenán jako duplicitní a sloučený do e000233X.
+
+
+### Opětovná kontrola eventu e000234C – Číro Fest 2018
+
+- Ověřeny koncertní archivy Nežfaleš/P.U.M. a oba dobové fotoreporty iREPORT: první den (https://www.ireport.cz/ciro-fest-2018-punk-cira-a-skvele-pocasi) a druhý den (https://www.ireport.cz/fotoreporty/ciro-fest-2018-cira-a-skvele-pocasi-podruhe).
+- Druhý den 22. 4. 2018 iREPORT výslovně jmenuje Apple Juice, Tragedis, Rozpor, Muerti, P.U.M. a Plexis. Pět kapel už v eventu bylo; doplněn chybějící Tragedis (b000486T) pod existujícím profilem.
+- Potvrzen interval 20.–22. 4. 2018 a venue Modrá Vopice. Aktuální lineup má 16 identifikovaných kapel, ale archiv Nežfaleš/P.U.M. stále výslovně uvádí dalších deset nejmenovaných kapel. Event zůstává bez ok; žádná z těchto deseti se nesmí domýšlet.
