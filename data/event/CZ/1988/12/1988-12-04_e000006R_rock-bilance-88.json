@@ -1,25 +1,30 @@
 {
   "id": "e000006R",
   "name": "Rock bilance 88",
-  "datum_od": "1988-12-04",
-  "datum_do": "1988-12-04",
+  "datum_od": "1988-12-03",
+  "datum_do": "1988-12-03",
   "country": "CZ",
   "city": "Praha",
   "venue_id": "v000001L",
   "band_ids": [
+    "b000009M",
+    "b000632E",
+    "b000633P",
+    "b000110E",
+    "b000634K",
+    "b000022Z",
     "b000001H",
-    "b000022Z"
+    "b000101M"
   ],
   "tour_id": null,
   "date_claims": [
     {
-      "date": "1988-12-xx",
-      "precision": "month",
+      "date": "1988-12-03",
+      "precision": "day",
       "source_ids": [
-        "S1",
         "S8"
       ],
-      "notes": "Prosincové vystoupení v Lucerně; Česká televize uvádí, že zde HNF oznámili konec. Dobová reportáž potvrzuje HNF na Rock-bilanci v Lucerně; přesný den koncertu zde není bezpečně určen."
+      "notes": "Dobová reportáž Za 2 piva č. 64 je datována 3. 12. 1988 a pod titulkem Rock-bilance ’88 v Lucerně popisuje konkrétní vystoupení a celý sled účinkujících."
     },
     {
       "date": "1988-12-04",
@@ -27,7 +32,7 @@
       "source_ids": [
         "S9"
       ],
-      "notes": "Oficiální koncertní archiv Zóny A uvádí přesné datum Rockbilance v Lucerně."
+      "notes": "Oficiální koncertní archiv Zóny A uvádí 4. 12. 1988. Jde o rozpor s datací dobové reportáže z 3. 12. 1988; zachováno jako samostatné tvrzení."
     }
   ],
   "sources": [
@@ -47,7 +52,7 @@
       "url": "https://files.scriptum.cz/scriptum/za-2-piva/za-2-piva_1988_64_ocr.pdf",
       "accessed_at": "2026-12-08",
       "type": "zine",
-      "notes": "Dobová reportáž z Rock-bilance ’88 v Lucerně; text uvádí HNF jako účinkující a jejich poslední koncert."
+      "notes": "Dobová reportáž pod titulkem Rock-bilance ’88 v Lucerně, datovaná 3. 12. 1988. Popisuje MCH Band, Echt, Psí vojáky (P.V.O.), Egypt, Krásné nové stroje, Zónu A, HNF a Michael’s Uncle; jde o přímé svědectví z akce."
     },
     {
       "id": "S9",
@@ -74,17 +79,13 @@
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S8",
-        "S9"
+        "S8"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S8",
-        "S9"
+        "S8"
       ]
     },
     "/country": {
@@ -114,7 +115,6 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S8",
         "S9"
       ]
@@ -122,9 +122,7 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S8",
-        "S9"
+        "S8"
       ]
     },
     "/tour_id": {
@@ -133,54 +131,119 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S8",
+        "S9"
+      ]
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/date_claims/0": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S8"
       ]
     },
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S8"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S8"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S8"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S8"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
+        "S8"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
         "S9"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S8"
       ]
     }
   }
