@@ -5,7 +5,7 @@
   "datum_do": "2010-05-28",
   "country": "SK",
   "city": "Banská Bystrica",
-  "venue_id": null,
+  "venue_id": "v000164T",
   "band_ids": [
     "b000290S",
     "b000364Z"
@@ -68,8 +68,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
