@@ -39,3 +39,21 @@ Při každém dalším výzkumném běhu se nové nálezy porovnávají s existu
 ---
 
 Tato pravidla platí pro každý výzkumný běh projektu K&F a mají přednost před postupem, při kterém by se nové informace pouze shromažďovaly do souhrnných poznámek.
+
+## Povinná úplná kontrola každé nalezené události
+
+**Událost se nepovažuje za zpracovanou, dokud nejsou prověřeni všichni její doložení účinkující.** Nestačí doplnit pouze kapelu, přes jejíž archiv jsme na koncert narazili.
+
+Při každé nalezené události se povinně provede tento postup:
+
+1. **Rekonstruovat celý program:** projít všechny dostupné zdroje k události – plakát, pozvánku, program festivalu, archiv každé zúčastněné kapely, klubový archiv, reportáž, fotografie a další dobové doklady. Zaznamenat všechny uvedené účinkující, nejen hlavního pořadatele nebo kapelu, jejíž profil právě zkoumáme.
+2. **Rozdělit účinkující:** odlišit kapely, sólové interprety, DJs, pořadatele a další typy účastníků. Nejasný OCR přepis nebo neúplný název nesmí být automaticky považován za identitu kapely.
+3. **Prověřit každou kapelu jednotlivě:** hledat přesný název i varianty zápisu, ověřit zemi a město původu, historii a další identifikační znaky. V katalogu vyhledat existující profil a zabránit duplicitě.
+4. **Založit nebo opravit profil:** každá dostatečně identifikovaná kapela musí dostat vlastní profil band, pokud jej dosud nemá. Profil doplnit o doložené údaje a zdroje. U historických akcí do 31. 12. 1993 je vytvoření profilu každé doložené kapely povinné bez ohledu na žánr.
+5. **Doplnit kompletní vazby události:** do band_ids vložit všechny účinkující s ověřenou identitou a katalogovým ID. Neomezovat se na jednu či dvě kapely. Pokud účinkující nelze bezpečně identifikovat, ponechat jej jako výslovně neověřenou stopu v poznámce a výzkumném protokolu; nevymýšlet ID.
+6. **Prověřit další entity:** identifikovat místo konání a případné turné. Existující venue a tour propojit existujícími ID; nově doložené entity založit, pokud splňují podmínky katalogu.
+7. **Aktualizovat všechny související záznamy:** event JSON, profily všech identifikovaných kapel, profil venue, profil turné, měsíční a další příslušné indexy a výzkumný protokol. Zdroje a jejich důkazní význam uvést u dotčených údajů.
+8. **Provést kontrolu úplnosti před uzavřením:** porovnat seznam účinkujících v každém zdroji s band_ids, ověřit, že každé ID existuje a odpovídá správné kapele, že nechybí žádný doložený účinkující a že nevznikly duplicity. Rozdíly mezi různými verzemi programu zaznamenat.
+9. **Připravit ke schválení:** událost označit ve výzkumném protokolu jako kompletně prověřenou až po dokončení kontroly všech účinkujících a návazných zápisů. Pokud některá identita zůstává nejasná, přesně uvést co chybí a proč; ostatní ověřené části se přesto bez odkladu zapíší.
+
+**Výstupní kontrolní pravidlo:** ke každé události musí být možné doložit (a) úplný seznam účinkujících nalezený ve zdrojích, (b) výsledek identifikace každého jména, (c) existující nebo nově vytvořené ID každé potvrzené kapely a (d) vysvětlení každé nepropojené položky. Událost s neprověřenými jmény se nesmí vydávat za kompletně zpracovanou.
