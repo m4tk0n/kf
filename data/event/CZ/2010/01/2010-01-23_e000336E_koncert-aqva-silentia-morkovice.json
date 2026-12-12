@@ -8,6 +8,8 @@
   "venue_id": null,
   "tour_id": null,
   "band_ids": [
+    "b000277C",
+    "b000240V",
     "b000070A"
   ],
   "sources": [
@@ -19,6 +21,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv Vysokého Napětí uvádí 23. 1. 2010 v Morkovicích (RC Sýpka) Crocked Beats, Vysoké Napětí a Aqva Silentia. Záznam je retrospektivní koncertní archiv."
+    },
+    {
+      "id": "S2",
+      "title": "Koncertní archiv Vysokého Napětí",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Vysokého Napětí uvádí 23. 1. 2010 v Morkovicích (RC Sýpka) kompletní trojici The Crooked Beats, Vysoké Napětí a Aqva Silentia."
     }
   ],
   "date_claims": [
@@ -71,9 +82,9 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -84,6 +95,24 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
