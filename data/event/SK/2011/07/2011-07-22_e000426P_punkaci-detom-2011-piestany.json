@@ -11,7 +11,8 @@
     "b000021S",
     "b000045L",
     "b000134N",
-    "b000213O"
+    "b000213O",
+    "b000290S"
   ],
   "tour_id": null,
   "sources": [
@@ -23,6 +24,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí festival Punkáči deťom 2011 v Piešťanech 22.–23. 7. 2011 a mezi účinkujícími Hasiaci prístroj, SPS, Lord Alex, N.V.Ú. a Odpad. Neuvádí přesné místo konání ani konkrétní den vystoupení kapely."
+    },
+    {
+      "id": "S2",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Vlastní koncertní chronologie kapely ŠHT (Šľak Ho Traf); archivní řádek uvádí tuto akci. Označení dalších účinkujících za znaménkem + je line-up uvedený vedle domácí kapely ŠHT."
     }
   ],
   "date_claims": [
@@ -77,7 +87,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -87,7 +98,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
