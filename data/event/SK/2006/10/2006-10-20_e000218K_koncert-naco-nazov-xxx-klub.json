@@ -1,6 +1,6 @@
 {
   "id": "e000218K",
-  "name": "Koncert Načo Názov – XXX klub",
+  "name": "Koncert Načo Názov, Zeměžluč, Picasso Blot, Bariéra, Scarto a Ilegality – XXX klub, Púchov",
   "datum_od": "2006-10-20",
   "datum_do": "2006-10-20",
   "country": "SK",
@@ -32,16 +32,7 @@
       "url": "https://www.punkgen.sk/reporty.php?id=66",
       "accessed_at": "2026-12-09",
       "type": "concert_report",
-      "notes": "Dobový report návštěvníka koncertu potvrzuje vystoupení Načo Názov 20. 10. 2006 v Púchově. V textu je klub označen jako XXX, nadpis reportu uvádí XXL. Zmiňuje také Joskův obchod Stopa."
-    },
-    {
-      "id": "S3",
-      "title": "20.10.2006 Bariéra, Načo Názov, Ilegality, Zeměžluč – Púchov, XXX",
-      "publisher": "Punkgen.sk",
-      "url": "https://www.punkgen.sk/reporty.php?id=66",
-      "accessed_at": "2026-12-12",
-      "type": "contemporary_concert_report",
-      "notes": "Dobový report potvrzuje koncert v klubu XXX v Púchově a popisuje vystoupení Bariéry, Načo Názov, Ilegality a Zeměžluč; koncertní archiv Punkgen pro 20. 10. 2006 uvádí šestici Zeměžluč, Načo Názov, Picasso Blot, Bariéra, Scarto a Ilegality. Všech šest odpovídá band_ids."
+      "notes": "Dobový report návštěvníka potvrzuje koncert 20. 10. 2006 v Púchově a výslovně popisuje Bariéru, Načo Názov, Ilegality a Zeměžluč. Nadpis reportu uvádí XXL, text reportu XXX; souběžný koncertní archiv Punkgen uvádí XXX klub a kompletní šestici včetně Picasso Blot a Scarto."
     }
   ],
   "date_claims": [
@@ -68,14 +59,14 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S35",
         "S37"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S35",
         "S37"
@@ -105,7 +96,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S35",
+        "S37"
       ]
     },
     "/tour_id": {
@@ -113,7 +105,7 @@
       "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S35",
         "S37"
@@ -122,37 +114,40 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S35",
+        "S37"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S35"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S35"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S35",
+        "S37"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S35"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S35",
+        "S37"
       ]
     },
     "/date_claims/0/date": {
