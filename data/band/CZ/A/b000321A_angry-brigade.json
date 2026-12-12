@@ -1,0 +1,161 @@
+{
+  "id": "b000321A",
+  "name": "Angry Brigade",
+  "genres": [
+    "hardcore punk",
+    "crust punk"
+  ],
+  "country": "Česko",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/angrybrigade",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská hardcore-punková/crustpunková kapela založená v roce 2003. Punk.cz uvádí sestavu Dan (zpěv), Kuba (kytara/zpěv), Roman (kytara), Šroub (basa) a Sváťa (bicí) v roce 2013; podle aktuálního profilu kapely a vydavatele zůstali ze zakládající sestavy Šroub a Kuba a současná sestava působí od roku 2019. V roce 2026 vydala LP Till the end.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "angry.punk.brigade@gmail.com",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Till the end",
+      "year": 2026,
+      "type": "LP",
+      "notes": "Sedm nových skladeb nahraných v květnu 2026 a osm starších skladeb z různých období; vydáno 9. 11. 2026."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S75",
+      "title": "PUNKGEN – koncerty 2015",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2015",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Angry Brigade v programu 25. 4. 2015 v klubu Oko, Havlíčkův Brod."
+    },
+    {
+      "id": "S76",
+      "title": "Angry Brigade – profil kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5098",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí založení v roce 2003, hardcore-punk, Prahu, e-mail, Bandzone a sestavu Dan, Kuba, Roman, Šroub a Sváťa v březnu 2013."
+    },
+    {
+      "id": "S77",
+      "title": "Angry Brigade – oficiální profil Bandzone",
+      "publisher": "Angry Brigade",
+      "url": "https://bandzone.cz/angrybrigade",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Uvádí Prahu, vznik v roce 2003 a charakteristiku crustpunkové kapely ovlivněné britským a americkým hardcorem, anarchopunkem a crustem."
+    },
+    {
+      "id": "S78",
+      "title": "Angry Brigade – Till the end",
+      "publisher": "Emergency Records",
+      "url": "https://emergencyrecords.bandcamp.com/album/angry-brigade-till-the-end",
+      "accessed_at": "2026-12-12",
+      "type": "label_release",
+      "notes": "Vydavatelský popis uvádí pražskou hardcore-punkovou kapelu aktivní od roku 2003, zakládající členy Šrouba a Kubu, současnou sestavu od roku 2019 a LP Till the end vydané 9. 11. 2026; sedm nových skladeb nahraných v květnu 2026 a osm historických skladeb."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S76",
+        "S77",
+        "S78"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S76",
+        "S77",
+        "S78"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S76",
+        "S77",
+        "S78"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S76",
+        "S77",
+        "S78"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S76",
+        "S77",
+        "S78"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S76",
+        "S77"
+      ]
+    }
+  }
+}
