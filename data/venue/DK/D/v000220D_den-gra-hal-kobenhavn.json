@@ -1,0 +1,124 @@
+{
+  "id": "v000220D",
+  "name": "Den Grå Hal",
+  "country": "DK",
+  "city": "København",
+  "address": {
+    "street": "Refshalevej",
+    "number": "2"
+  },
+  "description": "Koncertní a kulturní hala v Christianii v Kodani. MCH Band zde 2. prosince 1989 vystoupil na festivalu Permutant ’89; archiv MCH používá dobový zápis „Den Gra Hall“.",
+  "urls": {
+    "web": "https://dengraahal.dk/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MCH Band – archiv koncertů",
+      "publisher": "MCH Band (oficiální web)",
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_concert_archive",
+      "notes": "Uvádí vystoupení MCH Bandu na Permutant ’89 v Den Gra Hall, Christiania, Kodaň, dne 2. 12. 1989."
+    },
+    {
+      "id": "S2",
+      "title": "Kontakt – Den Grå Hal",
+      "publisher": "Den Grå Hal (oficiální web)",
+      "url": "https://dengraahal.dk/kontakt/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_contact",
+      "notes": "Potvrzuje název Den Grå Hal a adresu Refshalevej 2, 1436 København, Christiania."
+    },
+    {
+      "id": "S3",
+      "title": "Den Grå Hal",
+      "publisher": "Christiania",
+      "url": "https://www.christiania.org/find/den-gra-hal/",
+      "accessed_at": "2026-12-12",
+      "type": "official_local_venue_profile",
+      "notes": "Popisuje Den Grå Hal jako kulturní a koncertní prostor Christianie v Kodani."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
