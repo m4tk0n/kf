@@ -1,11 +1,11 @@
 {
   "id": "e000375E",
-  "name": "Punk-Rock show",
+  "name": "Punk-Rock show – U Arnošta, Frýdek-Místek",
   "datum_od": "2008-08-23",
   "datum_do": "2008-08-23",
   "country": "CZ",
   "city": "Frýdek-Místek",
-  "venue_id": null,
+  "venue_id": "v000244U",
   "band_ids": [
     "b000334M"
   ],
@@ -20,6 +20,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv výslovně potvrzuje vystoupení v Arnoštovi ve Frýdku-Místku. Přesné venue ID zatím neurčeno."
+    },
+    {
+      "id": "S2",
+      "title": "Kontakty – Hudební hospůdka U Arnošta",
+      "publisher": "U Arnošta – oficiální web",
+      "url": "https://www.uarnosta.cz/kontakty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální web uvádí Hudební hospůdku U Arnošta na Těšínské v areálu TJ Slezan ve Frýdku-Místku. Jde o jediný dohledaný koncertní podnik v místě odpovídající označení „Arnošt“ v archivu kapely."
     }
   ],
   "date_claims": [
@@ -40,7 +49,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
@@ -68,11 +78,14 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1"
       ]
@@ -86,5 +99,5 @@
       "source_ids": []
     }
   },
-  "notes": "Archiv výslovně potvrzuje vystoupení v Arnoštovi ve Frýdku-Místku. Přesné venue ID zatím neurčeno. Ostatní kapely zatím nejsou propojeny s katalogovými ID, dokud nebude ověřena jejich identita."
+  "notes": "Archiv Mletého Standardu potvrzuje 23. 8. 2008 vystoupení na Punk-Rock show v „Arnoštovi“ ve Frýdku-Místku. Označení místa odpovídá Hudební hospůdce U Arnošta v areálu TJ Slezan na Těšínské; venue propojeno s profilem v000244U. Další účinkující nejsou doloženi, proto lineup zůstává neúplný."
 }
