@@ -7,7 +7,10 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000107S",
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000604C",
+    "b000605E",
+    "b000617N"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -86,6 +89,24 @@
     "/url_plakat": {
       "verified": false,
       "source_ids": []
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
   "notes": "Archiv uvádí klub Stoun a line-up Nausea, Cod Livers, Existenc a Mletý Standard. Ostatní kapely zatím nejsou propojeny s katalogovými ID, dokud nebude ověřena jejich identita."
