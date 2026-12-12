@@ -1,0 +1,154 @@
+{
+  "id": "b000186A",
+  "name": "Aurora",
+  "genres": [
+    "punk"
+  ],
+  "country": "Maďarsko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Maďarská punková kapela Auróra/Aurora. Fobiazine ji výslovně označuje jako punkovou legendu z Maďarska a uvádí ji mezi účinkujícími Cestujícího Punk Island Festu v Bratislavě 19. 12. 2025. TicketLIVE uvádí variantu názvu Aurora v programu stejné akce. Město původu, sestava a diskografie zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S47",
+      "title": "Cestujúci Punk Island F(W)EST – Bratislava 19. 12. 2025",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-f-w-est-bratislava-19-12-2025",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Archivní stránka pořadatele/prodejce uvádí 19. 12. 2025 od 18:00, Majestic Music Club, Bratislava; v časovém programu Načo Názov ve 23:25. Uvádí festival k 35. výročí Konfliktu a lineup včetně Zputnik, Hrubý Domáci Produkt, ZakázanÝovoce, Aurora, Konflikt a Fishing Strip."
+    },
+    {
+      "id": "S2",
+      "title": "Konflikt oslaví 35. narozeniny na Punk Island Festu – informace o programu",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/14491/ceskoslovenska-punkova-legenda-konflikt-oslavi-35-narozeniny-s-novym-singlem-na-punk-island-festu-info",
+      "accessed_at": "2026-12-12",
+      "type": "event_and_band_reference",
+      "notes": "Text výslovně popisuje Auroru jako punkovou legendu z Maďarska a potvrzuje její účast na obou speciálních koncertech Konfliktu; pro bratislavský program uvádí 19. 12. 2025."
+    },
+    {
+      "id": "S3",
+      "title": "Cestujúci Punk Island F(W)EST – Bratislava",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-f-w-est-bratislava-19-12-2025",
+      "accessed_at": "2026-12-12",
+      "type": "event_listing",
+      "notes": "Program festivalu uvádí Aurora(H) mezi účinkujícími; varianta názvu bez diakritiky."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
