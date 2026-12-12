@@ -8,7 +8,8 @@
   "venue_id": "v000068M",
   "band_ids": [
     "b000022Z",
-    "b000119B"
+    "b000119B",
+    "b000655B"
   ],
   "tour_id": null,
   "sources": [
@@ -29,6 +30,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_archive",
       "notes": "Doplněn host Bez ladu a skladu (`b000119B`). Bubu je uvedeno v archivu, ale identita zatím není bezpečně ověřena; event proto zůstává bez `ok`."
+    },
+    {
+      "id": "S3",
+      "title": "Bubu – archivní záznam kapely",
+      "publisher": "K&F database",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "archival_band_record",
+      "notes": "Vytvořen samostatný minimální záznam b000655B podle přesného zápisu „Bubu“ v oficiálním archivu Zóny A. Záměrně není ztotožněno s názvem Bubo; další identifikační údaje zůstávají neověřené."
     }
   ],
   "date_claims": [
@@ -83,10 +93,11 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/0": {
@@ -103,7 +114,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/date_claims": {
@@ -147,6 +160,13 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
       ]
     }
   }
