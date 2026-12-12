@@ -1,16 +1,18 @@
 {
   "id": "b000372P",
-  "name": "Pre mňa za mňa",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "name": "Pre Mňa Za Mňa",
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Žiar nad Hronom",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/premnazanma",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Pre mňa za mňa“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Punková kapela ze Žiaru nad Hronom, kterou Bandzone označuje jako neaktivní. Dostupný profil potvrzuje pouze žánrové zařazení a město; podrobná biografie, sestava a diskografie nejsou ve zdroji uvedeny.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Pre mňa za mňa“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Pre Mňa Za Mňa – profil kapely na Bandzone",
+      "publisher": "Pre Mňa Za Mňa",
+      "url": "https://bandzone.cz/premnazanma",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkovou kapelu ze Žiaru nad Hronom a označuje ji jako neaktivní. Profil eviduje 49 fanoušků a 5 482 přehrání; detailní biografie, sestava a diskografie nejsou v dostupném výpisu uvedeny."
     }
   ],
   "field_verification": {
@@ -36,25 +47,25 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,9 +75,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -118,9 +129,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
