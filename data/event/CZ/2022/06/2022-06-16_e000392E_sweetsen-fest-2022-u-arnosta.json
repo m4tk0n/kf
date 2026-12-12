@@ -7,7 +7,11 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000157S",
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000909K",
+    "b000907M",
+    "b000910T",
+    "b000911S"
   ],
   "tour_id": null,
   "lineup": [
@@ -51,6 +55,15 @@
       "accessed_at": "2026-12-11",
       "type": "official_festival_program",
       "notes": "Archiv programu U Arnošta uvádí Mletý Standard ve čtvrtek 16. 6. 2022 v čase 17:00–17:50. Kompletní line-up U Arnošta Stage pro tento den: Mletý Standard, Kujóni, Moonshye, Tykráso, Sugar & Spice Holding Company. Scéna byla součástí festivalového areálu; venue propojeno s areálem TJ Slezan v000157S. Jde o zveřejněný program; samostatný report faktického odehrání zatím není připojen."
+    },
+    {
+      "id": "S2",
+      "title": "Sweetsen Fest 2022 – U Arnošta Stage",
+      "publisher": "U Arnošta",
+      "url": "https://www.uarnošta.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_stage_program",
+      "notes": "Archiv U Arnošta uvádí kompletní pětici U Arnošta Stage 16. 6. 2022: Mletý Standard, Kujóni, Moonshye, Tykráso a Sugar & Spice Holding Company."
     }
   ],
   "date_claims": [
@@ -107,13 +120,43 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/lineup": {
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
