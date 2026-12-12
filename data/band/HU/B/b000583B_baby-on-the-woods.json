@@ -1,0 +1,120 @@
+{
+  "id": "b000583B",
+  "name": "Baby on the Woods",
+  "genres": [
+    "garage rock",
+    "punk rock",
+    "rock"
+  ],
+  "country": "HU",
+  "city": "Kecskemét",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Maďarská garage-rocková kapela z Kecskemétu. Sestava Versegi Ádám (zpěv, kytara), Homoki Balázs (bicí), Gál Bence (kytara) a Gál Máté (baskytara, zpěv) se hudebně ustálila kolem roku 2009. Na podzim 2014 vydala album Dirty.Real.Garage. Dne 24. 10. 2015 vystoupila v budapešťském Kuplungu jako místní host turné Monarchy Madness společně s The Trousers, Reverend Backflash a Degradací.",
+  "rok-od": 2009,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Dirty.Real.Garage.",
+      "year": 2014,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Baby on the Woods: karcos riffek a pálinkafőzdéből",
+      "publisher": "Magyar Nemzet",
+      "url": "https://magyarnemzet.hu/kulturgrund/2015/04/baby-on-the-woods-karcos-riffek-a-palinkafozdebol",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile_interview",
+      "notes": "Rozhovor z 26. 4. 2015 uvádí kapelu z Kecskemétu, sestavu Versegi Ádám, Homoki Balázs, Gál Bence a Gál Máté, ustálení koncepce kolem roku 2009 a album Dirty.Real.Garage. z podzimu 2014."
+    },
+    {
+      "id": "S2",
+      "title": "Miniturnén a The Trousers",
+      "publisher": "MyMusic.hu",
+      "url": "https://mymusic.hu/20151012_miniturnen_a_the_trousers",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Dobové oznámení uvádí Baby on the Woods jako místní předkapelu na budapešťské zastávce Monarchy Madness 24. 10. 2015 v Kuplungu."
+    },
+    {
+      "id": "S3",
+      "title": "Koncertajánló – október 19–25.",
+      "publisher": "Corn & Soda",
+      "url": "https://cornandsoda.com/wp/heti-koncertajanlo-oktober-19-25/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pozvánka výslovně uvádí The Trousers, Reverend Backflash, Degradace a Baby on the Woods v Kuplungu 24. 10. 2015."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
