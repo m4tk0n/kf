@@ -7,7 +7,8 @@
   "city": "Bratislava",
   "venue_id": "v000051A",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000139P"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1988-08-xx, Bratislava, Amfiteáter Rača. Hosté Progres 2; archiv uvádí pouze srpen 1988."
+    },
+    {
+      "id": "S2",
+      "title": "Ověření doplněných účinkujících",
+      "publisher": "Zóna A – oficiální koncertní archiv / ověřená historie kapely",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_archive",
+      "notes": "Doplněn host Progres 2 (`b000139P`) podle oficiálního archivu Zóny A."
     }
   ],
   "date_claims": [
@@ -75,13 +85,15 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -128,6 +140,13 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
