@@ -1,22 +1,31 @@
 {
   "id": "b000280D",
   "name": "DPH",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "street punk",
+    "Oi! punk"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/dph",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Bratislavská streetpunková kapela DPH, která podle profilu Bandzone působí od roku 1997 a hraje Oi! punk. Její repertoár zahrnuje také punkové úpravy písní Karola Duchoňa. Profil eviduje singl Zdvihni hlavu! (2008).",
+  "rok-od": 1997,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Zdvihni hlavu!",
+      "year": 2008,
+      "type": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S61",
@@ -26,6 +35,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí koncerty Načo Názov 1. 3. 2008 v klubu Beseda (Hodonín), 13. 6. 2008 v Tančírně (Ostrava), 1.–2. 8. 2008 na festivalu Punkáči deťom (Belan pub, Brezová pod Bradlom) a 9. 8. 2008 v Trnavé hoře."
+    },
+    {
+      "id": "S2",
+      "title": "DPH – profil kapely na Bandzone",
+      "publisher": "DPH",
+      "url": "https://bandzone.cz/dph",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí bratislavskou streetpunkovou kapelu DPH, která od roku 1997 hraje Oi! punk a zpracovává písně Karola Duchoňa. Profil uvádí singl Zdvihni hlavu! (2008)."
     }
   ],
   "field_verification": {
@@ -40,21 +58,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,13 +82,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -94,13 +112,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
