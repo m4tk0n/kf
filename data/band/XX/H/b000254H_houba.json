@@ -1,22 +1,77 @@
 {
   "id": "b000254H",
   "name": "Houba",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk",
+    "punk rock",
+    "grind punk"
+  ],
+  "country": "Česko",
+  "city": "Ústí nad Labem",
   "urls": {
-    "web": null,
+    "web": "https://houba.info/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov. Samostatný profil, původ, sestava a další diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Česká punkrocková kapela z Ústí nad Labem, založená roku 1995 na troskách grind/punkové skupiny SRPŠ. První koncerty odehrála v roce 1996. Oficiální biografie popisuje raný vývoj kapely a její nahrávky od dema Fičící pes (1997) po alba a splity vydané v dalších letech.",
+  "rok-od": 1995,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "1996",
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Fičící pes",
+      "year": 1997,
+      "type": "demo"
+    },
+    {
+      "title": "Hnus fialovej",
+      "year": 1997,
+      "type": "demo"
+    },
+    {
+      "title": "Pan Káč",
+      "year": 1999,
+      "type": "album"
+    },
+    {
+      "title": "Kuře Punk Pao",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "...Ať von zacvrč!",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Houba/Leniwiec – Crazy Bros",
+      "year": 2004,
+      "type": "split"
+    },
+    {
+      "title": "10 let punkrocku v Ústí nad Labem",
+      "year": 2005,
+      "type": "release"
+    },
+    {
+      "title": "U Šílena Nesersrny",
+      "year": 2007,
+      "type": "album"
+    },
+    {
+      "title": "Split CD s Punk Floid",
+      "year": 2010,
+      "type": "split"
+    },
+    {
+      "title": "Přišel čas",
+      "year": 2012,
+      "type": "release"
+    }
+  ],
   "sources": [
     {
       "id": "S61",
@@ -26,6 +81,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX."
+    },
+    {
+      "id": "S2",
+      "title": "Houba – oficiální biografie",
+      "publisher": "Houba",
+      "url": "https://houba.info/biografie/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_biography",
+      "notes": "Oficiální biografie uvádí vznik v roce 1995 z grind/punkové kapely SRPŠ, první koncerty od roku 1996 a první nahrávku Fičící pes (1997), dále Hnus fialovej (1997), Pan Káč (1999), Kuře Punk Pao (2000), ...Ať von zacvrč! (2002), split Houba/Leniwiec – Crazy Bros (2004), 10 let punkrocku v Ústí nad Labem (2005), U Šílena Nesersrny (2007), split s Punk Floid (2010), Přišel čas (2012)."
     }
   ],
   "field_verification": {
@@ -40,21 +104,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,13 +128,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -80,9 +144,9 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/email": {
@@ -94,15 +158,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S61"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
