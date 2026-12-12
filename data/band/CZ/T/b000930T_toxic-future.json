@@ -1,0 +1,139 @@
+{
+  "id": "b000930T",
+  "name": "Toxic Future",
+  "genres": [
+    "crust punk"
+  ],
+  "country": "CZ",
+  "city": "Přísnotice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká crust-punková kapela z Přísnotic. Její nahrávku Černý obraz společnosti eviduje Bandcamp; pořadatelé ji uvádějí také na koncertech s kapelami Zeměžluč, Glejt a Stopif (Břeclav, 29. 3. 2025) a Märnø a Facan (Rožnov pod Radhoštěm, 11. 12. 2026). V souvislosti s kapelou je zmiňováno personální propojení s Rispostou.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": null,
+      "nazev": "Černý obraz společnosti",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Černý obraz společnosti",
+      "publisher": "Bandcamp – Toxic Future",
+      "url": "https://toxicfuture1.bandcamp.com/album/ern-obraz-spole-nosti",
+      "accessed_at": "2026-12-12",
+      "type": "official_bandcamp_release",
+      "notes": "Oficiální Bandcamp kapely uvádí album Černý obraz společnosti."
+    },
+    {
+      "id": "S2",
+      "title": "Zeměžluč + Glejt, Toxic Future, Stopif",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/550827-2025-03-29-zemezluc-piksla",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Koncertní listing uvádí Toxic Future jako crust-punkovou kapelu a potvrzuje její vystoupení 29. 3. 2025 v Břeclavi se Zeměžlučí, Glejtem a Stopif."
+    },
+    {
+      "id": "S3",
+      "title": "Märnø, Facan, Toxic Future",
+      "publisher": "Téčko – Vrátnice",
+      "url": "https://www.vratnice.com/program/2026/12/marn-facan-toxic-future",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pořadatel uvádí Toxic Future jako crust-punkovou kapelu z Přísnotic a zmiňuje členy spojené s Rispostou; koncert 11. 12. 2026 s Märnø a Facan."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
