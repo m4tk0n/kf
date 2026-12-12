@@ -7,7 +7,12 @@
   "city": "Žilina",
   "venue_id": "v000101S",
   "band_ids": [
-    "b000069N"
+    "b000069N",
+    "b000212N",
+    "b000456D",
+    "b000371P",
+    "b000694R",
+    "b000531S"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +24,33 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom: Winter Edition 2026 – lineup",
+      "publisher": "GoOut",
+      "url": "https://goout.net/sk/punkaci-detom-winter-edition/szjcjdy/",
+      "accessed_at": "2026-12-12",
+      "type": "event_lineup",
+      "notes": "GoOut uvádí pět účinkujících: Načo Názov, Punk Floid, Nekultura, Štamgasti a Rumaska."
+    },
+    {
+      "id": "S3",
+      "title": "Punkáči deťom: Winter Edition 2026 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/punkaci-detom-winter-edition-2026",
+      "accessed_at": "2026-12-12",
+      "type": "event_lineup",
+      "notes": "Festivalový archiv uvádí šest účinkujících: Načo Názov, Nekultura, Driák, Punk Floid, Rumaska a Štamgasti. Rozpor s pětičlenným seznamem GoOut a Darkzin se týká kapely Driák; kompletnost proto není potvrzena."
+    },
+    {
+      "id": "S4",
+      "title": "Punkáči deťom – oficiální koncerty 2026",
+      "publisher": "Punkáči deťom – oficiální web pořadatele",
+      "url": "https://punkacidetom.sk/koncerty/",
+      "accessed_at": "2026-12-12",
+      "type": "official_organizer_schedule",
+      "notes": "Oficiální web pořadatele potvrzuje konání Winter Edition 28. 2. 2026 v Smer Klubu 77 v Žilině a odkazuje na facebookovou událost. Samotný úplný lineup na této stránce není vypsán."
     }
   ],
   "date_claims": [
@@ -73,9 +105,11 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/tour_id": {
