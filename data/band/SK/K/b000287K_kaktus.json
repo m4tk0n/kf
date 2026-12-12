@@ -1,0 +1,203 @@
+{
+  "id": "b000287K",
+  "name": "Kaktus",
+  "genres": [
+    "rock'n'roll",
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská kapela z městské části Trnávka, aktivní v letech 2003–2017. Vznikla koncem srpna 2003; založili ji sourozenci Jan a Jakub Hrčkovi a Rišo „Šuky“ Progner. V roce 2005 nahrála třískladbové demo a vydala neoficiální album Mexico. V roce 2006 se připojil Leďo, později v krátké sestavě hráli Randy a Stenli. Po návratu Šukyho v roce 2014 usedl za bicí Šteffi „Buben“ Kovalčík. Kolem roku 2017 kapela utlumila koncertní činnost.",
+  "rok-od": 2003,
+  "rok-do": 2017,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Demo",
+      "year": 2005,
+      "type": "demo"
+    },
+    {
+      "title": "Mexico",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Rocking Village",
+      "year": 2009,
+      "type": "album"
+    },
+    {
+      "title": "Mária",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Split s Degradace",
+      "year": 2012,
+      "type": "split"
+    },
+    {
+      "title": "V správnom lokále",
+      "year": 2014,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S9",
+      "title": "Underground fest 2006 – line-up",
+      "publisher": "Last.fm",
+      "url": "https://www.last.fm/festival/3337763+Underground+fest+2006/lineup",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Archivní festivalová stránka uvádí Hasiaci prístroj mezi účinkujícími 8. 7. 2006 v Elefant klubu v Martině. Line-up dále zahrnuje Absurdita, Atentat, Chov-hro-chov, Ježišovi Pivo Nelej, Kaktus, Maso, Nulove spojenie, N.V.Ú., Rozpor, Sitňan, Soukromey pozemek a Vandali."
+    },
+    {
+      "id": "S62",
+      "title": "Databáza slovenského punku – kapitola K",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-k/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Kaktus“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
+    },
+    {
+      "id": "S3",
+      "title": "Kaktus – Databáza slovenského punku",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapela/kaktus/",
+      "accessed_at": "2026-12-12",
+      "type": "band_history_profile",
+      "notes": "Profil uvádí bratislavskou kapelu z Trnávky, aktivní 2003–2017, vznik koncem srpna 2003. Zakladatelé Jan a Jakub Hrčkovi a Rišo „Šuky“ Progner. V roce 2005 demo a neoficiální album Mexico; dále Rocking Village (2009), Mária (2011), split s Degradace (2012), V správnom lokále (2014). V roce 2014 návrat Šukyho a bubeník Šteffi „Buben“ Kovalčík; od cca 2017 útlum koncertní činnosti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S9"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
