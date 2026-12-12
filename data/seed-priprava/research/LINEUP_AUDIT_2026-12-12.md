@@ -341,3 +341,18 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Opětovné přímé přečtení kroniky Led Sezelim opravuje dřívější chybný závěr, že seznam pokračuje formulací „a další“. Text naopak jmenuje šest regionálních kapel: Lunch Beat, Starý dobrý cirkus, Tei Purinui, Fuck Off, Tupá parta a Velvet Canibals. Dále výslovně uvádí vystoupení Richny s Ješitným Jolanem; Led Sezelim byli sice na plakátech, ale kvůli nemoci kytaristy nevystoupili (https://ledsezelim.estranky.cz/clanky/den-po-dni---z-kroniky-kapely-/1993---1995/).
 - Skutečný lineup tedy tvoří přesně sedm existujících kapel: Tei Purinui (`b000081T`), Ješitný Jolan (`b000083J`), Tupá parta (`b000084T`), Lunch Beat (`b000086L`), Starý dobrý cirkus (`b000087S`), Fuck Off (`b000088F`) a Velvet Canibals (`b000089V`). Všech sedm vazeb v eventu odpovídá kanonickým profilům. Led Sezelim se do lineup nepřidávají.
 - Kronika potvrzuje konání v „místním kulturáku“ Starého Šachova, ale neuvádí jednoznačný oficiální název ani adresu budovy; `venue_id` zůstává `null`. Event proto zůstává bez `ok` do identifikace konkrétního venue profilu. Opraveny zavádějící poznámky v event JSON i předchozí auditní závěr o neúplném seznamu kapel.
+
+
+## Další dávka – eventy 300–309 a vazby tour
+
+- `e000300N` – koncert Total Chaos / Načo Názov / Začiatok Konca / N.V.Ú. / Do Řady! / Čertůf Punk / Just Wär / Angry Brigade; všech osm kapel doloženo dobovým plakátem PUNKGEN, `ok`. Duplicitní Čertůf punk byl nahrazen kanonickým `b000191C`.
+- `e000301N` – Sloboda Fest 2016; všech deset kapel z dobového plakátu propojeno, `ok`.
+- `e000302N` – XII. Punk Fest 2018; všech třináct kapel z dobového plakátu propojeno, `ok`. Čertůf punk používá kanonické `b000191C`.
+- `e000303E` – Detonator 7; plakát dokládá dvoudenní program, ale další přepsaná jména zůstávají bez bezpečných profilů; bez `ok`.
+- `e000304E` – Melodka, Brno (10. 4. 2010); doplněna Bumbala (`b000768B`) podle oficiálního Bandzone profilu a dobového oznámení; kompletní lineup Aqva Silentia, Zeměžluč, Vysoké Napětí a Bumbala, `ok`.
+- `e000305E` – Sokolík, Frýdek-Místek (24. 4. 2010); doplněny Neznalost Neomlouvá (`b000711N`) a Criminal Mind (`b000712C`); kompletní šestice, `ok`.
+- `e000306E` – Klub 007, Praha (17. 9. 2010); Aqva Silentia, Spínací špendlík a Družba, `ok`.
+- `e000307E` – Stodola, Kladno (18. 9. 2010); Aqva Silentia, Spínací špendlík, Soukromey pozemek a Punkus Humbertos, `ok`.
+- `e000308E` – poslední koncert Aqva Silentia, Chlív (13. 11. 2010); všech sedm kapel doloženo oznámením a vyjádřením kapely, `ok`.
+- `e000309E` – Barrák Music Club, Ostrava (25. 9. 2020); Malomocnost prázdnoty, N.V.Ú. a Aqva Silentia podle oficiálního programu klubu, `ok`.
+- Eventy `e000304E`, `e000305E`, `e000306E` a `e000307E` byly propojeny s existujícím turné `t000004A` „Aqva Silentia – 15 let proti zkáze tour 2010“; tour už tyto čtyři zastávky evidovala ve svém `event_ids`.
