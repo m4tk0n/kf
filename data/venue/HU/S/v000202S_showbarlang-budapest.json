@@ -1,0 +1,165 @@
+{
+  "id": "v000202S",
+  "name": "Showbarlang",
+  "country": "HU",
+  "city": "Budapešť",
+  "address": {
+    "street": "Soroksári út",
+    "number": "58"
+  },
+  "description": "Bývalý koncertní klub v Budapešti na adrese Soroksári út 58, 1095. Provozoval se v letech 2011–2017. Dne 30. 4. 2016 hostil závěrečnou budapešťskou zastávku turné Monarchy Madness Tour II.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Showbarlang – venue address and concert history",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/venue/showbarlang-budapest-hungary-63d74acf.html",
+      "accessed_at": "2026-12-12",
+      "type": "venue_concert_archive",
+      "notes": "Uvádí adresu Soroksári út 58, 1095 Budapest, a koncertní činnost klubu v letech 2011–2017."
+    },
+    {
+      "id": "S2",
+      "title": "Showbarlang – venue listing",
+      "publisher": "Songkick",
+      "url": "https://songkick.com/venues/2137464-showbarlang",
+      "accessed_at": "2026-12-12",
+      "type": "venue_listing",
+      "notes": "Uvádí Showbarlang v Budapešti na adrese Soroksári út 58, 1095."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
