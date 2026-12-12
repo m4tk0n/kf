@@ -1,22 +1,45 @@
 {
   "id": "b000246G",
   "name": "Godnoise",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "hardcore"
+  ],
+  "country": "Slovensko",
+  "city": "Nitra",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/godnoise",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov. Samostatný profil, původ, sestava a další diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Hardcoreová kapela z Nitry, založená koncem roku 2004. Bandzone uvádí sestavu Duco (zpěv), Noro (kytara), Sito (basa) a Iwiak (bicí).",
+  "rok-od": 2004,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Respect for Respect!",
+      "year": 2005,
+      "type": "split/compilation"
+    },
+    {
+      "title": "Môj život, moja cesta",
+      "year": 2009,
+      "type": "release"
+    },
+    {
+      "title": "Nová krv",
+      "year": 2011,
+      "type": "release"
+    },
+    {
+      "title": "Hardgodnoisecore",
+      "year": 2020,
+      "type": "release"
+    }
+  ],
   "sources": [
     {
       "id": "S60",
@@ -35,6 +58,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 12. 10. 2012 v košickém Collosseu Načo Názov a the Pelikanos; 20. 10. 2012 ve 21:00 v Bar baru v Topoľčanech Rozpor, Načo Názov a Macumba; 16. 11. 2012 v klubu Bombura v Brezně Načo Názov, Rhodesian, Saprohyte a Godnoise. U koncertu 16. 11. archiv uvádí benefiční účel pro útulek Tuláčik."
+    },
+    {
+      "id": "S2",
+      "title": "Godnoise – profil kapely na Bandzone",
+      "publisher": "Godnoise",
+      "url": "https://bandzone.cz/godnoise",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí hardcoreovou kapelu z Nitry, vznik koncem roku 2004. Sestava: Duco (zpěv), Noro (kytara), Sito (basa), Iwiak (bicí). Vydání/nahrávky: Respect for Respect! (2005), Môj život, moja cesta (2009), Nová krv (2011), Hardgodnoisecore (2020)."
     }
   ],
   "field_verification": {
@@ -49,21 +81,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/urls": {
@@ -73,13 +105,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -103,15 +135,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S60"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
