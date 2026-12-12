@@ -1,0 +1,190 @@
+{
+  "id": "e000609D",
+  "name": "Tři sestry / Degradace – Barrák Music Club, Ostrava",
+  "datum_od": "2026-12-18",
+  "datum_do": "2026-12-18",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000140B",
+  "band_ids": [
+    "b000013T",
+    "b000278D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie 2026",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/historie/2026",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_history",
+      "notes": "Oficiální historie uvádí nový termín koncertu Tři sestry a Degradace 18. 12. 2026 v Barráku."
+    },
+    {
+      "id": "S2",
+      "title": "KONCERTY",
+      "publisher": "Tři sestry",
+      "url": "https://trisestry.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_schedule",
+      "notes": "Oficiální koncertní přehled uvádí Tři sestry a Degradaci v Ostravě/Barráku 18. 12. 2026 v 19:00."
+    },
+    {
+      "id": "S3",
+      "title": "Tři sestry + Degradace",
+      "publisher": "Ticketportal",
+      "url": "https://www.ticketportal.cz/event/Tri-sestry-Degradace?idpartner=447Lidov",
+      "accessed_at": "2026-12-12",
+      "type": "ticketing_event_page",
+      "notes": "Ticketportal uvádí koncert 18. 12. 2026 v 19:00 v Barráku, Fügnerova 595/1, Ostrava; v informaci uvádí přeložení z původního říjnového termínu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2026-12-18",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Nový termín potvrzují oficiální historie Barráku, koncertní rozpis Tří sester a Ticketportal."
+    }
+  ],
+  "notes": "Nový termín koncertu Tří sester a Degradace v Barrák Music Clubu, 18. 12. 2026 od 19:00. Původní termín 9. 10. 2026 byl pořadatelem přeložen kvůli zdravotním problémům člena kapely; původní datum není evidováno jako uskutečněný koncert.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

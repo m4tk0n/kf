@@ -1,0 +1,181 @@
+{
+  "id": "e000610D",
+  "name": "Nářez #5 – Petřvalďanka / Studna / Prouza / Degradace – Dělnický dům, Studénka",
+  "datum_od": "2026-11-28",
+  "datum_do": "2026-11-28",
+  "country": "CZ",
+  "city": "Studénka",
+  "venue_id": "v000203D",
+  "band_ids": [
+    "b000558P",
+    "b000559S",
+    "b000560P",
+    "b000278D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Nářez #5",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/563790-2026-11-28-degradace-delnicky-dum",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Záznam uvádí 28. 11. 2026 v 18:00 v Dělnickém domě ve Studénce kapely Degradace, Prouza, Studna a Petřvalďanka."
+    },
+    {
+      "id": "S2",
+      "title": "NÁŘEZ #5 !!!",
+      "publisher": "Vikendo",
+      "url": "https://vikendo.cz/events/narez-5",
+      "accessed_at": "2026-12-12",
+      "type": "event_listing",
+      "notes": "Záznam uvádí 28. 11. 2026, místo Marcel VMax Honkys, adresa 2. května 7, Studénka, a stejné čtyři kapely. Text popisuje pořadí vystoupení a charakter kapel."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2026-11-28",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum a čtyři účinkující uvádějí Bandzone a Vikendo."
+    }
+  ],
+  "notes": "Nářez #5, benefiční hudební akce na podporu nadace Movember, se podle Bandzone a Vikendo konala 28. 11. 2026 ve Studénce. Oba zdroje uvádějí Petřvalďanku, Studnu, Prouzu a Degradaci. Bandzone pojmenovává místo Dělnický dům, Vikendo uvádí Marcel VMax Honkys na stejné adrese 2. května 7; název prostoru zůstává zaznamenán jako rozpor.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
