@@ -1,20 +1,22 @@
 {
   "id": "b000540B",
   "name": "Bermudskej kvádr",
-  "genres": [],
+  "genres": [
+    "punk"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Velké Meziříčí",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/bermudskejkvadro",
     "facebook": null,
     "spotify": null
   },
-  "description": "Interpret uvedený v archivním programu festivalu Punkáči deťom 2025. Země původu je převzata z označení v programu, pokud je uvedena; město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny.",
-  "rok-od": null,
+  "description": "Česká punková kapela z Velkého Meziříčí, založená v roce 2009. Punk.cz uvádí původní zakládající členy Kamila (kytara) a Mazla (baskytara, zpěv), později se připojil bubeník Malda a kytarista Ondřejous. Kapela byla vedena jako aktivní v době vzniku profilu Punk.cz; novější stav činnosti je nutné ověřovat samostatně.",
+  "rok-od": 2009,
   "rok-do": null,
   "prvni koncert": null,
-  "email": null,
+  "email": "bermudskejkvadr@seznam.cz",
   "url_logo": null,
   "diskografie": [],
   "sources": [
@@ -26,6 +28,24 @@
       "accessed_at": "2026-12-12",
       "type": "festival_archive",
       "notes": "Archiv uvádí termín 28.–30. 8. 2025, Kemping Rybníky Opatovce a kompletní line-up i denní program. Degradace vystoupila 30. 8. 2025 v čase 20:00–20:40 na United Stage; v programu jsou uvedeni i další interpreti všech tří festivalových dnů."
+    },
+    {
+      "id": "S2",
+      "title": "Bermudskéj Kvádr – profil kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=14185",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile_interview",
+      "notes": "Profil uvádí založení v roce 2009, punkový styl, Velké Meziříčí, první koncert v roce 2009, e-mail, Bandzone a členy včetně Vemena, Ondřejouse, Mazla a Máry; v historii popisuje vznik kapely a původní členy."
+    },
+    {
+      "id": "S3",
+      "title": "Bermudskej Kvádr – profil kapely",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/bermudskej-kvadr/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil potvrzuje českou punkovou kapelu z Velkého Meziříčí, vznik v roce 2009 a koncertní aktivitu; uvádí také archivní vystoupení v letech 2018, 2019 a 2024."
     }
   ],
   "field_verification": {
@@ -40,8 +60,11 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/country": {
       "verified": true,
@@ -50,8 +73,11 @@
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -62,8 +88,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -76,12 +104,16 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -92,8 +124,10 @@
       "source_ids": []
     },
     "/email": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/url_logo": {
       "verified": false,
@@ -105,7 +139,11 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
