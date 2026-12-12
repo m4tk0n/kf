@@ -9,7 +9,9 @@
   "band_ids": [
     "b000360V",
     "b000341S",
-    "b000334M"
+    "b000868C",
+    "b000334M",
+    "b000780T"
   ],
   "tour_id": null,
   "sources": [
@@ -21,6 +23,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv uvádí Klub Chlív, Ostrava, začátek 20:00 a line-up Volant, Spínací špendlík, Cocaine Party, Mletý Standard a The Rumones. Mletý Standard je výslovně uveden v programu."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard – oficiální archiv",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Mletého Standardu uvádí kompletní pětici Pogo Punk Festu: Volant, Spínací špendlík, Cocaine Party, Mletý Standard a The Rumones."
     }
   ],
   "date_claims": [
@@ -77,25 +88,37 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
