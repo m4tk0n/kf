@@ -7,7 +7,14 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000155N",
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000864R",
+    "b000865T",
+    "b000824R",
+    "b000866D",
+    "b000819D",
+    "b000867L",
+    "b000406J"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +26,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Vlastní archiv kapely uvádí 2. 10. 2010 v zahradě Národního domu ve Frýdku-Místku a výslovně píše „jsme volili spolu s“ následujícími účinkujícími: René Souček, The Cornflakes, RK130, David Stypka, Downbelow, Lenka Dusilová a Jakub Tichý. To potvrzuje účast Mletého Standardu."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard – oficiální archiv",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Mletého Standardu uvádí kompletní osmici účinkujících: Mletý Standard, René Souček, The Cornflakes, RK130, David Stypka, Downbelow, Lenka Dusilová a Jakub Tichý."
     }
   ],
   "date_claims": [
@@ -75,7 +91,55 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
