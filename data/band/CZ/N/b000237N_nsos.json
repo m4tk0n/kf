@@ -1,0 +1,122 @@
+{
+  "id": "b000237N",
+  "name": "NSOS",
+  "genres": [
+    "melodic pop punk"
+  ],
+  "country": "Česko",
+  "city": "Přerov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká moravská punková kapela NSOS z Přerova, hrající melodický pop-punk. Dobová zpráva z roku 2012 ji výslovně označuje za moravskou stálici z Přerova a popisuje tehdejší singlovou tvorbu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S58",
+      "title": "Zpravodaj Rady města Frýdku-Místku – duben 2009, program klubu Stoun",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-4-2009.pdf#page=15",
+      "accessed_at": "2026-12-09",
+      "type": "venue_program",
+      "notes": "Městský zpravodaj uvádí program Hudebního klubu Stoun na 1. 5. 2009: Punkrock Night, Madfalls, NSOS, Criminal Colecti-on a Načo Názov (SK). Uvádí adresu Jiřího z Poděbrad 3109 a začátek koncertů ve 21:00."
+    },
+    {
+      "id": "S1",
+      "title": "NSOS – dobová zpráva o kapele",
+      "publisher": "DWD.cz",
+      "url": "https://www.dwd.cz/article/konec-sveta-v-ostrave-s-from-our-hands",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_band_biography",
+      "notes": "Zpráva z 8. 12. 2012 označuje NSOS za moravskou stálici z Přerova s melodickým pop-punkem a uvádí její split CD s Criminal Collection."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S58"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S58"
+      ]
+    }
+  }
+}
