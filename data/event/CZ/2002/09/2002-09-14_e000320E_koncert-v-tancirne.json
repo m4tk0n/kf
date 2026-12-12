@@ -7,7 +7,9 @@
   "city": "Ostrava",
   "venue_id": "v000150T",
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000594M",
+    "b000008S"
   ],
   "tour_id": null,
   "sources": [
@@ -45,7 +47,19 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
       "source_ids": [
         "S1"
       ]
