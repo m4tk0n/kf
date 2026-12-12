@@ -1,16 +1,18 @@
 {
   "id": "b000355L",
   "name": "Los Pedofilos",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk"
+  ],
+  "country": "Česko",
+  "city": "Strašice",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/lospedofilos",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Los Pedofilos“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Punková kapela ze Strašic v Plzeňském kraji. Databáze Plzeňská hudba eviduje její koncerty v letech 2010–2011 v Rokycanech, Radnicích a Plzni a odkazuje na kapelní profil Bandzone. Přesný rok vzniku, sestava a diskografie zatím nejsou v použitém zdroji doloženy.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Los Pedofilos“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Los Pedofilos – Plzeňská hudba",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=44",
+      "accessed_at": "2026-12-12",
+      "type": "regional_music_reference_profile",
+      "notes": "Databáze uvádí punkovou kapelu Los Pedofilos ze Strašic a odkazuje na její profil Bandzone. Eviduje koncerty 2010–2011 v Rokycanech, Radnicích a Plzni. Přesný rok vzniku a sestava nejsou uvedeny."
     }
   ],
   "field_verification": {
@@ -40,21 +51,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,9 +75,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -118,9 +129,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
