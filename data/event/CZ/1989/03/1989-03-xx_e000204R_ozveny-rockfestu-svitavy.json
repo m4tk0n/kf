@@ -22,6 +22,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Archiv uvádí Ozvěny Rockfestu ve Svitavách v březnu 1989 a mezi účinkujícími Aku-Aku, Rozmazané děti a Oscar Band; další účinkující jsou naznačeni výpustkou."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – koncertní archiv",
+      "publisher": "Zóna A",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history_or_archive",
+      "notes": "Oficiální koncertní archiv Zóny A uvádí Ozvěny Rockfestu ve Svitavách v březnu 1989 a mezi dalšími interprety Aku-Aku, Rozmazané děti a Oscar Band. Zóna A je hlavním účinkujícím archivního záznamu. Jsou potvrzeny všechny čtyři aktuální vazby, ale výpustka naznačuje další nejmenované kapely; lineup je neúplný a event nesmí být označen ok."
     }
   ],
   "date_claims": [
@@ -74,27 +83,27 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -140,7 +149,7 @@
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     }
   }
