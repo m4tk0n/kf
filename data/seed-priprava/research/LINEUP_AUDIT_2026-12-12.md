@@ -711,3 +711,23 @@ U všech šesti eventů odpovídají aktuální `band_ids` jmenovaným účinkuj
 
 - Všech 16 jmenovaných kapel z archivu PUNKGEN je propojeno s existujícími profily; rozdíl proti kratšímu výpisu Last.fm je zaznamenán, ale primární koncertní archiv PUNKGEN uvádí 16 jmen.
 - Elefant klub v Martine byl dobově označován také jako Elefant Music Arena (potvrzuje Drom.sk a dobové profily kapel). Založen venue v000247E, přesná adresa zůstává neznámá; event propojen s venue a označen ok.
+
+
+### Pokračování oprav eventů e000266K–e000279K
+
+- `e000266K` – Collosseum, Košice (2. 11. 2007): Konflikt, Načo Názov a Grobiani; odstraněna duplicitní kopie zdroje, název a index sjednoceny.
+- `e000267K` – Holíčstvo, Svidník (3. 11. 2007): Konflikt a Načo Názov; odstraněna duplicitní kopie zdroje, název a index sjednoceny.
+- `e000268K` – Rockové mrazenie, VŠH Púchov (30. 11. 2007): šest kapel Arakain, Arzén, Konflikt, Načo Názov, Face of Agony a Nazareth potvrzuje dobová pozvánka i zpráva SITA; oficiální archiv Konfliktu potvrzuje datum a sportovní halu. Lineup i venue jsou doloženy.
+- `e000269K` – Honey Bunny, Žilina (1. 12. 2007): Načo Názov, Deformácia a Problém; odstraněna duplicitní kopie zdroje, název a index sjednoceny.
+- `e000270K` – XXX club, Púchov (22. 12. 2007): Načo Názov, Ilegality, Odpad a Recidiva; potvrzeno, že Recidiva je čtvrtý účinkující, její profil je založen; odstraněna duplicitní kopie zdroje, název a index sjednoceny.
+- `e000271K` – Noc punku vol. 2, Piano Club, Trenčín (23. 3. 2007): městský program jmenuje Konflikt, Grobiani, Načo Názov a Fatal Error, ale pokračuje výpustkou. Identita Fatal Error zůstává nejednoznačná mezi podobně pojmenovanými kapelami; event správně zůstává bez `ok` a bez dalšího domýšlení.
+- `e000272K` – Bunker, Prešov (24. 3. 2007): Broken Breed, Načo Názov a Deformácia. Saprophyte je v poznámce pouze jako kapela křtící CD, nikoli doložený účinkující; do `band_ids` nebyl přidán. Odstraněna duplicitní kopie zdroje, název a index sjednoceny.
+- `e000273K` – Piano Club, Trenčín (28. 9. 2007): Načo Názov, Zóna A, Problém 5 a No Puls; odstraněna duplicitní kopie zdroje, název a index sjednoceny.
+- `e000274K` – Distort and Raw, Bar Laguna, Vranov-Lomnica (29. 9. 2007): správný lineup Mad Pigs, Risposta a Hippie Killer potvrzují archiv i dobový plakát; starší chybné přiřazení kapel z jiné akce bylo opraveno již v eventu. Index odpovídá eventu.
+- `e000275K` – Lúč, Trenčín (4. 10. 2008): Načo Názov, Náhodný wískit, Street Spirit, Peter Nať a Anonym kids. Náhodný výskyt v PUNKGEN je přepis kanonického názvu Náhodný wískit podle profilu Punk.cz; odstraněna duplicitní kopie zdroje a sjednocen název i index.
+- `e000276K` – RC Naozzay, Nitra (11. 8. 2006): Načo Názov, S.N.T.! a NPK; odstraněna duplicitní kopie zdroje, název a index sjednoceny.
+- `e000277K` – U Aničky, Hurbanovo (9. 12. 2006): Načo Názov, Sitňan a Karneval; odstraněna duplicitní kopie zdroje, název a index sjednoceny.
+- `e000278K` – Smerr, Žilina (18. 4. 2009): Rozpor, Proti srsti a Načo Názov; odstraněna duplicitní kopie zdroje, název a index sjednoceny.
+- `e000279K` – Hasičáreň, Stará Turá (30. 5. 2009): Načo Názov, Rozpor, Stavebný materiál, Poďme do práce a Zotrwačnosť; odstraněna duplicitní kopie zdroje, název a index sjednoceny.
+
+U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e000279K` byly potvrzeny všechny jmenované kapely a odstraněny duplicitní záznamy téhož ročníkového archivu. `e000271K` zůstává otevřený kvůli neúplnému programu a nevyřešené identitě Fatal Error.
