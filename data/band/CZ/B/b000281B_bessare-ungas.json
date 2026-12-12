@@ -1,0 +1,150 @@
+{
+  "id": "b000281B",
+  "name": "Bessar Unggas",
+  "genres": [
+    "punk",
+    "surf punk"
+  ],
+  "country": "Česko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/bessarunggas",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punk-surfová kapela Bessar Unggas vznikla v březnu 2003. Punk.cz uvádí původní sestavu Jack (saxofon), Johnny (basa), Proch (kytara) a Kubin (zpěv/texty) a první koncert 6. 12. 2003 ve Veselí nad Moravou. Bandzone uvádí kapelu jako brněnskou; starší koncertní záznamy ji lokalizují do Veselí nad Moravou. Přesné domovské město proto zůstává rozporné.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncerty Načo Názov 1. 3. 2008 v klubu Beseda (Hodonín), 13. 6. 2008 v Tančírně (Ostrava), 1.–2. 8. 2008 na festivalu Punkáči deťom (Belan pub, Brezová pod Bradlom) a 9. 8. 2008 v Trnavé hoře."
+    },
+    {
+      "id": "S2",
+      "title": "Bessar Unggas – profil kapely na Bandzone",
+      "publisher": "Bessar Unggas",
+      "url": "https://bandzone.cz/bessarunggas",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone označuje Bessar Unggas jako brněnskou punk/surf kapelu založenou v březnu 2003 pod pracovním názvem PSHP. Zakládající členové: Jack (saxofon), Johnny (basa), Proch (kytara), Kubin (zpěv a texty). Punk.cz uvádí stejný název a vznik 2003, ale město Uherské Hradiště. PUNKGEN používá variantu „Bessare Ungas“ v kalendáři 2008; propojení varianty a identity není definitivně prokázáno a rozpor města zůstává."
+    },
+    {
+      "id": "S3",
+      "title": "Bessar Unggas – oficiální profil Bandzone",
+      "publisher": "Bessar Unggas",
+      "url": "https://bandzone.cz/bessarunggas",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí punk-surf, Brno, vznik v březnu 2003 a zakládající členy Jack, Johnny, Proch a Kubin."
+    },
+    {
+      "id": "S4",
+      "title": "Bessar Unggas – profil a historie kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5116",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí vznik v březnu 2003, ska-punk, město Uherské Hradiště, zakládající sestavu a první koncert 6. 12. 2003 ve Veselí nad Moravou. Záznam obsahuje více lokalizačních údajů."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
