@@ -7,10 +7,11 @@
   "city": "Velká Bíteš",
   "venue_id": "v000144K",
   "band_ids": [
-    "b000070A",
     "b000183H",
-    "b000777M",
-    "b000778K"
+    "b000722V",
+    "b000070A",
+    "b000778M",
+    "b000779K"
   ],
   "tour_id": null,
   "sources": [
@@ -98,6 +99,17 @@
         "S1",
         "S2"
       ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
