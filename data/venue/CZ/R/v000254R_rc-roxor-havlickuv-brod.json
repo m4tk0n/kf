@@ -1,0 +1,69 @@
+{
+  "id": "v000254R",
+  "name": "RC Roxor",
+  "country": "CZ",
+  "city": "Havlíčkův Brod",
+  "address": {
+    "street": "Masarykova",
+    "number": "1283"
+  },
+  "description": "Hudební klub Roxor v Havlíčkově Brodě. Cecek Records uvádí koncerty v Roxoru nejpozději od roku 2002; místní historie zmiňuje Roxor jako koncertní klub města. Katalogový záznam Music Club Roxor uvádí adresu Masarykova 1283; historické umístění konkrétního koncertu je vhodné dále ověřit dobovým plakátem.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cecek Records – archiv koncertů",
+      "publisher": "Cecek Records",
+      "url": "https://cecek.com/main.php3?id=2",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí 28. 9. 2002 v Havlíčkově Brodě, Roxor a další koncerty v Roxoru v průběhu roku 2002."
+    },
+    {
+      "id": "S2",
+      "title": "Fousatej Hat – historie kapely",
+      "publisher": "HBHistory",
+      "url": "https://www.hbhistory.cz/fousatej-hat-havlickuv-brod-historie-kapely/",
+      "accessed_at": "2026-12-12",
+      "type": "local_music_history",
+      "notes": "Místní hudební historie zmiňuje klub Roxor jako koncertní centrum Havlíčkova Brodu."
+    },
+    {
+      "id": "S3",
+      "title": "Music club ROXOR – katalog provozovny",
+      "publisher": "Netkatalog",
+      "url": "https://www.netkatalog.cz/firma/749618-music-club-roxor/",
+      "accessed_at": "2026-12-12",
+      "type": "business_directory",
+      "notes": "Uvádí Music Club ROXOR na adrese Masarykova 1283, Havlíčkův Brod a vznik provozovatele v roce 1998. Není samostatným důkazem, že se koncert v roce 2002 konal právě na této adrese."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S3"
+      ],
+      "notes": "Současný katalog uvádí Masarykovu 1283; přesné historické umístění RC Roxor v roce 2002 není nezávisle potvrzeno dobovým pramenem."
+    }
+  }
+}
