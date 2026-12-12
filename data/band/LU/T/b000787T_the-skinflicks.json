@@ -1,0 +1,158 @@
+{
+  "id": "b000787T",
+  "name": "The Skinflicks",
+  "genres": [
+    "Oi!",
+    "street punk"
+  ],
+  "country": "Lucembursko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/TheSkinflicksBand",
+    "spotify": null
+  },
+  "description": "Lucemburská Oi!/streetpunková kapela založená v listopadu 1997. Tiskový materiál promotéra a hudební databáze potvrzují lucemburský původ a historii; oficiální retrospektiva Punkáči deťom potvrzuje účast na ročníku 2024.",
+  "rok-od": 1997,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkáči deťom – oficiální retrospektiva ročníku 2024",
+      "publisher": "Punkáči deťom – organizátor",
+      "url": "https://punkaci2024.dvebe.sk/",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_archive",
+      "notes": "Oficiální retrospektiva ročníku 2024 výslovně jmenuje The Skinflicks mezi vystupujícími."
+    },
+    {
+      "id": "S2",
+      "title": "The Skinflicks – press material",
+      "publisher": "a.s.s. concerts & promotion",
+      "url": "https://www.assconcerts.com/files/simpler/presse-material/The%20Skinflicks/The%20Skinflicks%20en.pdf",
+      "accessed_at": "2026-12-12",
+      "type": "promoter_press_kit",
+      "notes": "Tiskový materiál označuje The Skinflicks za lucemburskou Oi!/streetpunkovou kapelu založenou v listopadu 1997 a uvádí sestavu Jerome, Patrick, Tom a Laurent."
+    },
+    {
+      "id": "S3",
+      "title": "The Skinflicks – artist entry",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/30293538-b046-45e3-af41-f1df756afcab",
+      "accessed_at": "2026-12-12",
+      "type": "music_database",
+      "notes": "Databázový záznam potvrzuje skupinu The Skinflicks, vznik v roce 1997 a původ v Lucembursku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
