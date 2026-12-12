@@ -7,7 +7,10 @@
   "city": "Ostrava",
   "venue_id": "v000139C",
   "band_ids": [
-    "b000070A"
+    "b000362T",
+    "b000359D",
+    "b000070A",
+    "b000795S"
   ],
   "tour_id": null,
   "sources": [
@@ -28,6 +31,15 @@
       "accessed_at": "2026-12-11",
       "type": "concert_poster",
       "notes": "Plakát uvádí 13. 3. 2010, Ostrava-Poruba, Chlív a všechny čtyři kapely."
+    },
+    {
+      "id": "S3",
+      "title": "Lineup – koncertní archiv / dobový plakát",
+      "publisher": "Punkgen",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive_or_poster",
+      "notes": "Punkgen a dobový plakát uvádějí 13. 3. 2010 v Chlívě kompletní čtveřici The Kľemones, Disident, Aqva Silentia a Snadné pohyby. Zdroje dokládají program, nikoli následným reportem uskutečnění."
     }
   ],
   "date_claims": [
@@ -71,10 +83,33 @@
       ]
     },
     "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
