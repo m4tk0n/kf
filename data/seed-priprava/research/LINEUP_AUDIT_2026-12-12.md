@@ -453,3 +453,12 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Aktuální `band_ids` obsahuje 29 identifikovaných kapel. Festivaly.eu uvádí 28 jmen, oficiální archiv Leniwiec přidává Oranžovej vykřičník a Volant potvrzuje vlastní vystoupení 18. 8. 2007 i další účinkující.
 - Městská kronika uvádí 33 kapel, dobová zpráva ČTK 35. Rozdíl oproti 29 identifikovaným kapelám znamená, že lineup zůstává neúplný; další jména nelze doplňovat odhadem. Datum 17.–18. 8. 2007 a areál Na Liščí stezce jsou doloženy. Event zůstává bez `ok`.
 - Odstraněn duplicitní zdrojový záznam S65 z eventu; S50 zůstává jediným zdrojem festivalového seznamu 28 jmen. Přidán dobový článek ČTK jako S67 a opravena chybná formulace počtu v poznámce k městské kronice (33, nikoli přibližně 35).
+
+
+### Opětovná kontrola eventu e000231U – Urpín Fest 2017
+
+- Ověřeny oficiální archivy ŠHT (https://sht.szm.sk/koncerty.htm) a Abstract (https://www.abstractband.eu/tour.html), dobový festivalový přehled BBonline (https://bystrica.dnes24.sk/okres/revuca/letny-tahak-pre-milovnikov-hudby-podrobny-zoznam-festivalov-v-banskobystrickom-kraji-274100) a koncertní archiv Attack of Rage (https://bandzone.cz/attackofrage?at=gig&gy=2017).
+- Do eventu doplněn Hasiaci prístroj (b000164H) podle oficiálního archivu Abstract. V katalogu již existoval správný profil; nový profil se nezakládal. Aktuální band_ids obsahuje 18 identifikovaných kapel.
+- Dobový přehled píše „Resistance ZZ“, zatímco oficiální archiv ŠHT a archiv Attack of Rage shodně uvádějí Resistance 77. Zachováno kanonické ID Resistance 77 (b000628R); variantu „Resistance ZZ“ nelze bez dalšího zdroje zakládat jako druhou kapelu.
+- Festivalový přehled Festivaly.eu eviduje také „I AM I“, ale nebyl nalezen nezávislý primární pramen ani bezpečná identifikace tohoto jména. Zatím nepřidávat do band_ids; ponechat jako neověřenou stopu.
+- Pramen Attack of Rage uvádí dalších osm nejmenovaných kapel; festivalový program proto není kompletní. Místo je v dostupných zdrojích popsáno jako Banská Bystrica–Šalková, ale konkrétní areál není spolehlivě doložen; venue_id zůstává null. Event zůstává bez ok.
