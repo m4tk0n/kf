@@ -1,0 +1,133 @@
+{
+  "id": "b000292D",
+  "name": "Dimenzia X",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
+  "rok-od": 1991,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S76",
+      "title": "PUNKGEN – koncerty 2016; Sloboda Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2016",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 28. 5. 2016 od 13:00 v Urban spote (bývalé kino Hviezda) v Banské Bystrici Načo Názov, Dimenzia X, Leniwiec, Skampararas, Just War, the Rockefellas, True Reason, Pivnica, Hasiaci Prístroj a Paskuda. Dobový plakát Sloboda Fest potvrzuje datum, místo, začátek i celý program. Přímý soubor plakátu: https://punkgen.sk/plagaty/slobodafest.jpg."
+    },
+    {
+      "id": "S2",
+      "title": "dimenzia x – oficiální profil Bandzone",
+      "publisher": "dimenzia x",
+      "url": "https://bandzone.cz/dimenziax?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí punkovou kapelu z Bratislavy, vznik v roce 1991, sestavy a alba Nik nie je bez viny (1998), Človek človeku vlkom (2009) a cul-de-sac (2024)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2"
+      ]
+    }
+  }
+}
