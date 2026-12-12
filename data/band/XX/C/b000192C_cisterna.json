@@ -2,15 +2,15 @@
   "id": "b000192C",
   "name": "Cisterna",
   "genres": [],
-  "country": null,
-  "city": null,
+  "country": "Slovensko",
+  "city": "Bratislava",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Název Cisterna je uveden v Databáze slovenského punku mezi kapelami z Bratislavy. Použitý zdroj potvrzuje pouze existenci názvu v katalogu a lokalizaci; další identifikační a biografické údaje nejsou ověřeny.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +35,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_report",
       "notes": "Report publikovaný 12. 2. 2011 popisuje koncert v Bratislavě, Randal; autor potvrzuje účast kapel Cisterna, Nekultúra a Načo Názov."
+    },
+    {
+      "id": "S2",
+      "title": "Databáza slovenského punku – přehled kapel na C",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-c/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Přehled slovenských punkových kapel na písmeno C uvádí Cisterna – Bratislava. Jde pouze o doklad názvu a města, nikoli o biografii nebo potvrzení žánru, sestavy či diskografie."
     }
   ],
   "field_verification": {
@@ -57,17 +66,15 @@
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S2"
       ]
     },
     "/urls": {
@@ -78,10 +85,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S2"
       ]
     },
     "/rok-od": {
