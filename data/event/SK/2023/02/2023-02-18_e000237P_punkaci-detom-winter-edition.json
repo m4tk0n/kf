@@ -8,12 +8,12 @@
   "venue_id": "v000101S",
   "band_ids": [
     "b000183H",
+    "b000400M",
+    "b000069N",
     "b000072V",
     "b000528V",
     "b000660A",
-    "b000661B",
-    "b000400M",
-    "b000069N"
+    "b000661B"
   ],
   "tour_id": null,
   "sources": [
@@ -34,6 +34,24 @@
       "accessed_at": "2026-12-12",
       "type": "concert_listing",
       "notes": "Festivalový záznam uvádí kompletní sedmičlenný lineup: Hoten Toten, Vision Days, !V.V.Ú., 29. august, Bombs From Heaven, Muerti a Načo Názov."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom – Winter edition 2023",
+      "publisher": "Rýchle.sk",
+      "url": "https://rychle.sk/podujatia/punkaci-detom-winter-edition-2023/",
+      "accessed_at": "2026-12-12",
+      "type": "event_listing",
+      "notes": "Uvádí lineup Hoten Toten, Muerti, Načo Názov, Vision Days, V.V.Ú., Bombs from Heaven a 29. august; začátek v 17:00."
+    },
+    {
+      "id": "S3",
+      "title": "Punkáči deťom Winter Edition: Hoten Toten + Muerti + ďalší",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/punkaci-detom-winter-edition-hoten-toten-muerti-dalsi",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Potvrzuje všech sedm kapel, místo Smer Klub 77, Žilina, adresu R. Zaymusa 72/8 a začátek ve 20:00; čas se liší od Rýchle.sk."
     }
   ],
   "date_claims": [
@@ -43,7 +61,7 @@
       "source_ids": [
         "S49"
       ],
-      "notes": "Festivaly.eu uvádí interval 18. 2. 2023 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Datum 18. 2. 2023 a místo Smer Klub 77 potvrzují oba zdroje. Čas začátku se rozchází: Rýchle.sk uvádí 17:00, Festivaly.eu 20:00; zachován rozpor."
     }
   ],
   "field_verification": {
@@ -58,15 +76,17 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/country": {
@@ -84,31 +104,32 @@
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S3"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": [
-        "S49"
-      ]
+      "verified": true,
+      "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims/0/date": {
@@ -138,37 +159,43 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/6": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     }
   }
