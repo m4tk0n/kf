@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "description": "Areál Na Liščí stezce v Moravské Třebové, místo konání festivalu Fest Pod Parou v letech 2007 a 2009. Přesná adresa není v použitých pramenech uvedena.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S65",
+      "title": "Fest Pod Parou 2007 a 2009",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/fest-pod-parou-2007",
+      "accessed_at": "2026-12-12",
+      "type": "festival_venue_archive",
+      "notes": "Potvrzuje areál Na Liščí stezce v Moravské Třebové jako místo konání festivalů 2007 a 2009."
     }
   ],
   "field_verification": {
@@ -31,7 +40,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S65"
       ]
     },
     "/country": {
@@ -53,9 +63,10 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S65"
       ]
     },
     "/urls": {
