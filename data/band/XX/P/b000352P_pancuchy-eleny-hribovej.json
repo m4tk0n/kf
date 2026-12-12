@@ -1,22 +1,41 @@
 {
   "id": "b000352P",
   "name": "Pančuchy Eleny Hríbovej",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "ska punk",
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Zvolen",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Pančuchy Eleny Hríbovej“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Slovenská kapela, jejíž členové pocházeli z vysokoškolských skupin JRD a Kresby na chodníku. Vznikla v roce 1997. První demo Zvesela nahrála v roce 1999, v roce 2004 vydala album la Demo, po pauze se v roce 2010 obnovila a v roce 2017 vydala album Plechovica. Současná sestava podle TicketLIVE: Ivan Harich (zpěv, kytara), Branko Slobodník (basa), Juraj Šufliarsky (kytara), Miro Kyseľ (bicí).",
+  "rok-od": 1997,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Zvesela",
+      "year": 1999,
+      "type": "demo"
+    },
+    {
+      "title": "la Demo",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "Plechovica",
+      "year": 2017,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +45,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Pančuchy Eleny Hríbovej“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Pančuchy Eleny Hríbovej – profil na TicketLIVE",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/band/pancuchy-eleny-hribovej",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Profil uvádí vznik v roce 1997 z bývalých vysokoškolských skupin JRD a Kresby na chodníku. Demo Zvesela (1999), album la Demo (2004), pětiletá pauza a návrat 2010, album Plechovica (2017). Sestava: Ivan Harich (zpěv/kytara), Branko Slobodník (basa), Juraj Šufliarsky (kytara), Miro Kyseľ (bicí); bývalí členové a dechová sekce jsou také vyjmenováni."
     }
   ],
   "field_verification": {
@@ -40,21 +68,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +92,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +128,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
