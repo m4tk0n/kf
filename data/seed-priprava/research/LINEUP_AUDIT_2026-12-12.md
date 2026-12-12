@@ -581,3 +581,6 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Na Stoun Stage doplněni Khomator, Sektor III, Turt, Paya, Fatal Error, Kenta/KattyGyal Kenta a Gabriell Money. Kenta je propojena s profilem KattyGyal Kenta; Silezja Unja je jeden projekt, i když se v programu objevuje na obou scénách.
 - Doplněno všech osm pojmenovaných DJs/MCs: DJ Burchak, DJ Daniell, DJ Lowa, DJ Wenca, DJ Smario, DJ Pickfick, DJ Wenia a MC Corehard. Pro interprety bez dalších biografických pramenů byly založeny minimální profily s neznámými údaji ponechanými jako null.
 - Celkem je nyní propojeno 37 unikátních jmen. Pořadatel uvádí „na 40 kapel a DJs“, proto lineup zůstává označen jako neúplný; několik dalších účinkujících může být nejmenovaných. Opraven duplicitní zdroj S2 a doplněn oficiální zdroj S3.
+
+
+- Kanonický název eventu e000342E sjednocen na oficiální podobu „Sweetsen fest 008“ (bez chybného spojovníku „Sweet-sen“); aktualizován také měsíční index.
