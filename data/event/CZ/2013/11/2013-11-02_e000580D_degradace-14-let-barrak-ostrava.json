@@ -6,12 +6,8 @@
   "country": "CZ",
   "city": "Ostrava",
   "venue_id": "v000140B",
-  "band_ids": [
-    "b000278D",
-    "b000012P",
-    "b000134N",
-    "b000444A"
-  ],
+  "time_start": "20:00",
+  "band_ids": ["b000278D", "b000012P", "b000134N", "b000444A"],
   "tour_id": null,
   "sources": [
     {
@@ -50,7 +46,7 @@
       "notes": "Datum uvádí dobová pozvánka i rozhovor; oba zdroje dokládají plánovanou akci."
     }
   ],
-  "notes": "Dobová pozvánka a rozhovor dokládají plánovaný koncert a lineup. Skutečné odehrání zatím není potvrzeno otevřeným následným reportem. Video na YouTube a seznam navštívených koncertů na Punkuj jsou dohledané doplňující stopy, ale jejich stránky se nepodařilo otevřít, proto nejsou započítány jako ověřovací zdroje.",
+  "notes": "Dobová pozvánka a rozhovor dokládají plánovaný koncert a lineup. Začátek je uveden v pozvánce jako 20:00. Skutečné odehrání zatím není potvrzeno otevřeným následným reportem. Video na YouTube a seznam navštívených koncertů na Punkuj jsou dohledané doplňující stopy, ale jejich stránky se nepodařilo otevřít, proto nejsou započítány jako ověřovací zdroje.",
   "field_verification": {
     "/id": {"verified": true, "source_ids": []},
     "/name": {"verified": true, "source_ids": ["S1", "S2"]},
@@ -59,6 +55,7 @@
     "/country": {"verified": true, "source_ids": ["S2", "S3"]},
     "/city": {"verified": true, "source_ids": ["S2", "S3"]},
     "/venue_id": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
+    "/time_start": {"verified": true, "source_ids": ["S1"]},
     "/band_ids": {"verified": true, "source_ids": ["S1", "S2"]},
     "/tour_id": {"verified": false, "source_ids": []},
     "/sources": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
