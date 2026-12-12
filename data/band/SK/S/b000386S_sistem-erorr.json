@@ -1,0 +1,198 @@
+{
+  "id": "b000386S",
+  "name": "Sistem Erorr",
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Prešov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/sistemerorr",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Prešova. Profil Bandzone eviduje kapelu pod názvem Sistem Erorr a uvádí punkový žánr i řadu nahrávek. PUNKGEN ji uvádí v programu koncertu 28. 12. 2012 v Bunkeru v Prešově; v archivním zápisu je u názvu uvedeno neobvyklé označení (SL), zatímco další koncertní záznamy PUNKGEN a Bandzone potvrzují slovenskou prešovskou identitu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "sistemerorr@azet.sk",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "A čo bude ďalej...",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "O holce",
+      "year": 2011,
+      "type": "single"
+    },
+    {
+      "title": "Tak ako dlho",
+      "year": 2011,
+      "type": "single"
+    },
+    {
+      "title": "Punk Music Czech & Slovakia vol.4",
+      "year": 2012,
+      "type": "compilation"
+    },
+    {
+      "title": "Človek EP",
+      "year": 2014,
+      "type": "EP"
+    },
+    {
+      "title": "Nádej je dobrá vec",
+      "year": 2017,
+      "type": "single"
+    },
+    {
+      "title": "Humanitárna nemoc",
+      "year": 2019,
+      "type": "album"
+    },
+    {
+      "title": "Dosky, čo neznamenajú nič",
+      "year": 2024,
+      "type": "single"
+    },
+    {
+      "title": "NESER",
+      "year": 2024,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí 28. 12. 2012 v 19:00 v Bunkeru v Prešově účinkujícího SISTEM ERORR (v archivu s označením SL). Značka země v archivu je neobvyklá; slovenský původ a Prešov potvrzuje nezávislý profil kapely na Bandzone."
+    },
+    {
+      "id": "S2",
+      "title": "Sistem Erorr – profil kapely na Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/sistemerorr",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí název Sistem Erorr, žánr punk, lokalitu Prešov, kontaktní e-mail a diskografii včetně A čo bude ďalej... (2011), Človek EP (2014), Humanitárna nemoc (2019) a singlů."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – koncerty 2012, záznam koncertu v Prešově",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí kapelu na koncertě 28. 12. 2012 v Bunkeru, Prešov."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
