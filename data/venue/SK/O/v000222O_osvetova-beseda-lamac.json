@@ -1,0 +1,100 @@
+{
+  "id": "v000222O",
+  "name": "Osvetová beseda Lamač",
+  "country": "SK",
+  "city": "Bratislava",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Historický kulturní prostor v bratislavské čtvrti Lamač, kde Zóna A odehrála 17. července 1984 svůj první koncert. Na akci vystoupil také Problém 5.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (oficiální web)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí 17. 7. 1984, Bratislava, Osvetová beseda Lamač, host Problém 5."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – história",
+      "publisher": "Zóna A (oficiální web)",
+      "url": "https://www.zonaa.sk/historia.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Potvrzuje, že první koncert Zóny A proběhl v červenci 1984 v Lamači."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
