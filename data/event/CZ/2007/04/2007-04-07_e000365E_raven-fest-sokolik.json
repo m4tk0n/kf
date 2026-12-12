@@ -7,7 +7,11 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000135S",
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000618Z",
+    "b000619S",
+    "b000620C",
+    "b000621S"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -86,6 +90,30 @@
     "/url_plakat": {
       "verified": false,
       "source_ids": []
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
   "notes": "Kapela uvádí vystoupení v Sokolíku společně se Zatracenou generací, Spiritus, Cross of Darkness a Snowblind. Ostatní kapely zatím nejsou propojeny s katalogovými ID, dokud nebude ověřena jejich identita."
