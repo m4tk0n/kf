@@ -653,3 +653,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Event obsahuje 57 různých kanonických `band_ids`; kontrola rekurzivního stromu repozitáře potvrdila, že všech 57 profilů existuje a žádné ID se v seznamu neopakuje.
 - Oficiální stránka pořadatele uvádí 52 jmenovaných interpretů a výslovně doplňuje „a ďalší“, přičemž avizuje téměř 70 interpretů. GoOut a Darkzin doplňují další jména; Darkzin zároveň uvádí změnu programu, kdy The Adicts odpadli, a další nejmenované interprety. Stávající lineup proto nelze považovat za úplný a event správně zůstává bez `ok` (https://www.inviton.eu/e-11976/festival-punkaci-detom-2022; https://goout.net/en/punkaci-detom-2022/ezgrsjf/; https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2022/).
 - Datum 24.–27. 8. 2022, Trenčín a letiště Trenčín jsou potvrzeny oficiálním programem. Žádné další kapely nebyly domýšleny; otevřeným úkolem je dohledat zbývající účinkující z téměř sedmdesáti avizovaných interpretů.
+
+
+### Revize eventu e000236N – Night Punk, klub Mír, Uherské Hradiště (3. 9. 2022)
+
+- Přímá kontrola archivní stránky Darkzin potvrzuje datum 3. 9. 2022, začátek v 18:30, klub Mír na náměstí Míru 765 a tři jmenované kapely: Hlavní Jistič (`b000205H`), VPV (`b000227V`) a Načo Názov (`b000069N`) (https://www.darkzin.cz/archiv-probehlych-akci/night-punk/).
+- Plakát obsahuje navíc text „Braig Punk – Ostrožská Nová Ves“. Vyhledání přesného názvu nepřineslo spolehlivou identifikaci; není jasné, zda jde o další kapelu, nebo jinou informaci na grafice. Žádný profil ani vazba nebyly vytvořeny odhadem. Úplnost lineupů proto zůstává neověřená a event bez `ok`.
+- Opraveny chybné odkazy `S1`/`S2` v `field_verification` `/band_ids` na skutečné zdroje `S45`/`S46`; datum a jeho rozsah jsou nyní označeny jako ověřené.
