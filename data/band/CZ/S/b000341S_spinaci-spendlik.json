@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková kapela z Mostu, kterou v roce 2001 založili zpěvák Filda a kytarista Zvířák po rozpadu mostecké Malomocnosti prázdnoty. Zvířák z projektu brzy odešel a vznikla samostatná kapela Spínací špendlík. Kapela prošla několika sestavami; v letech 2001–2005 se na hudbě podíleli zejména kytaristé Kari a Pepr, později hráli mimo jiné Palous, Paříž, Šípus a Mišák. Bandzone uvádí pozdější sestavu Filda (zpěv), Paříž a Mamut (kytary), Mišák (basa) a Wlasti (bicí). Filda v rozhovoru uvedl, že kapelu definitivně ukončil v roce 2015; později se uskutečnila krátká příležitostná reunionová vystoupení. Sestavy se proto vztahují k různým obdobím a nejsou zaměnitelné.",
+  "description": "Punkrocková kapela z Mostu, kterou v roce 2001 založili zpěvák Filda a kytarista Zvířák po rozpadu mostecké Malomocnosti prázdnoty. Zvířák z projektu brzy odešel a vznikla samostatná kapela Spínací špendlík. Kapela prošla několika sestavami; v letech 2001–2005 se na hudbě podíleli zejména kytaristé Kari a Pepr, později hráli mimo jiné Palous, Paříž, Šípus a Mišák. Bandzone uvádí pozdější sestavu Filda (zpěv), Paříž a Mamut (kytary), Mišák (basa) a Wlasti (bicí). Filda v rozhovoru uvedl, že kapelu definitivně ukončil v roce 2015; později se uskutečnila krátká příležitostná reunionová vystoupení. Sestavy se proto vztahují k různým obdobím a nejsou zaměnitelné. Koncertní archiv Totálního nasazení dokládá další vystoupení v letech 2002–2011, mimo jiné v Mostě-Vtelně, Brně, Žatci, Trutnově, Teplicích, Havlíčkově Brodě, Skrýchově, Ústí nad Labem, Litoměřicích a Vrchlabí.",
   "rok-od": 2001,
   "rok-do": 2015,
   "prvni koncert": null,
@@ -113,6 +113,24 @@
       "accessed_at": "2026-12-12",
       "type": "concert_announcement_and_reunion_note",
       "notes": "Článek uvádí, že kapela byla po období neaktivity znovu svolána na tři koncerty při příležitosti narozenin Petra Růžičky. Je to stopa k pozdějšímu příležitostnému návratu, nikoli důkaz obnovení soustavné činnosti."
+    },
+    {
+      "id": "S8",
+      "title": "Totální nasazení – koncertní archiv",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Retrospektivní přehled odehraných koncertů uvádí Spínací špendlík jako spoluúčinkující na řadě akcí v letech 2002–2011: 24. 5. 2002 Louny/Opera; 13. 9. 2002 Brno/Fan Favorit; 16. 11. 2002 Most-Vtelno/Čajovna Óm; 31. 5. 2003 Žatec/ACV Fest; 28. 6. 2003 Trutnov/Summer Pogo Fest; 18. 10. 2003 Teplice/Podletná; 16. 10. 2004 Havlíčkův Brod/Vagon; 23. 9. 2005 Skrýchov/Punkfest jako prase; 23. 11. 2007 Ústí nad Labem/Ulita; 4. 4. 2009 Litoměřice/Baronka; 29. 10. 2011 Vrchlabí/KD Harta. Záznamy jsou retrospektivní archivní doklady, ne samostatné koncertní reporty."
+    },
+    {
+      "id": "S9",
+      "title": "PUNKGEN – koncerty 2010 a 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkové archivy uvádějí Spínací špendlík v programu koncertu 19. 11. 2010 v Klub 77, Banská Bystrica (G.B.H. / Spínací špendlík / Hasiaci prístroj) a 9. 3. 2012 v Tirish pubu, Banská Bystrica (Spínací špendlík / Hasiaci prístroj / Punkrádio / Minimálna trvanlivosť)."
     }
   ],
   "field_verification": {
@@ -166,7 +184,9 @@
         "S3",
         "S4",
         "S5",
-        "S7"
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -200,7 +220,9 @@
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/urls/web": {
