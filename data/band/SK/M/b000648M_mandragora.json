@@ -1,0 +1,134 @@
+{
+  "id": "b000648M",
+  "name": "Mandragora",
+  "genres": [],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská hudební skupina založená v roce 1987 zpěvákem Marcelem Palonderem. Podle biografických pramenů koncertovala po Československu; identifikace vychází z doložené bratislavské skupiny z období, do něhož spadá koncert Zóny A s hostem Mandragora v dubnu 1988.",
+  "rok-od": 1987,
+  "rok-do": 1989,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Marcel Palonder",
+      "publisher": "PJ SOUND STUDIO",
+      "url": "https://www.nahravaciestudio.sk/e84/marcel-palonder.html",
+      "accessed_at": "2026-12-12",
+      "type": "artist_biography",
+      "notes": "Uvádí, že Marcel Palonder založil v roce 1987 hudební skupinu Mandragora, která hrála po Československu; v roce 1989 emigroval do Francie."
+    },
+    {
+      "id": "S2",
+      "title": "Hudobný kalendár na 3. februára",
+      "publisher": "Školské.sk",
+      "url": "https://www.skolske.sk/clanok/46847/hudobny-kalendar-na-3-februara",
+      "accessed_at": "2026-12-12",
+      "type": "artist_biography",
+      "notes": "Nezávisle potvrzuje, že Marcel Palonder založil skupinu Mandragora v roce 1987."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
