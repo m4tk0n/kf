@@ -48,6 +48,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí punkrockovou kapelu z Holíče, založenou v roce 2004 pod názvem U.V.N., později působící jako Fatal Error. V roce 2006 ukončila činnost. Nahrávky zahrnují album Nikto nič netuší a demo Unter Vogel Nachmitag; profil zveřejňuje také skladby z roku 2008."
+    },
+    {
+      "id": "S3",
+      "title": "Editor kapely Fatal Error – Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/errorholic",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil identifikuje kapelu z Holíče, vznik 2004 pod názvem U.V.N., pozdější název Fatal Error a ukončení činnosti v roce 2006."
     }
   ],
   "field_verification": {
@@ -64,19 +73,19 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/urls": {
@@ -130,7 +139,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S35"
+        "S35",
+        "S3"
       ]
     },
     "/urls/web": {
