@@ -1,0 +1,162 @@
+{
+  "id": "b000933M",
+  "name": "Märnø",
+  "genres": [
+    "neocrust",
+    "hardcore punk",
+    "d-beat"
+  ],
+  "country": "CZ",
+  "city": "Uherské Hradiště",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká emocrustová / neocrustová kapela z Uherského Hradiště, založená koncem roku 2020. Kombinuje crust, emo/hardcore, d-beat a post-metal; členové prošli mimo jiné kapelami Daerrwin, Mentally Corrupted, Next Under, Fasting Feast a Sirenerna. V roce 2022 vydala EP Nevinnost prázdných srdcí a v roce 2025 album Via Incognita.",
+  "rok-od": 2020,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2022,
+      "nazev": "Nevinnost prázdných srdcí",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2025,
+      "nazev": "Via Incognita",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MÄRNØ – profil kapely",
+      "publisher": "Bugrfest",
+      "url": "https://www.bugrfest.com/band/marno/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí Uherské Hradiště, emocrustový žánr, vznik koncem roku 2020, hudební vlivy, předchozí působiště členů a EP Nevinnost prázdných srdcí z roku 2022."
+    },
+    {
+      "id": "S2",
+      "title": "Märnø – profil kapely",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/marn%C3%98/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí vznik v roce 2020, Uherské Hradiště a žánry melodic crust, hardcore a punk."
+    },
+    {
+      "id": "S3",
+      "title": "ANCST a MÄRNØ na společném turné!",
+      "publisher": "Metalopolis",
+      "url": "https://www.metalopolis.net/News/36632/ANCST-a-M%C3%84RNO-na-spole%C4%8Dn%C3%A9m-turn%C3%A9%21",
+      "accessed_at": "2026-12-12",
+      "type": "music_press_article",
+      "notes": "Článek z března 2026 uvádí MÄRNØ jako neocrust/hardcore/black metal/punk z Uherského Hradiště a zmiňuje album Via Incognita z roku 2025."
+    },
+    {
+      "id": "S4",
+      "title": "Märnø, Facan, Toxic Future",
+      "publisher": "Téčko – Vrátnice",
+      "url": "https://www.vratnice.com/program/2026/12/marn-facan-toxic-future",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pořadatel potvrzuje MÄRNØ v line-upu koncertu 11. 12. 2026 s Facan a Toxic Future."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
