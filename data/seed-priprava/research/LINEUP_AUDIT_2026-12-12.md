@@ -173,3 +173,6 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000217K` – XXX, Púchov (7. 7. 2006); Načo Názov, Picasso Blot, S.N.T.!, Recidiva a Fatal Error; `ok`.
 - `e000218K` – XXX klub, Púchov (20. 10. 2006); Načo Názov, Zeměžluč, Picasso Blot, Bariéra, Scarto a Ilegality; zachován rozpor XXX/XXL mezi archivem a reportem; `ok`.
 - `e000219F` – Fest Pod Parou 2007; potvrzena účast Načo Názov a festivalový interval 17.–18. 8. 2007, ale kompletní program ostatních kapel a den vystoupení Načo Názov zatím chybí; bez `ok`.
+
+- `e000220F` – Fest Pod Parou 2009 (20.–22. 8. 2009); doplněn kompletní lineup 34 kapel z Festivaly.eu, účast Načo Názov 22. 8. ve 23:45 nezávisle potvrzena Novinkami.cz; doplněn a ověřen areál Na Liščí stezce (`v000082A`); `ok`.
+- `e000219F` – Fest Pod Parou 2007 (17.–18. 8. 2007); doplněno všech 28 kapel uvedených Festivaly.eu a potvrzena účast Načo Názov 18. 8. archivem Volantu. Městská kronika ale uvádí přibližně 35 účinkujících; sedm dalších není zatím identifikováno, proto bez `ok`.
