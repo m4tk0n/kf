@@ -1,0 +1,144 @@
+{
+  "id": "b000635Z",
+  "name": "Zikkurat",
+  "genres": [
+    "punk",
+    "alternative rock",
+    "progressive rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/zikkurat",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská skupina založená roku 1978, v jejíž rané tvorbě se prolínaly progresivní a jazzrockové vlivy s punkem a novou vlnou. Na 9. Pražských jazzových dnech vystoupila na Folimance 3. listopadu 1979.",
+  "rok-od": 1978,
+  "rok-do": 1982,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zikkurat",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/61-zikkurat/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí vznik a působení pražské kapely v letech 1978–1982 a její účast na 9. Pražských jazzových dnech v listopadu 1979."
+    },
+    {
+      "id": "S2",
+      "title": "Zikkurat – koncertní historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zikkurat?at=info&cd=1",
+      "accessed_at": "2026-12-12",
+      "type": "band_history_and_concert_archive",
+      "notes": "Uvádí vystoupení na 9. Pražských jazzových dnech na Folimance v sobotu 3. 11. 1979 a popisuje sestavu a historii."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
