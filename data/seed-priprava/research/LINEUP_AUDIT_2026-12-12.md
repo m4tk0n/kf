@@ -846,3 +846,11 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - V této rešerši nebyl nalezen nezávislý dobový program ani druhý koncertní archiv potvrzující konkrétní akci. Účast i úplnost line-upu proto zatím stojí na jediném prameni. Identita venue a její přesná adresa rovněž nejsou nezávisle doloženy.
 - V eventu bylo opraveno nadhodnocené `verified: true` u `/band_ids` a `/venue_id`; obě pole jsou nyní otevřená. Záznam nesmí být označen `ok`.
 - Zdroj: https://totaci.cz/koncerty .
+
+
+### Revize eventu e000327E – U Pacienta, Babice u Havlíčkova Brodu (20. 4. 2002)
+
+- Cecek Records uvádí dobový plakát pro 20. 4. 2002 v U Pacienta v Babicích u Havlíčkova Brodu a kompletní program devíti kapel: Ilegality (SK), Aggressive Tyrants, Vision Days, Nuit, Aqva Silentia, Svině!, Primitiv Plebs, K.Z.O. a S.P.D. Stávající `band_ids` obsahují devět odpovídajících kanonických profilů; `b000780S` je profil Svině!.
+- Archiv Houby nezávisle potvrzuje, že U Pacienta v Babicích bylo opakovaně využívané koncertní místo (mj. punkfest 17. 8. 2002); tento pramen však nepotvrzuje line-up 20. 4. 2002. Založen venue profil `v000252U`, doplněn měsíční index a čítač.
+- `/venue_id` je ověřeno dvěma zdroji. `/band_ids` zůstává otevřené, protože konkrétní line-up 20. 4. 2002 je doložen jediným programem Cecek Records. Event proto není `ok`.
+- Zdroje: https://cecek.com/main.php3?id=2 ; https://archiv.houba.info/koncerty.php?odehrane=ano .
