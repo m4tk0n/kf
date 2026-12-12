@@ -7,7 +7,11 @@
   "city": "Frýdek-Místek",
   "venue_id": null,
   "band_ids": [
-    "b000334M"
+    "b000362T",
+    "b000869T",
+    "b000334M",
+    "b000783N",
+    "b000870S"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +23,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv uvádí akci v prostoru Kyvadlo ve Frýdku-Místku a line-up The Klemones (SK), Tupak Amaru, Mletý Standard, Non Code a The Sin of Lilith. Přesná adresa ani katalogové venue nebyly ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard – oficiální archiv",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Mletého Standardu uvádí kompletní pětici benefiční akce: The Kľemones, Tupak Amaru, Mletý Standard, Non Code a The Sin of Lilith."
     }
   ],
   "date_claims": [
@@ -73,7 +86,37 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
