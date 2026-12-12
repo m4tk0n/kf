@@ -7,8 +7,12 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000135S",
   "band_ids": [
+    "b000334M",
+    "b000799Z",
+    "b000618Z",
     "b000240V",
-    "b000334M"
+    "b000360V",
+    "b000800R"
   ],
   "tour_id": null,
   "sources": [
@@ -29,6 +33,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv Vysokého Napětí uvádí 26. 4. 2008 Frýdek-Místek (Sokolík) a potvrzuje účast Vysokého Napětí."
+    },
+    {
+      "id": "S3",
+      "title": "Lineup – koncertní archiv / dobový plakát",
+      "publisher": "Mletý Standard",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive_or_poster",
+      "notes": "Archiv Mletého Standardu uvádí 26. 4. 2008 v Sokolíku kompletní šestici Zvrácené umění, Mletý Standard, Zatracená generace, Vysoké Napětí, Volant a Raincoat 34. Archiv Vysokého Napětí nezávisle potvrzuje jeho účast."
     }
   ],
   "date_claims": [
@@ -91,7 +104,43 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   },
