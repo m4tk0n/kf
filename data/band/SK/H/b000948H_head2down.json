@@ -1,0 +1,119 @@
+{
+  "id": "b000948H",
+  "name": "Head2Down",
+  "genres": [
+    "alternative nu-metal",
+    "nu-metal"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská alternativní nu-metalová kapela původem z Bošan (část členů pochází z Nitry), založená v roce 2003 pod názvem Structural Defect. Vydala alba Word 1.0, NUM3eRS, 3|orion a F.O.U.R.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Head2Down – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/head2down?at=dashboard&cd=1",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Kapela uvádí vznik v roce 2003, původní název Structural Defect, Bošany a alba Word 1.0, NUM3eRS a 3|orion."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom 2024",
+      "publisher": "Darkzin",
+      "url": "https://mautic.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2024/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Potvrzuje Head2down v line-upu festivalu, jehož program zahrnoval punk, hardcore a další žánry."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
