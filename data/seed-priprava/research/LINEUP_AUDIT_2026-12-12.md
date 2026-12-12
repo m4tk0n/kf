@@ -125,3 +125,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000177K` – PKO (6. 10. 1983); Paradox, ExTip, Tetra a Brutus; potvrzeno archivem; `ok`.
 - `e000178K` – Muko klub Družba (6. 12. 1983); samostatné vystoupení Paradoxu; archiv neuvádí další účinkující; `ok`.
 - `e000179K` – Osvetová beseda Lamač (20. 12. 1983); Paradox, Travex a Videobufet; potvrzeno archivem; `ok`.
+
+- `e000181K` – Dom lodníkov, Bratislava (3. 4. 1984); poslední koncert Paradoxu, hosté Acylpirin a No a čo; úplný lineup; `ok`.
+- `e000182K` – Osvetová beseda Vajnory (28. 9. 1983); Paradox, ExTip a Agenda; úplný lineup; `ok`.
+- `e000183T` – PKO Bratislava (7. 6. 1991); The Exploited a ExTip; potvrzeno historickými a koncertními zdroji, samostatný koncert; `ok`.
+- `e000184L` – VŠ klub Konventná (30. 8. 1988); Kosa z nosa, Mladé rozlety, Lord Alex a Pokrytci; pořadí doloženo dobovým reportem; `ok`.
+- `e000185D` – Muko klub (léto 1988); první koncert Davové psychózy s Lord Alex a Mladými rozlety; tři nezávislé zdroje, `ok`.
+- `e000186V` – Gottwaldovo náměstí, Bratislava (1989); vystoupení Mladých rozletů při výročí SNP; přesné datum není ve zdroji uvedeno; `ok`.
+- `e000188M` – Mírový koncert Olofa Palmeho, Lochotín (15. 9. 1987); lineup a pořadí ověřeny z dobového samizdatu a dalších zdrojů; odlišeny skutečně vystupující kapely od avizovaných/odvolaných interpretů; `ok`.
+- `e000189A` – první koncert A bude hůř (9. 5. 1992); založen profil Hostinec U Drobečka (`v000225H`), propojen s eventem; přesná adresa zůstává nedoložená, `ok`.
+- `e000180K` – PKO, obvodná súťaž politickej piesne; archiv uvádí ExTip, Brutus, Acylpirin, Mona Líza a další neuvedené; event bez `ok` do dohledání úplného programu.
+- `e000187H` – veřejná zkouška v Horském parku; skutečně vystoupili Barbus a Krach podle chronologie Zóny A, ale prameny se rozcházejí v datu a dalších plánovaných účinkujících; ponecháno bez `ok`.
