@@ -1,22 +1,36 @@
 {
   "id": "b000202F",
   "name": "Fishing Strip",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock",
+    "pop punk"
+  ],
+  "country": "Slovensko",
+  "city": "Topoľčany",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Punkrocková/pop-punková kapela z Topoľčan, založená v únoru 2008. Profil kapely uvádí členy Štefan Valach, Matej Mervart, Palo Valach, Mišo Vincúr a Kamil Holoda. Debutové album Držíme spolu vyšlo v roce 2012, druhé album Párty*sex*a iné oné v roce 2014.",
+  "rok-od": 2008,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Držíme spolu",
+      "year": 2012,
+      "type": "album"
+    },
+    {
+      "title": "Párty*sex*a iné oné",
+      "year": 2014,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S47",
@@ -26,6 +40,15 @@
       "accessed_at": "2026-12-09",
       "type": "event_listing",
       "notes": "Archivní stránka pořadatele/prodejce uvádí 19. 12. 2025 od 18:00, Majestic Music Club, Bratislava; v časovém programu Načo Názov ve 23:25. Uvádí festival k 35. výročí Konfliktu a lineup včetně Zputnik, Hrubý Domáci Produkt, ZakázanÝovoce, Aurora, Konflikt a Fishing Strip."
+    },
+    {
+      "id": "S2",
+      "title": "Fishing Strip – profil kapely na Bandsintown",
+      "publisher": "Fishing Strip",
+      "url": "https://www.bandsintown.com/a/2478182-fishing-strip",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile_and_biography",
+      "notes": "Profil uvádí topoľčianskou punkrock/pop-punk kapelu založenou v únoru 2008. Členové: Štefan Valach, Matej Mervart, Palo Valach, Mišo Vincúr, Kamil Holoda. Debut Držíme spolu (2012), druhé album Párty*sex*a iné oné (2014)."
     }
   ],
   "field_verification": {
@@ -40,21 +63,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +87,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +123,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S2"
       ]
     },
     "/sources": {
