@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv uvádí, že Mletý Standard vystoupil ve čtvrtek 28. 6. 2012 ve 20:00 v Šapitó Pavlač. Festivalový katalog Muzikus uvádí ročník 2012 ve dnech 28.–30. 6. 2012. Konkrétní fyzické venue zatím není identifikováno."
+    },
+    {
+      "id": "S2",
+      "title": "Sweetsen Fest 012 – katalog festivalů",
+      "publisher": "Muzikus.cz",
+      "url": "https://www.muzikus.cz/muzikontakt-kategorie/festivaly-multizanrove-6-1-14/?dir=ASC&l=1&off=2310&old=1&ord=1",
+      "accessed_at": "2026-12-12",
+      "type": "festival_directory",
+      "notes": "Festivalový katalog potvrzuje ročník Sweetsen Fest 012 ve Frýdku-Místku v termínu 28.–30. 6. 2012. Neurčuje však přesnou polohu Šapitó Pavlač."
     }
   ],
   "date_claims": [
@@ -68,14 +77,17 @@
     },
     "/venue_id": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1"
       ]
     }
   },
-  "notes": "Archiv uvádí, že Mletý Standard vystoupil ve čtvrtek 28. 6. 2012 ve 20:00 v Šapitó Pavlač. Festivalový katalog Muzikus uvádí ročník 2012 ve dnech 28.–30. 6. 2012. Konkrétní fyzické venue zatím není identifikováno. Ostatní účinkující nejsou zatím propojeni s katalogovými ID, dokud nebude ověřena jejich identita."
+  "notes": "Archiv Mletého Standardu potvrzuje vystoupení ve čtvrtek 28. 6. 2012 ve 20:00 na scéně označené „Šapitó Pavlač“. Muzikus potvrzuje celkový termín Sweetsen Festu 012 28.–30. 6. 2012. Šapitó Pavlač je zatím pouze název scény/tentu; přesné fyzické venue ani další účinkující této scény nejsou doloženi. Venue_id zůstává null a lineup není označen jako úplný."
 }
