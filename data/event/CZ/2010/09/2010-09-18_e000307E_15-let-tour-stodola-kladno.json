@@ -1,13 +1,15 @@
 {
   "id": "e000307E",
-  "name": "Aqva Silentia – 15 let tour – Stodola",
+  "name": "Aqva Silentia / Spínací špendlík / Soukromey pozemek / Punkus Humbertos – Stodola, Kladno",
   "datum_od": "2010-09-18",
   "datum_do": "2010-09-18",
   "country": "CZ",
   "city": "Kladno",
   "venue_id": "v000138S",
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000341S",
+    "b000375S"
   ],
   "tour_id": null,
   "sources": [
@@ -73,7 +75,7 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1"
       ]
@@ -83,6 +85,24 @@
       "source_ids": []
     },
     "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S1"
