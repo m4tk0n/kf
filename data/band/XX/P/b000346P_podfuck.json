@@ -1,22 +1,41 @@
 {
   "id": "b000346P",
   "name": "Podfuck",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "hard rock",
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Košice",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/podfuck",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Podfuck“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Košická hardrocková kapela s prvky punkrocku, založená v roce 2002. První koncerty odehrála v roce 2003. Sestava uváděná v profilu Hudba.sk: Miroslav Terifaj (zpěv, vokály, kytara, harmonika), Alexander Albert (zpěv, vokály, basa), Michal Šmajda (kytara) a Vladimír Palai (bicí, vokály). V roce 2014 odešel kytarista Michal Šmajda a nahradil ho Tomáš.",
+  "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": null,
-  "email": null,
+  "email": "pfkcontact@gmail.com",
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Lost in my Soul",
+      "year": 2006,
+      "type": "EP"
+    },
+    {
+      "title": "Mapa času",
+      "year": 2008,
+      "type": "EP"
+    },
+    {
+      "title": "Znamenie",
+      "year": 2012,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +45,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Podfuck“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Podfuck – profil na Hudba.sk",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/podfuck/?nomobile=1",
+      "accessed_at": "2026-12-12",
+      "type": "music_reference_profile",
+      "notes": "Hudba.sk uvádí košickou hard-rockovou kapelu s prvky punkrocku, aktivní od roku 2002. Sestava Miroslav Terifaj (zpěv, vokály, kytara, harmonika), Alexander Albert (zpěv, vokály, basa), Michal Šmajda (kytara), Vladimír Palai (bicí, vokály). Diskografie: Lost in my Soul (EP, 2006), Mapa času (EP, 2008), Znamenie (3. album, 2012). První koncerty 2003; další historie 2004–2014."
     }
   ],
   "field_verification": {
@@ -40,21 +68,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +92,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -88,9 +116,9 @@
       ]
     },
     "/email": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/url_logo": {
@@ -100,9 +128,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -118,9 +146,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
