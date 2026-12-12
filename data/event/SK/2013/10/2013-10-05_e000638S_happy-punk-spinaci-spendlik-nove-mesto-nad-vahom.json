@@ -1,0 +1,131 @@
+{
+  "id": "e000638S",
+  "name": "Happy Punk – Karpina / Barb Wire Dolls / Spínací špendlík / Ilegality / Barbar Punk / Nekultura / The Wilderness / Analical destroy",
+  "datum_od": "2013-10-05",
+  "datum_do": "2013-10-05",
+  "country": "SK",
+  "city": "Nové Mesto nad Váhom",
+  "venue_id": null,
+  "band_ids": [
+    "b000341S",
+    "b000361K",
+    "b000208I",
+    "b000516B",
+    "b000212N"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Výstraha – koncerty 2013",
+      "publisher": "Výstraha",
+      "url": "https://bandzone.cz/vystraha?at=gig&cd=1&gy=2013",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv koncertů Výstraha uvádí 5. 10. 2013 v Novém Meste nad Váhom, klubu Za Rampami, festival Happy Punk; lineup Karpina, Barb Wire Dolls, Spínací Špendlík, Ilegality, Barbar Punk, Nekultura, The Wilderness a Analical destroy."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2013-10-05",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum a místo podle dobového oznámení nebo koncertního archivu."
+    }
+  ],
+  "notes": "Archiv Výstrahy uvádí festival Happy Punk a kompletní program. V band_ids jsou propojeny pouze kapely s již ověřeným katalogovým ID; Barb Wire Dolls, The Wilderness a Analical destroy zatím zůstávají bez katalogového ID. Venue zatím není propojeno s katalogovým ID.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
