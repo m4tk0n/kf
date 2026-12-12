@@ -1,0 +1,152 @@
+{
+  "id": "v000200P",
+  "name": "Park Błonia",
+  "country": "PL",
+  "city": "Namysłów",
+  "address": {
+    "street": "Błonia",
+    "number": null
+  },
+  "description": "Park Błonia v Namysłów, místo konání Czochraj Bobra Fest 2022. Festival se konal 14.–17. 7. 2022; Degradace je v programu uvedena v sobotu 16. 7. 2022.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Czochraj Bobra Fest 2022 (vol.12)",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/czochraj-bobra-fest-2022-vol-12-/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_archive",
+      "notes": "Archiv festivalu uvádí termín 14.–17. 7. 2022, místo park Błonia v Namysłów, Polsko, a celkový seznam účinkujících včetně Degradace."
+    },
+    {
+      "id": "S2",
+      "title": "Czochraj Bobra Fest 2022 Setlists",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/festival/2022/czochraj-bobra-fest-2022-bd4e15a.html",
+      "accessed_at": "2026-12-12",
+      "type": "festival_schedule",
+      "notes": "Program festivalu uvádí Degradaci jako účinkující v sobotu 16. 7. 2022 na Błonia v Namysłów."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
