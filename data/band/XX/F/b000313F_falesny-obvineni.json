@@ -35,6 +35,24 @@
       "accessed_at": "2026-12-12",
       "type": "music_archive_band_profile",
       "notes": "Punk.cz popisuje kapelu Falešný Obvinění z Kladna, založenou 2003, punk-rock. Není zatím doloženo, že jde o totožnou kapelu jako účinkující stejného jména uvedená v PUNKGEN 8. 12. 2012 v Martině; proto nebyla země ani město profilu doplněna."
+    },
+    {
+      "id": "S76",
+      "title": "Falešný Obvinění – Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/fo",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí Falešný Obvinění jako punkrockovou kapelu z Kladna, Středočeský kraj."
+    },
+    {
+      "id": "S77",
+      "title": "Falešný obvinění – CS MUSIC",
+      "publisher": "CS MUSIC",
+      "url": "https://www.csmusic.sk/skup-556-falesny-obvineni",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Profil uvádí Česko, Kladno a historii kapely; odpovídá názvu a charakteristice kladenského projektu."
     }
   ],
   "field_verification": {
@@ -56,14 +74,17 @@
       "verified": true,
       "source_ids": [
         "S74",
-        "S75"
+        "S75",
+        "S76",
+        "S77"
       ]
     },
     "/city": {
       "verified": false,
       "source_ids": [
-        "S74",
-        "S75"
+        "S75",
+        "S76",
+        "S77"
       ]
     },
     "/urls": {
