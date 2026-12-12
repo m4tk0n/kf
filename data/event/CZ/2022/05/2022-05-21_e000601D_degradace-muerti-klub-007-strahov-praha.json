@@ -1,0 +1,259 @@
+{
+  "id": "e000601D",
+  "name": "Degradace / MUERTI – Klub 007 Strahov, Praha",
+  "datum_od": "2022-05-21",
+  "datum_do": "2022-05-21",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000006K",
+  "band_ids": [
+    "b000278D",
+    "b000400M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Klub 007 Strahov - program květen 2022",
+      "publisher": "FOBIA zine",
+      "url": "https://www.fobiazine.net/news_detail/18338/klub-007-strahov-program-kveten-2022",
+      "accessed_at": "2026-12-12",
+      "type": "venue_program",
+      "notes": "Program klubu uvádí 21. 5. 2022 koncert Degradace a Muerti v kategorii Street Punk / Rock’n’Roll. Uvádí adresu klubu Chaloupeckého 1903/Blok 7, Praha 6."
+    },
+    {
+      "id": "S2",
+      "title": "MUERTI & DEGRADACE na Sedmičce!",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/kluby-cesko/klub-007-strahov/",
+      "accessed_at": "2026-12-12",
+      "type": "venue_listing",
+      "notes": "Archiv klubu 007 uvádí 21. 5. 2022 akci MUERTI & DEGRADACE."
+    },
+    {
+      "id": "S3",
+      "title": "Degradace's 2022 Concert History",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/bands/degradace?year=2022",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Agregátor uvádí MUERTI / Degradace v Klubu 007 Strahov 12. 2. 2022. Tento údaj je v rozporu s programem klubu a archivem Darkzin, které shodně uvádějí 21. 5. 2022; datum 12. 2. 2022 proto není přijato jako potvrzený koncert."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2022-05-21",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum potvrzuje program Klubu 007 Strahov a jeho archiv akcí. Agregátor Concert Archives uvádí odlišné datum 12. 2. 2022, které je evidováno jako rozpor, nikoli jako potvrzené druhé vystoupení."
+    }
+  ],
+  "notes": "Koncert Degradace a Muerti v Klubu 007 Strahov dne 21. 5. 2022. Datum a účinkující potvrzuje program klubu zveřejněný ve Fobiazine a archiv akcí Darkzin. Concert Archives uvádí pro stejnou dvojici a místo 12. 2. 2022; tento údaj je v rozporu s dobovým programem a archivem klubu, proto nebyl vytvořen samostatný únorový event.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
