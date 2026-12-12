@@ -5,10 +5,11 @@
   "datum_do": "2010-02-27",
   "country": "CZ",
   "city": "Opava",
-  "venue_id": null,
-  "tour_id": null,
+  "venue_id": "v000173M",
+  "tour_id": "t000004A",
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000360V"
   ],
   "sources": [
     {
@@ -67,23 +68,43 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1"
       ]
     },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
