@@ -1,14 +1,14 @@
 {
   "id": "e000317E",
-  "name": "Znouzectnost + Aqva Silentia",
+  "name": "Znouzectnost + Aqva Silentia + The Perdition",
   "datum_od": "2009-03-07",
   "datum_do": "2009-03-07",
   "country": "CZ",
   "city": "Frýdek-Místek",
   "venue_id": "v000135S",
   "band_ids": [
-    "b000070A",
     "b000014Z",
+    "b000070A",
     "b000779T"
   ],
   "tour_id": null,
@@ -49,7 +49,7 @@
         "S1",
         "S3"
       ],
-      "notes": "Datum 7. 3. 2009 je shodně uvedeno v lednovém i únorovém městském zpravodaji. Čas se v programech liší (20:00 vs. 19:30); konání koncertu nadále není doloženo následným reportem."
+      "notes": "Městský zpravodaj uvádí 7. 3. 2009 v Sokolíku Znouzectnost, Aqva Silentia a The Perdition (ex Rev Ulice). Čas v lednovém a únorovém vydání se liší; uskutečnění není potvrzeno následným reportem."
     }
   ],
   "field_verification": {
@@ -68,34 +68,30 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
