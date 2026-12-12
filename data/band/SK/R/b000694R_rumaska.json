@@ -1,0 +1,125 @@
+{
+  "id": "b000694R",
+  "name": "Rumaska",
+  "genres": [],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela uvedená v programu Punkáči deťom: Winter Edition 2026 v Smer Klubu 77 v Žilině dne 28. 2. 2026. Další identifikační údaje nejsou z použitých programových přehledů doloženy; město, žánr, sestava a diskografie zůstávají neověřené.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkáči deťom: Winter Edition 2026 – lineup",
+      "publisher": "GoOut",
+      "url": "https://goout.net/sk/punkaci-detom-winter-edition/szjcjdy/",
+      "accessed_at": "2026-12-12",
+      "type": "event_lineup",
+      "notes": "GoOut uvádí Rumasku mezi pěti účinkujícími koncertu 28. 2. 2026 v Smer Klubu 77 v Žilině."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom: Winter Edition 2026 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/punkaci-detom-winter-edition-2026",
+      "accessed_at": "2026-12-12",
+      "type": "event_lineup",
+      "notes": "Festivalový archiv uvádí Rumasku mezi šesti účinkujícími koncertu 28. 2. 2026."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
