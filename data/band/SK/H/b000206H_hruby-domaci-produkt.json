@@ -1,0 +1,153 @@
+{
+  "id": "b000206H",
+  "name": "Hrubý Domáci Produkt",
+  "genres": [
+    "rock"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
+  "urls": {
+    "web": "https://www.hrubydomaciprodukt.sk/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská rocková kapela s koncertní činností na Slovensku a v Česku. Oficiální web uvádí skladby Fakt dobrý plán a Priesečník času a přípravu třetího studiového alba. Databáza slovenského punku lokalizuje Hrubý domáci produkt do Bratislavy; přesný rok založení není v použitých zdrojích doložen.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S47",
+      "title": "Cestujúci Punk Island F(W)EST – Bratislava 19. 12. 2025",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-f-w-est-bratislava-19-12-2025",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Archivní stránka pořadatele/prodejce uvádí 19. 12. 2025 od 18:00, Majestic Music Club, Bratislava; v časovém programu Načo Názov ve 23:25. Uvádí festival k 35. výročí Konfliktu a lineup včetně Zputnik, Hrubý Domáci Produkt, ZakázanÝovoce, Aurora, Konflikt a Fishing Strip."
+    },
+    {
+      "id": "S2",
+      "title": "Hrubý domáci produkt – oficiální web kapely",
+      "publisher": "Hrubý domáci produkt",
+      "url": "https://www.hrubydomaciprodukt.sk/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Oficiální web označuje skupinu jako rockovou kapelu, potvrzuje koncertní činnost na Slovensku a v Česku a připravovaný třetí studiový album. Na webu jsou zveřejněny skladby Fakt dobrý plán a Priesečník času; koncertní kalendář pro rok 2026."
+    },
+    {
+      "id": "S48",
+      "title": "Databáza slovenského punku – kapitola H",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-h/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Hrubý Domáci Produkt“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S48"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S48"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
