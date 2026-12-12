@@ -7,7 +7,51 @@
   "city": "Opatovce",
   "venue_id": "v000091F",
   "band_ids": [
-    "b000069N"
+    "b000535R",
+    "b000296T",
+    "b000212N",
+    "b000213O",
+    "b000077P",
+    "b000536K",
+    "b000067E",
+    "b000069N",
+    "b000537B",
+    "b000538F",
+    "b000531S",
+    "b000527B",
+    "b000539M",
+    "b000540B",
+    "b000541S",
+    "b000542B",
+    "b000543U",
+    "b000459B",
+    "b000544S",
+    "b000288E",
+    "b000371P",
+    "b000080T",
+    "b000545T",
+    "b000546P",
+    "b000411K",
+    "b000547S",
+    "b000548T",
+    "b000360V",
+    "b000549T",
+    "b000488Z",
+    "b000479P",
+    "b000550S",
+    "b000551T",
+    "b000493D",
+    "b000552D",
+    "b000072V",
+    "b000553T",
+    "b000254H",
+    "b000521M",
+    "b000554E",
+    "b000402A",
+    "b000322L",
+    "b000278D",
+    "b000555J",
+    "b000556V"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +63,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S1",
+      "title": "Punkáči deťom 2025 (vol.14)",
+      "publisher": "Darkzin",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2025/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_archive",
+      "notes": "Archiv uvádí termín 28.–30. 8. 2025, Kemping Rybníky Opatovce a kompletní line-up i denní program. Degradace vystoupila 30. 8. 2025 v čase 20:00–20:40 na United Stage; v programu jsou uvedeni i další interpreti všech tří festivalových dnů."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom 2025",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/punkaci-detom-2025/szgwhjx/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_program",
+      "notes": "Program festivalu potvrzuje denní rozpis 28.–30. 8. 2025, včetně vystoupení Degradace 30. 8. v 20:00–20:40."
     }
   ],
   "date_claims": [
@@ -26,9 +88,28 @@
       "date": "2025-08-28",
       "precision": "day",
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ],
-      "notes": "Festivaly.eu uvádí interval 28.–30. 8. 2025 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Začátek festivalu podle archivního programu."
+    },
+    {
+      "date": "2025-08-29",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Druhý den festivalu podle archivního programu."
+    },
+    {
+      "date": "2025-08-30",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Závěrečný den festivalu; Degradace vystoupila v 20:00–20:40."
     }
   ],
   "field_verification": {
@@ -39,19 +120,22 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
@@ -75,7 +159,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/tour_id": {
@@ -85,40 +169,377 @@
       ]
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1"
       ]
     },
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/19": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/20": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/21": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/22": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/23": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/24": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/25": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/26": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/27": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/28": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/29": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/30": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/31": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/32": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/33": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/34": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/35": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/36": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/37": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/38": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/39": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/40": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/41": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/42": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/43": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/44": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/2/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/2/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/2/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
     }
-  }
+  },
+  "notes": "Festival probíhal 28.–30. 8. 2025 v areálu Kemping Rybníky Opatovce. Archivní program obsahuje úplný seznam účinkujících ze všech tří dnů; band_ids byly doplněny o všechny doložené hudební interprety včetně Degradace. Degradace vystoupila v sobotu 30. 8. 2025 na United Stage v čase 20:00–20:40. Mluvené pořady nejsou vedeny jako kapely; Viktorr je uveden jako afterparty performer a je evidován samostatným profilem."
 }

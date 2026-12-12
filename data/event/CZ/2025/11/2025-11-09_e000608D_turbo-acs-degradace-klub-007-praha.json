@@ -1,0 +1,165 @@
+{
+  "id": "e000608D",
+  "name": "The Turbo A.C.'s / Degradace – Klub 007 Strahov, Praha",
+  "datum_od": "2025-11-09",
+  "datum_do": "2025-11-09",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000006K",
+  "band_ids": [
+    "b000557T",
+    "b000278D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "THE TURBO A.C.´S (usa) & DEGRADACE (cz) - Praha 2025",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/the-turbo-a-c-%C2%B4s-usa-degradace-cz-praha-2025/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 9. 11. 2025 v Klubu 007 Strahov v Praze od 19:00 The Turbo A.C.'s a Degradaci; adresa místa je uvedena jako Chaloupeckého 1915/7."
+    },
+    {
+      "id": "S2",
+      "title": "History",
+      "publisher": "Ladrogang",
+      "url": "https://ladrogang.cz/history/",
+      "accessed_at": "2026-12-12",
+      "type": "venue_history",
+      "notes": "Archiv pořadatele uvádí 9. 11. 2025 v Klubu 007 Strahov The Turbo A.C.'s (USA) a Degradaci (CZ)."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2025-11-09",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum a účinkující potvrzují archiv Darkzin a historie pořadatele Ladrogang."
+    }
+  ],
+  "notes": "Koncert The Turbo A.C.'s a Degradace v Klubu 007 Strahov dne 9. 11. 2025 od 19:00. Darkzin uvádí adresu Chaloupeckého 1915/7; jiné záznamy Klubu 007 uvádějí odlišné číslování/adresní zápis, proto není adresa místa v tomto eventu považována za definitivně vyřešenou.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
