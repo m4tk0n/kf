@@ -1,0 +1,210 @@
+{
+  "id": "e000001V",
+  "name": "Vystoupení Vylízaných palic na festivalu v Henčově",
+  "datum_od": "1985-xx-xx",
+  "datum_do": "1985-xx-xx",
+  "country": "CZ",
+  "city": "Henčov",
+  "venue_id": null,
+  "band_ids": [
+    "b000002V"
+  ],
+  "tour_id": null,
+  "date_claims": [
+    {
+      "date": "1985-09",
+      "precision": "month",
+      "source_ids": [
+        "S4"
+      ],
+      "notes": "FOBIAZINE uvádí září 1985."
+    },
+    {
+      "date": "1985",
+      "precision": "year",
+      "source_ids": [
+        "S5",
+        "S6"
+      ],
+      "notes": "Pamětnické životopisné prameny uvádějí rok 1985; Příběhy našich sousedů výslovně kladou festival do léta 1985. To je v rozporu s přesnějším měsícem září uváděným FOBIAZINE. Přesný měsíc proto zůstává nevyřešen."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S4",
+      "title": "XIII. STOLETÍ – 15 LET BRATRSTVA VLKODLAKA – část 1.",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/2438/xiii--stoleti--15-let-bratrstva-vlkodlaka---cast-1-/",
+      "accessed_at": "2026-12-08",
+      "type": "article",
+      "notes": "Historie HNF a doložení jednorázového vystoupení pod názvem Vylízaný palice v září 1985."
+    },
+    {
+      "id": "S5",
+      "title": "Pavel Štěpán (1967)",
+      "publisher": "Paměť národa / Post Bellum",
+      "url": "https://www.memoryofnations.eu/en/stepan-pavel-20260719-0",
+      "accessed_at": "2026-12-12",
+      "type": "oral_history",
+      "notes": "Aktualizovaný životopis uvádí, že v roce 1985 vznikli HNF po jednorázovém vystoupení Vylízaných palic na festivalu v Henčově; neuvádí přesný měsíc."
+    },
+    {
+      "id": "S6",
+      "title": "Pavel Štěpán – něco jako životopis",
+      "publisher": "Příběhy našich sousedů",
+      "url": "https://www.pribehynasynasousedu.cz/media/Pavel-%C5%A1t%C4%9Bp%C3%A1n-%C5%BEivotopis.pdf",
+      "accessed_at": "2026-12-12",
+      "type": "oral_history_biographical_project",
+      "notes": "Životopis výslovně uvádí festival v Henčově v létě 1985 a vznik jednorázové sestavy Vylízaný palice."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    }
+  }
+}
