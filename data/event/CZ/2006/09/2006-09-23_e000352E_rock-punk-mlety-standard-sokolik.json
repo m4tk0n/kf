@@ -7,7 +7,11 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000135S",
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000612S",
+    "b000605E",
+    "b000801P",
+    "b000604C"
   ],
   "tour_id": null,
   "sources": [
@@ -28,6 +32,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_history",
       "notes": "Retrospektivní vyprávění kapely uvádí, že 23. 9. 2006 šlo o druhý koncert Mletého Standardu. Dřívější první vystoupení popisuje jako prosincovou soutěž amatérských kapel v Sokolíku, ale rok neuvádí. Pro koncert 23. 9. 2006 text uvádí přibližně 250 návštěvníků."
+    },
+    {
+      "id": "S3",
+      "title": "Lineup – koncertní archiv / dobový plakát",
+      "publisher": "Mletý Standard",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive_or_poster",
+      "notes": "Vlastní archiv Mletého Standardu uvádí 23. 9. 2006 v Sokolíku kompletní pětici Mletý Standard, StoneFree, Existenc, Průser doma a Cod Livers. Profil kapely potvrzuje, že šlo o její druhý koncert."
     }
   ],
   "date_claims": [
@@ -90,8 +103,37 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   },
