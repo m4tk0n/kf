@@ -7,8 +7,54 @@
   "city": "Martin",
   "venue_id": "v000043A",
   "band_ids": [
+    "b000012P",
+    "b000008S",
+    "b000209K",
+    "b000021S",
+    "b000243R",
+    "b000208I",
+    "b000804S",
+    "b000191C",
+    "b000080T",
+    "b000805T",
+    "b000164H",
+    "b000371P",
+    "b000349T",
+    "b000806V",
     "b000070A",
-    "b000164H"
+    "b000807F",
+    "b000588J",
+    "b000808H",
+    "b000809S",
+    "b000292D",
+    "b000810P",
+    "b000226V",
+    "b000187B",
+    "b000222S",
+    "b000811D",
+    "b000375S",
+    "b000293C",
+    "b000444A",
+    "b000289Z",
+    "b000310S",
+    "b000242M",
+    "b000250S",
+    "b000231Z",
+    "b000812V",
+    "b000419D",
+    "b000813K",
+    "b000199F",
+    "b000251Z",
+    "b000260G",
+    "b000232Z",
+    "b000814S",
+    "b000268A",
+    "b000412P",
+    "b000815F",
+    "b000816N",
+    "b000817V",
+    "b000279J",
+    "b000818H"
   ],
   "tour_id": null,
   "sources": [
@@ -29,6 +75,15 @@
       "accessed_at": "2026-12-11",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí Underground Fest v Martině 20.–21. 6. 2008 a v line-upu Aqva silentia i Hasiaci prístroj. Potvrzuje festivalový rozsah a účast v programu, nikoli konkrétní den vystoupení."
+    },
+    {
+      "id": "S2",
+      "title": "Underground Fest V – dobový program obou scén",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_festival_program",
+      "notes": "Dobový program festivalu Underground Fest V uvádí 48 konkrétně jmenovaných kapel na dvou scénách 20.–21. 6. 2008 v Martině. Všech 48 jmen bylo spárováno s existujícími záznamy nebo nově založeno. Článek pokračuje výpustkou („HOW?NO!CUC...“) a uvádí další kapely, proto lineup zůstává neúplný a nesmí být označen ok."
     }
   ],
   "date_claims": [
@@ -79,9 +134,296 @@
       ]
     },
     "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/19": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/20": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/21": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/22": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/23": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/24": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/25": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/26": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/27": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/28": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/29": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/30": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/31": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/32": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/33": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/34": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/35": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/36": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/37": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/38": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/39": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/40": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/41": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/42": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/43": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/44": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/45": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/46": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/47": {
+      "verified": true,
+      "source_ids": [
         "S2"
       ]
     }
