@@ -1,0 +1,141 @@
+{
+  "id": "b000636P",
+  "name": "Posádková Hudba Marného Slávy",
+  "genres": [
+    "underground rock",
+    "alternative rock",
+    "progressive rock"
+  ],
+  "country": "CZ",
+  "city": "Vsetín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Vsetínská undergroundová skupina založená na jaře 1985. Propojovala progresivní rock, underground a valašské folklorní vlivy; vystupovala převážně na neoficiálních akcích. V dobových pramenech se její název zkracuje také na „Posádková hudba“.",
+  "rok-od": 1985,
+  "rok-do": null,
+  "prvni koncert": "léto 1985, Bystřička",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Posádková Hudba Marného Slávy",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2647-posadkova-hudba-marneho-slavy/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Potvrzuje vsetínský původ, vznik na jaře 1985, sestavu, undergroundové zaměření a historii skupiny."
+    },
+    {
+      "id": "S2",
+      "title": "Posádková hudba Marného Slávy",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=1332-Posadkova-hudba-Marneho-Slavy&lang=CZ",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Nezávisle potvrzuje aktivitu od roku 1985, Vsetín a členy původní sestavy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
