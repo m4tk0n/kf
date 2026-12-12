@@ -1,0 +1,67 @@
+{
+  "id": "e000581D",
+  "name": "Plexis / Degradace / Apple Juice – Barrák Music Club, Ostrava",
+  "datum_od": "2012-11-02",
+  "datum_do": "2012-11-02",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000140B",
+  "band_ids": [
+    "b000012P",
+    "b000278D",
+    "b000444A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mighty Fine 10/2012 – koncertní program Barrák Music Club",
+      "publisher": "Mighty Sounds / Mighty Fine",
+      "url": "https://mightysounds.cz/documents/freezine/freezine_pdf0041.pdf#page=26",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_magazine_concert_listing",
+      "notes": "Dobový programový přehled v čísle 10/2012 uvádí u Barrák Music Club v Ostravě na pátek 2. 11. punkrockový koncert PLEXIS, DEGRADACE a APPLE JUICE."
+    },
+    {
+      "id": "S2",
+      "title": "Plexis – koncertní archiv",
+      "publisher": "Plexis",
+      "url": "https://plexis.ic.cz/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní přehled Plexis řadí do odehraných koncertů roku 2012 položku 2. 11. Ostrava, Barrák, s Degradací jako spoluúčinkující kapelou. Oddělená dobová novinka z 28. 10. 2012 uvádí plánovaný koncert; položka v koncertním archivu je retrospektivní."
+    },
+    {
+      "id": "S3",
+      "title": "Historie 2013 – Barrák Music Club",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/historie/2013",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_page",
+      "notes": "Oficiální stránka klubu potvrzuje identitu Barrák Music Club a adresu Fügnerova 595/1, 702 00 Ostrava."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2012-11-02",
+      "precision": "day",
+      "source_ids": ["S1", "S2"],
+      "notes": "Datum je uvedeno v dobovém čísle Mighty Fine 10/2012 a v oficiálním koncertním archivu Plexis."
+    }
+  ],
+  "notes": "Dobový koncertní program uvádí Plexis, Degradace a Apple Juice. Retrospektivní archiv Plexis dokládá koncert jako odehranou položku.",
+  "field_verification": {
+    "/id": {"verified": true, "source_ids": []},
+    "/name": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/datum_od": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/datum_do": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/country": {"verified": true, "source_ids": ["S1", "S3"]},
+    "/city": {"verified": true, "source_ids": ["S1", "S3"]},
+    "/venue_id": {"verified": true, "source_ids": ["S1", "S3"]},
+    "/band_ids": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/tour_id": {"verified": false, "source_ids": []},
+    "/sources": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
+    "/date_claims": {"verified": true, "source_ids": ["S1", "S2"]},
+    "/notes": {"verified": true, "source_ids": ["S1", "S2"]}
+  }
+}
