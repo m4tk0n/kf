@@ -1,0 +1,67 @@
+{
+  "id": "v000253M",
+  "name": "RC Mlejn",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": "Kovářova",
+    "number": "1615/4"
+  },
+  "description": "Rockový klub RC Mlejn v Kulturním domě Mlejn ve Stodůlkách, Praha 13. Městské zdroje potvrzují historii místa od roku 1988 a adresu Kovářova 1615/4; archiv MHD uvádí koncert 30. 8. 2002.",
+  "urls": {
+    "facebook": null,
+    "web": "https://mlejn.cz/"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MHD – Kdy a kde",
+      "publisher": "MHD",
+      "url": "https://www.mhd.nu/kdy-a-kde.html",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Uvádí 30. 8. 2002, Praha, RC Mlejn."
+    },
+    {
+      "id": "S2",
+      "title": "Historie KD Mlejn",
+      "publisher": "Městská část Praha 13",
+      "url": "https://www.ipraha13.cz/pripominame-si-15-let-od-velke-rekonstrukce-mlejna",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_history",
+      "notes": "Potvrzuje historii kulturního domu Mlejn na Kovářově ulici od roku 1988; rekonstrukce proběhla 2009–2010."
+    },
+    {
+      "id": "S3",
+      "title": "Kulturní dům Mlejn – adresa",
+      "publisher": "Městská část Praha 13",
+      "url": "https://www.ipraha13.cz/firma/kulturni-dum-mlejn",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_profile",
+      "notes": "Uvádí adresu Kovářova 1615/4, 155 00 Praha 13-Stodůlky."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
