@@ -1,0 +1,133 @@
+{
+  "id": "b000955F",
+  "name": "Family Friend",
+  "genres": [
+    "indie rock"
+  ],
+  "country": "SK",
+  "city": "Trnava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská čtyřčlenná indie-rocková kapela z Trnavy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Family Friend – profil interpreta",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/interpreti/family-friend/1718130",
+      "accessed_at": "2026-12-12",
+      "type": "artist_page",
+      "notes": "Uvádí slovenský původ a účast na Fest Fajný Festu 2024."
+    },
+    {
+      "id": "S2",
+      "title": "Debutový album kapely Family Friend",
+      "publisher": "StartLab",
+      "url": "https://www.startlab.sk/projekty/2211-debutovy-album-kapely-family-friend",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Popisuje Family Friend jako čtyřčlennou indie-rockovou kapelu z Trnavy."
+    },
+    {
+      "id": "S3",
+      "title": "Fest Fajný Fest 2024",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/fest-fajny-fest-2024/ezlwlsh/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Uvádí Family Friend v line-upu festivalu s punkovými kapelami."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
