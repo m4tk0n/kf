@@ -7,7 +7,9 @@
   "city": "Bratislava",
   "venue_id": "v000031D",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000154A",
+    "b000647D"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1987-06-25, Bratislava, DK Vajnorská. Hudobný festival; hosté Agenda a Dereš."
+    },
+    {
+      "id": "S2",
+      "title": "Ověření doplněných účinkujících",
+      "publisher": "Zóna A – oficiální koncertní archiv / ověřená historie kapely",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_archive",
+      "notes": "Doplněni hosté Agenda (`b000154A`) a Dereš (`b000647D`); profil Dereš založen podle oficiální historie skupiny."
     }
   ],
   "date_claims": [
@@ -75,13 +86,15 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -128,6 +141,20 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
