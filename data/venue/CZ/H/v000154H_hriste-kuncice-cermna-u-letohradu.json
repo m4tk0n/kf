@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání koncertu Aqva Silentia doložené archivem koncertů Totálního nasazení; přesná adresa zatím neověřena.",
+  "description": "Fotbalové hřiště v Kunčicích u Letohradu, kde se konal Kunčický Kravál. Konkrétní třetí ročník dokládá dobový report Němé barikády; archiv Totálního nasazení uvádí 8. 8. 2003 open-air Kravál fest No. 3 na hřišti Kunčice. Přesná adresa není doložena.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,19 +21,30 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv koncertů Totálního nasazení retrospektivně uvádí účast Aqva Silentia na daném koncertě. Uvedené další kapely jsou převzaty pouze tam, kde je archiv výslovně jmenuje."
+    },
+    {
+      "id": "S2",
+      "title": "Report z třetího Kunčického Kraválu",
+      "publisher": "Němá barikáda / Czechcore",
+      "url": "https://nemabarikada.czechcore.cz/archiv3.html",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_event_report",
+      "notes": "Dobový report výslovně popisuje třetí ročník festivalu na fotbalovém hřišti v Kunčicích."
     }
   ],
   "field_verification": {
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/address": {
