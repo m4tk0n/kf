@@ -1,6 +1,6 @@
 {
   "id": "e000287K",
-  "name": "Koncert Načo Názov – Trnavá hora",
+  "name": "Sitňan Fest vol. 2 – Trnavá hora",
   "datum_od": "2008-08-09",
   "datum_do": "2008-08-09",
   "country": "SK",
@@ -36,13 +36,13 @@
       "notes": "Archivní přehled koncertů Načo Názov a sestav účinkujících v roce 2008."
     },
     {
-      "id": "S2",
-      "title": "Sitňan Fest vol. 2 – lineup",
-      "publisher": "Punkgen.sk; Bandzone.cz – Agáta",
-      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "id": "S62",
+      "title": "Agáta – oficiální koncertní archiv",
+      "publisher": "Bandzone – Agáta",
+      "url": "https://bandzone.cz/agata?at=info",
       "accessed_at": "2026-12-12",
-      "type": "contemporary_festival_program",
-      "notes": "Punkgen uvádí 9. 8. 2008 v Trnavé Hoře kompletních 15 kapel: Houba, Punk Floid, Sakumprásk, Načo Názov, Hospital Bukra, Editor, Tri Groše, Punkreas, Sitňan, ŠHT, PPS, Grobiani, Agáta, Definičný Obor a Skapela. Bandzone archiv Agáta potvrzuje účast na Sitňan Festu vol. 2 a jmenuje část sestavy. Neexistující ID b000294P bylo nahrazeno existujícím záznamem Punk Floid b000371P."
+      "type": "official_band_concert_archive",
+      "notes": "Koncertní archiv kapely Agáta uvádí 9. 8. 2008 v Trnavé Hoře účast na Sitňan Festu vol. 2 a jmenuje část sestavy: Houba, Punk Floid, Načo Názov a Tri Groše; výpustka naznačuje další účinkující. Potvrzuje také účast samotné Agáty jako účinkující kapely."
     }
   ],
   "date_claims": [
@@ -50,9 +50,10 @@
       "date": "2008-08-09",
       "precision": "day",
       "source_ids": [
-        "S61"
+        "S61",
+        "S62"
       ],
-      "notes": "PUNKGEN uvádí patnáct kapel včetně Načo Názov na akci v Trnavé hoře; konkrétní klub či areál není uveden."
+      "notes": "PUNKGEN potvrzuje 9. 8. 2008 a úplný seznam 15 jmenovaných kapel v Trnavé Hoře; koncertní archiv Agáty nezávisle potvrzuje účast kapely Agáta na Sitňan Festu vol. 2 a část sestavy."
     }
   ],
   "field_verification": {
@@ -63,7 +64,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S62"
       ]
     },
     "/datum_od": {
@@ -99,7 +101,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S62"
       ]
     },
     "/tour_id": {
@@ -119,91 +122,92 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/6": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/7": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/8": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/9": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/10": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/11": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/12": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S62"
       ]
     },
     "/band_ids/13": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/band_ids/14": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61"
       ]
     },
     "/date_claims/0/date": {
