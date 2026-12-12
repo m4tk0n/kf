@@ -4,10 +4,10 @@
   "country": "SK",
   "city": "Martin",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Zámocká",
+    "number": "5362/28"
   },
-  "description": "Koncertní místo uvedené v koncertním archivu Degradace pro rok 2017 jako místo vystoupení v Martin. Přesná adresa nebyla v použitém prameni ověřena.",
+  "description": "Hudební klub v Martině na adrese Zámocká 5362/28. Koncertní archiv Degradace a PUNKGEN zde dokládají koncert 10. 11. 2017 s Degradací, The Zsa Zsa Gabor's a Beautiful Bastards.",
   "urls": {
     "web": null,
     "facebook": null
@@ -15,12 +15,30 @@
   "sources": [
     {
       "id": "S1",
+      "title": "PUNKGEN – koncerty 2017",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2017",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí 10. 11. 2017, 20:00, Martin @ Včelín, Degradace, Zsa Zsa Gabor's a Beautiful Bastards."
+    },
+    {
+      "id": "S2",
       "title": "Degradace – archiv koncertů 2017",
       "publisher": "Bandzone",
       "url": "https://bandzone.cz/degradace?at=gig&gy=2017",
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
-      "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 21. 10. Ostrava/Barrák, 10. 11. Martin/Včelín music bar, 17. 11. Jablunkov/Southock Rock Café, 18. 11. Frenštát pod Radhoštěm/Lubina, 8. 12. St. Pölten/Frei.Raum a 9. 12. Vídeň/Weberknecht, včetně dalších účinkujících."
+      "notes": "Uvádí 10. 11. 2017 Martin/Včelín music bar."
+    },
+    {
+      "id": "S3",
+      "title": "Seznam klubů – seed data",
+      "publisher": "K&F repository",
+      "url": "https://github.com/m4tk0n/kf/blob/main/install/sql/seed/50_venues.sql",
+      "accessed_at": "2026-12-12",
+      "type": "repository_seed_data",
+      "notes": "Datový seed uvádí Včelín Music Bar, Martin, Slovensko, adresa Zámocká 5362/28."
     }
   ],
   "field_verification": {
@@ -31,82 +49,64 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
       "verified": false,
       "source_ids": []
     },
-    "/urls/web": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
-    },
     "/sources": {
       "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/id": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/title": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/publisher": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/url": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/accessed_at": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/type": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0/notes": {
-      "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     }
   }
 }
