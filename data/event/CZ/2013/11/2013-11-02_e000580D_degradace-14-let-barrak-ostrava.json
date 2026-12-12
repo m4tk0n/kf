@@ -1,0 +1,77 @@
+{
+  "id": "e000580D",
+  "name": "Degradace slaví 14 let – Plexis / N.V.Ú. / Apple Juice",
+  "datum_od": "2013-11-02",
+  "datum_do": "2013-11-02",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000140B",
+  "band_ids": [
+    "b000278D",
+    "b000012P",
+    "b000134N",
+    "b000444A"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "DEGRADACE slaví 14 let a slibuje nový videoklip!",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=16469",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Dobová pozvánka uvádí narozeninový koncert Degradace 2. 11. 2013 v domovském klubu Barrák a hosty Plexis, N.V.Ú. a Apple Juice. Uvádí začátek ve 20:00 a premiéru nového videoklipu."
+    },
+    {
+      "id": "S2",
+      "title": "Frontman kapely Degradace: Smáli se nám, že máme rádi Rolling Stones",
+      "publisher": "Ostravan.cz",
+      "url": "https://www.ostravan.cz/7348/frontman-kapely-degradace-smali-se-nam-ze-mame-radi-rolling-stones/",
+      "accessed_at": "2026-12-12",
+      "type": "interview",
+      "notes": "Rozhovor z 30. 10. 2013 potvrzuje plánovaný sobotní výroční koncert 2. 11. v ostravském klubu Barrák a uvádí hosty Plexis, N.V.Ú. a Apple Juice."
+    },
+    {
+      "id": "S3",
+      "title": "Pozvánka na koncert Degradace, Plexis, N.V.Ú., Apple Juice – Barrák",
+      "publisher": "Hudební Svět / Barrák",
+      "url": "https://www.youtube.com/watch?v=oY8BTwF2eic",
+      "accessed_at": "2026-12-12",
+      "type": "official_club_video",
+      "notes": "Retrospektivní video zveřejněné kanálem Hudební Svět uvádí, že se výroční koncert uskutečnil 2. 11. 2013 v klubu Barrák a že kromě Degradace vystoupili Plexis, N.V.Ú. a Apple Juice."
+    },
+    {
+      "id": "S4",
+      "title": "Historie 2013 – Barrák Music Club",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/historie/2013",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_page",
+      "notes": "Oficiální stránka klubu potvrzuje identitu Barrák Music Club a adresu Fügnerova 595/1, 702 00 Ostrava."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2013-11-02",
+      "precision": "day",
+      "source_ids": ["S1", "S2", "S3"],
+      "notes": "Datum uvádí dobová pozvánka i rozhovor; retrospektivní video klubu potvrzuje konání akce."
+    }
+  ],
+  "notes": "Retrospektivní video klubového kanálu potvrzuje uskutečnění akce. Dobové pozvánky uvádějí začátek ve 20:00. Všechny čtyři kapely jsou doloženy v dobové pozvánce a klubovém videu.",
+  "field_verification": {
+    "/id": {"verified": true, "source_ids": []},
+    "/name": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
+    "/datum_od": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
+    "/datum_do": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
+    "/country": {"verified": true, "source_ids": ["S2", "S4"]},
+    "/city": {"verified": true, "source_ids": ["S2", "S4"]},
+    "/venue_id": {"verified": true, "source_ids": ["S1", "S2", "S4"]},
+    "/band_ids": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
+    "/tour_id": {"verified": false, "source_ids": []},
+    "/sources": {"verified": true, "source_ids": ["S1", "S2", "S3", "S4"]},
+    "/date_claims": {"verified": true, "source_ids": ["S1", "S2", "S3"]},
+    "/notes": {"verified": true, "source_ids": ["S1", "S2", "S3"]}
+  }
+}
