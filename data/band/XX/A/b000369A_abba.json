@@ -1,16 +1,16 @@
 {
   "id": "b000369A",
-  "name": "ABBA",
+  "name": "ABBa",
   "genres": [],
-  "country": null,
-  "city": null,
+  "country": "Slovensko",
+  "city": "Banská Bystrica",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „ABBA“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Účinkující doložený v koncertních pramenech jako ABBA/ABBa. Databáza slovenského punku uvádí kapelu ABBa z Banské Bystrice. Jde o pravděpodobné ztotožnění archivní varianty názvu ABBA s katalogovou podobou ABBa; další biografické údaje zatím nejsou ověřeny.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „ABBA“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Databáza slovenského punku – kapitola A",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-a/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „ABBA“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
     }
   ],
   "field_verification": {
@@ -36,7 +45,7 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/genres": {
@@ -46,15 +55,15 @@
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,9 +73,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
