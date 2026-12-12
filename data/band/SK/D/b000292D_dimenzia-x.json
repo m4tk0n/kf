@@ -13,13 +13,29 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
+  "description": "Bratislavská punková kapela založená v roce 1991. Profil Bandzone uvádí původní sestavu Boris Gregor (bicí), Rastislav Druska (basa), Vladimír Bis (kytara) a Marián Petráš (zpěv); pozdější sestavy zahrnovaly mimo jiné Ľuba Štovčíka, Miša Čurgaliho a Jara Weisse. Kapela vydala alba Nik nie je bez viny (1998), Človek človeku vlkom (2009) a cul-de-sac (2024).",
   "rok-od": 1991,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Nik nie je bez viny",
+      "year": 1998,
+      "type": "album"
+    },
+    {
+      "title": "Človek človeku vlkom",
+      "year": 2009,
+      "type": "album"
+    },
+    {
+      "title": "cul-de-sac",
+      "year": 2024,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S61",
@@ -88,7 +104,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -119,8 +135,10 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
