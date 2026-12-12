@@ -53,7 +53,7 @@
       "source_ids": [
         "S49"
       ],
-      "notes": "Festivaly.eu uvádí interval 24. 8. 2024 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Darkzin a oficiální koncertní archiv Performed potvrzují datum 24. 8. 2024 a kompletní osmici účinkujících."
     }
   ],
   "field_verification": {
@@ -68,15 +68,17 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/country": {
@@ -105,21 +107,21 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": [
-        "S49"
-      ]
+      "verified": true,
+      "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims/0/date": {
@@ -149,43 +151,50 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/6": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/7": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     }
   }
