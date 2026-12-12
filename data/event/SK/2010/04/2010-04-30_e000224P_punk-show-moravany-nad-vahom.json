@@ -21,16 +21,7 @@
       "url": "https://www.szene1.at/event/punk_show_kulturny_dom_moravany_nad_vahom_30-4-2010-eid252278",
       "accessed_at": "2026-12-09",
       "type": "event_listing",
-      "notes": "Archivní pozvánka uvádí 30. 4. 2010 od 19:00 v kulturním domě v Moravanech nad Váhom; Načo Názov, Začiatok Konca, Punkreas a Odpad."
-    },
-    {
-      "id": "S2",
-      "title": "Punk Show – Moravany nad Váhom, 30. 4. 2010",
-      "publisher": "Szene1.at / SIGI agency",
-      "url": "https://www.szene1.at/event/punk_show_kulturny_dom_moravany_nad_vahom_30-4-2010-eid252278",
-      "accessed_at": "2026-12-12",
-      "type": "contemporary_event_listing",
-      "notes": "Dobová pozvánka pořadatele uvádí přesně čtyři kapely: Načo Názov, Začiatok Konca, Punkreas a Odpad. Potvrzuje 30. 4. 2010 od 19:00 ve velkém sále kulturního domu v Moravanech nad Váhom; všechny čtyři odpovídají band_ids."
+      "notes": "Archivní pozvánka pořadatele SIGI agency uvádí 30. 4. 2010 v 19:00 ve velkém sále kulturního domu v Moravanech nad Váhom čtyři kapely: Načo Názov, Začiatok Konca, Punkreas a Odpad. Záhlaví stránky Szene1.at uvádí 21:00, ale text pozvánky pořadatele 19:00; časový rozpor je ponechán v date_claims."
     }
   ],
   "date_claims": [
@@ -55,13 +46,13 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S53"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S53"
       ]
@@ -87,7 +78,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S53"
       ]
     },
     "/tour_id": {
@@ -95,7 +86,7 @@
       "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S53"
       ]
@@ -103,25 +94,25 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S53"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S53"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S53"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S53"
       ]
     },
     "/date_claims/0/date": {
