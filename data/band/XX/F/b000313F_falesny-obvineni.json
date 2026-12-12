@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN: 8. 12. 2012 v Kocka rock pubu, Martin. Původ, sestava a diskografie zatím nejsou ověřeny.",
+  "description": "Kapela doložená v koncertním archivu PUNKGEN: 8. 12. 2012 v Kocka rock pubu, Martin. Původ, sestava a diskografie zatím nejsou ověřeny. Existuje možná shoda názvu s kladenskou punkrockovou kapelou založenou v roce 2003, ale totožnost s účinkujícím v Martině není potvrzena.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí kapelu Falešný Obvinění v programu 8. 12. 2012 v Kocka rock pubu, Martin."
+    },
+    {
+      "id": "S75",
+      "title": "Falešný Obvinění – profil kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=13005",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Punk.cz popisuje kapelu Falešný Obvinění z Kladna, založenou 2003, punk-rock. Není zatím doloženo, že jde o totožnou kapelu jako účinkující stejného jména uvedená v PUNKGEN 8. 12. 2012 v Martině; proto nebyla země ani město profilu doplněna."
     }
   ],
   "field_verification": {
@@ -45,11 +54,17 @@
     },
     "/country": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S74",
+        "S75"
+      ]
     },
     "/city": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S74",
+        "S75"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -88,7 +103,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S74"
+        "S74",
+        "S75"
       ]
     }
   }
