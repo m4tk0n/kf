@@ -633,3 +633,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Nezávislé koncertní archivy kapel Mizar, Sakumprásk a X-Core potvrzují Branišovice a datum 24. 7. 2010; festival je uváděn jako Nezávislý festival XIV. / Branišovice Fest (https://bandzone.cz/mizar?at=info; https://bandzone.cz/sakumprask?at=gig&gy=2010; https://bandzone.cz/xcore?at=gig&gy=2010).
 - Opraveno ověření `datum_od`, `datum_do` a `date_claims`, které bylo chybně ponecháno jako neověřené. Čas 13:00 z archivu PUNKGEN je čas uvedený u festivalové položky, nikoli doložený čas setu Načo Názov.
 - `venue_id` zůstává `null`: prameny potvrzují obec Branišovice a festival, nikoli bezpečně identifikovaný konkrétní areál/venue profil. Úplnost lineupů je potvrzena pro 14 jmenovaných kapel; další samostatná kontrola venue zůstává otevřená.
+
+
+### Revize eventu e000229K – Kompas, Zlaté Moravce (27. 8. 2010)
+
+- PUNKGEN uvádí čtyři konkrétní kapely: Pants of fire (`b000214P`), Načo Názov (`b000069N`), Vandali (`b000226V`) a Bačova fujara (`b000187B`), ale seznam končí výpustkou `..`; archiv tedy výslovně naznačuje další účinkující, jejichž jména nejsou uvedena (https://punkgen.sk/koncerty.php?year=2010).
+- Datum, město, venue Kompas a čtyři jmenované kapely zůstávají doložené. `band_ids` obsahují všechny čtyři jmenované kapely, ale úplnost lineupů není prokázána. Opraveny zdrojové poznámky a příznak `/band_ids` na neověřenou úplnost; z `event_oprava.json` odstraněno chybné `ok`.
