@@ -7,7 +7,8 @@
   "city": "Louny",
   "venue_id": null,
   "band_ids": [
-    "b000341S"
+    "b000341S",
+    "b000597B"
   ],
   "tour_id": null,
   "sources": [
@@ -31,7 +32,7 @@
       "notes": "Datum a místo podle koncertního archivu nebo dobového oznámení."
     }
   ],
-  "notes": "Line-up z archivu kapely Legalizace; Barruth zatím nemá ověřené katalogové ID. Venue zatím není propojeno s katalogovým ID.",
+  "notes": "Line-up z archivu kapely Legalizace; Barruth zatím nemá ověřené katalogové ID. Venue zatím není propojeno s katalogovým ID. Doplněny další identifikované kapely a jejich katalogová ID podle samostatných kapelních profilů; zbývající účinkující vyžadují další ověření identity.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -94,6 +95,12 @@
       ]
     },
     "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1"
