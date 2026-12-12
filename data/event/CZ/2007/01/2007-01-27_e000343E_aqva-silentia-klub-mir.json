@@ -7,7 +7,11 @@
   "city": "Uherské Hradiště",
   "venue_id": "v000113M",
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000111Z",
+    "b000208I",
+    "b000792N",
+    "b000250S"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +23,15 @@
       "accessed_at": "2026-12-11",
       "type": "concert_archive",
       "notes": "Ročníkový koncertní přehled uvádí danou akci jako položku programu. Stránka sama o sobě nedokládá následným reportem, že se koncert skutečně uskutečnil; evidováno jako archivní stopa vyžadující další potvrzení. Položka uvádí Zeměžluč, Aqua Silentia, Ilegality, Ne!budeme a Street Spirit. Název kapely je zapsán jako „Aqua silentia“, což je pravděpodobná pravopisná varianta Aqva Silentia."
+    },
+    {
+      "id": "S2",
+      "title": "Lineup – koncertní archiv / dobový plakát",
+      "publisher": "Punkgen",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive_or_poster",
+      "notes": "Punkgen 2007 uvádí v klubu Mír line-up Zeměžluč, Aqua Silentia (varianta názvu Aqva Silentia), Ilegality, Ne!budeme a Street Spirit. Jde o programový archivní záznam bez následného reportu; kapely jsou doloženy jako plánovaný lineup, uskutečnění akce zůstává nepotvrzené."
     }
   ],
   "date_claims": [
@@ -51,9 +64,39 @@
       ]
     },
     "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
