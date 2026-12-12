@@ -83,3 +83,7 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000141K` – lineup Zóna A (`b000022Z`), Tři sestry (`b000013T`), Šanov 1 (`b000008S`), Aku-Aku (`b000109A`) a Rozmazané děti (`b000145R`) ověřen. Založen profil Sokolovna – Lázně Bohdaneč (`v000223S`), doložený popiskem fotografie Paměti národa, historickým popisem čp. 262 a oficiálním profilem Sokola; event propojen s venue a označen `ok`.
 - `e000142K` – lineup Zóna A (`b000022Z`) a Progres 2 (`b000139P`) je již správně uložen podle oficiálního archivu Zóny A. V `event_oprava.json` označeno `ok`.
 
+
+- `e000143K` – září 1989, DK Trnávka, Bratislava; archiv uvádí diskotéku a Zónu A (`b000022Z`), venue `v000064D` existuje a vazby jsou úplné; označeno `ok`.
+- `e000144K` – Slovrock, Dom ROH, Bratislava (27. 11. 1988); ověřeni Zóna A (`b000022Z`), Bez ladu a skladu (`b000119B`), Vidiek (`b000121V`), Marián Varga (`b000646M`) a Chór vážskych muzikantov / CHVM (`b000120C`); všechny profily i venue `v000065D` existují; označeno `ok`.
+- `e000145K` – DK Nivy, Bratislava (19. 9. 1988); lineup Zóna A (`b000022Z`) a Synkopy (`b000138S`) je doložen oficiálním archivem Zóny A, venue `v000066D` existuje; označeno `ok`.
