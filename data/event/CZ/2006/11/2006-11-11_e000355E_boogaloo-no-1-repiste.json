@@ -7,7 +7,12 @@
   "city": "Řepiště",
   "venue_id": null,
   "band_ids": [
-    "b000334M"
+    "b000861F",
+    "b000618Z",
+    "b000277C",
+    "b000862M",
+    "b000334M",
+    "b000863N"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +24,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Retrospektivní vlastní archiv kapely uvádí konkrétní datum, název akce, místo a spoluúčinkující. Záznam je formulován jako uskutečněná účast kapely. Line-up dle archivu: Fecal Matters, Zatracená generace, Crooked Beats, Myšlenková Křeč, Mletý Standard, Nirvana revival. Místo je uvedeno pouze jako U Máně, Řepiště, bez potvrzené přesné adresy historického sálu."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard – oficiální archiv",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Mletého Standardu uvádí kompletní šestici Fecal Matters, Zatracená generace, The Crooked Beats, Myšlenková Křeč, Mletý Standard a Nirvana revival."
     }
   ],
   "date_claims": [
@@ -73,7 +87,43 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
