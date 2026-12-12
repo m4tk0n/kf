@@ -1,0 +1,189 @@
+{
+  "id": "e000585D",
+  "name": "Brněnecfest XIV – Punkovej klystýr po čtrnácté",
+  "datum_od": "2013-06-29",
+  "datum_do": "2013-06-29",
+  "country": "CZ",
+  "city": "Brněnec",
+  "venue_id": "v000189A",
+  "time_start": "09:30",
+  "band_ids": [
+    "b000067E",
+    "b000021S",
+    "b000134N",
+    "b000012P",
+    "b000023S",
+    "b000254H",
+    "b000111Z",
+    "b000371P",
+    "b000072V",
+    "b000341S",
+    "b000213O",
+    "b000278D",
+    "b000453C",
+    "b000314W",
+    "b000454I",
+    "b000455V",
+    "b000456D",
+    "b000457A",
+    "b000458M"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2013",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2013",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 29. 6. 2013 v 9:30 Brněnec u Svitav, areál hasičského zboru za teplárňou, a program 19 kapel včetně Degradace."
+    },
+    {
+      "id": "S2",
+      "title": "Brněnecfest XIV – Punkovej klystýr",
+      "publisher": "Brněnecfest / PUNKGEN",
+      "url": "https://punkgen.sk/plagaty/brnenec14.jpg",
+      "accessed_at": "2026-12-12",
+      "type": "festival_poster",
+      "notes": "Plakát potvrzuje název Brněnecfest XIV, datum 29. 6. 2013, Brněnec u Svitav, začátek od 9:30, místo areál hasičského hřiště za teplárnou a kompletní výčet 19 účinkujících včetně Degradace."
+    },
+    {
+      "id": "S3",
+      "title": "BRNĚNECFEST 2013 aneb PUNKOVEJ KLYSTÝR po čtrnácté",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=15544",
+      "accessed_at": "2026-12-12",
+      "type": "festival_announcement",
+      "notes": "Článek je nadepsán rokem 2013 a potvrzuje festival Brněnecfest XIV. V těle však chybně uvádí 29. 6. 2012 a programové dny 28.–29. 6. 2012; tento rozpor je zachován a jeho časy nejsou přenášeny do ročníku 2013."
+    },
+    {
+      "id": "S4",
+      "title": "Mentálně narušená moucha – odehrané koncerty",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/mentalnenarusenamoucha?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Koncertní archiv kapely výslovně uvádí 29. 6. 2013 Brněnec, areál – Brněnec fest XIV; potvrzuje, že se akce uskutečnila a že na ní hrála MNM (Mentálně narušená moucha)."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2013-06-29",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "notes": "Datum potvrzuje plakát, PUNKGEN archiv a odehraný koncert v oficiálním archivu MNM."
+    },
+    {
+      "date": "2012-06-29",
+      "precision": "day",
+      "source_ids": [
+        "S3"
+      ],
+      "notes": "Punk.cz článek nadepsaný rokem 2013 má v těle chybný rok 2012 a uvádí program 28.–29. 6. 2012. Pravděpodobně jde o neaktualizovanou část textu; nepřebíjí shodné datum 2013 na plakátu a v PUNKGEN archivu."
+    }
+  ],
+  "notes": "Brněnecfest XIV je doložen jako odehraný koncertní festival; oficiální koncertní archiv MNM uvádí Brněnec fest XIV dne 29. 6. 2013. Plakát a PUNKGEN uvádějí 19 účinkujících. Článek Punk.cz má v těle rozporný rok 2012, přestože titulek a datum publikace odpovídají ročníku 2013; rozpor je zachován. Programové časy z této stránky nejsou přisuzovány roku 2013.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
