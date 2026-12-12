@@ -1,0 +1,155 @@
+{
+  "id": "b000789N",
+  "name": "Nazareth",
+  "genres": [
+    "hard rock"
+  ],
+  "country": "Spojené království",
+  "city": "Dunfermline",
+  "urls": {
+    "web": "https://nazareth.band/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/nazarethofficial/",
+    "spotify": null
+  },
+  "description": "Skotská hardrocková skupina založená v roce 1968 v Dunfermline. Mezinárodní úspěch získala v 70. letech; pokračuje v koncertní činnosti.",
+  "rok-od": 1968,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Nazareth – History",
+      "publisher": "Nazareth – official website",
+      "url": "https://www.nazarethband.com/history/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Oficiální historie uvádí vznik skupiny v Dunfermline ve Skotsku v roce 1968 a její hardrockový profil."
+    },
+    {
+      "id": "S2",
+      "title": "Nazareth – artist entry",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/88f219d8-4140-4191-af4b-de81c7c587c4",
+      "accessed_at": "2026-12-12",
+      "type": "music_database",
+      "notes": "Databázový záznam potvrzuje skupinu, vznik v roce 1968 a místo vzniku Dunfermline, Fife, Scotland."
+    },
+    {
+      "id": "S3",
+      "title": "Nazareth – official website",
+      "publisher": "Nazareth",
+      "url": "https://nazareth.band/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Oficiální web současné kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
