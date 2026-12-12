@@ -1,0 +1,148 @@
+{
+  "id": "b000238C",
+  "name": "Criminal Collection",
+  "genres": [
+    "punk rock",
+    "pop punk"
+  ],
+  "country": "Česko",
+  "city": "Vsetín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punk-rocková/pop-punková kapela Criminal Collection z Vsetína. Městský zpravodaj Frýdku-Místku uvádí kapelu pod rozděleným zápisem „Criminal Colecti-on“ na koncertě ve Stounu 1. 5. 2009; další dobové profily potvrzují variantu názvu Criminal Collection/Colection, původ ve Vsetíně a melodický punk. Mighty Sounds uvádí vznik v roce 2004 a album Something To Live For.",
+  "rok-od": 2004,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S58",
+      "title": "Zpravodaj Rady města Frýdku-Místku – duben 2009, program klubu Stoun",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-4-2009.pdf#page=15",
+      "accessed_at": "2026-12-09",
+      "type": "venue_program",
+      "notes": "Městský zpravodaj uvádí program Hudebního klubu Stoun na 1. 5. 2009: Punkrock Night, Madfalls, NSOS, Criminal Colecti-on a Načo Názov (SK). Uvádí adresu Jiřího z Poděbrad 3109 a začátek koncertů ve 21:00."
+    },
+    {
+      "id": "S2",
+      "title": "Criminal Collection – profil kapely",
+      "publisher": "Mighty Sounds",
+      "url": "https://www.mightysounds.cz/en/kapela/criminal-collection",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí název Criminal Collection, žánry punkrock/punk, vznik v roce 2004 a zemi Czech Republic; text popisuje kapelu jako partu ze Vsetínského Bronxu."
+    },
+    {
+      "id": "S3",
+      "title": "Criminal Colection – koncertní profil Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/14234-martin-base-music-club-plus-minus-criminal-collection-cz",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Koncertní záznam z 29. 4. 2011 označuje Criminal Colection jako pop-punk / Vsetín a uvádí ji jako českou kapelu."
+    },
+    {
+      "id": "S4",
+      "title": "Criminal Collection – zprávy a profil kapely",
+      "publisher": "i-klik.cz",
+      "url": "https://i-klik.cz/tag/criminal-colection/",
+      "accessed_at": "2026-12-12",
+      "type": "band_news",
+      "notes": "Články označují kapelu jako vsetínskou punk-rockovou/pop-punkovou skupinu a používají variantu názvu Criminal Colection."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    }
+  }
+}
