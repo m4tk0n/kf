@@ -7,7 +7,9 @@
   "city": "Banská Bystrica",
   "venue_id": null,
   "band_ids": [
-    "b000069N"
+    "b000069N",
+    "b000290S",
+    "b000209K"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +21,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv ŠHT uvádí 7. 7. 2017 Urpín Fest v Banské Bystrici a lineup Total Chaos, E!E, Resistance 77, Acidez, Konflikt a Punk Floid. Vlastní účast ŠHT vyplývá z umístění akce v jeho koncertní chronologii."
     }
   ],
   "date_claims": [
@@ -73,7 +84,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -116,6 +128,13 @@
       "verified": true,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S49",
+        "S2"
       ]
     }
   }
