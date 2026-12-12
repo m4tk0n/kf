@@ -1,0 +1,107 @@
+{
+  "id": "v000218N",
+  "name": "Flohmarkt am Naschmarkt",
+  "country": "AT",
+  "city": "Wien",
+  "address": {
+    "street": "Linke Wienzeile",
+    "number": null
+  },
+  "description": "Vídeňské tržiště s bleším trhem u Naschmarktu v oblasti Kettenbrückengasse. Historický obrazový záznam zachycuje bleší trh na Naschmarktu kolem roku 1990; oficiální městský zdroj potvrzuje jeho polohu.",
+  "urls": {
+    "web": "https://www.wien.gv.at/freizeit/flohmarkt-naschmarkt",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Flohmarkt beim Naschmarkt",
+      "publisher": "Stadt Wien",
+      "url": "https://www.wien.gv.at/freizeit/flohmarkt-naschmarkt",
+      "accessed_at": "2026-12-12",
+      "type": "official_city_website",
+      "notes": "Oficiální městský zdroj určuje polohu blešího trhu: 6. obvod, Naschmarkt, Linke Wienzeile u Kettenbrücke."
+    },
+    {
+      "id": "S2",
+      "title": "Flohmarkt am Naschmarkt (historische Aufnahme)",
+      "publisher": "Austria-Forum / IMAGNO",
+      "url": "https://austria-forum.org/af/Bilder_und_Videos/Historische_Bilder_IMAGNO/Flohmarkt/00307142",
+      "accessed_at": "2026-12-12",
+      "type": "historical_photo_archive",
+      "notes": "Historická fotografie označená jako Flohmarkt am Naschmarkt, Wien; datována přibližně kolem roku 1990."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
