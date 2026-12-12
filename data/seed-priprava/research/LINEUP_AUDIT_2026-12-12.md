@@ -535,3 +535,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Dobový plakát (https://punkgen.sk/plagaty/madpigsrispostavt.jpg) nezávisle potvrzuje datum, Bar Laguna a přesně tyto tři kapely. Event přejmenován na „Distort and Raw – Mad Pigs / Risposta / Hippie Killer“, opraveny band_ids a doplněn přímý odkaz na plakát.
 - Odstraněna chybná koncertní položka e000274K z profilu Načo Názov; správný koncert Načo Názov / Deformácia / Problém zůstává u eventu e000269K v Žilině.
 - Mad Pigs propojeno s existujícím profilem b000407M. Založeny samostatné profily Risposta (b000791R; crust/punk z Přísnotic) a Hippie Killer (b000792H; slovenská crustová kapela, místo původu se v pramenech rozchází mezi Vranovem a Prešovem). Event označen ok.
+
+
+### Korekce úplnosti lineupu – e000314E a e000318E
+
+- e000314E Punk Picnic 45: archiv Vysokého Napětí jmenuje pět kapel a pokračuje „a další“. Příznak úplnosti /band_ids opraven na false; další kapely nejsou doloženy.
+- e000318E Detonator Fest No. 4: archiv Totálního nasazení jmenuje Zeměžluč, We-me-no, Aqva Silentia a další. Příznak úplnosti /band_ids opraven na false; další kapely nejsou doloženy.
+- Oba eventy zůstávají bez ok.
