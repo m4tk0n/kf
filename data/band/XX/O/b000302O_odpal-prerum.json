@@ -1,17 +1,19 @@
 {
   "id": "b000302O",
   "name": "Odpal Prerum",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Tatranská Štrba",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Doslovný archivní zápis „Odpal Prerum“ v programu koncertu 28. 3. 2013 ve Smerru v Žilině. Archiv PUNKGEN 20. 4. 2013 v bratislavském Randalu uvádí samostatně položky ODPAL a PRERUM. Není zatím prokázáno, zda březnový zápis označuje jednu kapelu, nebo dvě kapely zapsané bez oddělovače; tento profil proto zachycuje pouze nevyřešenou podobu archivního zápisu a nesmí být automaticky sloučen s níže evidovanými samostatnými položkami.",
-  "rok-od": null,
+  "description": "Punkrocková kapela z Tatranské Štrby, která vznikala postupně přibližně od roku 2010. Podle biografického textu na Bandzone začínala v sestavě Krížik, Foči a Ňano; v zimě 2012 se přidal Slamko. Nejprve hrála převzaté skladby, později začala tvořit vlastní materiál.",
+  "rok-od": 2010,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 23. 3. 2013 v klubu Kaktus v Banské Bystrici Načo Názov, Proti srsti a Nad Vecou. Dále 28. 3. 2013 ve Smerru v Žilině Načo Názov, Pelikanos a Odpal Prerum; a 20. 4. 2013 v bratislavském Randalu Načo Názov, Odpal a Prerum. Zrušený koncert v Košicích 15. 3. 2013 je v archivu výslovně označen jako zrušený a není zahrnut mezi odehrané akce."
+    },
+    {
+      "id": "S2",
+      "title": "Odpal Prerum – koncertní profil na Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/315632-2013-06-22-iluzia1-bosorka-kaktus",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography_in_event_listing",
+      "notes": "Koncertní stránka Bandzone z 22. 6. 2013 uvádí Odpal Prerum jako punkrockovou kapelu z Tatranské Štrby. Kapela vznikala postupně přibližně od roku 2010; původní sestava Krížik, Foči a Ňano, v zimě 2012 se přidal Slamko. Text uvádí, že kapela začala s cover verzemi a později tvořila vlastní skladby."
     }
   ],
   "field_verification": {
@@ -40,16 +51,22 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -58,12 +75,14 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S70"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/rok-do": {
       "verified": false,
