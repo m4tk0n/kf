@@ -8,7 +8,9 @@
   "venue_id": null,
   "tour_id": null,
   "band_ids": [
-    "b000070A"
+    "b000070A",
+    "b000240V",
+    "b000072V"
   ],
   "sources": [
     {
@@ -19,6 +21,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv Vysokého Napětí uvádí 26. 6. 2010 Brněnec fest s Aqva Silentia, Vision Days, Vysokým Napětím a dalšími. Přesné místo v obci ani úplný line-up zde nejsou doloženy."
+    },
+    {
+      "id": "S2",
+      "title": "Koncertní archiv Vysokého Napětí",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Vysokého Napětí uvádí na Brněnec festu 26. 6. 2010 Aqva Silentia, Vysoké Napětí a Vision Days, ale doplňuje „a další“. Tři jména jsou potvrzena; lineup je neúplný."
     }
   ],
   "date_claims": [
@@ -73,7 +84,7 @@
     "/band_ids": {
       "verified": false,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -84,6 +95,24 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
