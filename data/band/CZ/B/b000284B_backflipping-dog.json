@@ -1,0 +1,190 @@
+{
+  "id": "b000284B",
+  "name": "Backflipping dog",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Česko",
+  "city": "Horní Bečva",
+  "urls": {
+    "web": "https://backflipingdog.bandcamp.com/",
+    "bandzone": "https://bandzone.cz/backflipingdog",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká hardcore-punková kapela Backfliping Dog (BFD) z Horní Bečvy, jejíž počátky sahají do roku 2003. Kapelní historie na Bandzone popisuje vznik původní sestavy a první demo Segment No.1 z roku 2005; Bandcamp uvádí diskografii včetně Signum Diabolicum, Alter Ego, splitů s Human Fault a The Breed a alba In ruinis urbium z roku 2023.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Segment No.1",
+      "year": 2005,
+      "type": "demo",
+      "notes": "První demo podle kapelní historie na Bandzone."
+    },
+    {
+      "title": "Signum Diabolicum",
+      "year": 2006,
+      "type": "album",
+      "notes": "První studiové album podle kapelní historie a Bandcamp diskografie."
+    },
+    {
+      "title": "Alter Ego",
+      "year": 2008,
+      "type": "album",
+      "notes": "Vydáno v roce 2008 podle Bandcamp diskografie."
+    },
+    {
+      "title": "Split Backfliping Dog (BFD) / Human Fault",
+      "year": 2014,
+      "type": "split",
+      "notes": "Vydání uvedené v Bandcamp diskografii."
+    },
+    {
+      "title": "Backfliping Dog (BFD) / The Breed",
+      "year": 2016,
+      "type": "split",
+      "notes": "Vydání uvedené v Bandcamp diskografii."
+    },
+    {
+      "title": "Remastered edition 2006–2008–2014",
+      "year": null,
+      "type": "compilation",
+      "notes": "Remasterovaná edice uvedená v Bandcamp diskografii; rok vydání neuveden."
+    },
+    {
+      "title": "In ruinis urbium",
+      "year": 2023,
+      "type": "album",
+      "notes": "Vydáno v roce 2023 podle Bandcamp diskografie."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S2",
+      "title": "Backfliping Dog (BFD) – oficiální profil Bandzone",
+      "publisher": "Backfliping Dog",
+      "url": "https://bandzone.cz/backflipingdog?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí punk-hardcore, Horní Bečvu, sestavu, historii od roku 2003 a koncertní přehled; popisuje také první demo z roku 2005 a album Signum Diabolicum z roku 2006."
+    },
+    {
+      "id": "S3",
+      "title": "Backfliping Dog – oficiální Bandcamp",
+      "publisher": "Backfliping Dog",
+      "url": "https://backflipingdog.bandcamp.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_discography",
+      "notes": "Profil výslovně označuje kapelu jako českou hardcore/punkovou skupinu z Horní Bečvy, aktivní od roku 2003; uvádí vydání In ruinis urbium (2023), remasterovanou edici 2006–2008–2014, split s The Breed (2016), split s Human Fault (2014), Alter Ego (2008) a Signum Diabolicum (2006)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
+  }
+}
