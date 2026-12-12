@@ -1,0 +1,163 @@
+{
+  "id": "b000712C",
+  "name": "Criminal Mind",
+  "genres": [
+    "ska-punk",
+    "street punk",
+    "hardcore punk"
+  ],
+  "country": "GB",
+  "city": "Bristol",
+  "urls": {
+    "web": "https://criminalmindpunk.bandcamp.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Britská street-punková/ska-punková skupina z Bristolu, založená v září 2008. Vystoupila jako host na koncertě Aqva Silentia – 15 let proti zkáze tour v klubu Sokolík ve Frýdku-Místku dne 24. 4. 2010.",
+  "rok-od": 2008,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Criminal Mind – official Bandcamp",
+      "publisher": "Criminal Mind",
+      "url": "https://criminalmindpunk.bandcamp.com/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Kapela se sama identifikuje jako Criminal Mind (UK Punk), Bristol, UK."
+    },
+    {
+      "id": "S2",
+      "title": "Criminal Mind – profile and history",
+      "publisher": "Bandsintown",
+      "url": "https://www.bandsintown.com/a/286447-criminal-mind",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Uvádí vznik v září 2008 v Bristolu, žánry punk/hardcore street punk a domovské město Bristol."
+    },
+    {
+      "id": "S3",
+      "title": "15 LET PROTI ZKÁZE TOUR 2010 – Sokolík",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=10880",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Komentář pořadatele doplňuje Criminal Mind z Bristolu jako anglického hosta."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
