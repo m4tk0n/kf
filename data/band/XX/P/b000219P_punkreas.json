@@ -26,6 +26,24 @@
       "accessed_at": "2026-12-09",
       "type": "event_listing",
       "notes": "Archivní pozvánka uvádí 30. 4. 2010 od 19:00 v kulturním domě v Moravanech nad Váhom; Načo Názov, Začiatok Konca, Punkreas a Odpad."
+    },
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí Punkreas jako účinkující na Punk Islandu v Dohrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "S55",
+      "title": "PUNKGEN – koncerty 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí Punkreas jako účinkující na Ľadová festu 14. 8. 2010 v Dedinkách; archiv ŠHT uvádí stejnou akci a kapelu."
     }
   ],
   "field_verification": {
@@ -108,7 +126,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S53"
+        "S53",
+        "S54",
+        "S55"
       ]
     },
     "/urls/web": {
