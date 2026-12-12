@@ -1,0 +1,142 @@
+{
+  "id": "b000310S",
+  "name": "Saprophyte",
+  "genres": [
+    "old-school hardcore"
+  ],
+  "country": "Slovensko",
+  "city": "Prešov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/saprophyte",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská old-school hardcoreová kapela Saprophyte z Prešova, založená v roce 1995. Vydala alba Saprophyte (2000), ...on the right side (2002) a 3 (2009). PUNKGEN ji v roce 2008 označil jako zkušenou hardcoreovou kapelu z Prešova; v roce 2012 se v jeho archivu objevuje pravopisná varianta „Saprohyte“.",
+  "rok-od": 1995,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Saprophyte",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "...on the right side",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "3",
+      "year": 2009,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S73",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Saprohyte v programu 16. 11. 2012 v Bombuře, Brezno."
+    },
+    {
+      "id": "S1",
+      "title": "Saprophyte / POHC – profil kapely na Bandzone",
+      "publisher": "Saprophyte",
+      "url": "https://bandzone.cz/saprophyte",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí hardcoreovou skupinu z Prešova, vznik v roce 1995, album On the Right Side a sestavu; diskografie eviduje Saprophyte (2000), ...on the right side (2002) a 3 (2009)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
