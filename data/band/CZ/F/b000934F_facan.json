@@ -1,0 +1,115 @@
+{
+  "id": "b000934F",
+  "name": "Facan",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká hardcore-punková kapela z oblasti Valašského Meziříčí a Zubří. Pořadatel Vrátnice ji uvedl na koncertě 11. 12. 2026 společně s Märnø a Toxic Future. Přesné sídlo, rok vzniku a další biografické údaje zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Märnø, Facan, Toxic Future",
+      "publisher": "Téčko – Vrátnice",
+      "url": "https://www.vratnice.com/program/2026/12/marn-facan-toxic-future",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pořadatel popisuje Facan jako hardcorepunk z oblasti Valmezu/Zubří a potvrzuje účast na koncertě 11. 12. 2026."
+    },
+    {
+      "id": "S2",
+      "title": "Märnø, Facan, Toxic Future – Klub Vrátnice",
+      "publisher": "Kdykde",
+      "url": "https://www.kdykde.cz/akce/marno-facan-toxic-future-klub-vratnice/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Nezávislý přehled opakuje line-up a žánrové a místní zařazení kapely Facan."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
