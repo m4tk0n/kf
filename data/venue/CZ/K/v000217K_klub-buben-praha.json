@@ -1,0 +1,136 @@
+{
+  "id": "v000217K",
+  "name": "Klub Buben",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": "Myslíkova",
+    "number": "8"
+  },
+  "description": "Pražský klub v suterénních prostorách domu v Myslíkově ulici 8, který fungoval od roku 2013. Po třech letech provozu musel v roce 2017 hledat nové útočiště. Dne 29. 11. 2014 hostil koncert The Trousers, Lowland Cowboys a Degradace.",
+  "urls": {
+    "web": "http://klubbuben.cz/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Maďarští The Trousers nominovaní na rockovou desku roku se chystají na své české miniturné",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=623&record=17422",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Dobové oznámení uvádí 29. 11. 2014 v Klubu Buben koncert The Trousers, Lowland Cowboys a Degradace."
+    },
+    {
+      "id": "S2",
+      "title": "Archiv akcí 2014",
+      "publisher": "Anarchistická federace",
+      "url": "https://afed.cz/akce/archiv/2014",
+      "accessed_at": "2026-12-12",
+      "type": "venue_address_reference",
+      "notes": "Archiv uvádí Klub Buben na adrese Myslíkova 8, Praha 2."
+    },
+    {
+      "id": "S3",
+      "title": "Špína o pražském klubu Buben, který hledá nové útočiště",
+      "publisher": "Radio Wave",
+      "url": "https://wave.rozhlas.cz/spina-o-prazskem-klubu-buben-ktery-hleda-nove-utociste-5969695",
+      "accessed_at": "2026-12-12",
+      "type": "venue_history_interview",
+      "notes": "Rozhovor z 3. 3. 2017 uvádí, že klub fungoval tři roky a tři měsíce a musel opustit suterénní prostory v Myslíkově ulici."
+    },
+    {
+      "id": "S4",
+      "title": "Klub Buben – profil místa",
+      "publisher": "Pivní deníček",
+      "url": "https://www.pivnidenicek.cz/restaurace-a-hospody/ceska-republika/praha/praha-1/30492-klub-buben",
+      "accessed_at": "2026-12-12",
+      "type": "venue_listing",
+      "notes": "Profil uvádí adresu Myslíkova 8 a historický web klubbuben.cz."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
