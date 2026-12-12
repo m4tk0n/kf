@@ -744,3 +744,10 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - `e000286K` – Punkáči deťom, Belan pub, Brezová pod Bradlom (1.–2. 8. 2008): PUNKGEN uvádí přesně 17 jmenovaných kapel bez výpustky. Ověření lineupů zpřesněno a duplicitní kopie zdroje odstraněna. Archiv neurčuje přesný den vystoupení Načo Názov.
 - `e000287K` – Sitňan Fest vol. 2, Trnavá hora (9. 8. 2008): 15 kapel z PUNKGENu zahrnuje Houba, Punk Floid, Sakumprásk, Načo Názov, Hospital Bukra, Editor, Tri Groše, Punkreas, Sitňan, ŠHT, PPS, Grobiani, Agáta, Definičný Obor a Skapela. Přidán samostatný skutečný zdroj Bandzone Agáty (`https://bandzone.cz/agata?at=info`), který potvrzuje její účast a část sestavy; odstraněn chybně duplicitní zdrojový záznam s URL PUNKGENu. Venue zůstává neidentifikováno.
 - `e000288K` – Queens pub, Púchov (4. 6. 2011): Extip a Načo Názov; datum, venue a oba účinkující potvrzuje PUNKGEN. Stávající záznam odpovídá zdroji, bez nutnosti změny lineupů.
+
+
+### Založení tour t000005U – Uhaste smäd tour 2005
+
+- Biografie Sitňanu potvrzuje sérii společných koncertů s Hasiacím prístrojom pod názvem Uhaste smäd tour 2005; vlastní biografie Verejné Bezpečnosti potvrzuje její účast na této tour.
+- Založen profil kapely Verejná Bezpečnosť (`b000817V`) a tour `t000005U`. Do tour je zatím propojeno 13 doložených zastávek v roce 2005: e000412Z, e000402H, e000403E, e000396H, e000404N, e000405A, e000406Z, e000407S, e000408N, e000409L, e000410P, e000411R a e000397E. Hasiaci prístroj a Sitňan jsou hlavní společné kapely; Verejná Bezpečnosť je doloženým účastníkem tour, nikoli automaticky účinkujícím na každé zastávce.
+- Rozsah zastávek zůstává otevřený, protože prameny popisují sérii koncertů a nemusí zachycovat všechny termíny. Všechny uvedené eventy dostanou povinné `tour_id`; neúplnost lineupu jednotlivých akcí zůstává samostatně označena.
