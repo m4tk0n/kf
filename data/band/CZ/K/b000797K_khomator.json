@@ -1,0 +1,148 @@
+{
+  "id": "b000797K",
+  "name": "Khomator",
+  "genres": [
+    "hip-hop",
+    "rap"
+  ],
+  "country": "Česko",
+  "city": "Havířov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Havířovský rapper a graffiti writer, aktivní od roku 2002. V roce 2007 připravil regionální hip-hopový projekt Silezja Unja.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sweetsen fest 008 – oficiální program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_festival_program",
+      "notes": "Oficiální městský program jmenuje účinkující na Pod Svícnem Stage a Stoun Stage při Sweetsen festu 008 ve Frýdku-Místku 4.–5. 7. 2008."
+    },
+    {
+      "id": "S2",
+      "title": "Khomator – profil interpreta",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/khomator",
+      "accessed_at": "2026-12-12",
+      "type": "artist_profile",
+      "notes": "Bandzone uvádí havířovského hip-hopového interpreta, který rapuje od roku 2002."
+    },
+    {
+      "id": "S3",
+      "title": "Khomator: Slezsko si razí svou vlastní cestu",
+      "publisher": "BBarak.cz",
+      "url": "https://www.bbarak.cz/khomator-slezsko-si-razi-svou-vlastni-cestu/",
+      "accessed_at": "2026-12-12",
+      "type": "music_press_interview",
+      "notes": "Rozhovor z 6. 2. 2008 potvrzuje původ v Havířově, sólovou dráhu od roku 2006 a projekt Silezja Unja."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
