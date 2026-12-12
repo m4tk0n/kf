@@ -8,9 +8,9 @@
   "venue_id": "v000107S",
   "band_ids": [
     "b000334M",
+    "b000617N",
     "b000604C",
-    "b000605E",
-    "b000617N"
+    "b000605E"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -23,6 +23,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv uvádí klub Stoun a line-up Nausea, Cod Livers, Existenc a Mletý Standard."
+    },
+    {
+      "id": "S2",
+      "title": "Akce všechny – Mletý Standard",
+      "publisher": "Mletý Standard – oficiální archiv",
+      "url": "https://bandzone.cz/mletystandard?at=gig",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv Mletého Standardu uvádí kompletní čtveřici: Nausea, Cod Livers, Existenc a Mletý Standard."
     }
   ],
   "date_claims": [
@@ -79,7 +88,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -93,19 +102,25 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
