@@ -10,7 +10,8 @@
     "b000070A",
     "b000046D",
     "b000008S",
-    "b000164H"
+    "b000164H",
+    "b000212N"
   ],
   "tour_id": null,
   "sources": [
@@ -22,6 +23,15 @@
       "accessed_at": "2026-12-11",
       "type": "venue_archive",
       "notes": "Archiv místa uvádí 6. 8. 2022, Punk Picnic 15, Kulturní areál Kamenité, Vyšní Lhoty a účinkující HNF, Davová psychóza, Šanov 1, Hasiaci Prístroj, Nekultura a Aqva Silentia. Report PUNKGEN potvrzuje pořádání akcí partou kolem Aqva Silentia; line-up doplněn také z oficiálního profilu kapely a video popisu. Line-up: HNF (Hrdinové nové fronty), Davová psychóza, Šanov 1, Hasiaci Prístroj, Nekultura, Aqva Silentia."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2022",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2022",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí 6. 8. 2022 v 16:00 areál Kamenité, Vyšní Lhoty a lineup HNF, Davová psychóza, Šanov 1, Hasiaci prístroj, Nekultúra a Aqva Silentia. Jde o druhý nezávislý záznam vedle archivu místa."
     }
   ],
   "date_claims": [
@@ -29,7 +39,8 @@
       "date": "2022-08-06",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
       "notes": "Archiv místa uvádí 6. 8. 2022, Punk Picnic 15, Kulturní areál Kamenité, Vyšní Lhoty a účinkující HNF, Davová psychóza, Šanov 1, Hasiaci Prístroj, Nekultura a Aqva Silentia. Report PUNKGEN potvrzuje pořádání akcí partou kolem Aqva Silentia; line-up doplněn také z oficiálního profilu kapely a video popisu."
     }
@@ -76,9 +87,10 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -88,7 +100,15 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
