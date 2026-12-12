@@ -1,0 +1,72 @@
+{
+  "id": "v000250A",
+  "name": "Atlantis – Breznička",
+  "country": "SK",
+  "city": "Breznička",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Koncertní klub/areál Atlantis v obci Breznička, doložený v koncertním archivu PUNKGEN v roce 2005. Přesná ulice ani číslo popisné nejsou dostupné.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty 2005 – PUNKGEN",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí koncerty v Brezničke, Atlantis, v roce 2005 včetně 1. 4. 2005."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
