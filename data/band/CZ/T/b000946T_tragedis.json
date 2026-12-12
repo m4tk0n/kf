@@ -1,0 +1,138 @@
+{
+  "id": "b000946T",
+  "name": "Tragedis",
+  "genres": [
+    "punk rock",
+    "folk punk"
+  ],
+  "country": "CZ",
+  "city": "Jindřichův Hradec",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Jihočeská punk-rocková / folk-punková kapela z Jindřichova Hradce, založená v roce 2008. V sestavě využívá také akordeon a housle.",
+  "rok-od": 2008,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tragedis – oficiální stránky",
+      "publisher": "Tragedis",
+      "url": "https://tragedis.cz/v2/modules/all/all.php",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Oficiální web označuje Tragedis jako punk-rockovou a folk-punkovou kapelu z Jindřichova Hradce."
+    },
+    {
+      "id": "S2",
+      "title": "Punkrocková kapela TRAGEDIS",
+      "publisher": "Obec Lodhéřov",
+      "url": "https://www.lodherov.cz/zivot-v-obci/spolky-a-sdruzeni/punkrockova-kapela-tragedis/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Obecní profil uvádí vznik 4. 4. 2008 v Lodhéřově, členy a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Punkáči deťom 2024",
+      "publisher": "Darkzin",
+      "url": "https://mautic.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2024/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Potvrzuje Tragedis v line-upu festivalu s punkovými a hardcore kapelami."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
