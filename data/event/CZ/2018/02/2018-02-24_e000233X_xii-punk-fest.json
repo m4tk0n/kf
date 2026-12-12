@@ -7,7 +7,14 @@
   "city": "Havlíčkův Brod",
   "venue_id": "v000081H",
   "band_ids": [
-    "b000069N"
+    "b000069N",
+    "b000103D",
+    "b000191C",
+    "b000243R",
+    "b000233Z",
+    "b000134N",
+    "b000074P",
+    "b000328P"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +26,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "REPORT: XII. PUNK FEST – 24.2.2018 – hala Bodus – Havlíčkův Brod",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=623&record=20468",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Dobový report potvrzuje účast Načo Názov, Do řady!, Čertůf punk, Rozpor, Zputnik, N.V.Ú. a P.S.; zmiňuje také vystoupení Purgen. Autor výslovně neuvádí úplný seznam kapel, proto zůstává lineup neúplný."
     }
   ],
   "date_claims": [
@@ -73,9 +89,10 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S49"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
