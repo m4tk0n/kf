@@ -1,22 +1,40 @@
 {
   "id": "b000296T",
   "name": "Tri Groše",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Čadca",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/trigrose",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Punkrocková skupina z Čadce, založená v říjnu 1988. Profil Bandzone uvádí několik kazet a tři řadová alba Prohibito, Pochybnosti a Omyly.",
+  "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Prohibito",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "Pochybnosti",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "Omyly",
+      "year": null,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S61",
@@ -35,6 +53,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 7. 4. 2012 v 19:30 v Jazz rock café v Bardejově Načo Názov, Kamufláž a Cliftons. Dále 8. 12. 2012 v 17:00 v Kocka rock pubu v Martině Odpad, Falešný Obvinění, Tri Groše, Načo Názov, Werglův Pjos, 50% Panna a Punktum."
+    },
+    {
+      "id": "S2",
+      "title": "Tri Groše – profil kapely na Bandzone",
+      "publisher": "Tri Groše",
+      "url": "https://bandzone.cz/trigrose",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkrockovou skupinu z Čadce, vznik v říjnu 1988. Zmiňuje kazety a tři řadová alba Prohibito, Pochybnosti a Omyly; v roce 2017 jsou zveřejněny skladby z Prohibito."
     }
   ],
   "field_verification": {
@@ -49,21 +76,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/urls": {
@@ -73,13 +100,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -103,13 +130,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
