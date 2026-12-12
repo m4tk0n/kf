@@ -48,9 +48,10 @@
       "date": "2010-07-24",
       "precision": "day",
       "source_ids": [
+        "S2",
         "S54"
       ],
-      "notes": "PUNKGEN uvádí Načo Názov v programu akce v Branišovicích. Čas 13:00 uvedený u sousední položky může patřit jiné akci; nepřiřazuji jej kapele."
+      "notes": "PUNKGEN uvádí sobotu 24. 7. 2010 a čas 13:00 u položky Branišovice; Bandzone profily Mizaru, Sakumprásku a X-Core nezávisle potvrzují datum 24. 7. 2010 v Branišovicích. Čas 13:00 je údaj u festivalové položky, nikoli čas vystoupení Načo Názov."
     }
   ],
   "field_verification": {
@@ -65,14 +66,16 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S2",
         "S54"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S2",
         "S54"
       ]
     },
@@ -103,8 +106,9 @@
       "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S2",
         "S54"
       ]
     },
@@ -195,24 +199,28 @@
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S54"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S54"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S54"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
+        "S2",
         "S54"
       ]
     }
