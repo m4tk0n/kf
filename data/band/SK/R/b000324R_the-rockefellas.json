@@ -1,0 +1,146 @@
+{
+  "id": "b000324R",
+  "name": "the Rockefellas",
+  "genres": [
+    "rockabilly",
+    "rock'n'roll"
+  ],
+  "country": "Slovensko",
+  "city": "Tomášov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/therockefellas",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská rockabilly/rock'n'rollová kapela The Rockefellas, založená na začátku roku 2012 spojením členů Devilstreet 13 a The Red Rems s dalšími hudebníky. Hraje klasické rock'n'rollové hity 50.–60. let i vlastní skladby. V dobových materiálech jsou uváděni Walter (zpěv), Tibi (kytara), Csabi (bicí), Fabko (kontrabas) a Pali (saxofon); pozdější sestava zahrnovala také Zoliho a Ďuriho.",
+  "rok-od": 2012,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S76",
+      "title": "PUNKGEN – koncerty 2016; Sloboda Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2016",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Plakát Sloboda Fest uvádí kapelu the Rockefellas."
+    },
+    {
+      "id": "S1",
+      "title": "The Rockefellas – profil na GoOut",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/the-rockefellas/pzldnrf/",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Profil uvádí vznik na začátku roku 2012, spojení členů Devilstreet 13 a The Red Rems s novými hudebníky, sestavu Walter, Tibi, Csabi, Fabko a Pali a žánr rockabilly."
+    },
+    {
+      "id": "S2",
+      "title": "The Rockefellas – profil kapely na Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/therockefellas",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil kapely je propojen s The Rockefellas; přehled rockabilly kapel na Bandzone uvádí The Rockefellas v Tomášově/Bratislavě a sestavu Walter, Tibi, Zoli, Fabko a Petike."
+    },
+    {
+      "id": "S3",
+      "title": "The Rockefellas – dobová koncertní zpráva",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=623&record=17449",
+      "accessed_at": "2026-12-12",
+      "type": "concert_preview",
+      "notes": "Článek z roku 2013 označuje The Rockefellas za slovenskou odpověď na neo rock'n'rollovou vlnu a uvádí je na miniturné s pražskými Rocket Dogz."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S76"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
