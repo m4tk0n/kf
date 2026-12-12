@@ -7,7 +7,8 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000107S",
   "band_ids": [
-    "b000334M"
+    "b000334M",
+    "b000012P"
   ],
   "tour_id": null,
   "sources": [
@@ -73,6 +74,12 @@
       ]
     },
     "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1"
