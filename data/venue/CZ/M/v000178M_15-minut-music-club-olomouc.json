@@ -1,0 +1,157 @@
+{
+  "id": "v000178M",
+  "name": "15 Minut Music Club",
+  "country": "CZ",
+  "city": "Olomouc",
+  "address": {
+    "street": "Komenského 31",
+    "number": null
+  },
+  "description": "Olomoucký klub 15 minut, v koncertním záznamu Degradace uvedený zkráceně jako 15 minut. V roce 2009 se klub přestěhoval do prostoru na Komenského ulici.",
+  "urls": {
+    "web": "http://15minutclub.cz/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Degradace – koncert 14. 11. 2009",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/54601-olomouc-15-minut-degradace",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Záznam uvádí koncert Degradace 14. 11. 2009 v klubu 15 minut v Olomouci a označení Atomic Boogie Tour 09 + The Crooked Beats."
+    },
+    {
+      "id": "S2",
+      "title": "15 Minut Music Club – profil místa",
+      "publisher": "Sound Czech",
+      "url": "https://adresar.soundczech.cz/?regions%5B%5D=karlovarsky-kraj&regions%5B%5D=liberecky-kraj&regions%5B%5D=moravskoslezsky-kraj&regions%5B%5D=olomoucky-kraj&type=mista",
+      "accessed_at": "2026-12-12",
+      "type": "venue_listing",
+      "notes": "Profil uvádí adresu Komenského 31, Olomouc, a historii klubu: v roce 2009 se přestěhoval do současných prostor."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

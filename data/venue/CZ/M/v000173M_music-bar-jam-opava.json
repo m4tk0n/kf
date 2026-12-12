@@ -1,0 +1,157 @@
+{
+  "id": "v000173M",
+  "name": "Music Bar Jam",
+  "country": "CZ",
+  "city": "Opava",
+  "address": {
+    "street": "Otická 1249/14",
+    "number": null
+  },
+  "description": "Hudební klub v Opavě, v oznámení minitour uvedený jako Klub Jam. Provozní adresa Music Bar Jam je Otická 1249/14.",
+  "urls": {
+    "web": "https://www.musicbarjam.cz",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MINITOUR 2010 – Degradace, Zatrest, Kaktus",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=12116",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Dobové oznámení z 4. 10. 2010 uvádí šest koncertů: 22. 10. Opava/Klub Jam; 23. 10. Boskovice/Prádelka; 29. 10. Praha/Motoráj; 30. 10. Šumperk/H-Club; 5. 11. Trnava/Staropramen Pub; 6. 11. Nemšová/Fans Club. Hlavní trojice jsou Degradace, Zatrest a Kaktus. Další hosté (Dead Pope's Company, Barockers, Zotrwačnoť, Fatal Error) jsou uvedeni jen jako příklady bez přiřazení ke konkrétním městům."
+    },
+    {
+      "id": "S2",
+      "title": "Music Bar Jam – adresa",
+      "publisher": "Info-Opava",
+      "url": "https://www.info-opava.cz/music-bar-jam/index.html?loc=shire-33",
+      "accessed_at": "2026-12-12",
+      "type": "venue_listing",
+      "notes": "Záznam uvádí adresu Otická 1249/14, Opava-Předměstí a web klubu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

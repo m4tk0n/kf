@@ -1,0 +1,175 @@
+{
+  "id": "e000565D",
+  "name": "Degradace / Zatrest / Kaktus – H-Club, Šumperk",
+  "datum_od": "2010-10-30",
+  "datum_do": "2010-10-30",
+  "country": "CZ",
+  "city": "Šumperk",
+  "venue_id": "v000176H",
+  "band_ids": [
+    "b000278D",
+    "b000410Z",
+    "b000287K"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MINITOUR 2010 – Degradace, Zatrest, Kaktus",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=12116",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Dobové oznámení z 4. 10. 2010 uvádí šest koncertů: 22. 10. Opava/Klub Jam; 23. 10. Boskovice/Prádelka; 29. 10. Praha/Motoráj; 30. 10. Šumperk/H-Club; 5. 11. Trnava/Staropramen Pub; 6. 11. Nemšová/Fans Club. Hlavní trojice jsou Degradace, Zatrest a Kaktus. Další hosté (Dead Pope's Company, Barockers, Zotrwačnoť, Fatal Error) jsou uvedeni jen jako příklady bez přiřazení ke konkrétním městům."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-10-30",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum, město, venue a hlavní trojici účinkujících uvádí dobové oznámení minitour z 4. 10. 2010."
+    }
+  ],
+  "notes": "Dobové oznámení minitour uvádí Degradaci, Zatrest a Kaktus jako společné účinkující. Další hostující kapely jsou zmíněny pouze obecně, bez přiřazení ke konkrétnímu městu, proto nejsou doplňovány do line-upu této akce.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

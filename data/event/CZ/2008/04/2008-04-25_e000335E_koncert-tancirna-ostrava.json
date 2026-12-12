@@ -1,12 +1,14 @@
 {
   "id": "e000335E",
-  "name": "Koncert v Tančírně",
+  "name": "Volant / Punk Floid / Aqva Silentia – Tančírna, Ostrava",
   "datum_od": "2008-04-25",
   "datum_do": "2008-04-25",
   "country": "CZ",
   "city": "Ostrava",
   "venue_id": "v000150T",
   "band_ids": [
+    "b000360V",
+    "b000371P",
     "b000070A"
   ],
   "tour_id": null,
@@ -19,6 +21,15 @@
       "accessed_at": "2026-12-11",
       "type": "band_concert_archive",
       "notes": "Archiv Volantu uvádí 25. 4. 2008 Ostrava – Tančírna, společně s Punk Floid a Aqva Silentia. Archivní záznam potvrzuje účast Aqva Silentia; další kapely jsou výslovně uvedeny."
+    },
+    {
+      "id": "S2",
+      "title": "2008 – Archiv koncertů",
+      "publisher": "Punk Floid",
+      "url": "https://www.punkfloid.com/2008-archiv-koncertu",
+      "accessed_at": "2026-12-12",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv Punk Floid uvádí 25. 4. 2008 Ostrava – Tančírna a spoluúčinkující Volant."
     }
   ],
   "date_claims": [
@@ -39,7 +50,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
@@ -75,7 +87,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -87,6 +100,98 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
     }
-  }
+  },
+  "notes": "Oficiální archiv Volantu výslovně uvádí 25. 4. 2008 Ostrava – Tančírna a spoluúčinkující Punk Floid a Aqva Silentia. Oficiální archiv Punk Floid samostatně potvrzuje datum, místo a Volant. Degradace na této akci doložena není a není uvedena mezi účinkujícími."
 }

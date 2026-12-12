@@ -1,0 +1,175 @@
+{
+  "id": "e000567D",
+  "name": "Degradace – křest alba Atomic Boogie / The Crooked Beats / Zatrest – Chlív, Ostrava",
+  "datum_od": "2009-10-31",
+  "datum_do": "2009-10-31",
+  "country": "CZ",
+  "city": "Ostrava",
+  "venue_id": "v000139C",
+  "band_ids": [
+    "b000278D",
+    "b000277C",
+    "b000410Z"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Degradace, Crooked Beats",
+      "publisher": "SMS-ostrava",
+      "url": "https://sms-ostrava.webnode.cz/products/degradace-crooked-beats/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Dobové oznámení uvádí 31. 10. 2009 v ostravském Chlívu křest alba Atomic Boogie a účinkující Degradace, The Crooked Beats a Zatrest. V záhlaví uvádí 20:00, v textu 19:00."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2009-10-31",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oznámení uvádí 31. 10. 2009."
+    }
+  ],
+  "notes": "Dobová pozvánka ke křtu alba Atomic Boogie. Rozpor v začátku: záhlaví stránky uvádí 20:00, text pozvánky 19:00. Není nalezen následný report potvrzující skutečné odehrání.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
