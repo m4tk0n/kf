@@ -6,14 +6,14 @@
     "Oi! punk"
   ],
   "country": "Slovensko",
-  "city": "Bratislava",
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": "https://bandzone.cz/dph",
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská streetpunková kapela DPH, která podle profilu Bandzone působí od roku 1997 a hraje Oi! punk. Její repertoár zahrnuje také punkové úpravy písní Karola Duchoňa. Profil eviduje singl Zdvihni hlavu! (2008).",
+  "description": "Bratislavská streetpunková kapela DPH, která podle profilu Bandzone působí od roku 1997 a hraje Oi! punk. Bandzone ji lokalizuje do Bratislavy, Databáza slovenského punku uvádí DPH z Nitry. Rozpor v lokalizaci není vyřešen.",
   "rok-od": 1997,
   "rok-do": null,
   "prvni koncert": null,
@@ -44,6 +44,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí bratislavskou streetpunkovou kapelu DPH, která od roku 1997 hraje Oi! punk a zpracovává písně Karola Duchoňa. Profil uvádí singl Zdvihni hlavu! (2008)."
+    },
+    {
+      "id": "S62",
+      "title": "Databáza slovenského punku – kapitola D",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-d/",
+      "accessed_at": "2026-12-12",
+      "type": "band_index",
+      "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „DPH“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
     }
   ],
   "field_verification": {
@@ -70,9 +79,10 @@
       ]
     },
     "/city": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S2"
+        "S2",
+        "S62"
       ]
     },
     "/urls": {
@@ -82,7 +92,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S62"
       ]
     },
     "/rok-od": {
