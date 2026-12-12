@@ -1,0 +1,111 @@
+{
+  "id": "b000699M",
+  "name": "Migrain",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela uvedená v programu Bošianské Metelice 2024 dne 24. 8. 2024 v Bošanech. Další identifikační údaje nejsou v použitém archivním programu doloženy; původ, město, žánr, sestava a diskografie zůstávají neověřené.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bošianská Metelica 2024 – lineup",
+      "publisher": "Darkzin.cz",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/bosianska-metelica-2024-vol-6-/",
+      "accessed_at": "2026-12-12",
+      "type": "event_archive",
+      "notes": "Archiv akce uvádí kapelu mezi osmi účinkujícími Bošianské Metelice 24. 8. 2024 v Bošanech."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
