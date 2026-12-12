@@ -1,0 +1,211 @@
+{
+  "id": "v000215K",
+  "name": "Kuplung",
+  "country": "HU",
+  "city": "Budapešť",
+  "address": {
+    "street": "Király utca",
+    "number": "46"
+  },
+  "description": "Bývalý alternativní klub v centru Budapešti na Király utca 46. Provozoval se od roku 2004 do 10. 9. 2018. Dne 24. 10. 2015 hostil budapešťskou zastávku turné Monarchy Madness, na které hráli The Trousers, Reverend Backflash, Degradace a Baby on the Woods.",
+  "urls": {
+    "web": "https://www.kuplung.net/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Miniturnén a The Trousers",
+      "publisher": "MyMusic.hu",
+      "url": "https://mymusic.hu/20151012_miniturnen_a_the_trousers",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Oznámení uvádí koncert 24. 10. 2015 v Kuplungu, Király utca 46, Budapešť."
+    },
+    {
+      "id": "S2",
+      "title": "Kerületi védett épületek vizsgálata program – Kuplung",
+      "publisher": "Terézváros önkormányzata",
+      "url": "https://terezvaros.hu/files/magazines/TerezVaros20180920_5bbdc185a4d44683264174.pdf#page=6",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_history",
+      "notes": "Městský bulletin uvádí, že Kuplung na Király utca 46 fungoval od roku 2004 do 10. 9. 2018."
+    },
+    {
+      "id": "S3",
+      "title": "Király utca 46 – Kuplung",
+      "publisher": "Budapest Főváros Önkormányzata",
+      "url": "https://einfoszab.budapest.hu/File/DownloadDvD/90501?fileId=130133&filename=kotet-3__Pest_belso+I..pdf&key=fovarosi-kozgyules-nyilvanos-ulesei&organizationtype=2&parentId=6746&parenttype=2&path=Tev%C3%A9kenys%C3%A9gre%2C+m%C5%B1k%C3%B6d%C3%A9sre+vonatkoz%C3%B3+adatok&prevaction=DvdItem&prevcont=Session&sessionType=1&type=5",
+      "accessed_at": "2026-12-12",
+      "type": "official_address_record",
+      "notes": "Městský dokument identifikuje prostor Kuplung v objektu na Király utca 46."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
