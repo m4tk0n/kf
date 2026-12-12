@@ -7,7 +7,8 @@
   "city": "Košice",
   "venue_id": "v000105C",
   "band_ids": [
-    "b000164H"
+    "b000164H",
+    "b000021S"
   ],
   "tour_id": null,
   "sources": [
@@ -18,7 +19,7 @@
       "url": "https://www.punkgen.sk/reporty.php?id=51",
       "accessed_at": "2026-12-12",
       "type": "concert_report",
-      "notes": "Dobový report z uskutečněného koncertu v Collosseu v Košicích. Jako první vystoupil Hasiaci prístroj, následovali australské Ramonettes a české S.P.S. Report popisuje přibližně 45minutové vystoupení Hasiaci prístroj. Do band_ids je zařazena pouze kapela s ověřeným ID v katalogu; identifikátory Ramonettes a S.P.S. zde nejsou přidávány."
+      "notes": "Dobový report z uskutečněného koncertu v Collosseu v Košicích. Jako první vystoupil Hasiaci prístroj, následovali australské Ramonettes a jako třetí a poslední české S.P.S. Report popisuje přibližně 45minutové vystoupení Hasiaci prístroj a samostatně popisuje vystoupení S.P.S. Kalendář PUNKGEN pro tentýž den uvádí také Punkreas; report však říká, že kapela z Moldavy nedorazila. Proto Punkreas není veden mezi skutečně vystupujícími kapelami. Ramonettes zatím nemají v katalogu ověřený band_id."
     }
   ],
   "date_claims": [
@@ -162,7 +163,15 @@
     },
     "/sources/0/notes": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   }
 }
