@@ -52,3 +52,18 @@ Nové profily byly založeny v `data/band` a doplněny do odpovídajících `dat
 - Hysterics, PTV, Demontáž, Analical destroy, Legalizace, Myšlenková Křeč, Crooked Beats a další nejasné názvy je třeba ověřit samostatně.
 - Zkontrolovat všechny duplicity event ID a sjednotit `band_ids` ve všech souborech.
 - Pokračovat v systematickém procházení zbývajících eventových JSON; prioritou jsou akce, kde zdrojová poznámka uvádí více kapel, než kolik jich je v `band_ids`.
+
+
+## Další dávka – festivalové a historické line-upy
+
+- `e000231U` Urpín Fest 2017: doplněny Total Chaos (`b000317T`), E!E (`b000067E`), Resistance 77 (`b000628R`), Acidez (`b000629A`) a Punk Floid (`b000371P`) k již propojeným Načo Názov, ŠHT a Konflikt.
+- `e000331E` Punkový Rej č. 3: doplněna dohledaná katalogová ID N.V.Ú. (`b000134N`), Sex Deviants (`b000550S`), V.T. Marvin (`b000071V`), Aqva Silentia (`b000070A`), Houba (`b000254H`), Thalidomide (`b000442T`), Punk Floid (`b000371P`), Primitiv Plebs (`b000625P`) a Zóna A (`b000022Z`). Plus Mínus, Gauneři, Zpraku!, Sicherhatesystem, Rude Guerilla a Mimoritmus zůstávají bez bezpečně dohledaných profilů.
+- `e000342E` Sweet-sen fest 008: doplněna dohledaná ID The Crooked Beats (`b000277C`), MadFalls (`b000236M`), Líheň (`b000606L`), Existenc (`b000605E`), Behind the Door (`b000613B`), Stone Free (`b000612S`), Mletý Standard (`b000334M`) a Aqva Silentia (`b000070A`). Ostatní jména v dobovém programu čekají na ověření/profil.
+- `e000327E` Koncert U Pacienta: doplněny Ilegality (`b000208I`), Vision Days (`b000072V`), Aggressive Tyrants (`b000623A`), Nuit (`b000624N`), Primitiv Plebs (`b000625P`), K.Z.O. (`b000626K`) a S.P.D. (`b000627S`).
+- `e000318E` Detonator Fest No. 4: doplněno We-me-no (`b000622W`).
+- `e000321E` Rock Café Jablunkov: doplněn Model 77 (`b000594M`).
+- `e000325E` Národní dům Frýdek-Místek: doplněna Znouzectnost (`b000014Z`).
+- `e000372E` Narozeniny MT klubu: doplněna Líheň (`b000606L`).
+- `e000320E` Tančírna: doplněny Model 77 (`b000594M`) a Šanov 1 (`b000008S`).
+
+Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin. Opraveno: eventy používají existující kanonické ID `b000071V`; duplicitní profil `b000595V` a jeho indexový záznam byly odstraněny.
