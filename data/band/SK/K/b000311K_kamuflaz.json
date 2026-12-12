@@ -1,0 +1,139 @@
+{
+  "id": "b000311K",
+  "name": "Kamufláž",
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Bardejov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Bardejova, aktivní v letech 2006–2014. Vznikla přibližně na přelomu let 2006 a 2007. Založili ji Senďo (bicí), Ľubo (kytara), Rišo (kytara) a Jaro (basa); později se přidal zpěvák Chlasťo. Nahrála čtyři skladby: Intro, To ste vy, Pocit a Dnešná doba. Činnost ukončila v roce 2014.",
+  "rok-od": 2006,
+  "rok-do": 2014,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Intro",
+      "year": null,
+      "type": "recorded_track"
+    },
+    {
+      "title": "To ste vy",
+      "year": null,
+      "type": "recorded_track"
+    },
+    {
+      "title": "Pocit",
+      "year": null,
+      "type": "recorded_track"
+    },
+    {
+      "title": "Dnešná doba",
+      "year": null,
+      "type": "recorded_track"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S74",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Kamufláž v programu 7. 4. 2012 v Jazz rock café, Bardejov."
+    },
+    {
+      "id": "S2",
+      "title": "Kamufláž – Databáza slovenského punku",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapela/kamuflaz/",
+      "accessed_at": "2026-12-12",
+      "type": "band_history_profile",
+      "notes": "Profil uvádí kapelu z Bardejova aktivní v letech 2006–2014, vznik na přelomu 2006/2007. Zakladatelé Senďo (bicí), Ľubo (kytara), Rišo (kytara), Jaro (basa), později zpěvák Chlasťo. Nahrané skladby: Intro, To ste vy, Pocit, Dnešná doba. Činnost ukončena v roce 2014; poslední sestava Senďo, Ľubo, Trewor, Jaro."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    }
+  }
+}
