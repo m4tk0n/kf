@@ -64,7 +64,7 @@
       "url": "https://www.moravskatrebova.cz/filemanager/files/499341.pdf#page=32",
       "accessed_at": "2026-12-12",
       "type": "municipal_chronicle",
-      "notes": "Městská kronika potvrzuje konání V. ročníku 17.–18. 8. 2007 a uvádí přibližně 35 tuzemských i zahraničních kapel. Její počet je vyšší než 28 interpretů v dostupném festivalovém archivu; lineup proto zůstává neúplný a event se nesmí označit ok."
+      "notes": "Městská kronika potvrzuje konání V. ročníku 17.–18. 8. 2007 v Moravské Třebové a uvádí celkem 33 tuzemských i zahraničních kapel. Tento počet je vyšší než 29 aktuálně identifikovaných interpretů; lineup proto zůstává neúplný a event se nesmí označit ok."
     },
     {
       "id": "S52",
@@ -76,15 +76,6 @@
       "notes": "Oficiální archiv Leniwiec potvrzuje festival Pod Parou 17.–18. 8. 2007 a uvádí další účinkující: The Exploited, Paragraf 219, Konec konců, Vision Days, Družba, Benjaming Band, Speichelbroiss, Konflikt, Zeměžluč, Vyčůrat a spát, Punk Floid, Prawda a Oranžovej vykřičník. Tím je doložen další chybějící účinkující; celkový seznam zůstává neúplný, protože městská kronika uvádí přibližně 33 kapel a dostupný festivalový archiv 28."
     },
     {
-      "id": "S65",
-      "title": "Fest Pod Parou 2007 – lineup",
-      "publisher": "Festivaly.eu",
-      "url": "https://festivaly.eu/fest-pod-parou-2007",
-      "accessed_at": "2026-12-12",
-      "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí 28 kapel včetně Načo Názov. Městská kronika Moravské Třebové uvádí přibližně 35 účinkujících; proto jsou doplněny všechny ověřené profily, ale úplnost lineupu není potvrzena."
-    },
-    {
       "id": "S66",
       "title": "Moravská Třebová – Fest Pod Parou",
       "publisher": "Volant – oficiální archiv koncertů",
@@ -92,6 +83,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Záznam Volantu potvrzuje účast 18. 8. 2007 na festivalu Pod Parou v Moravské Třebové."
+    },
+    {
+      "id": "S67",
+      "title": "The Exploited míří do Třebové",
+      "publisher": "ČTK / Lidovky.cz",
+      "url": "https://www.lidovky.cz/domov/the-exploited-miri-do-trebove.A070817_000090_ln_noviny_sko",
+      "accessed_at": "2026-12-12",
+      "type": "news_agency_report",
+      "notes": "Dobová zpráva ČTK z 17. 8. 2007 potvrzuje konání festivalu o víkendu 17.–18. 8. 2007 v lokalitě Liščí stezka a uvádí 35 českých a zahraničních kapel. Jmenuje The Exploited, Prawda, Speichelbroiss, Zeměžluč a Visací zámek. Počet se liší od městské kroniky (33) i od seznamu Festivaly.eu (28); nejde o úplný lineup."
     }
   ],
   "date_claims": [
@@ -99,17 +99,20 @@
       "date": "2007-08-17",
       "precision": "day",
       "source_ids": [
-        "S49"
+        "S49",
+        "S51",
+        "S67"
       ],
-      "notes": "Festivaly.eu uvádí interval 17.–18. 8. 2007 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Festivaly.eu a dobové zdroje potvrzují interval 17.–18. 8. 2007; první den festivalu je použit jako datum začátku eventu, nikoli jako potvrzený den vystoupení každé kapely."
     },
     {
       "date": "2007-08-18",
       "precision": "day",
       "source_ids": [
+        "S51",
         "S66"
       ],
-      "notes": "Oficiální archiv Volantu potvrzuje účast 18. 8. 2007; konkrétní čas vystoupení Načo Názov není v tomto zdroji uveden."
+      "notes": "Městská kronika potvrzuje druhý den festivalu 18. 8. 2007; oficiální archiv Volantu dokládá účast Volantu právě 18. 8."
     }
   ],
   "field_verification": {
@@ -127,14 +130,16 @@
       "verified": true,
       "source_ids": [
         "S49",
-        "S65"
+        "S51",
+        "S67"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
         "S49",
-        "S65"
+        "S51",
+        "S67"
       ]
     },
     "/country": {
@@ -152,16 +157,15 @@
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S49",
-        "S65"
+        "S50"
       ]
     },
     "/band_ids": {
       "verified": false,
       "source_ids": [
         "S50",
-        "S51",
-        "S52"
+        "S52",
+        "S67"
       ]
     },
     "/tour_id": {
@@ -172,21 +176,23 @@
       "verified": true,
       "source_ids": [
         "S49",
-        "S65",
-        "S66"
+        "S51",
+        "S66",
+        "S67"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S51",
+        "S67"
       ]
     },
     "/date_claims/0/precision": {
@@ -198,202 +204,179 @@
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S51",
+        "S67"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S49",
+        "S51",
+        "S67"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/6": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/7": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/8": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/9": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/10": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/11": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/12": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/13": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/14": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/15": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/16": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/17": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/18": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/19": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/20": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/21": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/22": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/23": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/24": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/25": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/26": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/27": {
       "verified": true,
       "source_ids": [
-        "S65",
-        "S66"
+        "S50"
       ]
     },
     "/band_ids/28": {
