@@ -1,15 +1,18 @@
 {
   "id": "e000268K",
-  "name": "Koncert Načo Názov – Púchov",
+  "name": "Rockové mrazenie 2007 – Arakain / Arzén / Konflikt / Načo Názov / Face of Agony / Nazareth – VŠH Púchov",
   "datum_od": "2007-11-30",
   "datum_do": "2007-11-30",
   "country": "SK",
   "city": "Púchov",
-  "venue_id": null,
+  "venue_id": "v000242S",
   "band_ids": [
-    "b000069N",
+    "b000565A",
+    "b000261A",
     "b000209K",
-    "b000261A"
+    "b000069N",
+    "b000788F",
+    "b000789N"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -22,6 +25,33 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí koncerty Načo Názov v listopadu a prosinci 2007 v Novém Městě nad Váhom, Košicích, Svidníku, Púchově a Žilině."
+    },
+    {
+      "id": "S61",
+      "title": "Rockové mrazenie 2007",
+      "publisher": "Metalopolis",
+      "url": "https://www.metalopolis.net/news/18263/Rockove-mrazenie-2007/",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_event_preview",
+      "notes": "Dobová pozvánka z 16. 11. 2007 potvrzuje 30. 11. 2007, čtvrtý ročník Rockového mrazenia, místo VŠH Púchov a šest kapel: Arakain, Arzén, Konflikt, Načo Názov, Face of Agony a Nazareth."
+    },
+    {
+      "id": "S62",
+      "title": "Headlinerom Rockového mrazenia bude Nazareth",
+      "publisher": "TopStar / SITA",
+      "url": "https://topstar.noviny.sk/33023-headlinerom-rockoveho-mrazenia-bude-nazareth",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_news_report",
+      "notes": "Dobová zpráva SITA z 15. 11. 2007 potvrzuje 30. 11. 2007 v Púchově a výslovně jmenuje šest kapel. Text uvádí, že sestavu uzavírá Arzén, což potvrzuje úplnost zveřejněného programu."
+    },
+    {
+      "id": "S63",
+      "title": "Palo Chodelka – koncertní archiv 2007",
+      "publisher": "Palo Chodelka – oficiální web",
+      "url": "https://www.palochodelka.com/index.php?where=11",
+      "accessed_at": "2026-12-12",
+      "type": "official_artist_concert_archive",
+      "notes": "Oficiální archiv Konfliktu s Palem Chodelkou uvádí 30. 11. 2007 Púchov – Športová hala, Rockové Mrazenie; potvrzuje datum a venue."
     }
   ],
   "date_claims": [
@@ -29,9 +59,12 @@
       "date": "2007-11-30",
       "precision": "day",
       "source_ids": [
-        "S60"
+        "S60",
+        "S61",
+        "S62",
+        "S63"
       ],
-      "notes": "PUNKGEN uvádí Konflikt, Načo Názov a Arzén; konkrétní klub nebo sál není uveden."
+      "notes": "Datum potvrzuje PUNKGEN, dobová pozvánka Metalopolis, zpráva SITA a oficiální koncertní archiv Konfliktu."
     }
   ],
   "field_verification": {
@@ -42,43 +75,55 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61",
+        "S62"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61",
+        "S62",
+        "S63"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61",
+        "S62",
+        "S63"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61",
+        "S62"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61",
+        "S62",
+        "S63"
       ]
     },
     "/venue_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S60"
+        "S61",
+        "S63"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61",
+        "S62"
       ]
     },
     "/tour_id": {
@@ -92,49 +137,88 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61",
+        "S62",
+        "S63"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61",
+        "S62"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61",
+        "S62"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S61",
+        "S62"
       ]
     },
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61",
+        "S62",
+        "S63"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61",
+        "S62",
+        "S63"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61",
+        "S62",
+        "S63"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61",
+        "S62",
+        "S63"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S62"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S62"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S62"
       ]
     }
   }
