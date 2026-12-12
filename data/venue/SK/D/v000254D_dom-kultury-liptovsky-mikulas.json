@@ -1,0 +1,101 @@
+{
+  "id": "v000254D",
+  "name": "Dom kultúry Liptovský Mikuláš",
+  "country": "SK",
+  "city": "Liptovský Mikuláš",
+  "address": {
+    "street": "Hollého",
+    "number": "4"
+  },
+  "description": "Městský kulturní dům v Liptovském Mikuláši na Hollého 4. Pořádá koncerty populární i vážné hudby a další kulturní akce.",
+  "urls": {
+    "web": "https://www.dklm.sk/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kontakt – Dom kultúry Liptovský Mikuláš",
+      "publisher": "Dom kultúry Liptovský Mikuláš – oficiální web",
+      "url": "https://www.dklm.sk/kontakt",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální web potvrzuje název a adresu Hollého 4, 031 01 Liptovský Mikuláš."
+    },
+    {
+      "id": "S2",
+      "title": "Dom kultúry – organizácie a inštitúcie mesta",
+      "publisher": "Mesto Liptovský Mikuláš",
+      "url": "https://www.mikulas.sk/samosprava/organizacie-a-institucie-mesta/dom-kultury/",
+      "accessed_at": "2026-12-12",
+      "type": "official_municipal_venue_reference",
+      "notes": "Městská stránka potvrzuje, že Dom kultúry je rozpočtová organizace města, pořádá koncerty a sídlí na Hollého 4."
+    },
+    {
+      "id": "S3",
+      "title": "Koncerty 2005 – ŠHT",
+      "publisher": "ŠHT – oficiální archiv",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_archive",
+      "notes": "Archiv kapely uvádí 15. 4. 2005 Liptovský Mikuláš DK s Hasiacím prístrojom a Sitňanem."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
