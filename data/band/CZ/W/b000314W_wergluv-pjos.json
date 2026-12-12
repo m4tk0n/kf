@@ -1,0 +1,144 @@
+{
+  "id": "b000314W",
+  "name": "Werglův Pjos",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Česko",
+  "city": "Moravská Třebová",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/wergluvpjos?at=info&vc=1",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punkrocková kapela z Moravské Třebové, pojmenovaná v roce 2003 po vzniku původního muzikantského seskupení v roce 2002. Využívá mimo jiné housle.",
+  "rok-od": 2002,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S74",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Werglův Pjos v programu 8. 12. 2012 v Kocka rock pubu, Martin."
+    },
+    {
+      "id": "S75",
+      "title": "Werglův Pjos – osobnosti města Moravská Třebová",
+      "publisher": "Město Moravská Třebová",
+      "url": "https://tubusy.moravskatrebova.cz/tubusy/2015/dokumenty/files/13_Osobnosti_mesta.pdf#page=29",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_publication",
+      "notes": "Městská publikace označuje Werglův Pjos za punkrockovou formaci z Moravské Třebové a uvádí působení od roku 2002, vznik názvu v roce 2003."
+    },
+    {
+      "id": "S76",
+      "title": "WERGLŮV PJOS – Memento doby",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/5847/wergluv-pjos-memento-doby",
+      "accessed_at": "2026-12-12",
+      "type": "music_press",
+      "notes": "Článek uvádí vznik kapely v roce 2003, alba Lid Fucktor (2004), Pia Fraus (2009), Memento doby (2012) a její koncertní působení."
+    },
+    {
+      "id": "S77",
+      "title": "Werglův Pjos – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/wergluvpjos?at=info&vc=1",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí historii sestavy od roku 2002, pojmenování kapely v roce 2003 a kontaktní údaje."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S75",
+        "S76"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S75",
+        "S76"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S75",
+        "S76"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S74",
+        "S75",
+        "S76",
+        "S77"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    }
+  }
+}
