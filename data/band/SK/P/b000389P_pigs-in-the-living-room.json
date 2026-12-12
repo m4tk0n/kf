@@ -1,0 +1,188 @@
+{
+  "id": "b000389P",
+  "name": "Pigs In The Living Room",
+  "genres": [
+    "hardcore",
+    "metalcore",
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": "Martin",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/pitlr",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hardcoreová kapela z Martina na Slovensku, známá také pod zkratkou PITLR. Bandzone ji řadí k hardcore/metalcore a uvádí lokalitu Martin; Bandcamp uvádí původ v Dražkovcích a výslovně ji označuje jako hardcore kapelu z Martina. V roce 2014 vydala nahrávky FIRST a Lost & Found.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "FIRST",
+      "year": 2014,
+      "type": "album"
+    },
+    {
+      "title": "Lost & Found",
+      "year": 2014,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí PIGS IN THE LIVING ROOM (SK) v programu koncertu 28. 12. 2012 v Kocka rock pubu v Martině."
+    },
+    {
+      "id": "S2",
+      "title": "Pigs In The Living Room – profil kapely na Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pitlr",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí hardcore/metalcore a lokalitu Martin."
+    },
+    {
+      "id": "S3",
+      "title": "Pigs In The Living Room – Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://pigsinthelivingroommtxhc.bandcamp.com/community",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Dražkovce, Slovakia a výslovně popisuje Pigs In The Living Room jako hardcore band from Martin, Slovakia."
+    },
+    {
+      "id": "S4",
+      "title": "Lost & Found – album",
+      "publisher": "Bandcamp",
+      "url": "https://pigsinthelivingroommtxhc.bandcamp.com/album/lost-found",
+      "accessed_at": "2026-12-12",
+      "type": "discography",
+      "notes": "Bandcamp uvádí vydání alba Lost & Found dne 17. 10. 2014."
+    },
+    {
+      "id": "S5",
+      "title": "Pigs In The Living Room – profil a vydání FIRST",
+      "publisher": "Bandcamp",
+      "url": "https://pigsinthelivingroommtxhc.bandcamp.com/community",
+      "accessed_at": "2026-12-12",
+      "type": "discography",
+      "notes": "Příspěvek na oficiálním Bandcampu uvádí vydání FIRST dne 27. 3. 2014."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
