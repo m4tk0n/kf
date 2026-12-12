@@ -321,3 +321,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Znovu porovnány zdroje k veřejné zkoušce v Horském parku: oficiální chronologie Zóny A výslovně říká, že zahrát stihly pouze Barbus a Krach (https://www.zonaa.sk/historia.html). Retrospektivní rozhovor s členy Barbusu uvádí, že Barbus odehrál celý set a Krach dvě skladby; historie Krachu potvrzuje zásah během čtvrté skladby (https://www.databazapunku.sk/kapela/krach/). Dobový fanzin In Flagranti 6 a rozhovor s Koňýkem dokládají, že čtveřice Barbus, Krach, Tlak a Zóna A byla avizována/uváděna v souvislosti se zrušeným koncertem, nikoli že všechny čtyři skupiny vystoupily (https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-6.html).
 - Skutečný odehraný lineup tvoří Barbus (`b000052B`) a Krach (`b000051K`); Tlak a Zóna A se do `band_ids` nepřidávají. Oba existující profily odpovídají kapelám a kanonickým ID.
 - Přesný den zůstává sporný: dobový report uvádí „v pátek 27. září“ bez roku, zatímco 27. 9. 1987 byla neděle. Datum proto zůstává na úrovni září 1987 (`1987-09-xx`). Rozsah skutečných vystoupení je doložen; event je označen `ok` v `event_oprava.json`.
+
+
+### Revize eventu e000191P – první koncert 4 Promile
+
+- Zdroj Punk.cz výslovně uvádí první koncert 4 Promile dne 6. 1. 1990 v Děčíně společně s Thonax a Kabátem (https://www.punk.cz/index.asp?menu=602&record=5541). Kontrola katalogu potvrdila kanonická ID: 4 Promile `b000065#`, Thonax `b000098T`, Kabát `b000099K`; všechna tři ID jsou již v eventu `band_ids`.
+- Opraveny zastaralé poznámky v event JSON, které tvrdily, že profily spoluúčinkujících nejsou ověřeny a že je propojena pouze 4 Promile.
+- Zdroj neuvádí konkrétní děčínské místo konání. `venue_id` proto zůstává `null` a event zůstává bez `ok`; nebudu domýšlet klub ani sál.
