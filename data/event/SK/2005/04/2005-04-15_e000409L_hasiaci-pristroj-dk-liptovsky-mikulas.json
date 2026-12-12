@@ -20,6 +20,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový koncertní přehled uvádí tuto akci, datum, město, prostor a uvedený program. Jde o archivní kalendářní položku; bez samostatného dobového reportu, plakátu nebo jiné nezávislé evidence není potvrzeno, že se akce uskutečnila ani že všichni uvedení účinkující skutečně vystoupili. Venue není propojeno s ID katalogu, protože přesná identita prostoru nebyla v datech ověřena. Archiv uvádí prostor pod názvem „DK“."
+    },
+    {
+      "id": "S2",
+      "title": "ŠHT – koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí 15. 4. 2005 Liptovský Mikuláš, DK a spoluúčinkující Hasiaci prístroj a Sitňan."
     }
   ],
   "date_claims": [
@@ -30,6 +39,14 @@
         "S1"
       ],
       "notes": "Datum je uvedeno v ročníkovém koncertním archivu PUNKGEN; samotná archivní položka nepotvrzuje konání akce."
+    },
+    {
+      "date": "2005-04-15",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Datum a místo jsou uvedeny také v koncertním archivu ŠHT."
     }
   ],
   "field_verification": {
@@ -84,13 +101,15 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0": {
@@ -121,6 +140,36 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
