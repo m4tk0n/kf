@@ -548,3 +548,10 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - Archiv Totálního nasazení potvrzuje 8. 8. 2003 na hřišti Kunčice Aqva Silentia, Kohout plaší smrt, Tass a další kapely. Příznak úplnosti /band_ids opraven na false; další účinkující nejsou pojmenováni.
 - Event zůstává bez ok.
+
+
+### Revize eventu e000334E – Zelesa Fest, Kamýk nad Vltavou
+
+- Oficiální web obce potvrzuje současný název „Kamýk nad Vltavou“; archiv The Fialky používá podobu „Kamejk nad Vltavou“. Opraveno pole city na Kamýk nad Vltavou.
+- Zachována pracovní podoba názvu „Zelesa Fest“, ale zdrojový archiv píše „Zalesa fest“; pravopisný rozpor zůstává zaznamenán.
+- Archiv uvádí Aqva Silentia, Ohlašovnu a výpustku „…“. Příznak úplnosti /band_ids opraven na false; konkrétní venue ani další účinkující nejsou doloženi. Event bez ok.
