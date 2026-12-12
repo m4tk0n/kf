@@ -9,7 +9,7 @@
   "band_ids": [
     "b000026U"
   ],
-  "tour_id": null,
+  "tour_id": "t000007U",
   "sources": [
     {
       "id": "S1",
@@ -19,6 +19,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_database",
       "notes": "Záznam uvádí UK Subs, datum 27. 2. 1991, KD Eden a Prahu."
+    },
+    {
+      "id": "S2",
+      "title": "UK Subs – koncertní historie 1991",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/bands/uk-subs?year=1991",
+      "accessed_at": "2026-12-12",
+      "type": "concert_tour_archive",
+      "notes": "Archiv zachycuje souvislou evropskou sérii UK Subs v únoru 1991, včetně zastávek ve Vídni, Záhřebu, Kodani, Oslu a Praze."
     }
   ],
   "date_claims": [
@@ -81,8 +90,11 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/date_claims": {
       "verified": true,
@@ -118,6 +130,13 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
