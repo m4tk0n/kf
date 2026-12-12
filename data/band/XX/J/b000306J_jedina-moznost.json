@@ -35,6 +35,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí Jedinou možnosť jako účinkující na akci 10. 2. 2007 v S klubu v Prievidzi. Archiv ŠHT na stejném datu uvádí Sitňan místo ŠHT/Jediné možnosti; rozpor je zaznamenán v eventu e000413P."
+    },
+    {
+      "id": "S74",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Chronologie ŠHT uvádí Jedinou možnosť jako spoluúčinkující na Halloween party 4. 11. 2017 v U Džajra v Žiaru nad Hronom."
     }
   ],
   "field_verification": {
@@ -98,7 +107,8 @@
       "verified": true,
       "source_ids": [
         "S72",
-        "S73"
+        "S73",
+        "S74"
       ]
     }
   }
