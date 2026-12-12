@@ -2,19 +2,24 @@
   "id": "e000233X",
   "name": "XII. Punk Fest",
   "datum_od": "2018-02-24",
-  "datum_do": "2018-02-25",
+  "datum_do": "2018-02-24",
   "country": "CZ",
   "city": "Havlíčkův Brod",
   "venue_id": "v000081H",
   "band_ids": [
-    "b000069N",
-    "b000103D",
-    "b000191C",
+    "b000328P",
+    "b000329H",
     "b000243R",
-    "b000233Z",
+    "b000069N",
+    "b000332R",
     "b000134N",
+    "b000103D",
     "b000074P",
-    "b000328P"
+    "b000191C",
+    "b000320J",
+    "b000331R",
+    "b000233Z",
+    "b000333T"
   ],
   "tour_id": null,
   "sources": [
@@ -35,6 +40,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_report",
       "notes": "Dobový report potvrzuje účast Načo Názov, Do řady!, Čertůf punk, Rozpor, Zputnik, N.V.Ú. a P.S.; zmiňuje také vystoupení Purgen. Autor výslovně neuvádí úplný seznam kapel, proto zůstává lineup neúplný."
+    },
+    {
+      "id": "S77",
+      "title": "PUNKGEN – koncerty 2018; XII. Punk Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 24. 2. 2018 od 16:00 v Hale Bodus v Havlíčkově Brodě program Purgen, High Society, Rozpor, Načo Názov, Rúbanisko, N.V.Ú., Do Řady!, P.S., Čertůf Punk, Just War, RV-4, Zputnik a T.D.O. Dobový plakát XII. Punk Fest potvrzuje datum, čas, místo a program. Přímý soubor plakátu: https://punkgen.sk/plagaty/punkfest12.jpg."
     }
   ],
   "date_claims": [
@@ -42,9 +56,11 @@
       "date": "2018-02-24",
       "precision": "day",
       "source_ids": [
+        "S77",
+        "S2",
         "S49"
       ],
-      "notes": "Festivaly.eu uvádí interval 24.–25. 2. 2018 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Dobový plakát PUNKGEN potvrzuje 24. 2. 2018, začátek v 16:00, Halu Bodus a třináct kapel. Report z 24. 2. potvrzuje uskutečnění. Festivaly.eu uvádí interval 24.–25. 2., ale druhý den se nepodařilo doložit primárním pramenem; v katalogu je proto zachován pouze doložený den 24. 2."
     }
   ],
   "field_verification": {
@@ -55,44 +71,44 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S77"
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S77",
+        "S2"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S77"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S77"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S77"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S77"
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S77"
       ]
     },
     "/tour_id": {
@@ -102,40 +118,133 @@
       ]
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S77",
+        "S2",
         "S49"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S77"
       ]
     },
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S77",
+        "S2"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S77"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
+        "S77",
+        "S2",
         "S49"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
+        "S77",
+        "S2",
         "S49"
       ]
+    },
+    "/url_plakat": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/cas_zacatku": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
     }
-  }
+  },
+  "url_plakat": "https://punkgen.sk/plagaty/punkfest12.jpg",
+  "cas_zacatku": "16:00"
 }
