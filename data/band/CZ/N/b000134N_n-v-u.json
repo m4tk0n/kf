@@ -99,6 +99,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 24. 2. 2018 od 16:00 v Hale Bodus v Havlíčkově Brodě program Purgen, High Society, Rozpor, Načo Názov, Rúbanisko, N.V.Ú., Do Řady!, P.S., Čertůf Punk, Just War, RV-4, Zputnik a T.D.O. Dobový plakát XII. Punk Fest potvrzuje datum, čas, místo a program. Přímý soubor plakátu: https://punkgen.sk/plagaty/punkfest12.jpg."
+    },
+    {
+      "id": "S8",
+      "title": "Malomocnost prázdnoty, N.V.Ú., Aqva Silentia – program Barráku",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/program/760-malomocnost-prazdnoty-nvu-aqva-silentia",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_event_listing",
+      "notes": "Oficiální program Barráku potvrzuje účast N.V.Ú. na koncertě 25. 9. 2020 v Ostravě společně s Malomocností prázdnoty a Aqva Silentia."
     }
   ],
   "field_verification": {
@@ -111,7 +120,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S8"
       ]
     },
     "/genres": {
@@ -163,7 +173,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S8"
       ]
     },
     "/rok-od": {
@@ -207,7 +218,8 @@
         "S5",
         "S6",
         "S75",
-        "S77"
+        "S77",
+        "S8"
       ]
     },
     "/diskografie/0/rok": {
@@ -311,6 +323,34 @@
       "source_ids": []
     },
     "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/notes": {
       "verified": true,
       "source_ids": []
     }
