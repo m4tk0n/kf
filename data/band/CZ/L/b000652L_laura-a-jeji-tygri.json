@@ -1,0 +1,140 @@
+{
+  "id": "b000652L",
+  "name": "Laura a její tygři",
+  "genres": [
+    "new wave rock"
+  ],
+  "country": "CZ",
+  "city": "Most",
+  "urls": {
+    "web": "https://lauranet.cz/"
+  },
+  "description": "Mostecká rocková skupina založená Karlem Šůchou na konci roku 1985 v klubu Neprakta. Její zvuk propojuje rock, funk a dechovou sekci.",
+  "rok-od": 1985,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Laura a její tygři",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2622-laura-a-jeji-tygri/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí založení v roce 1985 v Mostě, historii, členy a styl skupiny."
+    },
+    {
+      "id": "S2",
+      "title": "Laura a její tygři",
+      "publisher": "Český hudební slovník",
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/index.php?id=1000436&option=com_mdictionary&task=record.record_detail",
+      "accessed_at": "2026-12-12",
+      "type": "musicological_encyclopedia",
+      "notes": "Potvrzuje založení koncem roku 1985 v Mostě a charakteristiku rockové skupiny."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
