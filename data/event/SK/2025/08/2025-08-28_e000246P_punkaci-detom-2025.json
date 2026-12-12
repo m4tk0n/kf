@@ -5,7 +5,7 @@
   "datum_do": "2025-08-30",
   "country": "SK",
   "city": "Opatovce",
-  "venue_id": "v000091F",
+  "venue_id": "v000241K",
   "band_ids": [
     "b000535R",
     "b000296T",
@@ -71,7 +71,7 @@
       "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2025/",
       "accessed_at": "2026-12-12",
       "type": "festival_archive",
-      "notes": "Archiv uvádí termín 28.–30. 8. 2025, Kemping Rybníky Opatovce a kompletní line-up i denní program. Degradace vystoupila 30. 8. 2025 v čase 20:00–20:40 na United Stage; v programu jsou uvedeni i další interpreti všech tří festivalových dnů."
+      "notes": "Darkzinův archiv uvádí kompletní program 45 interpretů na třech dnech a dvou scénách; zahrnuje i denní rozpis. Program 30. 8. 2025 obsahuje 16 kapel, které jsou všechny součástí 45 band_ids v tomto festivalovém eventu."
     },
     {
       "id": "S2",
@@ -83,13 +83,13 @@
       "notes": "Program festivalu potvrzuje denní rozpis 28.–30. 8. 2025, včetně vystoupení Degradace 30. 8. v 20:00–20:40."
     },
     {
-      "id": "S2",
-      "title": "Punkáči deťom 2025 – kompletní program po dnech a scénách",
-      "publisher": "Darkzin",
-      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2025/",
+      "id": "S3",
+      "title": "Punkáči deťom 2025 – oficiální festivalový web",
+      "publisher": "Punkáči deťom – organizátor",
+      "url": "https://punkaci2024.dvebe.sk/",
       "accessed_at": "2026-12-12",
-      "type": "festival_archive_with_schedule",
-      "notes": "Archiv zveřejňuje kompletní rozpis všech 45 hudebních interpretů na třech dnech a dvou scénách. Všech 45 názvů odpovídá aktuálním band_ids. Zrušený účinkující Začiatok Konca je výslovně uveden jako odpadlý a není v seznamu."
+      "type": "official_festival_venue_information",
+      "notes": "Oficiální web potvrzuje termín 28.–30. 8. 2025 a místo Kemping Rybníky Opatovce; zároveň výslovně rozlišuje festivalový areál od Farma Ryby."
     }
   ],
   "date_claims": [
@@ -98,7 +98,8 @@
       "precision": "day",
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ],
       "notes": "Začátek festivalu podle archivního programu."
     },
@@ -107,7 +108,8 @@
       "precision": "day",
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ],
       "notes": "Druhý den festivalu podle archivního programu."
     },
@@ -116,7 +118,8 @@
       "precision": "day",
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ],
       "notes": "Závěrečný den festivalu; Degradace vystoupila v 20:00–20:40."
     }
@@ -136,17 +139,17 @@
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S49",
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S49",
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/country": {
@@ -164,12 +167,13 @@
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S3"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
@@ -180,9 +184,9 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S49",
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/0": {
