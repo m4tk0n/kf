@@ -1,0 +1,185 @@
+{
+  "id": "b000226V",
+  "name": "Vandali",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela, která podle rozhovoru PUNKGEN hrála přibližně od roku 2003; některé skladby vznikly už kolem roku 1999. Vznikla jako vedlejší projekt skupiny CAD. Název se krátce změnil z Vandali na Butt Spencer a poté se kapela vrátila k názvu Vandali. Sestava v rozhovoru z roku 2007: Pišta Vandal Wilson (zpěv, kytara), Basia Vandal Noiseovna (basa, občas zpěv) a Valer Vandal Tornad (bicí).",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S7",
+      "title": "Underground fest 2006 – line-up",
+      "publisher": "Last.fm",
+      "url": "https://www.last.fm/festival/3337763+Underground+fest+2006/lineup",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Archivní festivalová stránka uvádí Hasiaci prístroj mezi účinkujícími 8. 7. 2006 v Elefant klubu v Martině. Line-up dále zahrnuje Absurdita, Atentat, Chov-hro-chov, Ježišovi Pivo Nelej, Kaktus, Maso, Nulove spojenie, N.V.Ú., Rozpor, Sitňan, Soukromey pozemek a Vandali."
+    },
+    {
+      "id": "S2",
+      "title": "Vandali – rozhovor na PUNKGEN",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/interview.php?with=vandali",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor z 1. 1. 2007 uvádí členy Pišta Vandal Wilson (zpěv/kytara), Basia Vandal Noiseovna (basa, občas zpěv) a Valer Vandal Tornad (bicí). Kapela hrála přibližně od roku 2003, některé písně vznikly už kolem 1999. Původně se jmenovala Vandali, krátce Butt Spencer, poté se vrátila k názvu Vandali. Vznikla jako vedlejší projekt skupiny CAD."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S54",
+        "S7"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
