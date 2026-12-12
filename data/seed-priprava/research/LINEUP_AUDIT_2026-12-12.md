@@ -462,3 +462,12 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - Dobový přehled píše „Resistance ZZ“, zatímco oficiální archiv ŠHT a archiv Attack of Rage shodně uvádějí Resistance 77. Zachováno kanonické ID Resistance 77 (b000628R); variantu „Resistance ZZ“ nelze bez dalšího zdroje zakládat jako druhou kapelu.
 - Festivalový přehled Festivaly.eu eviduje také „I AM I“, ale nebyl nalezen nezávislý primární pramen ani bezpečná identifikace tohoto jména. Zatím nepřidávat do band_ids; ponechat jako neověřenou stopu.
 - Pramen Attack of Rage uvádí dalších osm nejmenovaných kapel; festivalový program proto není kompletní. Místo je v dostupných zdrojích popsáno jako Banská Bystrica–Šalková, ale konkrétní areál není spolehlivě doložen; venue_id zůstává null. Event zůstává bez ok.
+
+
+### Konsolidace duplicitního záznamu XII. Punk Fest – e000233X / e000302N
+
+- Porovnány záznamy e000233X a e000302N. Jde o tutéž akci v Hale Bodus v Havlíčkově Brodě dne 24. 2. 2018: shodný název, místo a datum; osm jmen z reportu se překrývá s třinácti kapelami na dobovém plakátu PUNKGEN.
+- Kanonický záznam ponechán pod starším ID e000233X. Doplněn úplný plakátový lineup: Purgen, High Society, Rozpor, Načo Názov, Rúbanisko, N.V.Ú., Do Řady!, P.S., Čertůf punk, Just War, RV-4, Zputnik a T.D.O. Všechny kapely používají existující profily.
+- Přidán zdroj S77 (PUNKGEN, včetně plakátu https://punkgen.sk/plagaty/punkfest12.jpg), čas začátku 16:00 a potvrzené venue Hala Bodus. Report Punk.cz potvrzuje, že se akce 24. 2. uskutečnila.
+- Sekundární Festivaly.eu uvádí interval 24.–25. 2., ale plakát a report potvrzují pouze 24. 2.; druhý den se nepodařilo doložit, proto je event veden pouze na 24. 2.
+- Duplicitní soubor e000302N odstraněn, jeho položka odebrána z indexu, odkaz v profilu Načo Názov přesměrován na e000233X. Tracker: e000233X označen ok; e000302N zaznamenán jako duplicitní a sloučený do e000233X.
