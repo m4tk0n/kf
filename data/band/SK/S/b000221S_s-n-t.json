@@ -1,0 +1,191 @@
+{
+  "id": "b000221S",
+  "name": "S.N.T.!",
+  "genres": [
+    "punk",
+    "hardcore"
+  ],
+  "country": "Slovensko",
+  "city": "Púchov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/snt",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punk-hardcoreová kapela S.N.T.! z Púchova. Bandzone eviduje její profil od roku 2007 a nahrávky Pre boha! (2008), Blázinec (2008), Kráľovstvo Hovien (2009), My nie sme vaši ľudia (2009) a Chorý systém (2009). Člen Mekýš působil také v Načo Názov.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Pre boha!",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Blázinec",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Kráľovstvo Hovien",
+      "year": 2009,
+      "type": "single"
+    },
+    {
+      "title": "My nie sme vaši ľudia",
+      "year": 2009,
+      "type": "single"
+    },
+    {
+      "title": "Chorý systém",
+      "year": 2009,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S36",
+      "title": "Totální nasazení – archiv koncertů",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv kapely uvádí 13. 5. 2006 Púchov, XXX klub; společně s Načo Názov, Ilegality a S.N.T.!."
+    },
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    },
+    {
+      "id": "S1",
+      "title": "S.N.T! – profil kapely na Bandzone",
+      "publisher": "S.N.T!",
+      "url": "https://bandzone.cz/snt",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Bandzone uvádí Púchov, žánr punk-hardcore a nahrávky z let 2008–2009."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S35",
+        "S36"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S35",
+        "S36"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
