@@ -1,0 +1,277 @@
+{
+  "id": "e000570D",
+  "name": "Jihlava's Not Dead Fest – The Fialky / Muerti / Degradace / Houba / Nežfaleš – Letní kino, Jihlava",
+  "datum_od": "2014-06-07",
+  "datum_do": "2014-06-07",
+  "country": "CZ",
+  "city": "Jihlava",
+  "venue_id": "v000181L",
+  "band_ids": [
+    "b000349T",
+    "b000400M",
+    "b000278D",
+    "b000254H",
+    "b000344N"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Oficiální archiv The Fialky uvádí 7. 6. 2014 Jihlava/Letní kino – Jihlava's Not Dead Fest, s účastí Muerti, Degradace, Houba a Nežfaleš. Dále uvádí 6. 6. 2015 Jihlava/Letní kino – Jihlava's Not Dead Fest, s účastí Houba, Muerti, Konflikt a Degradace. Za znakem „..“ jsou další účinkující, jejich jména archiv neuvádí."
+    },
+    {
+      "id": "S2",
+      "title": "Jihlava's Not Dead Fest 3 – koncertní záznam",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zaciatokkonca?at=gig&gy=2013",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Záznam ročníku 2013 uvádí Jihlava's Not Dead Fest 3 v Jihlavě v klubu Amfiteátr Jihlava."
+    },
+    {
+      "id": "S3",
+      "title": "Koncerty – archiv Zóna A",
+      "publisher": "Zóna A",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv Zóny A uvádí 8. 6. 2013 Jihlava, Areál letního kina, Jihlava's Not Dead Fest 3."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2014-06-07",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum podle oficiálního archivu The Fialky."
+    }
+  ],
+  "notes": "Oficiální archiv The Fialky uvádí 7. 6. 2014 Jihlava/Letní kino a spoluúčinkující Muerti, Degradaci, Houba a Nežfaleš. Další účinkující jsou naznačeni zkratkou „..“, ale nejsou pojmenováni. Jde o archivní koncertní záznam, nikoli následný report.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "v000181L",
+  "name": "Letní kino Jihlava",
+  "country": "CZ",
+  "city": "Jihlava",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Areál letního kina v Jihlavě, používaný pro festival Jihlava's Not Dead Fest. Retrospektivní archiv The Fialky uvádí tento prostor u ročníků 2014 a 2015; ročník 2013 je doložen také jako Amfiteátr Jihlava / Areál letního kina.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Oficiální archiv The Fialky uvádí 7. 6. 2014 Jihlava/Letní kino – Jihlava's Not Dead Fest, s účastí Muerti, Degradace, Houba a Nežfaleš. Dále uvádí 6. 6. 2015 Jihlava/Letní kino – Jihlava's Not Dead Fest, s účastí Houba, Muerti, Konflikt a Degradace. Za znakem „..“ jsou další účinkující, jejich jména archiv neuvádí."
+    },
+    {
+      "id": "S2",
+      "title": "Jihlava's Not Dead Fest 3 – koncertní záznam",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zaciatokkonca?at=gig&gy=2013",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Záznam ročníku 2013 uvádí Jihlava's Not Dead Fest 3 v Jihlavě v klubu Amfiteátr Jihlava."
+    },
+    {
+      "id": "S3",
+      "title": "Koncerty – archiv Zóna A",
+      "publisher": "Zóna A",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv Zóny A uvádí 8. 6. 2013 Jihlava, Areál letního kina, Jihlava's Not Dead Fest 3."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
