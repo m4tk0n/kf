@@ -1,0 +1,63 @@
+{
+  "id": "b000625P",
+  "name": "Primitiv Plebs",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Název účinkující kapely je doložen archivem Cecek Records. Další identifikační údaje zatím nebyly ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cecek Records – archiv koncertů",
+      "publisher": "Cecek Records",
+      "url": "https://www.cecek.com/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv Cecek Records uvádí Primitiv Plebs v line-upu koncertu U Pacienta 20. 4. 2002."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
