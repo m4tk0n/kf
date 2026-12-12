@@ -29,6 +29,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 28. 5. 2016 od 13:00 v Urban spote (bývalé kino Hviezda) v Banské Bystrici Načo Názov, Dimenzia X, Leniwiec, Skampararas, Just War, the Rockefellas, True Reason, Pivnica, Hasiaci Prístroj a Paskuda. Dobový plakát Sloboda Fest potvrzuje datum, místo, začátek i celý program. Přímý soubor plakátu: https://punkgen.sk/plagaty/slobodafest.jpg."
+    },
+    {
+      "id": "S2",
+      "title": "28. 5. 2016 Sloboda Fest – koncertní report",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/reporty.php?id=533",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Dobový report z 2. 6. 2016 popisuje Sloboda Fest v Urban spote v Banské Bystrici, zmiňuje Hasiaci prístroj a ostatní účinkující. Jde o nezávislé potvrzení konání akce a účasti kapely."
     }
   ],
   "cas_zacatku": "13:00",
@@ -37,9 +46,18 @@
       "date": "2016-05-28",
       "precision": "day",
       "source_ids": [
-        "S76"
+        "S76",
+        "S2"
       ],
       "notes": "Dobový plakát Sloboda Fest uvádí 28. 5. 2016, začátek ve 13:00 a Urban Spot – Bývalá Hviezda."
+    },
+    {
+      "date": "2016-05-28",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Report PUNKGEN je nadepsán datem 28. 5. 2016 a popisuje Sloboda Fest v Urban spote."
     }
   ],
   "field_verification": {
@@ -86,7 +104,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S76"
+        "S76",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -102,7 +121,8 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S76"
+        "S76",
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -163,6 +183,50 @@
       "verified": true,
       "source_ids": [
         "S76"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S76",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S76",
+        "S2"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
