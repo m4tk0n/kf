@@ -1,0 +1,167 @@
+{
+  "id": "b000230Z",
+  "name": "Začiatok Konca",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková a hardcoreová kapela Začiatok konca, založená v roce 1990. Dochovaný přehled historie uvádí rané sestavy, první koncerty a demo Kričím o pomoc! z roku 1994. PUNKGEN ji zachycuje také na koncertních programech v letech 2010 a 2015.",
+  "rok-od": 1990,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S53",
+      "title": "Punk Show – Moravany nad Váhom 30. 4. 2010",
+      "publisher": "Szene1.at / SIGI agency",
+      "url": "https://www.szene1.at/event/punk_show_kulturny_dom_moravany_nad_vahom_30-4-2010-eid252278",
+      "accessed_at": "2026-12-09",
+      "type": "event_listing",
+      "notes": "Archivní pozvánka uvádí 30. 4. 2010 od 19:00 v kulturním domě v Moravanech nad Váhom; Načo Názov, Začiatok Konca, Punkreas a Odpad."
+    },
+    {
+      "id": "S75",
+      "title": "PUNKGEN – koncerty 2015",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2015",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 25. 4. 2015 v 17:00 v klubu Oko v Havlíčkově Brodě program TOTAL CHAOS, NAČO NÁZOV, ZAČIATOK KONCA, N.V.Ú., DO ŘADY!, ČERTŮF PUNK, JUST WÄR a ANGRY BRIGADE."
+    },
+    {
+      "id": "S1",
+      "title": "Začiatok konca – profil kapely na GoOut",
+      "publisher": "GoOut",
+      "url": "https://goout.net/sk/zaciatok-konca/pzpot/",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Profil uvádí slovenskou punkovou/hardcore kapelu založenou v roce 1990."
+    },
+    {
+      "id": "S2",
+      "title": "Začiatok konca – historie a diskografie",
+      "publisher": "CS Music",
+      "url": "https://www.csmusic.sk/skup-938-zaciatok-konca",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography_and_discography",
+      "notes": "Historie uvádí vznik v roce 1990, rané členy a první demo Kričím o pomoc! z roku 1994."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S53"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S53",
+        "S75"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
