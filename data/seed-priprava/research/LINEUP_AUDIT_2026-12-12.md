@@ -314,3 +314,10 @@ Při navazující kontrole oficiálního koncertního archivu Zóny A (https://w
 - `e000180K` – 15. 3. 1984, PKO, obvodná súťaž amatérskych skupín. Archiv jmenuje Paradox, Ex Tip, Brutus, Acylpirin a Mona Líza a pokračuje výpustkou. Aktuální `band_ids` obsahují těchto pět doložených kapel; úplnost programu není prokázána, bez `ok`.
 
 Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiální archiv je dostatečný pro potvrzení uvedených účastí, nikoli pro označení těchto přehlídek jako kompletně ověřených. Další postup vyžaduje samostatný dobový program, plakát nebo nezávislý pramen uvádějící úplný seznam.
+
+
+### Uzavření eventu e000187H – Horský park, září 1987
+
+- Znovu porovnány zdroje k veřejné zkoušce v Horském parku: oficiální chronologie Zóny A výslovně říká, že zahrát stihly pouze Barbus a Krach (https://www.zonaa.sk/historia.html). Retrospektivní rozhovor s členy Barbusu uvádí, že Barbus odehrál celý set a Krach dvě skladby; historie Krachu potvrzuje zásah během čtvrté skladby (https://www.databazapunku.sk/kapela/krach/). Dobový fanzin In Flagranti 6 a rozhovor s Koňýkem dokládají, že čtveřice Barbus, Krach, Tlak a Zóna A byla avizována/uváděna v souvislosti se zrušeným koncertem, nikoli že všechny čtyři skupiny vystoupily (https://muzika-komunika.blogspot.com/2010/08/in-flagranti-zin-c-6.html).
+- Skutečný odehraný lineup tvoří Barbus (`b000052B`) a Krach (`b000051K`); Tlak a Zóna A se do `band_ids` nepřidávají. Oba existující profily odpovídají kapelám a kanonickým ID.
+- Přesný den zůstává sporný: dobový report uvádí „v pátek 27. září“ bez roku, zatímco 27. 9. 1987 byla neděle. Datum proto zůstává na úrovni září 1987 (`1987-09-xx`). Rozsah skutečných vystoupení je doložen; event je označen `ok` v `event_oprava.json`.
