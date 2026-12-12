@@ -1,0 +1,237 @@
+{
+  "id": "b000208I",
+  "name": "Ilegality",
+  "genres": [
+    "punk",
+    "hardcore"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/ilegality",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bratislavská punk-hardcoreová kapela, která se na Bandzone označuje jako Old punk generation. Profil zveřejňuje vlastní skladby a singly z let 2008–2017, mimo jiné Spasiteľ, Americký sen, Zlaté časy, ...si tu už dávno – ľudské zlo, Každý deň, Rock and roll star a Veríme v peniaze.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Spasiteľ",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Americký sen",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Zlaté časy",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Stačí už iba označiť cieľ",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "...si tu už dávno – ľudské zlo",
+      "year": 2010,
+      "type": "single"
+    },
+    {
+      "title": "Každý deň",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Rock and roll star",
+      "year": 2017,
+      "type": "single"
+    },
+    {
+      "title": "Veríme v peniaze",
+      "year": 2017,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S36",
+      "title": "Totální nasazení – archiv koncertů",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv kapely uvádí 13. 5. 2006 Púchov, XXX klub; společně s Načo Názov, Ilegality a S.N.T.!."
+    },
+    {
+      "id": "S35",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncerty Načo Názov v Púchově 7. 7. 2006 (s Picasso Blot, S.N.T.!, Recidiva, Fatal Error) a 20. 10. 2006 (s Zeměžluč, Picasso Blot, Bariéra, Scarto, Ilegality). U obou položek uveden klub XXX / XXX klub."
+    },
+    {
+      "id": "S37",
+      "title": "20.10.2006 Bariéra, Načo Názov, Ilegality, Zeměžluč; Púchov, XXL",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=66",
+      "accessed_at": "2026-12-09",
+      "type": "concert_report",
+      "notes": "Dobový report návštěvníka koncertu potvrzuje vystoupení Načo Názov 20. 10. 2006 v Púchově. V textu je klub označen jako XXX, nadpis reportu uvádí XXL. Zmiňuje také Joskův obchod Stopa."
+    },
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S55",
+      "title": "Ilegality – profil kapely na Bandzone",
+      "publisher": "Ilegality",
+      "url": "https://bandzone.cz/ilegality",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punk-hardcore kapelu z Bratislavy, profilovanou jako Old punk generation. Zveřejněné singly: spasiteľ, americký sen, zlaté časy a staci uz iba oznacit ciel (2008), ...si tu už dávno-ľudské zlo (2010), Každý deň (2014), Rock and roll star a Veríme v peniaze (2017)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S36",
+        "S35",
+        "S37",
+        "S54"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
