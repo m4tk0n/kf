@@ -801,3 +801,11 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Sloučeny dva profily Nomura `b000776N` do jediného českého profilu `data/band/CZ/N/b000776N_nomura.json`; odstraněna duplicitní kopie v `XX` a její indexový záznam. ID zůstává stejné a je používáno v eventech.
 - Kolize `b000420T` mezi britským sólovým interpretem TV Smith a slovenskou kapelou The Bullboxers vyřešena: TV Smith ponechává `b000420T`, The Bullboxers přečíslováni na `b000915B`. Opraveny eventy e000232P a e000559D i index SK_T.
 - Čítač kapel nastaven na 915; kontrola přesného ID ukázala, že po opravách už nezůstávají další duplicitní plné band ID.
+
+
+### Revize eventu e000323E – Vagon, Praha (13. 12. 2002)
+
+- Oficiální koncertní archiv Totálního nasazení uvádí přesné datum, Vagon v Praze a dvě jmenované kapely: Aqva Silentia (`b000070A`) a Zeměžluč (`b000111Z`). Je to jediný nalezený konkrétní pramen k line-upu této akce; profily obou kapel potvrzují jejich identitu, nikoli účast na tomto konkrétním koncertě.
+- Identitu a existenci klubu Vagon nezávisle potvrzuje článek MF DNES/iDNES z 12. 12. 2000: klub se nacházel ve sklepě Paláce Metro na Národní třídě a pořádal pravidelné živé koncerty. Přesné číslo domu nebylo ověřeno.
+- Do eventu a profilu venue byl doplněn nezávislý historický zdroj iDNES. Ověření `/venue_id` je nyní podloženo dvěma zdroji. `/band_ids` zůstává `verified: false`, protože nebyl nalezen druhý nezávislý pramen ke konkrétnímu line-upu a jeho úplnosti. Event proto **není označen jako ok**.
+- Zdroje: https://totaci.cz/koncerty ; https://www.idnes.cz/zpravy/domaci/klub-vagon-na-narodni-tride-patri-rocku-i-kuzelk am.A001212_124901_praha_kultura_lin ; https://www.zemezluc.cz/koncerty.php ; https://www.punk.cz/index.asp?menu=602&record=5104 .
