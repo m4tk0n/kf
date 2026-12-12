@@ -1,22 +1,43 @@
 {
   "id": "b000196D",
   "name": "Deformácia",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk",
+    "hardcore",
+    "neo-punk",
+    "metal"
+  ],
+  "country": "Slovensko",
+  "city": "Prešov",
   "urls": {
-    "web": null,
+    "web": "http://www.deformacia.wz.cz/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Prešovská punková kapela ze sídliště Šváby, působící od roku 2002; původně používala název D-formácia. Dobový profil z roku 2009 uvádí širší zvuk s prvky hardcoru, neo-punku a metalu a sestavu The Zoran (zpěv), Janko (bicí), Yogurt (kytara, vokály), Svisto/Der Kiwä (kytara, vokály) a Pajsko (basa, vokály).",
+  "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Zánik spoločnosti",
+      "year": 2003,
+      "type": "demo"
+    },
+    {
+      "title": "Ešte raz...",
+      "year": 2004,
+      "type": "demo"
+    },
+    {
+      "title": "Čo je to tu za život",
+      "year": 2007,
+      "type": "demo"
+    }
+  ],
   "sources": [
     {
       "id": "S54",
@@ -26,6 +47,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "Frenkyho hudobná encyklopédia – Deformácia",
+      "publisher": "PIS.sk",
+      "url": "https://pis.sk/clanok/5726/frenkyho_hudobna_encyklopedia-deformacia.html",
+      "accessed_at": "2026-12-12",
+      "type": "regional_music_encyclopedia",
+      "notes": "Článek z 19. 12. 2009 uvádí Deformáciu (dříve D-formácia) jako punkovou kapelu ze sídliště Šváby v Prešově, aktivní od roku 2002. Uvádí dema Zánik spoločnosti (2003), Ešte raz... (2004), Čo je to tu za život (2007) a sestavu The Zoran (zpěv), Janko (bicí), Yogurt (kytara/vokály), Svisto/Der Kiwä (kytara/vokály), Pajsko (basa/vokály)."
     }
   ],
   "field_verification": {
@@ -40,21 +70,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +94,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +130,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/sources": {
@@ -112,8 +142,10 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
