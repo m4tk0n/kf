@@ -2,10 +2,10 @@
   "id": "b000656T",
   "name": "Terra Ignota",
   "genres": [],
-  "country": "CZ",
+  "country": null,
   "city": null,
   "urls": {
-    "web": null,
+    "web": "https://www.terraignota.cz/koncerty/odehrane-koncerty-1997-2000/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
@@ -22,7 +22,7 @@
       "id": "S1",
       "title": "Odehrané koncerty: 1997–2000",
       "publisher": "Terra Ignota",
-      "url": "https://www.terraignota.cz/",
+      "url": "https://www.terraignota.cz/koncerty/odehrane-koncerty-1997-2000/",
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Seznam vystoupení uvádí 19. 6. 1998 v RC Hrob koncert Terra Ignota s A bude hůř."
@@ -92,8 +92,10 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
