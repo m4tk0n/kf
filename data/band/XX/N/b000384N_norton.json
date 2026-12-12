@@ -1,22 +1,32 @@
 {
   "id": "b000384N",
   "name": "Norton",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Liptovský Mikuláš",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Účinkující doložený v archivním prameni pod názvem „Norton“. Identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil zachycuje pouze doloženou koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Slovenská punkrocková kapela z Liptovského Mikuláše, doložená v dobových reportech a koncertních archivech v letech 2004–2006. Report PUNKGEN z roku 2004 ji popisuje jako mladou kapelu hrající vlastní punkrock i covery Sex Pistols a E!E. Real Enemy č. 3 ji výslovně lokalizuje do Liptovského Mikuláše a dokumentuje její vystoupení v Popradu 12. března 2005. Na kompilaci Punk Rock Made In Slovakia vol. 5 (2006) je uvedena skladba Reality Show.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Reality Show",
+      "year": 2006,
+      "type": "compilation_track",
+      "notes": "Skladba na kompilaci Punk Rock Made In Slovakia vol. 5."
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +36,15 @@
       "accessed_at": "2026-12-12",
       "type": "contemporary_fanzine_concert_report",
       "notes": "Dobový report výslovně jmenuje Norton jako jednu ze tří vystupujících kapel na koncertě Uhaste smäd tour v Popradu 12. 3. 2005."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – reportáž z festivalu a kapela Norton",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=38",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_concert_report",
+      "notes": "Dobový report z roku 2004 popisuje Norton jako mladou punkrockovou kapelu, pravděpodobně z Liptovského Mikuláše, která hrála vlastní tvorbu a covery Sex Pistols a E!E. Real Enemy č. 3 výslovně uvádí Norton z Liptovského Mikuláše na koncertě 12. 3. 2005 v Popradu; PUNKGEN archiv 2005 jej eviduje i na dalších koncertech. Kompilace Punk Rock Made In Slovakia vol. 5 (2006) obsahuje skladbu Reality Show pod jménem Norton."
     }
   ],
   "field_verification": {
@@ -40,21 +59,24 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls": {
@@ -64,9 +86,10 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -100,9 +123,10 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
