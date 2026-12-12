@@ -1,0 +1,129 @@
+{
+  "id": "e000538M",
+  "name": "Downstream / Silent Treatment / Pigs In The Living Room / ShowYourTeeth – Kocka rock pub, Martin",
+  "datum_od": "2012-12-28",
+  "datum_do": "2012-12-28",
+  "country": "SK",
+  "city": "Martin",
+  "venue_id": null,
+  "band_ids": [
+    "b000388D",
+    "b000391S",
+    "b000389P",
+    "b000390S"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí 28. 12. 2012 v 19:00 v Kocka rock pubu v Martině sestavu DOWNSTREAM (SK), SILENT TREATMENT, PIGS IN THE LIVING ROOM (SK) a SHOWYOURTEETH (Rakúsko). Downstream je propojen s profilem b000388D, Pigs In The Living Room s b000389P a ShowYourTeeth s b000390S. Silent Treatment má pracovní profil b000391S pouze pro doloženou koncertní stopu; jeho konkrétní identita, země a město zůstávají neověřené. Venue zatím není propojeno s profilem místa."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2012-12-28",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Přesné datum uvádí ročníkový koncertní archiv PUNKGEN."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
