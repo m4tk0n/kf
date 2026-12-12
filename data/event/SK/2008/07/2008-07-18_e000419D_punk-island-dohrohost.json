@@ -1,0 +1,130 @@
+{
+  "id": "e000419D",
+  "name": "Punk Island – Hasiací Prístroj / Sitňan / Odpad / Punkreas / Cenzúra / další účinkující",
+  "datum_od": "2008-07-18",
+  "datum_do": "2008-07-19",
+  "country": "SK",
+  "city": "Dohrohošť",
+  "venue_id": null,
+  "band_ids": [
+    "b000164H",
+    "b000270S",
+    "b000213O",
+    "b000219P",
+    "b000293C"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Ročníkový přehled uvádí tuto akci, datum, místo a program; kalendářní položka sama o sobě nepotvrzuje uskutečnění akce."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2008-07-18",
+      "precision": "range",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "PUNKGEN uvádí festival v rozsahu 2008-07-18 až 2008-07-19; přesný den vystoupení Hasiaci prístroj není určen."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
