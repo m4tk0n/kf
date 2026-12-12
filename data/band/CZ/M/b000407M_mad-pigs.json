@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Brněnská hardcore/punková kapela. Podle vlastního profilu vznikla v letech 2001/2002 původně pod názvem Schweine Revolution a následně se ustálila jako Mad Pigs. Profil výslovně uvádí, že hrála také s Degradací.",
+  "description": "Brněnská hardcore/punková kapela. Podle vlastního profilu vznikla v letech 2001/2002 původně pod názvem Schweine Revolution a následně se ustálila jako Mad Pigs. Profil výslovně uvádí, že hrála také s Degradací. V dobovém oznámení posledního koncertu Aqva Silentia 13. 11. 2010 v ostravském Chlívu jsou Mad Pigs uvedeni mezi hostujícími kapelami.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -29,6 +29,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Profil uvádí Brno, hardcore/punk, vznik 2001/2002, historii změny názvu ze Schweine Revolution na Mad Pigs a společné koncerty s Degradací."
+    },
+    {
+      "id": "S2",
+      "title": "!!!AQVA SILENTIA: POSLEDNÍ KONCERT!!!",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=12211",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Dobové oznámení z 11. 11. 2010 uvádí Mad Pigs mezi hosty posledního koncertu Aqva Silentia plánovaného na 13. 11. 2010 v klubu Chlív v Ostravě; seznam hostů zahrnuje Hasiaci Prístroj, Zeměžluč, Volant, Mad Pigs, Degradaci a Vysoké Napětí."
     }
   ],
   "field_verification": {
@@ -39,7 +48,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/genres": {
@@ -97,7 +107,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -128,7 +139,10 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -155,6 +169,34 @@
       "source_ids": []
     },
     "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
       "verified": true,
       "source_ids": []
     }
