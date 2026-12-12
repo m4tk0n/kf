@@ -1,22 +1,33 @@
 {
   "id": "b000373R",
   "name": "Ramonettes",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock",
+    "rock'n'roll",
+    "Ramones tribute"
+  ],
+  "country": "Austrálie",
+  "city": "Adelaide",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Účinkující doložený v archivním prameni pod názvem „Ramonettes“. Identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil zachycuje pouze doloženou koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Australská punkrock'n'rollová skupina The Ramonettes, založená v roce 2001 v Adelaide. Vystupovala v DIY režimu po celém světě a hrála skladby Ramones, The Ronettes, Blondie, Motörhead a Toma Waitse i vlastní písně. Dobový zdroj uvádí Suzy Ramone (kytara, zpěv), Andy Bunney (bicí, zpěv; dříve Exploding White Mice) a Shannon R; její nástroj je v textu uveden rozporně jako basa i bicí, proto není sjednocen.",
+  "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Ramonettes",
+      "year": null,
+      "type": "album",
+      "notes": "Vydáno u Smashed Records; obsahuje covery i vlastní skladby."
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +37,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_report",
       "notes": "Dobový report potvrzuje australské Ramonettes jako druhou vystupující kapelu na koncertě v Collosseu v Košicích 30. 4. 2006. PUNKGEN kalendář uvádí Ramonettes také v programu 1. 5. 2006 v KD Podlavice; uskutečnění této druhé akce není potvrzeno."
+    },
+    {
+      "id": "S2",
+      "title": "The Ramonettes – dobový koncertní profil (Independent.pl)",
+      "publisher": "Independent.pl / Student News",
+      "url": "https://warszawa.studentnews.pl/s/7/53020-Warszawa-imprezy-koncerty-informacje/282655-Hey-Ho-Let8217s-Dance-Baby-Baby.htm",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_band_biography",
+      "notes": "Dobový text z 27. 4. 2006 uvádí australskou skupinu The Ramonettes, založenou roku 2001 v Adelaide. Hrála Ramones a další punk/rock'n'rollové covery i vlastní skladby a koncertovala mezinárodně v DIY režimu. Členové jsou v textu uvedeni nejednotně: Suzy Ramone (kytara/zpěv), Shannon R (basa; později v textu také bubenice) a Andy Bunney (bicí/zpěv, ex-Exploding White Mice). Na albu Ramonettes u Smashed Records byly covery i vlastní skladby."
     }
   ],
   "field_verification": {
@@ -40,21 +60,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +84,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +120,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
