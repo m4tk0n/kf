@@ -12,6 +12,7 @@
     "b000821K",
     "b000822N",
     "b000823T",
+    "b000793H",
     "b000613B",
     "b000612S",
     "b000824R",
@@ -20,10 +21,29 @@
     "b000236M",
     "b000605E",
     "b000826C",
+    "b000794C",
+    "b000795K",
     "b000277C",
+    "b000880S",
+    "b000070A",
     "b000827W",
     "b000334M",
-    "b000070A"
+    "b000796S",
+    "b000797K",
+    "b000798S",
+    "b000799T",
+    "b000800P",
+    "b000801F",
+    "b000802K",
+    "b000803G",
+    "b000804B",
+    "b000805D",
+    "b000806L",
+    "b000807W",
+    "b000808S",
+    "b000809P",
+    "b000810W",
+    "b000811M"
   ],
   "tour_id": null,
   "sources": [
@@ -34,7 +54,7 @@
       "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/2-6-2008.pdf#page=12",
       "accessed_at": "2026-12-11",
       "type": "municipal_event_listing",
-      "notes": "Dobový městský zpravodaj oznamuje pátý ročník Sweet-sen festu na pátek 4. a sobotu 5. července 2008 na stadionu a v přilehlých prostorách TJ Slezan ve Frýdku-Místku. Na Pod Svíncem Stage uvádí mimo jiné Aqva Silentia, Downbelow, Tomáš Kočko & Orchestra, Kajkery, Najzar, TUT, Behind the Door, Stone Free, RK 130, Milestones, Líheň, MadFalls, Existenc, Čadi, The Crooked Beats, Webloid a Mletý Standard. Zdroj neuvádí konkrétní den vystoupení Aqva Silentia; datum eventu je proto rozsah celého festivalu 4.–5. 7. 2008."
+      "notes": "Dobový městský zpravodaj potvrzuje pátý ročník Sweetsen festu 4.–5. 7. 2008 na stadionu a v přilehlých prostorách TJ Slezan ve Frýdku-Místku."
     },
     {
       "id": "S2",
@@ -46,177 +66,369 @@
       "notes": "Vlastní koncertní archiv Mletého Standardu uvádí 4. 7. 2008 – Sweetsen fest 008. Záznam potvrzuje účast kapely, ale neupřesňuje konkrétní čas ani denní slot. Městský zpravodaj vymezuje festival na 4.–5. 7. 2008."
     },
     {
-      "id": "S2",
-      "title": "Sweet-sen fest 008 – program Pod Svícnem",
+      "id": "S3",
+      "title": "Sweetsen fest 008 bude znovu pestrý – úplný program",
       "publisher": "Statutární město Frýdek-Místek",
-      "url": "https://www.frydekmistek.cz/",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12",
       "accessed_at": "2026-12-12",
       "type": "municipal_festival_program",
-      "notes": "Městský zpravodaj jmenuje 17 účinkujících na scéně Pod Svícnem: Downbelow, Tomáš Kočko & Orchestra, Kajkery, Najzar, TUT, Behind the Door, Stone Free, RK 130, Milestones, Líheň, MadFalls, Existenc, Čadi, The Crooked Beats, Webloid, Mletý Standard a Aqva Silentia. Článek používá formulaci „mimo jiné“, takže další účinkující mohou chybět. Všech 17 uvedených jmen je nyní propojeno."
+      "notes": "Oficiální městský program jmenuje 22 vystupujících na Pod Svícnem Stage, 7 dalších živých hip-hopových interpretů na Stoun Stage a 8 DJs/MCs na hip-hop a breakbeat/DnB programech. Všech 37 unikátních pojmenovaných účinkujících je propojeno v band_ids; projekt Silezja Unja je uveden na dvou scénách, proto má jen jedno ID. Program zároveň uvádí přibližně 40 kapel a DJs, takže několik dalších účinkujících může zůstat nejmenovaných. V programu je Aqva Silencia, katalogový profil používá správný název Aqva Silentia."
     }
   ],
   "date_claims": [
     {
       "date": "2008-07-04",
-      "precision": "range",
+      "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ],
-      "notes": "Začátek dvoudenního festivalu; zpravodaj uvádí 4. a 5. července. Konkrétní den vystoupení Aqva Silentia není určen."
+      "notes": "Začátek dvoudenního festivalu 4. 7. 2008 potvrzuje městský zpravodaj."
+    },
+    {
+      "date": "2008-07-05",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "notes": "Druhý a poslední den festivalu 5. 7. 2008 potvrzuje městský zpravodaj."
     }
   ],
   "field_verification": {
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/band_ids": {
       "verified": false,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/6": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/7": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/8": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/9": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/10": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/11": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/12": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/13": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/14": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/15": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
       ]
     },
     "/band_ids/16": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/19": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/20": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/21": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/22": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/23": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/24": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/25": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/26": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/27": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/28": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/29": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/30": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/31": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/32": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/33": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/34": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/35": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/band_ids/36": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
       ]
     }
   },
-  "notes": " Mletý Standard je doplněn do line-upu na základě vlastního koncertního archivu; přesný den jeho vystoupení v rámci dvoudenního festivalu není doložen. Doplněna všechna dohledaná existující katalogová ID účinkujících. Jména dalších účinkujících z pramene zůstávají v poznámce a čekají na samostatnou identifikaci/profil."
+  "notes": "Oficiální program uvádí 37 unikátních pojmenovaných účinkujících napříč Pod Svícnem Stage a Stoun Stage, včetně DJs a MCs. Projekt Silezja Unja je v programu uveden na obou scénách, v band_ids je proto jen jednou. Pořadatel uvádí přibližně 40 kapel a DJs, takže lineup zůstává otevřený pro několik dalších nejmenovaných účinkujících. Aqva Silencia v programu je pravopisná chyba; správný profil je Aqva Silentia."
 }
