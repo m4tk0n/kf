@@ -1,0 +1,97 @@
+{
+  "id": "v000247E",
+  "name": "Elefant Music Arena (Elefant klub)",
+  "country": "SK",
+  "city": "Martin",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Bývalý hudební klub v Martine, dobově uváděný jako Elefant klub i Elefant Music Arena. Přesná ulice a číslo popisné se z dostupných zdrojů nepodařily ověřit.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Underground fest 2006 – line-up",
+      "publisher": "Last.fm",
+      "url": "https://www.last.fm/festival/3337763+Underground+fest+2006/lineup",
+      "accessed_at": "2026-12-12",
+      "type": "concert_venue_event_archive",
+      "notes": "Last.fm uvádí Underground Fest 2006 v Elefant klubu v Martine."
+    },
+    {
+      "id": "S2",
+      "title": "BUKKAKE XMAS PARTY – Elefant Music Arena",
+      "publisher": "Drom.sk",
+      "url": "https://www.drom.sk/tlacove-spravy/2006-12/",
+      "accessed_at": "2026-12-12",
+      "type": "local_music_venue_reference",
+      "notes": "Dobový Drom.sk zpravodaj v prosinci 2006 označuje Elefant Music Arena za klub v Martine."
+    },
+    {
+      "id": "S3",
+      "title": "Elefant Music Arena – zmínka o klubu",
+      "publisher": "Bandzone – Neon Union",
+      "url": "https://bandzone.cz/neonunion?at=postList&mainTabs-postList-pg=10",
+      "accessed_at": "2026-12-12",
+      "type": "artist_archive",
+      "notes": "Příspěvek z roku 2008 vzpomíná na Elefant Music Arena jako na jeden z martinských klubů."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
