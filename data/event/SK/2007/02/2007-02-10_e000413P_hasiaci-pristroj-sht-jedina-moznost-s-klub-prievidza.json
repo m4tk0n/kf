@@ -1,0 +1,152 @@
+{
+  "id": "e000413P",
+  "name": "Hasiaci prístroj / Sitňan nebo ŠHT / Jediná možnosť – S klub, Prievidza",
+  "datum_od": "2007-02-10",
+  "datum_do": "2007-02-10",
+  "country": "SK",
+  "city": "Prievidza",
+  "venue_id": null,
+  "band_ids": [
+    "b000164H",
+    "b000270S",
+    "b000290S",
+    "b000306J"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí 10. 2. 2007 v S klubu v Prievidzi Hasiaci prístroj, ŠHT a Jediná možnosť."
+    },
+    {
+      "id": "S2",
+      "title": "ŠHT – koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Koncertní archiv ŠHT uvádí 10. 2. 2007 v Prievidzi, S klubu Hasiaci prístroj a Sitňan. Oproti PUNKGEN se liší název další kapely: PUNKGEN uvádí ŠHT a Jedinou možnosť, archiv ŠHT uvádí Sitňan. Rozpor je zachován, bez rozhodnutí, zda jde o odlišné zápisy nebo změnu programu."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2007-02-10",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum a místo potvrzují dva koncertní archivy; lineup se mezi nimi liší (Sitňan versus ŠHT a Jediná možnosť). Venue zůstává bez ID katalogu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
