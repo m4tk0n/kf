@@ -1,0 +1,145 @@
+{
+  "id": "b000395S",
+  "name": "Sedem Minút Strachu",
+  "genres": [
+    "noisecore"
+  ],
+  "country": "Slovensko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská noisecoreová kapela. Darkzin uvádí vznik v roce 2012 a žánr noisecore; Pohoda Festival potvrzuje slovenskou identitu, koncertní činnost a charakteristické obsazení bicí, basa, pila a vokální projev. PUNKGEN ji uvádí na koncertě v Žiaru nad Hronom 28. 12. 2012.",
+  "rok-od": 2012,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí SEDEM MINÚT STRACHU (SK) v programu koncertu 28. 12. 2012 v Underground club ´84 v Žiaru nad Hronom."
+    },
+    {
+      "id": "S2",
+      "title": "Sedem Minút Strachu – profil kapely",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/sedem-minut-strachu/",
+      "accessed_at": "2026-12-12",
+      "type": "band_database",
+      "notes": "Uvádí Slovensko, vznik 2012 a žánr noisecore."
+    },
+    {
+      "id": "S3",
+      "title": "Sedem minút strachu – profil interpreta",
+      "publisher": "Pohoda Festival",
+      "url": "https://www.pohodafestival.sk/sk/artist/sedem-minut-strachu",
+      "accessed_at": "2026-12-12",
+      "type": "festival_artist_bio",
+      "notes": "Potvrzuje slovenskou noisecoreovou kapelu, její koncertní historii, nahrávky a sestavu bicí, basa, pila a vokály."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
