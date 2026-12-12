@@ -1,22 +1,155 @@
 {
   "id": "b000270S",
   "name": "Sitňan",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Žiar nad Hronom",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/sitnan",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov v roce 2006. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Slovenská punkrocková skupina ze Žiaru nad Hronom, založená v roce 1992. Vydala několik dem a alba Pevne veríme a Nemravné závislosti. Hudební databáze uvádí ranou diskografii od IV. cenovej (1994) po Nemravné závislosti (2004); Bandzone dokumentuje další singly a nahrávky v letech 2008–2020. Kapela je doložena také v koncertních archivech a dobových fanzinech od roku 2005.",
+  "rok-od": 1992,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "IV. cenová",
+      "year": 1994,
+      "type": "demo"
+    },
+    {
+      "title": "Každému, čo jeho je",
+      "year": 1997,
+      "type": "album"
+    },
+    {
+      "title": "Horská liga",
+      "year": 1999,
+      "type": "album"
+    },
+    {
+      "title": "Pevne veríme",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Nemravné závislosti",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "VÚBéčka",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Diagnoza smäd",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Ukáž bobra",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "O nás",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Veci čo sa nedejú",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Nevolník",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Prečo chlap",
+      "year": 2009,
+      "type": "single"
+    },
+    {
+      "title": "Pogo",
+      "year": 2011,
+      "type": "single"
+    },
+    {
+      "title": "Nestíham",
+      "year": 2013,
+      "type": "single"
+    },
+    {
+      "title": "Buď fit",
+      "year": 2013,
+      "type": "single"
+    },
+    {
+      "title": "Kanál boy",
+      "year": 2013,
+      "type": "single"
+    },
+    {
+      "title": "Moja mánia",
+      "year": 2013,
+      "type": "single"
+    },
+    {
+      "title": "Som aký som",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "O nás dva",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Dr. Paster",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Podľa zvyku",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Stratená generácia",
+      "year": 2014,
+      "type": "single"
+    },
+    {
+      "title": "Niekto",
+      "year": 2015,
+      "type": "single"
+    },
+    {
+      "title": "Kolotoč",
+      "year": 2016,
+      "type": "single"
+    },
+    {
+      "title": "Dynamit",
+      "year": 2019,
+      "type": "single"
+    },
+    {
+      "title": "Jubilejná",
+      "year": 2020,
+      "type": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S35",
@@ -170,6 +303,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Chronologie ŠHT uvádí Sitňan jako spoluúčinkující 16. 1. a 9. 7. 2010 v Žiaru nad Hronom a 11. 12. 2010 v Kaktus Music Baru."
+    },
+    {
+      "id": "S36",
+      "title": "Sitňan – profil kapely na Bandzone",
+      "publisher": "Sitňan",
+      "url": "https://bandzone.cz/sitnan",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkrockovou skupinu ze Žiaru nad Hronom, založenou v roce 1992. Starší diskografie z Hudební skupiny: IV. cenová (1994), Každému, čo jeho je (1997), Horská liga (1999), Pevne veríme (2002), Nemravné závislosti (2004). Bandzone eviduje singly a nahrávky 2008–2020: VÚBéčka, Diagnoza smäd, Ukáž bobra, O nás, Veci čo sa nedejú, Nevolník, Prečo chlap, Pogo, 2013 singles Nestíham, Buď fit, Kanál boy, Moja mánia, dále Som aký som, O nás dva, Dr. Paster, Podľa zvyku, Stratená generácia, Niekto, Kolotoč, Dynamit a Jubilejná."
     }
   ],
   "field_verification": {
@@ -184,21 +326,24 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2",
+        "S24"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2",
+        "S24"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2",
+        "S24"
       ]
     },
     "/urls": {
@@ -208,13 +353,15 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S35"
+        "S2",
+        "S24"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S35"
+        "S2",
+        "S24"
       ]
     },
     "/rok-do": {
@@ -238,8 +385,11 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S24"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -358,6 +508,13 @@
     "/sources/3/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S24"
+      ]
     }
   }
 }
