@@ -5,7 +5,7 @@
   "datum_do": "1989-11-05",
   "country": "PL",
   "city": "Wrocław",
-  "venue_id": null,
+  "venue_id": "v000221S",
   "band_ids": [
     "b000009M",
     "b000008S"
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_profile",
       "notes": "Profil potvrzuje zahraniční festivalové vystoupení Šanova ve Wrocławi v listopadu 1989."
+    },
+    {
+      "id": "S4",
+      "title": "MCH Band – archiv koncertů",
+      "publisher": "MCH Band (oficiální web)",
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_concert_archive",
+      "notes": "Uvádí 5. 11. 1989 MCH Band a Šanov 1 v sále Vysoké školy uměleckoprůmyslové ve Wrocławi."
     }
   ],
   "date_claims": [
@@ -102,8 +111,11 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
     },
     "/band_ids": {
       "verified": true,
@@ -171,6 +183,15 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
