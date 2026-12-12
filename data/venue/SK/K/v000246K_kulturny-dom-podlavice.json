@@ -1,0 +1,99 @@
+{
+  "id": "v000246K",
+  "name": "Kultúrny dom Podlavice",
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "address": {
+    "street": "Jaseňová",
+    "number": "1"
+  },
+  "description": "Kulturní dům v městské části Podlavice v Banské Bystrici. Konají se zde kulturní akce a koncerty; adresa Jaseňová 1.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kultúrny dom Podlavice – oficiálna lokalizace",
+      "publisher": "Mesto Banská Bystrica",
+      "url": "https://www.banskabystrica.sk/podujatia/stkm-banska-bystrica-podlavice-keraming-trencin/",
+      "accessed_at": "2026-12-12",
+      "type": "official_municipal_venue_reference",
+      "notes": "Oficiální městská stránka uvádí Kultúrny dom Podlavice na adrese Jaseňová 1, Banská Bystrica."
+    },
+    {
+      "id": "S2",
+      "title": "Zoznam objektov v majetku mesta – Kultúrny dom Podlavice",
+      "publisher": "Mesto Banská Bystrica",
+      "url": "https://cdn.banskabystrica.sk/2021/03/Pr%C3%ADloha-%C4%8D.1-Zoznam-objektov-v-majetku-mesta.pdf#page=3",
+      "accessed_at": "2026-12-12",
+      "type": "official_municipal_property_register",
+      "notes": "Městský seznam nemovitostí uvádí Kultúrny dom Podlavice, ulici Jaseňová 1."
+    },
+    {
+      "id": "S3",
+      "title": "Kultúrny dom Podlavice",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/mista-slovensko/kulturny-dom-podlavice/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_venue_directory",
+      "notes": "Koncertní adresář uvádí místo v Banské Bystrici, ulici Jaseňová."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
