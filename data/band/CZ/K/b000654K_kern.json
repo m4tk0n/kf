@@ -1,0 +1,144 @@
+{
+  "id": "b000654K",
+  "name": "Kern",
+  "genres": [
+    "hard rock",
+    "heavy metal"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": "https://kernrock.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská rocková skupina založená kolem roku 1981. V roce 1986 se profesionalizovala; v osmdesátých letech ji tvořili mimo jiné zpěvák Jaroslav Albert Kronek, baskytarista Libor Machata, bubeník Karel Vodička a kytaristé Antonín Vodička, Slávek Karásek a Miloš Morávek.",
+  "rok-od": 1981,
+  "rok-do": 2007,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Historie",
+      "publisher": "Kern – oficiální web",
+      "url": "https://kernrock.cz/historie",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Uvádí založení na přelomu 70. a 80. let, původní sestavu, profesionalizaci v roce 1986 a další vývoj."
+    },
+    {
+      "id": "S2",
+      "title": "Kern",
+      "publisher": "Český hudební slovník",
+      "url": "https://slovnik.ceskyhudebnislovnik.cz/component/mdictionary/?id=1002751&task=record.record_print&tmpl=component",
+      "accessed_at": "2026-12-12",
+      "type": "musicological_encyclopedia",
+      "notes": "Charakterizuje Kern jako brněnskou rockovou skupinu a uvádí zahájení aktivity v roce 1981 a sestavu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
