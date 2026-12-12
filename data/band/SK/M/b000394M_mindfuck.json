@@ -1,0 +1,134 @@
+{
+  "id": "b000394M",
+  "name": "Mindfuck",
+  "genres": [
+    "grindcore"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská grindcoreová kapela z Bratislavy, podle Encyclopaedia Metallum založená v roce 2008 a později ukončená. PUNKGEN ji uvádí jako účinkující na koncertě v Žiaru nad Hronom 28. 12. 2012. Pozor na stejnojmenné zahraniční kapely; profil je vymezen slovenskou kapelou z Bratislavy.",
+  "rok-od": 2008,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí MINDFUCK (SK) v programu koncertu 28. 12. 2012 v Underground club ´84 v Žiaru nad Hronom."
+    },
+    {
+      "id": "S2",
+      "title": "Mindfuck – Encyclopaedia Metallum",
+      "publisher": "Encyclopaedia Metallum",
+      "url": "https://www.metal-archives.com/bands/Mindfuck/3540584180",
+      "accessed_at": "2026-12-12",
+      "type": "band_database",
+      "notes": "Uvádí slovenskou grindcoreovou kapelu z Bratislavy, založenou v roce 2008; stav split-up."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
