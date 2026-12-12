@@ -1,0 +1,185 @@
+{
+  "id": "b000443K",
+  "name": "KPS",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Účinkující uvedený jako „KPS“ v koncertním archivu The Fialky pro akci ve Vacenovicích 28. 7. 2007. Identita, země původu, město a žánr nejsou ověřeny. Nesmí být slučován s pozdější stejnojmennou mohelnickou hip-hopovou skupinou K.P.S., jejíž profil uvádí vznik až v roce 2009.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Oficiální archiv The Fialky uvádí 28. 7. 2007 vystoupení v Vacenovicích se spoluúčinkujícími Degradace, KPS a Ilegality."
+    },
+    {
+      "id": "S2",
+      "title": "Jižní Morava??",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=1236&pgf0=100&tot0=371",
+      "accessed_at": "2026-12-12",
+      "type": "forum_announcement",
+      "notes": "Příspěvek z 23. 7. 2007 zve na 28. 7. do Vacenovic a jmenuje Ilegality, KPS, Degradaci a The Fialky. Neuvádí konkrétní venue."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
