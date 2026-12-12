@@ -1,0 +1,141 @@
+{
+  "id": "b000644A",
+  "name": "Anhrefn",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "GB",
+  "city": "Bangor",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Velšská punkrocková skupina založená roku 1982, spojená s Bangor a velšsky zpívaným punkem. V září 1990 vystoupila jako host Zóny A na koncertech ve Zvolenu a Bratislavě společně se Šanovem 1.",
+  "rok-od": 1982,
+  "rok-do": 1995,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Anhrefn",
+      "publisher": "WICI – Companion to Welsh Music",
+      "url": "https://wici.porth.ac.uk/index.php/Anhrefn",
+      "accessed_at": "2026-12-12",
+      "type": "music_encyclopedia",
+      "notes": "Uvádí vznik skupiny v roce 1982, velšský původ a punkrockové zaměření."
+    },
+    {
+      "id": "S2",
+      "title": "Amgueddfa Cymru acquires a collection of objects that showcase alternative Welsh music culture",
+      "publisher": "Museum Wales",
+      "url": "https://museum.wales/news/1441/Amgueddfa-Cymru-acquires-a-collection-of-objects-that-showcase-alternative-Welsh-music-culture/",
+      "accessed_at": "2026-12-12",
+      "type": "museum_collection_news",
+      "notes": "Potvrzuje, že Rhys Mwyn působil jako baskytarista velšské punkové skupiny Anhrefn a že skupina koncertovala po Evropě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
