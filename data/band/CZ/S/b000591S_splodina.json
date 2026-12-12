@@ -1,0 +1,71 @@
+{
+  "id": "b000591S",
+  "name": "Splodina",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Litoměřice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/splodinaa",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Bandzone uvádí punkrockovou kapelu z Litoměřic; profil obsahuje členy a skladby.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Splodina – profil kapely",
+      "publisher": "Bandzone / hudební archiv",
+      "url": "https://bandzone.cz/splodinaa?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Bandzone uvádí punkrockovou kapelu z Litoměřic; profil obsahuje členy a skladby."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
