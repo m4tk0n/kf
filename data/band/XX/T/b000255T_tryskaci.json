@@ -1,20 +1,22 @@
 {
   "id": "b000255T",
   "name": "Tryskáči",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Česko",
+  "city": "Ústí nad Labem",
   "urls": {
-    "web": null,
+    "web": "http://tryskaci.webzdarma.cz",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na koncertě Načo Názov. Samostatný profil, původ, sestava a další diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Punkrocková kapela z Ústí nad Labem. Punk.cz uvádí založení v roce 2002, zatímco počátky skupiny a první setkání členů sahají k 1. září 1998. Uvedená sestava: Martin Urbánek (basa, zpěv), Míra Žahour (kytara, zpěv) a Jarda Doležal (bicí, zpěv).",
+  "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": null,
-  "email": null,
+  "email": "tryskaci@centrum.cz",
   "url_logo": null,
   "diskografie": [],
   "sources": [
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX."
+    },
+    {
+      "id": "S2",
+      "title": "Tryskáči – profil kapely na Punk.cz",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5470",
+      "accessed_at": "2026-12-12",
+      "type": "music_archive_band_profile",
+      "notes": "Punk.cz uvádí kapelu z Ústí nad Labem, styl punk-rock, vznik 2002 (historie kapely začíná setkáním členů v roce 1998). Uvádí sestavu Martin Urbánek (basa/zpěv), Míra Žahour (kytara/zpěv), Jarda Doležal (bicí/zpěv), e-mail tryskaci@centrum.cz a web tryskaci.webzdarma.cz."
     }
   ],
   "field_verification": {
@@ -40,21 +51,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,13 +75,13 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -86,8 +97,10 @@
       ]
     },
     "/email": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/url_logo": {
       "verified": false,
@@ -103,6 +116,12 @@
       "verified": true,
       "source_ids": [
         "S61"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
