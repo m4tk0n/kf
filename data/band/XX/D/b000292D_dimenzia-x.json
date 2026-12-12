@@ -1,9 +1,12 @@
 {
   "id": "b000292D",
   "name": "Dimenzia X",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
   "urls": {
     "web": null,
     "bandzone": null,
@@ -11,7 +14,7 @@
     "spotify": null
   },
   "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující na akcích s Načo Názov v roce 2008. Původ, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "rok-od": 1991,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -35,6 +38,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 28. 5. 2016 od 13:00 v Urban spote (bývalé kino Hviezda) v Banské Bystrici Načo Názov, Dimenzia X, Leniwiec, Skampararas, Just War, the Rockefellas, True Reason, Pivnica, Hasiaci Prístroj a Paskuda. Dobový plakát Sloboda Fest potvrzuje datum, místo, začátek i celý program. Přímý soubor plakátu: https://punkgen.sk/plagaty/slobodafest.jpg."
+    },
+    {
+      "id": "S2",
+      "title": "dimenzia x – oficiální profil Bandzone",
+      "publisher": "dimenzia x",
+      "url": "https://bandzone.cz/dimenziax?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí punkovou kapelu z Bratislavy, vznik v roce 1991, sestavy a alba Nik nie je bez viny (1998), Človek človeku vlkom (2009) a cul-de-sac (2024)."
     }
   ],
   "field_verification": {
@@ -49,21 +61,24 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2"
       ]
     },
     "/urls": {
@@ -77,9 +92,10 @@
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2"
       ]
     },
     "/rok-do": {
@@ -109,7 +125,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2"
       ]
     }
   }
