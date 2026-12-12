@@ -1,0 +1,196 @@
+{
+  "id": "b000191C",
+  "name": "Čertůf punk",
+  "genres": [
+    "punk"
+  ],
+  "country": "Česko",
+  "city": "Svitavy",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/certufpunk",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punková kapela Čertůf punk ze Svitav, založená v roce 1988. Bandzone uvádí historii kapely, která vznikla ve Svitavách a následně vydala nahrávky Bordel v bordelu, Stejnej bordel, No Future, Fucking World a další živé či kompilační záznamy. Tento profil je pravděpodobně duplicitní s druhým katalogovým záznamem Čertůf punk; obě ID ponechávám zachována do kontroly vazeb.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Bordel v bordelu",
+      "year": 1991,
+      "type": "demo",
+      "notes": "Uvedeno v CzechMusic Database."
+    },
+    {
+      "title": "Stejnej bordel",
+      "year": 1992,
+      "type": "album",
+      "notes": "Uvedeno v CzechMusic Database."
+    },
+    {
+      "title": "No Future",
+      "year": 1994,
+      "type": "album",
+      "notes": "Uvedeno v Bandzone a CzechMusic Database."
+    },
+    {
+      "title": "Fucking World",
+      "year": 1998,
+      "type": "album",
+      "notes": "Uvedeno v Bandzone."
+    },
+    {
+      "title": "Čertůf punk – LIVE",
+      "year": 2004,
+      "type": "live album",
+      "notes": "Uvedeno v Bandzone."
+    },
+    {
+      "title": "3v1",
+      "year": 2010,
+      "type": "album",
+      "notes": "Uvedeno v Bandzone."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "Čertůf punk – oficiální profil Bandzone",
+      "publisher": "Čertůf punk",
+      "url": "https://bandzone.cz/certufpunk?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Uvádí kapelu ze Svitav, vznik v roce 1988, punkový žánr a historii kapely."
+    },
+    {
+      "id": "S3",
+      "title": "Čertůf punk – profil kapely",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=1083-Certuf-punk",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí punkovou skupinu ze Svitav aktivní od roku 1988, sestavu a diskografii."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
