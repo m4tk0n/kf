@@ -1,0 +1,162 @@
+{
+  "id": "b000792H",
+  "name": "Hippie Killer",
+  "genres": [
+    "crust",
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/hippiekiller",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská crustová kapela Hippie Killer, vznikla na přelomu let 2001 a 2002 po rozpadu Len Tak Tak. Bandzone ji uvádí jako prešovskou, dobový rozhovor a plakát z roku 2007 ji spojují s Vranovem nad Topľou; město původu proto zůstává nevyplněné.",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    "Priateľstvo (2008)",
+    "Zápach smrti (2008)"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hippie Killer – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/hippiekiller",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí crustovou kapelu jako Prešovskou; vznik na přelomu let 2001 a 2002 po rozpadu Len Tak Tak a debutové CD z roku 2003."
+    },
+    {
+      "id": "S2",
+      "title": "Rozhovor s Hippie Killer",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/interview.php?with=hippiekiller",
+      "accessed_at": "2026-12-12",
+      "type": "contemporary_band_interview",
+      "notes": "Rozhovor s členem kapely popisuje Vranovskou scénu a historii Hippie Killer; skupina se v něm identifikuje s Vranovem."
+    },
+    {
+      "id": "S3",
+      "title": "Distort and Raw – Brno Bombing Vranov",
+      "publisher": "PUNKGEN / pořadatelé",
+      "url": "https://punkgen.sk/plagaty/madpigsrispostavt.jpg",
+      "accessed_at": "2026-12-12",
+      "type": "event_poster",
+      "notes": "Plakát z 29. 9. 2007 označuje Hippie Killer jako „crust & chlast z Vranova“."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
