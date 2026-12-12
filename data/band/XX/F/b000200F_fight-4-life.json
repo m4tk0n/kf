@@ -1,9 +1,11 @@
 {
   "id": "b000200F",
   "name": "Fight 4 Life",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "Slovensko",
+  "city": "Púchov",
   "urls": {
     "web": null,
     "bandzone": null,
@@ -26,6 +28,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "Fight4Life – seznam kapel z Púchova",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kapely/mesto-p%C3%BAchov.html",
+      "accessed_at": "2026-12-12",
+      "type": "music_database_index",
+      "notes": "Bandzone řadí Fight4Life mezi kapely z Púchova a uvádí žánr hardcore-thrash."
+    },
+    {
+      "id": "S3",
+      "title": "Koncert Heretix, Deformácia, Fight 4 Flight, Vyschlí sysli",
+      "publisher": "PIS.sk",
+      "url": "https://pis.sk/podujatie/896/koncert_heretix-_deformacia-_fight_4_flight-_vyschli_sysli.html",
+      "accessed_at": "2026-12-12",
+      "type": "event_listing",
+      "notes": "Program uvádí Fight 4 Life jako HC/Punk kapelu z Púchova."
     }
   ],
   "field_verification": {
@@ -40,21 +60,24 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2",
+        "S3"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2",
+        "S3"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
@@ -108,7 +131,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S54",
+        "S2",
+        "S3"
       ]
     },
     "/urls/web": {
