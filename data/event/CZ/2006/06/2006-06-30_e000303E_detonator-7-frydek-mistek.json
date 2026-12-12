@@ -36,15 +36,6 @@
   "tour_id": null,
   "sources": [
     {
-      "id": "S1",
-      "title": "Festivalový plakát – DETONATOR 7",
-      "publisher": "Statutární město Frýdek-Místek",
-      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2006.pdf#page=15",
-      "accessed_at": "2026-12-11",
-      "type": "concert_poster",
-      "notes": "Dobový plakát zveřejněný v městském PDF archivu. Areál Sokolík, Sady B. Smetany, Frýdek-Místek. Dvoudenní program 30. 6.–1. 7. 2006. 30. 6. vystoupili mimo jiné Zeměžluč, E!E, Zóna A, N.V.Ú. a Degradace. Dne 1. 7. vystoupili mimo jiné Aqva Silentia (20:15–21:15), Hasiaci Prístroj, Spínací špendlík, Začiatok Konca, Rozpor a Werglův Pjos. Další jména přepsaná z plakátu, pro která zatím není bezpečně ověřen profil, zůstávají pouze v poznámce."
-    },
-    {
       "id": "S2",
       "title": "Detonator 7 – oficiální dvoudenní festivalový plakát",
       "publisher": "Statutární město Frýdek-Místek",
@@ -59,17 +50,17 @@
       "date": "2006-06-30",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S2"
       ],
-      "notes": "První den dvoudenního festivalu; plakát uvádí mimo jiné Zeměžluč, E!E, Zónu A, N.V.Ú. a Degradaci."
+      "notes": "Páteční rozpis plakátu: Vysoké Napětí, Proti Směru, Degradace, Operace Artaban, All Ska Pone's, E!E, Zóna A, N.V.Ú., Do Řady! a Marxova tchýně."
     },
     {
       "date": "2006-07-01",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S2"
       ],
-      "notes": "Druhý den festivalu; plakát uvádí čas Aqva Silentia 20:15–21:15 a další účinkující."
+      "notes": "Sobotní rozpis plakátu: Public Scandal, Werglův Pjos, Gauneři, Pilsner Oiquell, Začiatok Konca, Rozpor, Gentlemen's Club, Ska'N'Daal, Red Insect, Spínací špendlík, Hoten Toten, Aqva Silentia, Hasiaci Prístroj, Konflikt a Bulbulators."
     }
   ],
   "field_verification": {
@@ -80,37 +71,37 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids": {
@@ -126,7 +117,7 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -198,49 +189,49 @@
     "/date_claims/0/date": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/date_claims/0/precision": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/date_claims/1/date": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/date_claims/1/precision": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/date_claims/1/source_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/date_claims/1/notes": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/band_ids/11": {
