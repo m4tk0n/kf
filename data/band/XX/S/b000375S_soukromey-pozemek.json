@@ -1,22 +1,40 @@
 {
   "id": "b000375S",
   "name": "Soukromey pozemek",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk"
+  ],
+  "country": "Česko",
+  "city": "Příbram",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/soukromeypozemek",
     "facebook": null,
     "spotify": null
   },
-  "description": "Účinkující doložený v archivním prameni pod názvem „Soukromey pozemek“. Identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil zachycuje pouze doloženou koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Příbramská DIY punková kapela založená v únoru 1999. První sestavu tvořili Jirka, Karel, Pája a Voves; během existence prošla řadou personálních změn. Vydala tři vlastní alba Krvavá svoboda... (2004), ...slepé vítězství (2005) a Rouhání (2010). V roce 2024 oslavila 25 let existence a nadále koncertuje.",
+  "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Krvavá svoboda...",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "...slepé vítězství",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Rouhání",
+      "year": 2010,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +44,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_lineup_archive",
       "notes": "Festivalový archiv uvádí Soukromey pozemek mezi účinkujícími Underground festu 8. 7. 2006 v Martině."
+    },
+    {
+      "id": "S2",
+      "title": "Soukromey pozemek – profil kapely na Bandzone",
+      "publisher": "Soukromey pozemek",
+      "url": "https://bandzone.cz/soukromeypozemek",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí příbramskou punkovou kapelu založenou v únoru 1999. DIY alba Krvavá svoboda... (2004), ...slepé vítězství (2005), Rouhání (2010). První sestava Jirka, Karel, Pája a Voves; další personální změny dokumentuje profil. Kapela pokračuje v koncertování; v roce 2024 oslavila 25 let."
     }
   ],
   "field_verification": {
@@ -40,21 +67,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +91,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +127,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -118,9 +145,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
