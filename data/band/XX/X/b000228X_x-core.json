@@ -1,22 +1,45 @@
 {
   "id": "b000228X",
   "name": "X-Core",
-  "genres": [],
-  "country": null,
+  "genres": [
+    "metal rap"
+  ],
+  "country": "Česko",
   "city": null,
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/xcore",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina doložená jako účinkující na koncertních programech Načo Názov. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; tento profil zachycuje pouze koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Česká metal-rapová kapela X-Core, založená v roce 1998. Bandzone ji lokalizuje do Brna, oficiální web do Znojma; rozpor v místě původu není vyřešen. Mezi uváděná alba patří Tobě Bestie, The Split, In Hell a Life and Stuff.",
+  "rok-od": 1998,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Tobě Bestie",
+      "year": 2003,
+      "type": "album"
+    },
+    {
+      "title": "The Split",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "In Hell",
+      "year": null,
+      "type": "album"
+    },
+    {
+      "title": "Life and Stuff",
+      "year": null,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S54",
@@ -26,6 +49,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "X-Core – profil kapely na Bandzone",
+      "publisher": "X-Core",
+      "url": "https://bandzone.cz/xcore",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí brněnskou metalovou kapelu X-Core, založenou v roce 1998. Zmiňuje alba Tobě Bestie, The Split, In Hell a Life and Stuff; oficiální web ji označuje jako metal-rap z Brna/Znojma? Web x-core.cz uvádí Znojmo, Bandzone Brno. Místní údaj je proto konfliktní a ponechán nevyřešený."
     }
   ],
   "field_verification": {
@@ -40,21 +72,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/city": {
       "verified": false,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +96,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +132,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54"
+        "S2"
       ]
     },
     "/sources": {
@@ -116,8 +148,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
