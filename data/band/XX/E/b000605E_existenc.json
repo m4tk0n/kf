@@ -1,0 +1,63 @@
+{
+  "id": "b000605E",
+  "name": "Existenc",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Název účinkujícího je doložen koncertním programem. Zatím nebyly nezávisle ověřeny další identifikační údaje; profil slouží k evidenci účasti a zabránění ztrátě jména v lineup.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Existenc – doložený koncertní program",
+      "publisher": "Archiv pořadatele / účinkující kapely",
+      "url": "https://mletystandard.cz/akce-vsechny/",
+      "accessed_at": "2026-12-12",
+      "type": "event_program",
+      "notes": "Archiv Mletého Standardu uvádí Existenc mezi účinkujícími akce Odhalení Občana 1. 5. 2007."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
