@@ -854,3 +854,12 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Archiv Houby nezávisle potvrzuje, že U Pacienta v Babicích bylo opakovaně využívané koncertní místo (mj. punkfest 17. 8. 2002); tento pramen však nepotvrzuje line-up 20. 4. 2002. Založen venue profil `v000252U`, doplněn měsíční index a čítač.
 - `/venue_id` je ověřeno dvěma zdroji. `/band_ids` zůstává otevřené, protože konkrétní line-up 20. 4. 2002 je doložen jediným programem Cecek Records. Event proto není `ok`.
 - Zdroje: https://cecek.com/main.php3?id=2 ; https://archiv.houba.info/koncerty.php?odehrane=ano .
+
+
+### Revize eventu e000328E – Fest povodeň, RC Mlejn, Praha (30. 8. 2002)
+
+- Archiv MHD uvádí 30. 8. 2002, Praha, RC Mlejn a šest kapel: Aqua Silentia, 2v1, Mimo Prowoz, Dukla Vozovna, The Fialky a Fousatey Hat. Varianta „Aqua Silentia“ je ponechána jako zdrojová podoba názvu Aqva Silentia.
+- Nezávislý oficiální archiv The Fialky potvrzuje tentýž den akci **Fest povodeň** v Praze/Mlejně a účast The Fialky. Název eventu byl proto opraven na Fest povodeň; úplnost ostatních pěti jmen zůstává doložena pouze archivem MHD.
+- Městské zdroje Praha 13 potvrzují historii Mlejna od roku 1988 a adresu Kovářova 1615/4. Založen venue profil `v000253M` pro historické RC Mlejn, doplněn index a čítač.
+- `/venue_id` je ověřeno; `/band_ids` zůstává otevřené, protože kompletní šestice je uvedena jen v archivu MHD. Event proto není `ok`.
+- Zdroje: https://www.mhd.nu/kdy-a-kde.html ; https://thefialky.cz/koncerty-2000-2015/ ; https://www.ipraha13.cz/pripominame-si-15-let-od-velke-rekonstrukce-mlejna ; https://www.ipraha13.cz/firma/kulturni-dum-mlejn .
