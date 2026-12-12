@@ -176,3 +176,13 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 
 - `e000220F` – Fest Pod Parou 2009 (20.–22. 8. 2009); doplněn kompletní lineup 34 kapel z Festivaly.eu, účast Načo Názov 22. 8. ve 23:45 nezávisle potvrzena Novinkami.cz; doplněn a ověřen areál Na Liščí stezce (`v000082A`); `ok`.
 - `e000219F` – Fest Pod Parou 2007 (17.–18. 8. 2007); doplněno všech 28 kapel uvedených Festivaly.eu a potvrzena účast Načo Názov 18. 8. archivem Volantu. Městská kronika ale uvádí přibližně 35 účinkujících; sedm dalších není zatím identifikováno, proto bez `ok`.
+
+- `e000221K` – Kultúrny dom, Beluša (23. 1. 2010); lineup Načo Názov, Debustrol, Suburban Terrorist (USA), Flessless, Brainscan a Editor; oddělen profil americky označeného Suburban Terrorist (`b000657S`) od slovenské skupiny; `ok`.
+- `e000222K` – Barbar, Topoľčany (13. 2. 2010); lineup propojen a venue `v000096B`; `ok`.
+- `e000223K` – Smerr Pub, Žilina (27. 3. 2010); lineup propojen a venue `v000102S`; `ok`.
+- `e000224P` – Punk Show, Kultúrny dom Moravany nad Váhom (30. 4. 2010); opraven chybně použitý venue ID z Beluše, založen správný profil `v000240K`; lineup Načo Názov, Začiatok Konca, Punkreas a Odpad; `ok`.
+- `e000225K` – Klub Dreváreň, Považská Bystrica (22. 5. 2010); lineup Načo Názov, Ilegality a Fatal Error; venue `v000092K`; `ok`.
+- `e000226K` – Bunker, Prešov (12. 6. 2010); lineup Načo Názov, A bude hůř a DPH; venue `v000093B`; `ok`.
+- `e000227E` – Ekofest, Mestský amfiteáter Trnava (16. 7. 2010); ověřeno všech osm kapel včetně Načo Názov; `ok`.
+- `e000228K` – Branišovice (24. 7. 2010); doplněno 14 účinkujících podle PUNKGEN, venue není v prameni pojmenováno; `ok`.
+- `e000229K` – Kompas, Zlaté Moravce (27. 8. 2010); lineup Načo Názov, Punkreas, Vysoké napětí a Bez ladu a skladu; venue `v000103K`; `ok`.
