@@ -1,0 +1,139 @@
+{
+  "id": "b000454I",
+  "name": "Inseminační stanice",
+  "genres": [
+    "punk",
+    "aggro punk"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/inseminacnistanice",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská punková kapela Inseminační stanice, založená v roce 2008. Bandzone ji řadí k Aggro Punk; plakát Brněnecfest XIV ji uvádí jako punkovou kapelu z Brna.",
+  "rok-od": 2008,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2009,
+      "nazev": "Trochu mimo",
+      "nosic": "album"
+    },
+    {
+      "rok": 2010,
+      "nazev": "V naznamení vítězství",
+      "nosic": "album"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Trvalý následky",
+      "nosic": "album"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Pravdě se koukni do očí",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Inseminační stanice – oficiální profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/inseminacnistanice",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Uvádí Brno, žánr Aggro Punk, vznik v roce 2008 a diskografii včetně alb z let 2009, 2010, 2012 a 2014."
+    },
+    {
+      "id": "S2",
+      "title": "Brněnecfest XIV – festivalový plakát",
+      "publisher": "PUNKGEN / Brněnecfest",
+      "url": "https://punkgen.sk/plagaty/brnenec14.jpg",
+      "accessed_at": "2026-12-12",
+      "type": "festival_poster",
+      "notes": "Uvádí Inseminační stanici jako punkovou kapelu z Brna v programu 29. 6. 2013."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
