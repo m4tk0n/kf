@@ -7,18 +7,54 @@
   "country": "AT",
   "city": "St. Pölten",
   "urls": {
-    "web": null,
+    "web": "https://zsazsagabors.at",
     "bandzone": null,
     "facebook": null,
-    "spotify": null
+    "spotify": "https://open.spotify.com/artist/4G8lxWw9JOT2kBsWuTZqkm"
   },
-  "description": "Rakouská punkrocková kapela ze St. Pöltenu. V rozhovoru člen Mots T. Sux uvádí původ kapely ve St. Pöltenu, old-school punkrockové zaměření a historii koncertování v Rakousku, Německu a České republice. PUNKGEN ji v listopadu 2017 výslovně označuje jako rakouskou kapelu; profil Beautiful Bastards potvrzuje společné vystoupení v Martině, Jablunkově, Frenštátě pod Radhoštěm, St. Pöltenu a Vídni.",
-  "rok-od": null,
+  "description": "Rakouská punkrocková kapela ze St. Pöltenu, založená v roce 2013. Členové uvádění v profilu kapely: Hurricane Harry (kytara/zpěv), Paul le'Buche (kytara), Mots T. Sux (baskytara) a ZZ Gabor (bicí). Členové dříve působili mimo jiné v Exceed Excess, Skeptic Eleptic a Demenzia Kolektiva. Kapela hraje old-school punk rock s vlivy punku konce 70. a začátku 80. let. V roce 2017 vydala album Black Roads Blank Thoughts, jehož vídeňský křest 9. 12. 2017 spojil na jednom pódiu The Zsa Zsa Gabor's, The Higgins, The Black Tape a Degradaci.",
+  "rok-od": 2013,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Life Kills",
+      "year": 2015,
+      "type": "album"
+    },
+    {
+      "title": "Revolution Rock",
+      "year": 2016,
+      "type": "album"
+    },
+    {
+      "title": "Black Roads Blank Thoughts",
+      "year": 2017,
+      "type": "album"
+    },
+    {
+      "title": "Blue, Yellow STP",
+      "year": 2019,
+      "type": "single"
+    },
+    {
+      "title": "X",
+      "year": 2020,
+      "type": "album"
+    },
+    {
+      "title": "Gloss",
+      "year": 2022,
+      "type": "album"
+    },
+    {
+      "title": "Life's Routine",
+      "year": 2026,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -55,6 +91,33 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Historie Beautiful Bastards potvrzuje společné koncerty s The Zsa Zsa Gabor's v listopadu a prosinci 2017, včetně koncertů v Martině, Jablunkově, Frenštátě, St. Pöltenu a Vídni."
+    },
+    {
+      "id": "S5",
+      "title": "The Zsa Zsa Gabors – Black Roads Blank Thoughts",
+      "publisher": "Bandcamp",
+      "url": "https://zsazsagabors.bandcamp.com/album/black-roads-blank-thoughts",
+      "accessed_at": "2026-12-12",
+      "type": "official_album_page",
+      "notes": "Oficiální album stránka uvádí vydání 28. 9. 2017, St. Pölten, Rakousko a sestavu Hurricane Harry, Paul le Buche, Mots T. Sux a ZZ Gabor."
+    },
+    {
+      "id": "S6",
+      "title": "The Zsa Zsa Gabor's – Spotify",
+      "publisher": "Spotify",
+      "url": "https://open.spotify.com/artist/4G8lxWw9JOT2kBsWuTZqkm",
+      "accessed_at": "2026-12-12",
+      "type": "artist_discography",
+      "notes": "Profil uvádí založení v roce 2013 ve St. Pöltenu, sestavu a diskografii včetně Life Kills (2015), Revolution Rock (2016), Black Roads Blank Thoughts (2017), X (2020), Gloss (2022) a Life's Routine (2026)."
+    },
+    {
+      "id": "S7",
+      "title": "Early punk show / The Zsa Zsa Gabor's Album Release",
+      "publisher": "Volume.at",
+      "url": "https://www.volume.at/events/early-punk-show-the-zsa-zsa-gabors-album-release-2017-12-09/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pozvánka potvrzuje album release koncert Black Roads Blank Thoughts ve Weberknechtu 9. 12. 2017 a kompletní lineup včetně The Higgins, The Black Tape a Degradace."
     }
   ],
   "field_verification": {
@@ -94,21 +157,28 @@
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
         "S1",
         "S2",
-        "S3",
-        "S4"
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -127,8 +197,35 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
     }
   }
 }
