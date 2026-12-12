@@ -1,0 +1,162 @@
+{
+  "id": "b000791R",
+  "name": "Risposta",
+  "genres": [
+    "crust punk",
+    "hardcore punk"
+  ],
+  "country": "Česko",
+  "city": "Přísnotice",
+  "urls": {
+    "web": "https://risposta.bandcamp.com/",
+    "bandzone": "https://bandzone.cz/risposta",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká crust/punková kapela z Přísnotic, vznikla v roce 2006. Její účast na akci Distort and Raw ve Vranově-Lomnici 29. 9. 2007 potvrzuje dobový plakát.",
+  "rok-od": 2006,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "risposta@seznam.cz",
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Risposta – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/risposta",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí crust-punkovou kapelu z Přísnotic, diskografii od roku 2006 a kontakt risposta@seznam.cz."
+    },
+    {
+      "id": "S2",
+      "title": "Risposta vstříc zániku člověka",
+      "publisher": "Full Moon Zine",
+      "url": "https://www.fullmoonzine.cz/risposta-vstric-zaniku-cloveka/",
+      "accessed_at": "2026-12-12",
+      "type": "music_press_profile",
+      "notes": "Článek potvrzuje, že Risposta pochází z Přísnotic a v roce 2025 oslavila dvacet let existence."
+    },
+    {
+      "id": "S3",
+      "title": "Distort and Raw – Brno Bombing Vranov",
+      "publisher": "PUNKGEN / pořadatelé",
+      "url": "https://punkgen.sk/plagaty/madpigsrispostavt.jpg",
+      "accessed_at": "2026-12-12",
+      "type": "event_poster",
+      "notes": "Dobový plakát potvrzuje účast Risposty ve Vranově-Lomnici 29. 9. 2007 a uvádí ji jako kapelu z Brna."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
