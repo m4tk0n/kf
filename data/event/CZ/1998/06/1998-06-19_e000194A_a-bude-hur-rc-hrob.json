@@ -5,10 +5,11 @@
   "datum_do": "1998-06-19",
   "country": "CZ",
   "city": "Hrob",
-  "venue_id": null,
+  "venue_id": "v000229R",
   "band_ids": [
     "b000073A",
-    "b000656T"
+    "b000656T",
+    "b000655T"
   ],
   "tour_id": null,
   "sources": [
@@ -29,6 +30,15 @@
       "accessed_at": "2026-12-12",
       "type": "archival_band_record",
       "notes": "Vytvořen samostatný záznam Terra Ignota na základě jejich seznamu odehraných koncertů, který dokládá společné vystoupení s A bude hůř."
+    },
+    {
+      "id": "S2",
+      "title": "Historie",
+      "publisher": "Terra Ignota – oficiální web",
+      "url": "https://www.terraignota.cz/historie/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Potvrzuje existenci kapely od podzimu 1989; archiv koncertů uvádí 19. 6. 1998 v RC Hrob společně s A bude hůř."
     }
   ],
   "date_claims": [
@@ -77,17 +87,20 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/band_ids": {
       "verified": true,
       "source_ids": [
         "S1"
       ]
     },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
     "/tour_id": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/date_claims": {
@@ -129,13 +142,22 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
