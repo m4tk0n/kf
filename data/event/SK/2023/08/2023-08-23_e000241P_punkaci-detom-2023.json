@@ -7,7 +7,59 @@
   "city": "Opatovce",
   "venue_id": "v000091F",
   "band_ids": [
-    "b000069N"
+    "b000026U",
+    "b000467C",
+    "b000728P",
+    "b000729L",
+    "b000730H",
+    "b000239L",
+    "b000731M",
+    "b000708T",
+    "b000709C",
+    "b000710K",
+    "b000209K",
+    "b000350S",
+    "b000183H",
+    "b000080T",
+    "b000344N",
+    "b000361K",
+    "b000683C",
+    "b000069N",
+    "b000254H",
+    "b000072V",
+    "b000711H",
+    "b000712F",
+    "b000278D",
+    "b000400M",
+    "b000548T",
+    "b000219P",
+    "b000713B",
+    "b000456D",
+    "b000714S",
+    "b000320J",
+    "b000212N",
+    "b000527B",
+    "b000706M",
+    "b000715S",
+    "b000716L",
+    "b000293C",
+    "b000246G",
+    "b000717C",
+    "b000694R",
+    "b000697R",
+    "b000718P",
+    "b000458T",
+    "b000719S",
+    "b000530D",
+    "b000720L",
+    "b000721M",
+    "b000722A",
+    "b000723M",
+    "b000724P",
+    "b000725C",
+    "b000726U",
+    "b000727M",
+    "b000206H"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +71,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom 2023 – archiv akce",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2023/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Archiv uvádí 53 konkrétně pojmenovaných interpretů včetně dalších neuvedených. Všech 53 doložených jmen bylo doplněno do band_ids; protože zdroj výslovně přidává „a další“, lineup zůstává neúplný."
+    },
+    {
+      "id": "S3",
+      "title": "Punkáči deťom 2023 – festivalový program",
+      "publisher": "GoOut",
+      "url": "https://goout.net/en/punkaci-detom-2023/ezhkhxg/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "GoOut potvrzuje festival 23.–26. 8. 2023, více než 60 interpretů na dvou pódiích a uvádí rozsáhlý seznam účinkujících. I jeho seznam končí formulací „and others“, proto nelze považovat lineup za úplný."
     }
   ],
   "date_claims": [
@@ -73,9 +143,10 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S49"
+        "S2",
+        "S3"
       ]
     },
     "/tour_id": {
@@ -93,7 +164,7 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/date_claims/0/date": {
@@ -118,6 +189,318 @@
       "verified": true,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/19": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/20": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/21": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/22": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/23": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/24": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/25": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/26": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/27": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/28": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/29": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/30": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/31": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/32": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/33": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/34": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/35": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/36": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/37": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/38": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/39": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/40": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/41": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/42": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/43": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/44": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/45": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/46": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/47": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/48": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/49": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/50": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/51": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/52": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
