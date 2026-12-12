@@ -1,0 +1,156 @@
+{
+  "id": "b000348C",
+  "name": "Chronická únava",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Hlohovec",
+  "urls": {
+    "web": "http://www.chronickaunava.szm.sk",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková kapela z Hlohovce, založená v létě 2004. Předcházela jí skupina Slimákový džús; krátce kapela vystupovala také pod názvem De Wagantes Disharmonic. Profil Hudba.sk uvádí sestavu Andrey (kytara), Timmy (basa), Šaňo (bicí), Sodom (kytara) a Šuna (zpěv); dříve hrál na bicí Michalko. Kapela nahrála CD Porucha charakteru ve studiu Exponent v Šulekove.",
+  "rok-od": 2004,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Porucha charakteru",
+      "year": 2007,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ŠHT (Šľak Ho Traf) – oficiální koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní chronologie ŠHT uvádí „Chronická únava“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Chronická únava – profil na Hudba.sk",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/chronicka-unava/",
+      "accessed_at": "2026-12-12",
+      "type": "music_reference_profile",
+      "notes": "Hudba.sk uvádí punkrockovou kapelu z Hlohovce, založenou v létě 2004. Předchůdcem byl psychodelický Slimákový džús a krátce působila pod názvem De Wagantes Disharmonic. Členové: Andrey (kytara), Timmy (basa), Šaňo (bicí), Sodom (kytara), Šuna (zpěv); dříve Michalko (bicí). V únoru (v kontextu bio 2007) nahrála CD Porucha charakteru ve studiu Exponent v Šulekove."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
