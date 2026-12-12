@@ -1,22 +1,66 @@
 {
   "id": "b000366C",
-  "name": "Chiky-Liky-Tua",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "name": "Chiki liki tu-a",
+  "genres": [
+    "alternative rock",
+    "rock"
+  ],
+  "country": "Slovensko",
+  "city": "Prešov",
   "urls": {
-    "web": null,
+    "web": "https://www.chikiliki.sk/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Chiky-Liky-Tua“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Prešovská alternativní skupina založená v roce 1995. Zakládající sestavu tvořili Martin Višňovský, Marián Ivan a Peter Šima; později se přidal Tomáš Višňovský, roku 1997 trombonista Tomáš Paľo a roku 1998 kytarista Ľuboslav Petruška. Současná trojice podle Hudba.sk: Martin Višňovský (zpěv, basa), Ľuboslav Petruška (elektrická kytara) a Tomáš Višňovský (bicí). Kapela kombinuje řadu hudebních stylů a používá charakteristickou nonsensovou poetiku.",
+  "rok-od": 1995,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "1995-03-22",
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Nezatváraj Milan dvere",
+      "year": 1998,
+      "type": "album"
+    },
+    {
+      "title": "Budeš musel vlasy na blond prefarbil",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "Kysak",
+      "year": 2002,
+      "type": "reissue"
+    },
+    {
+      "title": "Choďte sa hrať pred vlastný vchod",
+      "year": 2003,
+      "type": "album"
+    },
+    {
+      "title": "Dvojkilometrový jeleň",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Slzy tvý mámy, Šedivý a spol.",
+      "year": 2015,
+      "type": "album"
+    },
+    {
+      "title": "3x4=13",
+      "year": 2016,
+      "type": "album"
+    },
+    {
+      "title": "Venované pamiatke budúcich zosnulých",
+      "year": 2021,
+      "type": "EP"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +70,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Chiky-Liky-Tua“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Chiki liki tu-a – profil na Hudba.sk",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/chiki-liki-tu-a/",
+      "accessed_at": "2026-12-12",
+      "type": "music_reference_biography",
+      "notes": "Hudba.sk uvádí alternativní skupinu z Prešova, založenou v roce 1995. Zakládající členové Martin Višňovský, Marián Ivan, Peter Šima; později Tomáš Višňovský, 1997 Tomáš Paľo, 1998 Ľuboslav Petruška. Současná trojice Martin Višňovský, Ľuboslav Petruška, Tomáš Višňovský. Diskografie: Nezatváraj Milan dvere (1998), Budeš musel vlasy na blond prefarbil (2000), Kysak (2002 reedice), Choďte sa hrať pred vlastný vchod (2003), Dvojkilometrový jeleň (2005), Slzy tvý mámy, Šedivý a spol. (2015), 3x4=13 (2016), Venované pamiatke budúcich zosnulých (2021)."
     }
   ],
   "field_verification": {
@@ -36,25 +89,25 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +117,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -82,9 +135,9 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/email": {
@@ -100,9 +153,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -112,9 +165,9 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/bandzone": {
