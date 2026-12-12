@@ -7,8 +7,13 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000157S",
   "band_ids": [
+    "b000881Z",
     "b000334M",
-    "b000336B"
+    "b000586P",
+    "b000882D",
+    "b000883C",
+    "b000336B",
+    "b000884R"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +25,15 @@
       "accessed_at": "2026-12-11",
       "type": "event_program",
       "notes": "Kompletní program Pavlač Šapitó ve čtvrtek 26. 6. 2014: Zapalmne (17:00–17:35), Mletý Standard (17:55–18:35), Positive (18:55–19:35), Die Biene Maja (20:00–20:40), Coin (21:00–21:45), Bad Joker's Cream (22:05–22:50), Relevant (23:10–24:00)."
+    },
+    {
+      "id": "S2",
+      "title": "Sweetsen Fest – oficiální program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_festival_program",
+      "notes": "Oficiální městský program uvádí kompletní čtvrteční sedmičku Pavlač Šapitó 26. 6. 2014: Zapalmne, Mletý Standard, Positive, Die Biene Maja, Coin, Bad Joker's Cream a Relevant."
     }
   ],
   "date_claims": [
@@ -76,7 +90,49 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   },
