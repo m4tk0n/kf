@@ -1,0 +1,111 @@
+{
+  "id": "b000718P",
+  "name": "Parketový lev",
+  "genres": [],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Interpret uvedený v programu festivalu Punkáči deťom 2023 v Opatovcích. Další identifikační údaje nejsou v použitých festivalových soupisech doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkáči deťom 2023 – archiv akce",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2023/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Archiv festivalu uvádí interpreta mezi účinkujícími 23.–26. 8. 2023 v kempu Rybníky, Opatovce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
