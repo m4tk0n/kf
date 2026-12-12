@@ -1,0 +1,151 @@
+{
+  "id": "b000588J",
+  "name": "Jaksi Taksi",
+  "genres": [
+    "punk rock",
+    "pop punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": "https://www.jaksitaksi.cz",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punkrocková kapela založená v roce 1992. V rané sestavě byli bubeník Aleš a kytarista Radek; kapela se později posunula k pop punku. Její koncertní účast 13. 9. 2002 v Brně uvádí archiv Totálního nasazení.",
+  "rok-od": 1992,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "TRZBK",
+      "year": 1994,
+      "type": "album"
+    },
+    {
+      "title": "Málo krve",
+      "year": 1995,
+      "type": "album"
+    },
+    {
+      "title": "Hysterčák",
+      "year": 1997,
+      "type": "album"
+    },
+    {
+      "title": "Uvěř a zaplať",
+      "year": 1999,
+      "type": "album"
+    },
+    {
+      "title": "Na běžícím pásu",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "On-Line",
+      "year": 2001,
+      "type": "album"
+    },
+    {
+      "title": "Live 2002",
+      "year": 2003,
+      "type": "live album"
+    },
+    {
+      "title": "Všechno dobrý",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "Zachovejte paniku!",
+      "year": 2005,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Jaksi Taksi",
+      "publisher": "iREPORT",
+      "url": "https://www.ireport.cz/clanky/news/clanky/interpreti/clanky/interpreti/clanky/interpreti/15399-jaksi-taksi",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Profil uvádí vznik v Praze v roce 1992, zakládající členy Aleše a Radka a vývoj od punk rocku k pop punku; přináší diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Jaksi Taksi",
+      "publisher": "CzechMusic Database",
+      "url": "https://czechmusic.net/band.php?id=230-Jaksi-Taksi",
+      "accessed_at": "2026-12-12",
+      "type": "music_database",
+      "notes": "Potvrzuje pražský původ, aktivitu od roku 1992 a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Totální nasazení – koncerty",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Jaksi Taksi mezi účinkujícími 13. 9. 2002 v Brně na Fan Favorit."
+    }
+  ],
+  "field_verification": {
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
