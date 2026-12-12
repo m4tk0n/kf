@@ -1,0 +1,363 @@
+{
+  "id": "b000920S",
+  "name": "Škoda reči",
+  "genres": [
+    "punk"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela spojovaná se žilinskou undergroundovou scénou. PUNKGEN ji uvádí v koncertních programech v letech 2005–2008, mimo jiné v Žilině, Vrútkách, na Oravské priehrade a ve Fancy Molocku. V rozhovoru pro PUNKGEN Julo uvedl, že Škoda reči byla jeho první kapelou a hráli tvrdší a rychlejší punk. Přesná sestava, rok vzniku a konec činnosti nejsou z dostupných pramenů bezpečně doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2005",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 15. 10. 2005 v Žilině (Kozel pub) program Edelweiss piraten, Toy pištoľs a Škoda reči."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Škoda reči 14. 10. 2006 v Žilině (Mash) s Únikovým východem a Ešte neviem; 8. 12. 2006 v Žilině (Mash) s Editorem, Horskou chatou a Disidentem; a 16. 12. 2006 v Martině (Elefant music arena) s Karpinou, Lord Alex a Ešte neviem."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Škoda reči 7. 7. 2007 na Oravské priehrade (U Koza) v rozsáhlém programu včetně Načo názov, Editora, Horskej chaty, Proti srsti, Vec verejná a dalších kapel."
+    },
+    {
+      "id": "S4",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Škoda reči 11. 10. 2008 ve Fancy Molock clubu v Žilině s Inner Terrestrials, Macgyver a Turtle Fighters a dále 19. 12. 2008 ve Fancy Molocku s Degradací, The Kľemones, Disidentem a Brmbolce."
+    },
+    {
+      "id": "S5",
+      "title": "Rozhovor s Ilúziou – PUNKGEN",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/interview.php?with=iluzia",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Julo uvádí, že Škoda reči byla jeho první kapelou a že hráli tvrdší a rychlejší punk. Rozhovor nedokládá přesné období ani úplnou sestavu."
+    },
+    {
+      "id": "S6",
+      "title": "Dáša fon Fľaša: Stretnutia, a nie koncerty! (part druhý)",
+      "publisher": "Full Moon",
+      "url": "https://www.fullmoonzine.cz/dasa-fon-flasa-stretnutia-a-nie-koncerty-part-druhy/",
+      "accessed_at": "2026-12-12",
+      "type": "music_scene_interview",
+      "notes": "Rozhovor o žilinské undergroundové scéně řadí Škoda Reči mezi kapely vzniklé v nultých letech nového milénia; podporuje její spojení se žilinskou scénou, nikoli přesný rok založení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S6"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4",
+        "S6"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
