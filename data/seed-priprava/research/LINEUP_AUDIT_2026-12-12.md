@@ -241,3 +241,14 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000277K` – U Aničky, Hurbanovo (9. 12. 2006); Načo Názov, Sitňan a Karneval; `ok`.
 - `e000278K` – Smerr, Žilina (18. 4. 2009); Načo Názov, Rozpor a Proti srsti; `ok`.
 - `e000279K` – Hasičáreň, Stará Turá (30. 5. 2009); Načo Názov, Rozpor, Stavebný materiál, Poďme do práce a Zotrwačnosť; `ok`.
+
+- `e000280K` – Queens Pub, Púchov (10. 10. 2009); Načo Názov a Slobodná Európa; `ok`.
+- `e000281K` – Depo klub, Turzovka (31. 10. 2009); Suffering Mind, Lycantrophy, Idiots Parade a Načo Názov; `ok`.
+- `e000282K` – Klub 69, Martin (21. 11. 2009); Načo Názov, The Crooked Beats a Degradace; dvě přeškrtnuté položky v PUNKGEN nebyly přidány jako účinkující; `ok`.
+- `e000283K` – Kocka Rock Café, Martin (1. 11. 2008); Degradace, Načo Názov, Street Spirit a Jelly Babies; potvrzeno dobovým reportem; `ok`.
+- `e000284K` – Klub Beseda, Hodonín (1. 3. 2008); Načo Názov, Zdanie Klame, DPH, Bessare Ungas a Anonym kids; `ok`.
+- `e000285K` – Tančírna, Ostrava (13. 6. 2008); NVÚ, Čertůf punk, Družba, Načo Názov, The Neunikneš, Backflipping Dog a ČSTV; `ok`.
+- `e000286K` – Punkáči deťom, Brezová pod Bradlom (1.–2. 8. 2008); propojeno všech 17 kapel uvedených v archivním programu, přesný den vystoupení Načo Názov není určen; `ok`.
+- `e000287K` – Trnavá hora (9. 8. 2008); propojeno všech 15 kapel z PUNKGEN, venue není pojmenováno; `ok`.
+- `e000288K` – Queens Pub, Bratislava (4. 6. 2011); Načo Názov a ExTip; `ok`.
+- `e000289N` – Kaktus, Bratislava (23. 3. 2013); Načo Názov, Proti srsti, Nad Vecou a Kaktus; `ok`.
