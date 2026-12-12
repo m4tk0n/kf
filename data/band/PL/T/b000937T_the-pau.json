@@ -1,0 +1,150 @@
+{
+  "id": "b000937T",
+  "name": "The Pau",
+  "genres": [
+    "punk",
+    "electropunk"
+  ],
+  "country": "PL",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Polský sólový hudební projekt Pauliny vystupující pod jménem The Pau. Projekt se prezentuje jako punkový a elektropunkový; Bandcamp uvádí nahrávky Ku (2017), Raj (2019), Do lasu a Nie rosnę (2025) a novější singly z roku 2026. Vystoupil 22. 8. 2026 v Praze společně s Ježišovi pivo nelej, Dva Gramy v Mrazáku a Vichr.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2017,
+      "nazev": "Ku",
+      "nosic": "album"
+    },
+    {
+      "rok": 2019,
+      "nazev": "Raj",
+      "nosic": "album"
+    },
+    {
+      "rok": 2025,
+      "nazev": "Do lasu",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2025,
+      "nazev": "Nie rosnę",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2026,
+      "nazev": "Dajcie mi być sobą",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2026,
+      "nazev": "Prymus",
+      "nosic": "singl"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Pau – Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://thepau1.bandcamp.com/music",
+      "accessed_at": "2026-12-12",
+      "type": "official_bandcamp_profile",
+      "notes": "Profil uvádí Polsko, jméno The Pau / Paulina a diskografii včetně Ku, Raj, Do lasu, Nie rosnę a vydání z roku 2026."
+    },
+    {
+      "id": "S2",
+      "title": "DGVM, Ježišovi pivo nelej, Vichr, The Pau!",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/562024-2026-08-22-jezisovipivonelej-time-out",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Listing označuje The Pau jako jednočlenný elektropunkový projekt z Polska a potvrzuje jeho vystoupení v Praze 22. 8. 2026."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
