@@ -83,6 +83,24 @@
       "accessed_at": "2026-12-09",
       "type": "band_profile",
       "notes": "Potvrzuje pražský původ, vznik 1986, sestavu Wonid/Kratos a alternativní výklad názvu."
+    },
+    {
+      "id": "S77",
+      "title": "PUNKGEN – koncerty 2018; XII. Punk Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Plakát XII. Punk Fest uvádí kapelu P.S.."
+    },
+    {
+      "id": "S4",
+      "title": "XII. Punk Fest 2018 – report",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=623&record=20468",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Report z 24. 2. 2018 v Havlíčkově Brodě zmiňuje P.S. a konkrétně Kratose a Wonida; totožná jména potvrzují identitu s pražskou kapelou P.S. z profilu b000074P."
     }
   ],
   "field_verification": {
@@ -363,7 +381,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S77"
       ]
     },
     "/field_verification": {
