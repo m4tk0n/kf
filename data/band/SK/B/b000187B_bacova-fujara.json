@@ -1,0 +1,146 @@
+{
+  "id": "b000187B",
+  "name": "Bačova fujara",
+  "genres": [
+    "alternative rock"
+  ],
+  "country": "Slovensko",
+  "city": "Martin",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/bacovafujara",
+    "facebook": "https://www.facebook.com/BacovaFujara",
+    "spotify": null
+  },
+  "description": "Skupina z Martina, kterou její profil na Bandzone řadí k alternative rocku. Dochovaný profil uvádí rozsáhlý repertoár, mimo jiné Aká si krásna, Predohra, Farebná, Spoznajme seba, Túlavé cesty a Milión bohov. V červenci 2013 kapela zveřejnila akustickou verzi skladby Aká si krásna; profil odkazuje na stejnojmenné video s datem vzniku 26. 12. 2013.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "bacovafujara@gmail.com",
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S54",
+      "title": "PUNKGEN – koncertní archiv 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled akcí roku 2010 uvádí Načo Názov na koncertech 23. 1. Beluša, 13. 2. Topoľčany, 27. 3. Žilina, 22. 5. Považská Bystrica, 12. 6. Prešov, 24. 7. Branišovice, 27. 8. Zlaté Moravce a 22. 10. Bratislava – Randal. U některých položek jsou uvedeny časy a vstupné."
+    },
+    {
+      "id": "S2",
+      "title": "Bačova fujara – profil kapely na Bandzone",
+      "publisher": "Bačova fujara",
+      "url": "https://bandzone.cz/bacovafujara",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil označuje skupinu jako alternative-rock z Martina. Uvádí oficiální web a Facebook, kontaktní e-mail bacovafujara@gmail.com a repertoár včetně skladeb Aká si krásna, Predohra, Farebná, Spoznajme seba, Túlavé cesty a dalších. Zpráva z 25. 7. 2013 zmiňuje nový akustický song; video má datum vzniku 26. 12. 2013."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S54"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
