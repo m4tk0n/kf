@@ -1,0 +1,140 @@
+{
+  "id": "b000959E",
+  "name": "Elektrïck Mann",
+  "genres": [
+    "punk",
+    "hardcore",
+    "hip-hop",
+    "alkorap"
+  ],
+  "country": "CZ",
+  "city": "Valašské Meziříčí",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Valašskomeziříčská kapela, která propojuje alkorap, hardcore, punk a hip-hop. Vznikla v roce 1994 a proslula svérázným valašským jazykem a černým humorem.",
+  "rok-od": 1994,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Elektrïck Mann – profil kapely",
+      "publisher": "Hudební knihovna",
+      "url": "https://www.hudebniknihovna.cz/elektr%C3%AFck-mann.html",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí vznik v roce 1994, Valašské Meziříčí a žánry punk, rap, hardcore a hip-hop."
+    },
+    {
+      "id": "S2",
+      "title": "Elektrïck Mann – oficiální web",
+      "publisher": "Elektrïck Mann",
+      "url": "https://www.elektrickmann.cz/",
+      "accessed_at": "2026-12-12",
+      "type": "official_website",
+      "notes": "Oficiální web kapely."
+    },
+    {
+      "id": "S3",
+      "title": "Zatrest Fest 2024",
+      "publisher": "Darkzin",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/zatrest-fest-2024-vol-3-/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Potvrzuje účast Elektrïck Mann na punkovém festivalu 15. 6. 2024."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
