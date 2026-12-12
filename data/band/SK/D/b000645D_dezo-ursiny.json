@@ -1,0 +1,141 @@
+{
+  "id": "b000645D",
+  "name": "Dežo Ursíny",
+  "genres": [
+    "art rock",
+    "progressive rock"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenský hudebník, skladatel, zpěvák, scenárista a filmový dramaturg. Vedl skupiny The Beatmen, The Soulmen a The New Soulmen, později založil Provisorium a rozvíjel osobitou autorskou tvorbu na pomezí rocku a vážné hudby. Na Rockfestu v Praze 1. dubna 1989 zastupoval slovenskou scénu.",
+  "rok-od": 1964,
+  "rok-do": 1995,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Dežo Ursíny – profil",
+      "publisher": "Hudobné centrum",
+      "url": "https://hc.sk/o-slovenskej-hudbe/osobnost-detail/2602-dezo-ursiny",
+      "accessed_at": "2026-12-12",
+      "type": "official_music_encyclopedia",
+      "notes": "Uvádí jeho skupiny, hudební dráhu a působení v Bratislavě."
+    },
+    {
+      "id": "S2",
+      "title": "Dežo Ursíny",
+      "publisher": "Vydavateľstvo Artforum",
+      "url": "https://vydavatelstvoartforum.sk/sk/autori/dezo-ursiny/",
+      "accessed_at": "2026-12-12",
+      "type": "publisher_biography",
+      "notes": "Potvrzuje bratislavský původ, hudební a skladatelskou činnost a životní období 1947–1995."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
