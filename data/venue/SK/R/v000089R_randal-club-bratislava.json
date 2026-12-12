@@ -4,13 +4,13 @@
   "country": "SK",
   "city": "Bratislava",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Karpatská",
+    "number": "3089/2"
   },
-  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "description": "Bratislavský rockový klub v budově YMCA na Karpatské 2 (číslo orientační 3089/2). Dobové oznámení turné Monarchy Madness uvádí koncert 23. 10. 2015 pod chybným přepisem „Randall Club“; identitu prostoru potvrzuje oficiální a regionální katalog Randal Clubu.",
   "urls": {
-    "facebook": null,
-    "web": null
+    "web": "https://www.randalclub.eu/",
+    "facebook": null
   },
   "sources": [
     {
@@ -30,6 +30,33 @@
       "accessed_at": "2026-12-09",
       "type": "concert_report",
       "notes": "Report publikovaný 12. 2. 2011 popisuje koncert v Bratislavě, Randal; autor potvrzuje účast kapel Cisterna, Nekultúra a Načo Názov."
+    },
+    {
+      "id": "S56",
+      "title": "Miniturnén a The Trousers",
+      "publisher": "MyMusic.hu",
+      "url": "https://mymusic.hu/20151012_miniturnen_a_the_trousers",
+      "accessed_at": "2026-12-12",
+      "type": "tour_announcement",
+      "notes": "Oznámení uvádí 23. 10. 2015 v Bratislavě venue psané jako „Randall Club“; správný název prostoru je Randal Club."
+    },
+    {
+      "id": "S57",
+      "title": "Randal Club – profil a adresa",
+      "publisher": "Bratislava Region",
+      "url": "https://www.bratislavaregion.travel/poi/6547/randal-club",
+      "accessed_at": "2026-12-12",
+      "type": "official_tourism_venue_profile",
+      "notes": "Uvádí Randal Club na Karpatské 2, Bratislava."
+    },
+    {
+      "id": "S58",
+      "title": "Randal Club – oficiální web",
+      "publisher": "Randal Club",
+      "url": "https://www.randalclub.eu/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální web klubu."
     }
   ],
   "field_verification": {
@@ -59,38 +86,35 @@
       ]
     },
     "/address": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S57"
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S56",
+        "S57",
+        "S58"
       ]
     },
     "/urls": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S58"
       ]
     },
     "/address/street": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S57"
       ]
     },
     "/address/number": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S54",
-        "S55"
+        "S57"
       ]
     },
     "/urls/facebook": {
@@ -101,10 +125,19 @@
       ]
     },
     "/urls/web": {
-      "verified": false,
+      "verified": true,
+      "source_ids": [
+        "S58"
+      ]
+    },
+    "/sources": {
+      "verified": true,
       "source_ids": [
         "S54",
-        "S55"
+        "S55",
+        "S56",
+        "S57",
+        "S58"
       ]
     }
   }
