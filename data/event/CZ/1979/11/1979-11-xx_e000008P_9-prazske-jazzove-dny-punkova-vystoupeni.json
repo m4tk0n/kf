@@ -8,7 +8,9 @@
   "venue_id": null,
   "band_ids": [
     "b000003A",
-    "b000004E"
+    "b000004E",
+    "b000635Z",
+    "b000633P"
   ],
   "tour_id": null,
   "sources": [
@@ -47,6 +49,33 @@
       "accessed_at": "2026-12-09",
       "type": "digitized_contemporary_program_archive",
       "notes": "Scriptum v katalogu výslovně zpřístupňuje OCR dobových programů 9. PJD ze 2., 3. a 4. 11. 1979 a samostatný dokument „scéna alternativní hudby“. Pro 4. 11. je tak dostupný konkrétní primární dokument; jeho OCR/PDF obsah nebyl v tomto kole samostatně prohledán. Přesnou položku Antitmy 16, čas 10.00 a místo Folimanka zatím potvrzuje retrospektivní program pořadatele."
+    },
+    {
+      "id": "S5",
+      "title": "Psí vojáci",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2693-psi-vojaci/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí, že Psí vojáci výrazně zapůsobili na 9. Pražských jazzových dnech v listopadu 1979."
+    },
+    {
+      "id": "S6",
+      "title": "Zikkurat – koncertní historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zikkurat?at=info&cd=1",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Uvádí vystoupení Zikkuratu na Folimance v sobotu 3. 11. 1979."
+    },
+    {
+      "id": "S7",
+      "title": "Punk rock v Československu v období normalizácie",
+      "publisher": "Jihočeská univerzita – bakalářská práce",
+      "url": "https://theses.cz/id/7h8pwq/_indlek_-_Bakal_sk_prce.pdf#page=28",
+      "accessed_at": "2026-12-12",
+      "type": "academic_study",
+      "notes": "Shrnuje, že se na listopadových 9. Pražských jazzových dnech objevili Zikkurat, Antima 16 a Psí vojáci."
     }
   ],
   "date_claims": [
@@ -125,7 +154,11 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/tour_id": {
@@ -133,8 +166,10 @@
       "source_ids": []
     },
     "/band_ids/0": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/date_claims": {
       "verified": true,
@@ -228,7 +263,8 @@
     "/performances": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S3",
+        "S6"
       ]
     },
     "/performances/0/band_id": {
@@ -267,7 +303,50 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/performances/1/band_id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/performances/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/performances/1/time": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/performances/1/venue": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/performances/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
       ]
     }
   },
@@ -278,6 +357,13 @@
       "time": "10:00",
       "venue": "Folimanka",
       "notes": "Program 9. PJD uvádí Antitmu 16. v nedělním dopoledním bloku."
+    },
+    {
+      "band_id": "b000635Z",
+      "date": "1979-11-03",
+      "time": null,
+      "venue": "Folimanka",
+      "notes": "Bandzone archiv kapely uvádí sobotní vystoupení na 9. Pražských jazzových dnech 3. 11. 1979 na Folimance."
     }
   ]
 }
