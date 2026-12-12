@@ -11,7 +11,8 @@
     "b000195D",
     "b000203F",
     "b000189B",
-    "b000198E"
+    "b000198E",
+    "b000657S"
   ],
   "tour_id": null,
   "sources": [
@@ -23,6 +24,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí 23. 1. 2010 v 17:00 v KD, Beluša pri Púchove, vstupné 7 € a sestavu: Debustrol (CZ), Načo názov, Suburban Terrorist (USA), Flessless (CZ), Brainscan, Editor. Profily jsou propojeny pouze u pěti účinkujících s ověřenou identitou. Existující Suburban Terrorist b000225S je doložená slovenská kapela z Beluše, což odporuje označení (USA) v tomto programu; proto není automaticky propojena s americky označeným účinkujícím. Samostatný profil americké kapely zatím nebyl vytvořen, protože identita není nezávisle doložena."
+    },
+    {
+      "id": "S2",
+      "title": "Suburban Terrorist (USA) – oddělený archivní záznam",
+      "publisher": "K&F database",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-12",
+      "type": "archival_band_record",
+      "notes": "Vytvořen samostatný záznam pro účinkujícího označeného PUNKGEN jako Suburban terrorist (USA). Není ztotožněn se slovenskou kapelou Suburban Terrorist."
     }
   ],
   "date_claims": [
@@ -79,7 +89,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S1"
       ]
     },
     "/tour_id": {
@@ -127,7 +137,7 @@
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S1"
       ]
     },
     "/date_claims/0/date": {
