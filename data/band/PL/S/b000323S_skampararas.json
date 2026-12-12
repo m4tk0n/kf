@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-12",
       "type": "contemporary_band_biography",
       "notes": "Dobový regionální článek uvádí vznik kapely v březnu 1997 v Jastrzębiu, první zkoušky v klubu Metronom, první koncert v klubu Spider a vydání alba Jedność i zwycięstwo na začátku roku 2000."
+    },
+    {
+      "id": "S2",
+      "title": "Skampararas – oficiální web kapely",
+      "publisher": "Skampararas",
+      "url": "https://www.skampararas.pl/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Oficiální web je uveden v oborovém katalogu Skatlas a v dobovém profilu vydavatelství Jimmy Jazz Records."
     }
   ],
   "field_verification": {
@@ -109,13 +118,14 @@
       "verified": true,
       "source_ids": [
         "S1",
+        "S2",
         "S76"
       ]
     },
     "/urls/web": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     }
   }
