@@ -7,7 +7,8 @@
   "city": "Nitra",
   "venue_id": null,
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000046D"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1992-04-25, Nitra, VŠ Internát; Zóna A, hosté: Davová psychóza."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – oficiální koncertní archiv",
+      "publisher": "Zóna A",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A výslovně uvádí Davovú psychózu jako hosta; její profil b000046D existuje a byl doplněn do band_ids."
     }
   ],
   "date_claims": [
@@ -75,7 +85,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
