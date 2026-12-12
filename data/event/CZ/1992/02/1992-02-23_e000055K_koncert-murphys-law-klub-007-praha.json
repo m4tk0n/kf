@@ -1,15 +1,16 @@
 {
   "id": "e000055K",
-  "name": "Koncert Murphy's Law – Klub 007, Praha",
+  "name": "Koncert Murphy's Law a Take The Cake – Klub 007, Praha",
   "datum_od": "1992-02-23",
   "datum_do": "1992-02-23",
   "country": "CZ",
   "city": "Praha",
   "venue_id": "v000006K",
   "band_ids": [
-    "b000040M"
+    "b000040M",
+    "b000642T"
   ],
-  "tour_id": null,
+  "tour_id": "t000008M",
   "sources": [
     {
       "id": "S1",
@@ -19,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "concert_flyer_archive",
       "notes": "Archiv plakátů uvádí Murphy's Law a Take The Cake v klubu 007 v Praze 23. 2. 1992."
+    },
+    {
+      "id": "S2",
+      "title": "Murphy's Law – koncertní historie 1992",
+      "publisher": "Metallipromo",
+      "url": "https://metallipromo.com/murphy.html",
+      "accessed_at": "2026-12-12",
+      "type": "concert_tour_archive",
+      "notes": "Uvádí 11. 2.–7. 3. 1992 jako Best Of Times European Tour a Take The Cake jako doprovodnou skupinu; pražská zastávka se konala 23. 2. 1992."
     }
   ],
   "date_claims": [
@@ -77,12 +87,16 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/date_claims": {
       "verified": true,
@@ -118,6 +132,20 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
