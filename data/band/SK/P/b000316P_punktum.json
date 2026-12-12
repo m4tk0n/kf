@@ -1,0 +1,121 @@
+{
+  "id": "b000316P",
+  "name": "Punktum",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Martin",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/punktum",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela z Martina. Bandzone uvádí založení 16. 1. 2010 a sestavu Dano, Samo, Tomáš a Deff. Shoda s účinkujícím Punktum z koncertního archivu PUNKGEN v Martině 8. 12. 2012 je pravděpodobná díky shodě názvu, města a časové návaznosti.",
+  "rok-od": 2010,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S74",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Punktum v programu 8. 12. 2012 v Kocka rock pubu, Martin."
+    },
+    {
+      "id": "S2",
+      "title": "Punktum – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/punktum",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí PunkRock, Martin, Žilinský kraj, založení 16. 1. 2010 a sestavu. Přesná identifikace s účinkujícím Punktum v PUNKGEN 8. 12. 2012 je pravděpodobná, nikoli výslovně potvrzená zdrojem."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S74"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S74",
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
