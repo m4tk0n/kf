@@ -1,15 +1,17 @@
 {
   "id": "e000110K",
-  "name": "Koncert Zóny A – Zvolen, Dom kultúry",
+  "name": "Koncert Zóny A, Anhrefn a Šanov 1 – Zvolen, Dom kultúry",
   "datum_od": "1990-09-24",
   "datum_do": "1990-09-24",
   "country": "SK",
   "city": "Zvolen",
   "venue_id": "v000033D",
   "band_ids": [
-    "b000022Z"
+    "b000022Z",
+    "b000644A",
+    "b000008S"
   ],
-  "tour_id": null,
+  "tour_id": "t000006Z",
   "sources": [
     {
       "id": "S1",
@@ -19,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1990-09-24, Zvolen, Dom kultúry; Zóna A; další uvedení účinkující: Anhrefn, Šanov."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – koncertní archiv",
+      "publisher": "Zóna A (oficiální web)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv dokládá návaznost koncertů 22. 9. 1990 ve Vídni, 24. 9. ve Zvolenu a 25. 9. v Bratislavě; ve Zvolenu a Bratislavě uvádí hosty Anhrefn a Šanov."
     }
   ],
   "date_claims": [
@@ -117,8 +128,30 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   }
 }
