@@ -9,7 +9,7 @@
   "band_ids": [
     "b000006T"
   ],
-  "tour_id": null,
+  "tour_id": "t000003T",
   "sources": [
     {
       "id": "S1",
@@ -28,6 +28,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_concert_archive",
       "notes": "Oficiální archiv kapely uvádí 01/05/1987, Krèpice (Czechoslovakia), venue/address string Krèpice 165."
+    },
+    {
+      "id": "S3",
+      "title": "The Ex – Concerts Archive 1987",
+      "publisher": "The Ex – official website",
+      "url": "https://theex.nl/concerts-archive.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_concert_archive",
+      "notes": "Chronologie archivu uvádí souvislou sérii vystoupení v Polsku 26.–29. 4., Brně 30. 4., Křepicích 1. 5. a následně v Maďarsku a Jugoslávii 4.–9. 5. 1987; české zastávky jsou propojeny jako součást východoevropské koncertní cesty."
     }
   ],
   "date_claims": [
@@ -98,8 +107,11 @@
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/band_ids/0": {
       "verified": false,
@@ -136,6 +148,14 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
       ]
     }
   }
