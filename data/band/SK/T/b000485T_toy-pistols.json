@@ -1,0 +1,328 @@
+{
+  "id": "b000485T",
+  "name": "Toy Pištoľs",
+  "genres": [
+    "punk"
+  ],
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "urls": {
+    "web": "https://www.toypistols.sk/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela založená v roce 1995 v Banské Bystrici. První sestavu tvořili Sagen, Krtko a Čudlo; po personálních změnách se od roku 2002 ustálila sestava Dudo, Kosťo, Jaro a Krtko. Historie kapely popisuje ranou nahrávku Portréty idolov, album Sme prasatá vydané v březnu 2001 a pozdější alba včetně Apokalypsa duše z roku 2018. Kapela koncertovala na Slovensku i v Česku; PUNKGEN ji uvádí mimo jiné v programu v Žilině 15. 10. 2005.",
+  "rok-od": 1995,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2001,
+      "nazev": "Sme prasatá",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2018,
+      "nazev": "Apokalypsa duše",
+      "nosic": "LP/CD"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Driák – koncertní archiv 2021",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/driak?at=gig&gy=2021",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv Driáku uvádí 22. 10. 2021 Punkový Dýchánek v pražské Modré Vopici a seznam účinkujících."
+    },
+    {
+      "id": "S2",
+      "title": "Punkový Dýchánek 2020 + 2021",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/koncerty/koncerty-2021/punkovy-dychanek-2020-2021/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Pozvánka uvádí Punkový Dýchánek 22. 10. 2021 v Modré Vopici, původně plánovaný na 31. 10. 2020 a přesunutý kvůli pandemii. Jmenuje Znouzectnost, Berlin Blackouts, The Higgins, The Zsa Zsa Gabor's, Headstag, Toy Pištoľs, Dimenzia X, Zeměžluč, A bude hůř, Aqva Silentia, Degradace, Driák, Kohout plaší smrt, IN Public iLL, Žádnej stres, M.Z.H., VímeProč, Roztrhlej dedáč a Za poslední prachy."
+    },
+    {
+      "id": "S3",
+      "title": "Toy Pištoľs – história kapely",
+      "publisher": "Toy Pištoľs",
+      "url": "https://www.toypistols.sk/historia/",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Oficiální historie uvádí vznik v roce 1995 v Banské Bystrici, vývoj sestav, album Sme prasatá vydané v březnu 2001 a vydání alba Apokalypsa duše v roce 2018 na LP a CD."
+    },
+    {
+      "id": "S4",
+      "title": "PUNKGEN – koncerty 2005",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 15. 10. 2005 v Žilině (Kozel pub) sestavu Edelweiss piraten, Toy pištoľs a Škoda reči."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
