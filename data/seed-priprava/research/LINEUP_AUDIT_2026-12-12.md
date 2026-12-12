@@ -561,3 +561,9 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 
 - Archiv Vysokého Napětí potvrzuje 30. 1. 2010 v Jeseníku (U Slunka) Aqva Silentia, Vysoké Napětí, Vision Days a další. Žádné další jméno se nepodařilo doložit; příznak úplnosti /band_ids zůstává false.
 - Odstraněn duplicitní zdroj S2, který odkazoval na stejnou URL jako S1. Konkrétní venue profil ani další účinkující nejsou doloženi; event bez ok.
+
+
+### Revize eventu e000338E – Hospoda u Šimaly, Havířov
+
+- Archiv Vysokého Napětí potvrzuje 19. 2. 2010 v Havířově (Hospoda u Šimaly) Aqva Silentia, Vysoké Napětí, Vision Days a další. Další jména se nepodařilo doložit; příznak úplnosti /band_ids zůstává false.
+- Odstraněn duplicitní zdroj S2 se stejnou URL jako S1. Venue profil není bezpečně identifikován; event bez ok.
