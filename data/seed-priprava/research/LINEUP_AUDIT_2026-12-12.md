@@ -89,3 +89,7 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 - `e000145K` – DK Nivy, Bratislava (19. 9. 1988); lineup Zóna A (`b000022Z`) a Synkopy (`b000138S`) je doložen oficiálním archivem Zóny A, venue `v000066D` existuje; označeno `ok`.
 
 - `e000146K` – Praha, Opatov (21. 6. 1988); dohledáno, že jde o Kulturní středisko Opatov (`v000224K`), potvrzeno Českou televizí, Městskou knihovnou v Praze a akademickou studií. Zóna A (`b000022Z`) je jediný účinkující uvedený v oficiálním archivu; venue propojeno a event označen `ok`.
+
+- `e000148K` – Praha, Lidový dům (8. 6. 1988); oficiální archiv Zóny A uvádí pouze Zónu A (`b000022Z`), venue `v000067L` existuje; označeno `ok`.
+- `e000149K` – Bratislava, DK Ovsište (6. 5. 1988); oficiální archiv Zóny A uvádí pouze Zónu A (`b000022Z`), venue `v000030D` existuje; označeno `ok`.
+- `e000147K` – Bratislava, DK Ružinov (18. 6. 1988), obvodné kolo politickej piesne. Archiv potvrzuje Zónu A (`b000022Z`), ale vzhledem k charakteru soutěžní přehlídky není doložena úplnost účinkujících; ponecháno bez `ok` do dohledání programu.
