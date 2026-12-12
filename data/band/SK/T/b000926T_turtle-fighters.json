@@ -1,0 +1,209 @@
+{
+  "id": "b000926T",
+  "name": "Turtle Fighters",
+  "genres": [
+    "punk",
+    "hardcore"
+  ],
+  "country": "SK",
+  "city": "Košice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/turtlefighters",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Košická melodická punk-hardcore kapela působící v letech 2007–2011. Bandzone uvádí členy Tomáše, Nora, Luba, Romana a Dominika; na pozici zpěváka dříve působili také Gabi a Laci. V roce 2009 vydala skladby For the profit of few a Final staidness a v roce 2011 další nahrávky označené jako singly z EP. PUNKGEN dokládá její vystoupení 11. 10. 2008 v Žilině.",
+  "rok-od": 2007,
+  "rok-do": 2011,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Turtle Fighters – oficiální profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/turtlefighters",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Košice, melodický punk-hardcore, období činnosti 2007–2011, členy kapely a nahrávky z let 2009 a 2011."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 11. 10. 2008 v Žilině (Fancy Molock club) sestavu Inner Terrestrials (UK), Macgyver (CZ), Turtle Fighters a Škoda reči."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
