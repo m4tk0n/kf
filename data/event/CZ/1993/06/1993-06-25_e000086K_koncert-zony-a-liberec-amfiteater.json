@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1993-06-25, Liberec, Amfiteáter; Zóna A; hosté: Hudba Praha, Do řady."
+    },
+    {
+      "id": "S2",
+      "title": "Zóna A – História (1993)",
+      "publisher": "Zóna A (official website)",
+      "url": "https://bandzone.cz/zonaa?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_history",
+      "notes": "Kapela potvrzuje, že v březnu 1993 absolvovala 13denní turné po Čechách a Slovensku společně se S.P.S.; zdroj podporuje kontext březnové série, nikoli samostatně úplný lineup jednotlivých večerů."
     }
   ],
   "date_claims": [
@@ -77,9 +86,10 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
