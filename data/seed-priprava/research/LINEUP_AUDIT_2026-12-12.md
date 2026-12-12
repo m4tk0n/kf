@@ -80,6 +80,6 @@ Při této kontrole byl odhalen duplicitní nově založený profil V.T. Marvin.
 ## Pokračování opravy eventů v okolí ID 140 – 12. 12. 2026
 
 - `e000140K` – opraven chybějící účinkující Šanov I (`b000008S`); původně byl v `band_ids` pouze headliner Zóna A. Doplněna vazba a ověřovací metadata podle oficiálního archivu Zóny A, který výslovně uvádí hosty Šanov I. V `event_oprava.json` označeno `ok`.
-- `e000141K` – lineup Zóna A (`b000022Z`), Tři sestry (`b000013T`), Šanov 1 (`b000008S`), Aku-Aku (`b000109A`) a Rozmazané děti (`b000145R`) odpovídá uvedeným zdrojům. Paměť národa dokládá Sokolovnu v Bohdanči, ale v katalogu zatím nebyl nalezen odpovídající profil venue; proto zatím neoznačeno `ok`.
+- `e000141K` – lineup Zóna A (`b000022Z`), Tři sestry (`b000013T`), Šanov 1 (`b000008S`), Aku-Aku (`b000109A`) a Rozmazané děti (`b000145R`) ověřen. Založen profil Sokolovna – Lázně Bohdaneč (`v000223S`), doložený popiskem fotografie Paměti národa, historickým popisem čp. 262 a oficiálním profilem Sokola; event propojen s venue a označen `ok`.
 - `e000142K` – lineup Zóna A (`b000022Z`) a Progres 2 (`b000139P`) je již správně uložen podle oficiálního archivu Zóny A. V `event_oprava.json` označeno `ok`.
 
