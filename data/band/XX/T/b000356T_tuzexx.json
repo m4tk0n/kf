@@ -1,22 +1,31 @@
 {
   "id": "b000356T",
   "name": "Tuzexx",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk"
+  ],
+  "country": "Slovensko",
+  "city": "Žiar nad Hronom",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/tuzexx",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „Tuzexx“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
+  "description": "Punková kapela ze Žiaru nad Hronom. Bandzone uvádí sestavu dodo77 (bicí, doprovodný zpěv), adames a vito (kytary, zpěv) a kupco (basa, doprovodný zpěv). Profil dokumentuje demo nahrávky z roku 2012, mimo jiné Pár ľudí, Problém, Celebrity, Preč, Tak sa smej, Krásny svet, Frnda, Komu čo?, Hovno a Bez reťazí.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
-  "email": null,
+  "email": "hejtuzexx@gmail.com",
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Demo",
+      "year": 2012,
+      "type": "demo",
+      "notes": "Skladby: Pár ľudí, Problém, Celebrity, Preč, Tak sa smej, Krásny svet, Frnda, Komu čo?, Pán.., Hovno, Hluchý a slepý, Bez reťazí."
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +35,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „Tuzexx“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "Tuzexx – profil kapely na Bandzone",
+      "publisher": "Tuzexx",
+      "url": "https://bandzone.cz/tuzexx?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí punkovou kapelu ze Žiaru nad Hronom. Sestava: dodo77 (bicí, doprovodný zpěv), adames a vito (kytary/zpěv), kupco (basa, doprovodný zpěv). Profil zveřejňuje demo nahrávky z roku 2012: Pár ľudí, Problém, Celebrity, Preč, Tak sa smej, Krásny svet, Frnda, Komu čo?, Pán.., Hovno, Hluchý a slepý, Bez reťazí."
     }
   ],
   "field_verification": {
@@ -40,21 +58,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,9 +82,9 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -88,9 +106,9 @@
       ]
     },
     "/email": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/url_logo": {
@@ -100,9 +118,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -118,9 +136,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
