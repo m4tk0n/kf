@@ -824,3 +824,9 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 - Do `band_ids` byly doplněny bezpečně identifikované existující profily Totálního nasazení (`b000080T`), Aqva Silentia (`b000070A`), Tass (`b000587T`) a Kohout plaší smrt (`b000411K`). Zbývajících sedm kapel vyžaduje samostatnou identifikaci a kontrolu duplicitních profilů; jejich názvy a stav jsou zapsány v eventu. Event proto zůstává bez `ok`.
 - Venue je potvrzeno archivem Totálního nasazení a dobovým reportem. Přesná adresa hřiště nebyla doložena.
 - Zdroje: https://totaci.cz/koncerty ; https://nemabarikada.czechcore.cz/archiv3.html ; https://nemabarikada.czechcore.cz/rozimpregnate.html ; https://www.czechcore.cz/Abruptly-Dissection-Liquid-Pus-Inkogruence-BY-XsinnerX-P1077450.html ; https://www.czechcore.cz/Hibakusha-P1077601.html .
+
+
+### Revize eventu e000406Z – Guru Club, Žilina, 2. 4. 2005
+
+- PUNKGEN potvrzuje společný koncert Hasiaci prístroj a Sitňan; jde o zastávku Uhaste smäd tour 2005 (t000005U).
+- Guru Club potvrzen dobovými reporty Drom a FOBIAZINE jako žilinský koncertní prostor v podzemním krytu. Založen venue profil v000251G; přesná adresa zůstává neznámá. Lineup dvou kapel je úplný, event označen ok.
