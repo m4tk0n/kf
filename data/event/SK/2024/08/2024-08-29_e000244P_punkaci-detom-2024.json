@@ -7,7 +7,25 @@
   "city": "Opatovce",
   "venue_id": "v000091F",
   "band_ids": [
-    "b000069N"
+    "b000069N",
+    "b000014Z",
+    "b000528V",
+    "b000011V",
+    "b000486T",
+    "b000349T",
+    "b000704C",
+    "b000531S",
+    "b000023S",
+    "b000343P",
+    "b000212N",
+    "b000400M",
+    "b000705M",
+    "b000706M",
+    "b000588J",
+    "b000457H",
+    "b000707G",
+    "b000456D",
+    "b000527B"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +37,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom 2024 – lineup",
+      "publisher": "Darkzin.cz",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2024/",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí 18 konkrétně jmenovaných kapel: Znouzectnost, !V.V.Ú., Visací zámek, Tragedis, The Fialky, The Cloverhearts, Štamgasti, Slobodná Európa, Proti Směru, Nekultúra, Muerti, Municia, Marhule, Jaksi Taksi, Head2Down, Gutalax, Driák a Bratislavské Dievčatá; dále výslovně „a další“, takže seznam není úplný."
     }
   ],
   "date_claims": [
@@ -28,7 +55,7 @@
       "source_ids": [
         "S49"
       ],
-      "notes": "Festivaly.eu uvádí interval 29.–31. 8. 2024 a účast Načo Názov. Konkrétní den vystoupení v rámci vícedenní akce není zatím znám; datum záznamu je první den festivalu. Účinkující ostatních kapel nejsou v tomto záznamu doplněni, dokud nebude ověřen program."
+      "notes": "Darkzin uvádí 29.–31. 8. 2024 a 18 jmenovaných kapel plus další; konkrétní den vystoupení Načo Názov není doložen."
     }
   ],
   "field_verification": {
@@ -43,15 +70,15 @@
       ]
     },
     "/datum_od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/datum_do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/country": {
@@ -75,25 +102,23 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/tour_id": {
-      "verified": false,
-      "source_ids": [
-        "S49"
-      ]
+      "verified": true,
+      "source_ids": []
     },
     "/date_claims": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/date_claims/0/date": {
@@ -118,6 +143,114 @@
       "verified": true,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
