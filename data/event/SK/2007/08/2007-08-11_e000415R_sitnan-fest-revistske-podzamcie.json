@@ -1,0 +1,129 @@
+{
+  "id": "e000415R",
+  "name": "Sitňan fest – Hasiaci prístroj / Sitňan / Konflikt / Volant / Cenzúra",
+  "datum_od": "2007-08-11",
+  "datum_do": "2007-08-11",
+  "country": "SK",
+  "city": "Revištské Podzámčie",
+  "venue_id": null,
+  "band_ids": [
+    "b000164H",
+    "b000270S",
+    "b000209K",
+    "b000293C"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S2",
+      "title": "ŠHT – koncertní archiv",
+      "publisher": "ŠHT",
+      "url": "https://sht.szm.sk/koncerty.htm",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv ŠHT uvádí 11. 8. 2007 Sitňan fest – 15 punkrockových skupin v Revištském Podzámčí a mezi účinkujícími Sitňan, Konflikt, Hasiaci prístroj, Volant a Cenzúra. Úplný lineup není uveden; Volant nemá v katalogu ověřené band_id."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2007-08-11",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Datum, místo a část lineupu pocházejí z retrospektivního koncertního archivu kapely ŠHT. Úplný program není doložen; venue_id zůstává null."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
