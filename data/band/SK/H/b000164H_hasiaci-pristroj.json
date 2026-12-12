@@ -46,7 +46,7 @@
       "nosic": "živá nahrávka, limitovaná série"
     },
     {
-      "rok": 1999,
+      "rok": 1997,
       "nazev": "Hasičský bál",
       "nosic": "album"
     },
@@ -187,6 +187,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie uvádí Hasiací prístroj 2. 2. 2007 v košickém Club Coloseum, 3. 2. 2007 v KD Podlavice v Banské Bystrici a 20. 4. 2007 v pražském Rock Café společně s Peshatou."
+    },
+    {
+      "id": "S86",
+      "title": "Tony Benedek – Musicbase, diskografie a účasti",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/tony-benedek",
+      "accessed_at": "2026-12-12",
+      "type": "music_database_discography",
+      "notes": "Databázový profil uvádí Hasiaci Prístroj – Hasičský Bál (1999) a Unplugged Live (2003, CD, album, reedice). Údaj 1999 se rozchází s profilem Punk.cz, který Hasičský bál datuje do roku 1997. Záznam Unplugged Live 2003 může označovat pozdější CD reedici, nikoli nutně původní limitovanou živou sérii z roku 1996."
     }
   ],
   "field_verification": {
@@ -418,7 +427,8 @@
         "S82",
         "S83",
         "S84",
-        "S85"
+        "S85",
+        "S86"
       ]
     },
     "/sources/0": {
@@ -600,13 +610,15 @@
     "/diskografie/5": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S3",
+        "S86"
       ]
     },
     "/diskografie/5/rok": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S3",
+        "S86"
       ]
     },
     "/diskografie/5/nazev": {
@@ -960,6 +972,38 @@
       "source_ids": []
     },
     "/sources/13/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/14": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/14/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/14/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/14/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/14/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/14/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/14/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/14/notes": {
       "verified": true,
       "source_ids": []
     }
