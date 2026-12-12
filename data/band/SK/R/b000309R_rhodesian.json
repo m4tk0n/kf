@@ -1,0 +1,127 @@
+{
+  "id": "b000309R",
+  "name": "Rhodesian",
+  "genres": [
+    "melodic death metal"
+  ],
+  "country": "Slovensko",
+  "city": "Brezno",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská metalová kapela Rhodesian spojená s Breznem. Zpráva z roku 2026 uvádí, že ji založili bratři Ľubo a Jaro Budinskí, a popisuje návrat skupiny na pódia po delší pauze; dobový archiv PUNKGEN dokládá kapelu stejného jména na koncertě v Brezně již 16. 11. 2012.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S73",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí kapelu Rhodesian v programu 16. 11. 2012 v Bombuře, Brezno."
+    },
+    {
+      "id": "S2",
+      "title": "Angelus Spring Metal Storm – zpráva o návratu Rhodesian",
+      "publisher": "PROROCKER",
+      "url": "https://www.prorocker.sk/angelus-spring-metal-storm-uz-tento-mesiac-v-brezne/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_preview_and_band_history",
+      "notes": "Zpráva z 16. 3. 2026 uvádí, že kapelu RHODESIAN založili bratři Ľubo a Jaro Budinskí; po delší době se vrací na pódia a představí melodický death metal. Akce se koná v Brezně."
+    },
+    {
+      "id": "S3",
+      "title": "Marast Music – report z koncertu v Brezně",
+      "publisher": "Marast Music",
+      "url": "https://www.marastmusic.com/clanky/midnight-noon-pyopoesy-breaking-the-tarot-hekaton-rhodesian",
+      "accessed_at": "2026-12-12",
+      "type": "concert_report",
+      "notes": "Report uvádí Rhodesian jako místní kapelu v Brezně tvořenou bratry Budinskými, bubeníkem a Stanem z Hekaton."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S73"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S73"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S73"
+      ]
+    }
+  }
+}
