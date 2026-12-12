@@ -1,7 +1,9 @@
 {
   "id": "b000369A",
   "name": "ABBa",
-  "genres": [],
+  "genres": [
+    "punk-rock"
+  ],
   "country": "Slovensko",
   "city": "Banská Bystrica",
   "urls": {
@@ -10,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Účinkující doložený v koncertních pramenech jako ABBA/ABBa. Databáza slovenského punku uvádí kapelu ABBa z Banské Bystrice. Jde o pravděpodobné ztotožnění archivní varianty názvu ABBA s katalogovou podobou ABBa; další biografické údaje zatím nejsou ověřeny.",
+  "description": "Slovenská punk-rocková kapela ABBa z Banské Bystrice. Databáza slovenského punku ji uvádí v přehledu kapel z Banské Bystrice; koncertní záznamy Bandzone ji identifikují jako punk-rockovou kapelu z BB. PUNKGEN uvádí účinkujícího psaného „ABBa“ na koncertě 28. 12. 2012 v Prešově; shoda názvu a země je podpořena dobovými koncertními záznamy.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +37,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_index",
       "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „ABBA“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
+    },
+    {
+      "id": "S3",
+      "title": "VANDALI, ABBa, DNO – koncertní záznam",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/16948-zvolen-music-rock-cafe-vandali-abba-dno",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Koncertní záznam z 11. 6. 2011 uvádí ABBa jako punk-rockovou kapelu z Banské Bystrice (BB); potvrzuje, že jde o samostatnou slovenskou kapelu, nikoli revival ABBA. Další záznamy Bandzone z let 2011 a 2015 uvádějí stejnou lokalizaci."
     }
   ],
   "field_verification": {
@@ -49,9 +60,9 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/country": {
@@ -75,7 +86,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -117,7 +129,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls/web": {
