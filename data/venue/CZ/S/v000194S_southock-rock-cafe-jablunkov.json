@@ -4,12 +4,12 @@
   "country": "CZ",
   "city": "Jablunkov",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Bělá",
+    "number": "1069"
   },
-  "description": "Koncertní místo uvedené v koncertním archivu Degradace pro rok 2017 jako místo vystoupení v Jablunkov. Přesná adresa nebyla v použitém prameni ověřena.",
+  "description": "Hudební klub v Jablunkově. V roce 2017 je doložen jako Southock Rock Café v koncertním archivu Degradace; současná kontaktní stránka klubu uvádí adresu Bělá 1069. Klubovou historii a fungování v roce 2017 popisuje rozhovor s provozovatelem z roku 2017.",
   "urls": {
-    "web": null,
+    "web": "https://rokac.cz/",
     "facebook": null
   },
   "sources": [
@@ -21,6 +21,24 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 21. 10. Ostrava/Barrák, 10. 11. Martin/Včelín music bar, 17. 11. Jablunkov/Southock Rock Café, 18. 11. Frenštát pod Radhoštěm/Lubina, 8. 12. St. Pölten/Frei.Raum a 9. 12. Vídeň/Weberknecht, včetně dalších účinkujících."
+    },
+    {
+      "id": "S2",
+      "title": "Kontakt – Rokáč",
+      "publisher": "Rock Café Southock",
+      "url": "https://rokac.cz/kontakt/",
+      "accessed_at": "2026-12-12",
+      "type": "official_venue_website",
+      "notes": "Oficiální kontaktní stránka uvádí adresu Bělá 1069, 739 91 Jablunkov."
+    },
+    {
+      "id": "S3",
+      "title": "Kluby zblízka, část 7: Jsme nejvýchodnější klub v Česku",
+      "publisher": "Ostravan.cz",
+      "url": "https://www.ostravan.cz/42444/kluby-zblizka-cast-7-jsme-nejvychodnejsi-klub-v-cesku-rika-sef-jablunkovskeho-rock-cafe-southock/",
+      "accessed_at": "2026-12-12",
+      "type": "venue_interview",
+      "notes": "Rozhovor z 31. 8. 2017 s provozovatelem Martinem Rusnokem popisuje Rock Café Southock a jeho provoz v Jablunkově."
     }
   ],
   "field_verification": {
@@ -47,30 +65,42 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -78,7 +108,11 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
