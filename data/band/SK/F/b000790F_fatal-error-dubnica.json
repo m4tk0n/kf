@@ -1,0 +1,168 @@
+{
+  "id": "b000790F",
+  "name": "Fatal Error",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "Slovensko",
+  "city": "Dubnica nad Váhom",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/fatalerr0r",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela Fatal Error z Dubnice nad Váhom, doložená profilem Bandzone a pozdějším koncertem s Konflikt a Grobiani v Piano Clubu. Městský program z března 2007 uvádí Fatal Error na stejné scéně s týmiž dvěma kapelami; totožnost pro rok 2007 je pravděpodobná, nikoli definitivně potvrzená. Nezaměňovat s odlišnou holíčskou kapelou Error/Fatal Error (b000199F).",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Fatal Error – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/fatalerr0r",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Profil uvádí punkrockovou kapelu Fatal Error z Dubnice nad Váhom; zveřejněna sestava Bakelit, Pepo, Pampúch a Uterek."
+    },
+    {
+      "id": "S2",
+      "title": "KONFLIKT, GROBIANI, FATAL ERROR – Piano Club",
+      "publisher": "Bandzone – koncertní archiv",
+      "url": "https://bandzone.cz/koncert/4921-trencin-piano-club-konflikt-grobiani-fatal-error",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Koncert 28. 1. 2011 v Piano Clubu uvádí Fatal Error z Dubnice nad Váhom společně s Konflikt a Grobiani."
+    },
+    {
+      "id": "S3",
+      "title": "Kapitola F – Databáza slovenského punku",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapitola-f/",
+      "accessed_at": "2026-12-12",
+      "type": "music_scene_database",
+      "notes": "Uvádí Fatal Error z Nové Dubnice; jde o odlišnou identitu od kapely Error/Fatal Error z Holíče."
+    },
+    {
+      "id": "S4",
+      "title": "KAM v Trenčíne – marec 2007",
+      "publisher": "Mesto Trenčín / Kultúrno-informačné centrum",
+      "url": "https://visit.trencin.sk/wp-content/uploads/2021/01/KAM-v-Trencine-03-2007.pdf#page=9",
+      "accessed_at": "2026-12-12",
+      "type": "official_city_event_programme",
+      "notes": "Program uvádí Fatal Error na Noci punku vol. 2 v Piano Clubu 23. 3. 2007 společně s Konflikt a Grobiani."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
