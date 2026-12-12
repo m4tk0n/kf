@@ -1,6 +1,6 @@
 {
   "id": "e000180K",
-  "name": "Koncert Paradoxu – PKO",
+  "name": "Obvodná súťaž amatérskych skupín – Bratislava, PKO",
   "datum_od": "1984-03-15",
   "datum_do": "1984-03-15",
   "country": "SK",
@@ -20,7 +20,7 @@
       "title": "Zóna A – koncerty",
       "publisher": "Zóna A (official website)",
       "url": "https://www.zonaa.sk/koncerty.html",
-      "accessed_at": "2026-12-08",
+      "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Samostatná sekce Paradox uvádí 1984-03-15, Bratislava, PKO."
     },
@@ -29,7 +29,7 @@
       "title": "História",
       "publisher": "Zóna A (official website)",
       "url": "https://www.zonaa.sk/historia.html",
-      "accessed_at": "2026-12-08",
+      "accessed_at": "2026-12-12",
       "type": "official_band_history",
       "notes": "Historie Paradoxu uvádí jeho koncertní činnost v roce 1983 a 1984; pro poslední koncert potvrzuje datum 3. 4. 1984 v Dome lodníkov."
     },
@@ -38,18 +38,9 @@
       "title": "Zóna A – koncerty (chronologický přehled)",
       "publisher": "Zóna A – oficiální archiv",
       "url": "https://www.zonaa.sk/koncerty.html",
-      "accessed_at": "2026-12-09",
+      "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
-      "notes": "Obecný chronologický seznam Zóny A uvádí jako další účinkující Ex Tip, Brutus, Acylpirin a Mona Líza (další neuvedení)."
-    },
-    {
-      "id": "S4",
-      "title": "Zóna A – koncerty (chronologický přehled)",
-      "publisher": "Zóna A – oficiální archiv",
-      "url": "https://www.zonaa.sk/koncerty.html",
-      "accessed_at": "2026-12-09",
-      "type": "official_band_concert_archive",
-      "notes": "Chronologický přehled uvádí na akci 15. 3. 1984 v PKO také Brutus."
+      "notes": "Chronologický přehled identifikuje akci 15. 3. 1984 v PKO jako obvodní soutěž amatérských skupin a jmenuje Ex Tip, Brutus, Acylpirin, Mona Líza a další neuvedené účinkující."
     }
   ],
   "date_claims": [
@@ -57,9 +48,10 @@
       "date": "1984-03-15",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ],
-      "notes": "Přesné datum uvedené v oficiálním koncertním archivu Paradoxu."
+      "notes": "Přesné datum uvedené v oficiálním archivu Zóny A."
     }
   ],
   "field_verification": {
@@ -70,116 +62,60 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S3"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S3"
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1",
-        "S3",
-        "S4"
+        "S3"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/tour_id": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3",
-        "S4"
-      ]
-    },
-    "/date_claims": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/date_claims/0": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/date_claims/0/date": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/date_claims/0/precision": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/date_claims/0/source_ids": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/date_claims/0/notes": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
+        "S1"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S3"
       ]
     },
     "/band_ids/2": {
@@ -197,7 +133,61 @@
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S4"
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
       ]
     }
   }
