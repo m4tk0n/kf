@@ -1,0 +1,138 @@
+{
+  "id": "b000960A",
+  "name": "Antikoncepce",
+  "genres": [
+    "punk rock",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Vyškov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela z Vyškova založená na začátku roku 2016. Stylově navazuje na melodický punk rock devadesátých let.",
+  "rok-od": 2016,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Antikoncepce – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/antikoncepce/pzccthg/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí punkrockovou kapelu z Vyškova."
+    },
+    {
+      "id": "S2",
+      "title": "Antikoncepce – historie a sestava",
+      "publisher": "Rádio Beat",
+      "url": "https://www.radiobeat.cz/cs/1/19571/antikoncepce/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Uvádí založení na začátku roku 2016, zakládající členy a stylové zaměření."
+    },
+    {
+      "id": "S3",
+      "title": "Zatrest Fest 2024",
+      "publisher": "Darkzin",
+      "url": "https://buyer-api.darkzin.cz/archiv-probehlych-akci/zatrest-fest-2024-vol-3-/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Potvrzuje účast Antikoncepce na punkovém festivalu 15. 6. 2024."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
