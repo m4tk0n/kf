@@ -1,0 +1,86 @@
+{
+  "id": "v000221S",
+  "name": "Sál Vysoké školy uměleckoprůmyslové",
+  "country": "PL",
+  "city": "Wrocław",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Sál wrocławské Vysoké školy uměleckoprůmyslové, kde 5. listopadu 1989 vystoupily MCH Band a Šanov 1 v rámci Festivalu nezávislé československé kultury.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MCH Band – archiv koncertů",
+      "publisher": "MCH Band (oficiální web)",
+      "url": "https://www.mchband.cz/archiv_koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_concert_archive",
+      "notes": "Uvádí 5. 11. 1989 vystoupení MCH Bandu a Šanova 1 v sále Vysoké školy uměleckoprůmyslové ve Wrocławi."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
