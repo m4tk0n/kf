@@ -1,0 +1,123 @@
+{
+  "id": "b000332R",
+  "name": "Rúbanisko",
+  "genres": [
+    "nihil punk"
+  ],
+  "country": "Slovensko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenský punkový projekt Rúbanisko spojený s hudebníkem Dáša. Původně šlo o sólovou inkarnaci s akustickou kytarou a naštvaným zpěvem; později vystupoval jako čtyřčlenná kapela v sestavě Dáša (basa a zpěv), Kešo (kytara), Babrák (kytara a vokál) a Jugo (bicí). PUNKGEN jej charakterizuje jako nihil punk.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S77",
+      "title": "PUNKGEN – koncerty 2018; XII. Punk Fest – plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Plakát XII. Punk Fest uvádí kapelu Rúbanisko."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – rozhovor s Rúbaniskem",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/interview.php?with=rubanisko",
+      "accessed_at": "2026-12-12",
+      "type": "band_interview",
+      "notes": "Rozhovor z 15. 12. 2016 uvádí sestavu Dáša (basa a zpěv), Kešo (kytara), Babrák (kytara a vokál), Jugo (bicí) a popisuje vývoj projektu."
+    },
+    {
+      "id": "S3",
+      "title": "FFUD FEST – program 2015",
+      "publisher": "FFUD FEST / PUNKGEN",
+      "url": "https://ffud.punkgen.sk/2015.html",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup",
+      "notes": "Festivalový program uvádí RÚBANISKO s označením „nihil punk, SK“ a odkazem na burinarecords.bandcamp.com."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S77"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S77"
+      ]
+    }
+  }
+}
