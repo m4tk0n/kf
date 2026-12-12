@@ -8,7 +8,7 @@
   "country": "Slovensko",
   "city": "Leopoldov",
   "urls": {
-    "web": null,
+    "web": "https://hospitalbukra.sk",
     "bandzone": "https://bandzone.cz/hospitalbukra",
     "facebook": null,
     "spotify": null
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_profile",
       "notes": "Profil uvádí kapelu z Leopoldova (Trnavský kraj), žánry punk a hard rock a vydané CD; skladby ANČA (Hospitalizácia) a nahrávky z alba POLOPATE (2014)."
+    },
+    {
+      "id": "S2",
+      "title": "Hospital Bukra – oficiální web kapely",
+      "publisher": "Hospital Bukra",
+      "url": "https://hospitalbukra.sk",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_website",
+      "notes": "Oficiální web kapely je propojen z jejího profilu na Bandzone."
     }
   ],
   "field_verification": {
@@ -113,13 +122,21 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S1",
+        "S2"
       ]
     },
     "/urls/bandzone": {
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
