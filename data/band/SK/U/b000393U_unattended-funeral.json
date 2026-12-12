@@ -1,0 +1,131 @@
+{
+  "id": "b000393U",
+  "name": "Unattended Funeral",
+  "genres": [
+    "hardcore punk",
+    "powerviolence",
+    "grindcore"
+  ],
+  "country": "Slovensko",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská hardcore/punková kapela, kterou dobový profil Citylife popisuje jako mladší spřízněnou skupinu Boiling Point; její členové působili také v Möbius. Hraje powerviolence/grindcore a vydala debutové EP na kazetě pod vlastním labelem Analog Freaks Records. PUNKGEN ji uvádí na koncertě v Žiaru nad Hronom 28. 12. 2012.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2012",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2012",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Uvádí UNATTENDED FUNERAL (SK) v programu koncertu 28. 12. 2012 v Underground club ´84 v Žiaru nad Hronom."
+    },
+    {
+      "id": "S2",
+      "title": "Dead in the Dirt (US)… – profil koncertu a kapel",
+      "publisher": "CITYLIFE.SK",
+      "url": "https://www.citylife.sk/koncert/dead-in-the-dirt-systemic-damage-unattended-funeral-house-of-tech-fuga-bratislava",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Popisuje Unattended Funeral jako slovenskou kapelu z hardcore/punkové scény, mladšího sourozence Boiling Point; uvádí powerviolence/grindcore, členy propojené s Möbius a debutové EP na kazetě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
