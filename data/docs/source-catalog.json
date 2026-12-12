@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Centrální katalog online pramenů a výzkumných portálů pro K&F. Před novým hledáním nejprve projít tento soubor; při nalezení dalšího relevantního archivu nebo zdroje přidat položku. Jednotlivé záznamy kapel a akcí si nadále uchovávají vlastní konkrétní citace v poli sources.",
-  "last_reviewed": "2026-12-09",
+  "last_reviewed": "2026-12-12",
   "sources": [
     {
       "id": "SRC001",
@@ -1480,6 +1480,65 @@
         "Nováky"
       ],
       "notes": "Bakalářská práce Evy Kročité uvádí vznik Hoten Toten koncem roku 1989 v Žilině, zakládající členy, dema Smetný kôš (1991) a Obete systému (1992) a přechod na zkrácený název HT v roce 1993. Koncertní přehled Archívu DIY fanzinov dokládá vystoupení 9. 5. 1992 v Novákoch."
+    },
+    {
+      "id": "SRC098",
+      "name": "Angelusfest – rozhovory s kapelami",
+      "url": "https://www.angelusfest.com/rozhovory/",
+      "type": "band_member_interviews",
+      "coverage": "současné rozhovory s kapelami, včetně historických vzpomínek",
+      "focus": [
+        "Banská Bystrica",
+        "Hasiaci prístroj",
+        "členové kapel",
+        "historie kapel",
+        "koncertní vzpomínky"
+      ],
+      "notes": "Rozhovory s hudebníky; pro historické údaje rozlišovat přímou vzpomínku, formulaci otázky a nezávisle doložené skutečnosti."
+    },
+    {
+      "id": "SRC099",
+      "name": "PUNKGEN – reporty a koncertní archiv",
+      "url": "https://www.punkgen.sk/",
+      "type": "punk_concert_archive_and_reports",
+      "coverage": "Česká a slovenská punková scéna, různé roky",
+      "focus": [
+        "koncertní reporty",
+        "koncertní archivy",
+        "kapely",
+        "kluby",
+        "line-up"
+      ],
+      "notes": "Vedle koncertního kalendáře obsahuje reportáže z uskutečněných koncertů. Konkrétní reporty mají vyšší důkazní hodnotu pro potvrzení konání než pouhé kalendářní listingy."
+    },
+    {
+      "id": "SRC100",
+      "name": "Fobiazine – recenze Hasiaci prístroj / Hej Hou Pivo Roul",
+      "url": "https://www.fobiazine.net/article/14917/hasiaci-pristroj-hej-hou-pivo-roul",
+      "type": "reissue_review_and_band_history",
+      "coverage": "historie Hasiaci prístroj a reedice nahrávky z roku 1992",
+      "focus": [
+        "Hasiaci prístroj",
+        "Banská Bystrica",
+        "diskografie",
+        "členové",
+        "reedice"
+      ],
+      "notes": "Recenze reedice dema Hej Hou Pivo Roul na LP v roce 2026; obsahuje historické údaje o vzniku, sestavě a nahrávkách."
+    },
+    {
+      "id": "SRC101",
+      "name": "CzechMusic.net – profil Hasiaci prístroj",
+      "url": "https://www.czechmusic.net/band.php?id=934-Hasiaci-pristroj",
+      "type": "music_reference_database",
+      "coverage": "profil a diskografie Hasiaci prístroj",
+      "focus": [
+        "Hasiaci prístroj",
+        "členové",
+        "diskografie",
+        "slovenský punk"
+      ],
+      "notes": "Profil kapely uvádí sestavu a vybrané nahrávky/vydání; databázový sekundární zdroj."
     }
   ],
   "research_rules": [
