@@ -7,6 +7,12 @@
   "city": "Žilina",
   "venue_id": "v000101S",
   "band_ids": [
+    "b000183H",
+    "b000072V",
+    "b000528V",
+    "b000660A",
+    "b000661B",
+    "b000400M",
     "b000069N"
   ],
   "tour_id": null,
@@ -19,6 +25,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "Punkáči deťom Winter Edition 2023 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/punkaci-detom-winter-edition-hoten-toten-muerti-dalsi",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Festivalový záznam uvádí kompletní sedmičlenný lineup: Hoten Toten, Vision Days, !V.V.Ú., 29. august, Bombs From Heaven, Muerti a Načo Názov."
     }
   ],
   "date_claims": [
@@ -75,7 +90,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -93,7 +108,7 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/date_claims/0/date": {
@@ -118,6 +133,42 @@
       "verified": true,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
