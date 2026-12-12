@@ -1,0 +1,161 @@
+{
+  "id": "e000587D",
+  "name": "Horečka sobotní noci – Degradace, Příkazy",
+  "datum_od": "2017-08-05",
+  "datum_do": "2017-08-05",
+  "country": "CZ",
+  "city": "Příkazy",
+  "venue_id": null,
+  "band_ids": [
+    "b000278D"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Degradace – archiv koncertů 2017",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/degradace?at=gig&gy=2017",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 17 záznamů. Záznamy obsahují data, místa a další účinkující; u festivalů jsou některé line-upy zkráceny formulací „a další“."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2017-08-05",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum podle archivu Degradace."
+    }
+  ],
+  "notes": "Archiv Degradace uvádí koncert na akci Horečka sobotní noci v Příkazech dne 5. 8. 2017. Konkrétní venue ani další účinkující nejsou v záznamu uvedeni.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}

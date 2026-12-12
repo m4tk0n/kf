@@ -1,0 +1,207 @@
+{
+  "id": "e000586D",
+  "name": "King of the Yellow Hills 2017 – Degradace / Outsider / Ganja Band Ivana Štráfka – Žlutava",
+  "datum_od": "2017-07-22",
+  "datum_do": "2017-07-23",
+  "country": "CZ",
+  "city": "Žlutava",
+  "venue_id": "v000190Y",
+  "band_ids": [
+    "b000278D",
+    "b000464O",
+    "b000465G"
+  ],
+  "tour_id": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Degradace – archiv koncertů 2017",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/degradace?at=gig&gy=2017",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 17 záznamů. Záznamy obsahují data, místa a další účinkující; u festivalů jsou některé line-upy zkráceny formulací „a další“."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2017-07-22",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Začátek akce podle archivu Degradace."
+    },
+    {
+      "date": "2017-07-23",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Konec akce podle archivu Degradace."
+    }
+  ],
+  "notes": "Archiv Degradace uvádí King of the Yellow Hills 2017 v Žlutavě dne 22. 7. 2017, s časovým rozsahem do 23. 7. 2017. Mezi další účinkující řadí Outsider a Ganja band Ivana Štráfka.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
