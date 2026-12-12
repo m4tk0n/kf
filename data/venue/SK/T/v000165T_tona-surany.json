@@ -1,0 +1,188 @@
+{
+  "id": "v000165T",
+  "name": "Tona",
+  "country": "SK",
+  "city": "Šurany",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Rekreační areál Tona v Šuranech, využitý pro Streetrock Fest 3 v červenci 2009.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Na Slovensku sa rozbieha sezóna letných hudobných festivalov",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/spravy/2009-06-11-na-slovensku-sa-rozbieha-sezona-letnych-hudobnych-festivalov/",
+      "accessed_at": "2026-12-12",
+      "type": "event_announcement",
+      "notes": "Článek uvádí Streetrock Fest 17.–18. 7. 2009 v rekreačním areálu Tona – Šurany."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Streetrock Fest 3 v Šuranech, Tona, 17.–18. 7. 2009."
+    },
+    {
+      "id": "S3",
+      "title": "Koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-12",
+      "type": "band_concert_archive",
+      "notes": "Archiv The Fialky uvádí 18. 7. 2009 Streetrock Fest, Šurany – Tona."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
