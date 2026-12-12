@@ -1,31 +1,80 @@
 {
   "id": "b000277C",
-  "name": "The Crooked beats",
-  "genres": [],
+  "name": "The Crooked Beats",
+  "genres": [
+    "rock'n'roll"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Frýdek-Místek",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/crookedbeats",
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká kapela uvedená v koncertním archivu PUNKGEN jako spoluúčinkující s Načo Názov 21. 11. 2009 v Martině.",
-  "rok-od": null,
+  "description": "Rock'n'rollová kapela z Frýdku-Místku založená v létě 2006 Adrianem Abrahamsonem a Petrem Janákem. Počáteční sestavu doplnili bubeník Jakub Larisch a baskytarista Ondra; první koncert odehráli v listopadu 2006. V srpnu 2007 nahráli čtyřpísňové demo. Na jaře 2008 natočili debutové album Life in the Consumer Society, vydané v červenci 2008 u Cecek Records. Na podzim 2008 odešel bubeník Jakub Larisch; koncem roku 2009 se Petr Janák přestěhoval do Prahy a v lednu 2010 zůstával z původní sestavy pouze Adrian Abrahamson, který se pokusil pokračovat s dalšími hudebníky. Kapela je doložena také na koncertě v Morkovicích 23. 1. 2010; archiv Vysokého Napětí zapisuje její jméno jako „Crocked Beats“, zatímco oficiální profil používá podobu The Crooked Beats.",
+  "rok-od": 2006,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2007,
+      "nazev": "Demo (4 skladby)",
+      "nosic": null
+    },
+    {
+      "rok": 2008,
+      "nazev": "Life in the Consumer Society",
+      "nosic": null
+    }
+  ],
   "sources": [
     {
       "id": "S62",
       "title": "PUNKGEN – koncerty 2009",
       "publisher": "PUNKGEN",
       "url": "https://punkgen.sk/koncerty.php?year=2009",
-      "accessed_at": "2026-12-09",
+      "accessed_at": "2026-12-12",
       "type": "concert_archive",
-      "notes": "Archiv uvádí koncerty Načo Názov 19. 4. v Žilině, 30. 5. ve Staré Turé, 10. 10. v Púchově, 31. 10. v Turzovce a 21. 11. v Martině; u každé akce uvádí spoluúčinkující."
+      "notes": "Archiv uvádí The Crooked Beats na koncertě 21. 11. 2009 v Martině společně s Načo Názov a Degradací a dále 5. 12. 2009 v Tirish pubu v Banské Bystrici společně s Degradací a The Kľemones."
+    },
+    {
+      "id": "S63",
+      "title": "The Crooked Beats – oficiální profil a historie kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/crookedbeats?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí rock'n'rollový žánr a Frýdek-Místek, založení v létě 2006, členy původní sestavy, první koncert v listopadu 2006, čtyřpísňové demo z roku 2007, debutové album z roku 2008 a personální změny do ledna 2010."
+    },
+    {
+      "id": "S64",
+      "title": "Crooked Beats, punková a new wave senzace z Moravy",
+      "publisher": "iDNES.cz",
+      "url": "https://www.idnes.cz/kultura/hudba/crooked-beats-punkova-a-new-wave-senzace-z-moravy.A080331_152129_filter_vk",
+      "accessed_at": "2026-12-12",
+      "type": "music_press_article",
+      "notes": "Článek z 31. 3. 2008 představuje frýdecko-místeckou kapelu, její ranou koncertní činnost, plánované americké turné a přípravu debutové desky."
+    },
+    {
+      "id": "S65",
+      "title": "Koncerty – archiv Vysoké Napětí",
+      "publisher": "Vysoké Napětí",
+      "url": "https://www.vysokenapeti.cz/koncerty",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Retrospektivní archiv uvádí 23. 1. 2010 v Morkovicích (RC Sýpka) sestavu „Crocked beats“, Vysoké Napětí a Aqva Silentia. Podobu jména „Crocked beats“ vyhodnocujeme jako pravopisnou variantu The Crooked Beats podle shody koncertního kontextu a ověřeného profilu kapely."
+    },
+    {
+      "id": "S66",
+      "title": "Atomic Boogie Tour 09 + The Crooked Beats – 15 Minut, Olomouc",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/54601-olomouc-15-minut-degradace",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Koncertní listing uvádí 14. 11. 2009 v klubu 15 Minut v Olomouci akci Atomic Boogie Tour 09 + The Crooked Beats; v seznamu vystupujících kapel uvádí Degradaci. Jde o programový doklad, nikoli samostatný report o uskutečnění."
     }
   ],
   "field_verification": {
@@ -36,71 +85,145 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S63",
+        "S64",
+        "S65"
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S62"
+        "S63",
+        "S64"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S63"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S63",
+        "S64"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S62"
+        "S63",
+        "S64"
       ]
     },
     "/urls": {
       "verified": false,
       "source_ids": []
     },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S63",
+        "S64",
+        "S65",
+        "S62",
+        "S66"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S62"
+        "S63"
       ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": [
-        "S62"
-      ]
+      "source_ids": []
     },
     "/prvni koncert": {
       "verified": false,
       "source_ids": [
-        "S62"
+        "S63"
       ]
     },
     "/email": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S63"
+      ]
     },
     "/url_logo": {
       "verified": false,
       "source_ids": []
     },
     "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S63",
+        "S64"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S63",
+        "S64"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S63",
+        "S64"
+      ]
+    },
+    "/diskografie/1/nosic": {
       "verified": false,
       "source_ids": []
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S62",
+        "S63",
+        "S64",
+        "S65",
+        "S66"
       ]
     }
   }
