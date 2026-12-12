@@ -33,7 +33,7 @@ Vlastní archiv: https://mletystandard.cz/akce-vsechny/
 - 21.4.2007 – Pouze pro SKLAD 161!, hospoda Lubina, Frenštát pod Radhoštěm; Mletý Standard, Sheeva Yoga, Ema Camelia, Veto, Kahkashan, Myšlenková Křeč, Raincoat 34.
 - 1.5.2007 – Odhalení Občana, Frýdek-Místek, plácek před 4. ZŠ; Parkinson, Cod Livers, Existenc, Líheň, Mletý Standard.
 - 9.6.2007 – Frýdek-Místek sobě, Stoun, Frýdek-Místek; Nausea, Cod Livers, Existenc, Mletý Standard.
-- 30.7.2007 – Sweetsen Fest 007, Frýdek-Místek; kapela označuje akci za svůj první festival.
+- 30.7.2007 (datum v archivu kapely; pravděpodobný překlep, oficiální termín festivalu 29.–30.6.2007) – Sweetsen Fest 007, Frýdek-Místek; kapela označuje akci za svůj první festival.
 - 1.12.2007 – Možná přijde i Batman, restaurace Lubina, Frenštát pod Radhoštěm; Zatracená generace, Spiritus, Myšlenková křeč, Crooked Beats a Mletý Standard.
 - 28.12.2007 – Music Session Vol.3, Stoun, Frýdek-Místek; Mletý Standard a RK130.
 - 1.3.2008 – Narozeniny MT klubu, Frýdek-Místek; Mletý Standard a Líheň.
@@ -175,7 +175,7 @@ Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu 
 - e000366E – 21. 4. 2007 – Pouze pro SKLAD 161!, hospoda Lubina, Frenštát pod Radhoštěm; Sheeva Yoga, Ema Camelia, Veto, Kahkashan, Myšlenková Křeč a Raincoat 34.
 - e000367E – 1. 5. 2007 – Odhalení Občana, plácek před 4. ZŠ, Frýdek-Místek; Parkinson, Cod Livers, Existenc, Líheň a Mletý Standard.
 - e000368E – 9. 6. 2007 – Frýdek-Místek sobě, Stoun; Nausea, Cod Livers, Existenc a Mletý Standard.
-- e000369E – 30. 7. 2007 – Sweetsen Fest 007; archiv kapely jej označuje za její první festival, konkrétní stage neurčena.
+- e000369E – 29.–30. 6. 2007 – Sweetsen Fest 007; archiv kapely uvádí 30. 7. 2007, což odporuje oficiálnímu termínu festivalu 29.–30. 6. 2007; účast Mletého Standardu je doložena, přesný den/stage neznámý.
 - e000370E – 1. 12. 2007 – Možná přijde i Batman, restaurace Lubina; jubilejní desátý koncert kapely.
 - e000371E – 28. 12. 2007 – Music Session Vol.3, Stoun; po boku RK130.
 - e000372E – 1. 3. 2008 – Narozeniny MT klubu; venue zatím neidentifikováno.
@@ -184,7 +184,7 @@ Oba koncerty jsou založeny jako uskutečněné podle retrospektivního archivu 
 - e000375E – 23. 8. 2008 – Punk-Rock show, Arnošt; přesné venue ID neurčeno.
 - e000376E – 20. 9. 2008 – U Arnošta; vystoupení s formací Zelené zlato.
 
-Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely. U Sweetsen Fest 007 je doloženo datum, nikoli konkrétní stage; u Odhalení Občana je uvedeno pouze veřejné prostranství před 4. ZŠ; u MT klubu a Arnošta zůstává venue_id null, protože přesná katalogová identita místa nebyla ověřena. U názvu Kubův koncert rokenrol je zachována nejistota samotného archivu („asi jmenovala“).
+Všechny uvedené eventy jsou založeny na vlastním koncertním archivu kapely. U Sweetsen Fest 007 oficiální program potvrzuje 29.–30. 6. 2007; vlastní archiv Mletého Standardu uvádí rozporné datum 30.7.2007; přesný den a stage účasti Mletého Standardu zůstává neznámý.; u Odhalení Občana je uvedeno pouze veřejné prostranství před 4. ZŠ; u MT klubu a Arnošta zůstává venue_id null, protože přesná katalogová identita místa nebyla ověřena. U názvu Kubův koncert rokenrol je zachována nejistota samotného archivu („asi jmenovala“).
 
 
 ## Doplnění roku 2009
