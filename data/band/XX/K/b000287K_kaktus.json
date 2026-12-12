@@ -1,22 +1,56 @@
 {
   "id": "b000287K",
   "name": "Kaktus",
-  "genres": [],
+  "genres": [
+    "rock'n'roll",
+    "punk rock"
+  ],
   "country": "Slovensko",
-  "city": null,
+  "city": "Bratislava",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Účinkující doložený v koncertních archivech pod názvem Kaktus. Databáza slovenského punku uvádí kapelu Kaktus z Bratislavy. Protože jde o obecný název a zatím chybí nezávislý identifikační údaj propojující obě zmínky, bratislavská lokalizace zůstává pouze kandidátní a není přiřazena jako ověřený údaj.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Bratislavská kapela z městské části Trnávka, aktivní v letech 2003–2017. Vznikla koncem srpna 2003; založili ji sourozenci Jan a Jakub Hrčkovi a Rišo „Šuky“ Progner. V roce 2005 nahrála třískladbové demo a vydala neoficiální album Mexico. V roce 2006 se připojil Leďo, později v krátké sestavě hráli Randy a Stenli. Po návratu Šukyho v roce 2014 usedl za bicí Šteffi „Buben“ Kovalčík. Kolem roku 2017 kapela utlumila koncertní činnost.",
+  "rok-od": 2003,
+  "rok-do": 2017,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Demo",
+      "year": 2005,
+      "type": "demo"
+    },
+    {
+      "title": "Mexico",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Rocking Village",
+      "year": 2009,
+      "type": "album"
+    },
+    {
+      "title": "Mária",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Split s Degradace",
+      "year": 2012,
+      "type": "split"
+    },
+    {
+      "title": "V správnom lokále",
+      "year": 2014,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S61",
@@ -44,6 +78,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_index",
       "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Kaktus“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
+    },
+    {
+      "id": "S3",
+      "title": "Kaktus – Databáza slovenského punku",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/kapela/kaktus/",
+      "accessed_at": "2026-12-12",
+      "type": "band_history_profile",
+      "notes": "Profil uvádí bratislavskou kapelu z Trnávky, aktivní 2003–2017, vznik koncem srpna 2003. Zakladatelé Jan a Jakub Hrčkovi a Rišo „Šuky“ Progner. V roce 2005 demo a neoficiální album Mexico; dále Rocking Village (2009), Mária (2011), split s Degradace (2012), V správnom lokále (2014). V roce 2014 návrat Šukyho a bubeník Šteffi „Buben“ Kovalčík; od cca 2017 útlum koncertní činnosti."
     }
   ],
   "field_verification": {
@@ -58,21 +101,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S3"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S3"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S62"
+        "S3"
       ]
     },
     "/urls": {
@@ -82,19 +125,19 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S3"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S3"
       ]
     },
     "/rok-do": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S3"
       ]
     },
     "/prvni koncert": {
@@ -112,8 +155,10 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
