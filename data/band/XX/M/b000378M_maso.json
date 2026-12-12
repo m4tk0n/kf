@@ -1,22 +1,63 @@
 {
   "id": "b000378M",
   "name": "Mäso",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "hardcore",
+    "electronica",
+    "thrash metal",
+    "crossover"
+  ],
+  "country": "Slovensko",
+  "city": "Zvolen",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/maso",
     "facebook": null,
     "spotify": null
   },
-  "description": "Účinkující doložený v archivním prameni pod názvem „Mäso“. Identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil zachycuje pouze doloženou koncertní účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Slovenská kapela Mäso ze Zvolena. Bandzone ji označuje jako hardcore-electronica, Metal Archives uvádí groove/thrash metal/crossover. Dostupná diskografie zahrnuje Virtual Void (1997), Garage Experience (1998), Insanity's Demos (1999), Insanity Over Reality (2000), split The Ball Season / Under Pressure (2005), Potopa (2005/2006) a Súkromný život bohov (2009). Žánrový vývoj či rozdílné klasifikace zdrojů nejsou sloučeny do jediného období.",
+  "rok-od": 1992,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Virtual Void",
+      "year": 1997,
+      "type": "demo"
+    },
+    {
+      "title": "Garage Experience",
+      "year": 1998,
+      "type": "demo"
+    },
+    {
+      "title": "Insanity's Demos",
+      "year": 1999,
+      "type": "demo"
+    },
+    {
+      "title": "Insanity Over Reality",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "The Ball Season / Under Pressure",
+      "year": 2005,
+      "type": "split"
+    },
+    {
+      "title": "Potopa",
+      "year": 2006,
+      "type": "EP"
+    },
+    {
+      "title": "Súkromný život bohov",
+      "year": 2009,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +67,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí v line-upu Underground festu 8. 7. 2006 název Mäso; Last.fm používá variantu Maso. Zda jde o přesně stejný název a subjekt, není nezávisle ověřeno."
+    },
+    {
+      "id": "S2",
+      "title": "Mäso – profil kapely na Bandzone",
+      "publisher": "Mäso",
+      "url": "https://bandzone.cz/maso?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí Mäso jako hardcore-electronica kapelu ze Zvolena. Diskografie: Virtual Void (1997), Garage Experience (1998), Insanity's Demos (1999), Insanity Over Reality (2000), split The Ball Season / Under Pressure (2005), Potopa (2005/2006), Súkromný život bohov (2009). Metal Archives uvádí vznik 1992, Zvolen a žánr groove/thrash metal/crossover; starší stylové zařazení se liší."
     }
   ],
   "field_verification": {
@@ -40,21 +90,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +114,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -100,9 +150,9 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/sources": {
@@ -118,9 +168,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
