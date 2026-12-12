@@ -12,7 +12,8 @@
     "b000069N",
     "b000278D",
     "b000526T",
-    "b000240V"
+    "b000240V",
+    "b000206H"
   ],
   "tour_id": null,
   "sources": [
@@ -33,6 +34,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_archive",
       "notes": "Archiv uvádí 12. 10. 2024 v Kulturním domě Klobučan ve Valašských Kloboukách kapely Konflikt, N.V.Ú., Načo Názov, Degradace, The Minority a Vysoké Napětí."
+    },
+    {
+      "id": "S3",
+      "title": "Klobucké punkování 2024 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/klobucke-punkovani-2024",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup",
+      "notes": "Festivaly.eu uvádí šest kapel: Degradace, Hrubý domáci produkt, Konflikt, N.V.Ú., Načo Názov a Vysoké Napětí. Jiný archiv (Darkzin) a název eventu v databázi uvádějí místo Hrubého domáceho produktu The Minority. Oba záznamy jsou proto zachovány jako doložené, ale rozpor je nevyřešen a event se nesmí označit ok."
     }
   ],
   "date_claims": [
@@ -91,9 +101,11 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/tour_id": {
@@ -110,7 +122,9 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/date_claims/0/date": {
@@ -140,31 +154,41 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/notes": {
@@ -177,6 +201,14 @@
     "/sources": {
       "verified": true,
       "source_ids": []
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     }
   }
 }
