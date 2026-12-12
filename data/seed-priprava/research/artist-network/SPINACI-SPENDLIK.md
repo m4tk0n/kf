@@ -113,3 +113,42 @@ Zdroje:
 
 - Bandzone uvádí celkem 254 archivních koncertních záznamů, avšak jejich úplný strojově dostupný výpis nebyl v této rešerši stažen. Výše uvedené termíny jsou jednotlivé dohledané a samostatně zapsané doklady; nejde o kompletní koncertní historii.
 - Oficiální web uvedený ve starším profilu Punk.cz je `http://www.spendlik.wz.cz/`; je uložen jako historický odkaz, nikoli jako potvrzení funkčnosti současného webu.
+
+
+## Oprava a stav kontroly účinkujících – 12. 12. 2026
+
+Předchozí tabulky uváděly, že v `band_ids` jsou jen dříve známá katalogová ID. Tato část byla následně dopracována. Následující profily a propojení byly založeny nebo doplněny:
+
+- `b000588J` Jaksi Taksi – Praha, vznik 1992; propojeno s `e000626S`.
+- `b000589D` Deratizéři – Slaný, vznik 1999; propojeno s `e000627S` a oběma záznamy `e000632S`.
+- `b000590Z` Zkorodované potrubí – Odolena Voda; propojeno s `e000636S`.
+- `b000591S` Splodina – Litoměřice; propojeno s oběma záznamy `e000634S`.
+- `b000592P` PSOH – Malešov/Polepy/Štětí; propojeno s oběma záznamy `e000634S`.
+- `b000593Z` Žabí Majer – propojeno s oběma záznamy `e000632S`.
+- `b000594M` Model 77 – Teplice; propojeno s oběma záznamy `e000632S`.
+- `b000595V` V.T.Marvin – propojeno s oběma záznamy `e000632S`.
+- `b000596F` Funkce šroubu – Blatná; propojeno s oběma záznamy `e000632S`.
+- `b000597B` Barruth – Louny; propojeno s `e000639S`.
+- `b000598Z` Země na Kabel (Z.N.K.) – Kralupy nad Vltavou/Nelahozeves; propojeno s `e000636S`.
+
+Dále byla doplněna již existující ID:
+- `e000628S`: Destroyself (`b000076D`).
+- `e000630S`: IN Public iLL (`b000487I`).
+- `e000632S`: Kohout plaší smrt (`b000411K`), IN Public iLL (`b000487I`) a Deratizéři (`b000589D`) vedle nově založených profilů výše.
+- `e000635S`: VHS (`b000455V`) a Kohout plaší smrt (`b000411K`).
+- `e000637S`: Barb Wire Dolls (`b000452B`).
+- `e000638S`: Barb Wire Dolls (`b000452B`) a The Wilderness (`b000575T`).
+
+**Neuzavřené identity / účastníci bez kapelního ID:**
+- `e000628S`: Hysterics – jméno doloženo programem, ale nepodařilo se bezpečně ověřit samostatnou identitu kapely.
+- `e000633S`: PTV – zkratka zatím neumožňuje bezpečnou identifikaci.
+- `e000634S`: Demontáž – název doložen, identita kapely zatím neověřena.
+- `e000636S`: další jména Z.N.K. a Zkorodované potrubí jsou již propojena; lineup obsahuje i Družbu a Punk Floid.
+- `e000637S`: Nick Cash (999) je sólový účinkující, nikoli samostatná kapela v katalogu.
+- `e000638S`: Analical destroy – název doložen, identita zatím neověřena.
+- `e000639S`: Legalizace – účast doložena archivem kapely, ale profil/ID nebyl v této dávce bezpečně dohledán.
+- `e000640S`: Nick Cash (999) je sólový účinkující, ponechán v názvu a poznámce.
+
+Duplicitní JSON záznamy se stejnými event ID `e000629S`, `e000631S`, `e000632S`, `e000634S` a `e000635S` byly kontrolovány a sjednoceny v doplnění band ID tam, kde existoval druhý soubor.
+
+Poznámka: toto uzavírá doplnění ověřených identit v uvedené síti Spínacího špendlíku, nikoli úplný audit všech 658 eventových JSON v repozitáři. Globální kontrola ostatních akcí pokračuje samostatně.
