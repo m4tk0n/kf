@@ -1,0 +1,131 @@
+{
+  "id": "b000953B",
+  "name": "Balkansambel",
+  "genres": [
+    "world music",
+    "Balkan folk",
+    "jazz"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská world-music formace propojující tradiční balkánskou hudbu, slovenské lidové motivy, klasickou hudbu a jazz. Využívá také tradiční balkánské a blízkovýchodní nástroje.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Balkansambel – O nás",
+      "publisher": "Balkansambel",
+      "url": "https://balkansambel.com/sk/",
+      "accessed_at": "2026-12-12",
+      "type": "band_profile",
+      "notes": "Oficiální web popisuje žánrové zaměření, hudební nástroje a sestavu."
+    },
+    {
+      "id": "S2",
+      "title": "Fest Fajný Fest 2024 – koncerty",
+      "publisher": "Balkansambel",
+      "url": "https://balkansambel.com/sk/koncerty/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Oficiální koncertní archiv potvrzuje vystoupení na Fest Fajný Festu 27. 7. 2024."
+    },
+    {
+      "id": "S3",
+      "title": "Fest Fajný Fest 2024",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/fest-fajny-fest-2024/ezlwlsh/",
+      "accessed_at": "2026-12-12",
+      "type": "concert_announcement",
+      "notes": "Uvádí Balkansambel v line-upu festivalu s punkovými kapelami."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
