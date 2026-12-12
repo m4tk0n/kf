@@ -324,46 +324,125 @@
     "/performances/1/band_id": {
       "verified": true,
       "source_ids": [
-        "S6"
+        "S3"
       ]
     },
     "/performances/1/date": {
       "verified": true,
       "source_ids": [
-        "S6"
+        "S3"
       ]
     },
     "/performances/1/time": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/performances/1/venue": {
       "verified": true,
       "source_ids": [
-        "S6"
+        "S3"
       ]
     },
     "/performances/1/notes": {
       "verified": true,
       "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/2/band_id": {
+      "verified": true,
+      "source_ids": [
+        "S3",
         "S6"
+      ]
+    },
+    "/performances/2/date": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S6"
+      ]
+    },
+    "/performances/2/time": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/2/venue": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S6"
+      ]
+    },
+    "/performances/3/band_id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/3/date": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/3/time": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/3/venue": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/performances/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   },
   "performances": [
     {
-      "band_id": "b000003A",
-      "date": "1979-11-04",
+      "band_id": "b000004E",
+      "date": "1979-11-03",
       "time": "10:00",
       "venue": "Folimanka",
-      "notes": "Program 9. PJD uvádí Antitmu 16. v nedělním dopoledním bloku."
+      "notes": "Program pořadatele uvádí Energii G v sobotním dopoledním bloku."
+    },
+    {
+      "band_id": "b000633P",
+      "date": "1979-11-03",
+      "time": "10:00",
+      "venue": "Folimanka",
+      "notes": "Program pořadatele uvádí Psí vojáky v sobotním dopoledním bloku."
     },
     {
       "band_id": "b000635Z",
       "date": "1979-11-03",
-      "time": null,
+      "time": "15:00",
       "venue": "Folimanka",
-      "notes": "Bandzone archiv kapely uvádí sobotní vystoupení na 9. Pražských jazzových dnech 3. 11. 1979 na Folimance."
+      "notes": "Program pořadatele uvádí Zikkurat v sobotním odpoledním bloku; koncertní archiv kapely potvrzuje vystoupení téhož dne na Folimance."
+    },
+    {
+      "band_id": "b000003A",
+      "date": "1979-11-04",
+      "time": "10:00",
+      "venue": "Folimanka",
+      "notes": "Program pořadatele uvádí Antitmu 16 v nedělním dopoledním bloku."
     }
   ]
 }
