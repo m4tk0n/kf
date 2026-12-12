@@ -1,14 +1,15 @@
 {
   "id": "e000403E",
-  "name": "Hasiaci prístroj / Sitňan / MF",
+  "name": "Hasiaci prístroj / Sitňan / MF – Topvar Pub, Moravany nad Váhom",
   "datum_od": "2005-03-05",
   "datum_do": "2005-03-05",
   "country": "SK",
   "city": "Moravany nad Váhom",
-  "venue_id": null,
+  "venue_id": "v000249T",
   "band_ids": [
     "b000164H",
-    "b000270S"
+    "b000270S",
+    "b000818M"
   ],
   "tour_id": "t000005U",
   "sources": [
@@ -29,6 +30,33 @@
       "accessed_at": "2026-12-12",
       "type": "band_biography",
       "notes": "Biografie potvrzuje, že společné koncerty Hasiaci prístroj a Sitňan v roce 2005 byly označovány jako Uhaste smäd tour 2005."
+    },
+    {
+      "id": "S3",
+      "title": "MF – profil interpreta",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/mf/",
+      "accessed_at": "2026-12-12",
+      "type": "artist_profile",
+      "notes": "Profil uvádí slovenskou punkrockovou kapelu MF z Nového Mesta nad Váhom, působící od roku 2002; odpovídá účinkujícímu MF z regionálního programu."
+    },
+    {
+      "id": "S4",
+      "title": "Koncerty – Zóna A",
+      "publisher": "Zóna A – oficiální web",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A potvrzuje Topvar Pub v Moravanech nad Váhom jako koncertní prostor v roce 2005."
+    },
+    {
+      "id": "S5",
+      "title": "Koncerty – Palo Chodelka & Liquid Boogie Roll",
+      "publisher": "Palo Chodelka – oficiální web",
+      "url": "https://www.palochodelka.com/?where=11",
+      "accessed_at": "2026-12-12",
+      "type": "official_artist_concert_archive",
+      "notes": "Archiv koncertů uvádí 5. 11. 2005 Topvar Pub, Moravany nad Váhom, potvrzuje variantní název prostoru."
     }
   ],
   "date_claims": [
@@ -49,7 +77,9 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S4",
+        "S5"
       ]
     },
     "/datum_od": {
@@ -77,13 +107,18 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/tour_id": {
@@ -133,7 +168,26 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
     }
   },
-  "notes": "Event je součástí společné koncertní série Hasiaci prístroj + Sitňan „Uhaste smäd tour 2005“; propojeno s tour t000005U podle biografie Sitňanu."
+  "notes": "PUNKGEN uvádí 5. 3. 2005 v Moravanech nad Váhom tři kapely: Hasiaci prístroj, Sitňan a MF. MF je identifikována jako punkrocková kapela z Nového Mesta nad Váhom (profil Hudba.sk). Topvar Club v PUNKGEN je tentýž prostor jako Topvar Pub uváděný v archivech Zóny A a Pala Chodelky. Event je součástí Uhaste smäd tour 2005 (t000005U); lineup i venue ověřeny a event označen ok."
 }
