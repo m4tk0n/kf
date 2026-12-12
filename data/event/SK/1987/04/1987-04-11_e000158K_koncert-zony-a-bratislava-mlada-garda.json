@@ -8,7 +8,8 @@
   "venue_id": "v000068M",
   "band_ids": [
     "b000022Z",
-    "b000001H"
+    "b000001H",
+    "b000123M"
   ],
   "tour_id": null,
   "sources": [
@@ -20,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1987-04-11, Bratislava, Mladá Garda. Akce Rockový kolotoč; hosté Hrdinové nové fronty a Masomlejn."
+    },
+    {
+      "id": "S2",
+      "title": "Ověření doplněných účinkujících",
+      "publisher": "Zóna A – oficiální koncertní archiv / ověřená historie kapely",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_archive",
+      "notes": "Doplněn host Masomlejn (`b000123M`) podle oficiálního archivu Zóny A."
     }
   ],
   "date_claims": [
@@ -76,13 +86,15 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -134,7 +146,15 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
