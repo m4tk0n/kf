@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková kapela vznikla 30. června 2003 v Chorvátskom Grobe pod názvem Delirium Tremens. Po zjištění stejnojmenných skupin přijala název Grobiani. V roce 2006 začala intenzivněji koncertovat a 24.–25. května 2006 nahrála první demo ve studiu B&B. Bandzone ji lokalizuje do Bratislavy, oficiální historie však uvádí vznik v Chorvátskom Grobe; místo původu proto není zjednodušeno na jediné město.",
+  "description": "Slovenská punkrocková kapela založená 30. června 2003 v Chorvátskom Grobe pod názvem Delirium Tremens; po zjištění stejnojmenných skupin přijala název Grobiani. V roce 2006 začala intenzivněji koncertovat a 24.–25. května 2006 nahrála první demo. Bandzone uvádí bratislavskou koncertní lokalizaci a sestavu Alex (zpěv), Mendo a Svobo (kytary, vokály), RaTko a Faky (basa, vokály), Brendžis a Peto (bicí). Místo vzniku a pozdější lokalizace jsou rozlišeny.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_biography",
       "notes": "Oficiální historie uvádí, že kapela vznikla 30. 6. 2003 v Chorvátskom Grobe pod názvem Delirium Tremens; po zjištění stejnojmenných kapel změnila název na Grobiani. V roce 2006 začala více koncertovat a 24.–25. 5. 2006 nahrála první demo ve studiu B&B. Bandzone ji lokalizuje do Bratislavy; místo vzniku Chorvátsky Grob a katalogová lokalizace Bratislava jsou rozlišeny."
+    },
+    {
+      "id": "S63",
+      "title": "Grobiani – profil kapely na Bandzone",
+      "publisher": "Grobiani",
+      "url": "https://bandzone.cz/grobiani?at=gallery&ii=2514963",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí bratislavskou punkrockovou kapelu a sestavu Alex (zpěv), Mendo a Svobo (kytary/vokály), RaTko a Faky (basa/vokály), Brendžis a Peto (bicí). Zveřejněné skladby a koncertní záznamy sahají nejméně do roku 2009–2018. Oficiální historie kapely uvádí založení v Chorvátskom Grobe; rozdíl mezi místem vzniku a městskou lokalizací Bandzone je zachován."
     }
   ],
   "field_verification": {
@@ -84,7 +93,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
