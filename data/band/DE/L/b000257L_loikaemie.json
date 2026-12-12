@@ -1,0 +1,123 @@
+{
+  "id": "b000257L",
+  "name": "Loikaemie",
+  "genres": [
+    "Oi!",
+    "street punk"
+  ],
+  "country": "DE",
+  "city": "Plauen",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá Oi!/streetpunková kapela Loikaemie z Plauenu, založená v říjnu 1994. Po ukončení činnosti v roce 2014 se vrátila na scénu v roce 2022.",
+  "rok-od": 1994,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí koncerty Načo Názov 21. 3. 2008 ve World clubu ve Zvolenu, 19. 4. 2008 v klubu Mír v Uherském Hradišti a 6. 12. 2008 v Púchově na XXX."
+    },
+    {
+      "id": "S1",
+      "title": "Loikaemie – historie kapely",
+      "publisher": "German Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Loikaemie",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Biografie uvádí německou Oi! kapelu založenou v Plauenu v říjnu 1994, pauzu od roku 2014 a návrat v roce 2022."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S61"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S61"
+      ]
+    }
+  }
+}
