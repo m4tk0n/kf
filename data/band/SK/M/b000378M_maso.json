@@ -1,0 +1,204 @@
+{
+  "id": "b000378M",
+  "name": "Mäso",
+  "genres": [
+    "hardcore",
+    "electronica",
+    "thrash metal",
+    "crossover"
+  ],
+  "country": "Slovensko",
+  "city": "Zvolen",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/maso",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská kapela Mäso ze Zvolena. Bandzone ji označuje jako hardcore-electronica, Metal Archives uvádí groove/thrash metal/crossover. Dostupná diskografie zahrnuje Virtual Void (1997), Garage Experience (1998), Insanity's Demos (1999), Insanity Over Reality (2000), split The Ball Season / Under Pressure (2005), Potopa (2005/2006) a Súkromný život bohov (2009). Žánrový vývoj či rozdílné klasifikace zdrojů nejsou sloučeny do jediného období.",
+  "rok-od": 1992,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Virtual Void",
+      "year": 1997,
+      "type": "demo"
+    },
+    {
+      "title": "Garage Experience",
+      "year": 1998,
+      "type": "demo"
+    },
+    {
+      "title": "Insanity's Demos",
+      "year": 1999,
+      "type": "demo"
+    },
+    {
+      "title": "Insanity Over Reality",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "The Ball Season / Under Pressure",
+      "year": 2005,
+      "type": "split"
+    },
+    {
+      "title": "Potopa",
+      "year": 2006,
+      "type": "EP"
+    },
+    {
+      "title": "Súkromný život bohov",
+      "year": 2009,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-12",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí v line-upu Underground festu 8. 7. 2006 název Mäso; Last.fm používá variantu Maso. Zda jde o přesně stejný název a subjekt, není nezávisle ověřeno."
+    },
+    {
+      "id": "S2",
+      "title": "Mäso – profil kapely na Bandzone",
+      "publisher": "Mäso",
+      "url": "https://bandzone.cz/maso?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí Mäso jako hardcore-electronica kapelu ze Zvolena. Diskografie: Virtual Void (1997), Garage Experience (1998), Insanity's Demos (1999), Insanity Over Reality (2000), split The Ball Season / Under Pressure (2005), Potopa (2005/2006), Súkromný život bohov (2009). Metal Archives uvádí vznik 1992, Zvolen a žánr groove/thrash metal/crossover; starší stylové zařazení se liší."
+    },
+    {
+      "id": "S3",
+      "title": "Mäso – Encyclopaedia Metallum",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/bands/M%C3%A4so/78161",
+      "accessed_at": "2026-12-12",
+      "type": "metal_band_reference_profile",
+      "notes": "Metal Archives uvádí slovenskou kapelu Mäso ze Zvolena, vznik 1992, žánr groove/thrash metal/crossover a diskografii Virtual Void (demo, 1997), Insanity over Reality (2000), The Ball Season / Under Pressure (split, 2005), Potopa (EP, 2006), Súkromný život bohov (2009). Uvádí také členy Manïo, Majo, Don Roberto a Ľuboš Kubiš."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
