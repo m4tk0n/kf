@@ -1,0 +1,185 @@
+{
+  "id": "b000289Z",
+  "name": "Zhoda Náhod",
+  "genres": [
+    "melodic punk rock",
+    "punk rock'n'roll"
+  ],
+  "country": "Slovensko",
+  "city": "Nitra",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/zhodanahod",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Nitrianská melodická punkrock'n'rollová kapela založená v létě 2000, původně pod názvem Voice 77. Bandzone uvádí sestavu Raki (basa, zpěv), Ešus (bicí, zpěv), Horala (kytara, vokály) a Dawyt (kytara). V profilu je popsán i starší vývoj sestavy a účast na několika slovenských a českých punkových kompilacích.",
+  "rok-od": 2000,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "zhodanahod@gmail.com",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Mr. Vagabund",
+      "year": 2003,
+      "type": "album"
+    },
+    {
+      "title": "Zhoda Náhod",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "Rýchla Jazda",
+      "year": 2006,
+      "type": "album"
+    },
+    {
+      "title": "Zlaté časy",
+      "year": 2008,
+      "type": "album"
+    },
+    {
+      "title": "Randal Naživo",
+      "year": 2008,
+      "type": "live_album"
+    },
+    {
+      "title": "Struny, drevo, rakenrol",
+      "year": 2010,
+      "type": "album"
+    },
+    {
+      "title": "Czech&Slovak Streetkids vol.2",
+      "year": 2003,
+      "type": "compilation"
+    },
+    {
+      "title": "DVD Brutal Scene vol.1",
+      "year": 2006,
+      "type": "DVD_compilation"
+    },
+    {
+      "title": "Punkrock made in Slovakia vol.5",
+      "year": 2006,
+      "type": "compilation"
+    },
+    {
+      "title": "Czech&Slovak Streetkids vol.3",
+      "year": 2009,
+      "type": "compilation"
+    },
+    {
+      "title": "Tribute to Ramones",
+      "year": 2009,
+      "type": "tribute_compilation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S2",
+      "title": "Zhoda Náhod – profil kapely na Bandzone",
+      "publisher": "Zhoda Náhod",
+      "url": "https://bandzone.cz/zhodanahod?at=info",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí nitrianskou melodickou punkrock'n'roll kapelu založenou v létě 2000, původně pod názvem Voice 77. Sestava v profilu: Raki (basa/zpěv), Ešus (bicí/zpěv), Horala (kytara/vokály), Dawyt (kytara). Diskografie: Mr. Vagabund (2003), Zhoda Náhod (2004), Rýchla Jazda (2006), Zlaté časy (2008), Randal Naživo (2008), Struny, drevo, rakenrol (2010); kompilace 2003–2009."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
