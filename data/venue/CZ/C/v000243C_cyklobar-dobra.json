@@ -1,0 +1,87 @@
+{
+  "id": "v000243C",
+  "name": "Cyklobar – Dobrá",
+  "country": "CZ",
+  "city": "Dobrá",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Areál Cyklobaru v obci Dobrá, místo konání třetího ročníku DOBRfestu 16. 6. 2012. Obecní pozvánka i následná reportáž potvrzují areál Cyklobaru; přesná ulice a číslo popisné nejsou uvedeny.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Třetí ročník DOBRfestu – oficiální pozvánka",
+      "publisher": "Obec Dobrá / Doberské listy 5/2012",
+      "url": "https://www.dobra.cz/files/doberske-listy/1205.pdf#page=22",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_event_announcement",
+      "notes": "Oficiální obecní pozvánka uvádí konání třetího ročníku DOBRfestu v areálu Cyklobaru v Dobré v sobotu 16. 6. 2012."
+    },
+    {
+      "id": "S2",
+      "title": "DOBRfest opět slavil úspěch",
+      "publisher": "Obec Dobrá / Doberské listy 6/2012",
+      "url": "https://www.dobra.cz/files/doberske-listy/1206.pdf#page=22",
+      "accessed_at": "2026-12-12",
+      "type": "municipal_event_report",
+      "notes": "Následná reportáž potvrzuje uskutečnění festivalu 16. 6. 2012 a popisuje průběh koncertu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
