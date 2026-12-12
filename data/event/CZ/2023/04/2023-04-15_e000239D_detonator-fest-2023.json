@@ -7,7 +7,13 @@
   "city": "Frýdek-Místek",
   "venue_id": "v000080Z",
   "band_ids": [
-    "b000069N"
+    "b000191C",
+    "b000069N",
+    "b000687P",
+    "b000243R",
+    "b000688S",
+    "b000587T",
+    "b000111Z"
   ],
   "tour_id": null,
   "sources": [
@@ -19,6 +25,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S2",
+      "title": "Detonator Fest 2023 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/detonator-fest-2023",
+      "accessed_at": "2026-12-12",
+      "type": "festival_lineup_archive",
+      "notes": "Festivalový archiv uvádí kompletní sedmičlenný lineup: Čertůf punk, Načo Názov, PVA, Rozpor, Spots, TASS a Zeměžluč."
     }
   ],
   "date_claims": [
@@ -75,7 +90,7 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/tour_id": {
@@ -93,7 +108,7 @@
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S49"
+        "S2"
       ]
     },
     "/date_claims/0/date": {
@@ -118,6 +133,42 @@
       "verified": true,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
