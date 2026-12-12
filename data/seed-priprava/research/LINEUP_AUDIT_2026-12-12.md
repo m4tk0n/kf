@@ -424,3 +424,14 @@ Kontrolní závěr: žádné další kapely nebyly přidány odhadem. Oficiáln�
 - `e000224P` – ponechán jediný záznam dobové pozvánky SIGI agency; odstraněna duplicitní kopie téhož URL. Pozvánka potvrzuje 30. 4. 2010, velký sál kulturního domu v Moravanech nad Váhom a čtyři kapely Načo Názov, Začiatok Konca, Punkreas a Odpad. Čas 19:00 v textu pořadatele se liší od 21:00 v záhlaví Szene1.at; tento rozpor zůstává zaznamenán, datum je ověřeno (https://www.szene1.at/event/punk_show_kulturny_dom_moravany_nad_vahom_30-4-2010-eid252278).
 - `e000225K` – Punkgen potvrzuje 22. 5. 2010, Klub Dreváreň, Považská Bystrica, a kompletní lineup Načo Názov, Ilegality a Fight4life. Odstraněna duplicitní kopie stejného zdroje, opraven název eventu a index, datum a všechny tři vazby ověřeny (https://punkgen.sk/koncerty.php?year=2010).
 - `e000226K` – Punkgen potvrzuje 12. 6. 2010, Bunker, Prešov, a lineup Načo Názov, Alerta a Deformácia. Odstraněna duplicitní kopie stejného zdroje, opraven název eventu a index, datum a všechny tři vazby ověřeny (https://punkgen.sk/koncerty.php?year=2010).
+
+- `e000310E` – Cidre Punk Fest vol. 5, Újezd u Chanovic (16. 7. 2022); doplněno všech šest kapel Piknik, Ty Zmrde!, Problems!, Volant, Nízká úroveň a Aqva Silentia; `ok`.
+- `e000311E` – Extreme MTB Race & Rock Festival, Hukvaldy (23. 7. 2022); doplněno všech šest hudebních kapel Degradace, Aqva Silentia, Critical Acclaim, Hell Paso, Bikkinyshop a Nomura. Neklan je pouze host ke křtu knihy, ne kapela; `ok`.
+- `e000312E` – Punk Picnic 15, Kulturní areál Kamenité (6. 8. 2022); doplněno HNF, takže lineup obsahuje všech šest kapel; `ok`.
+- `e000313E` – Trampled Boot Fest 2, Velká Bíteš (7. 5. 2005); doplněni Hoten Toten, Virus punk, Mawataki a Karel Kryl revival k Aqva Silentia; `ok`.
+- `e000314E` – Punk Picnic 45, Detonátor, Frýdlant nad Ostravicí (9. 8. 2008); potvrzeno pět kapel, ale archiv uvádí ještě dva nejmenované účinkující; bez `ok`.
+- `e000315E` – Punk Picnic 14, Hospoda Lubina (9. 10. 2010); doplněno všech osm kapel z dobového oznámení. Jde o oznámený program bez následného reportu, ale lineup je kompletně propojen; `ok`.
+- `e000316E` – Aqva Silentia – 15 let proti zkáze tour, U Tetoura (15. 10. 2010); propojeno do `t000004A`; `ok`.
+- `e000317E` – Sokolík, Frýdek-Místek (7. 3. 2009); doplněn The Perdition (ex Rev Ulice). Program je doložen městským zpravodajem, skutečné odehrání není potvrzeno následným reportem; `ok` pro úplnost lineup.
+- `e000318E` – Detonator Fest No. 4, Lesopark Ostrava (18. 5. 2001); potvrzeni Aqva Silentia, Zeměžluč a We-me-no, archiv uvádí i další neuvedené kapely; bez `ok`.
+- `e000319E` – Klub Millenium, Slaný (10. 11. 2001); archiv Totálního nasazení uvádí pouze Aqva Silentia; lineup ověřen; `ok`.
