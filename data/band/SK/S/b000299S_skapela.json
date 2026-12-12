@@ -1,0 +1,167 @@
+{
+  "id": "b000299S",
+  "name": "Skapela",
+  "genres": [
+    "ska"
+  ],
+  "country": "Slovensko",
+  "city": "Vyhne",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/skapela",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ska kapela z Vyhní. Podle profilu Bandzone působí ve stabilní sestavě od roku 2002 a odehrála řadu koncertů po Slovensku. Zveřejněné skladby pocházejí z let 2008–2009; kapela se objevila také na česko-slovenských ska kompilacích.",
+  "rok-od": 2002,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Ska z Česka i Slovenska",
+      "year": 2006,
+      "type": "compilation"
+    },
+    {
+      "title": "Skamenelina",
+      "year": 2006,
+      "type": "album"
+    },
+    {
+      "title": "SKA collection vol.2",
+      "year": 2007,
+      "type": "compilation"
+    },
+    {
+      "title": "Anonym",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Koníkovač",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Šenk",
+      "year": 2008,
+      "type": "single"
+    },
+    {
+      "title": "Divočina",
+      "year": 2009,
+      "type": "single"
+    },
+    {
+      "title": "Mafián",
+      "year": 2009,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S61",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Archivní přehled uvádí účast kapely na koncertních programech roku 2008."
+    },
+    {
+      "id": "S2",
+      "title": "Skapela – profil kapely na Bandzone",
+      "publisher": "Skapela",
+      "url": "https://bandzone.cz/skapela",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí ska kapelu z Vyhní, ve stabilní sestavě od roku 2002. Zveřejněné skladby: Anonym, Koníkovač a Šenk (2008), Divočina a Mafián (2009). Uvádí účast na kompilacích Ska z Česka i Slovenska (2006) a SKA collection vol.2 (2007)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S61"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
