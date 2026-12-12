@@ -5,7 +5,7 @@
   "datum_do": "1990-06-23",
   "country": "AT",
   "city": "Wien",
-  "venue_id": null,
+  "venue_id": "v000218N",
   "band_ids": [
     "b000022Z"
   ],
@@ -19,6 +19,24 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1990-06-23, Wien, Flohmarkt; Zóna A; další účinkující nejsou uvedeni."
+    },
+    {
+      "id": "S2",
+      "title": "Flohmarkt beim Naschmarkt",
+      "publisher": "Stadt Wien",
+      "url": "https://www.wien.gv.at/freizeit/flohmarkt-naschmarkt",
+      "accessed_at": "2026-12-12",
+      "type": "official_city_website",
+      "notes": "Potvrzuje, že vídeňský bleší trh se nachází u Naschmarktu na Linke Wienzeile u Kettenbrücke; identifikace historického místa je podpořena fotografickým archivem z období kolem roku 1990."
+    },
+    {
+      "id": "S3",
+      "title": "Flohmarkt am Naschmarkt (historische Aufnahme)",
+      "publisher": "Austria-Forum / IMAGNO",
+      "url": "https://austria-forum.org/af/Bilder_und_Videos/Historische_Bilder_IMAGNO/Flohmarkt/00307142",
+      "accessed_at": "2026-12-12",
+      "type": "historical_photo_archive",
+      "notes": "Historická fotografie potvrzuje existenci blešího trhu na Naschmarktu přibližně v roce 1990."
     }
   ],
   "date_claims": [
@@ -113,7 +131,9 @@
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/tour_id": {
