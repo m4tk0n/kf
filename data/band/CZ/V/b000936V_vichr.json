@@ -1,0 +1,112 @@
+{
+  "id": "b000936V",
+  "name": "Vichr",
+  "genres": [
+    "noise",
+    "experimental"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/vichr",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Český noiseový hudební projekt uváděný pořadatelem koncertu v Praze. Bandzone jej spojuje s označením „šroubárna noise vařičů“. Vystoupil 22. 8. 2026 v pražském klubu Time Out společně s Ježišovi pivo nelej, Dva Gramy v Mrazáku a The Pau. Kvůli existenci dalších interpretů stejného jména jsou biografické údaje omezeny na tento doložený projekt.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "DGVM, Ježišovi pivo nelej, Vichr, The Pau!",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/562024-2026-08-22-jezisovipivonelej-time-out",
+      "accessed_at": "2026-12-12",
+      "type": "concert_listing",
+      "notes": "Pořadatelův popis označuje Vichr jako pražský noiseový projekt a uvádí jeho koncert 22. 8. 2026 s Ježišovi pivo nelej, DGVM a The Pau; odkazuje na Bandzone profil https://bandzone.cz/vichr."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
