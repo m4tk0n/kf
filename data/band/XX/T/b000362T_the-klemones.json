@@ -1,17 +1,19 @@
 {
   "id": "b000362T",
   "name": "The Kľemones",
-  "genres": [],
-  "country": null,
-  "city": null,
+  "genres": [
+    "punk rock'n'roll"
+  ],
+  "country": "Slovensko",
+  "city": "Bratislava",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/theklemones",
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina/účinkující doložený v oficiální koncertní chronologii ŠHT pod názvem „The Kľemones“. Samostatná identita, země původu, město, žánr, sestava a diskografie zatím nejsou ověřeny; profil eviduje pouze doloženou účast a nesmí být slučován s podobně pojmenovanými projekty bez dalších důkazů.",
-  "rok-od": null,
+  "description": "Bratislavská punkrock'n'rollová kapela založená v roce 2001. Bandzone uvádí sestavu Dáša fon fľaša, Paco, Paldo a Danko. Mezi nahrávky patří Bycigľoví pankáči a živé album Rodinný koncert; profil dokumentuje také skladby ze splitu z roku 2009.",
+  "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -26,6 +28,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní chronologie ŠHT uvádí „The Kľemones“ jako spoluúčinkující/účinkující na nejméně jedné akci. Tento profil zachycuje pouze doloženou koncertní účast; identita, země, město, žánr, sestava a diskografie nejsou z tohoto dokladu ověřeny."
+    },
+    {
+      "id": "S2",
+      "title": "The Kľemones – profil kapely na Bandzone",
+      "publisher": "The Kľemones",
+      "url": "https://bandzone.cz/theklemones?at=news&no_redirect=true",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Bandzone uvádí bratislavskou punkrock'n'rollovou kapelu založenou v roce 2001. Členové: Dáša fon fľaša, Paco, Paldo a Danko. Nahrávky zahrnují Bycigľoví pankáči a živý album Rodinný koncert; profil uvádí také skladby ze splitu z roku 2009."
     }
   ],
   "field_verification": {
@@ -40,21 +51,21 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
@@ -64,15 +75,15 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-do": {
@@ -118,9 +129,9 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls/facebook": {
