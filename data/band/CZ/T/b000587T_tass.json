@@ -1,0 +1,202 @@
+{
+  "id": "b000587T",
+  "name": "Tass",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Dvůr Králové nad Labem",
+  "urls": {
+    "web": "http://www.tass.wz.cz/",
+    "bandzone": "https://bandzone.cz/tass",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punkrocková kapela ze Dvora Králové nad Labem, vzniklá na podzim 1992. Ranou sestavu tvořili Timur, Chlejv a Cepa; brzy se přidal zpěvák Lutra a v roce 1993 nastoupil na kytaru Teacher. Kapela odehrála první koncert 31. srpna 1993 v Bílé Třemešné. V polovině 90. let se ustálila čtyřčlenná sestava. Název TASS byl podle kapelního vyjádření později žertovně vykládán jako „Timur a sběrný suroviny“. ",
+  "rok-od": 1992,
+  "rok-do": null,
+  "prvni koncert": "1993",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1994,
+      "nazev": "Katastrofa",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Dam dam dala",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2001,
+      "nazev": "Pogo se nikdy nezastaví",
+      "nosic": "album"
+    },
+    {
+      "rok": 2009,
+      "nazev": "Vyoknění",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tass – oficiální profil kapely na Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/tass",
+      "accessed_at": "2026-12-12",
+      "type": "official_band_profile",
+      "notes": "Profil identifikuje Tass jako punkrockovou kapelu z Dvora Králové nad Labem; uvádí diskografii Katastrofa (1994), Dam dam dala (1997), Pogo se nikdy nezastaví (2001) a Vyoknění (2009), skladby a historický katalog koncertů."
+    },
+    {
+      "id": "S2",
+      "title": "Tass – profil a historie kapely",
+      "publisher": "Hudební skupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/tass",
+      "accessed_at": "2026-12-12",
+      "type": "band_biography",
+      "notes": "Uvádí vznik ve Dvoře Králové nad Labem na podzim 1992, rané členy Timur, Chlejv, Cepa a Lutra, příchod Teachera v květnu 1993 a první koncert 31. 8. 1993 v Bílé Třemešné. Diskografie uvádí Katastrofa (1993), Dam dam dala (1997) a Pogo se nikdy nezastaví (2001)."
+    },
+    {
+      "id": "S3",
+      "title": "Jak to bylo, jak to je?! III",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=14635",
+      "accessed_at": "2026-12-12",
+      "type": "band_history",
+      "notes": "Uvádí vznik kapely ve Dvoře Králové nad Labem na podzim 1992 a čtyřčlennou sestavu od října 1995."
+    },
+    {
+      "id": "S4",
+      "title": "Cecek Records – kapely v nabídce",
+      "publisher": "Cecek Records",
+      "url": "https://cecek.com/main.php3?id=8",
+      "accessed_at": "2026-12-12",
+      "type": "label_roster",
+      "notes": "Vydavatelství označuje Tass za punkovou kapelu ze Dvora Králové nad Labem."
+    },
+    {
+      "id": "S5",
+      "title": "Tass – koncertní profil a historie",
+      "publisher": "RC Bastion35",
+      "url": "https://www.bastion35.cz/13-2-2015-patek-n-v-u-tass-dukla-vozovna-punk-party/",
+      "accessed_at": "2026-12-12",
+      "type": "venue_event_archive",
+      "notes": "Klubový archiv uvádí samostatnou biografii Tass včetně založení 1992, sestavy a prvního koncertu; potvrzuje identitu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S5"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
