@@ -1,0 +1,496 @@
+{
+  "id": "b001203S",
+  "name": "Soupshop",
+  "genres": [
+    "ska",
+    "ska-punk",
+    "skunk rock"
+  ],
+  "country": "AT",
+  "city": "Wien",
+  "urls": {
+    "web": "https://www.soupshop.at",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rakouská ska a skunkrocková kapela z Vídně, aktivní od roku 1996. Její vlastní charakteristika mluví o „glamorous SkunkRock“ se saxofonem a dalšími dechovými nástroji; databáze Skatlas ji řadí ke ska-punku a třetí vlně ska. Vydala nahrávky Hate! (1998), Wienpunk (2000), Little Prophet (2002), Tox On The Rocks (2005), The Skunkshow (2007) a Muchas Gracias (2013). Předfestivalový článek Vasárnap ji uvádí mezi rakouskými kapelami plánovanými na Punk Island III v červenci 2004 a zmiňuje ji jako jednu ze ska kapel, které měly uzavírat program jednotlivých dnů; konkrétní set zatím není doložen samostatným reportem.",
+  "rok-od": 1996,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1998,
+      "nazev": "Hate!",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2000,
+      "nazev": "Wienpunk",
+      "nosic": "MC"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Little Prophet",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2005,
+      "nazev": "Tox On The Rocks",
+      "nosic": "album"
+    },
+    {
+      "rok": 2007,
+      "nazev": "The Skunkshow",
+      "nosic": "album"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Muchas Gracias",
+      "nosic": "album"
+    }
+  ],
+  "members": [
+    {
+      "name": "Dino Dinorian",
+      "instrument": "zpěv"
+    },
+    {
+      "name": "Christian „Uncle Jacques“ Wimmer",
+      "instrument": "baskytara"
+    },
+    {
+      "name": "Gregor „Oga Satriani“ Schwarz",
+      "instrument": "kytara"
+    },
+    {
+      "name": "Martin Haiden",
+      "instrument": "kytara, saxofon, klarinet"
+    },
+    {
+      "name": "Nino „Ill Nino“ Schwarz",
+      "instrument": "bicí"
+    },
+    {
+      "name": "Manuel Windbüchler",
+      "instrument": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Soupshop – kapelní archiv",
+      "publisher": "SR-Archiv",
+      "url": "https://sra.at/band/9261",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_database",
+      "notes": "Uvádí vídeňský původ, ska a skunkrockové zaměření, sestavu a diskografii včetně titulů z let 1998–2013."
+    },
+    {
+      "id": "S2",
+      "title": "Soupshop – profil kapely",
+      "publisher": "Skatlas",
+      "url": "https://skatlas.org/en/groupe/soupshop/",
+      "accessed_at": "2026-12-13",
+      "type": "band_database_profile",
+      "notes": "Uvádí Vídeň v Rakousku, ska-punk a third-wave ska, vznik v roce 1996 a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Kezdődik a Punk Island maraton",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/kezdodik-a-punk-island-maraton",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Předfestivalový článek z 16. 7. 2004 uvádí Soupshop mezi rakouskými kapelami plánovanými na Punk Island III a zmiňuje jejich ska sety jako uzavření denního programu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/2/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/2/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/3/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/3/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/4/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/4/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/5": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/5/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/5/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
