@@ -5,7 +5,7 @@
   "datum_do": "2026-05-23",
   "country": "CZ",
   "city": "Újezdec",
-  "venue_id": null,
+  "venue_id": "v000268D",
   "band_ids": [
     "b000134N",
     "b000516B"
@@ -69,8 +69,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
