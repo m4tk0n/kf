@@ -1,31 +1,107 @@
 {
   "id": "b000669C",
   "name": "Crushing Caspars",
-  "genres": [],
+  "genres": [
+    "hardcore punk",
+    "crossover",
+    "punk rock"
+  ],
   "country": "DE",
-  "city": null,
+  "city": "Rostock",
   "urls": {
-    "web": null,
+    "web": "https://www.crushingcaspars.de/",
     "bandzone": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/crushingcaspars",
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2009. Další identifikační údaje nejsou z použitého festivalového přehledu doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
+  "description": "Německá hardcorepunková kapela z Rostocku, založená v roce 1995. Svůj styl označuje jako Baltic Sea Hardcore; kombinuje oldschool hardcore, punk rock, rock'n'roll a metalové vlivy. V rané sestavě se objevovali Snoopy (kytara a zpěv), Stefan Ladwig, Botte (basa) a další muzikanti; pozdější sestavu tvořili Snoopy, Kahli, Jan a Mäxx Hämma. Mezi nahrávky patří EP The Crushing Caspars (1997) a Provocation (1998), alba Full Flavour (2001), Baltic Sea for Life (2004), The Fire Still Burns (2007), Back to the Roots... Nevertheless Up to Date (2010) a EP F.T.W. – No Regrets (2014). Kapela koncertovala po Evropě a na velkých hardcore festivalech; na Festu Pod Parou 2009 vystoupila v Moravské Třebové.",
+  "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1997,
+      "nazev": "The Crushing Caspars",
+      "nosic": "EP"
+    },
+    {
+      "rok": 1998,
+      "nazev": "Provocation",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2001,
+      "nazev": "Full Flavour",
+      "nosic": null
+    },
+    {
+      "rok": 2004,
+      "nazev": "Baltic Sea for Life",
+      "nosic": null
+    },
+    {
+      "rok": 2007,
+      "nazev": "The Fire Still Burns",
+      "nosic": null
+    },
+    {
+      "rok": 2010,
+      "nazev": "Back to the Roots... Nevertheless Up to Date",
+      "nosic": null
+    },
+    {
+      "rok": 2014,
+      "nazev": "F.T.W. – No Regrets",
+      "nosic": "EP"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
+      "title": "Crushing Caspars – oficiální profil a historie",
+      "publisher": "M.A.D. Tourbooking",
+      "url": "https://mad-tourbooking.de/artist/crushingcaspars/",
+      "accessed_at": "2026-12-13",
+      "type": "booking_agency_band_profile",
+      "notes": "Uvádí německý hardcore z Rostocku, vznik v polovině 90. let, hudební vlivy a koncertní historii."
+    },
+    {
+      "id": "S2",
+      "title": "Crushing Caspars – historie a diskografie",
+      "publisher": "Wikipedia DE",
+      "url": "https://de.wikipedia.org/wiki/Crushing_Caspars",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_and_discography",
+      "notes": "Uvádí Rostock, založení 1995, hardcore/crossover, sestavy a diskografii 1997–2014."
+    },
+    {
+      "id": "S3",
+      "title": "Crushing Caspars – profil a diskografie",
+      "publisher": "Musik-Sammler.de",
+      "url": "https://www.musik-sammler.de/artist/crushing-caspars/",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_discography",
+      "notes": "Potvrzuje Rostock, německý hardcore punk/crossover a vydání Full Flavour (2001), Baltic Sea For Life (2004), The Fire Still Burns (2007), Back to the Roots (2010) a EP."
+    },
+    {
+      "id": "S4",
+      "title": "Crushing Caspars – koncertní historie",
+      "publisher": "POP FRONTAL",
+      "url": "https://www.popfrontal.de/konzerte-tour/crushing-caspars/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí původ v Německu a žánry punk, alternative a hardcore."
+    },
+    {
+      "id": "S5",
       "title": "Fest Pod Parou 2009 – lineup",
       "publisher": "Festivaly.eu",
       "url": "https://festivaly.eu/fest-pod-parou-2009",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 20.–22. 8. 2009 v areálu Na Liščí stezce, Moravská Třebová."
+      "notes": "Uvádí Crushing Caspars mezi účinkujícími ročníku 20.–22. 8. 2009."
     }
   ],
   "field_verification": {
@@ -36,36 +112,72 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -84,30 +196,262 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
       "source_ids": []
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     }
   }
 }
