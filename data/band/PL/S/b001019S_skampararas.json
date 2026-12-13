@@ -1,0 +1,153 @@
+{
+  "id": "b001019S",
+  "name": "Skampararas",
+  "genres": [
+    "ska",
+    "ska punk"
+  ],
+  "country": "PL",
+  "city": "Jastrzębie-Zdrój",
+  "urls": {
+    "web": "https://www.skampararas.pl/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Polská ska-punková kapela z Jastrzębie-Zdroje, založená v roce 1997. Její účast na koncertě !V.V.Ú. v Trenčíně 15. 3. 2025 uvádí oficiální koncertní archiv !V.V.Ú.; další zdroje potvrzují její polský původ a ska-punkové zaměření.",
+  "rok-od": 1997,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí účinkující na koncertech v letech 2019–2026, včetně společných vystoupení s Wosa, Prasákovým gaučem, Riot Chaos, Rizikovým pracovištěm, Myšlenkovým pochodem a Skassa Punka."
+    },
+    {
+      "id": "S2",
+      "title": "Skampararas – profil kapely",
+      "publisher": "Skatlas",
+      "url": "https://skatlas.org/en/groupe/skampararas/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí Polsko, Jastrzębie-Zdrój, aktivitu od roku 1997 a ska/ska-punk."
+    },
+    {
+      "id": "S3",
+      "title": "Skampararas – oficiální profil",
+      "publisher": "Jimmy Jazz Records",
+      "url": "https://www.jimmyjazz.pl/SKAMPARARAS-blog-pol-1266444698.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Potvrzuje polský původ a ska-punkové zaměření."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
