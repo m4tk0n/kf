@@ -1,0 +1,153 @@
+{
+  "id": "b000974P",
+  "name": "P.V.A.",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Plzeň",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/pva",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Plzeňská punkrocková kapela P.V.A. Vystoupila na akci Apokalypsa II v Radomyšli 29. 5. 2026, kde ji mezi účinkujícími uvádí koncertní archiv P.U.M. Profil Bandzone potvrzuje plzeňský původ a punkrockové zaměření. Dostupné zdroje uvádějí rozdílné roky vzniku (1992 a 1994), proto rok vzniku zatím není v profilu stanoven.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "P.U.M. – koncertní archiv 2026",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pum?at=gig&gy=2026",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí akci Apokalypsa II v Radomyšli 29. 5. 2026 a mezi účinkujícími P.V.A. a !V.V.Ú."
+    },
+    {
+      "id": "S2",
+      "title": "P.V.A. – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pva",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil identifikuje P.V.A. jako plzeňskou punk-rockovou kapelu a uvádí její sestavu i nahrávky."
+    },
+    {
+      "id": "S3",
+      "title": "P.V.A.",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/pva/pznkk/",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Profil označuje P.V.A. za českou punkovou skupinu a uvádí počátky v roce 1994; rok vzniku se liší od jiného biografického zdroje."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
