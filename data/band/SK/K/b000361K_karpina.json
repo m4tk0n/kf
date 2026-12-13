@@ -69,6 +69,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone lokalizuje Karpinu do Bratislavy a uvádí sestavu Peter Deák (zpěv/kytara), Peter Guláš (basa/vokály), Tomax Gabris a Viliam Štrba (kytary/vokály), Dr. Viktor (bicí). Tento seznam se liší od pozdější sestavy uvedené v Databáze slovenského punku; sestavy jsou ponechány jako časově odlišné zdrojové snapshoty, bez odvozování data změny."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island IV – 2005",
+      "publisher": "PunkGen",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "PunkGen uvádí Karpinu v pátečním programu Punk Islandu IV 22. 7. 2005."
     }
   ],
   "field_verification": {
@@ -110,7 +119,8 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -152,7 +162,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S4"
       ]
     },
     "/urls/web": {
