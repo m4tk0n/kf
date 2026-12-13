@@ -171,6 +171,17 @@ Zvlášť prověřit, zda je Petr Jurníček, o němž Mikroregion Kahan uvádí
 - Dosavadní katalogové podklady potvrzují `Dvě těla` a `Poměr` na albu `Podřezávání mladejch žil` a `Barová děvka` na téže nahrávce. Je nutné zjistit, zda `Těla` znamená `Dvě těla` a `Děvka` znamená `Barová děvka`, nebo jde o jiné zkrácené názvy/alternativní verze.
 - Předchozí tvrzení o účasti na kompilaci zůstává zatím jen pravděpodobnou stopou; tag PUNKWORLD není tracklist. Potřebujeme fotografii obalu/vložky, původní kazetu nebo úplný katalog Papagájova hlasatele.
 
+### Vyškovský Music Park – možná záměna s prodejnou hudebních nástrojů
+- Oficiální stránka firmy Music Park uvádí, že podnik vznikl jako maloobchodní prodejna hudebních nástrojů ve Vyškově v roce 1996 a od roku 2000 fungoval také jako velkoobchod a distributor. Aktuální adresa je Na Hraničkách 791/34a, Vyškov: https://www.music-park.cz/o-firme
+- Tento dohledaný Music Park je obchod/distributor hudebních nástrojů, nikoli doložený koncertní klub nebo sál. Nesmí se zaměnit s případným jiným místem stejného názvu. Uživatelova stopa z Discogs proto vyžaduje kontrolu přesného pole/kreditu a původního záznamu; zatím není důvod zakládat venue ani koncertní event.
+- Je možné, že záznam Discogs označuje firmu, značku, lokaci související s vybavením či nahráváním, nikoli veřejné koncertní místo. Bez konkrétního Discogs URL nelze rozhodnout.
+
+### Johnie Walker Studio, Brno – ověřená existence studia, ne vazba na Šílenou komtesu
+- Dobový časopis Metal Breath uvádí u dema Forgotten Silence `The Nameless Forever... The Last Remembrance` (1994) studio Johnie Walker Studio, Brno; kontakt kapely byl v Rosicích: https://metalbreath.cz/PDF/MB%2031.pdf#page=22
+- Metal Breath 3–4/1995 uvádí stejné studio u dema Monastery `Don't Trust Words`; kapela měla kontakt v Rosicích: https://metalbreath.cz/PDF/MB%2033.pdf#page=19
+- Discogs mirror / databázový záznam reedice Forgotten Silence uvádí Johnie Walker Studio jako místo nahrávání a mixu a Roberta Jančíka jako zvukového technika: https://readdork.com/album/forgotten-silence-the-nameless-forever-the-last-remembrance/pressing/1185057
+- Tyto prameny potvrzují, že studio Johnie Walker v Brně existovalo a bylo využíváno regionálními kapelami. Nepotvrzují, že tam Šílená komtesa nahrála `Podřezávání mladejch žil` v roce 1991, ani že Robert Jančík byl zvukařem této kazety. Je to však silný směr pro dohledání původního obalu / kreditu a osobních vazeb rosické scény.
+
 ### Discogs – co je třeba konkrétně dohledat
 - Uživatel uvádí Discogs jako zdroj pro katalogizaci kazet, údaje o studiu Roberta Jančíka / Johnie Walker, místo Kino Horník a Music Park Vyškov.
 - Při aktuálním vyhledávání nebyl nalezen konkrétní Discogs záznam, který by tyto údaje potvrdil. Je třeba vyhledat všechny varianty názvu interpreta i jednotlivé tituly a zkontrolovat sekce Notes, Credits, Recorded at, Mixed at, Companies, etc.
