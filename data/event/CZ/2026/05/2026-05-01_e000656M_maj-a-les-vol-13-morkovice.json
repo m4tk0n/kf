@@ -41,7 +41,8 @@
     "b001285M",
     "b001286R",
     "b001287B",
-    "b001288T"
+    "b001288T",
+    "b001289Y"
   ],
   "tour_id": null,
   "time_start": "16:00",
@@ -144,6 +145,15 @@
       "accessed_at": "2026-12-13",
       "type": "artist_profile",
       "notes": "Uvádí Drumbreakerz jako český DJ kolektiv a účast na Máj a Les vol. 13."
+    },
+    {
+      "id": "S12",
+      "title": "YellowHills Crew – archiv účasti na Máj a Les vol. 13",
+      "publisher": "DNB CZ EVENTS",
+      "url": "https://dnbczevents.cz/artist/1405",
+      "accessed_at": "2026-12-13",
+      "type": "event_archive",
+      "notes": "Archiv vystoupení LU:ST uvádí účast na Máj a Les vol. 13 dne 2. 5. 2026 a zmiňuje YellowHills Crew v programu druhé stage."
     }
   ],
   "date_claims": [
@@ -178,7 +188,7 @@
       "notes": "Datum se objevuje pouze v záhlaví některých agregátorů; text pořadatele i Darkzin uvádějí 1.–2. 5., proto není zahrnuto do hlavního intervalu."
     }
   ],
-  "notes": "Hlavní line-up uvádí 15 položek. V katalogu je nyní propojeno 15 identifikovaných účinkujících; společný billing „Cocoman + Wilda Panda“ je rozdělen na dva samostatné profily (Cocoman b001236C a Wilda Panda aka W23 b001255W). Položka „Galea“ zůstává bez ID, protože nebyla bezpečně identifikována. Další stage zahrnovala DJs a další elektronické interprety: Lucasch, Vyrys, Stereo DJs, Czida, Jorge Horacio + Gerendash, Kass, Drumbreakerz, Jungling Jay, Sunchez, Kik, Vyos, LU:ST, PE3X & MOLA, Matuch, Rocksteady & Beatboob a Tilac. Venue: Areál sokolovny Morkovice, Sokolská 410, Morkovice-Slížany. Darkzin pro stejné datum uvádí označení Cihelna Morkovice, Nádražní 150; toto místo zatím nelze bezpečně ztotožnit s areálem sokolovny, proto je rozpor zachován. Ticketing/aggregator uvádí start 16:00, Darkzin uvádí 18:00; čas začátku programu je sporný. Doplněna Galea a kompletní sestava druhé stage podle SMS Ticket a Darkzin: Lucasch, Vyrys, Stereo DJs, Czida, Jorge Horacio, Gerendash, Kass, Drumbreakerz, Jungling Jay, Sunchez, Kik, Vyos, LU:ST, PE3X, MOLA, Matuch, Rocksteady, Beatboob a Tilac. U všech 20 nových profilů je zachováno pouze to, co zdroje dokládají; u neidentifikovaných DJ aliasů zůstává země, město a žánr nevyplněn. DNB CZ EVENTS uvádí pro 2. 5. sestavu „Roxtedy & Beatboob“, zatímco pořadatelský SMS Ticket píše „Rocksteady & Beatboob“; Rocksteady a Roxtedy proto zatím nejsou sloučeni.",
+  "notes": "Hlavní line-up uvádí 15 položek. V katalogu je nyní propojeno 15 identifikovaných účinkujících; společný billing „Cocoman + Wilda Panda“ je rozdělen na dva samostatné profily (Cocoman b001236C a Wilda Panda aka W23 b001255W). Položka „Galea“ zůstává bez ID, protože nebyla bezpečně identifikována. Další stage zahrnovala DJs a další elektronické interprety: Lucasch, Vyrys, Stereo DJs, Czida, Jorge Horacio + Gerendash, Kass, Drumbreakerz, Jungling Jay, Sunchez, Kik, Vyos, LU:ST, PE3X & MOLA, Matuch, Rocksteady & Beatboob a Tilac. Venue: Areál sokolovny Morkovice, Sokolská 410, Morkovice-Slížany. Darkzin pro stejné datum uvádí označení Cihelna Morkovice, Nádražní 150; toto místo zatím nelze bezpečně ztotožnit s areálem sokolovny, proto je rozpor zachován. Ticketing/aggregator uvádí start 16:00, Darkzin uvádí 18:00; čas začátku programu je sporný. Doplněna Galea a kompletní sestava druhé stage podle SMS Ticket a Darkzin: Lucasch, Vyrys, Stereo DJs, Czida, Jorge Horacio, Gerendash, Kass, Drumbreakerz, Jungling Jay, Sunchez, Kik, Vyos, LU:ST, PE3X, MOLA, Matuch, Rocksteady, Beatboob a Tilac. U všech 20 nových profilů je zachováno pouze to, co zdroje dokládají; u neidentifikovaných DJ aliasů zůstává země, město a žánr nevyplněn. DNB CZ EVENTS uvádí pro 2. 5. sestavu „Roxtedy & Beatboob“, zatímco pořadatelský SMS Ticket píše „Rocksteady & Beatboob“; Rocksteady a Roxtedy proto zatím nejsou sloučeni. DNB CZ EVENTS navíc uvádí YellowHills Crew jako součást druhé stage; doplněn samostatný profil kolektivu b001289Y.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -246,7 +256,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S12"
       ]
     },
     "/tour_id": {
@@ -280,7 +291,8 @@
         "S8",
         "S9",
         "S10",
-        "S11"
+        "S11",
+        "S12"
       ]
     },
     "/sources/0": {
@@ -1420,6 +1432,60 @@
       "verified": true,
       "source_ids": [
         "S11"
+      ]
+    },
+    "/band_ids/35": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/id": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/title": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/url": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/type": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/notes": {
+      "verified": true,
+      "source_ids": [
+        "S12"
       ]
     }
   }
