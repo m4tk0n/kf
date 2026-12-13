@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Německá melodická Deutschpunková kapela Bumper ze Schkopau. Punk-shop charakterizuje její album Monster (2008) jako melodický Deutschpunk a označuje členy kapely za „Schkopauer Jungs“. PUNKGEN uvádí Bumper v pátečním programu Punk Islandu V v Dobrohošti v červenci 2006; koncertní archiv PunkFloid následně uvádí Bumper (Německo) na koncertě v Jihlavě 2. 2. 2007. Rok vzniku, sestava a další diskografie zatím nejsou ověřeny.",
+  "description": "Německá melodická Deutschpunková kapela Bumper ze Schkopau. Punk-shop charakterizuje její album Monster (2008) jako melodický Deutschpunk a označuje členy kapely za „Schkopauer Jungs“. PUNKGEN uvádí Bumper v pátečním programu Punk Islandu V v Dobrohošti v červenci 2006; koncertní archiv PunkFloid následně uvádí Bumper (Německo) na koncertě v Jihlavě 2. 2. 2007. Rok vzniku, sestava a další diskografie zatím nejsou ověřeny. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "diskografie": [
     {
       "title": "Monster",
@@ -50,6 +50,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Archiv koncertů uvádí 2. 2. 2007 v Jihlavě Bumper (Německo) společně s Konflikt, Falešný obvinění a Punk Floid."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -116,7 +125,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2006_PG"
       ]
     },
     "/diskografie": {
@@ -135,7 +145,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2006_PG"
       ]
     },
     "/diskografie/0": {
@@ -284,6 +295,38 @@
     },
     "/rok-do": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
       "source_ids": []
     }
   },
