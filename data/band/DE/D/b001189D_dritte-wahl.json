@@ -9,9 +9,7 @@
     "political punk",
     "crossover"
   ],
-  "rok_od": 1986,
   "prvni_koncert": null,
-  "rok_do": null,
   "urls": {
     "web": "https://www.drittewahl.de/",
     "bandzone": null,
@@ -193,13 +191,6 @@
         "S1",
         "S2",
         "S4"
-      ]
-    },
-    "/rok_od": {
-      "verified": true,
-      "source_ids": [
-        "S2",
-        "S3"
       ]
     },
     "/prvni_koncert": {
@@ -543,10 +534,6 @@
         "S4"
       ]
     },
-    "/rok_do": {
-      "verified": false,
-      "source_ids": []
-    },
     "/sources/0": {
       "verified": true,
       "source_ids": []
@@ -842,6 +829,19 @@
       "source_ids": [
         "S3"
       ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
     }
-  }
+  },
+  "rok-od": 1986,
+  "rok-do": null
 }
