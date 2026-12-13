@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punkrocková kapela založená v roce 1992. V rané sestavě byli bubeník Aleš a kytarista Radek; kapela se později posunula k pop punku. Její koncertní účast 13. 9. 2002 v Brně uvádí archiv Totálního nasazení.",
+  "description": "Pražská punkrocková kapela založená v roce 1992. V rané sestavě byli bubeník Aleš a kytarista Radek; kapela se později posunula k pop punku. Její koncertní účast 13. 9. 2002 v Brně uvádí archiv Totálního nasazení. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
   "rok-od": 1992,
   "rok-do": null,
   "prvni koncert": null,
@@ -93,6 +93,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Uvádí Jaksi Taksi mezi účinkujícími 13. 9. 2002 v Brně na Fan Favorit."
+    },
+    {
+      "id": "S4",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Finální festivalový archiv uvádí účast Jaksi Taksi na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
     }
   ],
   "field_verification": {
@@ -144,7 +153,62 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
