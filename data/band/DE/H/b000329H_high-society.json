@@ -1,49 +1,117 @@
 {
   "id": "b000329H",
   "name": "High Society",
-  "genres": [],
+  "genres": [
+    "street punk",
+    "Oi!",
+    "punk rock",
+    "hardcore punk"
+  ],
   "country": "DE",
-  "city": null,
+  "city": "Dresden",
   "urls": {
-    "web": null,
+    "web": "https://www.highsociety-punkrock.de/",
     "bandzone": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/HighSociety44",
     "spotify": null
   },
-  "description": "Kapela doložená na plakátu XII. Punk Fest 24. 2. 2018 v Hale Bodus v Havlíčkově Brodě. Další biografické údaje, sestava a diskografie zatím nejsou ověřeny.",
+  "description": "Německá streetpunková a Oi! kapela z Drážďan. Hraje rychlý, melodický punk rock s výraznými singalong refrény; její hudební kořeny navazují na americký street punk a německou punkovou scénu. První EP Burning Streets vyšlo v roce 2012 u Contra Records, následovalo promo CD (2013), split EP For the European Working Class s Oldfashioned Ideas (2014), promo Fear or Freedom (2017), stejnojmenné album (2018) a album Ignorance (2023). V roce 2018 vystoupila na XII. Punk Festu v Havlíčkově Brodě.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
-  "sources": [
+  "diskografie": [
     {
-      "id": "S77",
-      "title": "PUNKGEN – koncerty 2018; XII. Punk Fest – plakát",
-      "publisher": "PUNKGEN",
-      "url": "https://punkgen.sk/koncerty.php?year=2018",
-      "accessed_at": "2026-12-09",
-      "type": "concert_archive",
-      "notes": "Plakát XII. Punk Fest uvádí kapelu High Society."
+      "rok": 2012,
+      "nazev": "Burning Streets",
+      "nosic": "7-inch EP"
     },
     {
+      "rok": 2013,
+      "nazev": "Promo-CD 2013",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2014,
+      "nazev": "For the European Working Class (with Oldfashioned Ideas)",
+      "nosic": "split EP"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Fear or Freedom – Promo",
+      "nosic": "promo"
+    },
+    {
+      "rok": 2018,
+      "nazev": "Fear or Freedom",
+      "nosic": "LP"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Ignorance",
+      "nosic": "LP"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Ignorance – 4 Songs Promo",
+      "nosic": "promo"
+    }
+  ],
+  "sources": [
+    {
       "id": "S1",
-      "title": "PUNKGEN – koncerty 2018",
-      "publisher": "PUNKGEN",
-      "url": "https://punkgen.sk/koncerty.php?year=2018",
-      "accessed_at": "2026-12-12",
-      "type": "concert_archive",
-      "notes": "PUNKGEN u XII. Punk Festu 24. 2. 2018 uvádí HIGH SOCIETY (Nemecko)."
+      "title": "High Society – oficiální Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://highsociety44.bandcamp.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Oficiální profil uvádí Dresden, Germany a kompletní diskografii od EP Burning Streets (2012) přes promo a split vydání až po Ignorance (2023)."
     },
     {
       "id": "S2",
-      "title": "PUNKGEN – koncerty 2019",
+      "title": "High Society – oficiální booking profil",
+      "publisher": "Pogorausch Concerts",
+      "url": "https://www.pogorausch-concerts.de/band-booking-tours/high-society/",
+      "accessed_at": "2026-12-13",
+      "type": "booking_agency_band_profile",
+      "notes": "Potvrzuje Drážďany v Německu, rychlý melodický punk rock, první EP Burning Streets (2012) a dva split EP projekty."
+    },
+    {
+      "id": "S3",
+      "title": "High Society – promo CD 2013",
+      "publisher": "Bandcamp",
+      "url": "https://highsociety44.bandcamp.com/album/promo-cd-2013",
+      "accessed_at": "2026-12-13",
+      "type": "official_release",
+      "notes": "Uvádí vydání 1. 6. 2013 a potvrzuje připravované splity s Oldfashioned Ideas a Cheap Stuff."
+    },
+    {
+      "id": "S4",
+      "title": "High Society – Fear or Freedom",
+      "publisher": "Bandcamp",
+      "url": "https://highsociety44.bandcamp.com/album/fear-or-freedom-full-album-12",
+      "accessed_at": "2026-12-13",
+      "type": "official_release",
+      "notes": "Potvrzuje album Fear or Freedom vydané 1. 2. 2018."
+    },
+    {
+      "id": "S5",
+      "title": "High Society – Ignorance",
+      "publisher": "Bandcamp",
+      "url": "https://highsociety44.bandcamp.com/album/ignorance-full-album",
+      "accessed_at": "2026-12-13",
+      "type": "official_release",
+      "notes": "Potvrzuje album Ignorance vydané 16. 11. 2023."
+    },
+    {
+      "id": "S6",
+      "title": "XII. Punk Fest – koncertní plakát",
       "publisher": "PUNKGEN",
-      "url": "https://punkgen.sk/koncerty.php?year=2019",
-      "accessed_at": "2026-12-12",
-      "type": "concert_archive",
-      "notes": "PUNKGEN 30. 3. 2019 v Havlíčkově Brodě znovu označuje HIGH SOCIETY jako německou kapelu (Nemecko)."
+      "url": "https://punkgen.sk/plagaty/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_poster",
+      "notes": "Uvádí High Society v programu XII. Punk Festu 24. 2. 2018 v Havlíčkově Brodě."
     }
   ],
   "field_verification": {
@@ -54,32 +122,67 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S77"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S77"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -103,15 +206,286 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
         "S2",
-        "S77"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     }
   }
