@@ -18,7 +18,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Německá punkrocková kapela z Rostocku, založená v roce 1986. První koncert odehrála v roce 1988; prameny se tedy liší v tom, zda jako rok vzniku uvádějí založení kapely (1986), nebo první vystoupení (1988). V rané sestavě hráli Marko „Busch'n“ Busch (zpěv), Toralf „Holm“ Bornhöft (baskytara), Gunnar Schröder (kytara) a Jörn „Krel“ Schröder (bicí). Po odchodu Bornhöfta v roce 1991 převzal baskytaru Busch'n a kapela pokračovala jako trio. Busch'n zemřel v lednu 2005; kapela pokračovala se Stefanem Ladwigem na baskytaře. Dritte Wahl je doložena na Punk Islandu v Dobrohošti dne 19. 7. 2003.",
+  "description": "Německá punkrocková kapela z Rostocku, založená v roce 1986. První koncert odehrála v roce 1988; prameny se tedy liší v tom, zda jako rok vzniku uvádějí založení kapely (1986), nebo první vystoupení (1988). V rané sestavě hráli Marko „Busch'n“ Busch (zpěv), Toralf „Holm“ Bornhöft (baskytara), Gunnar Schröder (kytara) a Jörn „Krel“ Schröder (bicí). Po odchodu Bornhöfta v roce 1991 převzal baskytaru Busch'n a kapela pokračovala jako trio. Busch'n zemřel v lednu 2005; kapela pokračovala se Stefanem Ladwigem na baskytaře. Dritte Wahl je doložena na Punk Islandu v Dobrohošti dne 19. 7. 2003. Poznámka k dataci: fotoarchiv PUNKGEN označuje Punk Island II datem 25. 7. 2003, zatímco předfestivalová zpráva uvádí 18.–19. 7. a koncertní archivy evidují vystoupení 19. 7.; rozpor v datu ročníku zůstává nevyřešen.",
   "diskografie": [
     {
       "title": "Raff dich auf",
@@ -144,6 +144,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Stránka koncertního záznamu Dritte Wahl z 3. 7. 2005 uvádí v gig timeline předchozí vystoupení na Punk Islandu 19. 7. 2003 v Trnavském kraji na Slovensku."
+    },
+    {
+      "id": "PI2003_PG_FOTO",
+      "title": "Punk Island II – fotoarchiv",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/fotky.php?year=2003",
+      "accessed_at": "2026-12-13",
+      "type": "festival_photo_archive",
+      "notes": "Fotoarchiv PUNKGEN označuje sérii fotografií Punk Island II datem 25. 7. 2003. To se rozchází s předfestivalovou zprávou Vasárnap (18.–19. 7. 2003) a koncertními archivy setlist.fm/Totální nasazení (19. 7. 2003); datum ročníku proto zůstává pramenně rozporné."
     }
   ],
   "field_verification": {
@@ -225,7 +234,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2003_PG_FOTO"
       ]
     },
     "/diskografie": {
@@ -248,7 +258,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2003_PG_FOTO"
       ]
     },
     "/diskografie/0": {
