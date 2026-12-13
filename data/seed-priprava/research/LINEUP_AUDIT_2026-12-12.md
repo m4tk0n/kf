@@ -999,3 +999,9 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - N.V.Ú. vystoupila podle programu v 19:00–19:50. Festivaly.eu/setlist.fm i Atlas Česka přiřazují N.V.Ú. k 29. 7.; oficiální pořadatel připomíná její 20. vystoupení na 20. ročníku.
 - Vytvořeny profily chybějících zahraničních kapel: Blatoidea (`b001292B`), Pestpocken (`b001293P`), Dummy Toys (`b001294D`) a Call the Cops (`b001295C`). Všechny nové profily byly zařazeny do band indexů. Ostatní účinkující jsou propojeni s existujícími profily.
 - Dva poslední sloty denního programu (Dummy Toys 00:00–00:50 a Call the Cops 01:05–01:50) následují po půlnoci a kalendářně spadají na 30. 7.; ponechány v denním programu 29. 7. podle zdroje Atlas Česka.
+
+
+### Další koncerty N.V.Ú. nalezené v gigografii za rok 2023
+- `e000693Z`: Znouzectnost + N.V.Ú., Divadelní klub Polička, 10. 3. 2023, 20:30. Dva účinkující propojeni, venue `v000267D` doplněno o koncertní referenci.
+- `e000694Z`: Znouzectnost + N.V.Ú., Melodka Brno, 7. 4. 2023, 20:00. Dva účinkující propojeni, venue `v000136M` doplněno o koncertní referenci.
+- `e000695K`: Konflikt + N.V.Ú. + Hrubý domácí produkt, Cross Club Praha, 6. 10. 2023. Vytvořen profil venue `v000280C` a propojeny všechny tři existující profily účinkujících.
