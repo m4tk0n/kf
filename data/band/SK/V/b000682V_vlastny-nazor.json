@@ -1,22 +1,67 @@
 {
   "id": "b000682V",
   "name": "Vlastný názor",
-  "genres": [],
+  "genres": [
+    "punk",
+    "ska punk",
+    "punk rock"
+  ],
   "country": "SK",
-  "city": null,
+  "city": "Tisovec",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina uvedená mezi účinkujícími festivalu Urpín Fest 2017 v Banské Bystrici. Další údaje o městě původu, žánru, sestavě a diskografii nejsou z použitého programu doloženy.",
+  "description": "Slovenská punk-ska kapela Vlastný Názor z Tisovce v Banskobystrickém kraji. Bandzone ji řadí k punk-ska a uvádí autorské skladby s výrazně protestními texty. V rozhovoru z roku 2014 členové popisují personální vývoj: v roce 2011 přišel kytarista a zpěvák Marcelkoo, v roce 2014 kapela nahrávala skladby H.A.S.B.A., Off Road a Zmeškaj svoj vlak a v roce 2015 připravovala debutové CD. Vydané skladby zahrnují ewooo (2012), Spanilá jazda Rock&Rollu (2013), Zmeškaj svoj !!! VLAK !!! a H.A.S.B.A (2014), Môj život, Ešte som sa neoženil, Elektrika a Partyzani (2017).",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2012,
+      "nazev": "ewooo",
+      "nosic": "single"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Spanilá jazda Rock&Rollu",
+      "nosic": "single"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Zmeškaj svoj !!! VLAK !!!",
+      "nosic": "single"
+    },
+    {
+      "rok": 2014,
+      "nazev": "H.A.S.B.A",
+      "nosic": "single"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Môj život",
+      "nosic": "single"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Ešte som sa neoženil",
+      "nosic": "single"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Elektrika",
+      "nosic": "single"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Partyzani",
+      "nosic": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +71,24 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Kapela je uvedena v přehledu účinkujících Urpín Festu 2017 v Banské Bystrici."
+    },
+    {
+      "id": "S2",
+      "title": "Vlastný Názor – oficiální Bandzone profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/vlastnynazor",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí Tisovec, punk-ska styl a singly z let 2011–2017."
+    },
+    {
+      "id": "S3",
+      "title": "Vlastný Názor – rozhovor o historii a sestavě",
+      "publisher": "DWD.cz",
+      "url": "https://www.dwd.cz/article/kapela-vlastny-nazor-zhana-koncerty",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Rozhovor uvádí personální změny v roce 2011, nahrávání H.A.S.B.A. a Off Road v roce 2014 a přípravu debutového CD v roce 2015."
     }
   ],
   "field_verification": {
@@ -40,16 +103,28 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -58,7 +133,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -82,13 +159,19 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls/web": {
@@ -106,6 +189,198 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     }
   }
 }
