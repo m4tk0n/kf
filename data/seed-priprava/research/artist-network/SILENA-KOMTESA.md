@@ -84,7 +84,7 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 
 ### Regionální a žánrové vodítka
 - Bandzone uvádí podobné interprety T.D.O. Punk (Znojmo), Terč společnosti (Znojmo), Skunk Punk (Petrovice), Resurgo (Brno), Lži (Brno) a Rozruch! (Znojmo). Jde o algoritmické/systémové doporučení podobných interpretů, nikoli o důkaz společných koncertů. Používat pouze jako vyhledávací vodítko.
-- ProjektPunk.cz zařazuje název Šílená komtesa do oddílu Rock a folk; je třeba získat samotné heslo nebo knižní/PDF text, pokud existuje.
+- ProjektPunk.cz zařazuje název Šílená komtesa do oddílu Rock a folk. Knižní PDF autora Ladislava Ašenbrenera (2021) má 1823 stran; oddíl Rock a folk začíná na straně 1699. PDF je veřejně nabízeno ke stažení, ale jeho přímé načtení přes dostupný webový nástroj selhalo: https://www.projektpunk.cz/kniha. Autor na stránce uvádí veřejný kontakt troomar@gmail.com. Priorita: získat text hesla a ověřit, zda se vztahuje k rosické kapele.
 - Bandzone současný výpis koncertů kapely neposkytl žádný ověřitelný koncert. Negativní výsledek neprokazuje, že kapela nikdy nehrála.
 
 ## Dosavadní negativní ověření
