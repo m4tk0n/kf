@@ -17,7 +17,7 @@
     "facebook": null,
     "spotify": "https://maltschicksmolodoi.bandcamp.com/"
   },
-  "description": "Rakouská streetpunková a hardcorepunková kapela z Vídně, založená v roce 1998. Její zvuk navazuje na chaospunk, syrový skandinávský hardcore 80. let a americký street punk 90. let. Kapela byla aktivní s přestávkami až do roku 2019; mezi jejími nahrávkami jsou EP K.u.K Punx (2001) a další tituly Momento Mori a Tot In Wien. Ticketportal zařadil Maltschicks Molodoi mezi zahraniční účinkující Punk Islandu vol. 6 v roce 2007, avšak kapela není uvedena v dochovaném časovém rozpisu Punk Portálu; proto je účast zaznamenána jako oznámení v širším festivalovém line-upu, nikoli jako potvrzené odehrané vystoupení.",
+  "description": "Rakouská streetpunková a hardcorepunková kapela z Vídně, založená v roce 1998. Její zvuk navazuje na chaospunk, syrový skandinávský hardcore 80. let a americký street punk 90. let. Kapela byla aktivní s přestávkami až do roku 2019; mezi jejími nahrávkami jsou EP K.u.K Punx (2001) a další tituly Momento Mori a Tot In Wien. Ticketportal zařadil Maltschicks Molodoi mezi zahraniční účinkující Punk Islandu vol. 6 v roce 2007, avšak kapela není uvedena v dochovaném časovém rozpisu Punk Portálu; proto je účast zaznamenána jako oznámení v širším festivalovém line-upu, nikoli jako potvrzené odehrané vystoupení. Punk Portál navíc dokládá koncertní činnost kapely pod variantou zápisu „Maltschik's Molodoi“ v Budapešti (18. 12. 2004) a ve Vídni (5. 3. 2005).",
   "diskografie": [
     {
       "title": "K.u.K Punx",
@@ -62,6 +62,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_announcement",
       "notes": "Ticketportal uvádí Maltschicks Molodoi (A) mezi zahraničními interprety Punk Islandu vol. 6, 20.–21. 7. 2007; kapela není v časovém rozpisu Punk Portálu."
+    },
+    {
+      "id": "S5",
+      "title": "Punk Portál – Maltschik's Molodoi concert listing",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/concerts.php?show=old",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Archiv koncertů uvádí Maltschik's Molodoi (A) na koncertě III. Punk-ska Christmas dne 18. 12. 2004 v Music Factory Clubu v Budapešti a znovu 5. 3. 2005 v klubu Konkav ve Vídni. Jde o doloženou variantu zápisu názvu."
     }
   ],
   "field_verification": {
@@ -141,7 +150,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/diskografie": {
@@ -161,7 +171,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/diskografie/0": {
@@ -345,6 +356,38 @@
       "source_ids": []
     },
     "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
       "verified": true,
       "source_ids": []
     }
