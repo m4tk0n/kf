@@ -1,0 +1,468 @@
+{
+  "id": "b001188F",
+  "name": "Frustkiller",
+  "country": "DE",
+  "city": "Region Hannover",
+  "genres": [
+    "Deutschpunk",
+    "punk rock",
+    "melodic hardcore",
+    "ska punk"
+  ],
+  "rok_od": 1996,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá punkrocková kapela Frustkiller z oblasti Hannoveru. Vznikla v létě 1996 jako trio Raffael, Stefan a Marcel; jiné dobové biografické profily uvádějí konec roku 1997, takže přesné datum založení zůstává rozporné. Po odchodu původního bubeníka Stefana nastoupil Tobias a kolem roku 2000 se sestava rozšířila o druhého kytaristu Martina. Kapela svůj styl popisuje jako energický, progresivní punk rock s německými texty a vlivy melodic-core a ska. Vydala demo (1998), Die Bagger kommen… (1999), Das Grauen (2002), Serum (2005) a Treibgut (2017). Frustkiller je uvedena v dobovém reportu z Punk Islandu I v Dobrohošti v červenci 2002.",
+  "diskografie": [
+    {
+      "title": "Demo",
+      "year": 1998,
+      "type": "demo"
+    },
+    {
+      "title": "Die Bagger kommen…",
+      "year": 1999,
+      "type": "album"
+    },
+    {
+      "title": "Das Grauen",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Serum",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Treibgut",
+      "year": 2017,
+      "type": "album"
+    }
+  ],
+  "members": [
+    {
+      "name": "Marcel",
+      "role": "zpěv, kytara"
+    },
+    {
+      "name": "Martin",
+      "role": "kytara"
+    },
+    {
+      "name": "Raffael",
+      "role": "baskytara"
+    },
+    {
+      "name": "Tobias",
+      "role": "bicí"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Frustkiller – band profile and discography",
+      "publisher": "Pressure Magazine",
+      "url": "https://www.pressure-magazine.de/bandprofil/frustkiller-5628/",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí vznik koncem roku 1997, region Hannover, německý punk rock s vlivy melodic-core a ska, současnou sestavu Marcel, Tobias, Martin, Raffael a diskografii 1998–2017."
+    },
+    {
+      "id": "S2",
+      "title": "Frustkiller – 20 Jahre und kein Ende in Sicht",
+      "publisher": "Blueprint Fanzine",
+      "url": "https://blueprint-fanzine.de/frustkiller-20-jahre-und-kein-ende-in-sicht/",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Rozhovor z 27. 2. 2017 uvádí založení v létě 1996, původní trio Raffael, Stefan, Marcel, odchod Stefana a příchod Tobiase a Martina kolem roku 2000."
+    },
+    {
+      "id": "S3",
+      "title": "Frustkiller – biography and discography",
+      "publisher": "Pressure Magazine",
+      "url": "https://www.pressure-magazine.de/bandprofil/69-bandprofil-5628/",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Starší profil uvádí vznik na konci roku 1997, členy Marcel, Tobias, Martin, Raffael a alba Die Bagger kommen… (1999), Das Grauen (2002) a demo (1998)."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island – 2002 festival report",
+      "publisher": "Új Szó",
+      "url": "https://ujszo.com/kultura/kinek-kell-ma-egy-sziget",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Dobový report z 26. 7. 2002 výslovně jmenuje Frustkiller mezi kapelami, jejichž fanoušci tvořili sobotní publikum prvního Punk Islandu v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
