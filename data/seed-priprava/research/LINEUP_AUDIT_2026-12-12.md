@@ -891,3 +891,33 @@ U eventů `e000266K`–`e000270K`, `e000272K`–`e000273K` a `e000275K`–`e0002
 
 - Ověřen kompletní lineup Hasiaci prístroj, Sitňan a ŠHT podle PUNKGEN a oficiálního archivu ŠHT. Event je zastávkou Uhaste smäd tour 2005 (t000005U).
 - Založen venue profil v000254D „Dom kultúry Liptovský Mikuláš“, adresa Hollého 4 podle oficiálního webu a města. Event označen ok.
+
+
+## Rekurzivní rozšíření sítě N.V.Ú. – 13. 12. 2026
+
+Výchozí kapela: N.V.Ú. (b000134N, CZ). Rozšíření vychází z jejích dohledaných koncertů a pokračuje přes účinkující na těchto akcích. Jde o průběžný audit, nikoli tvrzení, že už byla uzavřena celá rekurzivní síť.
+
+### Zkontrolované větve a opravené event vazby
+- Přímé eventy N.V.Ú. z let 1993–2024: zkontrolovány záznamy v ČR i na Slovensku; lineupy použity jako vstupní hrany do dalších větví.
+- e000220F Fest Pod Parou 2009: doplněny/obohaceny profily zahraničních i českých účinkujících. Neidentifikované „SAS“ bylo odebráno z band_ids a ponecháno jako otevřená identita v poznámce; bez důkazu nebylo sloučeno s českou kapelou S.A.S. z Nýřan.
+- e000345E Underground Fest V (20.–21. 6. 2008, Martin): doplněny profily Ska2tonics, The Riot, V.A.P., Heebie Jeebies, Seven Crowns, Pandemia Sistema, Demarche, Vec Verejná, KSS, Škandál, Forent, Výpadok Prúdu, How?No!Cuc a Nebezpečie Pádu. „FAST FOOD“ bylo bezpečně propojeno na existující kanonický profil Fast Food Orchestra (b001112F), nikoli vytvořeno jako duplicitní entita.
+- e000418B Podlavice 2008: doplněno S.R.O. (b001122S). „PPS“ zůstává identitně nevyřešeno; bez doložené identity nemá band ID.
+- e000395E Underground Fest 2006, Martin: doplněna Kali-Yuga (b000383K) a normalizovány country kódy u existujících profilů.
+- e000331E Punkový Rej č. 3 (11. 12. 2004): propojeno 14 dohledaných kapelních profilů; lineup ověřen dobovým oznámením a retrospektivním archivem Punk Floid.
+- e000585D Brněnecfest XIV 2013: doplněny a rozšířeny profily Inseminační stanice, VHS, Driák a Achtung; lineup obsahuje 19 kapel.
+- e000233X XII. Punk Fest 2018: rozšířeny profily High Society, Purgen a další propojené kapely; doplněny související profily RV-4 a další.
+- e000235P Punkáči deťom 2022: doplněny profily The Bones, Booze & Glory, Mad Sin, The Boys, The Hellfreaks, Stará Puška, Tragedis, Uhol Dopadu a Bez Šance; rozšířeny profily V.V.Ú., Empty Hall of Fame, Fyasco, Parketový lev a P.U.M. „Oi Oi Piratoi“ a „Tribute to Freedom“ zůstávají neidentifikované; jejich chybné placeholder profily a neověřené vazby byly odstraněny, jména zůstala v poznámce eventu.
+- e000428P Punkáči deťom 2012: doplněna chybějící vazba na Zhoda Náhod (b000289Z).
+
+### Nové a rozšířené profily
+- Nové profily byly ukládány pouze do data/band/{ISO2}/{písmeno}/{id}_{slug}.json; odpovídající rejstříky data/index/indexb_{ISO2}_{písmeno}.json byly aktualizovány.
+- Založené profily v této dávce mimo jiné: Ilegality, S.R.O., Kali-Yuga, Existence Nové Doby, Jo!SKA, Lost Generation, SS-Kaliert, The Bones, Booze & Glory, Mad Sin, The Boys, The Hellfreaks, Stará Puška, Tragedis, Bez Šance, Ska2tonics, The Riot, V.A.P., Heebie Jeebies, Seven Crowns, Pandemia Sistema, Demarche, Vec Verejná, KSS, Škandál, Forent, Výpadok Prúdu, How?No!Cuc, Nebezpečie Pádu a Uhol Dopadu.
+- Rozšířené profily mimo jiné: Prawda, Leniwiec, Benjaming Band, Konec konců, Paragraf 219, Punkreas, Speichelbroiss, Vyčůrat a spát, Werglův Pjos, Oranžovej vykřičník, Gauneři, Crushing Caspars, Falešný Obvinění, Inseminační stanice, VHS, Driák, Purgen, High Society, Just Wär, Promile, Queens of Everything, Zeměžluč, Vision Days, P.U.M., Fast Food Orchestra, The Rabble, Skarface a The Damned.
+- U každého nového či aktualizovaného profilu byly doplněny zdroje a field_verification; kde údaj není doložen, zůstává null/prázdný nebo je výslovně označen jako neověřený. Názvy s nevyřešenou identitou nebyly násilně slučovány s podobně pojmenovanými kapelami.
+- V této dávce nebyl vytvořen žádný soubor v data/band/XX/.
+
+### Otevřené identity a další postup
+- „SAS“ na Festu Pod Parou 2009 – nelze bezpečně ztotožnit s existujícím S.A.S. z Nýřan.
+- „PPS“ na koncertě v KD Podlavice 2008 – chybí nezávislá identifikace kapely.
+- „Oi Oi Piratoi“ a „Tribute to Freedom“ na Punkáči deťom 2022 – chybí nezávislá identifikace, země a profil.
+- Pokračovat v rekurzivním procházení koncertních historií účinkujících, přednostně kapel, u nichž katalog obsahuje více koncertů nebo archivní seznamy dalších společných akcí. U každé další akce kontrolovat úplnost line-upu, existenci profilů, správnou zemi a vazby v band_ids; neověřené identity ponechávat otevřené místo domýšlení.
