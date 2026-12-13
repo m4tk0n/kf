@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Mostecká česká punková kapela založená v roce 1995. Původní sestavu tvořili Zvíře (kytara), Kouba (baskytara), Pisky (bicí) a Filda (zpěv); Kouba byl později nahrazen Peprníkem (Pepr). Po personálních a organizačních problémech a odchodu Peprníka se kapela v srpnu 1998 rozpadla. V roce 2003 obnovila činnost pro koncertní turné, při němž za Piskyho nastoupil Šípus; po turné byl oznámen konec, přesto se kapela ještě příležitostně objevila na pódiu v letech 2005 a 2006. V roce 2015 se vrátila v původní sestavě, odehrála další koncerty a vydala CD Petroleus Mostensis, které znovu zpracovalo starší demosnímky a raritní skladby. Bandzone uvádí ukončení činnosti v roce 2022. Malomocnost prázdnoty je samostatná kapela; její personální a historická návaznost na Spínací špendlík neznamená totožnost obou projektů. Kapela byla uvedena v plánovaném line-upu Bastardfestu vol. VI v Kladně 22. 1. 2022; akce byla zrušena.",
+  "description": "Mostecká česká punková kapela založená v roce 1995. Původní sestavu tvořili Zvíře (kytara), Kouba (baskytara), Pisky (bicí) a Filda (zpěv); Kouba byl později nahrazen Peprníkem (Pepr). Po personálních a organizačních problémech a odchodu Peprníka se kapela v srpnu 1998 rozpadla. V roce 2003 obnovila činnost pro koncertní turné, při němž za Piskyho nastoupil Šípus; po turné byl oznámen konec, přesto se kapela ještě příležitostně objevila na pódiu v letech 2005 a 2006. V roce 2015 se vrátila v původní sestavě, odehrála další koncerty a vydala CD Petroleus Mostensis, které znovu zpracovalo starší demosnímky a raritní skladby. Bandzone uvádí ukončení činnosti v roce 2022. Malomocnost prázdnoty je samostatná kapela; její personální a historická návaznost na Spínací špendlík neznamená totožnost obou projektů. Kapela byla uvedena v plánovaném line-upu Bastardfestu vol. VI v Kladně 22. 1. 2022; akce byla zrušena. Vystoupil(a) na Punk Festu Chrudim 2022 dne 6. 8. 2022.",
   "rok-od": 1995,
   "rok-do": 2022,
   "prvni koncert": null,
@@ -146,6 +146,15 @@
       "accessed_at": "2026-12-13",
       "type": "cancelled_event_reference",
       "notes": "SMS Ticket uvádí Malomocnost Prázdnoty mezi plánovanými účinkujícími Bastardfestu vol. VI dne 22. 1. 2022; akce byla zrušena, nejde o doklad odehraného koncertu."
+    },
+    {
+      "id": "S10",
+      "title": "Punk Fest Chrudim 2022 – koncertní archiv",
+      "publisher": "Bandzone / Vision Days",
+      "url": "https://bandzone.cz/visiondays?at=gig&gy=2022",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Koncertní archiv Vision Days potvrzuje účast Malomocnost Prázdnoty na Punk Festu Chrudim 6. 8. 2022."
     }
   ],
   "field_verification": {
@@ -199,7 +208,8 @@
         "S6",
         "S7",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     },
     "/rok-od": {
@@ -249,7 +259,8 @@
         "S6",
         "S7",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     },
     "/urls/web": {
@@ -505,6 +516,54 @@
       "verified": true,
       "source_ids": [
         "S9"
+      ]
+    },
+    "/sources/9": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/id": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/title": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/url": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/type": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/notes": {
+      "verified": true,
+      "source_ids": [
+        "S10"
       ]
     }
   }
