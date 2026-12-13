@@ -1,0 +1,337 @@
+{
+  "id": "b001156S",
+  "name": "Skeptic Eleptic",
+  "genres": [
+    "punk rock",
+    "garage punk",
+    "street punk"
+  ],
+  "country": "AT",
+  "city": "St. Pölten",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rakouská punkrocková kapela ze St. Pölten, založená v roce 1999. Sama svůj styl popisovala jako 77-garage-punk-rock; její zvuk spojoval punk rock, garage a street punk. Mezi členy rané sestavy patřili zpěvák Sickboy Eleptic (Dorian Stone), baskytarista Mots T. Sux, bubeník Thoms'n'Roll a kytarista Tom Mohawk, později The Doc. V roce 2010 ukončila koncertní činnost. Dobová zpráva z července 2003 ji uvádí v programu Punk Islandu v Doborgazu.",
+  "rok-od": 1999,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Madmans Bride No. 1",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Sick Sick Sick",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Get Addicted",
+      "year": 2008,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Skeptic Eleptic – profil kapely",
+      "publisher": "ORF FM4 Soundpark",
+      "url": "https://fm4.orf.at/soundpark/s/skepticeleptic/main",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_biography",
+      "notes": "Uvádí původ ve St. Pölten, vznik v roce 1999, punkrockový styl, sestavu a nahrávky včetně Madmans Bride No.1 a Sick Sick Sick."
+    },
+    {
+      "id": "S2",
+      "title": "Skeptic Eleptic – historie a diskografie",
+      "publisher": "Wikipedia (DE)",
+      "url": "https://de.wikipedia.org/wiki/Skeptic_Eleptic",
+      "accessed_at": "2026-12-13",
+      "type": "music_biography",
+      "notes": "Uvádí založení v roce 1999 ve St. Pölten, konec činnosti v roce 2010 a diskografii včetně Madmans Bride No.1 (2002), Sick Sick Sick (2005) a Get Addicted (2008)."
+    },
+    {
+      "id": "PI2003_VASARNAP",
+      "title": "Doborgazi underground – předfestivalová zpráva",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/doborgazi-underground",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Dobová zpráva z 4. 7. 2003 oznamuje kapelu v programu Punk Islandu 18.–19. 7. 2003 v Doborgazu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
