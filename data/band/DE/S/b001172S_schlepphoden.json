@@ -16,7 +16,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Německá punková kapela Schlepphoden. Dostupný katalog nahrávek eviduje album Gemeinsam sind wir unausstehlich (2000), split Ungunst / Schlepphoden (2003) a album Ultima Ratio (2008); kapela se objevuje také na německých punkových kompilacích. Dobový časový program Punk Islandu vol. 6 uvádí Schlepphoden (Německo) v sobotu 21. 7. 2007. Město původu, rok vzniku a sestava zatím nejsou spolehlivě ověřeny, proto zůstávají nevyplněné.",
+  "description": "Německá punkrocková kapela Schlepphoden, řazená také k Deutschpunku a punkrock/hardcore. Katalog Musik-Sammler eviduje alba Gemeinsam sind wir unausstehlich (2000) a Ultima Ratio (2008), split Ungunst / Schlepphoden (2003) a účasti na šesti punkových kompilacích v letech 2004–2009. Koncertní archiv Livegigs dokumentuje 26 koncertů ve 13 městech a dvou zemích v období 2008–2011. Dobový časový program Punk Islandu vol. 6 uvádí Schlepphoden (D) v sobotu 21. 7. 2007 v Dobrohošti. Město původu, rok vzniku a sestava zatím nejsou spolehlivě ověřeny, proto zůstávají nevyplněné.",
   "diskografie": [
     {
       "title": "Gemeinsam sind wir unausstehlich",
@@ -32,6 +32,36 @@
       "title": "Ultima Ratio",
       "year": 2008,
       "type": "album"
+    },
+    {
+      "title": "Chaos, Bier & Anarchie 3",
+      "year": 2004,
+      "type": "compilation appearance"
+    },
+    {
+      "title": "Deutschpunk Gewitter III",
+      "year": 2007,
+      "type": "compilation appearance"
+    },
+    {
+      "title": "Taugenix CD 03",
+      "year": 2007,
+      "type": "compilation appearance"
+    },
+    {
+      "title": "Young & Distorted #3",
+      "year": 2008,
+      "type": "compilation appearance"
+    },
+    {
+      "title": "Schlachtrufe BRD IX",
+      "year": 2009,
+      "type": "compilation appearance"
+    },
+    {
+      "title": "Zaunpfahl Tribute Sampler – Wir Machen Nur Ein Bisschen Subkultur",
+      "year": 2009,
+      "type": "compilation appearance"
     }
   ],
   "members": [],
@@ -53,6 +83,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Časový program uvádí Schlepphoden (D) v sobotu 21. 7. 2007 v Dobrohošti."
+    },
+    {
+      "id": "S3",
+      "title": "Schlepphoden – koncertní archiv 2008–2011",
+      "publisher": "Livegigs",
+      "url": "https://www.livegigs.de/schlepphoden",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Eviduje 26 koncertů Schlepphoden ve 13 městech a dvou zemích v období 2. 8. 2008 až 27. 5. 2011; uvádí žánr Punkrock/Hardcore a jednotlivé koncerty v Německu a Česku."
     }
   ],
   "field_verification": {
@@ -114,12 +153,15 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/diskografie": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1"
+      ]
     },
     "/members": {
       "verified": false,
@@ -129,7 +171,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/diskografie/0": {
@@ -259,6 +302,150 @@
     "/sources/1/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/5/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/6/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/7": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/7/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/7/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/7/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/8": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/8/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/8/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/8/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   }
 }
