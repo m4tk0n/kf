@@ -2,18 +2,19 @@
   "id": "b000625P",
   "name": "Primitiv Plebs",
   "genres": [
-    "punk"
+    "punk",
+    "punk rock"
   ],
   "country": "CZ",
-  "city": "Ledeč nad Sázavou",
+  "city": null,
   "urls": {
     "web": "https://www.cecek.com/primitiv.php3",
     "bandzone": "https://bandzone.cz/primitivplebs",
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punková kapela z Ledče nad Sázavou, jejíž počátky sahají na přelom let 1997 a 1998. Založili ji bratři Petr a Pavel Fiedlerovi; původně vystupovala pod názvem Vchod Vedle, po personální změně v roce 1998 přijala jméno Primitiv Plebs. Ranou sestavu tvořili Petr Fiedler (zpěv a kytara), Pavel Fiedler (basa), Honza Och (kytara) a Petr Kloc (bicí). V červnu 2001 vydala debutové demo u Cecek Records, v roce 2004 album O mrtvých jen dobře a později album Pravda vyděsí (2017). V prosinci 2004 byla uvedena v programu koncertu Punkový Rej č. 3 ve Vagonu v Havlíčkově Brodě.",
-  "rok-od": null,
+  "description": "Česká punková kapela z Posázaví, jejíž počátky spadají na přelom let 1997 a 1998. Původně vystupovala pod názvem Vchod Vedle; samostatný profil Primitiv Plebs se vztahuje ke koncertně doloženému názvu Primitiv Plebs. Bandzone uvádí lokalizaci Jihlava/Vysočina, zatímco popis kapely ji spojuje s Posázavím, proto přesné domovské město zůstává nevyřešené. Kapela vydala demo z roku 2001 a album O mrtvých jen dobře (2004); v roce 2017 se objevily skladby a vydání Pravda vyděsí. Na koncertě Punkový Rej č. 3 vystoupila v prosinci 2004 ve Vagonu v Havlíčkově Brodě.",
+  "rok-od": 1997,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -21,18 +22,28 @@
   "diskografie": [
     {
       "rok": 2001,
-      "nazev": "Primitiv Plebs",
+      "nazev": "Demo",
       "nosic": "demo"
     },
     {
       "rok": 2004,
       "nazev": "O mrtvých jen dobře",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 2017,
       "nazev": "Pravda vyděsí",
-      "nosic": null
+      "nosic": "album"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Punková rodina",
+      "nosic": "single"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Dovolená",
+      "nosic": "single"
     }
   ],
   "sources": [
@@ -71,6 +82,24 @@
       "accessed_at": "2026-12-13",
       "type": "event_announcement",
       "notes": "Dobové oznámení uvádí Primitiv Plebs v programu 11. 12. 2004 ve Vagonu."
+    },
+    {
+      "id": "S5",
+      "title": "Primitiv Plebs – profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/primitivplebs",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí vznik na přelomu 1997/1998, původní název Vchod Vedle, Posázaví, demo 2001 a album O mrtvých jen dobře (2004), dále vydání z roku 2017."
+    },
+    {
+      "id": "S6",
+      "title": "Punkový Rej č. 3 – archiv koncertů 2004",
+      "publisher": "Punk Floid",
+      "url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Retrospektivní archiv potvrzuje Primitiv Plebs v line-upu 11. 12. 2004 ve Vagonu v Havlíčkově Brodě."
     }
   ],
   "field_verification": {
@@ -84,7 +113,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/genres": {
@@ -93,7 +124,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/country": {
@@ -102,16 +135,20 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls": {
@@ -129,7 +166,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/bandzone": {
@@ -138,7 +177,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/facebook": {
@@ -155,16 +196,20 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-do": {
@@ -189,7 +234,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/0/rok": {
@@ -198,7 +245,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/0/nazev": {
@@ -207,7 +256,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/0/nosic": {
@@ -216,7 +267,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/1/rok": {
@@ -225,7 +278,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/1/nazev": {
@@ -234,7 +289,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/1/nosic": {
@@ -243,7 +300,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/2/rok": {
@@ -252,7 +311,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/2/nazev": {
@@ -261,7 +322,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/2/nosic": {
@@ -270,7 +333,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/sources": {
@@ -279,7 +344,75 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     }
   }
