@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská metalová kapela z Martina, založená v roce 1988 a patřící mezi průkopníky thrash metalu na Slovensku. Později se její tvorba posunula k hardcoru a crossoveru. Hudba.sk uvádí sestavu Doctor (zpěv), Emil (kytara), Stanley (basa) a Prochy (bicí); během existence kapela prošla řadou personálních změn. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. V červenci 2004 vystoupila také na Punk Islandu vol. 3 v Dobrohošti.",
+  "description": "Slovenská metalová kapela z Martina, založená v roce 1988 a patřící mezi průkopníky thrash metalu na Slovensku. Později se její tvorba posunula k hardcoru a crossoveru. Hudba.sk uvádí sestavu Doctor (zpěv), Emil (kytara), Stanley (basa) a Prochy (bicí); během existence kapela prošla řadou personálních změn. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. V červenci 2004 vystoupila také na Punk Islandu vol. 3 v Dobrohošti. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -173,6 +173,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_report",
       "notes": "Dobová reportáž uvádí Editor jako hardcorovou kapelu vystupující na Punk Islandu vol. 3 v Dobrohošti 16.–17. 7. 2004."
+    },
+    {
+      "id": "PI2004_VASARNAP",
+      "title": "Kezdődik a Punk Island maraton",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/kezdodik-a-punk-island-maraton",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Předfestivalový článek z 16. 7. 2004 uvádí Editor (v textu uvedený název)  v plánovaném line-upu Punk Islandu 16.–17. 7. 2004; sám o sobě nepotvrzuje, že se vystoupení uskutečnilo."
     }
   ],
   "field_verification": {
@@ -230,7 +239,8 @@
         "S59",
         "S60",
         "PI2008",
-        "PI2004_METALOPOLIS"
+        "PI2004_METALOPOLIS",
+        "PI2004_VASARNAP"
       ]
     },
     "/rok-od": {
@@ -281,7 +291,8 @@
         "S59",
         "S60",
         "PI2008",
-        "PI2004_METALOPOLIS"
+        "PI2004_METALOPOLIS",
+        "PI2004_VASARNAP"
       ]
     },
     "/urls/web": {
@@ -797,6 +808,38 @@
       "source_ids": []
     },
     "/sources/8/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/notes": {
       "verified": true,
       "source_ids": []
     }
