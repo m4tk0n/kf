@@ -190,6 +190,24 @@
       "accessed_at": "2026-12-13",
       "type": "artist_index",
       "notes": "Abecední rejstřík Kali Music obsahuje položku Šílená komtesa. Rejstřík potvrzuje, že web eviduje interpreta, ale neobsahuje odkaz na konkrétní článek ani žádné údaje o kazetě Fetiš, koncertu v Bučovicích nebo sestavě. Konkrétní článek o Fetiši se zatím nepodařilo dohledat."
+    },
+    {
+      "id": "S18",
+      "title": "Šílená komtesa – Fetiš (1997)",
+      "publisher": "Kali Music",
+      "url": "https://kali-music.cz/silena-komtesa-fetis-1997/",
+      "accessed_at": "2026-12-13",
+      "type": "album_article",
+      "notes": "Katalogová stránka interpreta Kali Music odkazuje na článek publikovaný 5. 1. 2022 autorem Jiřím Kalembou. Anotace článku identifikuje Šílenou komtesu jako kapelu z Rosic u Brna a uvádí, že informací o ní je velmi málo. Plný text se při ověřování nepodařilo načíst; obsah komentářů, vzpomínku na Bučovice ani podrobnosti o nahrávání tímto zdrojem zatím necitujeme."
+    },
+    {
+      "id": "S19",
+      "title": "Buřinky II – Mrtvot",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/14844/burinky-ii-mrtvot",
+      "accessed_at": "2026-12-13",
+      "type": "album_review",
+      "notes": "Recenze z 20. 8. 2026 identifikuje Buřinky II jako samostatnou kapelu, popisuje kazetu Mrtvot původně vydanou roku 1990 a uvádí skladbu Komtesa. Text skladby na UJDETO: https://www.ujdeto.cz/lyrics/burinky-ii/komtesa/ obsahuje refrén „Šílená komtesa“. Jde o shodu názvu refrénu/písně, nikoli o rosickou kapelu Šílená komtesa; tyto entity neslučovat."
     }
   ],
   "field_verification": {
@@ -528,7 +546,9 @@
         "S14",
         "S15",
         "S16",
-        "S17"
+        "S17",
+        "S18",
+        "S19"
       ]
     },
     "/sources/4": {
@@ -1224,6 +1244,102 @@
       "verified": true,
       "source_ids": [
         "S17"
+      ]
+    },
+    "/sources/17/id": {
+      "verified": true,
+      "source_ids": [
+        "S18"
+      ]
+    },
+    "/sources/17/title": {
+      "verified": true,
+      "source_ids": [
+        "S18"
+      ]
+    },
+    "/sources/17/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S18"
+      ]
+    },
+    "/sources/17/url": {
+      "verified": true,
+      "source_ids": [
+        "S18"
+      ]
+    },
+    "/sources/17/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S18"
+      ]
+    },
+    "/sources/17/type": {
+      "verified": true,
+      "source_ids": [
+        "S18"
+      ]
+    },
+    "/sources/17/notes": {
+      "verified": true,
+      "source_ids": [
+        "S18"
+      ]
+    },
+    "/sources/17": {
+      "verified": true,
+      "source_ids": [
+        "S18"
+      ]
+    },
+    "/sources/18/id": {
+      "verified": true,
+      "source_ids": [
+        "S19"
+      ]
+    },
+    "/sources/18/title": {
+      "verified": true,
+      "source_ids": [
+        "S19"
+      ]
+    },
+    "/sources/18/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S19"
+      ]
+    },
+    "/sources/18/url": {
+      "verified": true,
+      "source_ids": [
+        "S19"
+      ]
+    },
+    "/sources/18/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S19"
+      ]
+    },
+    "/sources/18/type": {
+      "verified": true,
+      "source_ids": [
+        "S19"
+      ]
+    },
+    "/sources/18/notes": {
+      "verified": true,
+      "source_ids": [
+        "S19"
+      ]
+    },
+    "/sources/18": {
+      "verified": true,
+      "source_ids": [
+        "S19"
       ]
     }
   }
