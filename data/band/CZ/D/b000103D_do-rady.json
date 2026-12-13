@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punková skupina založená roku 1987 po rozpadu V3S. U jejího vzniku stáli Vladimír Volman, Jakub Znamenáček a Jan Kyselka; později v ní působil také Petr „Sid“ Hošek. V létě 1989 se skupina přesunula z Prahy do Podkrušnohoří a v říjnu 1989 vystoupila na Punkedenu na pražském Žofíně. Hudebně bývá řazena ke skunx, tedy propojení melodického punku a oi!.",
+  "description": "Česká punková skupina založená roku 1987 po rozpadu V3S. U jejího vzniku stáli Vladimír Volman, Jakub Znamenáček a Jan Kyselka; později v ní působil také Petr „Sid“ Hošek. V létě 1989 se skupina přesunula z Prahy do Podkrušnohoří a v říjnu 1989 vystoupila na Punkedenu na pražském Žofíně. Hudebně bývá řazena ke skunx, tedy propojení melodického punku a oi!. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -67,6 +67,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 24. 2. 2018 od 16:00 v Hale Bodus v Havlíčkově Brodě program Purgen, High Society, Rozpor, Načo Názov, Rúbanisko, N.V.Ú., Do Řady!, P.S., Čertůf Punk, Just War, RV-4, Zputnik a T.D.O. Dobový plakát XII. Punk Fest potvrzuje datum, čas, místo a program. Přímý soubor plakátu: https://punkgen.sk/plagaty/punkfest12.jpg."
+    },
+    {
+      "id": "S78",
+      "title": "Olomouc – Zatrest Fest",
+      "publisher": "Punk Floid – oficiální web kapely",
+      "url": "https://www.punkfloid.com/olomouc-zatrest-fest",
+      "type": "official_band_festival_lineup",
+      "notes": "Oficiální program Zatrest Festu 20. 6. 2026 uvádí kapelu Do řady! v jedenáctičlenném line-upu.",
+      "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S79",
+      "title": "ZATREST FEST 2026",
+      "publisher": "Festíky.cz",
+      "url": "https://www.festiky.cz/zatrest-fest-2026/",
+      "type": "festival_listing",
+      "notes": "Festivalový přehled potvrzuje účast kapely Do řady! na Zatrest Festu v Olomouci-Chomoutově 20. 6. 2026.",
+      "accessed_at": "2026-12-13"
     }
   ],
   "field_verification": {
@@ -126,7 +144,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S78",
+        "S79"
       ]
     },
     "/rok-od": {
@@ -163,7 +183,11 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S75",
+        "S77",
+        "S78",
+        "S79"
       ]
     },
     "/diskografie/0/rok": {
@@ -206,6 +230,102 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S79"
       ]
     }
   }
