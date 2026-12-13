@@ -12,7 +12,7 @@
     "facebook": "https://www.facebook.com/starepusky",
     "spotify": null
   },
-  "description": "Česká severomoravská punkrocková kapela založená podle vlastního životopisu na konci roku 2010 Petrem „Sydney“ Matějem po jeho odchodu z ostravské Degradace, v níž působil deset let. Původní sestavu tvořili Sydney, Martin „Bart“ Hájek (baskytara, zpěv) a Stanislav Hanák (bicí); pro živé hraní se následně připojil Zdeněk „Špony“ Šponar (saxofon, kytara, harmonika, klavír). Kapela vydala alba Sladkých 11 (2010) a Stálo to za to (2014) a kompilaci Zlatá kolekce 2010–2021. Oficiální web kapely uvádí přes 180 odehraných koncertů od konce roku 2010; Bandzone eviduje roční archivy 2010–2026, jejichž součty a celkový údaj se mezi zobrazeními rozcházejí, proto z nich nepřebírám přesný celkový počet. Údaj o vzniku v roce 2005, uváděný některými katalogy, je v rozporu s oficiální historií kapely a zůstává nevyřešen; může jít o raný nápad či počátek příprav, nikoli doložené zahájení činnosti současné sestavy.",
+  "description": "Česká severomoravská punkrocková kapela založená podle vlastního životopisu na konci roku 2010 Petrem „Sydney“ Matějem po jeho odchodu z ostravské Degradace, v níž působil deset let. Původní sestavu tvořili Sydney, Martin „Bart“ Hájek (baskytara, zpěv) a Stanislav Hanák (bicí); pro živé hraní se následně připojil Zdeněk „Špony“ Šponar (saxofon, kytara, harmonika, klavír). Kapela vydala alba Sladkých 11 (2010) a Stálo to za to (2014) a kompilaci Zlatá kolekce 2010–2021. Oficiální web kapely uvádí přes 180 odehraných koncertů od konce roku 2010; Bandzone eviduje roční archivy 2010–2026, jejichž součty a celkový údaj se mezi zobrazeními rozcházejí, proto z nich nepřebírám přesný celkový počet. Údaj o vzniku v roce 2005, uváděný některými katalogy, je v rozporu s oficiální historií kapely a zůstává nevyřešen; může jít o raný nápad či počátek příprav, nikoli doložené zahájení činnosti současné sestavy. Vystoupil(a) na Festu Pod Parou 2023 v Trutnově dne 29. 7. 2023.",
   "rok-od": 2010,
   "rok-do": null,
   "prvni koncert": null,
@@ -100,6 +100,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Bandzone roční archiv 2011 byl otevřen a byly prověřeny detailní stránky jednotlivých položek. Záznamy uvádějí: 14. 1. 2011 Opava, KlubART – Staré Pušky a Čemu nerozumíš?; 29. 1. 2011 Ostrava, Chlív – křest klipu Slavíci z plastelíny, Staré Pušky; 18. 3. 2011 Plzeň, Divadlo pod lampou – Nežfaleš a Staré Pušky; 7. 6. 2011 Košice – The Adicts a Staré pušky (místo je uvedeno jen obecně jako KOŠICE); 13. 8. 2011 Ostrava-Proskovice – Memorial fest Pepy Pazderny, Staré Pušky. Jde o koncertní záznamy/listingy Bandzone, nikoli nezávislé potvrzení faktického odehrání. Další položky z ročního archivu je nutné rozpracovat jednotlivě do event souborů včetně všech účinkujících a venue."
+    },
+    {
+      "id": "S10",
+      "title": "Fest Pod Parou 2023 – program 29. 7.",
+      "publisher": "Atlas Česka",
+      "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Staré Pušky dne 29. 7. 2023 v Trutnově."
     }
   ],
   "field_verification": {
@@ -151,7 +160,8 @@
         "S4",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S10"
       ]
     },
     "/rok-od": {
@@ -201,7 +211,8 @@
         "S6",
         "S7",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     },
     "/urls/web": {
@@ -225,6 +236,54 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/9": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/id": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/title": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/url": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/type": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/notes": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
     }
   }
 }
