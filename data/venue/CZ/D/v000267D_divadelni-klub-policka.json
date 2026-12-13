@@ -7,7 +7,7 @@
     "street": "Vrchlického",
     "number": "53"
   },
-  "description": "Divadelní klub v Poličce sídlí v budově Tylova domu na adrese Vrchlického 53; vstup do klubu je v zadní části budovy od parkoviště. Jde o víceúčelový kulturní prostor pro koncerty, divadelní představení, výstavy a další akce.",
+  "description": "Divadelní klub v Poličce sídlí v budově Tylova domu na adrese Vrchlického 53; vstup do klubu je v zadní části budovy od parkoviště. Jde o víceúčelový kulturní prostor pro koncerty, divadelní představení, výstavy a další akce. Hostilo koncert Znouzectnost + N.V.Ú. Znouzectnost + N.V.Ú. – 10. 3. 2023.",
   "urls": {
     "facebook": null,
     "web": "https://www.divadelniklub.cz/"
@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-13",
       "type": "municipal_culture_listing",
       "notes": "Městský web popisuje klub jako víceúčelové kulturní zařízení pro koncerty, divadelní představení, výstavy a další kulturní akce."
+    },
+    {
+      "id": "S4",
+      "title": "Znouzectnost + N.V.Ú. – 10. 3. 2023",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/znouzectnost-nvu-divadelni-klub-policka-policka-2023",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_reference",
+      "notes": "Potvrzuje koncert Znouzectnost + N.V.Ú. – 10. 3. 2023 v místě Divadelní klub Polička."
     }
   ],
   "field_verification": {
@@ -89,7 +98,8 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -115,7 +125,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -256,6 +267,54 @@
       "verified": true,
       "source_ids": [
         "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
