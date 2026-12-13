@@ -63,6 +63,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_website",
       "notes": "Oficiální web a CzechMusic Database uvádějí pardubickou punkovou kapelu aktivní od roku 1996. Zakládající člen Pavel Milichovský „Milich“ (od 1996), Jan Hlubocký „Hanzi“ (od 2006), dále Lukáš Báchor, Jan Vlasatík, Karel Pavelka a Zdeněk Mašek. Diskografie: Paramo, Semtín, Pervitín (2002), Točte se Pankáčové! (2005), Hogo Pogo (2009), Make Punk Greta Again (2020), kompilace/(s)hits (2012)."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island vol. 2 – 2003",
+      "publisher": "Totální nasazení – koncertní archiv",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Koncertní archiv uvádí Volant mezi účinkujícími Punk Islandu v Dobrohošti 19. 7. 2003."
     }
   ],
   "field_verification": {
@@ -103,7 +112,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -145,7 +155,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/urls/web": {
