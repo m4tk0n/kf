@@ -1,16 +1,20 @@
 {
   "id": "b000694R",
   "name": "Rumaska",
-  "genres": [],
+  "genres": [
+    "ska-punk",
+    "ska",
+    "punk"
+  ],
   "country": "SK",
-  "city": null,
+  "city": "Bratislava",
   "urls": {
-    "web": null,
+    "web": "https://goout.net/cs/rumaska/pzklwdg/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v programu Punkáči deťom: Winter Edition 2026 v Smer Klubu 77 v Žilině dne 28. 2. 2026. Další identifikační údaje nejsou z použitých programových přehledů doloženy; město, žánr, sestava a diskografie zůstávají neověřené.",
+  "description": "Bratislavská ska-punková kapela. Její vystoupení na akci Mladé kapely 2023 v Brně-Vinohradech dne 24. 6. 2023 uvádí program akce; GoOut potvrzuje původ v Bratislavě a žánry ska a punk. Další koncertní stopu dokládá účast na Punkáči deťom: Winter Edition 2026 v Žilině.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +39,24 @@
       "accessed_at": "2026-12-12",
       "type": "event_lineup",
       "notes": "Festivalový archiv uvádí Rumasku mezi šesti účinkujícími koncertu 28. 2. 2026."
+    },
+    {
+      "id": "S3",
+      "title": "Mladé kapely 2023 – line-up",
+      "publisher": "AtlasČeska",
+      "url": "https://www.atlasceska.cz/kalendar-akci/mlade-kapely-2023-brno-133051",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Program v Brně-Vinohradech 24. 6. 2023 uvádí Rumasku společně se Stopif, Víčkem a dalšími účinkujícími."
+    },
+    {
+      "id": "S4",
+      "title": "Rumaska – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/rumaska/pzklwdg/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Označuje Rumasku za bratislavskou ska-punkovou kapelu."
     }
   ],
   "field_verification": {
@@ -50,8 +72,11 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
     },
     "/country": {
       "verified": true,
@@ -60,18 +85,24 @@
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -102,12 +133,17 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
