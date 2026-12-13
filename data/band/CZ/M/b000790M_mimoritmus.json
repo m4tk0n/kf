@@ -1,0 +1,201 @@
+{
+  "id": "b000790M",
+  "name": "Mimoritmus",
+  "genres": [
+    "ska",
+    "hardcore",
+    "ska hardcore"
+  ],
+  "country": "CZ",
+  "city": "Polná",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/mimoritmus",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká ska-hardcoreová kapela z Polné, která začala hrát na přelomu let 2000 a 2001. Ve své tvorbě kombinuje ska s hardcoreovými pasážemi. Bandzone uvádí nahrávky Pomáháme druhým k nouzi a Najděte si kvalitního milence; v roce 2008 zveřejnila také skladby točící se kolory, sun is shining a podzemní výryp. Kapela je uvedena v programu koncertu Punkový Rej č. 3 v Havlíčkově Brodě 11. prosince 2004.",
+  "rok-od": 2000,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": null,
+      "nazev": "Pomáháme druhým k nouzi",
+      "nosic": null
+    },
+    {
+      "rok": null,
+      "nazev": "Najděte si kvalitního milence",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mimoritmus – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/mimoritmus",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Polnou, vznik na přelomu let 2000 a 2001, ska-hardcoreový styl a nahrávky Pomáháme druhým k nouzi a Najděte si kvalitního milence."
+    },
+    {
+      "id": "S2",
+      "title": "Punkový Rej č. 3 – oznámení programu",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/911/old",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Dobové oznámení uvádí Mimoritmus v line-upu 11. 12. 2004 ve Vagonu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
