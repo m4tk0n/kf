@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková kapela zo Žiliny, ktorá vznikla na prelome rokov 1989–1990 pod názvom Hotentoten. V roku 1993 začala vystupovať pod skráteným názvom HT. Dobové a retrospektívne profily sa mierne rozchádzajú v roku vzniku; preto nie je presný rok v poli rok-od určený. Hudba.sk uvádza začiatky s demonahrávkami Smetný kôš a Obete systému, následné nahrávky Mentálna samovražda a Harmónia zla a návrat na koncertné pódiá v decembri 2002. HT je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Předchozí název Hotentoten je evidován samostatně jako koncertně doložená kapela (b000183H); souvislost je historická a vychází z doloženého přejmenování.",
+  "description": "Slovenská punkrocková kapela zo Žiliny, ktorá vznikla na prelome rokov 1989–1990 pod názvom Hotentoten. V roku 1993 začala vystupovať pod skráteným názvom HT. Dobové a retrospektívne profily sa mierne rozchádzajú v roku vzniku; preto nie je presný rok v poli rok-od určený. Hudba.sk uvádza začiatky s demonahrávkami Smetný kôš a Obete systému, následné nahrávky Mentálna samovražda a Harmónia zla a návrat na koncertné pódiá v decembri 2002. HT je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Předchozí název Hotentoten je evidován samostatně jako koncertně doložená kapela (b000183H); souvislost je historická a vychází z doloženého přejmenování. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -103,6 +103,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový program uvádí HT mezi účinkujícími Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "PI2008",
+      "title": "Punk Island 2008 – line-up",
+      "publisher": "PunkGen",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí HT mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -178,7 +187,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2008"
       ]
     },
     "/rok-od": {
@@ -215,7 +225,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2008"
       ]
     },
     "/diskografie/0": {
