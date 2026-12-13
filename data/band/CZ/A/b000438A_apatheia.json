@@ -1,0 +1,225 @@
+{
+  "id": "b000438A",
+  "name": "Apatheia",
+  "genres": [
+    "rock",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Ostrava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/apatheia",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ostravská rocková kapela Apatheia, jejíž činnost je doložena nejpozději od poloviny 2000. let. Bandzone uvádí sestavu Michal Feber, Krystian Danel, Sebastian Balon a Krystian Szynder a dvě alba z let 2006 a 2011. Kapela je zachycena ve fotoreportu z festivalu Ostrava Music City 2008, přestože není uvedena v textovém programu festivalu; rozpor mezi textovým line-upem a fotografickou galerií je zachován jako otevřený.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2006,
+      "nazev": "Album (název nedoložen)",
+      "nosic": "album"
+    },
+    {
+      "rok": 2011,
+      "nazev": "Elevating Moments",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Apatheia – profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/apatheia",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí ostravský původ, sestavu a dvě alba z let 2006 a 2011."
+    },
+    {
+      "id": "S2",
+      "title": "Ostrava Music City 2008 – fotoreport",
+      "publisher": "Xichty.cz",
+      "url": "https://xichty.cz/cs/reports/ostrava-open-music",
+      "accessed_at": "2026-12-13",
+      "type": "concert_report_and_photo_archive",
+      "notes": "Fotogalerie z 20. 9. 2008 označuje kapelu Apatheia mezi fotografovanými účinkujícími; textový program ji neuvádí."
+    },
+    {
+      "id": "S3",
+      "title": "Ostrava Music City 2008 – textový program",
+      "publisher": "PUNK IS NOT DEAD",
+      "url": "https://hudba-sport.estranky.cz/clanky/kapely_konzerty-a-festivaly.html",
+      "accessed_at": "2026-12-13",
+      "type": "event_program",
+      "notes": "Textový program vypisuje line-up obou pódií, ale Apatheia v něm chybí; rozdíl vůči fotogalerii zůstává otevřený."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
