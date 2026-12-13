@@ -1,0 +1,180 @@
+{
+  "id": "b001176B",
+  "name": "Bumper",
+  "country": "DE",
+  "city": "Schkopau",
+  "genres": [
+    "Deutschpunk",
+    "punk rock"
+  ],
+  "rok_od": null,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá melodická Deutschpunková kapela Bumper ze Schkopau. Punk-shop charakterizuje její album Monster (2008) jako melodický Deutschpunk a označuje členy kapely za „Schkopauer Jungs“. PUNKGEN uvádí Bumper v pátečním programu Punk Islandu V v Dobrohošti v červenci 2006; koncertní archiv PunkFloid následně uvádí Bumper (Německo) na koncertě v Jihlavě 2. 2. 2007. Rok vzniku, sestava a další diskografie zatím nejsou ověřeny.",
+  "diskografie": [
+    {
+      "title": "Monster",
+      "year": 2008,
+      "type": "album"
+    }
+  ],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bumper – Monster",
+      "publisher": "Punk-shop.com",
+      "url": "https://punk-shop.com/?p=8&rubrik=CD+LP+DVD",
+      "accessed_at": "2026-12-13",
+      "type": "record_catalog",
+      "notes": "Katalog uvádí CD Monster (2008), vydané u Nix Gut Records, a popisuje Bumper jako melodickou Deutschpunkovou kapelu ze Schkopau."
+    },
+    {
+      "id": "S2",
+      "title": "Punk Island V – program a line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program Punk Islandu V v Dobrohošti 21.–22. 7. 2006 uvádí Bumper v pátečním line-upu; záznam neuvádí zemi původu."
+    },
+    {
+      "id": "S3",
+      "title": "PunkFloid – archiv koncertů 2007",
+      "publisher": "PunkFloid",
+      "url": "https://www.punkfloid.com/2007-archiv-koncertu",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Archiv koncertů uvádí 2. 2. 2007 v Jihlavě Bumper (Německo) společně s Konflikt, Falešný obvinění a Punk Floid."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok_od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
