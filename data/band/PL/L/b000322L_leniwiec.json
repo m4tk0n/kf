@@ -1,31 +1,122 @@
 {
   "id": "b000322L",
   "name": "Leniwiec",
-  "genres": [],
+  "genres": [
+    "punk rock",
+    "reggae",
+    "ska",
+    "folk"
+  ],
   "country": "PL",
-  "city": null,
+  "city": "Jelenia Góra",
   "urls": {
-    "web": null,
+    "web": "https://www.leniwiec.eu/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená na plakátu Sloboda Fest 28. 5. 2016 v Urban spote v Banské Bystrici. Další biografické údaje, sestava a diskografie zatím nejsou ověřeny.",
-  "rok-od": null,
+  "description": "Polská kapela z Jelení Góry, působící od roku 1994. Její hudba kombinuje punk rock, reggae, ska a folk; skupina se dlouhodobě hlásí k městu Jelenia Góra a Krkonoším. Vydala řadu alb včetně Z tarczą lub na tarczy (2001), Uprzedzenia (2003), společného projektu Crazy Bros s českou Houbou (2004), Reklamy na niebie (2008), Droga (2011), Rozpaczliwie wolny – Piosenki Edwarda Stachury (2013), Raj (2016) a Świat nie jest gotowy na Polskę (2025). Na Sloboda Festu v Banské Bystrici vystoupila 28. května 2016.",
+  "rok-od": 1994,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2001,
+      "nazev": "Z tarczą lub na tarczy",
+      "nosic": "MC"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Uprzedzenia",
+      "nosic": "CD/MC"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Crazy Bros – Houba hraje Leniwiec / Leniwiec gra Houbę",
+      "nosic": "CD/MC split"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Reklamy na niebie",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2011,
+      "nazev": "Droga",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Rozpaczliwie wolny – Piosenki Edwarda Stachury",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2016,
+      "nazev": "Raj",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2025,
+      "nazev": "Świat nie jest gotowy na Polskę",
+      "nosic": "CD/LP"
+    }
+  ],
   "sources": [
     {
-      "id": "S76",
-      "title": "PUNKGEN – koncerty 2016; Sloboda Fest – plakát",
+      "id": "S1",
+      "title": "Leniwiec – oficiální web",
+      "publisher": "Leniwiec",
+      "url": "https://www.leniwiec.eu/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Oficiální web potvrzuje aktivitu, vazbu na Jelení Góru a žánrové rozpětí punk-rock/reggae/ska."
+    },
+    {
+      "id": "S2",
+      "title": "Leniwiec – členové a historie",
+      "publisher": "Leniwiec",
+      "url": "https://www.leniwiec.eu/zespol.html",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Oficiální profil uvádí, že Zbyszek Muczyński a Wojciech Wiktorski působí v kapele od roku 1994."
+    },
+    {
+      "id": "S3",
+      "title": "Leniwiec – diskografie",
+      "publisher": "Leniwiec",
+      "url": "https://www.leniwiec.eu/dyskografia.html",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Oficiální diskografie uvádí vydání z let 2001, 2003, 2004, 2008, 2011, 2013, 2016 a 2025."
+    },
+    {
+      "id": "S4",
+      "title": "Leniwiec – diskografie (anglická verze)",
+      "publisher": "Leniwiec",
+      "url": "https://leniwiec.eu/dyskografia_e.html",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Potvrzuje žánrové označení punk-rock, reggae, ska, folk a kompletní diskografii."
+    },
+    {
+      "id": "S5",
+      "title": "Leniwiec – profil a historie",
+      "publisher": "Carton.pl",
+      "url": "https://www.carton.pl/blog/krolowie-sceny-w-jeleniej-gorze-poznaj-zespol-muzyczny-leniwiec/",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí původ v Jelení Góře a historii od roku 1994."
+    },
+    {
+      "id": "S6",
+      "title": "Sloboda Fest 2016 – koncertní archiv",
       "publisher": "PUNKGEN",
       "url": "https://punkgen.sk/koncerty.php?year=2016",
-      "accessed_at": "2026-12-09",
+      "accessed_at": "2026-12-13",
       "type": "concert_archive",
-      "notes": "Plakát Sloboda Fest uvádí kapelu Leniwiec."
+      "notes": "Plakát Sloboda Festu 28. 5. 2016 uvádí Leniwiec."
     }
   ],
   "field_verification": {
@@ -36,40 +127,90 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S76"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S76"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S76"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -84,13 +225,312 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S76"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     }
   }
