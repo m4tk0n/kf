@@ -1,0 +1,151 @@
+{
+  "id": "b000582D",
+  "name": "DWTK",
+  "genres": [
+    "crossover metal",
+    "rap metal",
+    "alternative metal"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/DWTK2015",
+    "spotify": null
+  },
+  "description": "Česká crossover-metalová kapela DWTK (Down With The Klown), která kombinuje tvrdé metalové riffy, rapové prvky a hororově-karnevalovou vizuální stylizaci. Vystupuje na českých festivalech a klubových akcích. Oficiální festivalový profil zdůrazňuje energickou koncertní show a žánrové přesahy k rap-rocku a alternativnímu metalu. Přesné domovské město a úplná diskografie zatím nejsou v dostupných zdrojích spolehlivě doloženy.",
+  "rok-od": 2015,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "DWTK – profil a hudební charakteristika",
+      "publisher": "Keltská noc",
+      "url": "https://www.keltskanoc.cz/kapely/dwtk",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Uvádí plný název Down With The Klown, český původ, crossover metal, rapové prvky a koncertní charakter."
+    },
+    {
+      "id": "S2",
+      "title": "DWTK – oficiální sociální profil",
+      "publisher": "Facebook",
+      "url": "https://www.facebook.com/DWTK2015",
+      "accessed_at": "2026-12-13",
+      "type": "official_social_profile",
+      "notes": "Oficiální profil projektu; název účtu odkazuje na rok 2015."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
