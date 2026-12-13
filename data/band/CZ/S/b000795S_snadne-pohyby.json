@@ -1,0 +1,145 @@
+{
+  "id": "b000795S",
+  "name": "Snadné pohyby",
+  "genres": [
+    "ska",
+    "reggae",
+    "rocksteady"
+  ],
+  "country": "CZ",
+  "city": "Ostrava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Snadné pohyby jsou česká kapela spojená s ostravskou ska a rocksteady scénou. Bandzone uvádí vzpomínkový koncert původní ska-rocksteady sestavy v ostravském klubu Barrák v únoru 2015 a profiluje kapelu jako ska/reggae. V archivním programu PUNKGEN se název Snadné pohyby objevuje také u koncertu v klubu Chlív v Ostravě-Porubě v březnu 2010 po boku The Kľemones, Disident a Aqva Silentia. Shoda názvu a ostravské lokality podporuje identifikaci obou záznamů jako stejné kapely, ale podrobnější historie, rok vzniku, sestava a diskografie zatím nejsou doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Snadné pohyby – koncertní profil a žánr",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/367009-2015-02-28-snadnepohyby-barrak",
+      "accessed_at": "2026-12-13",
+      "type": "concert_profile",
+      "notes": "Uvádí původní ska-rocksteady sestavu Snadných pohybů, Ostravu a vzpomínkový koncert v klubu Barrák 28. 2. 2015; kapelu označuje jako ska/reggae."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Snadné pohyby v programu koncertu 13. 3. 2010 v klubu Chlív, Ostrava-Poruba; dobový plakát potvrzuje line-up."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
