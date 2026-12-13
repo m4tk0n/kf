@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Mostecká česká punková kapela založená v roce 1995. Původní sestavu tvořili Zvíře (kytara), Kouba (baskytara), Pisky (bicí) a Filda (zpěv); Kouba byl později nahrazen Peprníkem (Pepr). Po personálních a organizačních problémech a odchodu Peprníka se kapela v srpnu 1998 rozpadla. V roce 2003 obnovila činnost pro koncertní turné, při němž za Piskyho nastoupil Šípus; po turné byl oznámen konec, přesto se kapela ještě příležitostně objevila na pódiu v letech 2005 a 2006. V roce 2015 se vrátila v původní sestavě, odehrála další koncerty a vydala CD Petroleus Mostensis, které znovu zpracovalo starší demosnímky a raritní skladby. Bandzone uvádí ukončení činnosti v roce 2022. Malomocnost prázdnoty je samostatná kapela; její personální a historická návaznost na Spínací špendlík neznamená totožnost obou projektů.",
+  "description": "Mostecká česká punková kapela založená v roce 1995. Původní sestavu tvořili Zvíře (kytara), Kouba (baskytara), Pisky (bicí) a Filda (zpěv); Kouba byl později nahrazen Peprníkem (Pepr). Po personálních a organizačních problémech a odchodu Peprníka se kapela v srpnu 1998 rozpadla. V roce 2003 obnovila činnost pro koncertní turné, při němž za Piskyho nastoupil Šípus; po turné byl oznámen konec, přesto se kapela ještě příležitostně objevila na pódiu v letech 2005 a 2006. V roce 2015 se vrátila v původní sestavě, odehrála další koncerty a vydala CD Petroleus Mostensis, které znovu zpracovalo starší demosnímky a raritní skladby. Bandzone uvádí ukončení činnosti v roce 2022. Malomocnost prázdnoty je samostatná kapela; její personální a historická návaznost na Spínací špendlík neznamená totožnost obou projektů. Kapela byla uvedena v plánovaném line-upu Bastardfestu vol. VI v Kladně 22. 1. 2022; akce byla zrušena.",
   "rok-od": 1995,
   "rok-do": 2022,
   "prvni koncert": null,
@@ -137,6 +137,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Koncertní přehled uvádí vystoupení 2. 9. 2011 v Neutralu (Plzeň), 22. 5. 2015 v Moskyto (Domažlice), 6. 6. 2015 a 12. 6. 2015 v Pohoda Music Clubu (Plzeň) a festival Jsme v hajzlu fest vol. IV v listopadu 2015."
+    },
+    {
+      "id": "S9",
+      "title": "Bastardfest vol. VI – plánovaný, následně zrušený line-up",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/26474-bastardfest-vol-vi",
+      "accessed_at": "2026-12-13",
+      "type": "cancelled_event_reference",
+      "notes": "SMS Ticket uvádí Malomocnost Prázdnoty mezi plánovanými účinkujícími Bastardfestu vol. VI dne 22. 1. 2022; akce byla zrušena, nejde o doklad odehraného koncertu."
     }
   ],
   "field_verification": {
@@ -189,7 +198,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -238,7 +248,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/urls/web": {
@@ -446,6 +457,54 @@
       "source_ids": [
         "S3",
         "S5"
+      ]
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/notes": {
+      "verified": true,
+      "source_ids": [
+        "S9"
       ]
     }
   }
