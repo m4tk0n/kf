@@ -1,0 +1,144 @@
+{
+  "id": "b000823T",
+  "name": "TUT",
+  "genres": [
+    "rock",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Frýdecko-místecká kapela TUT vznikla z iniciativy kytaristy Radka na jaře 2001 po jeho odchodu z Downbelow. První sestavu tvořili Radek, zpěvák Pavel, baskytaristka Kristýna a bubeník Milan; po Milanově odchodu v roce 2001 se za bicí posadil Mirek a baskytaru převzala Katka. První koncertní období bylo spojeno se spoluprací s Downbelow. Vlastní koncert odehrála skupina v klubu Stolárna a na konci roku 2003 se dostala do semifinále soutěže Boomcup v Ostravě. Vystoupila na Sweetsen festu 008 ve Frýdku-Místku.",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "TUT – historie kapely a sestava",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/11-narozeniny-stounu/",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_band_history",
+      "notes": "Detailně popisuje vznik na jaře 2001, původní sestavu, personální změny, první koncerty a účast v semifinále Boomcup 2003."
+    },
+    {
+      "id": "S2",
+      "title": "Sweetsen fest 008 – program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_festival_program",
+      "notes": "Uvádí TUT mezi účinkujícími Sweetsen festu 4.–5. 7. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
