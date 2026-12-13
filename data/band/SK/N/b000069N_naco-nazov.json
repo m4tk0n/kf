@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská old-school punková skupina z Púchova. Historické kořeny sahají do podzimu 1993 ke skupině Punkhard; v prosinci 1994 vystupovala navazující sestava pod názvem S.E.? a na jaře 1995 se přejmenovala na Načo Názov. Punkhard, S.E.? a Načo Názov jsou evidovány jako samostatné identity s doloženou personální a historickou návazností. Po rozpadu v roce 1997 se kapela obnovovala v roce 1998 a znovu aktivně fungovala od roku 1999. Členové se v jednotlivých obdobích výrazně měnili; podrobnosti a nejistoty jsou uvedeny u pramenů. Přesné datum prvního koncertu pod názvem Načo Názov zatím není ověřeno. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu V v červenci 2006 je doložena dobovým festivalovým programem. V červenci 2008 vystoupila také na festivalu Punk Island v Dobrohošti. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN.",
+  "description": "Slovenská old-school punková skupina z Púchova. Historické kořeny sahají do podzimu 1993 ke skupině Punkhard; v prosinci 1994 vystupovala navazující sestava pod názvem S.E.? a na jaře 1995 se přejmenovala na Načo Názov. Punkhard, S.E.? a Načo Názov jsou evidovány jako samostatné identity s doloženou personální a historickou návazností. Po rozpadu v roce 1997 se kapela obnovovala v roce 1998 a znovu aktivně fungovala od roku 1999. Členové se v jednotlivých obdobích výrazně měnili; podrobnosti a nejistoty jsou uvedeny u pramenů. Přesné datum prvního koncertu pod názvem Načo Názov zatím není ověřeno. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu V v červenci 2006 je doložena dobovým festivalovým programem. V červenci 2008 vystoupila také na festivalu Punk Island v Dobrohošti. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN. Vystoupil(a) na Klobuckém punkování 2024 ve Valašských Kloboukách dne 12. 10. 2024.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
@@ -1093,6 +1093,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Ročníkový přehled PUNKGEN uvádí kapelu v pátečním nebo sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Přesný den vystoupení je v tomto záznamu znám pouze tam, kde jej uvádí samostatný denní program."
+    },
+    {
+      "id": "S86",
+      "title": "Klobucké punkování 2024",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/klobucke-punkovani-2024/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv akce potvrzuje účast Načo Názov na Klobuckém punkování 12. 10. 2024 ve Valašských Kloboukách."
     }
   ],
   "field_verification": {
@@ -1176,7 +1185,8 @@
         "S35",
         "S80",
         "PI2006_PG",
-        "PI2005_PG"
+        "PI2005_PG",
+        "S86"
       ]
     },
     "/rok-od": {
@@ -1465,7 +1475,8 @@
         "S82",
         "PI2007",
         "PI2006_PG",
-        "PI2005_PG"
+        "PI2005_PG",
+        "S86"
       ]
     },
     "/field_verification": {
@@ -11752,6 +11763,54 @@
     "/sources/84/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/85": {
+      "verified": true,
+      "source_ids": [
+        "S86"
+      ]
+    },
+    "/sources/85/id": {
+      "verified": true,
+      "source_ids": [
+        "S86"
+      ]
+    },
+    "/sources/85/title": {
+      "verified": true,
+      "source_ids": [
+        "S86"
+      ]
+    },
+    "/sources/85/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S86"
+      ]
+    },
+    "/sources/85/url": {
+      "verified": true,
+      "source_ids": [
+        "S86"
+      ]
+    },
+    "/sources/85/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S86"
+      ]
+    },
+    "/sources/85/type": {
+      "verified": true,
+      "source_ids": [
+        "S86"
+      ]
+    },
+    "/sources/85/notes": {
+      "verified": true,
+      "source_ids": [
+        "S86"
+      ]
     }
   },
   "koncerty": [
