@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Norská rock'n'rollová kapela z Osla, založená v roce 2001. Vystoupila na Festu Pod Parou v Trutnově 25.–27. 7. 2024 společně s N.V.Ú. a dalšími punkovými kapelami.",
+  "description": "Norská rock'n'rollová kapela z Osla, založená v roce 2001. Vystoupila na Festu Pod Parou v Trutnově 25.–27. 7. 2024 společně s N.V.Ú. a dalšími punkovými kapelami. Vystoupil(a) na Festu Pod Parou 2023 v Trutnově dne 29. 7. 2023.",
   "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_profile",
       "notes": "Festivalový profil uvádí norský původ a hard-rockové zařazení."
+    },
+    {
+      "id": "S3",
+      "title": "Fest Pod Parou 2023 – program 29. 7.",
+      "publisher": "Atlas Česka",
+      "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast The Carburetors dne 29. 7. 2023 v Trutnově."
     }
   ],
   "field_verification": {
@@ -92,7 +101,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -125,7 +135,56 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
