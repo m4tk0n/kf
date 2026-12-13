@@ -3300,3 +3300,15 @@ Prošel jsem všech 19 zastávek uvedených v indexu turné `t000003M`. Základn
 - `e000651P`: Punkplugged Acoustic Fest 2025 – kanonický záznam s 19 profily účinkujících. Duplicitní `e000679P` byl odstraněn po přenesení jeho dalšího zdroje.
 
 Všechny nově vytvořené profily, eventy a indexy jsou primárně uloženy v katalogu JSON. Tento checkpoint slouží pouze jako orientační výzkumný log.
+
+
+## N.V.Ú. – pokračování koncertní sítě, úplné line-upy 2025–2026 (13. 12. 2026)
+
+- `e000653P` Punk Legends Fest 2025, Budapest: všech 7 interpretů propojeno; nově vytvořen a připojen venue profil Barba Negra `v000277B`, Blue Stage.
+- `e000654M` Metla Fest 5 2025: všech 7 kapel propojeno; pořadatelský časový program ověřuje set N.V.Ú. 18:20–19:00.
+- `e000655Z` Zimní Metla Fest 2025: všechna 4 vystupující propojena.
+- `e000649F` Fest Pod Parou 2025: všech 39 kapel včetně N.V.Ú. propojeno; pořadatelský minutový program potvrzuje set 19. 7. 2025 18:25–19:15.
+- `e000656M` Máj a Les vol. 13 2026: rozšířeno z 15 na 36 profilovaných účinkujících. Doplněna Galea a kompletní seznam druhé stage včetně DJů, dále YellowHills Crew. Vznikly profily `b001269G` až `b001289Y` (21 nových profilů). U neověřených DJ aliasů jsou neznámé údaje ponechány jako null/prázdné; nepřisuzuji jim neověřenou biografii. Zůstává rozpor v termínu 1.–2. vs. 1.–3. 5. a v označení místa Areál sokolovny vs. Cihelna Morkovice. SMS Ticket uvádí Rocksteady, DNB CZ EVENTS Roxtedy; jména nejsou bez důkazu sloučena.
+- `e000689T` The Casualties / Rumkicks / N.V.Ú. / Ostrov P, První Patro Brno, 16. 11. 2023: nově založen event se čtyřmi účinkujícími. SMS Ticket uvádí všechny čtyři, Festivaly.eu ve svém seznamu vynechává Ostrov P; ponecháno v poznámce. Venue `v000271P` doplněno o adresu Dominikánská 342/19.
+
+Všechny uvedené eventy mají vyplněné `band_ids` a odpovídající položky `field_verification`; nové profily jsou zapsány do band indexů.
