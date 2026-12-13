@@ -4,13 +4,13 @@
   "country": "CZ",
   "city": "Litoměřice",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Lidická",
+    "number": "72/14"
   },
-  "description": "Hudební klub a koncertní prostor v Litoměřice. Konání akce Mosh & Pogo Tour 2024 – Baronka, Litoměřice na tomto místě je doloženo archivním záznamem. Přesná adresa a další provozní údaje zatím nebyly ověřeny.",
+  "description": "Hudební klub a music bar Baronka v Litoměřicích na adrese Lidická 72/14. Prostor pořádá živé koncerty a klubové hudební akce; oficiální web jej prezentuje jako litoměřický music bar.",
   "urls": {
-    "facebook": null,
-    "web": null
+    "facebook": "https://www.facebook.com/pages/Baronka/47528818959",
+    "web": "https://www.baronkaclub.cz/"
   },
   "sources": [
     {
@@ -21,6 +21,33 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Zdroj dokládá, že Baronka v Litoměřice bylo místem konání akce Mosh & Pogo Tour 2024 – Baronka, Litoměřice."
+    },
+    {
+      "id": "S2",
+      "title": "Baronka – kontakty klubu",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/klub/baronka?at=contacts&gp=1",
+      "accessed_at": "2026-12-13",
+      "type": "venue_directory",
+      "notes": "Kontaktní profil uvádí adresu Lidická 72/14, 412 01 Litoměřice a odkazy na web a Facebook."
+    },
+    {
+      "id": "S3",
+      "title": "Baronka Live Music – oficiální web",
+      "publisher": "Baronka Live Music",
+      "url": "https://www.baronkaclub.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_website",
+      "notes": "Oficiální web potvrzuje identitu prostoru jako litoměřického music baru Baronka a jeho koncertní program."
+    },
+    {
+      "id": "S4",
+      "title": "Baronka – profil klubu",
+      "publisher": "Darkzin",
+      "url": "https://buyer-api.darkzin.cz/kluby-cesko/baronka/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_database",
+      "notes": "Profil uvádí adresu Lidická 72/14, Litoměřice, kapacitu přibližně 150 osob a aktivní stav klubu."
     }
   ],
   "field_verification": {
@@ -47,39 +74,68 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -128,6 +184,144 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
