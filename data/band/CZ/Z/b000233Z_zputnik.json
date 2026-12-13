@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková skupina Zputnik, dříve Sputnik. Vedle typických punkových nástrojů používá samply a svou hudbu šíří volně. Bandzone uvádí sestavu Aneta (zpěv), Marisa a Klobouk (kytary) a Dr. Buben (bicí). První album vyšlo ještě pod názvem Sputnik; další alba byla vydávána pod jménem Zputnik.",
+  "description": "Pražská punková skupina Zputnik, dříve Sputnik. Vedle typických punkových nástrojů používá samply a svou hudbu šíří volně. Bandzone uvádí sestavu Aneta (zpěv), Marisa a Klobouk (kytary) a Dr. Buben (bicí). První album vyšlo ještě pod názvem Sputnik; další alba byla vydávána pod jménem Zputnik. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
@@ -89,6 +89,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí pražskou punk-industrial kapelu Zputnik (dříve Sputnik), web zputnik.cz a volně dostupná alba. Sestava na profilu: Aneta (zpěv), Marisa a Klobouk (kytary), Dr. Buben (bicí). CSMusic uvádí první album Průjezd hlavou pod názvem Sputnik a další alba pod názvem Zputnik: Sestry (2009), Ztráta přítele (2010), Bohyně pomsty (2011), Pyroman (2013), Chaos zničí řád (2015), Kalhotky zla a špíny (2016), Lidoop (2018)."
+    },
+    {
+      "id": "S4",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Zputnik na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -129,7 +138,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -171,7 +181,10 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S47"
+        "S47",
+        "S77",
+        "S2",
+        "S4"
       ]
     },
     "/urls/web": {
@@ -392,6 +405,54 @@
         "S47",
         "S77",
         "S2"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
