@@ -1,0 +1,255 @@
+{
+  "id": "b000578H",
+  "name": "HalloDrn",
+  "genres": [
+    "rock",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Chuchelna",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/hallodrn",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rocková kapela HalloDrn z Chuchelny působí na české scéně od počátku 90. let. Svůj osobitý styl označuje jako „village core“ – pevné kytarové riffy, hutná rytmika a texty reflektující život v podhůří Krkonoš. V roce 2007 se dostala do semifinále soutěže Skutečná liga. Z nahrávek jsou doloženy demo Svítání (2008), singly Převozník a Viktor (2011) a album Už bylo na čase (2022).",
+  "rok-od": 1990,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2008,
+      "nazev": "Svítání",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2011,
+      "nazev": "Převozník",
+      "nosic": "demo/single"
+    },
+    {
+      "rok": 2011,
+      "nazev": "Viktor",
+      "nosic": "demo/single"
+    },
+    {
+      "rok": 2022,
+      "nazev": "Už bylo na čase",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "HalloDrn – profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/hallodrn",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí Chuchelnu, působení od počátku 90. let, styl village core, semifinále Skutečné ligy 2007 a nahrávky 2008–2022."
+    },
+    {
+      "id": "S2",
+      "title": "HalloDrn – profil festivalové kapely",
+      "publisher": "Keltská noc",
+      "url": "https://www.keltskanoc.cz/kapely/hallodrn",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Uvádí historii od počátku 90. let a vývoj stylu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
