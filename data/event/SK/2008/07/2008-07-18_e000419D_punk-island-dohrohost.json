@@ -1,17 +1,49 @@
 {
   "id": "e000419D",
-  "name": "Punk Island – Hasiací Prístroj / Sitňan / Odpad / Punkreas / Cenzúra / další účinkující",
+  "name": "Punk Island vol. 7 – Dobrohošť",
   "datum_od": "2008-07-18",
   "datum_do": "2008-07-19",
   "country": "SK",
   "city": "Dohrohošť",
   "venue_id": null,
   "band_ids": [
-    "b000164H",
-    "b000270S",
+    "b001094A",
+    "b000077P",
+    "b000209K",
+    "b001124H",
+    "b000023S",
+    "b001113H",
+    "b000134N",
+    "b000069N",
+    "b000111Z",
+    "b000243R",
+    "b000280D",
     "b000213O",
+    "b000270S",
+    "b001138S",
+    "b000164H",
+    "b000296T",
+    "b000419D",
+    "b000664G",
+    "b001127B",
+    "b001126C",
+    "b001183T",
+    "b000208I",
     "b000219P",
-    "b000293C"
+    "b001128F",
+    "b000314W",
+    "b001137B",
+    "b000349T",
+    "b000260G",
+    "b000232Z",
+    "b000293C",
+    "b000668V",
+    "b001185L",
+    "b000250S",
+    "b000252P",
+    "b001125A",
+    "b000814S",
+    "b000198E"
   ],
   "tour_id": null,
   "sources": [
@@ -23,6 +55,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Ročníkový přehled uvádí tuto akci, datum, místo a program; kalendářní položka sama o sobě nepotvrzuje uskutečnění akce."
+    },
+    {
+      "id": "S2",
+      "title": "Punk Island Festival – kompletní časový program 2008",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_festival_program",
+      "notes": "Dobový program uvádí 37 identifikovatelných účinkujících ve dvou dnech. V časovém rozpisu jsou řádky chybně označeny rokem 2007, ale záhlaví stejného článku jednoznačně uvádí 18.–19. 7. 2008; správný ročník potvrzuje také PUNKGEN. Jméno „17 (H)“ je uvedeno v programu, ale bez bezpečného ztotožnění s konkrétní kapelou, proto nemá band ID."
     }
   ],
   "date_claims": [
@@ -33,6 +74,14 @@
         "S1"
       ],
       "notes": "PUNKGEN uvádí festival v rozsahu 2008-07-18 až 2008-07-19; přesný den vystoupení Hasiaci prístroj není určen."
+    },
+    {
+      "date": "2008-07-18",
+      "precision": "range",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Záhlaví dobového programu uvádí 18.–19. 7. 2008; v denním rozpisu je chybně vytištěn rok 2007. Den vystoupení každé kapely je doložen rozpisem, nikoli odvozen z pořadí."
     }
   ],
   "field_verification": {
@@ -43,7 +92,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
@@ -75,9 +125,10 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -87,13 +138,15 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0": {
@@ -124,6 +177,228 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/19": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/20": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/21": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/22": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/23": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/24": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/25": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/26": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/27": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/28": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/29": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/30": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/31": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/32": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/33": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/34": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/35": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/36": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
