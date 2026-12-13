@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrock'n'rollová kapela z Prahy, založená v září 1999. Prošla několika personálními i žánrovými změnami; v letech 2010–2012 se prezentovala heslem „Tohle není punk rock, to je provokace“. V sestavě doložené na Bandzone působili Ondřej (saxofon, flétna, zpěv), Michael (baskytara), Ulík (kytara a banjo) a Hrky (bicí). Diskografie zahrnuje MC Vyčůrat a spát (1999), Drsný šípy (2000), Parník (2003), Pijeme rum (2006) a Mein Bigbeat (2010/2011). Na Festu Pod Parou 2007 vystoupila v Moravské Třebové. Kapela je uvedena také v programu Punk Islandu vol. 7 v červenci 2008.",
+  "description": "Česká punkrock'n'rollová kapela z Prahy, založená v září 1999. Prošla několika personálními i žánrovými změnami; v letech 2010–2012 se prezentovala heslem „Tohle není punk rock, to je provokace“. V sestavě doložené na Bandzone působili Ondřej (saxofon, flétna, zpěv), Michael (baskytara), Ulík (kytara a banjo) a Hrky (bicí). Diskografie zahrnuje MC Vyčůrat a spát (1999), Drsný šípy (2000), Parník (2003), Pijeme rum (2006) a Mein Bigbeat (2010/2011). Na Festu Pod Parou 2007 vystoupila v Moravské Třebové. Kapela je uvedena také v programu Punk Islandu vol. 7 v červenci 2008. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
@@ -101,6 +101,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Program Punk Islandu vol. 7 v Dobrohošti 18.–19. 7. 2008 uvádí Vyčůrat a spát v line-upu."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -161,7 +170,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2008_PG"
+        "PI2008_PG",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -211,7 +221,8 @@
         "S3",
         "S4",
         "S5",
-        "PI2008_PG"
+        "PI2008_PG",
+        "PI2006_PG"
       ]
     },
     "/urls/web": {
@@ -636,6 +647,38 @@
       "source_ids": []
     },
     "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/notes": {
       "verified": true,
       "source_ids": []
     }
