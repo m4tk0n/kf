@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká hardcore-punková a rock'n'rollová kapela z pražského Žižkova, založená v roce 2014. Vydala EP The Last Goodbye (2015), stejnojmenné CD (2016), LP Situation Normal Still Fucked Up (2019) a split LP At War With Cops s italskými Call the Cops (2021).",
+  "description": "Česká hardcore-punková a rock'n'rollová kapela z pražského Žižkova, založená v roce 2014. Vydala EP The Last Goodbye (2015), stejnojmenné CD (2016), LP Situation Normal Still Fucked Up (2019) a split LP At War With Cops s italskými Call the Cops (2021). Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 2014,
   "rok-do": null,
   "prvni koncert": null,
@@ -56,6 +56,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_biography",
       "notes": "Profil uvádí Českou republiku, pražský Žižkov, vznik v roce 2014, hardcore/punkový přístup a diskografii z let 2015–2021."
+    },
+    {
+      "id": "S5",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Just Wär na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -97,7 +106,8 @@
         "S1",
         "S75",
         "S76",
-        "S77"
+        "S77",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -129,10 +139,11 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S75",
         "S76",
-        "S77"
+        "S77",
+        "S1",
+        "S5"
       ]
     },
     "/urls/web": {
@@ -150,6 +161,54 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
     }
   }
 }
