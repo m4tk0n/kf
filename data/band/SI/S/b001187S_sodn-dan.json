@@ -8,9 +8,7 @@
     "punk",
     "hardcore punk"
   ],
-  "rok_od": null,
   "prvni_koncert": null,
-  "rok_do": null,
   "urls": {
     "web": null,
     "bandzone": null,
@@ -114,10 +112,6 @@
       "source_ids": [
         "S2"
       ]
-    },
-    "/rok_od": {
-      "verified": false,
-      "source_ids": []
     },
     "/prvni_koncert": {
       "verified": false,
@@ -248,10 +242,6 @@
       "source_ids": [
         "S2"
       ]
-    },
-    "/rok_do": {
-      "verified": false,
-      "source_ids": []
     },
     "/sources/0": {
       "verified": true,
@@ -412,6 +402,16 @@
     "/sources/4/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
     }
-  }
+  },
+  "rok-od": null,
+  "rok-do": null
 }
