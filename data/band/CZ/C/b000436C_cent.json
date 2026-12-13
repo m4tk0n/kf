@@ -1,0 +1,192 @@
+{
+  "id": "b000436C",
+  "name": "Cent",
+  "genres": [
+    "rock",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Ostrava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ostravská hudební skupina Cent, doložená koncertními programy a videoklipem Chrám z roku 2009. Filmová databáze Filmdat eviduje klip Chrám jako vlastní hudební skladbu ostravské skupiny Cent. V únoru 2008 byla kapela uvedena v programu ostravského klubu Prostor společně s Orchideou, Light Pro, HC3 a Psychic Dependence. Na festivalu Ostrava Music City 2008 vystoupila na Red Stage. Rok vzniku, úplná sestava a diskografie zatím nejsou spolehlivě doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2009,
+      "nazev": "Chrám",
+      "nosic": "videoklip"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cent – videoklip Chrám",
+      "publisher": "Filmdat",
+      "url": "https://www.m.filmdat.cz/filmy.php?detail=2147",
+      "accessed_at": "2026-12-13",
+      "type": "music_video_archive",
+      "notes": "Uvádí ostravskou skupinu Cent, vlastní hudbu a videoklip Chrám z roku 2009."
+    },
+    {
+      "id": "S2",
+      "title": "Klub Prostor – program únor 2008",
+      "publisher": "Ostrava – městský obvod Moravská Ostrava a Přívoz",
+      "url": "https://moap.ostrava.cz/cs/o-moapu/media-a-zpravodajstvi/zpravodaj-centrum/rok-2008/c-documents-and-settings-mop377-dokumenty-ala-nky-2011-centrum-2008-va-e-kam_v_centru_unor_2008.pdf#page=4",
+      "accessed_at": "2026-12-13",
+      "type": "venue_program",
+      "notes": "Uvádí Cent mezi účinkujícími koncertu v ostravském klubu Prostor 29. 2. 2008."
+    },
+    {
+      "id": "S3",
+      "title": "Ostrava Music City 2008 – program",
+      "publisher": "PUNK IS NOT DEAD",
+      "url": "https://hudba-sport.estranky.cz/clanky/kapely_konzerty-a-festivaly.html",
+      "accessed_at": "2026-12-13",
+      "type": "event_program",
+      "notes": "Uvádí Cent na Red Stage 20. 9. 2008 v Ostravě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
