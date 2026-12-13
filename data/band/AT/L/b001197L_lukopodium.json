@@ -1,0 +1,468 @@
+{
+  "id": "b001197L",
+  "name": "Lükopodium",
+  "genres": [
+    "Deutschpunk",
+    "punk rock",
+    "street punk",
+    "hardcore punk"
+  ],
+  "country": "AT",
+  "city": "Amstetten",
+  "urls": {
+    "web": "http://luekopodium.tk",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rakouská Deutschpunková kapela z Amstettenu v Dolním Rakousku, založená v roce 2001 a rozpadlá v roce 2009. Hrála rychlý, agresivní punk rock s vlivy street punku a old-school hardcore; texty byly převážně v němčině. V sestavě z roku 2005 působili Dave, Lux, Stefan a Baz. Vydala několik samostatně vydaných CD, mezi doložené tituly patří Tötet Euch Doch Selbst (2003), Disorder (2004), Überwachungsstaat (2005) a Denk laut oder vergiss es (2007). Na Punk Islandu IV v Dobrohošti v červenci 2005 vystoupila v pátečním programu.",
+  "rok-od": 2001,
+  "rok-do": 2009,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2002,
+      "nazev": "Live Sex",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Tötet Euch Doch Selbst",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Disorder",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Jubilee 2004 – A Rattlesnake Vienna / Enemy Collaboration",
+      "nosic": "CD-3"
+    },
+    {
+      "rok": 2005,
+      "nazev": "Überwachungsstaat",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Denk laut oder vergiss es",
+      "nosic": "CD"
+    }
+  ],
+  "members": [
+    {
+      "name": "Dave Beneder",
+      "instrument": "kytara"
+    },
+    {
+      "name": "Lux",
+      "instrument": "kytara"
+    },
+    {
+      "name": "Stefan Riegler",
+      "instrument": "bicí"
+    },
+    {
+      "name": "Baz Losbichler",
+      "instrument": "baskytara"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lükopodium – kapelní archiv",
+      "publisher": "SR-Archiv",
+      "url": "https://sra.at/band/50033",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_database",
+      "notes": "Uvádí Amstetten-Neufurth, formování v roce 2001, konec v roce 2009, Deutschpunk/punk rock, sestavu a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Lükopodium – profil kapely",
+      "publisher": "Bandliste.de",
+      "url": "https://bandliste.de/en/bands/lukopodium",
+      "accessed_at": "2026-12-13",
+      "type": "band_database_profile",
+      "notes": "Kapela sama v archivovaném profilu uvádí původ v Amstettenu, činnost od konce roku 2001, rychlý agresivní punk rock se streetpunkovými a old-school hardcore vlivy a sestavu z roku 2005."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – Punk Island IV (2005)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí Lükopodium v pátečním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/2/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/2/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/3/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/3/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
