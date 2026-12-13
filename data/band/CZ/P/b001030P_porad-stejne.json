@@ -1,0 +1,158 @@
+{
+  "id": "b001030P",
+  "name": "Pořád Stejně",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/poradstejne",
+    "facebook": "https://www.facebook.com/kapelaporadstejne/",
+    "spotify": null
+  },
+  "description": "Brněnská punkrocková kapela založená 1. 1. 2019. Její koncert s kapelou Stopif v Brně 17. 12. 2021 uvádí archiv Darkzin; další koncerty potvrzuje Bandzone.",
+  "rok-od": 2019,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Stopif – koncertní záznamy 2021–2023",
+      "publisher": "Bandzone / Darkzin / Včelín Music Bar",
+      "url": "https://www.vcelinmusicbar.sk/odohrane",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive_and_event_listings",
+      "notes": "Záznamy dokládají koncerty Stopif s Voltage, Údolím dutých hlav a Koupím si kulomet v Brně 18. 2. 2023; s The Neunikneš a III.FO3 v Uničově 14. 10. 2023; a s Pořád Stejně a Barchou v Brně 17. 12. 2021. Včelín uvádí také koncert Stopif, Samoty a Kapitána 4. 11. 2023."
+    },
+    {
+      "id": "S2",
+      "title": "Pořád Stejně – profil a historie kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/poradstejne?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí Brno a punk-rockové zaměření."
+    },
+    {
+      "id": "S3",
+      "title": "Pořád Stejně – historie kapely",
+      "publisher": "SMSticket",
+      "url": "https://www.smsticket.cz/vstupenky/21430-porad-stejne-live-z-m13-kultura-do-domu",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí vznik kapely 1. 1. 2019 a punkrockový styl."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
