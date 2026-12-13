@@ -921,3 +921,37 @@ Výchozí kapela: N.V.Ú. (b000134N, CZ). Rozšíření vychází z jejích dohl
 - „PPS“ na koncertě v KD Podlavice 2008 – chybí nezávislá identifikace kapely.
 - „Oi Oi Piratoi“ a „Tribute to Freedom“ na Punkáči deťom 2022 – chybí nezávislá identifikace, země a profil.
 - Pokračovat v rekurzivním procházení koncertních historií účinkujících, přednostně kapel, u nichž katalog obsahuje více koncertů nebo archivní seznamy dalších společných akcí. U každé další akce kontrolovat úplnost line-upu, existenci profilů, správnou zemi a vazby v band_ids; neověřené identity ponechávat otevřené místo domýšlení.
+
+
+## Navazující dávka – koncertní síť N.V.Ú. a festivaly NB Foot Fest – 13. 12. 2026
+
+### Mosh & Pogo Tour 2024
+Zkontrolováno všech 19 zastávek uvedených v `data/index/indext_2024.json`. V eventech je evidováno N.V.Ú. (`b000134N`) a Streetmachine (`b001242S`); na zastávce v Kutné Hoře (`e000658M`) je navíc Rumble Ansamble (`b001247R`). Záznamy:
+- `e000663P` Rock Café Praha (9. 2.)
+- `e000658M` Česká 1 Kutná Hora (17. 2.) – navíc Rumble Ansamble
+- `e000664K` Black Road Café Kladno (23. 2.)
+- `e000665Z` GoGo klub Znojmo (24. 2.)
+- `e000659N` Rock Hill Ostrava (1. 3.) – navíc Primary Resistance (`b001248P`) a IQ:60 (`b001249I`)
+- `e000666K` MusicBar Drago Kopřivnice (2. 3.) – navíc IQ:60 (`b001249I`)
+- `e000667L` Baronka Litoměřice (8. 3.)
+- `e000668P` Boss Bar Poděbrady (15. 3.)
+- `e000669H` Beaver Club Hradec Králové (16. 3.)
+- `e000660N` Alternativní klub Tyjátr Svitavy (22. 3.) – navíc Upside Down!cz (`b001043U`)
+- `e000670U` Klub Kladívko Ústí nad Labem (30. 3.)
+- `e000671H` Klub OKO Havlíčkův Brod (5. 4.) – Tass (`b000587T`), Salazar (`b001250S`) a Carrera Kai (`b001251C`)
+- `e000661N` Divadlo pod Lampou Plzeň (26. 4.)
+- `e000672O` 15 minut music club Olomouc (4. 5.)
+- `e000662N` R Klub Chrudim (10. 5.)
+- `e000673P` Divadelní klub Polička (17. 5.)
+- `e000674U` Dobré Místo Újezdec (31. 5.)
+- `e000676U` Klub Mír Uherské Hradiště (27. 9.)
+- `e000677B` Melodka Brno (28. 9.)
+
+### Další koncerty a festivaly
+- `e000688N` – N.V.Ú. (`b000134N`), Streetmachine (`b001242S`) a Záviš (`b000571Z`), Alternativní klub Tyjátr Svitavy, 31. 3. 2023; ověřeno městským kulturním programem a archivem klubu.
+- `e000687N` – NB Foot Fest 2023, 19. 8. 2023, osm účinkujících: Bermudskej kvádr (`b000540B`), Biblbroxx (`b001041B`), Colectiv (`b001264C`), Deloraine (`b001265D`), Foggy Dude (`b001266F`), Hannibal Lecter (`b001211H`), Povodí Ohře (`b001267P`) a XIII. století (`b001268X`). Colectiv je v line-upu Festivaly.eu, ale chybí v dobové pozvánce CS MUSIC; účast proto zůstává doložena jediným zdrojem.
+- `e000680N` – NB Foot Fest 2024, 24. 8. 2024, osm účinkujících: SPS (`b000021S`), Pirates of the Pubs (`b000546P`), Vítkovo kvarteto (`b001260V`), Hakmak (`b001261H`), Moravian Bastards (`b001219M`), Streetmachine (`b001242S`), Sukulent Sound (`b001262S`) a Votchi (`b001263V`).
+- `e000650N` – NB Foot Fest 2025: doplněn šestý účinkující Jiří Schelinger Tribute Mladen Djelmo (`b001239J`); jeho samostatný profil byl vytvořen a zařazen do indexu.
+- Punkplugged Acoustic Fest 2025: `e000651P` ponechán jako kanonický záznam s kompletním 19členným line-upem. Z `e000679P` byl přenesen zdroj Needtohear a záznam byl odstraněn jako duplicita; odstraněna také jeho položka z měsíčního indexu. Všech 19 profilů účinkujících je v eventu propojeno.
+
+Nově vytvořené profily v této dávce: `b001239J`, `b001260V`, `b001261H`, `b001262S`, `b001263V`, `b001264C`, `b001265D`, `b001266F`, `b001267P`, `b001268X`. Všechny byly doplněny do příslušných band indexů. U každého nového eventu jsou uvedeny vazby na existující či nově vytvořené profily účinkujících.
