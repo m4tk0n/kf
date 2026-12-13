@@ -13,13 +13,24 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Litomyšle, která podle vlastního webu působí od roku 2014. Vystoupila na punkovém festivalu v Mírovce 23. 9. 2023 společně se Stopif, Vision Days, Zputnikem a dalšími kapelami. Dne 22. 3. 2024 vystoupila jako host na koncertě N.V.Ú. a Streetmachine v klubu Tyjátr ve Svitavách v rámci Mosh & Pogo Tour 2024.",
+  "description": "Česká punkrocková kapela z Litomyšle, která podle vlastního webu působí od roku 2014. Vystoupila na punkovém festivalu v Mírovce 23. 9. 2023 společně se Stopif, Vision Days, Zputnikem a dalšími kapelami. Dne 22. 3. 2024 vystoupila jako host na koncertě N.V.Ú. a Streetmachine v klubu Tyjátr ve Svitavách v rámci Mosh & Pogo Tour 2024. Aktuální sestavu tvoří Kwanzaa (kytara a hlavní zpěv), Mišák (baskytara a doprovodný zpěv), Vojta (kytara a doprovodný zpěv) a Jířa (bicí). Kapela vydala singl Tenkrát (2019) a singl Krysí závod (2026) a pořádá vlastní Upside Down!cz Fest v Litomyšli.",
   "rok-od": 2014,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2019,
+      "nazev": "Tenkrát",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2026,
+      "nazev": "Krysí závod",
+      "nosic": "singl"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -37,7 +48,7 @@
       "url": "https://www.upsidedownpunk.cz/",
       "accessed_at": "2026-12-13",
       "type": "official_band_profile",
-      "notes": "Uvádí Litomyšl, punkrockové zaměření a aktivitu od roku 2014."
+      "notes": "Oficiální web potvrzuje Litomyšl, punkrockové zaměření a aktivitu od roku 2014; uvádí současnou sestavu Kwanzaa, Mišák, Vojta a Jířa a nahrávky Tenkrát (2019) a Krysí závod (2026)."
     },
     {
       "id": "S3",
@@ -123,7 +134,6 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3",
         "S4"
       ]
     },
@@ -150,8 +160,10 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -193,6 +205,54 @@
     "/sources/3/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
   }
 }
