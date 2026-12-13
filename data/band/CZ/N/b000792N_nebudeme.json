@@ -1,0 +1,147 @@
+{
+  "id": "b000792N",
+  "name": "Ne!budeme",
+  "genres": [
+    "punk rock",
+    "rock'n'roll"
+  ],
+  "country": "CZ",
+  "city": "Valašské Meziříčí",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/nebudeme",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrock'n'rollová kapela N!B – Ne!budeme pochází z Valašského Meziříčí. Podle svého profilu hraje od roku 2003 syrovou a energickou hudbu; uváděná pětičlenná sestava tvoří Fyl, Jindra, Zebra, Chorche a Replet. V koncertním archivu PUNKGEN je kapela pod názvem Ne!budeme uvedena v programu koncertu v klubu Mír v Uherském Hradišti v lednu 2007 po boku dalších punkových skupin. Propojení profilu N!B s tímto starším zápisem je pravděpodobné díky shodě názvu, avšak historická identita ještě vyžaduje potvrzení. Dostupný profil uvádí skladby a koncertní aktivitu, ale přesný seznam oficiálních alb není z něj jednoznačný.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "N!B – Ne!budeme: oficiální profil a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/nebudeme",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Valašské Meziříčí, punk-rock'n'roll, aktivitu od roku 2003 a pětičlennou sestavu Fyl, Jindra, Zebra, Chorche a Replet."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "V programu koncertu 27. 1. 2007 v klubu Mír je uvedena kapela Ne!budeme; archivní záznam potvrzuje plánovaný lineup, nikoli samostatně uskutečnění akce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
