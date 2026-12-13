@@ -13,13 +13,79 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Anglická punkrocková kapela ze Sunderlandu, založená v roce 1979. Vystoupila na Festu Pod Parou v Trutnově 25.–27. 7. 2024 společně s N.V.Ú. a dalšími punkovými kapelami. Účast v programu Punk Islandu V v Dobrohošti 21. 7. 2006 je doložena dobovým archivem festivalového line-upu.",
+  "description": "Britská punkrocková kapela The Toy Dolls vznikla v Sunderlandu v říjnu 1979. Původní sestavu tvořili zpěvák Pete „Zulu“ Robson, kytarista Michael „Olga“ Algar, baskytarista Philip „Flip“ Dugdale a bubeník Colin „Mr Scott“ Scott. Po odchodu Zulu a krátkém působení zpěváka Huda převzal zpěv i kytaru Olga a skupina pokračovala jako trio. První koncert odehrála 20. 10. 1979 v Millview Social Clubu v Sunderlandu. Debutový singl Tommy Kowey’s Car / She Goes to Finos vyšel v roce 1980; první album Dig That Groove Baby následovalo v roce 1983. Kapela je známá melodickým, humorným punk rockem a dlouhou řadou studiových alb. Na Punk Islandu V v Dobrohošti byla uvedena v programu 21.–22. 7. 2006.",
   "rok-od": 1979,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1983,
+      "nazev": "Dig That Groove Baby",
+      "nosic": "album"
+    },
+    {
+      "rok": 1985,
+      "nazev": "A Far Out Disc",
+      "nosic": "album"
+    },
+    {
+      "rok": 1986,
+      "nazev": "Idle Gossip",
+      "nosic": "album"
+    },
+    {
+      "rok": 1987,
+      "nazev": "Bare Faced Cheek",
+      "nosic": "album"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Wakey Wakey",
+      "nosic": "album"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Fat Bob's Feet",
+      "nosic": "album"
+    },
+    {
+      "rok": 1993,
+      "nazev": "Absurd-Ditties",
+      "nosic": "album"
+    },
+    {
+      "rok": 1995,
+      "nazev": "Orcastrated",
+      "nosic": "album"
+    },
+    {
+      "rok": 1997,
+      "nazev": "One More Megabyte",
+      "nosic": "album"
+    },
+    {
+      "rok": 2000,
+      "nazev": "Anniversary Anthems",
+      "nosic": "album"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Our Last Album?",
+      "nosic": "album"
+    },
+    {
+      "rok": 2012,
+      "nazev": "The Album After the Last One",
+      "nosic": "album"
+    },
+    {
+      "rok": 2019,
+      "nazev": "Episode XIII",
+      "nosic": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -47,6 +113,51 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu V v Dobrohošti 21.–22. 7. 2006 uvádí The Toy Dolls (UK) v pátečním line-upu."
+    },
+    {
+      "title": "The Toy Dolls – biografie a diskografie",
+      "publisher": "Spirit of Rock",
+      "url": "https://www.spirit-of-rock.com/en/band/The_Toy_Dolls",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography_discography",
+      "notes": "Uvádí vznik v roce 1979 v Sunderlandu, punkrockový žánr, současnou sestavu a studiová alba 1983–2019.",
+      "id": "S3"
+    },
+    {
+      "title": "The Toy Dolls – profil a historie",
+      "publisher": "AllMusic",
+      "url": "https://www.allmusic.com/artist/the-toy-dolls-mn0000014044",
+      "accessed_at": "2026-12-13",
+      "type": "music_biography",
+      "notes": "Uvádí vznik v Sunderlandu v roce 1979, původní sestavu Pete Zulu, Olga, Flip a Mr Scott a historii kapely včetně alb.",
+      "id": "S4"
+    },
+    {
+      "title": "The Toy Dolls – historie a první koncert",
+      "publisher": "Sennheiser",
+      "url": "https://www.sennheiser.com/en-de/artists/the-toy-dolls",
+      "accessed_at": "2026-12-13",
+      "type": "artist_profile",
+      "notes": "Potvrzuje britský punkrockový žánr, vznik v roce 1979 a první koncert v Millview Social Club v Sunderlandu 20. 10. 1979.",
+      "id": "S5"
+    },
+    {
+      "title": "Punk Island 2006 – archiv festivalových setlistů",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/festival/2006/punk-island-2006-73d4ba55.html",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí The Toy Dolls v pátečním programu Punk Islandu V v roce 2006.",
+      "id": "S6"
+    },
+    {
+      "title": "Punk Island vol. 5 – dobový program",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1919",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí The Toy Dolls jako hlavní zahraniční atrakci ročníku 21.–22. 7. 2006.",
+      "id": "S7"
     }
   ],
   "field_verification": {
@@ -64,7 +175,8 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5"
       ]
     },
     "/country": {
@@ -75,7 +187,10 @@
     },
     "/city": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -100,15 +215,18 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "PI2006_PG"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5"
       ]
     },
     "/rok-do": {
@@ -128,27 +246,36 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
         "S2",
-        "PI2006_PG"
+        "PI2006_PG",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/genres/0": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5"
       ]
     },
     "/genres/1": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5"
       ]
     },
     "/sources/0": {
@@ -246,6 +373,393 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/5": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/6": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/7": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/8": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/9": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/10": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/11": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/11/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/12": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/12/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/12/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/12/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     }
-  }
+  },
+  "members": [
+    {
+      "name": "Michael „Olga“ Algar",
+      "role": "zpěv, kytara"
+    },
+    {
+      "name": "Tom „Tommy Goober“ Blyth",
+      "role": "baskytara"
+    },
+    {
+      "name": "Duncan Redmonds",
+      "role": "bicí"
+    }
+  ]
 }
