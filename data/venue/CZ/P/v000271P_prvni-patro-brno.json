@@ -1,0 +1,170 @@
+{
+  "id": "v000271P",
+  "name": "První Patro",
+  "country": "CZ",
+  "city": "Brno",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Koncertní a kulturní prostor v Brno. Jeho využití jako místa konání akce The Exploited – FPP Warm Up – N.V.Ú. / Ilegality / Out of Control – První Patro, Brno je doloženo zdroji připojenými k této události. Přesná adresa nebyla v použitých pramenech zjištěna.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Fest Pod Parou Warm Ups 2025 – oficiální oznámení",
+      "publisher": "Fest Pod Parou",
+      "url": "https://podparou.cz/novinky/detail/id/2441",
+      "accessed_at": "2026-12-13",
+      "type": "official_event_announcement",
+      "notes": "SMS Ticket uvádí 16. 1. 2025 od 18:00, První Patro Brno; The Exploited, N.V.Ú., Ilegality a Out of Control. Oficiální pořadatel potvrzuje stejný line-up."
+    },
+    {
+      "id": "S2",
+      "title": "The Exploited – FPP Warm Up – N.V.Ú. / Ilegality / Out of Control – První Patro, Brno",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/51411-the-exploited-fpp-warm-up-prvni-patro-brno-n-v-u-out-of-control",
+      "accessed_at": "2026-12-13",
+      "type": "ticketing_event_listing",
+      "notes": "SMS Ticket uvádí 16. 1. 2025 od 18:00, První Patro Brno; The Exploited, N.V.Ú., Ilegality a Out of Control. Oficiální pořadatel potvrzuje stejný line-up."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
