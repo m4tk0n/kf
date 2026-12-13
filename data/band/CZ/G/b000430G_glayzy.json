@@ -1,0 +1,347 @@
+{
+  "id": "b000430G",
+  "name": "Glayzy",
+  "genres": [
+    "alternative rock",
+    "pop rock",
+    "hard rock",
+    "punk psychorock"
+  ],
+  "country": "CZ",
+  "city": "Bohumín",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/glayzy",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká alternativní a pop-rocková kapela Glayzy vznikla na podzim roku 1992 ve Věřňovicích na Bohumínsku. Mezinárodní, genderově smíšená sestava kombinovala rockové a popové prvky s energickým pódiovým projevem; dobové zdroje ji popisovaly také jako polodívčí hardrockovou skupinu a punk-psychorockovou kapelu. V roce 1999 vydala demo Nacogas, v roce 2000 nahrávku Outsider a v roce 2002 album Discophobia. V roce 2004 představila album Pantharei. Kapela vystoupila na festivalu Ostrava Music City 2008.",
+  "rok-od": 1992,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1999,
+      "nazev": "Nacogas",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2000,
+      "nazev": "Outsider",
+      "nosic": "demo / album"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Discophobia",
+      "nosic": "album"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Pantharei",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Glayzy – historie a diskografie",
+      "publisher": "Obec Dobrá",
+      "url": "https://old.dobra.cz/soubory/doberske-listy/1408.pdf#page=7",
+      "accessed_at": "2026-12-13",
+      "type": "local_press_profile",
+      "notes": "Uvádí historii, sestavu, dema Nacogas (1999), Outsider (2000) a album Discophobia (2002)."
+    },
+    {
+      "id": "S2",
+      "title": "Glayzy – rozhovor a historie",
+      "publisher": "František Kovač",
+      "url": "https://www.frantisekkovac.com/rozhovory/glayzy-napric-zanry-i-narody/",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Rozhovor z roku 2004 popisuje šestičlennou sestavu a kapelu z česko-polského pomezí."
+    },
+    {
+      "id": "S3",
+      "title": "Glayzy – výročí 20 let",
+      "publisher": "Bohumínské městské noviny",
+      "url": "https://pv.svkos.cz/Oko/Oko_2013/oko_2013_2.pdf#page=11",
+      "accessed_at": "2026-12-13",
+      "type": "local_press_profile",
+      "notes": "Článek z roku 2013 uvádí, že skupina z Věřňovic/Bohumínska působí přibližně 20 let, a popisuje členy."
+    },
+    {
+      "id": "S4",
+      "title": "Glayzy – profil a koncertní archiv",
+      "publisher": "Kofola Music Club",
+      "url": "https://www.kofolamusicclub.cz/reporty/?report_m=1&report_y=2008",
+      "accessed_at": "2026-12-13",
+      "type": "venue_archive",
+      "notes": "Uvádí Glayzy jako polodívčí hardrockovou kapelu a zachycuje její koncertní činnost."
+    },
+    {
+      "id": "S5",
+      "title": "Ostrava Music City 2008 – program",
+      "publisher": "PUNK IS NOT DEAD",
+      "url": "https://hudba-sport.estranky.cz/clanky/kapely_konzerty-a-festivaly.html",
+      "accessed_at": "2026-12-13",
+      "type": "event_program",
+      "notes": "Uvádí Glayzy na Red Stage 20. 9. 2008 v Ostravě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
