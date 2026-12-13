@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Italská hardcorepunková kapela, která vznikla v roce 2004 přejmenováním skupiny The Bloodline. Podle dobového rozhovoru pokračovala pod novým názvem celá sestava The Bloodline; členové uváděli, že po změně názvu začali psát tvrdší a techničtější materiál. Rozhovor dokládá koncertní činnost po Evropě a nahrávky Terror Nation, Terror Forever Forever Terror a Demolition. Musicbase lokalizuje kapelu do Piacenzy. Student News dokládá koncert The Vendetta v klubu No Mercy ve Varšavě 15. 12. 2009. PunkGen ji dále uvádí v programu Punk Islandu IV v Dobrohošti v červenci 2005; tato festivalová položka je vedena jako archivní programová stopa. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy. Dobový článek Pravda.sk z 21. 7. 2005 řadí kapelu mezi hlavní účinkující čtvrtého ročníku Punk Islandu v Dobrohošti.",
+  "description": "Italská hardcorepunková kapela z Piacenzy, která v květnu 2004 vznikla přejmenováním skupiny The Bloodline. Podle dobového rozhovoru pokračovala pod novým názvem celá sestava The Bloodline; po změně názvu začala psát tvrdší a techničtější materiál. Rozhovor dokládá evropskou koncertní činnost a nahrávky Terror Nation, Terror Forever Forever Terror a Demolition. Student News dokládá koncert v klubu No Mercy ve Varšavě 15. 12. 2009. Kapelu uvádějí oba dobové programy Punk Islandu IV v Dobrohošti v červenci 2005; článek Pravda.sk z 21. 7. 2005 ji navíc výslovně řadí mezi hlavní účinkující festivalu.",
   "rok-od": 2004,
   "rok-do": null,
   "prvni koncert": null,
@@ -88,13 +88,14 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2005_PP",
+        "PI2005_PRAVDA"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2",
         "S3"
       ]
@@ -164,7 +165,7 @@
       ]
     },
     "/rok-do": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/prvni koncert": {
@@ -180,19 +181,15 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3",
-        "S4",
-        "PI2005_PP",
-        "PI2005_PRAVDA"
-      ]
+      "source_ids": []
     },
     "/sources/0": {
       "verified": true,
