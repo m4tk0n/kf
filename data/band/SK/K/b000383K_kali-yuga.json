@@ -1,0 +1,163 @@
+{
+  "id": "b000383K",
+  "name": "Kali-Yuga",
+  "genres": [
+    "punk"
+  ],
+  "country": "SK",
+  "city": "Martin",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela z Martina, doložená v místní scéně nejpozději od roku 2004. Dobový fanzin Real Enemy ji výslovně označuje jako martinskou kapelu a zařazuje ji do programu Kanál Párty V v květnu 2004. PUNKGEN ji uvádí na Underground Festu v Martině 8. července 2006 a na dalších koncertech v Martině a okolí. V dostupných pramenech zatím nejsou spolehlivě doloženy rok založení, kompletní sestava ani diskografie.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kanál Párty V – Martin 29. 05. 2004",
+      "publisher": "Real Enemy",
+      "url": "https://knihovna.skinhead.cz/real_enemy/re_2.pdf#page=13",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_fanzine_report",
+      "notes": "Dobová reportáž označuje Kali-Yugu jako martinskou kapelu a popisuje její vystoupení na Kanál Párty V."
+    },
+    {
+      "id": "S2",
+      "title": "Underground Fest 2006 – line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Kali-yugu mezi účinkujícími Underground Festu 8. 7. 2006 v Martině; v řádku programu je pravopisná varianta Kaly-yuga."
+    },
+    {
+      "id": "S3",
+      "title": "Kali-Yuga – koncertní záznam",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/426663-martin-amfiteater-underground-fest-2004",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Koncertní archiv uvádí Kali-Yugu v programu Underground Festu v Martině; profil kapely nebyl na Bandzone založen."
+    },
+    {
+      "id": "S4",
+      "title": "Kali-Yuga – koncertní záznam",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/55230-turzovka-26-12-turzovka-depo-club-vargos-fest-kali-yuga",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Koncertní záznam z 26. 12. 2008 uvádí Kali-Yugu na akci ve Vargoš klubu v Turzovce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
