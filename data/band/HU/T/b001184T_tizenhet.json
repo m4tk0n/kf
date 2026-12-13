@@ -1,0 +1,452 @@
+{
+  "id": "b001184T",
+  "name": "Tizenhét",
+  "country": "HU",
+  "city": "Szombathely",
+  "genres": [
+    "ska",
+    "reggae",
+    "rocksteady",
+    "2 Tone"
+  ],
+  "rok_od": 2000,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": "https://www.facebook.com/tizenhetska/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/tizenhetska/",
+    "spotify": "https://open.spotify.com/album/14p2kxSns2aOlcatTN0DwA"
+  },
+  "description": "Maďarská ska kapela Tizenhét ze Szombathely, založená v září 2000. Původně vystupovala jako Tizenhét és a Pijer. Její zvuk propojuje první a druhou vlnu ska, reggae a rocksteady; později se rozšířila dechová sekce. V sestavě popsané v roce 2007 byli Szalay Szabolcs (zpěv), Kocsis Péter (bicí), Dénes Szilveszter (kytara), Németh Attila (kytara), Horváth Bence Ede (baskytara), Gombos Sára (saxofon), Gombos Zsolt (klávesy), Vincze Balázs (trubka), Sebők Márton a Pál Zoltán (trombony). Debutové album Moonstompin vyšlo v září 2008. V časovém programu Punk Islandu vol. 7 je kapela zapsána jako „17 (H)“.",
+  "diskografie": [
+    {
+      "title": "Moonstompin",
+      "year": 2008,
+      "type": "album"
+    }
+  ],
+  "members": [
+    {
+      "name": "Szalay Szabolcs",
+      "role": "zpěv"
+    },
+    {
+      "name": "Kocsis Péter",
+      "role": "bicí"
+    },
+    {
+      "name": "Dénes Szilveszter",
+      "role": "kytara"
+    },
+    {
+      "name": "Németh Attila",
+      "role": "kytara"
+    },
+    {
+      "name": "Horváth Bence Ede",
+      "role": "baskytara"
+    },
+    {
+      "name": "Gombos Sára",
+      "role": "saxofon"
+    },
+    {
+      "name": "Gombos Zsolt",
+      "role": "klávesy"
+    },
+    {
+      "name": "Vincze Balázs",
+      "role": "trubka"
+    },
+    {
+      "name": "Sebők Márton",
+      "role": "trombon"
+    },
+    {
+      "name": "Pál Zoltán",
+      "role": "trombon"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tizenhét – biografie, sestava a žánry",
+      "publisher": "Zene.hu",
+      "url": "https://zene.hu/cikkek/cikk.php?id=8953",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí vznik v roce 2000 ve Szombathely, původní sestavu, pozdější členy a kombinaci ska, reggae a rocksteady."
+    },
+    {
+      "id": "S2",
+      "title": "Tizenhét – rozhovor a historie",
+      "publisher": "VAOL",
+      "url": "https://www.vaol.hu/cimlapon/2007/11/tizenhetet-egy-csapasra",
+      "accessed_at": "2026-12-13",
+      "type": "local_press_article",
+      "notes": "Článek z 8. 11. 2007 potvrzuje sedmiletou historii kapely, původ ve Szombathely, ska styl a tehdejší členy."
+    },
+    {
+      "id": "S3",
+      "title": "Tizenhét – debutové album Moonstompin",
+      "publisher": "Vaskarika",
+      "url": "https://vaskarika.hu/hirek/reszletek/182/",
+      "accessed_at": "2026-12-13",
+      "type": "album_release",
+      "notes": "Článek z 23. 9. 2008 oznamuje první album Moonstompin po osmi letech existence a popisuje ska, reggae a rocksteady styl."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island vol. 7 – program a line-up",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program uvádí 17 (H) v pátek 18. 7. 2008 v Dobrohošti; identifikace jako Tizenhét je podpořena dobovými profily kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/4/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/4/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/5/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/5/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/6/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/6/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/7": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/7/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/7/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/8": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/8/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/8/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/9": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/9/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/9/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
