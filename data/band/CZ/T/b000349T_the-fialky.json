@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková kapela The Fialky, založená v únoru 2000. Hlásí se k punku 77 a navazuje na první vlnu punkrocku. Oficiální web dokumentuje sestavy, vývoj kapely a diskografii od raných demo CD po novější studiová a vinylová vydání. V červenci 2008 byla uvedena také v programu festivalu Punk Island v Dobrohošti na Slovensku.",
+  "description": "Pražská punková kapela The Fialky, založená v únoru 2000. Hlásí se k punku 77 a navazuje na první vlnu punkrocku. Oficiální web dokumentuje sestavy, vývoj kapely a diskografii od raných demo CD po novější studiová a vinylová vydání. V červenci 2008 byla uvedena také v programu festivalu Punk Island v Dobrohošti na Slovensku. Kapela byla uvedena v plánovaném line-upu Bastardfestu vol. VI v Kladně 22. 1. 2022; akce byla zrušena.",
   "rok-od": 2000,
   "rok-do": null,
   "prvni koncert": null,
@@ -148,6 +148,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový festivalový přehled uvádí The Fialky v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "S4",
+      "title": "Bastardfest vol. VI – plánovaný, následně zrušený line-up",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/26474-bastardfest-vol-vi",
+      "accessed_at": "2026-12-13",
+      "type": "cancelled_event_reference",
+      "notes": "SMS Ticket uvádí The Fialky mezi plánovanými účinkujícími Bastardfestu vol. VI dne 22. 1. 2022; akce byla zrušena, nejde o doklad odehraného koncertu."
     }
   ],
   "field_verification": {
@@ -190,7 +199,8 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -233,7 +243,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S3"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
@@ -678,6 +690,54 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
