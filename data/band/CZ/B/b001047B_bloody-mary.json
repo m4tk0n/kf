@@ -1,0 +1,138 @@
+{
+  "id": "b001047B",
+  "name": "Bloody Mary",
+  "genres": [
+    "punk",
+    "punk rock'n'roll"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/bloodymary",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská punkrock'n'rollová kapela působící na scéně od roku 2013 a hlásící se k myšlence Punks and Skins United. Její vystoupení s !V.V.Ú. a RV4 v Mladé Boleslavi 10. 6. 2023 uvádí oficiální koncertní archiv !V.V.Ú.",
+  "rok-od": 2013,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. dokládá koncerty s DMK a Undankbar v Lounách 14. 2. 2026, Pavilonem 9 ve Slatiňanech 20. 7. 2024, Bloody Mary a RV4 v Mladé Boleslavi 10. 6. 2023, The Cool Trick v Kutné Hoře 24. 3. 2023, Urticou v Praze 2. 11. 2022, Gun Dreams v Praze 26. 10. 2023, Bandou v Českých Budějovicích 7. 4. 2023 a SBK v Praze 31. 1. 2026."
+    },
+    {
+      "id": "S2",
+      "title": "Bloody Mary – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/bloodymary",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí Brno, punkrock'n'roll a působení od roku 2013."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
