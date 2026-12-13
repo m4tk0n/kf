@@ -1,22 +1,52 @@
 {
   "id": "b000685D",
   "name": "Depresy",
-  "genres": [],
+  "genres": [
+    "death metal",
+    "symphonic black metal",
+    "symphonic death metal"
+  ],
   "country": "SK",
-  "city": null,
+  "city": "Trenčín",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina uvedená mezi účinkujícími festivalu Urpín Fest 2017 v Banské Bystrici. Další údaje o městě původu, žánru, sestavě a diskografii nejsou z použitého programu doloženy.",
-  "rok-od": null,
+  "description": "Slovenská deathmetalová kapela Depresy z Trenčína vznikla v roce 1991. Rané období se neslo v klasickém death metalu, později kapela rozvinula symfonický black/death metal s klávesami a temnými atmosférickými prvky. V roce 1992 vzniklo nevydané demo If Dream Will Be Real; následovala nahrávka A Grand Magnificence (1993), album Sighting (1997), Psychomantium Phenomenon (2000) a Morphic Fields (2004). Kapela je personálně propojena s Attack of Rage, zejména prostřednictvím bubeníka Hoyase.",
+  "rok-od": 1991,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1992,
+      "nazev": "If Dream Will Be Real",
+      "nosic": "demo, unreleased"
+    },
+    {
+      "rok": 1993,
+      "nazev": "A Grand Magnificence",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Sighting",
+      "nosic": "album"
+    },
+    {
+      "rok": 2000,
+      "nazev": "Psychomantium Phenomenon",
+      "nosic": "album"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Morphic Fields",
+      "nosic": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +56,33 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Kapela je uvedena v přehledu účinkujících Urpín Festu 2017 v Banské Bystrici."
+    },
+    {
+      "id": "S2",
+      "title": "Depresy – profil a diskografie",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/bands/Depresy/623",
+      "accessed_at": "2026-12-13",
+      "type": "metal_band_database",
+      "notes": "Uvádí Trenčín, vznik 1991, vývoj death metalu k symfonickému black/death metalu, členy a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Depresy – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/depresy",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Oficiální profil slovenské kapely Depresy."
+    },
+    {
+      "id": "S4",
+      "title": "Attack of Rage – personální vazba na Depresy",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/bands/Attack_of_Rage/92905",
+      "accessed_at": "2026-12-13",
+      "type": "metal_band_database",
+      "notes": "Uvádí bubeníka Luboše Duckyho jako člena Attack of Rage a dřívějšího člena Depresy."
     }
   ],
   "field_verification": {
@@ -40,16 +97,31 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -58,12 +130,20 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -82,13 +162,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
@@ -106,6 +194,141 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
   }
 }
