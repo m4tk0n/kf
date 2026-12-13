@@ -7,13 +7,13 @@
   "country": "CZ",
   "city": "Havlíčkův Brod",
   "urls": {
-    "web": null,
-    "bandzone": null,
+    "web": "https://cecek.com/",
+    "bandzone": "https://bandzone.cz/fan/cecekrecords",
     "facebook": null,
     "spotify": null
   },
-  "description": "S.P.D. je hudební projekt spojený s pořadatelem a vydavatelstvím Cecek Records. Zkratka znamená „Spermie Pro Dášu“. Cecek Records jej popisuje jako vlastní hudební projekt, v němž se účastníci pokoušejí o transformaci blíže nespecifikovaných hudebních směrů do jiných dimenzí; přesnější žánrové zařazení proto není doloženo a označení experimental je pouze pracovní. Projekt je doložen na koncertech pořádaných v okolí Havlíčkova Brodu nejpozději od roku 1999 a opakovaně vystupoval v místních klubech a na festivalech až do roku 2015. Mezi doložené akce patří koncerty U Pacienta, Roxor a Vagon, HB Fest a IX. Punk Fest. Není zatím doložena úplná sestava, diskografie ani přesný rok založení; rok 1999 je nejstarší dohledaný koncertní záznam, nikoli potvrzené datum vzniku.",
-  "rok-od": 1999,
+  "description": "S.P.D. je hudební projekt spojený s vydavatelstvím a pořadatelskou platformou Cecek Records v Havlíčkově Brodě. Cecek Records jej výslovně rozepisuje jako „Spermie Pro Dášu“ a uvádí, že se v něm pokouší o transformaci blíže nespecifikovaných hudebních směrů do jiných dimenzí. Projekt je doložen na koncertních programech v okolí Havlíčkova Brodu od roku 1999, mimo jiné na akcích v klubu U Pacienta, Vagonu a Roxoru, a později na HB Festu a IX. Punk Festu. Přesný rok vzniku, personální sestava, konkrétní žánrové zařazení a diskografie nejsou z dostupných zdrojů doloženy; proto je žánr veden pouze jako experimentální a diskografie zůstává prázdná.",
+  "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -74,10 +74,7 @@
     "/genres": {
       "verified": false,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3",
-        "S4"
+        "S2"
       ]
     },
     "/country": {
@@ -102,18 +99,20 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3",
-        "S4"
+        "S2"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
