@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková kapela založená v dubnu 1990 pod názvem Azyl. V roce 1992 používala název Konflikt A a od roku 1998 vystupuje jako Konflikt. Oficiální web uvádí současné členy Jury, Kristián, Tomax a Laco. Databáza slovenského punku lokalizuje kapelu do Šamorína. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. V oficiálním koncertním archivu Totálního nasazení je uvedeno vystoupení Konfliktu na Punk Islandu v Dobrohošti v červenci 2003. Dobový report z prvního Punk Islandu v červenci 2002 zmiňuje Konflikt mezi kapelami, jejichž fanoušci tvořili sobotní publikum; neuvádí však úplný časový rozpis. Dobový report o prvním Punk Islandu v červenci 2002 kapelu zmiňuje v souvislosti se sobotním publikem. Dobová předfestivalová zpráva z července 2003 uvádí Konflikt mezi domácími kapelami Punk Islandu II. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
+  "description": "Slovenská punkrocková kapela založená v dubnu 1990 pod názvem Azyl. V roce 1992 používala název Konflikt A a od roku 1998 vystupuje jako Konflikt. Oficiální web uvádí současné členy Jury, Kristián, Tomax a Laco. Databáza slovenského punku lokalizuje kapelu do Šamorína. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. V oficiálním koncertním archivu Totálního nasazení je uvedeno vystoupení Konfliktu na Punk Islandu v Dobrohošti v červenci 2003. Dobový report z prvního Punk Islandu v červenci 2002 zmiňuje Konflikt mezi kapelami, jejichž fanoušci tvořili sobotní publikum; neuvádí však úplný časový rozpis. Dobový report o prvním Punk Islandu v červenci 2002 kapelu zmiňuje v souvislosti se sobotním publikem. Dobová předfestivalová zpráva z července 2003 uvádí Konflikt mezi domácími kapelami Punk Islandu II. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": null,
@@ -249,6 +249,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
+    },
+    {
+      "id": "PI2005_PP",
+      "title": "Punk Island – dobový program 2005",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=525",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový program uvádí Konflikt (SK) mezi účinkujícími Punk Islandu 22.–23. 7. 2005."
     }
   ],
   "field_verification": {
@@ -305,7 +314,8 @@
         "PI2007",
         "PI2002_UJSZO",
         "PI2003_VASARNAP",
-        "PI2006_PG"
+        "PI2006_PG",
+        "PI2005_PP"
       ]
     },
     "/rok-od": {
@@ -371,7 +381,8 @@
         "PI2007",
         "PI2002_UJSZO",
         "PI2003_VASARNAP",
-        "PI2006_PG"
+        "PI2006_PG",
+        "PI2005_PP"
       ]
     },
     "/urls/web": {
@@ -1209,6 +1220,38 @@
       "source_ids": []
     },
     "/sources/20/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/notes": {
       "verified": true,
       "source_ids": []
     }
