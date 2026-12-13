@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Interpret uvedený v archivním programu festivalu Punkáči deťom 2025. Země původu je převzata z označení v programu, pokud je uvedena; město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
+  "description": "Interpret uvedený v archivním programu festivalu Punkáči deťom 2025. Země původu je převzata z označení v programu, pokud je uvedena; město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče). Vystoupil(a) na Nejlepším PUNKOVÉM FESTU 2022 ve VZA Bunkru dne 11. 6. 2022, 19:00.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +35,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_reference",
       "notes": "Finální festivalový archiv uvádí účast Dukla Vozovna na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
+    },
+    {
+      "id": "S3",
+      "title": "Nejlepší PUNKOVEJ FEST 2022 (vol. 2) – program",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/nejlepsi-punkovej-fest-2022-vol-2-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Dukla Vozovna dne 11. 6. 2022, 19:00 ve VZA Bunkru, Mokrá-Horákov."
     }
   ],
   "field_verification": {
@@ -86,7 +95,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -117,7 +127,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0/id": {
@@ -194,6 +205,54 @@
       "verified": true,
       "source_ids": [
         "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
