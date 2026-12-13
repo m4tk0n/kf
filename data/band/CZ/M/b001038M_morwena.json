@@ -1,0 +1,152 @@
+{
+  "id": "b001038M",
+  "name": "Morwëna",
+  "genres": [
+    "alternative metal"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/Morwena.band/",
+    "spotify": null
+  },
+  "description": "Brněnská alternativně-metalová kapela založená v roce 2020. Vystoupila na akci Mladé kapely 2023 v Brně-Vinohradech dne 24. 6. 2023 společně se Stopif a dalšími účinkujícími.",
+  "rok-od": 2020,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mladé kapely 2023 – line-up",
+      "publisher": "AtlasČeska",
+      "url": "https://www.atlasceska.cz/kalendar-akci/mlade-kapely-2023-brno-133051",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Line-up akce v Brně-Vinohradech 24. 6. 2023 uvádí Babylon, Worn Out Jacket, Morwëna, Rumasku, Smörbröd, Víčko, Stopif a Koupím si kulomet."
+    },
+    {
+      "id": "S2",
+      "title": "Morwëna – oficiální kanál a biografie",
+      "publisher": "Morwëna",
+      "url": "https://www.youtube.com/@morwena5391",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí brněnský původ, alternativně-metalové zaměření, sestavu a tvorbu."
+    },
+    {
+      "id": "S3",
+      "title": "Morwëna – profil kapely",
+      "publisher": "Deertone",
+      "url": "https://deertone.cz/akce/lichocarsky-samhain-iv-morwna-host-dominik-svoboda-brno",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Brno, vznik v roce 2020 a alternativně-metalový styl."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
