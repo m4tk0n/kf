@@ -14,7 +14,7 @@
     "facebook": "https://www.facebook.com/visiondays",
     "spotify": null
   },
-  "description": "Česká punková kapela Vision Days z Brněnce, jejíž počátky sahají k 1. červenci 1990, kdy ji IAn a Dušák založili pod názvem WA:D. Název Vision Days přijala v roce 1992. První koncert odehrála na jaře 1991 v pardubickém klubu U Kulaté báby; první demo Významy vyšlo 30. září 1992. Kapela postupně prošla gothic/post-punkovou, punkovou a ska-punkovou etapou; od roku 2000 se ustálila sestava a výrazně zesílila koncertní činnost i pořádání Brněnecfestu. Vydala řadu dem, alb, živých nahrávek a kompilací, mimo jiné Řetěz od boudy (2002), Na háku (2006), Proti srsti (2008), Viva la ironie (2010), Don't worry be punk (2013), Dokonalý svět (2016), It's time (2019) a Lifehack (2022). Na Festu Pod Parou 2009 vystoupila v Moravské Třebové. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024. Kapela byla uvedena v plánovaném line-upu Bastardfestu vol. VI v Kladně 22. 1. 2022; akce byla zrušena.",
+  "description": "Česká punková kapela Vision Days z Brněnce, jejíž počátky sahají k 1. červenci 1990, kdy ji IAn a Dušák založili pod názvem WA:D. Název Vision Days přijala v roce 1992. První koncert odehrála na jaře 1991 v pardubickém klubu U Kulaté báby; první demo Významy vyšlo 30. září 1992. Kapela postupně prošla gothic/post-punkovou, punkovou a ska-punkovou etapou; od roku 2000 se ustálila sestava a výrazně zesílila koncertní činnost i pořádání Brněnecfestu. Vydala řadu dem, alb, živých nahrávek a kompilací, mimo jiné Řetěz od boudy (2002), Na háku (2006), Proti srsti (2008), Viva la ironie (2010), Don't worry be punk (2013), Dokonalý svět (2016), It's time (2019) a Lifehack (2022). Na Festu Pod Parou 2009 vystoupila v Moravské Třebové. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024. Kapela byla uvedena v plánovaném line-upu Bastardfestu vol. VI v Kladně 22. 1. 2022; akce byla zrušena. Vystoupil(a) na Nejlepším PUNKOVÉM FESTU 2022 ve VZA Bunkru dne 11. 6. 2022, 21:00.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": "1991",
@@ -220,6 +220,15 @@
       "accessed_at": "2026-12-13",
       "type": "cancelled_event_reference",
       "notes": "SMS Ticket uvádí Vision Days mezi plánovanými účinkujícími Bastardfestu vol. VI dne 22. 1. 2022; akce byla zrušena, nejde o doklad odehraného koncertu."
+    },
+    {
+      "id": "S13",
+      "title": "Nejlepší PUNKOVEJ FEST 2022 (vol. 2) – program",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/nejlepsi-punkovej-fest-2022-vol-2-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Vision Days dne 11. 6. 2022, 21:00 ve VZA Bunkru, Mokrá-Horákov."
     }
   ],
   "field_verification": {
@@ -333,7 +342,8 @@
         "PI2007",
         "PI2005_PP",
         "S11",
-        "S12"
+        "S12",
+        "S13"
       ]
     },
     "/rok-od": {
@@ -487,7 +497,8 @@
         "PI2007",
         "PI2005_PP",
         "S11",
-        "S12"
+        "S12",
+        "S13"
       ]
     },
     "/field_verification": {
@@ -1487,6 +1498,54 @@
       "verified": true,
       "source_ids": [
         "S12"
+      ]
+    },
+    "/sources/12": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/id": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/title": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/url": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/type": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/notes": {
+      "verified": true,
+      "source_ids": [
+        "S13"
       ]
     }
   }
