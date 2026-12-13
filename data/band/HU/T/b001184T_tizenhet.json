@@ -9,9 +9,7 @@
     "rocksteady",
     "2 Tone"
   ],
-  "rok_od": 2000,
   "prvni_koncert": null,
-  "rok_do": null,
   "urls": {
     "web": null,
     "bandzone": null,
@@ -139,13 +137,6 @@
       "verified": true,
       "source_ids": [
         "S1"
-      ]
-    },
-    "/rok_od": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
       ]
     },
     "/prvni_koncert": {
@@ -462,10 +453,6 @@
         "S1"
       ]
     },
-    "/rok_do": {
-      "verified": false,
-      "source_ids": []
-    },
     "/sources/0": {
       "verified": true,
       "source_ids": []
@@ -593,6 +580,19 @@
     "/sources/3/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
     }
-  }
+  },
+  "rok-od": 2000,
+  "rok-do": null
 }
