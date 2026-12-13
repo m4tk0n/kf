@@ -1,0 +1,144 @@
+{
+  "id": "b001163N",
+  "name": "Napointu zabudnuté",
+  "name_variants": [
+    "NAPOINTU ZABUDNUTÉ"
+  ],
+  "country": "SK",
+  "city": null,
+  "genres": [
+    "punk"
+  ],
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "description": "Slovenská punková kapela doložená v programu festivalu Punk Island vol. 6 v Dobrohošti. Dobový rozpis uvádí vystoupení 20. července 2007; festivalový přehled řadí skupinu mezi slovenské představitele domácí punkové scény. Z dostupných pramenů zatím nelze spolehlivě určit město původu, rok vzniku, sestavu ani další diskografii či koncerty.",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punk Island vol. 6 – dobový program a časový rozpis",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Uvádí Napointu zabudnuté (SK) v programu Punk Island vol. 6 dne 20. 7. 2007."
+    },
+    {
+      "id": "S2",
+      "title": "PUNK ISLAND VOL.6",
+      "publisher": "Ticketportal",
+      "url": "https://www.ticketportal.sk/Article/749",
+      "accessed_at": "2026-12-13",
+      "type": "festival_announcement",
+      "notes": "Zařazuje NAPOINTU ZABUDNUTÉ mezi slovenskou domácí punkovou scénu vystupující na festivalu."
+    },
+    {
+      "id": "S3",
+      "title": "Najväčší punkový sviatok roka sa blíži!",
+      "publisher": "Topky",
+      "url": "https://www.topky.sk/cl/5/164808/Najvacsi-punkovy-sviatok-roka-sa-blizi-",
+      "accessed_at": "2026-12-13",
+      "type": "news_article",
+      "notes": "Předfestivalová zpráva z 17. 7. 2007 potvrzuje zařazení NAPOINTU ZABUDNUTÉ mezi slovenské punkové kapely programu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/name_variants": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
