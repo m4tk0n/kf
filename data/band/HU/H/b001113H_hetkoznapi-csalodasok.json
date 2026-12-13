@@ -91,6 +91,15 @@
       "accessed_at": "2026-12-13",
       "type": "music_database_biography",
       "notes": "Biografie popisuje vznik v roce 1990 pod názvem PICSA a přejmenování na HétköznaPI CSAlódások v roce 1992. Zkratka PICSA je v maďarské scéně používaným označením téže kapely."
+    },
+    {
+      "id": "PI2008_PP",
+      "title": "Punk Island Festival 2008 – časový program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_timetable",
+      "notes": "Časový program uvádí „PICSA (H)“ v sobotu 19. 7.; jde o běžnou zkratku HétköznaPI CSAlódások. Záhlaví stránky uvádí rok 2008, denní řádek má chybný rok 2007. Kapela: HétköznaPI CSAlódások, plánovaný čas 00:20–01:05."
     }
   ],
   "field_verification": {
@@ -150,7 +159,8 @@
         "PI2007_PG",
         "PI2005_PG",
         "PI2006_PG",
-        "S3"
+        "S3",
+        "PI2008_PP"
       ]
     },
     "/rok-od": {
@@ -189,7 +199,8 @@
         "PI2005_PG",
         "PI2008_PG",
         "PI2006_PG",
-        "S8"
+        "S8",
+        "PI2008_PP"
       ]
     },
     "/genres/0": {
