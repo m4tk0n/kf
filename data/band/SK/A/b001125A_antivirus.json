@@ -1,0 +1,179 @@
+{
+  "id": "b001125A",
+  "name": "Antivirus",
+  "genres": [
+    "street punk",
+    "punk rock’n’roll"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/antivirus",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská streetpunková kapela z Bratislavy, podle hudebního profilu vzniklá v roce 2004. Archivní profil uvádí sestavu Mikko (kytara, zpěv), Liso (kytara, zpěv), Hori (baskytara) a Temo (bicí). Bandzone dokumentuje nahrávky Stále po hlavnej (2010), Nymfopunk (2011) a singly z roku 2012. Kapela je uvedena v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008.",
+  "rok-od": 2004,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Stále po hlavnej",
+      "year": 2010,
+      "type": "album"
+    },
+    {
+      "title": "Nymfopunk",
+      "year": 2011,
+      "type": "album"
+    },
+    {
+      "title": "Pozdrav zo záhrobia",
+      "year": 2012,
+      "type": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Antivirus – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/antivirus",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí žánrové zařazení punk-rock’n’roll, Bratislavu a nahrávky Stále po hlavnej (2010), Nymfopunk (2011) a singly z roku 2012."
+    },
+    {
+      "id": "S2",
+      "title": "Antivirus – biografie a sestava",
+      "publisher": "NTS / Last.fm",
+      "url": "https://www.nts.live/artists/44198-antivirus",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_band_profile",
+      "notes": "Přebírá biografii Last.fm: slovenská streetpunková kapela založená v Bratislavě v roce 2004; uvádí sestavu Mikko, Liso, Hori a Temo."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový program uvádí Antivirus mezi účinkujícími Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
