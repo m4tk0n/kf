@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Koncertní prostor v Uherský Brod. Konání akce Mosh & Pogo Tour 2024 – Dobré Místo Újezdec, Uherský Brod na tomto místě je doloženo archivním nebo pořadatelským záznamem. Přesná adresa a další provozní údaje zatím nebyly ověřeny.",
+  "description": "Koncertní prostor v Uherský Brod. Konání akce Mosh & Pogo Tour 2024 – Dobré Místo Újezdec, Uherský Brod na tomto místě je doloženo archivním nebo pořadatelským záznamem. Přesná adresa a další provozní údaje zatím nebyly ověřeny. Dne 23. 5. 2026 zde vystoupily N.V.Ú. a Barbar Punk.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,15 @@
       "notes": "Zdroj dokládá, že Dobré Místo Újezdec v Uherský Brod bylo místem konání akce Mosh & Pogo Tour 2024 – Dobré Místo Újezdec, Uherský Brod.",
       "accessed_at": "2026-12-13",
       "type": "event_listing_or_concert_archive"
+    },
+    {
+      "id": "S2",
+      "title": "N.V.Ú. & Barbar Punk",
+      "publisher": "Co je v Brodě – informační a turistický portál města Uherský Brod",
+      "url": "https://www.cojevbrode.cz/akce/n-v-u-barbar-punk",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_event_listing",
+      "notes": "Zdroj dokládá, že Dobré Místo Újezdec hostilo akci N.V.Ú. / Barbar Punk – Dobré místo Újezdec dne 23. 5. 2026."
     }
   ],
   "field_verification": {
@@ -61,7 +70,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls": {
@@ -79,7 +89,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources/0": {
@@ -128,6 +139,54 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
