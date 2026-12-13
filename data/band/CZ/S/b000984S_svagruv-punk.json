@@ -1,0 +1,133 @@
+{
+  "id": "b000984S",
+  "name": "Švagrův Punk",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/svagruvpunk",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela doložená v programu akce Apokalypsa II v Radomyšli 29. 5. 2026 společně s !V.V.Ú. a P.V.A. Bandzone potvrzuje její punkové zaměření; město původu a rok vzniku zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Apokalypsa II – koncertní lineup",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pum?at=gig&gy=2026",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Archiv P.U.M. uvádí Švagrův Punk, Legalizace music, !V.V.Ú. a P.V.A. na akci Apokalypsa II v Radomyšli 29. 5. 2026."
+    },
+    {
+      "id": "S2",
+      "title": "Švagrův Punk – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/svagruvpunk",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil popisuje kapelu a její punkovou tvorbu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
