@@ -89,9 +89,9 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 - Bandzone současný výpis koncertů kapely neposkytl žádný ověřitelný koncert. Negativní výsledek neprokazuje, že kapela nikdy nehrála.
 
 ### Brněnské fanziny 1991 – Malárie #2 a Brněnská vrtule #1
-- PunkGen má naskenované `Malárie #2 / 1991` (32 stran), které obsahuje několik oddílů „Recenze koncert“: https://www.punkgen.sk/ziny.php?issue=281
+- PunkGen má naskenované `Malárie #2 / 1991` (32 stran), které obsahuje několik oddílů „Recenze koncert“: https://www.punkgen.sk/ziny.php?issue=281. Dostupné jsou také `Malárie #3 / 1991` (obsahuje oddíl „gigs“ a reporty: https://www.punkgen.sk/ziny.php?issue=60) a `Malárie #4 / 1992` (obsahuje několik stran „koncerty“: https://www.punkgen.sk/ziny.php?issue=22).
 - PunkGen má naskenované `Brněnská vrtule #1 / 1991` (28 stran), včetně oddílu „Recenze koncertů“ a „News & infos“: https://www.punkgen.sk/ziny.php?issue=331
-- V textové vrstvě těchto dvou stránek se řetězce „Šílená“ ani „Rosice“ nenacházejí. Stránky jsou však seznamem naskenovaných stran, nikoli OCR celého obsahu. Priorita: ručně prohlédnout stránky koncertních recenzí a zpráv; rok 1991 odpovídá doloženému roku alba `Podřezávání mladejch žil`.
+- V textové vrstvě těchto tří stránek se řetězce „Šílená“ ani „Rosice“ nenacházejí. Stránky jsou však seznamem naskenovaných stran, nikoli OCR celého obsahu. Priorita: ručně prohlédnout stránky koncertních recenzí a zpráv; rok 1991 odpovídá doloženému roku alba `Podřezávání mladejch žil`.
 - Brněnská vrtule #1 uvádí jako autora Richťa; její stránka má komentář Miša Šticha z 25. 5. 2020 s odkazem na web projektu. To je možná cesta k získání skenů ve vyšší kvalitě, ne důkaz koncertu kapely.
 
 ### Hluboká orba – digitalizované fanziny 1993–1999
