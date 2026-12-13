@@ -1,0 +1,272 @@
+{
+  "id": "v000284K",
+  "name": "Koupaliště Polička",
+  "country": "CZ",
+  "city": "Polička",
+  "address": {
+    "street": "Zákrejsova",
+    "number": null
+  },
+  "description": "Městské letní koupaliště v Poličce, v jehož areálu se v květnu 2010 konal festival Poličské Rockoupání. Oficiální program města Poličky potvrzuje festival 28.–30. 5. 2010 přímo v areálu koupaliště; turistické a místní zdroje uvádějí polohu v ulici Zákrejsova.",
+  "urls": {
+    "web": "https://www.tespolicka.cz/sportovni-sluzby-koupaliste",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Poličské Rockoupání 2010 – program a místo konání",
+      "publisher": "Město Polička",
+      "url": "https://www.policka.org/detail/4320/kultura/policske-rockoupani/-MULTIZANROVY-FESTIVAL-POLICSKE-ROCKOUPANI-2010",
+      "accessed_at": "2026-12-13",
+      "type": "official_municipal_festival_program",
+      "notes": "Uvádí festival 28.–30. 5. 2010 v areálu poličského koupaliště."
+    },
+    {
+      "id": "S2",
+      "title": "Koupaliště Polička – profil sportoviště",
+      "publisher": "Východní-Čechy.info",
+      "url": "https://www.vychodni-cechy.info/policka/10_1416_koupaliste-policka/",
+      "accessed_at": "2026-12-13",
+      "type": "regional_tourism_venue_profile",
+      "notes": "Uvádí koupaliště v Poličce a GPS souřadnice areálu."
+    },
+    {
+      "id": "S3",
+      "title": "Koupaliště Polička – adresa",
+      "publisher": "Sportengo",
+      "url": "https://sportengo.cz/sportoviste/koupaliste-policka",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile",
+      "notes": "Uvádí adresu Zákrejsova, 572 01 Polička."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
+  }
+}
