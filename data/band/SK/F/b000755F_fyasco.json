@@ -1,16 +1,20 @@
 {
   "id": "b000755F",
   "name": "Fyasco",
-  "genres": [],
+  "genres": [
+    "hardcore punk",
+    "punk",
+    "hardcore metal"
+  ],
   "country": "SK",
-  "city": null,
+  "city": "Trenčín",
   "urls": {
-    "web": null,
+    "web": "https://fyasco.bandcamp.com/",
     "bandzone": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/fyasco",
     "spotify": null
   },
-  "description": "Interpret uvedený v programu festivalu Punkáči deťom 2022. Další identifikační údaje nejsou v použitých festivalových zdrojích doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
+  "description": "Slovenské dvoučlenné hardcorepunkové duo z Trenčína. Kombinuje hardcore, metal a punk; pořadatel Mighty Sounds je charakterizuje jako osobitý trenčínský projekt s vlastním označením „Metalfetamin“. Kapela je doložena v programu festivalu Punkáči deťom 2022 v Trenčíně. Přesný rok vzniku, kompletní sestava a diskografie zatím nejsou v dostupných zdrojích spolehlivě doloženy.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -20,12 +24,39 @@
   "sources": [
     {
       "id": "S1",
-      "title": "Punkáči deťom 2022 – festivalový lineup",
-      "publisher": "Inviton / organizátor festivalu",
+      "title": "Fyasco – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/fyasco/pzdaurf/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí dvoučlennou kapelu ze slovenského Trenčína, kombinaci hardcore a punku."
+    },
+    {
+      "id": "S2",
+      "title": "FYASCO – profil festivalové kapely",
+      "publisher": "Mighty Sounds",
+      "url": "https://www.mightysounds.cz/kapela/fyasco",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Uvádí Slovensko, trenčínské duo a kombinaci hardcore metalu a punku."
+    },
+    {
+      "id": "S3",
+      "title": "Fyasco – oficiální profil",
+      "publisher": "Facebook",
+      "url": "https://www.facebook.com/fyasco",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Oficiální sociální profil kapely."
+    },
+    {
+      "id": "S4",
+      "title": "Punkáči deťom 2022 – oficiální lineup",
+      "publisher": "Inviton",
       "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "official_festival_lineup",
-      "notes": "Interpret je uveden v publikovaném seznamu účinkujících 11. ročníku festivalu Punkáči deťom, 24.–27. 8. 2022 na letišti v Trenčíně."
+      "notes": "Uvádí Fyasco mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
     }
   ],
   "field_verification": {
@@ -36,36 +67,65 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -85,25 +145,43 @@
     },
     "/diskografie": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
       "source_ids": []
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/spotify": {
       "verified": false,
