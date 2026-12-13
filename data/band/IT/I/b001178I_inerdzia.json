@@ -8,7 +8,6 @@
     "punk rock",
     "hardcore punk"
   ],
-  "prvni_koncert": null,
   "urls": {
     "web": "https://inerdziaofficial.com/",
     "bandzone": null,
@@ -18,29 +17,29 @@
   "description": "Italská streetpunková kapela Inerdzia vznikla na jaře 1995. Pochází z oblasti Padovy a Pescary; dobový recenzent ji označuje za padovské trio. Skupina od počátku koncertovala v Itálii i v zahraničí a sdílela pódia mimo jiné s Peter and the Test Tube Babies, Total Chaos a U.K. Subs. Debutové album Tu Puoi vyšlo v roce 1999, následovalo Never Mind the Borders (2001), vinylová EP Cattivi Pensieri (2003) a No Mercy, Asshole (2004) a album Sasso Carta Forbice (2005). Oficiální historie výslovně uvádí účast na Punk Islandu v Dobrohošti v roce 2005. V sestavě doložené recenzí alba z listopadu 2005 hráli Elena (baskytara, zpěv), Lippo (kytara) a Corvo (bicí).",
   "diskografie": [
     {
-      "title": "Tu Puoi",
-      "year": 1999,
-      "type": "album"
+      "rok": 1999,
+      "nazev": "Tu Puoi",
+      "nosic": "album"
     },
     {
-      "title": "Never Mind the Borders",
-      "year": 2001,
-      "type": "album"
+      "rok": 2001,
+      "nazev": "Never Mind the Borders",
+      "nosic": "album"
     },
     {
-      "title": "Cattivi Pensieri",
-      "year": 2003,
-      "type": "EP"
+      "rok": 2003,
+      "nazev": "Cattivi Pensieri",
+      "nosic": "EP"
     },
     {
-      "title": "No Mercy, Asshole",
-      "year": 2004,
-      "type": "EP"
+      "rok": 2004,
+      "nazev": "No Mercy, Asshole",
+      "nosic": "EP"
     },
     {
-      "title": "Sasso Carta Forbice",
-      "year": 2005,
-      "type": "album"
+      "rok": 2005,
+      "nazev": "Sasso Carta Forbice",
+      "nosic": "album"
     }
   ],
   "members": [
@@ -130,10 +129,6 @@
         "S4"
       ]
     },
-    "/prvni_koncert": {
-      "verified": false,
-      "source_ids": []
-    },
     "/urls": {
       "verified": false,
       "source_ids": []
@@ -195,49 +190,7 @@
         "S3"
       ]
     },
-    "/diskografie/0/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/0/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/0/type": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
     "/diskografie/1": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/1/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/1/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/1/type": {
       "verified": true,
       "source_ids": [
         "S1",
@@ -251,27 +204,6 @@
         "S3"
       ]
     },
-    "/diskografie/2/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/2/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/2/type": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
     "/diskografie/3": {
       "verified": true,
       "source_ids": [
@@ -279,49 +211,7 @@
         "S3"
       ]
     },
-    "/diskografie/3/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/3/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/3/type": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
     "/diskografie/4": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/4/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/4/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/4/type": {
       "verified": true,
       "source_ids": [
         "S1",
@@ -543,8 +433,118 @@
     "/rok-do": {
       "verified": false,
       "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
     }
   },
   "rok-od": 1995,
-  "rok-do": null
+  "rok-do": null,
+  "prvni koncert": null
 }
