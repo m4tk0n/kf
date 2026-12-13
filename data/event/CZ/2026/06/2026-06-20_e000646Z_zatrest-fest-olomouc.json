@@ -2,7 +2,7 @@
   "id": "e000646Z",
   "name": "Zatrest Fest 2026 – Hoten Toten / Už jsme doma / Punk Floid / Do řady / Čertůf punk / Funkce šroubu / N.V.Ú. / Buřinky II / 3045 Mám tě rád Maruško / Inkoust Pana Boučka / Koupím si kulomet",
   "datum_od": "2026-06-20",
-  "datum_do": "2026-06-20",
+  "datum_do": "2026-06-21",
   "country": "CZ",
   "city": "Olomouc",
   "venue_id": null,
@@ -49,6 +49,14 @@
         "S2"
       ],
       "notes": "Oba zdroje uvádějí sobotu 20. 6. 2026."
+    },
+    {
+      "date": "2026-06-21",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Festíky uvádí festival v intervalu 20.–21. 6. 2026; oficiální program Punk Floid zveřejňuje konkrétní line-up a čas pro 20. 6."
     }
   ],
   "time_start": "12:00",
@@ -74,7 +82,6 @@
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2"
       ]
     },
@@ -365,6 +372,44 @@
         "S1",
         "S2"
       ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
-  }
+  },
+  "notes": "Festival se konal 20.–21. 6. 2026 v Olomouci-Chomoutově na fotbalovém hřišti (Štěpánovská). Oficiální stránka Punk Floid zveřejňuje jedenáctičlenný line-up pro 20. 6. a začátek ve 12:00; Festíky uvádí celkový festivalový interval 20.–21. 6. 2026. Konkrétní časy setů jednotlivých kapel nejsou uvedeny."
 }
