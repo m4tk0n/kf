@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká DIY hardcore crust/punková kapela, jejíž profil Bandzone uvádí vznik v roce 2000. Místní původ není v dostupných profilech jednotný (Pardubice / Žamberk), proto město není zatím určeno. Kapela vystoupila na Kravál festu No. 3 dne 8. 8. 2003.",
+  "description": "Česká DIY hardcore crust/punková kapela, jejíž profil Bandzone uvádí vznik v roce 2000. Místní původ není v dostupných profilech jednotný (Pardubice / Žamberk), proto město není zatím určeno. Kapela vystoupila na Kravál festu No. 3 dne 8. 8. 2003. Vystoupil(a) na Punk Festu Chrudim 2022 dne 6. 8. 2022.",
   "rok-od": 2000,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-13",
       "type": "contemporary_event_report",
       "notes": "Dobový report výslovně uvádí Němou Barikádu mezi 11 kapelami, které skutečně vystoupily na Kravál festu No. 3 dne 8. 8. 2003."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Fest Chrudim 2022 – koncertní archiv",
+      "publisher": "Bandzone / Vision Days",
+      "url": "https://bandzone.cz/visiondays?at=gig&gy=2022",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Koncertní archiv Vision Days potvrzuje účast Němá Barikáda na Punk Festu Chrudim 6. 8. 2022."
     }
   ],
   "field_verification": {
@@ -96,7 +105,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -129,7 +139,56 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
