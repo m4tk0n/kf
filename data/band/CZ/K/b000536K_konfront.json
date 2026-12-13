@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Interpret uvedený v archivním programu festivalu Punkáči deťom 2025. Země původu je převzata z označení v programu, pokud je uvedena; město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
+  "description": "Interpret uvedený v archivním programu festivalu Punkáči deťom 2025. Země původu je převzata z označení v programu, pokud je uvedena; město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024. Vystoupil(a) na Fabrika Hardcore Festu 2023 v MC Fabrika v Českých Budějovicích dne 14. 10. 2023.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +35,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_reference",
       "notes": "Archiv festivalu potvrzuje účast Konfront na Valníku ve Slaném 16.–17. 8. 2024."
+    },
+    {
+      "id": "S3",
+      "title": "Fabrika Hardcore Fest 2023",
+      "publisher": "MC Fabrika",
+      "url": "https://www.mcfabrika.cz/akce/fabrika-hardcore-fest-2023",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Oficiální stránka MC Fabrika potvrzuje účast Konfront dne 14. 10. 2023."
     }
   ],
   "field_verification": {
@@ -86,7 +95,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -117,7 +127,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0/id": {
@@ -194,6 +205,54 @@
       "verified": true,
       "source_ids": [
         "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
