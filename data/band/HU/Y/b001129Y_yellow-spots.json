@@ -16,7 +16,7 @@
     "facebook": null,
     "spotify": "https://yellowspots.bandcamp.com/"
   },
-  "description": "Maďarská kapela z Budapešti, založená na podzim 2003 bubeníkem Schlekim. Sama svůj styl označuje jako „belezős rakkendroll“; mísí punk rock, psychobilly, neo-swing, rockabilly a ska s výraznou dechovou sekcí, kontrabasem a absurdním až morbidním humorem. Debutové demo Belezős Balladák vyšlo v roce 2005, následovalo EP Ötfogásos vacsora a belezősökkel (2006) a nahrávka Torz jövőkép most a múzsa (2008). Kapela je uvedena v dobovém oznámení Punk Islandu vol. 5 (2006).",
+  "description": "Maďarská kapela z Budapešti, založená na podzim 2003 bubeníkem Schlekim. Sama svůj styl označuje jako „belezős rakkendroll“; mísí punk rock, psychobilly, neo-swing, rockabilly a ska s výraznou dechovou sekcí, kontrabasem a absurdním až morbidním humorem. Debutové demo Belezős Balladák vyšlo v roce 2005, následovalo EP Ötfogásos vacsora a belezősökkel (2006) a nahrávka Torz jövőkép most a múzsa (2008). Kapela je uvedena v dobovém oznámení Punk Islandu vol. 5 (2006). Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
@@ -85,6 +85,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový článek k ročníku 21.–22. 7. 2006 výslovně uvádí Yellow Spots mezi maďarskými účinkujícími."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -187,7 +196,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -225,7 +235,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2006_PG"
       ]
     },
     "/diskografie/0": {
@@ -434,6 +445,38 @@
     },
     "/sources/3/notes": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
