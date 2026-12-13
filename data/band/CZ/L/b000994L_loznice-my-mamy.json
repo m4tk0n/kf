@@ -4,7 +4,7 @@
   "genres": [
     "punk"
   ],
-  "country": "CZ",
+  "country": null,
   "city": null,
   "urls": {
     "web": null,
@@ -58,10 +58,8 @@
       ]
     },
     "/country": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/city": {
       "verified": false,
