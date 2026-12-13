@@ -1,0 +1,278 @@
+{
+  "id": "b000613B",
+  "name": "Behind the Door",
+  "genres": [
+    "jazz fusion",
+    "jazz rock",
+    "funk"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Instrumentální jazzfusionová kapela z Frýdku-Místku, vzniklá kolem roku 2003. Šestičlenný ansámbl propojuje moderní jazz s rockem, funkem, popem, folkem a latinskoamerickými rytmy. Sestava zahrnuje dechové nástroje, kytaru, klávesy a rytmickou sekci; mezi členy patří Ladislav Muroň, Ondřej Klímek, Adam Zbránek, Radim Přidal, Lukáš Čunta a Matěj Drabina. V roce 2011 vydala album Keynotes, později mimo jiné Proti proudu (2016). Kapela vystupovala na festivalech v Česku i zahraničí a v roce 2023 oslavila dvě dekády existence. Vystoupila na Sweetsen festu 008.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2011,
+      "nazev": "Keynotes",
+      "nosic": "album"
+    },
+    {
+      "rok": 2015,
+      "nazev": "Waltz for Kate",
+      "nosic": "single"
+    },
+    {
+      "rok": 2016,
+      "nazev": "Proti proudu",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Behind the Door – profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/behindthedoor",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí Frýdek-Místek, instrumentální jazz fusion a vydání Proti proudu (2016) a další nahrávky."
+    },
+    {
+      "id": "S2",
+      "title": "Behind the Door: Keynotes",
+      "publisher": "Český rozhlas Vltava",
+      "url": "https://vltava.rozhlas.cz/8-prosince-2011-5124132",
+      "accessed_at": "2026-12-13",
+      "type": "radio_feature",
+      "notes": "Popisuje album Keynotes z roku 2011, sexteto a konkrétní sestavu."
+    },
+    {
+      "id": "S3",
+      "title": "Fusion kapela Behind the Door slaví dvě dekády",
+      "publisher": "Český rozhlas Jazz",
+      "url": "https://jazz.rozhlas.cz/fusion-kapela-behind-door-slavi-dve-dekady-zahraje-v-radiocafe-9182140",
+      "accessed_at": "2026-12-13",
+      "type": "radio_feature",
+      "notes": "Uvádí dvacetiletou existenci kapely a původ šesti členů z Frýdecko-Místecka."
+    },
+    {
+      "id": "S4",
+      "title": "Sweetsen fest 008 – program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_festival_program",
+      "notes": "Uvádí Behind the Door mezi účinkujícími Sweetsen festu 4.–5. 7. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
