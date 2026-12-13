@@ -12,8 +12,8 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská punková kapela z Pécse. Vystoupila na Festu Pod Parou v Olomouci 18. 7. 2025 společně s N.V.Ú. a dalšími punkovými kapelami. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. Účast na Punk Islandu vol. 6 dne 20. 7. 2007 je doložena časovým programem festivalu. Kapela je uvedena také v programu Punk Islandu IV v červenci 2005. Kapela je uvedena také v programu Punk Islandu vol. 7 v červenci 2008. Kapela je uvedena také v programu Punk Islandu V v červenci 2006.",
-  "rok-od": null,
+  "description": "Maďarská punková kapela HétköznaPI CSAlódások z Pécse vznikla v roce 1990 původně pod názvem PICSA; v roce 1992 přijala název HétköznaPI CSAlódások, přičemž zkratka PICSA zůstala běžným označením kapely. Její koncertní historie zahrnuje opakované účasti na Punk Islandu v letech 2004–2008. V programu Punk Islandu vol. 7 z července 2008 je uvedena také jako PICSA (H), což je potvrzená názvová varianta téže kapely.",
+  "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -82,6 +82,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Program Punk Islandu V v Dobrohošti 21.–22. 7. 2006 uvádí HétköznaPICSAlódások v sobotním line-upu."
+    },
+    {
+      "id": "S8",
+      "title": "HétköznaPICSAlódások – biografie a název PICSA",
+      "publisher": "Songbook.hu",
+      "url": "https://songbook.hu/performer/331/hetkoznapicsalodasok",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_biography",
+      "notes": "Biografie popisuje vznik v roce 1990 pod názvem PICSA a přejmenování na HétköznaPI CSAlódások v roce 1992. Zkratka PICSA je v maďarské scéně používaným označením téže kapely."
     }
   ],
   "field_verification": {
@@ -136,18 +145,19 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3",
+        "S8",
+        "PI2008_PG",
         "PI2007_PG",
         "PI2005_PG",
-        "PI2008_PG",
-        "PI2006_PG"
+        "PI2006_PG",
+        "S3"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -178,7 +188,8 @@
         "PI2007_PG",
         "PI2005_PG",
         "PI2008_PG",
-        "PI2006_PG"
+        "PI2006_PG",
+        "S8"
       ]
     },
     "/genres/0": {
