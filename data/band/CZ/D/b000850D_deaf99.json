@@ -1,0 +1,247 @@
+{
+  "id": "b000850D",
+  "name": "Deaf99",
+  "genres": [
+    "hardcore metal",
+    "hardcore",
+    "metal"
+  ],
+  "country": "CZ",
+  "city": "Ostrava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/deaf99",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ostravská hardcore-metalová kapela Deaf99, doložená v koncertních archivech severomoravské scény v první dekádě 21. století. Kapela je personálně propojena s projekty Deaf1cult0, Disfigured Corpse a později Primary Resistance; po sporu o název se v některých obdobích objevuje označení Deaf1cult0. V roce 2011 pořadatel M-klubu výslovně uvedl, že Deaf99 a Deaf1cult0 jsou až na jednu personální změnu táž kapela, která změnila název. Dostupný prodejní katalog eviduje CD Deaf 99 – Deaficulto. Vystoupila na Fulnekfestu 2010.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": null,
+      "nazev": "Deaficulto",
+      "nosic": "CD"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Deaf99 – archiv koncertů a fotografie",
+      "publisher": "Xichty.cz",
+      "url": "https://xichty.cz/cs/bands/deaf99",
+      "accessed_at": "2026-12-13",
+      "type": "concert_photo_archive",
+      "notes": "Dokládá koncertní činnost Deaf99 v letech 2006–2008 na severní Moravě."
+    },
+    {
+      "id": "S2",
+      "title": "Deaf99 / Deaf1cult0 – vysvětlení změny názvu",
+      "publisher": "Kulturní zařízení Valašského Meziříčí",
+      "url": "https://www.kino.kzvalmez.dev.cube-studio.cz/tiskovy-servis/kalendarni-rok-v-m-klubu-odstartuje-metalem/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_press_release",
+      "notes": "Vysvětluje, že Deaf99 a Deaf1cult0 jsou až na jednu změnu sestavy táž ostravská hardcore-metalová kapela a že došlo ke změně názvu."
+    },
+    {
+      "id": "S3",
+      "title": "Deaf 99 – vydané CD",
+      "publisher": "Vohulto.cz",
+      "url": "https://www.vohulto.cz/deaf99",
+      "accessed_at": "2026-12-13",
+      "type": "band_merch_discography",
+      "notes": "Uvádí kapelu jako hardcore/metal z Ostravy a eviduje CD Deaf 99 – Deaficulto."
+    },
+    {
+      "id": "S4",
+      "title": "Primary Resistance – historie členů Deaf99",
+      "publisher": "Obscene Extreme",
+      "url": "https://obsceneextreme.cz/CS/bands/detail/id/primary-resistance/2015",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_history",
+      "notes": "Uvádí členy Deaf99 a Deaf1culto mezi muzikanty, z nichž vznikla Primary Resistance."
+    },
+    {
+      "id": "S5",
+      "title": "Fulnekfest 2010 – program",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/3932/fulnekfest-2010-info",
+      "accessed_at": "2026-12-13",
+      "type": "festival_program",
+      "notes": "Line-up programu uvádí Deaf 99 mezi účinkujícími 14.–15. 5. 2010 ve Fulneku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
