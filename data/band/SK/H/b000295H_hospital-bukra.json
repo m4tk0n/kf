@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská kapela Hospital Bukra z Leopoldova, hrající punk a hard rock. Bandzone uvádí vydané CD a nahrávky z let 2008 a 2014.",
+  "description": "Slovenská kapela Hospital Bukra z Leopoldova, hrající punk a hard rock. Bandzone uvádí vydané CD a nahrávky z let 2008 a 2014. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -56,6 +56,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_band_profile",
       "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "PI2007",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu 20.–21. 7. 2007 v Dobrohošti uvádí Hospital Bukra mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -104,7 +113,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S61"
+        "S61",
+        "PI2007"
       ]
     },
     "/rok-od": {
@@ -143,7 +153,8 @@
         "S61",
         "S1",
         "S2",
-        "S4"
+        "S4",
+        "PI2007"
       ]
     },
     "/urls/bandzone": {
