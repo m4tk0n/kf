@@ -2,9 +2,11 @@
   "id": "b001175L",
   "name": "Lay Out The Traps",
   "country": "GB",
-  "city": null,
+  "city": "London",
   "genres": [
-    "punk rock"
+    "punk rock",
+    "psychobilly",
+    "ska"
   ],
   "rok_od": null,
   "prvni_koncert": null,
@@ -15,7 +17,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Britská punková kapela Lay Out The Traps. Dobové koncertní záznamy dokládají její koncertní činnost v roce 2007: v červnu byla oznámena na londýnském koncertě v klubu Underworld a v červenci absolvovala společné turné s českou kapelou The Fialky a ukrajinskou skupinou Stinx po Slovensku. Časový program Punk Islandu vol. 6 uvádí Lay Out The Traps jako sobotního účinkujícího 21. 7. 2007. Přesné město původu, rok vzniku, sestava a diskografie zatím nejsou spolehlivě doloženy.",
+  "description": "Britská punkrocková kapela z Londýna. Dobový koncertní report z Košic v listopadu 2006 popisuje její hudbu jako klasický punk rock s příměsí psychobilly a ska a výslovně ji označuje za kapelu z Londýna. V roce 2007 hrála na koncertech v Praze, Olomouci a na Slovensku společně s českou kapelou The Fialky a ukrajinskou skupinou Stinx; v červenci 2007 byla uvedena také v programu Punk Islandu vol. 6 v Dobrohošti. Rok vzniku, kompletní sestava a diskografie zatím nejsou z dostupných důvěryhodných zdrojů spolehlivě doloženy.",
   "diskografie": [],
   "members": [],
   "sources": [
@@ -45,6 +47,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Časový program uvádí Lay Out The Traps (UK) v sobotu 21. 7. 2007 v Dobrohošti."
+    },
+    {
+      "id": "S4",
+      "title": "EXTIP, Lay Out The Traps – koncertní report",
+      "publisher": "PUNKGEN",
+      "url": "https://www.punkgen.sk/reporty.php?id=68",
+      "accessed_at": "2026-12-13",
+      "type": "concert_report",
+      "notes": "Report z 5. 11. 2006 v košickém Collosseu označuje Lay Out The Traps za kapelu z Londýna a popisuje jejich styl jako punk rock s vlivy psychobilly a ska; zmiňuje skladby S.L.U.T. a Something I can never…"
     }
   ],
   "field_verification": {
@@ -68,12 +79,16 @@
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     },
     "/genres": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S4"
+      ]
     },
     "/rok_od": {
       "verified": false,
@@ -112,7 +127,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/diskografie": {
@@ -128,12 +144,15 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/genres/0": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S4"
+      ]
     },
     "/sources/0": {
       "verified": true,
@@ -230,6 +249,18 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     }
   }
 }
