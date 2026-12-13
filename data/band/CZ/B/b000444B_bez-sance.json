@@ -14,7 +14,7 @@
     "facebook": "https://www.facebook.com/bezsance",
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Police nad Metují, založená v roce 2014 pod vlivem zásadních domácích punkových alb Generace 2000. Zakládající sestavu tvořili Ondřej Hornych (basa a zpěv), Petr Samuel Zuda (zpěv a kytara) a Jan Dostál (bicí); v roce 2023 nastoupil Petr Michal na kytaru a zpěv. Kapela pořádá vlastní Bez Šance Fest a koncertuje po Česku i na Slovensku. Vydala alba To je boj! (2017), RA-DOST (2021), Zdrhnout (2023), Výběr mezi spodinou (2024), Terapie (2025) a Akční nabídka (2026). Na festivalu Punkáči deťom 2022 vystoupila v Trenčíně. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
+  "description": "Česká punkrocková kapela z Police nad Metují, založená v roce 2014 pod vlivem zásadních domácích punkových alb Generace 2000. Zakládající sestavu tvořili Ondřej Hornych (basa a zpěv), Petr Samuel Zuda (zpěv a kytara) a Jan Dostál (bicí); v roce 2023 nastoupil Petr Michal na kytaru a zpěv. Kapela pořádá vlastní Bez Šance Fest a koncertuje po Česku i na Slovensku. Vydala alba To je boj! (2017), RA-DOST (2021), Zdrhnout (2023), Výběr mezi spodinou (2024), Terapie (2025) a Akční nabídka (2026). Na festivalu Punkáči deťom 2022 vystoupila v Trenčíně. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Kapela vystoupila na Podzimním punkování v Lesnici dne 7. 11. 2026.",
   "rok-od": 2014,
   "rok-do": null,
   "prvni koncert": null,
@@ -120,6 +120,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_ticketing_event_listing",
       "notes": "Potvrzuje účast kapely Bez Šance v sobotním programu festivalu 19. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
+    },
+    {
+      "id": "S8",
+      "title": "Podzimní punkování – Lesnice u Zábřeha",
+      "publisher": "Vikendo.cz",
+      "url": "https://vikendo.cz/events/podzimni-punkovani-lesnice-u-zabreha",
+      "accessed_at": "2026-12-13",
+      "type": "event_lineup_reference",
+      "notes": "Potvrzuje účast Bez Šance na Podzimním punkování v Lesnici 7. 11. 2026."
     }
   ],
   "field_verification": {
@@ -214,7 +223,8 @@
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
@@ -474,7 +484,8 @@
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "S8"
       ]
     },
     "/sources/6/id": {
@@ -523,6 +534,54 @@
       "verified": true,
       "source_ids": [
         "S7"
+      ]
+    },
+    "/sources/7": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/id": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/title": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/url": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/type": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/notes": {
+      "verified": true,
+      "source_ids": [
+        "S8"
       ]
     }
   }
