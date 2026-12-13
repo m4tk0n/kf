@@ -11,7 +11,7 @@
     "b001242S",
     "b001249I"
   ],
-  "tour_id": "t000001M",
+  "tour_id": null,
   "time_start": "18:00",
   "sources": [
     {
@@ -124,11 +124,8 @@
       ]
     },
     "/tour_id": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/time_start": {
       "verified": true,
