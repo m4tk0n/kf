@@ -2,8 +2,8 @@
   "id": "b000788Z",
   "name": "Zpraku!",
   "genres": [
-    "punk",
-    "punk rock"
+    "punk rock",
+    "punk"
   ],
   "country": "CZ",
   "city": "Praha",
@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punkrocková kapela Zpraku!, aktivní od roku 2001. Ranou sestavu tvořili Dawe (kytara), Jirka (bicí a zpěv), Machy (kytara) a Tom (zpěv a basa); Gerry působil jako manažer. První demo Kecy si nechte... vzniklo na podzim 2001, následovalo album Budoucnost chceš znát... (2004) a pozdější nahrávka Za hranici. Kapela je doložena také na koncertě Punkový Rej č. 3 v prosinci 2004.",
+  "description": "Pražská punkrocková kapela Zpraku! vznikla v roce 2001. První demo Kecy si nechte... nahrála na podzim 2001; po personálních změnách a obnovení zkoušení odehrála řadu koncertů a v roce 2004 vydala debut Budoucnost chceš znát... u Cecek Records. V roce 2007 dokončila druhé album Za hranici, které vyšlo 1. října 2007. V sestavě z tohoto období hráli Tom (zpěv/basa), Machy (kytara), PSD (kytara/zpěv) a Jirka (bicí/zpěv). Na koncertě Punkový Rej č. 3 vystoupila v prosinci 2004 ve Vagonu v Havlíčkově Brodě.",
   "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
@@ -28,7 +28,12 @@
     {
       "rok": 2004,
       "nazev": "Budoucnost chceš znát...",
-      "nosic": null
+      "nosic": "album"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Za hranici",
+      "nosic": "album"
     }
   ],
   "sources": [
@@ -58,6 +63,42 @@
       "accessed_at": "2026-12-13",
       "type": "event_announcement",
       "notes": "Dobové oznámení uvádí Zpraku! v line-upu 11. 12. 2004 ve Vagonu."
+    },
+    {
+      "id": "S4",
+      "title": "Zpraku! – profil a historie",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5529",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_and_discography",
+      "notes": "Uvádí Prahu, vznik 2001, demo Kecy si nechte..., album Budoucnost chceš znát... a historii kapely."
+    },
+    {
+      "id": "S5",
+      "title": "Zpraku! – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zpraku",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Prahu, vznik 2001, stovky koncertů a alba Budoucnost chceš znát... a Za hranici."
+    },
+    {
+      "id": "S6",
+      "title": "Punkrockoví Zpraku! s novou deskou",
+      "publisher": "iREPORT",
+      "url": "https://www.ireport.cz/clanky/news/2497-punkrockovi-zpraku-s-novou-deskou",
+      "accessed_at": "2026-12-13",
+      "type": "release_announcement",
+      "notes": "Zpráva z 11. 9. 2007 potvrzuje dokončení alba Za hranici, sestavu a vydání 1. 10. 2007."
+    },
+    {
+      "id": "S7",
+      "title": "Punkový Rej č. 3 – archiv koncertů 2004",
+      "publisher": "Punk Floid",
+      "url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Potvrzuje Zpraku! v line-upu 11. 12. 2004 ve Vagonu v Havlíčkově Brodě."
     }
   ],
   "field_verification": {
@@ -70,7 +111,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/genres": {
@@ -78,7 +123,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/country": {
@@ -86,7 +135,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/city": {
@@ -94,7 +147,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/urls": {
@@ -110,7 +167,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/urls/bandzone": {
@@ -118,7 +179,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/urls/facebook": {
@@ -134,7 +199,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -142,7 +211,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-do": {
@@ -166,7 +239,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/diskografie/0/rok": {
@@ -174,7 +251,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/diskografie/0/nazev": {
@@ -182,7 +263,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/diskografie/0/nosic": {
@@ -190,7 +275,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/diskografie/1/rok": {
@@ -198,7 +287,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/diskografie/1/nazev": {
@@ -206,15 +299,23 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/diskografie/1/nosic": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/sources": {
@@ -222,7 +323,47 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     }
   }
