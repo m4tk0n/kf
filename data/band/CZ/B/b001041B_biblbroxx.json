@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Brněnská punkrocková kapela založená v roce 1995. Od roku 1997 pravidelně koncertuje na lokálních i celostátních punkových a undergroundových akcích. Její účast na punkovém festivalu v Mírovce 23. 9. 2023 společně se Stopif dokládá pořadatelský přehled.",
+  "description": "Brněnská punkrocková kapela založená v roce 1995. Od roku 1997 pravidelně koncertuje na lokálních i celostátních punkových a undergroundových akcích. Její účast na punkovém festivalu v Mírovce 23. 9. 2023 společně se Stopif dokládá pořadatelský přehled. Kapela vystoupila na NB Foot Festu 2023 dne 19. 8. 2023 v Nové Bystřici.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_biography",
       "notes": "Uvádí vznik v roce 1995 v Brně a koncertní činnost od roku 1997."
+    },
+    {
+      "id": "S4",
+      "title": "NB Foot Fest 2023",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/nb-foot-fest-2023",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Potvrzuje účast Biblbroxx na festivalu 19. 8. 2023 v Nové Bystřici."
     }
   ],
   "field_verification": {
@@ -117,7 +126,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -151,7 +161,56 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
