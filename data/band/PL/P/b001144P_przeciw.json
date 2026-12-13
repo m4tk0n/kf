@@ -21,19 +21,19 @@
   "url_logo": null,
   "diskografie": [
     {
-      "title": "Mr Fuck",
-      "year": 2000,
-      "type": "demo / MC"
+      "rok": 2000,
+      "nazev": "Mr Fuck",
+      "nosic": "demo / MC"
     },
     {
-      "title": "Krzyczę",
-      "year": null,
-      "type": "album"
+      "rok": null,
+      "nazev": "Krzyczę",
+      "nosic": "album"
     },
     {
-      "title": "DIY Promo CD vol. 1",
-      "year": null,
-      "type": "promo"
+      "rok": null,
+      "nazev": "DIY Promo CD vol. 1",
+      "nosic": "promo"
     }
   ],
   "sources": [
@@ -193,25 +193,6 @@
         "S2"
       ]
     },
-    "/diskografie/0/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/0/year": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/0/type": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
     "/diskografie/1": {
       "verified": true,
       "source_ids": [
@@ -219,40 +200,11 @@
         "S2"
       ]
     },
-    "/diskografie/1/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/1/year": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/diskografie/1/type": {
-      "verified": false,
-      "source_ids": []
-    },
     "/diskografie/2": {
       "verified": true,
       "source_ids": [
         "S2"
       ]
-    },
-    "/diskografie/2/title": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
-    },
-    "/diskografie/2/year": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/diskografie/2/type": {
-      "verified": false,
-      "source_ids": []
     },
     "/sources": {
       "verified": true,
@@ -389,6 +341,54 @@
     },
     "/sources/3/notes": {
       "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
       "source_ids": []
     }
   }
