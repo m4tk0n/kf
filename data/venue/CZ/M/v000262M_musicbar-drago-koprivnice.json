@@ -4,13 +4,13 @@
   "country": "CZ",
   "city": "Kopřivnice",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Smetanova",
+    "number": "1121/2"
   },
-  "description": "Hudební klub a koncertní prostor v Kopřivnice. Konání akce Mosh & Pogo Tour 2024 – MusicBar Drago, Kopřivnice na tomto místě je doloženo archivním záznamem. Přesná adresa a další provozní údaje zatím nebyly ověřeny.",
+  "description": "Hudební bar a klub MusicBar Drago v Kopřivnici na adrese Smetanova 1121/2. Prostor je popisován jako vícežánrový hudební klub se dvěma stagemi a bary; pořádá klubové koncerty a hudební akce.",
   "urls": {
     "facebook": null,
-    "web": null
+    "web": "https://www.mcdrago.eu/"
   },
   "sources": [
     {
@@ -21,6 +21,24 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Zdroj dokládá, že MusicBar Drago v Kopřivnice bylo místem konání akce Mosh & Pogo Tour 2024 – MusicBar Drago, Kopřivnice."
+    },
+    {
+      "id": "S2",
+      "title": "MusicBar Drago – místo konání a adresa",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.cz/cs/venue/drago-koprivnice",
+      "accessed_at": "2026-12-13",
+      "type": "venue_listing",
+      "notes": "Profil venue uvádí adresu Smetanova 1121/2, Kopřivnice, 742 21 a telefonní kontakt."
+    },
+    {
+      "id": "S3",
+      "title": "MusicBar Drago – kontaktní a provozní profil",
+      "publisher": "Firmy.cz",
+      "url": "https://www.firmy.cz/detail/13152244-musicbar-drago-koprivnice.html",
+      "accessed_at": "2026-12-13",
+      "type": "business_directory",
+      "notes": "Profil uvádí adresu Smetanova 1121/2, Kopřivnice, web mcdrago.eu a popis hudebního baru."
     }
   ],
   "field_verification": {
@@ -47,39 +65,57 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
       "source_ids": []
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -128,6 +164,98 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
