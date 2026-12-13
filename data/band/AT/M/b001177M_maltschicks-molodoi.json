@@ -8,9 +8,7 @@
     "hardcore punk",
     "chaospunk"
   ],
-  "rok_od": 1998,
   "prvni_koncert": null,
-  "rok_do": null,
   "urls": {
     "web": "https://maltschicksmolodoi.bandcamp.com/",
     "bandzone": null,
@@ -109,13 +107,6 @@
         "S1",
         "S2",
         "S4"
-      ]
-    },
-    "/rok_od": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
       ]
     },
     "/prvni_koncert": {
@@ -226,10 +217,6 @@
         "S2",
         "S4"
       ]
-    },
-    "/rok_do": {
-      "verified": false,
-      "source_ids": []
     },
     "/sources/0": {
       "verified": true,
@@ -390,6 +377,19 @@
     "/sources/4/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
     }
-  }
+  },
+  "rok-od": 1998,
+  "rok-do": null
 }
