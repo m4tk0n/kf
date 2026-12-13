@@ -7,11 +7,12 @@
   "city": "Nová Bystřice",
   "venue_id": "v000274F",
   "band_ids": [
+    "b000134N",
     "b001214C",
     "b001215M",
-    "b000134N",
     "b001216S",
-    "b001217T"
+    "b001217T",
+    "b001239J"
   ],
   "tour_id": null,
   "time_start": "16:00",
@@ -64,7 +65,7 @@
       "notes": "Oba zdroje uvádějí sobotu 23. 8. 2025."
     }
   ],
-  "notes": "Benefiční festival na podporu organizace APLA Jižní Čechy. Uvedený line-up obsahuje všech pět kapel doložených archivem Festivaly.eu. Čas začátku je ve zdrojích rozporný: Festivaly.eu a Darkzin uvádějí 16:00, zatímco Hradecžije.cz 13:00; ponechán údaj 16:00 s evidovaným rozporem.",
+  "notes": "Benefiční festival na podporu organizace APLA Jižní Čechy. Uvedený line-up obsahuje všech šest účinkujících doložených zdroji Hradecžije.cz a Darkzin; Festivaly.eu uvádí pouze pět kapel. Čas začátku je ve zdrojích rozporný: Festivaly.eu a Darkzin uvádějí 16:00, zatímco Hradecžije.cz 13:00; ponechán údaj 16:00 s evidovaným rozporem.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -476,6 +477,13 @@
     "/sources/3/notes": {
       "verified": true,
       "source_ids": [
+        "S4"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S3",
         "S4"
       ]
     }
