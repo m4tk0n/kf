@@ -1,0 +1,135 @@
+{
+  "id": "b001034S",
+  "name": "Samota",
+  "genres": [
+    "crust",
+    "punk"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": "https://54m074.bandcamp.com/"
+  },
+  "description": "Slovenská crust-punková kapela. Koncertní archiv Včelín Music Bar uvádí její vystoupení se Stopif a Kapitánem v Martině 4. 11. 2023; další pořadatelský popis kapely Samota uvádí crustový zvuk a odkazuje na její Bandcamp.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kohout plaší smrt – Stopif + Samota + Kapitán",
+      "publisher": "Včelín Music Bar",
+      "url": "https://vcelinmusicbar.sk/odohrane",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Stopif, Samotu a Kapitána na koncertě v Martině 4. 11. 2023."
+    },
+    {
+      "id": "S2",
+      "title": "Štefanská benefičná kapustnica – line-up",
+      "publisher": "hapsy",
+      "url": "https://hapsy.co/sk/e/stefanska-beneficna-kapustnica",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing_and_band_description",
+      "notes": "Popisuje Samotu jako crustovou kapelu a odkazuje na její Bandcamp 54m074."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
