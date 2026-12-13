@@ -7,13 +7,13 @@
   "country": "CZ",
   "city": "Havlíčkův Brod",
   "urls": {
-    "web": "https://cecek.com/",
-    "bandzone": "https://bandzone.cz/fan/cecekrecords",
+    "web": null,
+    "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "S.P.D. je hudební projekt spojený s vydavatelstvím a pořadatelskou platformou Cecek Records v Havlíčkově Brodě. Cecek Records jej výslovně rozepisuje jako „Spermie Pro Dášu“ a uvádí, že se v něm pokouší o transformaci blíže nespecifikovaných hudebních směrů do jiných dimenzí. Projekt je doložen na koncertních programech v okolí Havlíčkova Brodu od roku 2000, mimo jiné na akcích v klubu U Pacienta, Vagonu a Roxoru. Přesný rok vzniku, personální sestava, konkrétní žánrové zařazení a diskografie nejsou z dostupných zdrojů doloženy; proto je žánr veden pouze jako experimentální a diskografie zůstává prázdná.",
-  "rok-od": null,
+  "description": "S.P.D. je hudební projekt spojený s pořadatelem a vydavatelstvím Cecek Records. Zkratka znamená „Spermie Pro Dášu“. Cecek Records jej popisuje jako vlastní hudební projekt, v němž se účastníci pokoušejí o transformaci blíže nespecifikovaných hudebních směrů do jiných dimenzí; přesnější žánrové zařazení proto není doloženo a označení experimental je pouze pracovní. Projekt je doložen na koncertech pořádaných v okolí Havlíčkova Brodu nejpozději od roku 1999 a opakovaně vystupoval v místních klubech a na festivalech až do roku 2015. Mezi doložené akce patří koncerty U Pacienta, Roxor a Vagon, HB Fest a IX. Punk Fest. Není zatím doložena úplná sestava, diskografie ani přesný rok založení; rok 1999 je nejstarší dohledaný koncertní záznam, nikoli potvrzené datum vzniku.",
+  "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -22,30 +22,39 @@
   "sources": [
     {
       "id": "S1",
-      "title": "Cecek Records – profil projektu S.P.D.",
-      "publisher": "Cecek Records / Bandzone",
-      "url": "https://bandzone.cz/fan/cecekrecords",
-      "accessed_at": "2026-12-13",
-      "type": "official_project_profile",
-      "notes": "Profil provozovatele Cecek Records uvádí, že jde o jeho hudební projekt S.P.D. – Spermie Pro Dášu, který se pokouší o transformaci blíže nespecifikovaných hudebních směrů."
-    },
-    {
-      "id": "S2",
       "title": "Cecek Records – archiv koncertů",
       "publisher": "Cecek Records",
       "url": "https://cecek.com/main.php3?id=2",
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
-      "notes": "Archiv uvádí S.P.D. na koncertech od roku 2000, včetně 20. 4. 2002 v Babicích u Havlíčkova Brodu; další doložené programy v roce 2002 a 2003."
+      "notes": "Uvádí S.P.D. na řadě koncertů v Havlíčkově Brodě a okolí od 1999, včetně koncertů v letech 2002–2003."
+    },
+    {
+      "id": "S2",
+      "title": "Cecek Records – profil vydavatelství a projektu S.P.D.",
+      "publisher": "Bandzone – Cecek Records",
+      "url": "https://bandzone.cz/fan/cecekrecords",
+      "accessed_at": "2026-12-13",
+      "type": "artist_project_profile",
+      "notes": "Profil Cecek Records uvádí, že S.P.D. znamená Spermie Pro Dášu a jde o hudební projekt autora profilu; popisuje snahu o transformaci blíže nespecifikovaných hudebních směrů."
     },
     {
       "id": "S3",
-      "title": "Koncert U Pacienta – program",
-      "publisher": "Cecek Records",
-      "url": "https://cecek.com/main.php3?id=2",
+      "title": "HB Fest č. 5 – program",
+      "publisher": "Humpolak.cz",
+      "url": "https://www.humpolak.cz/14-15-1-2011-hb-fest-c-5-havlickuv-brod-effect-klub/",
       "accessed_at": "2026-12-13",
       "type": "event_announcement",
-      "notes": "Uvádí S.P.D. mezi devíti účinkujícími 20. 4. 2002 v Babicích u Havlíčkova Brodu."
+      "notes": "Uvádí S.P.D. v programu multižánrového festivalu kapel z Havlíčkova Brodu a okolí 14. 1. 2011."
+    },
+    {
+      "id": "S4",
+      "title": "IX. Punk Fest – program",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=17436",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Uvádí S.P.D. v programu IX. Punk Festu 21. 2. 2015 v klubu Oko v Havlíčkově Brodě."
     }
   ],
   "field_verification": {
@@ -57,45 +66,54 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
       "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls/facebook": {
       "verified": false,
@@ -109,7 +127,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -141,7 +161,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     }
   }
