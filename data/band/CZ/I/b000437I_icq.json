@@ -1,0 +1,166 @@
+{
+  "id": "b000437I",
+  "name": "I.C.Q.",
+  "genres": [
+    "folk",
+    "acoustic"
+  ],
+  "country": "CZ",
+  "city": "Ostrava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/icq",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ostravská akustická hudební skupina I.C.Q., doložená na Bandzone prostřednictvím profilu muzikanta Kofe, který výslovně uvádí, že působil ve své kapele I.C.Q. a že kapela ukončila činnost v roce 2011. I.C.Q. je uvedena také v programu festivalu Ostrava Music City 2008. Přesný rok vzniku, kompletní sestava a diskografie nejsou z dostupných zdrojů doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "I.C.Q. – zmínka o kapele a ukončení činnosti",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kofe/video/abe1sxHkpyddD2es",
+      "accessed_at": "2026-12-13",
+      "type": "member_profile",
+      "notes": "Profil muzikanta Kofe uvádí jeho působení v I.C.Q. a ukončení činnosti kapely v roce 2011."
+    },
+    {
+      "id": "S2",
+      "title": "I.C.Q. – žánrová a místní identifikace",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/celticcross",
+      "accessed_at": "2026-12-13",
+      "type": "related_band_profile",
+      "notes": "Profil Celtic Cross v Ostravě uvádí I.C.Q. jako podobnou kapelu z Ostravy s folk-acoustic zaměřením; jde o nepřímý identifikační údaj."
+    },
+    {
+      "id": "S3",
+      "title": "Ostrava Music City 2008 – program",
+      "publisher": "PUNK IS NOT DEAD",
+      "url": "https://hudba-sport.estranky.cz/clanky/kapely_konzerty-a-festivaly.html",
+      "accessed_at": "2026-12-13",
+      "type": "event_program",
+      "notes": "Uvádí I.C.Q. na Red Stage 20. 9. 2008 v Ostravě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
