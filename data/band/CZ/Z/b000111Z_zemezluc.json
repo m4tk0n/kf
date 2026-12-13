@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Brněnská punková kapela Zeměžluč, jejíž počátky sahají do roku 1986. První koncert odehrála 17. června 1988 v brněnském klubu Křenka společně se S.R.K. a Insanií. První demo Zeměžluč nahrála v březnu 1989, v listopadu 1990 vydala první samostatné LP Fajn, bezva, prima. Následovaly desky Z extrému do extrému (1997), Systém kanibal (2003), Hledání (2011), Kolik a komu? (2019), MMXX (2021) a Všeho do času (2026), vedle řady EP, splitů a živých nahrávek. Kapela zůstává aktivní a pravidelně koncertuje v Česku i zahraničí. Na Festu Pod Parou 2009 vystoupila v Moravské Třebové. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem.",
+  "description": "Brněnská punková kapela Zeměžluč, jejíž počátky sahají do roku 1986. První koncert odehrála 17. června 1988 v brněnském klubu Křenka společně se S.R.K. a Insanií. První demo Zeměžluč nahrála v březnu 1989, v listopadu 1990 vydala první samostatné LP Fajn, bezva, prima. Následovaly desky Z extrému do extrému (1997), Systém kanibal (2003), Hledání (2011), Kolik a komu? (2019), MMXX (2021) a Všeho do času (2026), vedle řady EP, splitů a živých nahrávek. Kapela zůstává aktivní a pravidelně koncertuje v Česku i zahraničí. Na Festu Pod Parou 2009 vystoupila v Moravské Třebové. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN.",
   "rok-od": 1986,
   "rok-do": null,
   "prvni koncert": null,
@@ -203,6 +203,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí Zeměžluč mezi účinkujícími."
+    },
+    {
+      "id": "PI2005_PG",
+      "title": "PUNKGEN – Punk Island IV (2005)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový přehled PUNKGEN uvádí kapelu v pátečním nebo sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Přesný den vystoupení je v tomto záznamu znám pouze tam, kde jej uvádí samostatný denní program."
     }
   ],
   "field_verification": {
@@ -298,7 +307,8 @@
         "S5",
         "S6",
         "S7",
-        "PI2008"
+        "PI2008",
+        "PI2005_PG"
       ]
     },
     "/rok-od": {
@@ -349,7 +359,8 @@
         "S5",
         "S6",
         "S7",
-        "PI2008"
+        "PI2008",
+        "PI2005_PG"
       ]
     },
     "/diskografie/0/rok": {
@@ -1427,6 +1438,38 @@
       "source_ids": []
     },
     "/sources/7/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/notes": {
       "verified": true,
       "source_ids": []
     }
