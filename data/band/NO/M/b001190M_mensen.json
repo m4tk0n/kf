@@ -9,16 +9,16 @@
     "pop punk",
     "garage rock"
   ],
-  "rok_od": null,
+  "rok_od": 1995,
   "prvni_koncert": null,
-  "rok_do": null,
+  "rok_do": 2004,
   "urls": {
     "web": "https://mensen.bandcamp.com/",
     "bandzone": null,
     "facebook": null,
     "spotify": "https://open.spotify.com/artist/5t0e4fhQgfptdEnqc2Tdam"
   },
-  "description": "Norská čtyřčlenná punkrocková a garage-rocková kapela Mensen z Osla. Přesný rok založení a ukončení činnosti se z dostupných zdrojů nepodařilo spolehlivě určit; první doložený singl Wembley vyšel v roce 1998 a poslední známé vydání Ready to Go / Down the Road v roce 2004. Vydavatelské a hudební databáze ji popisují jako punkrockovou/garage-punkovou skupinu ovlivněnou The Runaways, Dead Boys a The Hellacopters. Sestavu tvořili Mary Currie (zpěv, kytara), Christine Sixteen (sólová kytara), Power Plingis (bicí) a Rambling Roy (baskytara). Album Delusions of Grandeur je v katalogu Gearhead datováno rokem 2000, zatímco Music-Sammler a AllMusic uvádějí rok 2001; Oslo City vyšlo v dubnu 2003. Mensen je doložena na Punk Islandu v Dobrohošti dne 19. 7. 2003.",
+  "description": "Norská čtyřčlenná punkrocková a garage-rocková kapela Mensen z Osla. Musicbase uvádí vznik v roce 1995 a ukončení činnosti v roce 2004; první doložený singl Wembley vyšel v roce 1998. Delusions of Grandeur je v Musicbase a Gearhead datováno rokem 2000, zatímco Music-Sammler a AllMusic uvádějí rok 2001. Oslo City je v Bandcampu datováno dubnem 2003, zatímco Music-Sammler uvádí rok 2002. Vydavatelské a hudební databáze ji popisují jako punkrockovou/garage-punkovou skupinu ovlivněnou The Runaways, Dead Boys a The Hellacopters. Sestavu tvořili Mary Currie (zpěv, kytara), Christine Sixteen (sólová kytara), Power Plingis (bicí) a Rambling Roy (baskytara).  Mensen je doložena na Punk Islandu v Dobrohošti dne 19. 7. 2003.",
   "diskografie": [
     {
       "title": "Wembley",
@@ -32,13 +32,23 @@
     },
     {
       "title": "Delusions of Grandeur",
-      "year": 2001,
+      "year": 2000,
       "type": "album"
+    },
+    {
+      "title": "Man from Outer Space",
+      "year": 2000,
+      "type": "release"
+    },
+    {
+      "title": "Mean Christine / Catch Fire!",
+      "year": 2000,
+      "type": "split 7-inch"
     },
     {
       "title": "Stand Up for Yourself",
       "year": 2001,
-      "type": "single"
+      "type": "7-inch single"
     },
     {
       "title": "Oslo City",
@@ -132,6 +142,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_listing",
       "notes": "Koncertní oznámení z 18. 1. 2001 uvádí Mensen jako norskou kapelu z Osla a popisuje její punk/garage rockový zvuk."
+    },
+    {
+      "id": "S8",
+      "title": "Mensen – band history and discography",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/mensen",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí kapelu z Osla, Norsko, vznik v roce 1995 a rozpad v roce 2004; diskografii Wembley (1998), Hey You! (1999), Delusions of Grandeur (2000), Man from Outer Space (2000), Mean Christine / Catch Fire! (2000), Stand Up For Yourself (2001), Oslo City (2003) a Ready To Go (2004)."
     }
   ],
   "field_verification": {
@@ -176,8 +195,10 @@
       ]
     },
     "/rok_od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
     },
     "/prvni_koncert": {
       "verified": false,
@@ -228,7 +249,8 @@
         "S2",
         "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/members": {
@@ -247,227 +269,288 @@
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "S8"
       ]
     },
     "/diskografie/0": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/0/title": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/0/year": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/0/type": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/1": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/1/title": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/1/year": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/1/type": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/2": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/2/title": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/2/year": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/2/type": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/3": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/3/title": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/3/year": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/3/type": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/4": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/4/title": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/4/year": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/4/type": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/5": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/5/title": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/5/year": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/5/type": {
       "verified": true,
       "source_ids": [
         "S2",
+        "S3",
         "S5",
-        "S6"
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/6": {
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S5",
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/6/title": {
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S5",
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/6/year": {
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S5",
+        "S6",
+        "S8"
       ]
     },
     "/diskografie/6/type": {
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S5",
+        "S6",
+        "S8"
       ]
     },
     "/members/0": {
@@ -587,8 +670,10 @@
       ]
     },
     "/rok_do": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
     },
     "/sources/0": {
       "verified": true,
@@ -811,6 +896,78 @@
       "source_ids": []
     },
     "/sources/6/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/7": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5",
+        "S6",
+        "S8"
+      ]
+    },
+    "/diskografie/7/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5",
+        "S6",
+        "S8"
+      ]
+    },
+    "/diskografie/7/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5",
+        "S6",
+        "S8"
+      ]
+    },
+    "/diskografie/7/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5",
+        "S6",
+        "S8"
+      ]
+    },
+    "/sources/7": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/notes": {
       "verified": true,
       "source_ids": []
     }
