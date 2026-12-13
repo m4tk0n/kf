@@ -4,10 +4,10 @@
   "country": "CZ",
   "city": "Brno",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Dominikánská",
+    "number": "342/19"
   },
-  "description": "Koncertní a kulturní prostor v Brno. Jeho využití jako místa konání akce The Exploited – FPP Warm Up – N.V.Ú. / Ilegality / Out of Control – První Patro, Brno je doloženo zdroji připojenými k této události. Přesná adresa nebyla v použitých pramenech zjištěna.",
+  "description": "Koncertní a kulturní prostor v Brno. Jeho využití jako místa konání akce The Exploited – FPP Warm Up – N.V.Ú. / Ilegality / Out of Control – První Patro, Brno je doloženo zdroji připojenými k této události. Přesná adresa nebyla v použitých pramenech zjištěna. Adresa Dominikánská 342/19 je doložena archivem klubu Darkzin a festivalovým archivem Festivaly.eu.",
   "urls": {
     "facebook": null,
     "web": null
@@ -30,6 +30,24 @@
       "accessed_at": "2026-12-13",
       "type": "ticketing_event_listing",
       "notes": "SMS Ticket uvádí 16. 1. 2025 od 18:00, První Patro Brno; The Exploited, N.V.Ú., Ilegality a Out of Control. Oficiální pořadatel potvrzuje stejný line-up."
+    },
+    {
+      "id": "S3",
+      "title": "První Patro – profil místa a archiv akcí",
+      "publisher": "Darkzin",
+      "url": "https://buyer-api.darkzin.cz/kluby-cesko/prvni-patro/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile",
+      "notes": "Uvádí přesnou adresu Dominikánská 342/19, Brno a potvrzuje fungování klubu."
+    },
+    {
+      "id": "S4",
+      "title": "The Casualties / Rumkicks / N.V.Ú. / Ostrov P – koncert v Prvním Patře",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/the-casualties-usa-rumkicks-kr-nvu-a-ostrov-p-prvni-patro-brno-2023",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_reference",
+      "notes": "Potvrzuje koncert 16. 11. 2023 v Prvním Patře, Dominikánská 342/19, Brno."
     }
   ],
   "field_verification": {
@@ -59,22 +77,33 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -93,7 +122,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -165,6 +196,102 @@
     "/sources/1/notes": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     }
   }
 }
