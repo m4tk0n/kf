@@ -16,7 +16,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Německá punkrocková kapela Frustkiller z oblasti Hannoveru. Vznikla v létě 1996 jako trio Raffael, Stefan a Marcel; jiné dobové biografické profily uvádějí konec roku 1997, takže přesné datum založení zůstává rozporné. Po odchodu původního bubeníka Stefana nastoupil Tobias a kolem roku 2000 se sestava rozšířila o druhého kytaristu Martina. Kapela svůj styl popisuje jako energický, progresivní punk rock s německými texty a vlivy melodic-core a ska. Vydala demo (1998), Die Bagger kommen… (1999), Das Grauen (2002), Serum (2005) a Treibgut (2017). Report Új Szó zmiňuje Frustkiller mezi kapelami, jejichž fanoušci tvořili sobotní publikum Punk Islandu I v červenci 2002; neuvádí však úplný časový rozpis ani výslovné potvrzení odehraného setu.",
+  "description": "Německá punkrocková kapela Frustkiller z oblasti Hannoveru. Vznikla v létě 1996 jako trio Raffael, Stefan a Marcel; jiné dobové biografické profily uvádějí konec roku 1997, takže přesné datum založení zůstává rozporné. Po odchodu původního bubeníka Stefana nastoupil Tobias a kolem roku 2000 se sestava rozšířila o druhého kytaristu Martina. Kapela svůj styl popisuje jako energický, progresivní punk rock s německými texty a vlivy melodic-core a ska. Vydala demo (1998), Die Bagger kommen… (1999), Das Grauen (2002), Serum (2005) a Treibgut (2017). Report Új Szó zmiňuje Frustkiller mezi kapelami, jejichž fanoušci tvořili sobotní publikum Punk Islandu I v červenci 2002; neuvádí však úplný časový rozpis ani výslovné potvrzení odehraného setu. Kapela vydala také nahrávky Die Bagger kommen… (1999), Das Grauen (2002), Serum (2005) a Treibgut (2017); její koncertní účast na Punk Islandu I v roce 2002 uvádí dobová reportáž Új Szó.",
   "diskografie": [
     {
       "title": "Demo",
@@ -98,6 +98,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_report",
       "notes": "Dobový report z 26. 7. 2002 výslovně jmenuje Frustkiller mezi kapelami, jejichž fanoušci tvořili sobotní publikum prvního Punk Islandu v Dobrohošti."
+    },
+    {
+      "id": "S3_2",
+      "title": "Frustkiller – oficiální Bandcamp",
+      "publisher": "Frustkiller",
+      "url": "https://frustkiller.bandcamp.com/track/presse",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil označuje Frustkiller jako kapelu z Hannoveru v Německu a obsahuje vydání Die Bagger kommen."
     }
   ],
   "field_verification": {
@@ -165,7 +174,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2002_UJSZO"
+        "PI2002_UJSZO",
+        "S3_2"
       ]
     },
     "/diskografie": {
@@ -188,7 +198,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S3_2"
       ]
     },
     "/diskografie/0": {
@@ -617,6 +628,38 @@
     },
     "/rok-do": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
       "source_ids": []
     }
   },
