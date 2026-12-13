@@ -1,0 +1,150 @@
+{
+  "id": "b001022V",
+  "name": "Vráťa Hošek",
+  "genres": [
+    "folk",
+    "satire",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": "https://www.vratahosek.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Český písničkář, textař a performer vlastním jménem Vratislav Hošek, narozený v Brně 11. 10. 1988. Jeho koncert s !V.V.Ú. v pražském Vagonu 11. 6. 2025 uvádí oficiální koncertní archiv !V.V.Ú. Vystupuje sólově i s kapelou Vadnej Hrošík.",
+  "rok-od": 1988,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí vystoupení s Vráťou Hoškem a Vadným Hrošíkem v Praze 11. 6. 2025 a s S.N.A.D. a Riot Chaos v Děčíně 11. 4. 2025."
+    },
+    {
+      "id": "S2",
+      "title": "Vráťa Hošek – oficiální web",
+      "publisher": "Vráťa Hošek",
+      "url": "https://www.vratahosek.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_artist_profile",
+      "notes": "Popisuje jej jako písničkáře bez filtru a uvádí sólové vystupování i projekt Vadnej Hrošík."
+    },
+    {
+      "id": "S3",
+      "title": "Vráťa Hošek – životopis",
+      "publisher": "HudBas",
+      "url": "https://www.hudbas.cz/vrata-hosek",
+      "accessed_at": "2026-12-13",
+      "type": "artist_biography",
+      "notes": "Uvádí občanské jméno Vratislav Hošek, narození 11. 10. 1988 v Brně a písničkářskou dráhu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
