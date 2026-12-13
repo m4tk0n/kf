@@ -1,22 +1,87 @@
 {
   "id": "b000670G",
   "name": "GBH",
-  "genres": [],
+  "genres": [
+    "street punk",
+    "hardcore punk",
+    "punk rock"
+  ],
   "country": "GB",
-  "city": null,
+  "city": "Birmingham",
   "urls": {
-    "web": null,
+    "web": "http://gbhuk.com/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2009. Další identifikační údaje nejsou z použitého festivalového přehledu doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
+  "description": "Britská punková kapela z Birminghamu, založená v roce 1978. Původně vystupovala pod názvem Charged GBH; později jej zkrátila na GBH. Patří k průkopníkům britského street punku a hnutí UK82, přičemž její rychlý a syrový punkový zvuk se výrazně přiblížil hardcore punku. Mezi zakládající členy patřili zpěvák Colin Abrahall, kytarista Colin „Jock“ Blyth, baskytarista Sean McCarthy a bubeník Andrew „Wilf“ Williams. Pozdější a dlouhodobou sestavu tvořili také baskytarista Ross Lomas a bubeník Scott Preece. Debutové EP Leather, Bristles, Studs and Acne vyšlo v roce 1981; mezi zásadní alba patří City Baby Attacked by Rats (1982), City Baby’s Revenge (1983) a Momentum (2017).",
+  "rok-od": 1978,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Leather, Bristles, Studs and Acne",
+      "year": 1981,
+      "type": "EP"
+    },
+    {
+      "title": "City Baby Attacked by Rats",
+      "year": 1982,
+      "type": "album"
+    },
+    {
+      "title": "City Baby's Revenge",
+      "year": 1983,
+      "type": "album"
+    },
+    {
+      "title": "Midnight Madness and Beyond",
+      "year": 1986,
+      "type": "album"
+    },
+    {
+      "title": "No Need to Panic",
+      "year": 1987,
+      "type": "album"
+    },
+    {
+      "title": "A Fridge Too Far",
+      "year": 1989,
+      "type": "album"
+    },
+    {
+      "title": "From Here to Reality",
+      "year": 1990,
+      "type": "album"
+    },
+    {
+      "title": "Church of the Truly Warped",
+      "year": 1992,
+      "type": "album"
+    },
+    {
+      "title": "Punk Junkies",
+      "year": 1996,
+      "type": "album"
+    },
+    {
+      "title": "Ha Ha",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Perfume and Piss",
+      "year": 2010,
+      "type": "album"
+    },
+    {
+      "title": "Momentum",
+      "year": 2017,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +91,51 @@
       "accessed_at": "2026-12-12",
       "type": "festival_lineup_archive",
       "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 20.–22. 8. 2009 v areálu Na Liščí stezce, Moravská Třebová."
+    },
+    {
+      "id": "S2",
+      "title": "GBH – kapela",
+      "publisher": "Mighty Sounds",
+      "url": "https://www.mightysounds.cz/kapela/gbh",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Profil uvádí vznik v roce 1978, Velkou Británii, punk, punk rock a street punk; popisuje kapelu jako průkopníky street punku a UK82."
+    },
+    {
+      "id": "S3",
+      "title": "GBH – kapela a diskografie",
+      "publisher": "Obscene Extreme Festival",
+      "url": "https://obsceneextreme.cz/cs/bands/detail/id/gbh",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Festivalový profil potvrzuje britský původ, vznik v roce 1978, původní název Charged GBH, sestavu a rozsáhlou diskografii."
+    },
+    {
+      "id": "S4",
+      "title": "G.B.H. – biography and discography",
+      "publisher": "AllMusic",
+      "url": "https://www.allmusic.com/artist/gbh-p4327/discography",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí vznik v Birminghamu v Anglii roku 1978, hardcore punk a další punkové styly, členy a historii nahrávání."
+    },
+    {
+      "id": "S5",
+      "title": "GBH – oficiální web",
+      "publisher": "GBH",
+      "url": "http://gbhuk.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Oficiální web kapely; odkaz je uveden také v dobových a festivalových profilech."
+    },
+    {
+      "id": "S6",
+      "title": "GBH – punk kapela",
+      "publisher": "Mighty Sounds",
+      "url": "https://www.mightysounds.cz/kapela/gbh",
+      "accessed_at": "2026-12-13",
+      "type": "genre_and_history_profile",
+      "notes": "Potvrzuje žánrové zařazení Punk, Punkrock, Streetpunk a vznik v roce 1978."
     }
   ],
   "field_verification": {
@@ -36,36 +146,100 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S6"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S6"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S6"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4",
+        "S6"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/urls/bandzone": {
       "verified": false,
       "source_ids": []
     },
-    "/urls": {
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
       "verified": false,
       "source_ids": []
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -84,29 +258,441 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/10/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/10/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/10/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/11/title": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/11/year": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/11/type": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
-    "/urls/web": {
-      "verified": false,
+    "/sources/0/id": {
+      "verified": true,
       "source_ids": []
     },
-    "/urls/bandzone": {
-      "verified": false,
+    "/sources/0/title": {
+      "verified": true,
       "source_ids": []
     },
-    "/urls/facebook": {
-      "verified": false,
+    "/sources/0/publisher": {
+      "verified": true,
       "source_ids": []
     },
-    "/urls/spotify": {
-      "verified": false,
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
