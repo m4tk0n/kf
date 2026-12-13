@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punková a hardcoreová kapela Začiatok konca, založená v roce 1990. Dochovaný přehled historie uvádí rané sestavy, první koncerty a demo Kričím o pomoc! z roku 1994. PUNKGEN ji zachycuje také na koncertních programech v letech 2010 a 2015. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem.",
+  "description": "Slovenská punková a hardcoreová kapela Začiatok konca, založená v roce 1990. Dochovaný přehled historie uvádí rané sestavy, první koncerty a demo Kričím o pomoc! z roku 1994. PUNKGEN ji zachycuje také na koncertních programech v letech 2010 a 2015. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu v roce 2005 je doložena dobovým festivalovým programem.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": null,
@@ -91,6 +91,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový kompletní program Punk Islandu vol. 6, 20.–21. 7. 2007 v Dobrohošti, uvádí Začiatok Konca mezi účinkujícími."
+    },
+    {
+      "id": "PI2005_PG",
+      "title": "Punk Island IV – program a line-up",
+      "publisher": "PunkGen",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu IV, 22.–23. 7. 2005 v Dobrohošti uvádí Začiatok Konca mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -138,7 +147,8 @@
         "S76",
         "S77",
         "S78",
-        "PI2007"
+        "PI2007",
+        "PI2005_PG"
       ]
     },
     "/rok-od": {
@@ -188,7 +198,8 @@
         "S76",
         "S77",
         "S78",
-        "PI2007"
+        "PI2007",
+        "PI2005_PG"
       ]
     },
     "/urls/web": {
