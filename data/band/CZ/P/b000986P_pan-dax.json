@@ -1,0 +1,138 @@
+{
+  "id": "b000986P",
+  "name": "Pan Dax",
+  "genres": [
+    "alternative rock",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Třebechovice pod Orebem",
+  "urls": {
+    "web": "https://pandax.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Třebechovická kapela založená v roce 2023, která se označuje za alternativně-rockovou a mísí mimo jiné punkrockové, ska, reggae a crossoverové prvky. Vystoupila na Benefičáku na číču ve Vraclavi 18. 7. 2026.",
+  "rok-od": 2023,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Benefičák na číču – program a profily účinkujících",
+      "publisher": "Spolek Společně srdcem pro zvířata",
+      "url": "https://festival.sspz.cz/index.html",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Oficiální program uvádí účinkující festivalu Benefičák na číču ve Vraclavi 17.–18. 7. 2026 a popisuje jejich žánry či původ."
+    },
+    {
+      "id": "S4",
+      "title": "Pan Dax – oficiální web",
+      "publisher": "Pan Dax",
+      "url": "https://pandax.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí původ v Třebechovicích, vznik v roce 2023 a hudební charakteristiku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  }
+}
