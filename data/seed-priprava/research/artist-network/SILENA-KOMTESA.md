@@ -1,5 +1,7 @@
 ## Záznamy koncertů a aktualizace playlistu – 13. 12. 2026
 
+- Nová architektonická stopa pro Bučovice: Atlas české architektury uvádí, že dnešní Kino Brigáda bylo postaveno v roce 1961 a nahradilo meziválečné kino Oko, které sídlilo v budově sokolovny. Zdroj: https://archmap.cz/cs/objekt/9273. Pamětnické označení „staré kino“ u MC Koňas proto nelze automaticky ztotožnit s Kino Brigáda; může jít o dřívější Kino Oko nebo jiný prostor. Přesná identifikace zůstává otevřená a byla doplněna do profilu venue v000288M.
+
 Na základě komentáře Marka Hrouzka pod článkem Kali Music byly do K&F vytvořeny dva eventy s neznámým přesným datem. Alternativní roky jsou uloženy jako date_claims, nikoli svévolně vybrány.
 
 1. **Bučovice – MC Koňas / staré kino**
