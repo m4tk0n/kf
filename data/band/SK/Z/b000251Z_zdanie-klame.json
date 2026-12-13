@@ -2,9 +2,10 @@
   "id": "b000251Z",
   "name": "Zdanie klame",
   "genres": [
-    "punk-rock'n'roll"
+    "punk rock'n'roll",
+    "punk"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": "Senica",
   "urls": {
     "web": null,
@@ -62,13 +63,17 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S60",
+        "S1",
+        "S2"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S60",
+        "S1",
+        "S2"
       ]
     },
     "/city": {
@@ -84,6 +89,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
+        "S60",
         "S1",
         "S2"
       ]
