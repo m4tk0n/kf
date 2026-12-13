@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punk-hardcorová kapela z Benešova, založená na začátku roku 2001. Ranou sestavu tvořili Kampa (zpěv), Jirka (kytara a zpěv), David (baskytara) a Šlacha (bicí). Kapela vydala dema Nasrat (2003) a Lidskej svět?! (2005), následovala alba V rytmu punku (2007), Svou cestou (2009) a Chladnokrevně (2012). Pozdější profil kapely uvádí také další nahrávky a koncertní činnost. Na XII. Punk Festu v Havlíčkově Brodě 24. února 2018 vystoupila společně s Purgenem, High Society, Rozporem, Načo Názov, Rúbaniskem, N.V.Ú., Do Řady!, P.S., Čertůf Punkem, Just Wär, Zputnikem a T.D.O.",
+  "description": "Česká punk-hardcorová kapela z Benešova, založená na začátku roku 2001. Ranou sestavu tvořili Kampa (zpěv), Jirka (kytara a zpěv), David (baskytara) a Šlacha (bicí). Kapela vydala dema Nasrat (2003) a Lidskej svět?! (2005), následovala alba V rytmu punku (2007), Svou cestou (2009) a Chladnokrevně (2012). Pozdější profil kapely uvádí také další nahrávky a koncertní činnost. Na XII. Punk Festu v Havlíčkově Brodě 24. února 2018 vystoupila společně s Purgenem, High Society, Rozporem, Načo Názov, Rúbaniskem, N.V.Ú., Do Řady!, P.S., Čertůf Punkem, Just Wär, Zputnikem a T.D.O. Vystoupil(a) na Festu Pod Parou 2023 v Trutnově dne 29. 7. 2023.",
   "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
@@ -82,6 +82,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Uvádí RV-4 v programu XII. Punk Festu 24. 2. 2018 v Hale Bodus v Havlíčkově Brodě."
+    },
+    {
+      "id": "S5",
+      "title": "Fest Pod Parou 2023 – program 29. 7.",
+      "publisher": "Atlas Česka",
+      "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast RV-4 dne 29. 7. 2023 v Trutnově."
     }
   ],
   "field_verification": {
@@ -147,7 +156,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -186,7 +196,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/diskografie/0/rok": {
@@ -292,6 +303,54 @@
       "source_ids": [
         "S1",
         "S3"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
