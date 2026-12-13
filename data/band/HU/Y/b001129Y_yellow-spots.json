@@ -1,0 +1,232 @@
+{
+  "id": "b001129Y",
+  "name": "Yellow Spots",
+  "genres": [
+    "punk rock",
+    "psychobilly",
+    "neo-swing",
+    "rockabilly",
+    "ska"
+  ],
+  "country": "HU",
+  "city": "Budapest",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": "https://yellowspots.bandcamp.com/"
+  },
+  "description": "Maďarská kapela z Budapešti, založená na podzim 2003 bubeníkem Schlekim. Sama svůj styl označuje jako „belezős rakkendroll“; mísí punk rock, psychobilly, neo-swing, rockabilly a ska s výraznou dechovou sekcí, kontrabasem a absurdním až morbidním humorem. Debutové demo Belezős Balladák vyšlo v roce 2005, následovalo EP Ötfogásos vacsora a belezősökkel (2006) a nahrávka Torz jövőkép most a múzsa (2008). Kapela je uvedena v dobovém oznámení Punk Islandu vol. 5 (2006).",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2005,
+      "nazev": "Belezős Balladák",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Ötfogásos vacsora a belezősökkel",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Torz jövőkép most a múzsa",
+      "nosic": "album"
+    },
+    {
+      "rok": 2012,
+      "nazev": "AgylebenyFlört I.",
+      "nosic": "album"
+    },
+    {
+      "rok": 2016,
+      "nazev": "AgylebenyFlört II.",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Yellow Spots – biografie",
+      "publisher": "Songbook.hu",
+      "url": "https://songbook.hu/performer/1488/yellow-spots",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_band_profile",
+      "notes": "Uvádí Budapešť, založení na podzim 2003, charakteristický styl a nahrávky z let 2005, 2006 a 2008."
+    },
+    {
+      "id": "S2",
+      "title": "Yellow Spots – oficiální Bandcamp",
+      "publisher": "Yellow Spots",
+      "url": "https://yellowspots.bandcamp.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Budapešť, Maďarsko, charakter kapely jako groteskní big band a kombinaci neo-swingu, neo-rockabilly, psychobilly, punk-rocku a two-tone ska."
+    },
+    {
+      "id": "S3",
+      "title": "Yellow Spots – profil a diskografie",
+      "publisher": "A38 Hajó",
+      "url": "https://www.a38.hu/hu/fellepo/yellow-spots",
+      "accessed_at": "2026-12-13",
+      "type": "venue_artist_profile",
+      "notes": "Uvádí žánrové směsi, sestavu a alba Belezős Balladák (2005), Ötfogásos vacsora a belezősökkel (2006), Torz jövőkép most a múzsa (2008), AgylebenyFlört I. (2012) a II. (2016)."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island vol. 5 – 2006",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1919",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový článek k ročníku 21.–22. 7. 2006 výslovně uvádí Yellow Spots mezi maďarskými účinkujícími."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/genres/4": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
