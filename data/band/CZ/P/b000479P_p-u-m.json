@@ -2,7 +2,13 @@
   "id": "b000479P",
   "name": "P.U.M.",
   "genres": [
-    "metal punk"
+    "punk rock",
+    "metal punk",
+    "thrash punk",
+    "hardcore punk",
+    "hard rock",
+    "ska",
+    "rock'n'roll"
   ],
   "country": "CZ",
   "city": "Praha",
@@ -12,49 +18,93 @@
     "facebook": "https://www.facebook.com/PUM.metal.punk",
     "spotify": null
   },
-  "description": "Pražská metal-punková kapela P.U.M., která podle oficiálního webu působí od roku 2010. Koncertní archivy dokládají její vystoupení na festivalech a klubových akcích v Česku i na Slovensku. Kapela má vlastní koncertní archiv a oficiální profily.",
-  "rok-od": null,
+  "description": "Pražská punkrocková a metal-punková kapela P.U.M. (Pivaři Umírají Minimálně), jejíž kořeny sahají do roku 2008, kdy část muzikantů hrála pod názvem Potrati. Oficiální název P.U.M. používá od února 2010. Zakládajícími členy jsou Robert „Papouch“ Papoušek (zpěv a kytara) a Jakub „Petris“ Peterka (sólová kytara); sestavou prošli čtyři bubeníci a několik baskytaristů. Hudebně kombinuje punk rock s thrash metalem, hard rockem, hardcorem, ska a rock'n'rollem. Odehrála přes 500 koncertů v Česku a na Slovensku a vydala pět studiových alb: Ex Infernis (2014), Tvé jméno je nikdo (2016), Bejval jsem anarchista (2019), Ostuda punku (2021) a Svět nezměníme (2025), vedle EP a singlů. Každoročně pořádá pražský Číro Fest.",
+  "rok-od": 2010,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2014,
+      "nazev": "Ex Infernis",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2016,
+      "nazev": "Tvé jméno je nikdo",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2019,
+      "nazev": "Bejval jsem anarchista",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2021,
+      "nazev": "Ostuda punku",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2025,
+      "nazev": "Svět nezměníme",
+      "nosic": "LP/CD"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
-      "title": "FOTO: Pod Parou, den I.",
-      "publisher": "Fakker.cz",
-      "url": "https://www.fakker.cz/clanek/14205/pod-parou-less-than-jake-barricade-soukromey-pozemek-degradace-sanov-1-znouzectnost-totalni-nasazeni-slobodna-europa-konflikt-vyskov-15-8-2019-fotogalerie/",
-      "accessed_at": "2026-12-12",
-      "type": "festival_report",
-      "notes": "Report z 19. 8. 2019 potvrzuje, že Degradace vystoupila první den festivalu Pod Parou ve Vyškově 15. 8. 2019. Jmenuje Nežfaleš, P.U.M., Barricade, Soukromey Pozemek, Degradaci, Jednotu Kolín, Šanov 1, Do Řady, Znouzectnost, Totální nasazení, Slobodnou Európu, Konflikt a NH3; dále zmiňuje Less Than Jake. V textu je zmíněn také člen kapely Gum Bleed, ale není potvrzeno, že Gum Bleed vystoupili."
+      "title": "P.U.M. – oficiální historie kapely",
+      "publisher": "Kapela P.U.M.",
+      "url": "https://pum-band.cz/o-nas/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí kořeny v roce 2008 pod názvem Potrati, oficiální vznik P.U.M. v únoru 2010, členy, hudební vlivy, 5 studiových alb a přes 450 koncertů."
     },
     {
       "id": "S2",
-      "title": "Plexis – koncertní archiv 2019",
-      "publisher": "Bandzone",
-      "url": "https://bandzone.cz/plexis?at=gig&gy=2019&np=4",
-      "accessed_at": "2026-12-12",
-      "type": "band_concert_archive",
-      "notes": "Archiv Plexis uvádí PodParou fest ve Vyškově 15.–18. 8. 2019."
+      "title": "P.U.M. – oficiální diskografie",
+      "publisher": "Kapela P.U.M.",
+      "url": "https://pum-band.cz/diskografie/",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Uvádí alba Ex Infernis (2014), Tvé jméno je nikdo (2016), Bejval jsem anarchista (2019), Ostuda punku (2021) a Svět nezměníme (2025) včetně sestav a hostů."
     },
     {
       "id": "S3",
-      "title": "P.U.M. – oficiální web a koncerty",
-      "publisher": "Kapela P.U.M.",
-      "url": "https://pum-band.cz/koncerty/",
+      "title": "P.U.M. – profil a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pum?at=info",
       "accessed_at": "2026-12-13",
-      "type": "official_band_concert_archive",
-      "notes": "Oficiální web uvádí P.U.M. jako pražskou kapelu a zveřejňuje archiv odehraných koncertů."
+      "type": "official_band_profile",
+      "notes": "Uvádí Prahu, vznik 2010, původní sestavu, punkrockový styl a další žánrové vlivy."
     },
     {
       "id": "S4",
-      "title": "P.U.M. – profil kapely",
-      "publisher": "Bandzone",
-      "url": "https://bandzone.cz/pum?at=gig&gy=2026",
+      "title": "P.U.M. – profil a historie",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=15937",
       "accessed_at": "2026-12-13",
-      "type": "band_profile_and_concert_archive",
-      "notes": "Bandzone označuje kapelu jako metal-punk / Praha a poskytuje koncertní archiv."
+      "type": "band_history_profile",
+      "notes": "Uvádí Prahu, počátky v roce 2008 pod názvem Potrati, přijetí názvu P.U.M. a původní sestavu."
+    },
+    {
+      "id": "S5",
+      "title": "P.U.M. – profil a historie",
+      "publisher": "BackstageHub",
+      "url": "https://backstagehub.cz/e/pum",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Potvrzuje pražský původ, oficiální vznik v únoru 2010, žánrové vlivy, členy a album Svět nezměníme (2025)."
+    },
+    {
+      "id": "S6",
+      "title": "Punkáči deťom 2022 – oficiální lineup",
+      "publisher": "Inviton",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Uvádí P.U.M. mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
     }
   ],
   "field_verification": {
@@ -66,56 +116,88 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
+        "S1",
+        "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
+        "S1",
+        "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
+        "S1",
+        "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls": {
       "verified": true,
       "source_ids": [
+        "S1",
+        "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/web": {
       "verified": true,
       "source_ids": [
+        "S1",
+        "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/bandzone": {
       "verified": true,
       "source_ids": [
+        "S1",
+        "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/facebook": {
       "verified": true,
       "source_ids": [
+        "S1",
+        "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/spotify": {
@@ -128,12 +210,21 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -152,8 +243,15 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -161,7 +259,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/sources/0/id": {
@@ -219,6 +319,171 @@
     "/sources/1/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     }
   }
 }
