@@ -1,0 +1,513 @@
+{
+  "id": "b001140P",
+  "name": "Protest",
+  "genres": [
+    "death metal",
+    "grindcore"
+  ],
+  "country": "SK",
+  "city": "Martin",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/protestcore",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská deathmetalová a grindcoreová kapela z Martina, založená v roce 1989. V rané etapě prošla personálními změnami; mezi významné členy patřili Viktor Kotrík, Igor Prejsa, Jaroslav Vavro a později Rasťo Petrovič a Ján Lovás. V roce 2004 vystoupila na Punk Islandu vol. 3 v Dobrohošti, kde byla v dobové reportáži označena jako martinská grindová skupina. Diskografie zahrnuje demo Inside of Humanity (1992), alba What for Name, When Humanity Is Dying (1995), About Human Idols (2001), Have a Rest, Please (2004), demo About Human Fear (2009) a album In Mourning (2024). Tento záznam označuje slovenskou kapelu z Martina, nikoli jiné stejnojmenné skupiny.",
+  "rok-od": 1989,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Inside of Humanity",
+      "year": 1992,
+      "type": "demo"
+    },
+    {
+      "title": "What for Name, When Humanity Is Dying",
+      "year": 1995,
+      "type": "album"
+    },
+    {
+      "title": "About Human Idols",
+      "year": 2001,
+      "type": "album"
+    },
+    {
+      "title": "Have a Rest, Please",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "About Human Fear",
+      "year": 2009,
+      "type": "demo"
+    },
+    {
+      "title": "In Mourning",
+      "year": 2024,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punk Island vol. 3 – reportáž",
+      "publisher": "Metalopolis",
+      "url": "https://www.metalopolis.net/articles/1541/PUNK-ISLAND-VOL-3-Dobrohost-16-17-jula-2004/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Reportáž z 16.–17. 7. 2004 uvádí martinský grindový PROTEST mezi účinkujícími."
+    },
+    {
+      "id": "S2",
+      "title": "Protest – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/protestcore",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí death/grindovou kapelu Protest z Martina, vznik v roce 1989 a základní diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Protest – historie a rozhovor",
+      "publisher": "Martinmetalmusic",
+      "url": "https://martinmetalmusic.wbl.sk/PROTEST-.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_interview",
+      "notes": "Podrobný rozhovor a historie: vznik v roce 1989, členové, vývoj stylu, koncertní činnost a nahrávání."
+    },
+    {
+      "id": "S4",
+      "title": "Protest – Encyclopaedia Metallum",
+      "publisher": "Encyclopaedia Metallum",
+      "url": "https://www.metal-archives.com/bands/Protest/6403",
+      "accessed_at": "2026-12-13",
+      "type": "metal_database",
+      "notes": "Uvádí slovenský původ, Martin, vznik 1989, death metal/grindcore a časové etapy činnosti."
+    },
+    {
+      "id": "S5",
+      "title": "Protest – diskografie",
+      "publisher": "TheMetalNet",
+      "url": "https://www.themetalnet.com/band/protest",
+      "accessed_at": "2026-12-13",
+      "type": "music_database",
+      "notes": "Uvádí alba 1995, 2001, 2004 a demo 1992."
+    },
+    {
+      "id": "S6",
+      "title": "Protest – In Mourning",
+      "publisher": "Strah Music",
+      "url": "https://strahmusic.com/artist/protest-sk/",
+      "accessed_at": "2026-12-13",
+      "type": "music_database",
+      "notes": "Doplňuje album In Mourning (2024) a přehled diskografie."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/5/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
