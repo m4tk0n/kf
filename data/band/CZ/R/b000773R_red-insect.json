@@ -1,0 +1,341 @@
+{
+  "id": "b000773R",
+  "name": "Red Insect",
+  "genres": [
+    "punk",
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": "Rakovník",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punková kapela z Rakovníka, založená v roce 1997. Patřila k DIY a politicky angažované části domácí punkové scény; její tvorba se pohybovala mezi punkem a hardcorem a texty se věnovaly společenským a politickým tématům. Mezi doložené nahrávky patří Viva Republica (2000), split s Nonconformist (2000), Police Bastard (2002), Live in Hamburg (2003) a split s Němou Barikádou (2004). Na Detonatoru 7 ve Frýdku-Místku vystoupila 1. července 2006.",
+  "rok-od": 1997,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2000,
+      "nazev": "Viva Republica",
+      "nosic": null
+    },
+    {
+      "rok": 2000,
+      "nazev": "Red Insect / Nonconformist",
+      "nosic": "split"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Police Bastard",
+      "nosic": null
+    },
+    {
+      "rok": 2003,
+      "nazev": "Live in Hamburg",
+      "nosic": null
+    },
+    {
+      "rok": 2004,
+      "nazev": "Red Insect / Němá Barikáda",
+      "nosic": "split"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Red Insect – profil a diskografie",
+      "publisher": "Hudebniskupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/red-insect",
+      "accessed_at": "2026-12-13",
+      "type": "band_database_profile",
+      "notes": "Uvádí punkový žánr, původ v Rakovníku a diskografii pěti nahrávek."
+    },
+    {
+      "id": "S2",
+      "title": "Red Insect – historie kapely",
+      "publisher": "Písničky-akordy.cz",
+      "url": "https://pisnicky-akordy.cz/red-insect",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí vznik v roce 1997, původ v Rakovníku, punk/hardcore zaměření a historii DIY scény."
+    },
+    {
+      "id": "S3",
+      "title": "Punk na Rakovnicku",
+      "publisher": "Jihočeská univerzita – bakalářská práce",
+      "url": "https://theses.cz/id/iex0d4/kuchrov_subkultura_punk_na_rakovnicku.pdf#page=27",
+      "accessed_at": "2026-12-13",
+      "type": "academic_research",
+      "notes": "Práce popisuje Red Insect jako výraznou rakovnickou punkovou kapelu založenou roku 1997."
+    },
+    {
+      "id": "S4",
+      "title": "Detonator 7 – dobový festivalový plakát",
+      "publisher": "Město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2006.pdf#page=15",
+      "accessed_at": "2026-12-13",
+      "type": "festival_poster",
+      "notes": "Rozpis sobotního programu 1. 7. 2006 uvádí Red Insect."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
