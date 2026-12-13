@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela ze Strakonic, založená v létě 1990. První koncert odehrála 3. 9. 1990 v hospodě Na Podsrpu. Po prvních třech letech koncertování se rozpadla a k aktivní činnosti se vrátila v roce 2013; návratový koncert proběhl 29. 3. 2014. Současná sestava zahrnuje Ipy Joy, Ipy, Fanyho a Bašťáka. Vydala alba Natvrdo!!! (2014), Na tričkách! (2016), Oldpunker (2018) a Nejsi sám (2024).",
+  "description": "Česká punkrocková kapela ze Strakonic, založená v létě 1990. První koncert odehrála 3. 9. 1990 v hospodě Na Podsrpu. Po prvních třech letech koncertování se rozpadla a k aktivní činnosti se vrátila v roce 2013; návratový koncert proběhl 29. 3. 2014. Současná sestava zahrnuje Ipy Joy, Ipy, Fanyho a Bašťáka. Vydala alba Natvrdo!!! (2014), Na tričkách! (2016), Oldpunker (2018) a Nejsi sám (2024). Kapela vystoupila páteční 18. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": "1990-09-03",
@@ -68,6 +68,15 @@
       "notes": "Uvádí alba Natvrdo!!! (2014), Na tričkách (2016), Oldpunker (2018) a Nejsi sám (2024).",
       "accessed_at": "2026-12-13",
       "type": "band_profile_or_biography"
+    },
+    {
+      "id": "S4",
+      "title": "Bez Šance Fest XI. – kompletní line-up a rozpis po dnech",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/51843-bez-sance-fest-xi-hospudka-u-pavla-police-nad-metuji",
+      "accessed_at": "2026-12-13",
+      "type": "official_ticketing_event_listing",
+      "notes": "Potvrzuje účast kapely Cela pro Klárku v páteční programu festivalu 2025-07-18 v Hospůdce U Pavla, Police nad Metují."
     }
   ],
   "field_verification": {
@@ -172,7 +181,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -356,7 +366,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -549,6 +560,54 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
