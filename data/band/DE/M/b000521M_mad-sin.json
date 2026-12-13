@@ -14,7 +14,7 @@
     "facebook": "https://www.facebook.com/madsinofficial",
     "spotify": null
   },
-  "description": "Německá psychobilly kapela z Berlína, založená v roce 1987. Patří k výrazným evropským představitelům psychobilly; kombinuje punk rock, rockabilly, horror punk a prvky country. V čele kapely stojí zpěvák Köfte de Ville, mezi dlouholeté členy patřili také Valle a Stein. Debutové album Chills and Thrills in a Drama of Mad Sin and Mystery vyšlo v roce 1988, následovala řada desek včetně Amphigory (1990), A Ticket into Underworld (1991), Break the Rules (1992), God Save the Sin (1996), Survival of the Sickest (2002), Dead Moon's Calling (2005), Burn and Rise (2010) a The Nuclear Monster (2018). Vystoupila na festivalu Punkáči deťom 2022 v Trenčíně.",
+  "description": "Německá psychobilly kapela z Berlína, založená v roce 1987. Vznikla jako trio Köfte, Stein a Holly a postupně se rozrostla do pětičlenné sestavy. Patří k výrazným evropským představitelům psychobilly; kombinuje rockabilly, punk, hardcore, metal a country. Debutové album Chills and Thrills in a Drama of Mad Sin and Mystery vyšlo v roce 1988, následovala Distorted Dimensions (1990), Amphigory (1991), Break the Rules (1992), A Ticket into Underworld (1993), God Save the Sin (1996), ...Sweet & Innocent? ...Loud & Dirty! (1998), Survival of the Sickest! (2002), Teachin' the Goodies (2003), Dead Moon's Calling (2005), Burn and Rise (2010) a Unbreakable (2020). Vystoupila na festivalu Punkáči deťom 2022 v Trenčíně.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -24,85 +24,100 @@
     {
       "rok": 1988,
       "nazev": "Chills and Thrills in a Drama of Mad Sin and Mystery",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 1990,
-      "nazev": "Amphigory",
-      "nosic": null
+      "nazev": "Distorted Dimensions",
+      "nosic": "album"
     },
     {
       "rok": 1991,
-      "nazev": "A Ticket into Underworld",
-      "nosic": null
+      "nazev": "Amphigory",
+      "nosic": "album"
     },
     {
       "rok": 1992,
       "nazev": "Break the Rules",
-      "nosic": null
+      "nosic": "album"
+    },
+    {
+      "rok": 1993,
+      "nazev": "A Ticket into Underworld",
+      "nosic": "album"
     },
     {
       "rok": 1996,
       "nazev": "God Save the Sin",
-      "nosic": null
+      "nosic": "album"
+    },
+    {
+      "rok": 1998,
+      "nazev": "...Sweet & Innocent? ...Loud & Dirty!",
+      "nosic": "album"
     },
     {
       "rok": 2002,
-      "nazev": "Survival of the Sickest",
-      "nosic": null
+      "nazev": "Survival of the Sickest!",
+      "nosic": "album"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Teachin' the Goodies",
+      "nosic": "album"
     },
     {
       "rok": 2005,
       "nazev": "Dead Moon's Calling",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 2010,
       "nazev": "Burn and Rise",
-      "nosic": null
+      "nosic": "album"
     },
     {
-      "rok": 2018,
-      "nazev": "The Nuclear Monster",
-      "nosic": null
+      "rok": 2020,
+      "nazev": "Unbreakable",
+      "nosic": "album"
     }
   ],
   "sources": [
     {
       "id": "S1",
-      "title": "Mad Sin – oficiální web",
-      "publisher": "Mad Sin",
-      "url": "https://www.madsin.de/",
+      "title": "Mad Sin – profil festivalové kapely",
+      "publisher": "Mighty Sounds",
+      "url": "https://www.mightysounds.cz/en/kapela/mad-sin-2",
       "accessed_at": "2026-12-13",
-      "type": "official_band_website",
-      "notes": "Oficiální web kapely."
+      "type": "festival_band_profile",
+      "notes": "Uvádí psychobilly, vznik 1987, Německo a zakladatele Köfteho z Berlína."
     },
     {
       "id": "S2",
-      "title": "Mad Sin – biografie a diskografie",
-      "publisher": "MusicBrainz",
-      "url": "https://musicbrainz.org/artist/7fbbd9e0-7c5d-4c2b-9a68-2a7f6f7c1c18",
+      "title": "Mad Sin – biografie",
+      "publisher": "Amphi Festival",
+      "url": "https://amphi-festival.de/en/act/mad-sin/",
       "accessed_at": "2026-12-13",
-      "type": "music_database_profile",
-      "notes": "Uvádí Berlín, vznik 1987, psychobilly a diskografii."
+      "type": "festival_band_profile",
+      "notes": "Uvádí vznik v Berlíně v roce 1987, původní trio a vývoj psychobilly skupiny."
     },
     {
       "id": "S3",
       "title": "Mad Sin – historie a diskografie",
-      "publisher": "Discogs",
-      "url": "https://www.discogs.com/artist/252099-Mad-Sin",
+      "publisher": "Music-Sammler.de",
+      "url": "https://www.musik-sammler.de/artist/mad-sin/?view=compact",
       "accessed_at": "2026-12-13",
-      "type": "discography_database",
-      "notes": "Uvádí alba od roku 1988 a personální vývoj."
+      "type": "music_database_discography",
+      "notes": "Uvádí Berlín, vznik 1987 a diskografii včetně alb 1988–2020."
     },
     {
       "id": "S4",
-      "title": "Mad Sin – biografie",
-      "publisher": "AllMusic",
-      "url": "https://www.allmusic.com/artist/mad-sin-mn0000234753/biography",
+      "title": "Mad Sin – profil a diskografie",
+      "publisher": "Explore Band",
+      "url": "https://explore.band/en/artist/mad-sin",
       "accessed_at": "2026-12-13",
-      "type": "band_history_profile",
-      "notes": "Uvádí německý původ, Berlín a psychobilly styl."
+      "type": "band_history_and_discography",
+      "notes": "Uvádí Berlín, psychobilly, vznik 1987 a diskografii."
     },
     {
       "id": "S5",
@@ -514,6 +529,96 @@
       ]
     },
     "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/11/nosic": {
       "verified": true,
       "source_ids": [
         "S1",
