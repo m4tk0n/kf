@@ -1,0 +1,111 @@
+{
+  "id": "b001107T",
+  "name": "The Noname",
+  "genres": [],
+  "country": "XX",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Účinkující uvedený v programu Festu Pod Parou 2024 v Trutnově 25.–27. 7. 2024 společně s N.V.Ú. a dalšími punkovými kapelami. Samostatnou identitu, původ a žánr se zatím nepodařilo spolehlivě ověřit.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Fest Pod Parou 2024 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/fest-pod-parou-2024",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Line-up festivalu v Trutnově 25.–27. 7. 2024 uvádí mimo jiné The Toy Dolls, Anti-Nowhere League, The Casualties, Acidez, Bad Nasty, Banane Metalik, Bez Šance, Blitzkid, Booze & Glory, Broken Bomb, Čertůf punk, Driák, Excluded, Inkoust Pana Boučka, Jawless, Konflikt, Lower Class Brats, N.V.Ú., Rozpor, Rumkicks, Ska Petarda, SPS, The Carburetors, The Cloverhearts, The Noname, Totální nasazení, VHS, Wisdom In Chains a Zeměžluč."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
