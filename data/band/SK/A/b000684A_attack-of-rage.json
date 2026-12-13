@@ -1,22 +1,58 @@
 {
   "id": "b000684A",
   "name": "Attack of Rage",
-  "genres": [],
+  "genres": [
+    "death metal",
+    "grindcore",
+    "hardcore punk",
+    "punk"
+  ],
   "country": "SK",
-  "city": null,
+  "city": "Bánovce nad Bebravou",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina uvedená mezi účinkujícími festivalu Urpín Fest 2017 v Banské Bystrici. Další údaje o městě původu, žánru, sestavě a diskografii nejsou z použitého programu doloženy.",
-  "rok-od": null,
+  "description": "Slovenská deathmetalová a grindcoreová kapela Attack of Rage z Bánoviec nad Bebravou vznikla v roce 2001. Počáteční období 2001–2002 proběhlo pod názvem The Chliew; v roce 2004 se kapela vrátila pod novým názvem Attack of Rage s novou sestavou. Její zvuk kombinuje brutální grindcore, hardcoreové pasáže a punkové vlivy. Vydala alba Grindpeace (2007), Sväté zlo (2011) a Dogma (2017), vedle dem a split nahrávek. Členové jsou personálně propojeni s kapelami Depresy, Craniotomy a dalšími slovenskými extrémními projekty.",
+  "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2005,
+      "nazev": "Promo CD-2005",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Promo CD - 2006",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Grindpeace",
+      "nosic": "album"
+    },
+    {
+      "rok": 2011,
+      "nazev": "Sväté zlo",
+      "nosic": "album"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Attack of Rage / Jařmo",
+      "nosic": "split 10-inch"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Dogma",
+      "nosic": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +62,42 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Kapela je uvedena v přehledu účinkujících Urpín Festu 2017 v Banské Bystrici."
+    },
+    {
+      "id": "S2",
+      "title": "Attack of Rage – historie a diskografie",
+      "publisher": "Obscene Extreme",
+      "url": "https://obsceneextreme.cz/cs/bands/detail/id/attack-of-rage/2011",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_history",
+      "notes": "Uvádí vývoj od The Chliew k Attack of Rage v roce 2004, sestavy a styl."
+    },
+    {
+      "id": "S3",
+      "title": "Attack of Rage – profil a diskografie",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/bands/Attack_of_Rage/92905",
+      "accessed_at": "2026-12-13",
+      "type": "metal_band_database",
+      "notes": "Uvádí Bánovce nad Bebravou, vznik 2001, death metal/grindcore, členy a vydání."
+    },
+    {
+      "id": "S4",
+      "title": "Attack of Rage – oficiální profil",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/attackofrage",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí vznik 2001, Bánovce nad Bebravou a vydání 2008–2012."
+    },
+    {
+      "id": "S5",
+      "title": "Attack of Rage – profil kapely",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/shlednute-kapely/attack-of-rage/",
+      "accessed_at": "2026-12-13",
+      "type": "band_database_profile",
+      "notes": "Uvádí vznik 2001, slovenský původ a death metal/grindcore."
     }
   ],
   "field_verification": {
@@ -40,16 +112,34 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -58,12 +148,22 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -82,13 +182,23 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/urls/web": {
@@ -106,6 +216,186 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     }
   }
 }
