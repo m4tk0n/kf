@@ -4,7 +4,8 @@
   "genres": [
     "punk",
     "thrash punk",
-    "rock'n'roll"
+    "crossover thrash",
+    "hardcore punk"
   ],
   "country": "CZ",
   "city": "Plzeň",
@@ -14,13 +15,23 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Plzeňská punková kapela Gauneři vznikla v roce 1996 jako změna stylu po ukončení předchozí hardcore/thrashhardcoreové etapy skupiny O.P.M. První koncert odehrála 23. srpna 1997. V doložené sestavě působili Marcel (zpěv), Kelemen a Venca (kytary), Janík (basa) a Hošča (bicí). Kapela se pohybuje mezi punkem, thrash punkem a rock'n'rollem; v roce 2013 vydala album Trojka a bonusové CD Devil's Radio. Na koncertě Punkový Rej č. 3 v Havlíčkově Brodě vystoupila v prosinci 2004 a také na Festu Pod Parou 2007.",
+  "description": "Plzeňská punková kapela Gauneři vznikla na přelomu let 1996–1997 po ukončení předchozí hardcorové až thrash-hardcorové etapy skupiny O.P.M. První sestavu tvořili Marcel (zpěv), Kelemen a Venca (kytary), Janík (basa) a Hošča (bicí). Kapela se pohybuje mezi punkem, crossoverem a thrash metalem; její sestava se v průběhu let měnila. Metal Archives uvádí jako dlouhodobé členy zpěváka Marcela Persyho a kytaristu Vencu Kuděje, později také Borka Sádla, Vlastu Zahradníka a Petra Hoščálka. Vydala alba Gauneři I., Gauneři II. a Trojka (2013), včetně bonusového CD Devil's Radio. Na koncertě Punkový Rej č. 3 v prosinci 2004 vystoupila v Havlíčkově Brodě.",
   "rok-od": 1996,
   "rok-do": null,
   "prvni koncert": 1997,
   "email": null,
   "url_logo": null,
   "diskografie": [
+    {
+      "rok": null,
+      "nazev": "Gauneři I.",
+      "nosic": "album"
+    },
+    {
+      "rok": null,
+      "nazev": "Gauneři II.",
+      "nosic": "album"
+    },
     {
       "rok": 2008,
       "nazev": "Bois",
@@ -34,7 +45,7 @@
     {
       "rok": 2013,
       "nazev": "Trojka",
-      "nosic": "CD"
+      "nosic": "album"
     },
     {
       "rok": 2013,
@@ -96,6 +107,51 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Uvádí Gaunery mezi účinkujícími 17.–18. 8. 2007."
+    },
+    {
+      "id": "S7",
+      "title": "Gauneři – profil, historie a diskografie",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5221",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_and_discography",
+      "notes": "Uvádí Plzeň, vznik 1996, první koncert 23. 8. 1997, sestavu, vznik po ukončení O.P.M. a alba Gauneři I. a Gauneři II."
+    },
+    {
+      "id": "S8",
+      "title": "Gauneři – profil a diskografie",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/bands/Gaune%C5%99i/3540437508",
+      "accessed_at": "2026-12-13",
+      "type": "metal_band_database",
+      "notes": "Uvádí Plzeň, vznik 1997, thrash metal/crossover/punk, aktivní status a sestavy."
+    },
+    {
+      "id": "S9",
+      "title": "Gauneři – profil a vydání",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/gauneri",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí album Trojka (2013), bonusové CD Devil's Radio a singly Bois a Generace."
+    },
+    {
+      "id": "S10",
+      "title": "Gauneři – koncertní archiv",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=152",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Plzeň, punk a historické koncerty Gaunerů."
+    },
+    {
+      "id": "S11",
+      "title": "Punkový Rej č. 3 – archiv koncertů 2004",
+      "publisher": "Punk Floid",
+      "url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Potvrzuje Gaunery v line-upu 11. 12. 2004 ve Vagonu v Havlíčkově Brodě."
     }
   ],
   "field_verification": {
@@ -111,7 +167,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/genres": {
@@ -122,7 +183,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/country": {
@@ -133,7 +199,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/city": {
@@ -144,7 +215,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/urls": {
@@ -166,7 +242,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/rok-od": {
@@ -177,19 +258,17 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3",
-        "S4",
-        "S5",
-        "S6"
-      ]
+      "source_ids": []
     },
     "/prvni koncert": {
       "verified": true,
@@ -218,7 +297,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/sources": {
@@ -229,7 +313,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/urls/web": {
@@ -240,7 +329,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/urls/bandzone": {
@@ -251,7 +345,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/urls/facebook": {
@@ -263,14 +362,19 @@
       "source_ids": []
     },
     "/diskografie/0/rok": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2",
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/0/nazev": {
@@ -281,7 +385,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/0/nosic": {
@@ -292,18 +401,28 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/1/rok": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2",
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/1/nazev": {
@@ -314,7 +433,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/1/nosic": {
@@ -325,7 +449,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/2/rok": {
@@ -336,7 +465,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/2/nazev": {
@@ -347,7 +481,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/2/nosic": {
@@ -358,7 +497,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/3/rok": {
@@ -369,7 +513,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/3/nazev": {
@@ -380,7 +529,12 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/3/nosic": {
@@ -391,7 +545,108 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
       ]
     }
   }
