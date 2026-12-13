@@ -1,0 +1,159 @@
+{
+  "id": "b001162A",
+  "name": "A.Rebel",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Trnava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská kapela z Trnavy, která podle vlastní retrospektivy vznikla po personálních a názvových proměnách starších hudebních projektů. Pod názvem A.Rebel odehrála první doložený koncert v lednu 1993 v klubu při obecním úřadu v Časté. Její repertoár zahrnoval vlastní skladby a coververze skupin Zóna A, Davová psychóza, Ex Tip, Debustrol, Root, Törr, Kabát, Alkehol, Arakain a Katapult. Po personální změně a rozšíření původního punkového repertoáru přijala v roce 1993 název Kundotkov Syndróm; tento koncertně doložený název je evidován samostatně.",
+  "rok-od": 1993,
+  "rok-do": null,
+  "prvni koncert": "1993",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "KS – historie kapely Kundotkov Syndróm",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kundotkovsyndrom?at=info&vc=1",
+      "accessed_at": "2026-12-13",
+      "type": "band_history",
+      "notes": "Autorská historie kapely uvádí první koncert pod názvem A.Rebel v lednu 1993, následné přejmenování na Kundotkov Syndróm, první koncert pod tímto názvem v březnu 1993, město Trnava a diskografii."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
