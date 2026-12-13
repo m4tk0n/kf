@@ -1,0 +1,179 @@
+{
+  "id": "v000274F",
+  "name": "Fotbalové hřiště Nová Bystřice",
+  "country": "CZ",
+  "city": "Nová Bystřice",
+  "address": {
+    "street": "Na Zátiší",
+    "number": "593"
+  },
+  "description": "Festivalový areál a venkovní koncertní prostor v Nová Bystřice. Konání akce NB Foot Fest 2025 – Fotbalové hřiště Nová Bystřice na tomto místě je doloženo pořadatelskými a festivalovými zdroji.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "NB Foot Fest 2025",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/nb-foot-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_event_listing",
+      "notes": "Uvádí datum 23. 8. 2025 od 16:00, Fotbalové hřiště Nová Bystřice, adresu Na Zátiší 593 a line-up Cocotte Minute, minus123minut, N.V.Ú., Švihadlo a The Gangnails."
+    },
+    {
+      "id": "S2",
+      "title": "NB Foot Fest 2025 – anglická verze",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/nb-foot-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_event_listing",
+      "notes": "Potvrzuje datum, místo, čas a stejné účinkující; festival byl benefiční akcí na podporu APLA Jižní Čechy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
