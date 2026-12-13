@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pardubická punková kapela aktivní od roku 1996. Zakládajícím členem je Pavel Milichovský „Milich“; v roce 2006 se přidal Jan Hlubocký „Hanzi“. Mezi další uváděné členy patří Lukáš Báchor, Jan Vlasatík, Karel Pavelka a Zdeněk Mašek. Kapela je známá humornými texty a charakteristickým saxofonem. Dobová předfestivalová zpráva z července 2003 oznamuje Volant v programu Punk Islandu 18.–19. července v Doborgazu. Koncertní archiv Totálního nasazení uvádí Volant mezi kapelami Punk Islandu v Dobrohošti 19. 7. 2003.",
+  "description": "Pardubická punková kapela aktivní od roku 1996. Zakládajícím členem je Pavel Milichovský „Milich“; v roce 2006 se přidal Jan Hlubocký „Hanzi“. Mezi další uváděné členy patří Lukáš Báchor, Jan Vlasatík, Karel Pavelka a Zdeněk Mašek. Kapela je známá humornými texty a charakteristickým saxofonem. Dobová předfestivalová zpráva z července 2003 oznamuje Volant v programu Punk Islandu 18.–19. července v Doborgazu. Koncertní archiv Totálního nasazení uvádí Volant mezi kapelami Punk Islandu v Dobrohošti 19. 7. 2003. Kapela vystoupila na Podzimním punkování v Lesnici dne 7. 11. 2026.",
   "rok-od": 1996,
   "rok-do": null,
   "prvni koncert": null,
@@ -72,6 +72,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Koncertní archiv uvádí Volant mezi účinkujícími Punk Islandu v Dobrohošti 19. 7. 2003."
+    },
+    {
+      "id": "S4",
+      "title": "Podzimní punkování – Lesnice u Zábřeha",
+      "publisher": "Vikendo.cz",
+      "url": "https://vikendo.cz/events/podzimni-punkovani-lesnice-u-zabreha",
+      "accessed_at": "2026-12-13",
+      "type": "event_lineup_reference",
+      "notes": "Potvrzuje účast Volant na Podzimním punkování v Lesnici 7. 11. 2026."
     }
   ],
   "field_verification": {
@@ -113,7 +122,8 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -157,7 +167,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
@@ -384,6 +395,54 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     }
   }
 }
