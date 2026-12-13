@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela ze Dvora Králové nad Labem, vzniklá na podzim 1992. Ranou sestavu tvořili Timur, Chlejv a Cepa; brzy se přidal zpěvák Lutra a v roce 1993 nastoupil na kytaru Teacher. Kapela odehrála první koncert 31. srpna 1993 v Bílé Třemešné. V polovině 90. let se ustálila čtyřčlenná sestava. Název TASS byl podle kapelního vyjádření později žertovně vykládán jako „Timur a sběrný suroviny“. ",
+  "description": "Česká punkrocková kapela ze Dvora Králové nad Labem, vzniklá na podzim 1992. Ranou sestavu tvořili Timur, Chlejv a Cepa; brzy se přidal zpěvák Lutra a v roce 1993 nastoupil na kytaru Teacher. Kapela odehrála první koncert 31. srpna 1993 v Bílé Třemešné. V polovině 90. let se ustálila čtyřčlenná sestava. Název TASS byl podle kapelního vyjádření později žertovně vykládán jako „Timur a sběrný suroviny“. Dne 5. 4. 2024 vystoupila na akci e000671H.",
   "rok-od": 1992,
   "rok-do": null,
   "prvni koncert": "1993",
@@ -86,6 +86,15 @@
       "accessed_at": "2026-12-12",
       "type": "venue_event_archive",
       "notes": "Klubový archiv uvádí samostatnou biografii Tass včetně založení 1992, sestavy a prvního koncertu; potvrzuje identitu kapely."
+    },
+    {
+      "id": "S6",
+      "title": "V Havlíčkově Brodě se chystá pěkná punk/hardcorová veselice",
+      "publisher": "RockShock",
+      "url": "https://www.irockshock.net/v-havlickove-brode-se-chysta-pekna-punk-hardcorova-veselice/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_event_listing",
+      "notes": "Potvrzuje účast kapely Tass na akci e000671H dne 5. 4. 2024."
     }
   ],
   "field_verification": {
@@ -151,7 +160,8 @@
       "source_ids": [
         "S2",
         "S3",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -195,7 +205,56 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
+      ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
       ]
     }
   }
