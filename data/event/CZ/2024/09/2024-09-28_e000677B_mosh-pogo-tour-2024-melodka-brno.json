@@ -1,0 +1,130 @@
+{
+  "id": "e000677B",
+  "name": "Mosh & Pogo Tour 2024 – Melodka, Brno",
+  "datum_od": "2024-09-28",
+  "datum_do": "2024-09-28",
+  "country": "CZ",
+  "city": "Brno",
+  "venue_id": null,
+  "band_ids": [
+    "b000134N",
+    "b001242S"
+  ],
+  "tour_id": "t000001M",
+  "time_start": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Streetmachine – koncertní archiv 2024",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/streetmachine/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí 28. 9. 2024, N.V.Ú. & Streetmachine, Melodka, Brno."
+    },
+    {
+      "id": "S2",
+      "title": "Melodka – archiv koncertů",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/kluby-cesko/melodka/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_archive",
+      "notes": "Potvrzuje koncert N.V.Ú. & Streetmachine v Melodce dne 28. 9. 2024."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2024-09-28",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Datum doloženo dvěma nezávislými archivními záznamy."
+    }
+  ],
+  "notes": "Místo konání: Melodka, Brno. Přesný čas začátku nebyl doložen.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/time_start": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
