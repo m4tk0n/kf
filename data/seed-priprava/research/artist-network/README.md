@@ -1,6 +1,6 @@
 # K&F – artist network research checkpoint
 
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 ## Active branch
 HNF / Jihlava – connected Czech punk and underground network, 1985–1988.
@@ -3280,3 +3280,23 @@ Zdroje:
 - e000331E (Punkový Rej č. 3, 11. 12. 2004): přidán retrospektivní archiv Punk Floid, který potvrzuje uskutečnění a výslovně jmenuje Aqva Silentia. Akce už není podložena pouze dobovým oznámením.
 - e000313E (Trampled Boot Fest 2, 7. 5. 2005): přidán dobový report ve Zpravodaji města Velká Bíteš. Potvrzuje konání v přísálí kulturního domu a popisuje vystoupení Aqva Silentia.
 - Nově založené eventy v této fázi: e000334E (Zelesa Fest, 15. 5. 2004) a e000335E (Tančírna, Ostrava, 25. 4. 2008). Čítač event je 335.
+
+
+## N.V.Ú. / Streetmachine – koncertní síť a festivaly NB Foot Fest (2026-12-13)
+
+### Mosh & Pogo Tour 2024
+Prošel jsem všech 19 zastávek uvedených v indexu turné `t000003M`. Základní dvojici účinkujících tvoří N.V.Ú. (`b000134N`) a Streetmachine (`b001242S`); jednotlivé výjimky a další účinkující jsou zapsáni přímo v příslušných event JSON:
+- `e000658M`: Rumble Ansamble
+- `e000659N`: Primary Resistance, IQ:60
+- `e000660N`: Upside Down!cz
+- `e000666K`: IQ:60
+- `e000671H`: Tass, Salazar, Carrera Kai
+
+### Související akce
+- `e000688N`: N.V.Ú. + Streetmachine + Záviš, Svitavy, 31. 3. 2023. Primární městský program potvrzuje všechny tři účinkující.
+- `e000687N`: NB Foot Fest 2023 – osm interpretů včetně Deloraine, Foggy Dude, Povodí Ohře, XIII. století a dalších. Colectiv je potvrzen pouze Festivaly.eu; dobová pozvánka CS MUSIC jej neuvádí.
+- `e000680N`: NB Foot Fest 2024 – osm interpretů, profily všech osmi jsou propojeny.
+- `e000650N`: NB Foot Fest 2025 – doplněn Jiří Schelinger Tribute Mladen Djelmo (`b001239J`) jako šestý účinkující.
+- `e000651P`: Punkplugged Acoustic Fest 2025 – kanonický záznam s 19 profily účinkujících. Duplicitní `e000679P` byl odstraněn po přenesení jeho dalšího zdroje.
+
+Všechny nově vytvořené profily, eventy a indexy jsou primárně uloženy v katalogu JSON. Tento checkpoint slouží pouze jako orientační výzkumný log.
