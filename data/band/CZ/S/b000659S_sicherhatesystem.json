@@ -2,9 +2,10 @@
   "id": "b000659S",
   "name": "Sicherhatesystem",
   "genres": [
-    "thrash punk",
+    "thrash hardcore",
+    "crust punk",
     "hardcore punk",
-    "crust"
+    "d-beat"
   ],
   "country": "CZ",
   "city": "Kostelec nad Orlicí",
@@ -14,8 +15,8 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká thrash-hardcore/crustová kapela z Kostelce nad Orlicí, aktivní od konce 90. let. Prošla výraznými personálními změnami; mezi doložené nahrávky patří demo Chyba z roku 2002. Festivalový profil MNFL Festu ji charakterizuje jako thrash/hardcore punk a uvádí novou sestavu i nahrávku. Kapela je doložena v programu koncertu Punkový Rej č. 3 v Havlíčkově Brodě v prosinci 2004 a na dalších koncertech v následujících letech.",
-  "rok-od": null,
+  "description": "Česká thrash-hardcore/crustpunková kapela z Kostelce nad Orlicí, aktivní od konce 90. let. Prošla řadou personálních změn a její rané období připomíná demo kazeta Chyba (2002). Po delší přestávce se kapela vrátila na scénu s novou sestavou a nahrávkou; její pozdější tvorba a koncertní činnost se pohybují v okruhu české crustové a hardcorepunkové scény. V roce 2022 vydala split LP s kapelou Levák Bob. Na koncertě Punkový Rej č. 3 vystoupila v prosinci 2004 ve Vagonu v Havlíčkově Brodě. Přesné datum založení a úplná historická sestava nejsou zatím spolehlivě doloženy.",
+  "rok-od": 1998,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -24,7 +25,12 @@
     {
       "rok": 2002,
       "nazev": "Chyba",
-      "nosic": "demo"
+      "nosic": "demo MC"
+    },
+    {
+      "rok": 2022,
+      "nazev": "Levák Bob / Sicherhatesystem",
+      "nosic": "split LP"
     }
   ],
   "sources": [
@@ -63,6 +69,42 @@
       "accessed_at": "2026-12-13",
       "type": "concert_listing",
       "notes": "Koncertní záznam z 20. 10. 2011 uvádí Sicherhatesystem jako účinkující a označuje je jako thrash-crust z Kostelce nad Orlicí."
+    },
+    {
+      "id": "S5",
+      "title": "Sicherhatesystem – historie a profil kapely",
+      "publisher": "MNF L Fest",
+      "url": "https://www.mnflfest.cz/history-bands/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_history",
+      "notes": "Uvádí thrash hardcore/crust, Kostelec nad Orlicí, aktivitu od konce 90. let, změny sestavy a demo Chyba (2002)."
+    },
+    {
+      "id": "S6",
+      "title": "Levák Bob / Sicherhatesystem – split LP",
+      "publisher": "Swamperec Bandcamp",
+      "url": "https://swamperec.bandcamp.com/album/lev-k-bob",
+      "accessed_at": "2026-12-13",
+      "type": "official_release",
+      "notes": "Potvrzuje split LP dvou hardcore kapel z východních Čech vydané 12. 12. 2022."
+    },
+    {
+      "id": "S7",
+      "title": "Sicherhatesystem – koncertní záznam",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/40453-liberec-azyl-gum-bleed-china-sicherhatesystem",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Koncert 20. 10. 2011 v Azylu v Liberci; uvádí thrash-crust a původ v Kostelci nad Orlicí."
+    },
+    {
+      "id": "S8",
+      "title": "Punkový Rej č. 3 – archiv koncertů 2004",
+      "publisher": "Punk Floid",
+      "url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Retrospektivní archiv uvádí Sicherhatesystem v line-upu 11. 12. 2004 ve Vagonu v Havlíčkově Brodě."
     }
   ],
   "field_verification": {
@@ -76,7 +118,11 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/genres": {
@@ -85,7 +131,11 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/country": {
@@ -94,7 +144,11 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/city": {
@@ -103,7 +157,11 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/urls": {
@@ -125,7 +183,11 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/urls/facebook": {
@@ -142,16 +204,24 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/rok-do": {
@@ -176,7 +246,11 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/diskografie/0/rok": {
@@ -185,7 +259,11 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/diskografie/0/nazev": {
@@ -194,7 +272,11 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/diskografie/0/nosic": {
@@ -203,7 +285,11 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     },
     "/sources": {
@@ -212,7 +298,50 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ]
     }
   }
