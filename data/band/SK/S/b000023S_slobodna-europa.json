@@ -118,6 +118,15 @@
       "accessed_at": "2026-12-09",
       "type": "record_catalogue_and_release_metadata",
       "notes": "Katalogový záznam LP kompilace Akce Punk (AG Kult, katalog K1 0001-1 311, 1990) uvádí, že materiál byl nahrán na koncertě Akce Punk 90 v Lucerně 19. 4. 1990. Tracklist obsahuje čtyři skladby Slobodné Európy: Šport nás nebaví, Komunistická partiya, Apatia a Ivan. Jde o sekundární katalogový popis fyzického vydání; pro definitivní ověření je vhodná kontrola etikety a obalu původní LP."
+    },
+    {
+      "id": "S11",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový festivalový přehled uvádí Slobodná Európa v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008."
     }
   ],
   "field_verification": {
@@ -129,7 +138,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S11"
       ]
     },
     "/genres": {
@@ -354,7 +364,8 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S11"
       ]
     }
   }
