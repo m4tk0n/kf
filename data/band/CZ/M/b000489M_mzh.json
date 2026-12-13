@@ -1,0 +1,258 @@
+{
+  "id": "b000489M",
+  "name": "MZH",
+  "genres": [
+    "punk rock",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": "https://www.mzhpraha.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punkrocková kapela MZH, známá také jako Mnohej z nich je hrbatej, vznikla v roce 1995. U jejího vzniku stáli Kamil Stibůrek, David Herák, Pavel Bittner a Tomáš Knížek; v roce 1996 se sestava rozšířila o Daniela „De Luxe“ Krále, zpěváka Michala „Jonys“ Rolla a baskytaristu Vladimíra Raše. Kapela koncertovala na pražské punkové scéně po boku Visacího zámku, Šanova, Zóny A a Slobodné Európy. Mezi rané nahrávky patří Mnohej z nich je hrbatej a Pivo, buřty, autodrom; v roce 2006 vydala album Frajeři se vrací.",
+  "rok-od": 1995,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1995,
+      "nazev": "Mnohej z nich je hrbatej",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1996,
+      "nazev": "Pivo, buřty, autodrom",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Frajeři se vrací",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MZH – historie a diskografie",
+      "publisher": "Badysfest",
+      "url": "https://www.badysfest.cz/kapely/mzh",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Uvádí pražský původ, vznik 1995, zakládající členy, personální vývoj a nahrávky."
+    },
+    {
+      "id": "S2",
+      "title": "MZH – profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/mzhmnohejznichjehrbatej",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí MZH jako punkrockovou kapelu a její současný profil."
+    },
+    {
+      "id": "S3",
+      "title": "MZH – oficiální web",
+      "publisher": "MZH",
+      "url": "https://www.mzhpraha.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Oficiální web kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
