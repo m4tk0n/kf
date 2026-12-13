@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": "https://barackca.bandcamp.com/"
   },
-  "description": "Maďarská punkrocková kapela z Budapešti založená v říjnu 1993. První zkoušky probíhaly na Teleki Blanka Közgazdasági Szakközépiskola; skupina nejprve používala název Barakk Rock a později přijala podobu Barackca. V únoru 1995 vydala debut Eine kleine Punk Musik. V tvorbě se objevují politické a sociálně kritické texty; kapela koncertovala po Evropě i Asii. Je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovým festivalovým programem. Kapela je uvedena také v programu Punk Islandu vol. 7 v červenci 2008.",
+  "description": "Maďarská punkrocková kapela z Budapešti založená v říjnu 1993. První zkoušky probíhaly na Teleki Blanka Közgazdasági Szakközépiskola; skupina nejprve používala název Barakk Rock a později přijala podobu Barackca. V únoru 1995 vydala debut Eine kleine Punk Musik. V tvorbě se objevují politické a sociálně kritické texty; kapela koncertovala po Evropě i Asii. Je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovým festivalovým programem. Kapela je uvedena také v programu Punk Islandu vol. 7 v červenci 2008. Koncertní archiv setlist.fm eviduje Barackca na Punk Islandu v Dobrohošti 19. 7. 2003.",
   "rok-od": 1993,
   "rok-do": null,
   "prvni koncert": null,
@@ -116,6 +116,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Program Punk Islandu vol. 7 v Dobrohošti 18.–19. 7. 2008 uvádí Barackca v line-upu."
+    },
+    {
+      "id": "PI2003_SETLIST",
+      "title": "Barackca – Punk Island 2003 concert history",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlists/barackca-33d6f0f9.html",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Koncertní archiv eviduje Barackca na Punk Islandu 19. 7. 2003 v Dobrohošti."
     }
   ],
   "field_verification": {
@@ -202,7 +211,8 @@
         "S3",
         "S4",
         "PI2005_PG",
-        "PI2008_PG"
+        "PI2008_PG",
+        "PI2003_SETLIST"
       ]
     },
     "/rok-od": {
@@ -242,7 +252,8 @@
         "S3",
         "S4",
         "PI2005_PG",
-        "PI2008_PG"
+        "PI2008_PG",
+        "PI2003_SETLIST"
       ]
     },
     "/diskografie/0": {
@@ -562,6 +573,38 @@
       "source_ids": []
     },
     "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/notes": {
       "verified": true,
       "source_ids": []
     }
