@@ -1,0 +1,438 @@
+{
+  "id": "b001134B",
+  "name": "Brutal Polka",
+  "genres": [
+    "punk rock",
+    "hardcore punk",
+    "folk punk",
+    "experimental"
+  ],
+  "country": "IL",
+  "city": "Haifa",
+  "urls": {
+    "web": "http://www.brutalpolka.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Izraelská punkrocková kapela z Haify, která na přelomu tisíciletí kombinovala punk rock, hardcore, metal a tradiční/world-music prvky. Sama sebe popisovala jako energickou skupinu mísící punk, hardcore, metal a folk/polku. V roce 2004 vydala album A Tribute to Mainstream a později EP Politics Shmolitics. Brutal Polka je doložena v sobotním programu Punk Islandu vol. 5 v Dobrohošti 22. 7. 2006. Zdroje se rozcházejí v přesném roce založení (cca 2000–2002), proto rok-od zůstává nevyplněn.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "krameref@hotmail.com",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2004,
+      "nazev": "A Tribute to Mainstream",
+      "nosic": "album"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Politics Shmolitics",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2008,
+      "nazev": "The Gargantuan Return of the Frogz and the Holy Cocks",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Brutal Polka – biografie",
+      "publisher": "ReverbNation",
+      "url": "https://www.reverbnation.com/brutalpolka/song/9128377-walk-like-an-egyptian",
+      "accessed_at": "2026-12-13",
+      "type": "artist_biography",
+      "notes": "Uvádí Haifu v Izraeli, kapelu působící v letech 2000–2003, kombinaci punk rocku, hardcore, metalu a tradičních/world-music prvků a album A Tribute to Mainstream (2004)."
+    },
+    {
+      "id": "S2",
+      "title": "Brutal Polka – biografie a diskografie",
+      "publisher": "laut.de",
+      "url": "https://laut.de/Brutal-Polka",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_band_profile",
+      "notes": "Uvádí izraelský původ, punk/metal/hardcore a experimentální styl, album A Tribute to Mainstream, EP Politics Shmolitics a album The Gargantuan Return of the Frogz and the Holy Cocks."
+    },
+    {
+      "id": "S3",
+      "title": "Brutal Polka – Punk Island 2006",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlists/brutal-polka-3bd34874.html",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Eviduje vystoupení Brutal Polka na Punk Islandu 22. 7. 2006 v Dobrohošti."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island vol. 5 – 2006",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1919",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový článek uvádí Brutal Polka mezi zahraničními kapelami sobotního programu 21.–22. 7. 2006."
+    },
+    {
+      "id": "S5",
+      "title": "Brutal Polka – rozhovor",
+      "publisher": "Punk Portál fórum",
+      "url": "https://www.punkportal.hu/forum/forum.php?cat=2&id=punkportal&page=150&topic=635",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Člen kapely v příspěvku z května 2006 označuje Brutal Polka za izraelskou punkrockovou kapelu, uvádí kombinaci punku, hardcore, metalu a folkových/polkových prvků a odhaduje vznik kolem roku 2002."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
