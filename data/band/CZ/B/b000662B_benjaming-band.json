@@ -9,11 +9,11 @@
   "city": "Petříkovice u Trutnova",
   "urls": {
     "web": "https://www.benjamingsclan.com/kapela/",
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/bclan",
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká rodinná punková kapela z Petříkovic u Trutnova, založená v roce 2002 rodinou Dlouhých. Tvořili ji otec Olda a jeho synové Kuba, Lukáš a Matyáš; v průběhu let se sestava měnila. Kapela ukončila činnost na začátku roku 2013, kdy navázala nová formace Benjaming's Clan s rozšířeným obsazením a odlišným hudebním pojetím, které kombinuje punkové kořeny s folkem a keltskými nástroji. Benjaming Band a Benjaming's Clan jsou proto vedeny jako samostatné entity.",
+  "description": "Česká rodinná punková kapela z Petříkovic u Trutnova, tvořená Oldou Dlouhým a jeho syny Kubou, Lukášem a Matyášem. Datace vzniku se v pramenech rozchází: oficiální historie navazujícího Benjaming's Clan klade začátek Benjaming Band do roku 2002, zatímco archiv Punk.cz uvádí 17. 11. 1999 jako obnovení kapely pod tímto názvem. V průběhu let hrála punk rock s výraznými melodickými a akordeonovými/dudáckými prvky. První doložené nahrávky a koncertní období kapely předcházely vzniku navazující formace Benjaming's Clan v roce 2013; ta převzala část personálního základu, ale rozšířila sestavu i hudební pojetí směrem k folku a keltským nástrojům. Benjaming Band a Benjaming's Clan zůstávají samostatnými koncertně doloženými entitami. Benjaming Band je uvedena v programech Punk Islandu IV (2005) a Punk Islandu vol. 6 (2007).",
   "rok-od": 2002,
   "rok-do": 2013,
   "prvni koncert": null,
@@ -56,6 +56,33 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Program Punk Islandu vol. 6 uvádí Benjaming Band v sobotním programu 21. 7. 2007."
+    },
+    {
+      "id": "S5",
+      "title": "Benjaming Band – profil a historie kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10793",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Petříkovice u Trutnova, punk-rock'n'roll, vznik 17. 11. 1999, rodinné složení a vývoj nástrojového obsazení."
+    },
+    {
+      "id": "S6",
+      "title": "Trutnovské hudební léto – Benjaming Band",
+      "publisher": "Trutnovinky",
+      "url": "https://www.trutnovinky.cz/wp-trutnovinky/wp-content/uploads/2025/01/trutnovinky-magazin-cervenec-2010.pdf#page=4",
+      "accessed_at": "2026-12-13",
+      "type": "press_profile",
+      "notes": "Popisuje rodinnou kapelu z Petříkovic, její členy, nástroje, skotský punkrock a vznik v listopadu 1999."
+    },
+    {
+      "id": "S7",
+      "title": "Benjaming’s Clan – rozhovor",
+      "publisher": "2 roky s Náplavkou",
+      "url": "https://cz.doczz.net/doc/64327/2-roky-s-n%C4%83plavkou",
+      "accessed_at": "2026-12-13",
+      "type": "interview",
+      "notes": "Rozhovor popisuje přejmenování Benjaming Band na Benjaming’s Clan a vývoj sestavy a stylu."
     }
   ],
   "field_verification": {
@@ -74,7 +101,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S5"
       ]
     },
     "/country": {
@@ -104,14 +132,18 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S5"
       ]
     },
     "/rok-do": {
@@ -146,7 +178,10 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/urls/web": {
@@ -157,8 +192,10 @@
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
