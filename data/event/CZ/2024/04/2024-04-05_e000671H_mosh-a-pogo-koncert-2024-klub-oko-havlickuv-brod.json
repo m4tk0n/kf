@@ -8,7 +8,10 @@
   "venue_id": null,
   "band_ids": [
     "b000587T",
-    "b000134N"
+    "b000134N",
+    "b001250S",
+    "b001251C",
+    "b001242S"
   ],
   "tour_id": "t000001M",
   "time_start": "20:00",
@@ -21,6 +24,15 @@
       "notes": "Uvádí 5. 4. 2024, Klub OKO, 20:00–02:00 a lineup Tass, N.V.Ú., Salazar a Carrera Kai.",
       "accessed_at": "2026-12-13",
       "type": "event_listing_or_concert_archive"
+    },
+    {
+      "id": "S2",
+      "title": "V Havlíčkově Brodě se chystá pěkná punk/hardcorová veselice",
+      "publisher": "RockShock",
+      "url": "https://www.irockshock.net/v-havlickove-brode-se-chysta-pekna-punk-hardcorova-veselice/",
+      "accessed_at": "2026-12-13",
+      "type": "event_preview",
+      "notes": "Dobová pozvánka potvrzuje 5. 4. 2024 od 20:00 v klubu OKO kompletní sestavu N.V.Ú., Streetmachine, Tass, Salazar a Carrera Kai."
     }
   ],
   "date_claims": [
@@ -80,19 +92,22 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -110,7 +125,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources/0": {
@@ -207,6 +223,27 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
