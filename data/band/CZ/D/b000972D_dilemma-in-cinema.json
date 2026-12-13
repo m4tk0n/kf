@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela ze Slaného, založená v lednu 2009. Vznikla po odchodu bubeníka Pípy z Totálního nasazení; v sestavě působí také kytarista a zpěvák P.P. Cvok. Kapela hrála s Vision Days a Totálním nasazením například 9. 2. 2024 v R-klubu v Chrudimi a účastnila se také turné TOTAL DAYS 2025.",
+  "description": "Česká punkrocková kapela ze Slaného, založená v lednu 2009. Vznikla po odchodu bubeníka Pípy z Totálního nasazení; v sestavě působí také kytarista a zpěvák P.P. Cvok. Kapela hrála s Vision Days a Totálním nasazením například 9. 2. 2024 v R-klubu v Chrudimi a účastnila se také turné TOTAL DAYS 2025. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 2009,
   "rok-do": null,
   "prvni koncert": null,
@@ -91,6 +91,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_biography_and_concert_archive",
       "notes": "Potvrzuje český původ, Slaný, vznik v roce 2009 a punkrockový žánr; zmiňuje supporty na turné Totálního nasazení a Vision Days v roce 2025."
+    },
+    {
+      "id": "S5",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Dilemma In Cinema na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -160,7 +169,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -325,7 +335,56 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
