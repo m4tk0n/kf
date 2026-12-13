@@ -1,0 +1,136 @@
+{
+  "id": "b000985K",
+  "name": "Kal'i Cipa",
+  "genres": [
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": "Kojice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/kalicipa",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hardcore-punková kapela z východních Čech, uváděná v profilu Bandzone jako formace z Kojic. Festivalový pořadatel ji zařadil do programu Benefičáku na číču ve Vraclavi 18. 7. 2026.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Benefičák na číču – program a profily účinkujících",
+      "publisher": "Spolek Společně srdcem pro zvířata",
+      "url": "https://festival.sspz.cz/index.html",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Oficiální program uvádí účinkující festivalu Benefičák na číču ve Vraclavi 17.–18. 7. 2026 a popisuje jejich žánry či původ."
+    },
+    {
+      "id": "S4",
+      "title": "Kal'i Cipa – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kalicipa",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil uvádí hardcore-punkové zaměření, Kojice a hudební nahrávky."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  }
+}
