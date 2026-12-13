@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Moravské Třebové, založená v roce 2002; jméno Werglův Pjos přijala v roce 2003. Původní sestavu tvořili Martin Sedlák (basa a zpěv), Tomáš Kolkop (bicí a zpěv), Jaroslav „Jarid“ Snášel (kytara) a Aleš „Sam“ Frýbort (zpěv). V roce 2008 kapela rozšířila zvuk o housle, na které hrál Robert Kelnar. Vydala alba Lid Fucktor (2004), Pia Fraus (2009) a Memento doby (2012). Koncertuje po klubech a festivalech, včetně Festu Pod Parou.",
+  "description": "Česká punkrocková kapela z Moravské Třebové, založená v roce 2002; jméno Werglův Pjos přijala v roce 2003. Původní sestavu tvořili Martin Sedlák (basa a zpěv), Tomáš Kolkop (bicí a zpěv), Jaroslav „Jarid“ Snášel (kytara) a Aleš „Sam“ Frýbort (zpěv). V roce 2008 kapela rozšířila zvuk o housle, na které hrál Robert Kelnar. Vydala alba Lid Fucktor (2004), Pia Fraus (2009) a Memento doby (2012). Koncertuje po klubech a festivalech, včetně Festu Pod Parou. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem.",
   "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": null,
@@ -71,6 +71,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Uvádí Werglův Pjos mezi účinkujícími 17.–18. 8. 2007."
+    },
+    {
+      "id": "PI2007",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu 20.–21. 7. 2007 v Dobrohošti uvádí Werglův Pjos mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -129,7 +138,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2007"
       ]
     },
     "/rok-od": {
@@ -182,7 +192,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2007"
       ]
     },
     "/urls/bandzone": {
