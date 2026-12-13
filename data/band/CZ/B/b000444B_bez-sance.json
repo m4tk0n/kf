@@ -14,7 +14,7 @@
     "facebook": "https://www.facebook.com/bezsance",
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Police nad Metují, založená v roce 2014 pod vlivem zásadních domácích punkových alb Generace 2000. Zakládající sestavu tvořili Ondřej Hornych (basa a zpěv), Petr Samuel Zuda (zpěv a kytara) a Jan Dostál (bicí); v roce 2023 nastoupil Petr Michal na kytaru a zpěv. Kapela pořádá vlastní Bez Šance Fest a koncertuje po Česku i na Slovensku. Vydala alba To je boj! (2017), RA-DOST (2021), Zdrhnout (2023), Výběr mezi spodinou (2024), Terapie (2025) a Akční nabídka (2026). Na festivalu Punkáči deťom 2022 vystoupila v Trenčíně. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Kapela vystoupila na Podzimním punkování v Lesnici dne 7. 11. 2026.",
+  "description": "Česká punkrocková kapela z Police nad Metují, založená v roce 2014 pod vlivem zásadních domácích punkových alb Generace 2000. Zakládající sestavu tvořili Ondřej Hornych (basa a zpěv), Petr Samuel Zuda (zpěv a kytara) a Jan Dostál (bicí); v roce 2023 nastoupil Petr Michal na kytaru a zpěv. Kapela pořádá vlastní Bez Šance Fest a koncertuje po Česku i na Slovensku. Vydala alba To je boj! (2017), RA-DOST (2021), Zdrhnout (2023), Výběr mezi spodinou (2024), Terapie (2025) a Akční nabídka (2026). Na festivalu Punkáči deťom 2022 vystoupila v Trenčíně. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Kapela vystoupila na Podzimním punkování v Lesnici dne 7. 11. 2026. Vystoupil(a) na Punk Festu Chrudim 2022 dne 6. 8. 2022.",
   "rok-od": 2014,
   "rok-do": null,
   "prvni koncert": null,
@@ -129,6 +129,15 @@
       "accessed_at": "2026-12-13",
       "type": "event_lineup_reference",
       "notes": "Potvrzuje účast Bez Šance na Podzimním punkování v Lesnici 7. 11. 2026."
+    },
+    {
+      "id": "S9",
+      "title": "Punk Fest Chrudim 2022 – koncertní archiv",
+      "publisher": "Bandzone / Vision Days",
+      "url": "https://bandzone.cz/visiondays?at=gig&gy=2022",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Koncertní archiv Vision Days potvrzuje účast Bez Šance na Punk Festu Chrudim 6. 8. 2022."
     }
   ],
   "field_verification": {
@@ -224,7 +233,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -485,7 +495,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/sources/6/id": {
@@ -582,6 +593,54 @@
       "verified": true,
       "source_ids": [
         "S8"
+      ]
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/notes": {
+      "verified": true,
+      "source_ids": [
+        "S9"
       ]
     }
   }
