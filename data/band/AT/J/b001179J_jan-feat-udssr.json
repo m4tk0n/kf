@@ -8,9 +8,7 @@
     "brass punk",
     "punk rock"
   ],
-  "rok_od": 2000,
   "prvni_koncert": null,
-  "rok_do": null,
   "urls": {
     "web": "http://www.janfeatudssr.com",
     "bandzone": null,
@@ -118,12 +116,6 @@
         "S1",
         "S2",
         "S3"
-      ]
-    },
-    "/rok_od": {
-      "verified": true,
-      "source_ids": [
-        "S1"
       ]
     },
     "/prvni_koncert": {
@@ -374,10 +366,6 @@
         "S3"
       ]
     },
-    "/rok_do": {
-      "verified": false,
-      "source_ids": []
-    },
     "/sources/0": {
       "verified": true,
       "source_ids": []
@@ -473,6 +461,18 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
     }
-  }
+  },
+  "rok-od": 2000,
+  "rok-do": null
 }
