@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková kapela z Mladé Boleslavi. Bandzone uvádí její vznik v roce 1984 a období původní činnosti 1984–1990; pozdější koncertní aktivitu dokládá mimo jiné vystoupení s !V.V.Ú. v říjnu 2024. Původní profil uvádí, že raná sestava veřejně nevystupovala, proto nelze rok vzniku zaměňovat za datum prvního koncertu.",
+  "description": "Punkrocková kapela z Mladé Boleslavi. Bandzone uvádí její vznik v roce 1984 a období původní činnosti 1984–1990; pozdější koncertní aktivitu dokládá mimo jiné vystoupení s !V.V.Ú. v říjnu 2024. Původní profil uvádí, že raná sestava veřejně nevystupovala, proto nelze rok vzniku zaměňovat za datum prvního koncertu. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026.",
   "rok-od": 1984,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,24 @@
       "accessed_at": "2026-12-13",
       "type": "band_profile_and_history",
       "notes": "Uvádí Mladou Boleslav, žánry punk/rock, vznik v roce 1984 a původní období 1984–1990; profil výslovně rozlišuje zkoušení a neveřejné hraní od veřejného koncertování."
+    },
+    {
+      "id": "S3",
+      "title": "Olomouc – Zatrest Fest",
+      "publisher": "Punk Floid – oficiální web kapely",
+      "url": "https://www.punkfloid.com/olomouc-zatrest-fest",
+      "type": "official_band_festival_lineup",
+      "notes": "Oficiální program Zatrest Festu 20. 6. 2026 uvádí kapelu Inkoust Pana Boučka v jedenáctičlenném line-upu.",
+      "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S4",
+      "title": "ZATREST FEST 2026",
+      "publisher": "Festíky.cz",
+      "url": "https://www.festiky.cz/zatrest-fest-2026/",
+      "type": "festival_listing",
+      "notes": "Festivalový přehled potvrzuje účast kapely Inkoust Pana Boučka na Zatrest Festu v Olomouci-Chomoutově 20. 6. 2026.",
+      "accessed_at": "2026-12-13"
     }
   ],
   "field_verification": {
@@ -98,7 +116,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -131,7 +151,105 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
