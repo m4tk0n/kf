@@ -5,7 +5,7 @@
   "datum_do": "2026-06-21",
   "country": "CZ",
   "city": "Olomouc",
-  "venue_id": null,
+  "venue_id": "v000270F",
   "band_ids": [
     "b000183H",
     "b000631U",
@@ -100,8 +100,11 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/band_ids": {
       "verified": true,
