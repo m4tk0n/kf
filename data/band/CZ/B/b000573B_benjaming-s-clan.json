@@ -16,7 +16,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká rodinná kapela z Petříkovic u Trutnova, která svůj osobitý styl označuje jako Rock’n’Dudy – směs rocku, punku, folku a rock’n’rollu s výrazným keltským nádechem. Současná formace Benjaming’s Clan vznikla v roce 2013 jako pokračování rodinné punkové kapely Benjaming Band (2002), která pod původním názvem ukončila činnost. Zvuk kapely propojuje skotské dudy, housle, akordeon, banjo, akustické a elektrické kytary, baskytaru a bicí. Oficiální profil uvádí v sestavě Kubu Dlouhého (kytary, zpěv), Oldu Dlouhého (baskytara, zpěv), Lukáše Dlouhého (dudy, akordeon, kytara, zpěv), Barču Baron Vránovou (housle, zpěv) a Martina „Mazzana“ Hejcmana (bicí). Kapela vystupovala také v Německu, Polsku, Rakousku, na Slovensku a ve Finsku.",
+  "description": "Česká rodinná kapela z Petříkovic u Trutnova, která svůj osobitý styl označuje jako Rock’n’Dudy – směs rocku, punku, folku a rock’n’rollu s výrazným keltským nádechem. Současná formace Benjaming’s Clan vznikla v roce 2013 jako pokračování rodinné punkové kapely Benjaming Band (2002), která pod původním názvem ukončila činnost. Zvuk kapely propojuje skotské dudy, housle, akordeon, banjo, akustické a elektrické kytary, baskytaru a bicí. Oficiální profil uvádí v sestavě Kubu Dlouhého (kytary, zpěv), Oldu Dlouhého (baskytara, zpěv), Lukáše Dlouhého (dudy, akordeon, kytara, zpěv), Barču Baron Vránovou (housle, zpěv) a Martina „Mazzana“ Hejcmana (bicí). Kapela vystupovala také v Německu, Polsku, Rakousku, na Slovensku a ve Finsku. Historická koncertně doložená kapela Benjaming Band je v K&F vedena samostatně pod ID b001139B; Benjaming’s Clan je navazující entita.",
   "rok-od": 2013,
   "rok-do": null,
   "prvni koncert": null,
@@ -93,6 +93,15 @@
       "accessed_at": "2026-12-13",
       "type": "radio_interview",
       "notes": "Rozhovor z 7. 3. 2017 popisuje původ kapely, vznik v roce 2013, členy a vývoj stylu."
+    },
+    {
+      "id": "S7",
+      "title": "Benjaming Band – samostatný historický profil",
+      "publisher": "K&F",
+      "url": "https://github.com/m4tk0n/kf/blob/main/data/band/CZ/B/b001139B_benjaming-band.json",
+      "accessed_at": "2026-12-13",
+      "type": "internal_entity_reference",
+      "notes": "Odkaz na samostatnou evidenci historické koncertně doložené kapely Benjaming Band (b001139B), předchůdce Benjaming’s Clan."
     }
   ],
   "field_verification": {
@@ -202,7 +211,8 @@
       "source_ids": [
         "S3",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -299,7 +309,8 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/sources/0/id": {
