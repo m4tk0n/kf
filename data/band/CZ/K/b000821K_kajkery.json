@@ -1,0 +1,196 @@
+{
+  "id": "b000821K",
+  "name": "Kajkery",
+  "genres": [
+    "folk",
+    "folk rock"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": "https://www.kajkery.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Frýdecko-místecká folková kapela Kajkery vznikla v lednu 1997. Většina zakládajících členů přišla ze skupiny Nové Lodě. Kapela se zaměřuje na vlastní folkové písně, jejichž autorem je především zpěvák a frontman Theodor „Kára“ Barczi. Mezi členy a spolupracovníky kapely se objevují Martin Czerný, Theodor Barczi, Tomáš „Bobr“ Pyško, David Březovják, Pavel Bjolek a Luboš Gaško. V roce 2005 vydala nahrávku BO. Vystoupila na Sweetsen festu 008 ve Frýdku-Místku v červenci 2008.",
+  "rok-od": 1997,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2005,
+      "nazev": "BO",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kajkery – historie, členové a diskografie",
+      "publisher": "Hudebniskupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/kajkery",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí vznik v lednu 1997, vazbu na Nové Lodě, folk a vydání BO (2005), členy kapely."
+    },
+    {
+      "id": "S2",
+      "title": "Kajkery – oficiální profily členů",
+      "publisher": "Kajkery",
+      "url": "https://www.kajkery.cz/clenove-kapely",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_members",
+      "notes": "Uvádí Theodora Barcziho a Tomáše Pyška, jejich nástroje a předchozí působení v kapelách."
+    },
+    {
+      "id": "S3",
+      "title": "Sweetsen fest 008 – program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_festival_program",
+      "notes": "Uvádí Kajkery mezi účinkujícími Sweetsen festu 4.–5. 7. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
