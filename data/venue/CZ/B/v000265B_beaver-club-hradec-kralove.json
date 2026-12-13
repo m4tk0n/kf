@@ -4,13 +4,13 @@
   "country": "CZ",
   "city": "Hradec Králové",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Československé armády",
+    "number": "275/21"
   },
-  "description": "Hudební klub a koncertní prostor v Hradec Králové. Konání akce Mosh & Pogo Tour 2024 – Beaver Club, Hradec Králové na tomto místě je doloženo archivním záznamem. Přesná adresa a další provozní údaje zatím nebyly ověřeny.",
+  "description": "Beaver Club byl hudební a restaurační klub v Hradci Králové na adrese Československé armády 275/21. Archivní a katalogové zdroje jej spojují s živou hudbou, koncerty a DJs. Jeden z aktuálních katalogových záznamů označuje provozovnu za neaktivní; současný provoz proto není potvrzen.",
   "urls": {
     "facebook": null,
-    "web": null
+    "web": "https://beaverclub.webnode.cz/"
   },
   "sources": [
     {
@@ -21,6 +21,33 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Zdroj dokládá, že Beaver Club v Hradec Králové bylo místem konání akce Mosh & Pogo Tour 2024 – Beaver Club, Hradec Králové."
+    },
+    {
+      "id": "S2",
+      "title": "Beaver Club – adresa a popis provozovny",
+      "publisher": "Firmy.cz",
+      "url": "https://www.firmy.cz/detail/13402975-beaver-club-hradec-kralove.html",
+      "accessed_at": "2026-12-13",
+      "type": "business_directory",
+      "notes": "Profil uvádí adresu Československé armády 275/21, Hradec Králové a popis živé hudby, koncertů a DJs."
+    },
+    {
+      "id": "S3",
+      "title": "Beaver Club – provozní profil a web",
+      "publisher": "Angel Grill",
+      "url": "https://angelgrill.cz/general/beaver-club/",
+      "accessed_at": "2026-12-13",
+      "type": "business_directory",
+      "notes": "Profil uvádí adresu Československé armády 275/21, Hradec Králové a web beaverclub.webnode.cz."
+    },
+    {
+      "id": "S4",
+      "title": "Beaver Club – stav katalogového záznamu",
+      "publisher": "Firmy.cz",
+      "url": "https://en.firmy.cz/company/13402975-beaver-club-hradec-kralove.html",
+      "accessed_at": "2026-12-13",
+      "type": "business_directory_status",
+      "notes": "Anglická verze katalogu označuje podnik jako již neaktivní. Z tohoto důvodu není současný provoz potvrzen."
     }
   ],
   "field_verification": {
@@ -47,39 +74,64 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
       "source_ids": []
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -128,6 +180,144 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
