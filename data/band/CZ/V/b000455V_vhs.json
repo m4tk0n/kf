@@ -7,12 +7,12 @@
   "country": "CZ",
   "city": "Jilemnice",
   "urls": {
-    "web": "https://vhspunk.eu/onas/",
-    "bandzone": null,
-    "facebook": null,
+    "web": "https://vhspunk.eu/",
+    "bandzone": "https://bandzone.cz/vhsvolnehudebnisdruzeni",
+    "facebook": "https://www.facebook.com/vhspunk",
     "spotify": null
   },
-  "description": "Punkrocková kapela VHS spojená s Jilemnicí. Vlastní web uvádí „Punk Rock Since 2005“ a popisuje zkušebnu kapely v Jilemnici i její ranou historii. Plakát Brněnecfest XIV ji v roce 2013 označuje jako punkrock Jilemnice.",
+  "description": "Česká punkrocková kapela VHS (Volné hudební sdružení) vznikla začátkem podzimu 2005 v Krkonoších. Založili ji Milan „Iják“ Richter, Adam „Vitas“ Vitásek a Petr „Sváča“ Nevečeřal, tehdy studenti gymnázia v Jilemnici. Zkušebnu měla v Jilemnici; postupně se sestava rozšířila o Davida „Šperhu“ Háka, Michala „Pítrse“ Stříbrného, Láďu „Úda“ Jassa a další muzikanty. První album Marakana nikdy víc nahrála v lednu 2009, následovalo Brutální kost (2012) a Dobro a zlo (2025). Na Brněnecfestu XIV vystoupila 29. června 2013.",
   "rok-od": 2005,
   "rok-do": null,
   "prvni koncert": null,
@@ -22,30 +22,53 @@
     {
       "rok": 2009,
       "nazev": "Marakana nikdy víc",
-      "nosic": "album"
+      "nosic": "CD"
     },
     {
       "rok": 2012,
       "nazev": "Brutální kost",
-      "nosic": "album"
+      "nosic": "CD"
+    },
+    {
+      "rok": 2025,
+      "nazev": "Dobro a zlo",
+      "nosic": "CD"
     }
   ],
   "sources": [
     {
       "id": "S1",
-      "title": "Jak to celé začalo",
-      "publisher": "VHS – oficiální web",
+      "title": "VHS – oficiální historie kapely",
+      "publisher": "VHS",
       "url": "https://vhspunk.eu/onas/",
-      "accessed_at": "2026-12-12",
-      "type": "official_band_biography",
-      "notes": "Web uvádí punkrockovou identitu VHS, nápis Punk Rock Since 2005, zkušebnu v Jilemnici a alba Marakana nikdy víc (2009) a Brutální kost (2012)."
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik na podzim 2005, zakládající členy, Jilemnici, personální vývoj a nahrání debutu v lednu 2009."
     },
     {
       "id": "S2",
+      "title": "VHS – profil kapely a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/vhsvolnehudebnisdruzeni?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí vznik v roce 2005, ranou sestavu, Jilemnici a historii kapely."
+    },
+    {
+      "id": "S3",
+      "title": "VHS – oficiální web a nová deska",
+      "publisher": "VHS",
+      "url": "https://vhspunk.eu/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Uvádí punk rock od roku 2005, oslavu 20 let kapely v roce 2025 a nové album Dobro a zlo."
+    },
+    {
+      "id": "S4",
       "title": "Brněnecfest XIV – festivalový plakát",
-      "publisher": "PUNKGEN / Brněnecfest",
+      "publisher": "PUNKGEN",
       "url": "https://punkgen.sk/plagaty/brnenec14.jpg",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_poster",
       "notes": "Uvádí VHS jako punkrockovou kapelu z Jilemnice v programu 29. 6. 2013."
     }
@@ -59,47 +82,63 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-do": {
@@ -121,7 +160,131 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
