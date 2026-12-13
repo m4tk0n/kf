@@ -1,0 +1,332 @@
+{
+  "id": "b000972D",
+  "name": "Dilemma In Cinema",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Slaný",
+  "urls": {
+    "web": "https://www.dilemmaincinema.cz/",
+    "bandzone": "https://bandzone.cz/dilemmaincinema",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punkrocková kapela ze Slaného, založená v lednu 2009. Vznikla po odchodu bubeníka Pípy z Totálního nasazení; v sestavě působí také kytarista a zpěvák P.P. Cvok. Kapela hrála s Vision Days a Totálním nasazením například 9. 2. 2024 v R-klubu v Chrudimi a účastnila se také turné TOTAL DAYS 2025.",
+  "rok-od": 2009,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2009,
+      "nazev": "Debut",
+      "nosic": "album"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Jedem v černym",
+      "nosic": "album"
+    },
+    {
+      "rok": 2014,
+      "nazev": "New EP",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2015,
+      "nazev": "singl 2015",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Sedíme na zábradlí",
+      "nosic": "singl"
+    },
+    {
+      "rok": 2019,
+      "nazev": "Kup Si!",
+      "nosic": "album"
+    },
+    {
+      "rok": 2026,
+      "nazev": "Nekupuj si",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Dilemma In Cinema – profil kapely a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/dilemmaincinema",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil označuje kapelu jako PunkRock ze Slaného; uvádí historii vzniku 5. 1. 2009, členy a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Dilemma In Cinema – historie kapely",
+      "publisher": "Dilemma In Cinema – oficiální web",
+      "url": "https://www.dilemmaincinema.cz/index.php?kategorie_polozky=kategorie_o_kapele&nadpis_sekce=o+%26nbsp+k+a+p+e+l+e&odkaz_na=sekce_clanky.php&pom_prom=sekce_clanky4&sekce_polozky=sekce_clanky",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Oficiální historie popisuje založení v lednu 2009, odchod Pípy z Totálního nasazení a vznik sestavy s P.P. Cvokem."
+    },
+    {
+      "id": "S3",
+      "title": "Totální nasazení, Vision Days & Dilemma in Cinema – Chrudim",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/visiondays?at=gig&gy=2024",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Archiv koncertů Vision Days uvádí 9. 2. 2024 R-klub Chrudim, společný koncert Totálního nasazení, Vision Days a Dilemma In Cinema."
+    },
+    {
+      "id": "S4",
+      "title": "Dilemma in Cinema – profil a historie koncertů",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/dilemma-in-cinema/",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography_and_concert_archive",
+      "notes": "Potvrzuje český původ, Slaný, vznik v roce 2009 a punkrockový žánr; zmiňuje supporty na turné Totálního nasazení a Vision Days v roce 2025."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
