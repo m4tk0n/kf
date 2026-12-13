@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Ostravská recesistická punková skupina vzniklá koncem roku 1987 původně pod názvem Knedlík vzor 58. Při prvním koncertu v klubu Žalák v prosinci 1988 přijala název Buřinky II. V roce 1989 vystoupila mimo jiné na koncertě Zóny A v Ostravě-Želáku. V původní sestavě hráli Filip Čeporan, Libor „Smejčí“ Smejkal, David „Šorf“ Shorf a Vratislav „Trap“ Narovec; později se připojil zpěvák Rosťa Petřík. V roce 1989 vznikl videofilm Maybe…? a demo Mrtvot.",
+  "description": "Ostravská recesistická punková skupina vzniklá koncem roku 1987 původně pod názvem Knedlík vzor 58. Při prvním koncertu v klubu Žalák v prosinci 1988 přijala název Buřinky II. V roce 1989 vystoupila mimo jiné na koncertě Zóny A v Ostravě-Želáku. V původní sestavě hráli Filip Čeporan, Libor „Smejčí“ Smejkal, David „Šorf“ Shorf a Vratislav „Trap“ Narovec; později se připojil zpěvák Rosťa Petřík. V roce 1989 vznikl videofilm Maybe…? a demo Mrtvot. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -58,6 +58,24 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Uvádí Buřinky mezi hosty koncertu v Ostravě-Želáku 10. 6. 1989."
+    },
+    {
+      "id": "S4",
+      "title": "Olomouc – Zatrest Fest",
+      "publisher": "Punk Floid – oficiální web kapely",
+      "url": "https://www.punkfloid.com/olomouc-zatrest-fest",
+      "type": "official_band_festival_lineup",
+      "notes": "Oficiální program Zatrest Festu 20. 6. 2026 uvádí kapelu Buřinky II v jedenáctičlenném line-upu.",
+      "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S5",
+      "title": "ZATREST FEST 2026",
+      "publisher": "Festíky.cz",
+      "url": "https://www.festiky.cz/zatrest-fest-2026/",
+      "type": "festival_listing",
+      "notes": "Festivalový přehled potvrzuje účast kapely Buřinky II na Zatrest Festu v Olomouci-Chomoutově 20. 6. 2026.",
+      "accessed_at": "2026-12-13"
     }
   ],
   "field_verification": {
@@ -122,7 +140,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -162,7 +182,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/diskografie/0/rok": {
@@ -211,6 +233,102 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
