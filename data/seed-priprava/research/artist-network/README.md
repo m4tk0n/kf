@@ -3344,3 +3344,6 @@ Všechny uvedené eventy mají vyplněné `band_ids` a odpovídající položky 
 
 
 - `e000698N`: Nejlepší PUNKOVEJ FEST 2022 (vol. 2), VZA Bunkr, Mokrá-Horákov, 10.–11. 6. 2022. Všech 14 kapel propojeno; N.V.Ú. hrála 10. 6. v 18:50 a samostatná !V.V.Ú. 11. 6. ve 23:00. Nové profily Kudla v zádech, Zbytky sluchu! a Uzavretá spoločnosť; venue `v000283V`.
+
+
+- `e000699P`: Punk fest Chrudim 2022 (vol. 2), 6. 8. 2022, Letní kino Chrudim. Osm kapel včetně N.V.Ú. propojeno; venue `v000284L`.
