@@ -1,0 +1,401 @@
+{
+  "id": "b001170T",
+  "name": "Tito's Bojs",
+  "country": "HR",
+  "city": "Istrie (Rovinj a Sv. Lovreč)",
+  "genres": [
+    "punk rock",
+    "indie punk"
+  ],
+  "rok_od": 1999,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": "https://titosbojs.bandcamp.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Chorvatská punkrocková kapela z Istrie, jejíž členové pocházejí mimo jiné z Rovinj a Sv. Lovreče. Skupina se poprvé sešla v lednu 1999 a sama se charakterizuje jako istrijská punkrocková kapela. Debutové album Electro Istra vyšlo v roce 2002; následovalo Picajolo (2007), EP Glupača EP (2008) a album Schpitzöck! (2014). Dobové profily uvádějí, že v roce 2007 hrála na Punk Islandu vol. 6 v Dobrohošti. Pozdější sestava uvedená v biografii od roku 2018 není automaticky považována za sestavu festivalového vystoupení v roce 2007.",
+  "diskografie": [
+    {
+      "title": "Fajv Lajv",
+      "year": 2001,
+      "type": "EP"
+    },
+    {
+      "title": "Electro Istra",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Picajolo",
+      "year": 2007,
+      "type": "album"
+    },
+    {
+      "title": "Glupača EP",
+      "year": 2008,
+      "type": "EP"
+    },
+    {
+      "title": "Schpitzöck!",
+      "year": 2014,
+      "type": "album"
+    }
+  ],
+  "members": [
+    {
+      "name": "Neno",
+      "role": "zpěv, příležitostně flétna a kytara"
+    },
+    {
+      "name": "Robi",
+      "role": "bicí"
+    },
+    {
+      "name": "Percho",
+      "role": "kytara"
+    },
+    {
+      "name": "Seba",
+      "role": "baskytara"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "tito's bojs – oficiální Bandcamp",
+      "publisher": "Tito's Bojs",
+      "url": "https://titosbojs.bandcamp.com/music",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Kapela uvádí původ v Istrii v Chorvatsku, punkrockový styl a začátek činnosti v lednu 1999."
+    },
+    {
+      "id": "S2",
+      "title": "Tito's Bojs – biografie a diskografie",
+      "publisher": "Dirty Skunks",
+      "url": "https://www.dirtyskunks.org/bandinfo/titosbojs.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí vznik v lednu 1999, sestavu od roku 2018, tři alba Electro Istra (2002), Picajolo (2007), Schpitzöck! (2014) a EP Fajv Lajv (2001) a Glupača EP (2008)."
+    },
+    {
+      "id": "S3",
+      "title": "Electro Istra – album a původ kapely",
+      "publisher": "Tito's Bojs Bandcamp",
+      "url": "https://titosbojs.bandcamp.com/album/electro-istra",
+      "accessed_at": "2026-12-13",
+      "type": "album_release",
+      "notes": "Potvrzuje původní vydání Electro Istra v roce 2002, nahrávání v Modrušanech/Žminji a vazbu kapely na Istrii."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program uvádí Titosbojs (CRO) v pátek 20. 7. 2007 v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/year": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/year": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/year": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
