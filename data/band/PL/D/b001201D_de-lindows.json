@@ -1,0 +1,497 @@
+{
+  "id": "b001201D",
+  "name": "De Łindows",
+  "genres": [
+    "ska-punk",
+    "punk rock",
+    "ska"
+  ],
+  "country": "PL",
+  "city": "Katowice",
+  "urls": {
+    "web": "https://delindows.band.pl",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Polská ska-punková a punkrocková kapela z Katovic, založená v září 2002. Vydala debutovou nahrávku Depresja (2004), album Sto mil na sekundę (2006) a pozdější album Awaria systemu (2015). Její sestava zahrnovala dva vokály a dechovou sekci. Vlastní retrospektiva kapely uvádí, že v červenci 2004 vystoupila na slovenském festivalu Punk Island #3 v Dobrohošti. Předfestivalový článek Vasárnap uvádí v seznamu polských účinkujících zápis „Le Lindows“; vzhledem k vlastnímu potvrzení De Łindows je pravděpodobné, že jde o variantní či chybně zapsaný název, ale přesná shoda zápisu není potvrzena.",
+  "rok-od": 2002,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "delindows@interia.pl",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2004,
+      "nazev": "Depresja",
+      "nosic": "MC"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Sto mil na sekundę",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2015,
+      "nazev": "Awaria systemu",
+      "nosic": "album"
+    }
+  ],
+  "members": [
+    {
+      "name": "Marcin „Jagoda“ Jagodziński",
+      "instrument": "zpěv"
+    },
+    {
+      "name": "Dominik „Domino“ Czepułkowski",
+      "instrument": "baskytara"
+    },
+    {
+      "name": "Ewa „Efa“ Gajewska",
+      "instrument": "zpěv"
+    },
+    {
+      "name": "Adam „Lijo“ Bogdanowicz",
+      "instrument": "kytara"
+    },
+    {
+      "name": "Mateusz „Mathey“",
+      "instrument": "kytara"
+    },
+    {
+      "name": "Bartosz Wagsyl",
+      "instrument": "trubka"
+    },
+    {
+      "name": "Przemek",
+      "instrument": "bicí"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "De Łindows – kapelní profil a historie",
+      "publisher": "Metal RuleZ",
+      "url": "https://metalrulez.pl/56",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí sestavu kapely, koncert na Punk Islandu #3 v červenci 2004, debut Depresja a další historické údaje."
+    },
+    {
+      "id": "S2",
+      "title": "De Łindows – profil kapely",
+      "publisher": "Klub Prowincja",
+      "url": "https://www.klub-prowincja.pl/index.php/14-aktualnosci/739-ska-reggae-punk-fest-zagraja-ziggie-piggie-aulofobia-kufajka-rencisty",
+      "accessed_at": "2026-12-13",
+      "type": "band_bio",
+      "notes": "Uvádí vznik v září 2002, první album Depresja z března 2004, další alba a styl kapely."
+    },
+    {
+      "id": "S3",
+      "title": "Kezdődik a Punk Island maraton",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/kezdodik-a-punk-island-maraton",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Předfestivalový článek z 16. 7. 2004 uvádí polskou kapelu pod zápisem „Le Lindows“ mezi plánovanými účinkujícími Punk Islandu III; zápis se liší od názvu De Łindows."
+    },
+    {
+      "id": "S4",
+      "title": "De Łindows – festivalová historie",
+      "publisher": "Student News Warszawa",
+      "url": "https://warszawa.studentnews.pl/s/7/53020-Wydarzenia/3882468-The-Vendetta-Italy-Lahesoda-Estonia.htm",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Retrospektiva kapely potvrzuje pozvání a vystoupení na slovenském Punk Islandu #3 v červenci 2004."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/2/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/2/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/3/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/3/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/4/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/4/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/5": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/5/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/5/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/6": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/6/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/6/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
