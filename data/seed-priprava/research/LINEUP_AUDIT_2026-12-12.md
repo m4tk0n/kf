@@ -986,3 +986,9 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - Vznikly profily Punkce a Doživotní Lekce; existující profily ostatních pěti kapel byly propojeny s akcí.
 - Vikendo v souhrnu mluví o šesti kapelách, ale jeho podrobný rozpis obsahuje sedm. Rozpor zůstává zaznamenán.
 - Místo je nejednoznačné: Darkzin uvádí Kulturní dům Lesnice, Lesnice 168; Bandsintown uvádí Obecní úřad Lesnice, Lesnice 46; Vikendo uvádí „Punk Floid 370“. Zatím je v eventu propojen Kulturní dům Lesnice podle archivu místa, ostatní varianty jsou zachovány jako rozpor.
+
+
+### Fest Pod Parou Club Tour – Ostrava, Barrák, 11. 11. 2023
+- `e000691T` The Casualties / Rumkicks / N.V.Ú. / Ostrov P – Barrák Music Club, Ostrava, 11. 11. 2023 od 19:00. Vytvořen event a doplněn listopadový index.
+- Kompletní čtveřici účinkujících potvrzuje oficiální pořadatel Fest Pod Parou i oficiální archiv Barráku. Pořadatel uvádí, že Ostrov P zahájí program v 19:05.
+- Všechny čtyři profily už měly zdroj oficiálního pořadatele připojený; venue `v000140B` bylo doplněno o další záznam z oficiální historie klubu.
