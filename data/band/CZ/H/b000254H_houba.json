@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Ústí nad Labem, založená v roce 1995 na troskách grind/punkové skupiny SRPŠ. První demo Fičící pes nahrála v lednu 1997, ve stejném roce následovalo demo Hnus fialovej. Debutové album Pan Káč vyšlo v roce 1999. Kapela odehrála přes 900 koncertů v Česku i zahraničí a dlouhodobě patří k výrazným jménům českého melodického punk rocku. V letech 2000–2002 navázala úzkou koncertní spolupráci s N.V.Ú. a odehrála s nimi značnou část koncertů. Diskografie zahrnuje Pan Káč (1999), Kuře Punk Pao (2000), ...Ať von zacvrč! (2002), Crazy Bros – split s Leniwiec (2004), 10 let punkrocku v Ústí nad Labem (2005), U šílena nesersrny (2007), split s Punk Floid (2010), Tom 77 / Přišel čas (2012), Houba2013 (2014), Ničeho nelitujem! (2019) a kompilaci Svět sám pro sebe 2004–2022 (2023).",
+  "description": "Česká punkrocková kapela z Ústí nad Labem, založená v roce 1995 na troskách grind/punkové skupiny SRPŠ. První demo Fičící pes nahrála v lednu 1997, ve stejném roce následovalo demo Hnus fialovej. Debutové album Pan Káč vyšlo v roce 1999. Kapela odehrála přes 900 koncertů v Česku i zahraničí a dlouhodobě patří k výrazným jménům českého melodického punk rocku. V letech 2000–2002 navázala úzkou koncertní spolupráci s N.V.Ú. a odehrála s nimi značnou část koncertů. Diskografie zahrnuje Pan Káč (1999), Kuře Punk Pao (2000), ...Ať von zacvrč! (2002), Crazy Bros – split s Leniwiec (2004), 10 let punkrocku v Ústí nad Labem (2005), U šílena nesersrny (2007), split s Punk Floid (2010), Tom 77 / Přišel čas (2012), Houba2013 (2014), Ničeho nelitujem! (2019) a kompilaci Svět sám pro sebe 2004–2022 (2023). Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": "1996",
@@ -141,6 +141,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Potvrzuje Houba v line-upu 11. 12. 2004 ve Vagonu v Havlíčkově Brodě."
+    },
+    {
+      "id": "S7",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Houba na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -204,7 +213,8 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -255,7 +265,8 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/urls/web": {
@@ -918,6 +929,54 @@
         "S4",
         "S5",
         "S6"
+      ]
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/notes": {
+      "verified": true,
+      "source_ids": [
+        "S7"
       ]
     }
   }
