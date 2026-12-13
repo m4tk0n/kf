@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slánská punkrocková skupina vzniklá na přelomu listopadu a prosince 1990 z punk-metalové kapely Dehöt, kterou tvořili spolužáci ze slánského gymnázia. Po odchodu zpěváka Viktora pokračovala trojice Martin Janda (kytara, zpěv), Svatopluk Šváb (baskytara, zpěv) a Pavel Pospíšil (bicí) pod novým názvem. První koncert pod názvem Totální nasazení Punk.cz klade do roku 1991. V září 1991 vzniklo demo Wiktorovy ostatky, v září 1992 demo Dneska má svátek Marie. Kapela zůstala aktivní a postupně vydala řadu studiových i živých nahrávek.",
+  "description": "Slánská punkrocková skupina vzniklá na přelomu listopadu a prosince 1990 z punk-metalové kapely Dehöt, kterou tvořili spolužáci ze slánského gymnázia. Po odchodu zpěváka Viktora pokračovala trojice Martin Janda (kytara, zpěv), Svatopluk Šváb (baskytara, zpěv) a Pavel Pospíšil (bicí) pod novým názvem. První koncert pod názvem Totální nasazení Punk.cz klade do roku 1991. V září 1991 vzniklo demo Wiktorovy ostatky, v září 1992 demo Dneska má svátek Marie. Kapela zůstala aktivní a postupně vydala řadu studiových i živých nahrávek. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": "1991",
@@ -127,6 +127,15 @@
       "accessed_at": "2026-12-09",
       "type": "band_profile",
       "notes": "Shrnutí vzniku z Dehötu, historie, diskografie a současné činnosti."
+    },
+    {
+      "id": "PI2007",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu 20.–21. 7. 2007 v Dobrohošti uvádí Totální nasazení mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -200,7 +209,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2007"
       ]
     },
     "/rok-od": {
@@ -242,7 +252,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2007"
       ]
     },
     "/diskografie/0/rok": {
