@@ -1,3 +1,21 @@
+## Záznamy koncertů a aktualizace playlistu – 13. 12. 2026
+
+Na základě komentáře Marka Hrouzka pod článkem Kali Music byly do K&F vytvořeny dva eventy s neznámým přesným datem. Alternativní roky jsou uloženy jako date_claims, nikoli svévolně vybrány.
+
+1. **Bučovice – MC Koňas / staré kino**
+   - Event `e000700K`: `data/event/CZ/xxxx/xxxx-xx-xx_e000700K_koncert-silene-komtesy-v-mc-konas-bucovice.json`
+   - Venue `v000288M`: `data/venue/CZ/M/v000288M_mc-konas-bucovice.json`
+   - Rok podle svědka 1995 nebo 1996. Přesná adresa, oficiální název prostoru a den akce nejsou ověřeny; venue profil to výslovně přiznává.
+
+2. **Brno – klub Brooklyn, Bašty**
+   - Event `e000701B`: `data/event/CZ/xxxx/xxxx-xx-xx_e000701B_koncert-silene-komtesy-v-klubu-brooklyn-brno.json`
+   - Venue `v000287B`: `data/venue/CZ/B/v000287B_rock-club-brooklyn-brno.json`
+   - Rok podle svědka přibližně 1997 nebo 1998. Přesný den a rok nejsou ověřeny.
+
+Obě akce mají datum `xxxx-xx-xx`; jsou doloženy přímou vzpomínkou návštěvníka, nikoli dobovým plakátem. Není správné je prezentovat jako přesně datované.
+
+**Playlist Bandzone:** profil explicitně přiřazuje ke `Psychalgii` čtyři skladby: `Maminkám`, `Vrány`, `Málem`, `Co všechno...`. K `Fetiši` uvádí `Srpnový den`, `Z.P.P.`, `Relikviem`, `Letní bouřka`; k `Podřezávání mladejch žil` `Vidím`, `Dvě těla`, `Na náměstí`, `Barová děvka`. Jde o výběr skladeb v online playlistu, ne o úplné tracklisty fyzických kazet. Rok publikování položek na Bandzone (2013) není původním datem vydání nahrávek.
+
 # Šílená komtesa – historická rešerše a neověřené stopy
 
 Aktualizováno: 2026-12-13
@@ -11,7 +29,7 @@ Aktualizováno: 2026-12-13
 - Žánry evidované v profilu: punk, psychedelic
 - Stav: ukončená činnost; přesný rok ukončení není doložen.
 - Známý člen: Petr Jurníček – zpěv (doloženo článkem Mikroregion Kahan). Není to úplná sestava.
-- **Koncerty:** dosud nebyl nalezen žádný dostatečně doložený konkrétní koncert s datem a místem. Nezakládat event, dokud nebude nalezen eventový důkaz. To neznamená, že kapela nikdy nekoncertovala.
+- **Koncerty:** jsou evidovány dvě pamětnická svědectví o koncertech (Bučovice a Brno-Brooklyn), každé s nejednoznačným rokem. Založeny jsou dva eventy s neznámým datem a zachovanými alternativními ročními tvrzeními; nejde o přesně datované ani dobovým plakátem potvrzené akce.
 
 ## Doložená diskografie a nahrávky
 
@@ -32,10 +50,10 @@ Plný text článku byl úspěšně načten; předchozí stav „nepodařilo se 
 - Komentář Jana Floriána z 2. 2. 2023: píše, že kapelu viděl poprvé asi v roce 1996; domnívá se, že hrála jen ve svém okrese, výslovně však označuje tuto část za vlastní domněnku.
 - Komentář Marka Hrouzka z 29. 11. 2024: přímé svědectví návštěvníka, který uvádí, že na Šílené komtese byl dvakrát: poprvé v MC Koňas v Bučovicích, starém kině (dle komentáře dnes vietnamská tržnice), v roce 1995 nebo 1996; podruhé v klubu Brooklyn na Baštách v Brně přibližně v roce 1997 nebo 1998.
 - Jiří Kalemba 30. 11. 2024 na komentář odpovídá a označuje jej za „parádní vzpomínku“; jeho odpověď potvrzuje, že jde o konkrétní pamětnické svědectví, nikoli však o nezávislé ověření data či programu.
-- Koncerty Bučovice a Brno jsou nyní doloženy svědectvím účastníka, ale rok je uveden jako alternativní rozmezí a chybí přesný den/měsíc. Nezakládat zatím přesně datované eventy. V další fázi dohledat MC Koňas, staré kino v Bučovicích, dobové plakáty a archiv Brooklynu.
+- Koncerty Bučovice a Brno jsou nyní doloženy svědectvím účastníka, ale rok je uveden jako alternativní rozmezí a chybí přesný den/měsíc. Proto byly založeny eventy s datem `xxxx-xx-xx` a date_claims pro oba možné roky. V další fázi dohledat MC Koňas, staré kino v Bučovicích, dobové plakáty a archiv Brooklynu.
 - Rock Club Brooklyn: nezávislý rozhovor Echoes z 26. 2. 2013 s majitelem Vilémem Majtnerem potvrzuje, že klub jako rockový podnik funguje asi od roku 1995; předtím byla v místě diskotéka. Klub je v rozhovoru popsán jako sklepní prostor nedaleko hlavního nádraží: https://www.echoes-zine.cz/ozveny/ozveny-brnenskych-klubu-6-brooklyn. Adresu Bašty 6 potvrzuje adresář Kultura.cz: https://www.kultura.cz/profile/15172-rock-club-brooklyn.
-- Pro Rock Club Brooklyn byl vytvořen samostatný venue profil `v000287B` a indexován v CZ/B. Profil eviduje historii a adresu místa a odkazuje na svědectví o koncertu; event zatím nebyl vytvořen kvůli nepřesné dataci.
-- MC Koňas v Bučovicích: zatím nebyla nezávisle potvrzena přesná identita, adresa ani historická podoba místa. Nezakládat venue, dokud nebude ověřeno, zda jde o název klubu, přezdívku prostoru nebo kulturní podnik v bývalém kině.
+- Pro Rock Club Brooklyn byl vytvořen samostatný venue profil `v000287B` a indexován v CZ/B. Profil eviduje historii a adresu místa a odkazuje na svědectví o koncertu; event `e000701B` byl vytvořen s neznámým datem a alternativními roky 1997/1998.
+- MC Koňas v Bučovicích: přesná adresa ani historická podoba místa zatím nebyla nezávisle potvrzena. Byl založen provizorní venue profil `v000288M`, který uvádí pouze město a pamětnické označení prostoru jako MC Koňas ve starém kině; identita a adresa zůstávají výslovně neověřené.
 - Zdroj Kali Music v profilu kapely S18 byl rozšířen o celý ověřený obsah článku a komentářů.
 
 ## Nové ověření názvových záměn a Kali Music (2026-12-13)
@@ -267,7 +285,7 @@ Zvlášť prověřit, zda je Petr Jurníček, o němž Mikroregion Kahan uvádí
 - Kali Music má Šílenou komtesu ve svém abecedním rejstříku interpretů; konkrétní článek nebyl nalezen.
 - Bandzone potvrzuje Fetiš (1997) a jeho tracklist, nikoli údaje o místě či datu nahrávání.
 - Hudebniskupiny.cz potvrzuje na albu `Podřezávání mladejch žil` skladby `Dvě těla` a `Poměr`; neprokazuje účast na kompilaci Syrová pravda.
-- Žádný nový koncertní event zatím nebyl vytvořen, protože zatím nebylo získáno nezávisle ověřitelné datum a doklad veřejného vystoupení.
+- Byly vytvořeny dva eventy z přímého svědectví návštěvníka: Bučovice / MC Koňas (`e000700K`, rok 1995 nebo 1996) a Brno / Brooklyn (`e000701B`, přibližně 1997 nebo 1998). Oba mají neznámé přesné datum; dobové programy ani plakáty zatím nalezeny nebyly.
 
 ## Prioritní další kroky
 1. Získat samotný obsah encyklopedického hesla ProjektPunk / Rock proti proudu; index sám nestačí.
