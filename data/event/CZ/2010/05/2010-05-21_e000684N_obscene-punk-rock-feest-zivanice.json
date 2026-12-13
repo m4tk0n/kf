@@ -10,7 +10,8 @@
   "band_ids": [
     "b000134N",
     "b001258L",
-    "b000445E"
+    "b000445E",
+    "b000360V"
   ],
   "time_start": "20:00",
   "sources": [
@@ -34,7 +35,7 @@
       "notes": "Datum je uvedeno v oficiálním koncertním archivu kapely Volant."
     }
   ],
-  "notes": "OBSCENE PUNK ROCK FEEST v Sokolovně v Živanicích u Lázní Bohdanče. Archiv uvádí N.V.Ú., Levák Bob a Existenci Nové Doby. Volant píše, že hrál přibližně jako třetí; není proto připojen do band_ids, protože není v tomto seznamu účinkujících explicitně uveden jako kapela na programu, ačkoliv formulace „zahrajeme“ potvrzuje účast Volantu. Přesné pořadí dalších kapel není doloženo.",
+  "notes": "OBSCENE PUNK ROCK FEEST v Sokolovně v Živanicích u Lázní Bohdanče. Archiv uvádí N.V.Ú., Levák Bob a Existenci Nové Doby. Volant je doplněn do band_ids na základě formulace „zahrajeme přibližně jako třetí“ v jeho vlastním koncertním archivu. Přesné pořadí dalších kapel není doloženo.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -87,16 +88,22 @@
       ]
     },
     "/band_ids/0": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids/1": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids/2": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/time_start": {
       "verified": true,
@@ -183,6 +190,12 @@
       ]
     },
     "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
       "verified": true,
       "source_ids": [
         "S1"
