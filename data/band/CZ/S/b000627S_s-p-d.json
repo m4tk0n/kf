@@ -1,0 +1,148 @@
+{
+  "id": "b000627S",
+  "name": "S.P.D.",
+  "genres": [
+    "experimental"
+  ],
+  "country": "CZ",
+  "city": "Havlíčkův Brod",
+  "urls": {
+    "web": "https://cecek.com/",
+    "bandzone": "https://bandzone.cz/fan/cecekrecords",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "S.P.D. je hudební projekt spojený s vydavatelstvím a pořadatelskou platformou Cecek Records v Havlíčkově Brodě. Cecek Records jej výslovně rozepisuje jako „Spermie Pro Dášu“ a uvádí, že se v něm pokouší o transformaci blíže nespecifikovaných hudebních směrů do jiných dimenzí. Projekt je doložen na koncertních programech v okolí Havlíčkova Brodu od roku 2000, mimo jiné na akcích v klubu U Pacienta, Vagonu a Roxoru. Přesný rok vzniku, personální sestava, konkrétní žánrové zařazení a diskografie nejsou z dostupných zdrojů doloženy; proto je žánr veden pouze jako experimentální a diskografie zůstává prázdná.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cecek Records – profil projektu S.P.D.",
+      "publisher": "Cecek Records / Bandzone",
+      "url": "https://bandzone.cz/fan/cecekrecords",
+      "accessed_at": "2026-12-13",
+      "type": "official_project_profile",
+      "notes": "Profil provozovatele Cecek Records uvádí, že jde o jeho hudební projekt S.P.D. – Spermie Pro Dášu, který se pokouší o transformaci blíže nespecifikovaných hudebních směrů."
+    },
+    {
+      "id": "S2",
+      "title": "Cecek Records – archiv koncertů",
+      "publisher": "Cecek Records",
+      "url": "https://cecek.com/main.php3?id=2",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí S.P.D. na koncertech od roku 2000, včetně 20. 4. 2002 v Babicích u Havlíčkova Brodu; další doložené programy v roce 2002 a 2003."
+    },
+    {
+      "id": "S3",
+      "title": "Koncert U Pacienta – program",
+      "publisher": "Cecek Records",
+      "url": "https://cecek.com/main.php3?id=2",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Uvádí S.P.D. mezi devíti účinkujícími 20. 4. 2002 v Babicích u Havlíčkova Brodu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
