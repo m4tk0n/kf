@@ -1,0 +1,653 @@
+{
+  "id": "e000651P",
+  "name": "Punkplugged Acoustic Fest 2025 – Letní parket Újezd u Přelouče",
+  "datum_od": "2025-06-13",
+  "datum_do": "2025-06-14",
+  "country": "CZ",
+  "city": "Újezd u Přelouče",
+  "venue_id": null,
+  "band_ids": [
+    "b001059C",
+    "b001112F",
+    "b000021S",
+    "b000528V",
+    "b000573B",
+    "b001218C",
+    "b000456D",
+    "b000552D",
+    "b000808H",
+    "b000588J",
+    "b000322L",
+    "b001219M",
+    "b000134N",
+    "b000479P",
+    "b000371P",
+    "b001027S",
+    "b001220T",
+    "b001042Z",
+    "b001205Z"
+  ],
+  "tour_id": null,
+  "time_start": "18:00",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_event_listing",
+      "notes": "Uvádí datum 13.–14. 6. 2025, Letní parket Újezd u Přelouče a úplný devatenáctičlenný line-up: Circus Problem, Fast Food Orchestra, SPS, !V.V.Ú., Benjaming's Clan, Curlies, Driák, Dukla Vozovna, Heebie Jeebies, Jaksi Taksi, Leniwiec, Moravian Bastards, N.V.Ú., P.U.M., Punk Floid, S.A.S., Tim Steinfort, Žádnej stres a Zaseklý stroje."
+    },
+    {
+      "id": "S2",
+      "title": "Punk Floid – koncertní archiv",
+      "publisher": "Punk Floid",
+      "url": "https://www.punkfloid.com/koncerty",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní archiv Punk Floid uvádí účast na PUNKPLUGGED FESTIVAL vol. 3 dne 14. 6. 2025 v Újezdě u Přelouče."
+    },
+    {
+      "id": "S3",
+      "title": "!V.V.Ú. – archiv koncertů",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/de/interpreten/vvu/1001310/gespielt-events",
+      "accessed_at": "2026-12-13",
+      "type": "artist_concert_archive",
+      "notes": "Uvádí stejný festival 13.–14. 6. 2025 v Letním parketu Újezd u Přelouče."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2025-06-13",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "notes": "Začátek dvoudenního festivalu."
+    },
+    {
+      "date": "2025-06-14",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Druhý den festivalu; Punk Floid potvrzuje účast 14. 6."
+    }
+  ],
+  "notes": "Dvoudenní punk/folk/rock/ska festival. Záznam obsahuje kompletní 19členný line-up dle Festivaly.eu; přesné časy jednotlivých vystoupení nejsou v použitém zdroji rozepsány.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/17": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/18": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
