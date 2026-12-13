@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punková kapela ze Žiaru nad Hronom, založená v září 1995 pod původním názvem Šľak Ho Traf. Zakladateli byli Fofo Giovanni a Frenky. Bandzone uvádí demo Starý dobrý punk (1997) a debutové CD Hosanna (2003). Kapela se objevila také na kompilaci Punk Rock Made in Slovakia vol. 4 a DVD Stop rasizmu (2005) a Brutal Scene vol. 1 (2006). V novější době vydala singly Divná doba (2014), Paraziti, Tibor, Až raz (2015) a Stále je to fajn (2023).",
+  "description": "Slovenská punková kapela ze Žiaru nad Hronom, založená v září 1995 pod původním názvem Šľak Ho Traf. Zakladateli byli Fofo Giovanni a Frenky. Bandzone uvádí demo Starý dobrý punk (1997) a debutové CD Hosanna (2003). Kapela se objevila také na kompilaci Punk Rock Made in Slovakia vol. 4 a DVD Stop rasizmu (2005) a Brutal Scene vol. 1 (2006). V novější době vydala singly Divná doba (2014), Paraziti, Tibor, Až raz (2015) a Stále je to fajn (2023). Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
@@ -188,6 +188,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_band_profile",
       "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -262,7 +271,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S72"
+        "S72",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -312,7 +322,8 @@
         "S70",
         "S71",
         "S72",
-        "S13"
+        "S13",
+        "PI2006_PG"
       ]
     },
     "/sources/1": {
@@ -876,6 +887,38 @@
         "S71",
         "S72"
       ]
+    },
+    "/sources/13": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
