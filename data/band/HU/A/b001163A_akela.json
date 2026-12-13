@@ -155,15 +155,6 @@
       "type": "festival_lineup",
       "notes": "Dobový festivalový přehled uvádí Akela (H) v sobotním line-upu Punk Islandu 23. 7. 2005 v Dobrohošti.",
       "id": "S7"
-    },
-    {
-      "id": "PI2005_PG",
-      "title": "PUNKGEN – Punk Island IV (2005)",
-      "publisher": "PUNKGEN",
-      "url": "https://punkgen.sk/koncerty.php?year=2005",
-      "accessed_at": "2026-12-13",
-      "type": "festival_lineup_archive",
-      "notes": "Ročníkový přehled PUNKGEN uvádí kapelu v pátečním nebo sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Přesný den vystoupení je v tomto záznamu znám pouze tam, kde jej uvádí samostatný denní program."
     }
   ],
   "field_verification": {
@@ -262,7 +253,7 @@
         "S5",
         "S6",
         "S7",
-        "PI2005_PG"
+        "S4"
       ]
     },
     "/rok-od": {
@@ -697,8 +688,7 @@
         "S4",
         "S5",
         "S6",
-        "S7",
-        "PI2005_PG"
+        "S7"
       ]
     },
     "/sources/0": {
@@ -923,38 +913,6 @@
     },
     "/sources/6/id": {
       "verified": false,
-      "source_ids": []
-    },
-    "/sources/7": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/7/id": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/7/title": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/7/publisher": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/7/url": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/7/accessed_at": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/7/type": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/7/notes": {
-      "verified": true,
       "source_ids": []
     }
   }
