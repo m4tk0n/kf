@@ -1,0 +1,210 @@
+{
+  "id": "v000284L",
+  "name": "Letní kino Chrudim",
+  "country": "CZ",
+  "city": "Chrudim",
+  "address": {
+    "street": "Lázeňská",
+    "number": null,
+    "postal_code": "537 01"
+  },
+  "description": "Letní kino v Chrudimi na adrese Lázeňská. Areál hostí filmové projekce i venkovní koncerty a punkové festivaly; v roce 2022 zde proběhl Punk fest Chrudim (vol. 2) dne 6. 8. 2022.",
+  "urls": {
+    "web": "https://www.chrudimskabeseda.cz/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Letní kino Chrudim – profil místa a archiv akcí",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/mista-cesko/letni-kino-chrudim/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile",
+      "notes": "Uvádí adresu Lázeňská, Chrudim, souřadnice areálu a archiv akcí včetně Punk festu Chrudim 6. 8. 2022."
+    },
+    {
+      "id": "S2",
+      "title": "Punk fest Chrudim 2022 (vol. 2) – line-up",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/visiondays?at=gig&gy=2022",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_reference",
+      "notes": "Koncertní archiv Vision Days uvádí 6. 8. 2022 Punk Fest Chrudim v Letním kině."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/postal_code": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
