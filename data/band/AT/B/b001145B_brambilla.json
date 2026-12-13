@@ -1,0 +1,347 @@
+{
+  "id": "b001145B",
+  "name": "Brambilla",
+  "genres": [
+    "punk rock",
+    "DIY punk"
+  ],
+  "country": "AT",
+  "city": "Vienna",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rakouská DIY punkrocková kapela z Vídně, založená na konci roku 1998. Dobový profil koncertu v lineárním prostoru KAPU popisuje Brambilla jako vídeňskou punkrockovou skupinu a zmiňuje předchozí působení členů v kapelách Those Who..., Grant a Knallkopf. Archiv koncertů dokládá koncertní činnost od počátku 21. století. Kapela ukončila činnost kolem roku 2009; Andreas 'Mops' Breitwieser později v rozhovoru uvedl, že členové měli pocit, že s Brambilla již udělali vše, co mohli, a následně vznikli Dim Prospects. V roce 2007 Brambilla vystoupila na Punk Islandu vol. 6 v Dobrohošti. Záznam je odlišen od jiných kapel používajících název Brambilla.",
+  "rok-od": 1998,
+  "rok-do": 2009,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Brambilla – band and concert archive",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/bands/brambilla",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí vznik Brambilla na konci roku 1998, vídeňský původ a doložené koncerty v letech 2001, 2002, 2007 a 2023."
+    },
+    {
+      "id": "S2",
+      "title": "kick-ya-ass-off-punkrock – Brambilla",
+      "publisher": "KAPU Linz",
+      "url": "https://kapu.at/event/2007/06/08/kick-ya-ass-punkrock",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing_band_bio",
+      "notes": "Dobový profil koncertu z června 2007 označuje Brambilla jako vídeňskou DIY kapelu a popisuje ji jako punkrockovou skupinu; zmiňuje předchozí působení členů v Those Who..., Grant a Knallkopf."
+    },
+    {
+      "id": "S3",
+      "title": "Das totale Punkrevival – interview with Dim Prospects",
+      "publisher": "Ox-Fanzine",
+      "url": "https://www.ox-fanzine.de/interview/dim-prospects-11713",
+      "accessed_at": "2026-12-13",
+      "type": "interview",
+      "notes": "Rozhovor z roku 2025 s Andreasem 'Mops' Breitwieserem potvrzuje, že Brambilla skončila kolem roku 2009 a navazující Dim Prospects vznikli poté, co členové cítili, že s Brambilla již dokončili společnou práci."
+    },
+    {
+      "id": "S4",
+      "title": "Wienpunk – compilation track list",
+      "publisher": "SR-Archiv",
+      "url": "https://sra.at/record/9115",
+      "accessed_at": "2026-12-13",
+      "type": "compilation_database",
+      "notes": "Uvádí skladbu Schlachtplatte od Brambilla na kompilaci Wienpunk; jde o účast na kompilaci, nikoli o samostatné album kapely."
+    },
+    {
+      "id": "S5",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program Punk Islandu 20.–21. 7. 2007 uvádí Brambilla (Rakousko) jako pátečního účinkujícího."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
