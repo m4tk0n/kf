@@ -1,0 +1,188 @@
+{
+  "id": "b001172S",
+  "name": "Schlepphoden",
+  "country": "DE",
+  "city": null,
+  "genres": [
+    "punk rock",
+    "Deutschpunk"
+  ],
+  "rok_od": null,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá punková kapela Schlepphoden. Dostupný katalog nahrávek eviduje album Gemeinsam sind wir unausstehlich (2000), split Ungunst / Schlepphoden (2003) a album Ultima Ratio (2008); kapela se objevuje také na německých punkových kompilacích. Dobový časový program Punk Islandu vol. 6 uvádí Schlepphoden (Německo) v sobotu 21. 7. 2007. Město původu, rok vzniku a sestava zatím nejsou spolehlivě ověřeny, proto zůstávají nevyplněné.",
+  "diskografie": [
+    {
+      "title": "Gemeinsam sind wir unausstehlich",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "Ungunst / Schlepphoden",
+      "year": 2003,
+      "type": "split"
+    },
+    {
+      "title": "Ultima Ratio",
+      "year": 2008,
+      "type": "album"
+    }
+  ],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Schlepphoden – diskografie",
+      "publisher": "Musik-Sammler",
+      "url": "https://www.musik-sammler.de/artist/schlepphoden/",
+      "accessed_at": "2026-12-13",
+      "type": "discography_database",
+      "notes": "Uvádí alba Gemeinsam Sind Wir Unausstehlich (2000), Ultima Ratio (2008), split Ungunst / Schlepphoden (2003) a účasti na kompilacích."
+    },
+    {
+      "id": "S2",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program uvádí Schlepphoden (D) v sobotu 21. 7. 2007 v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/rok_od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/2/year": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/2/type": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
