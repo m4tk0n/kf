@@ -12,7 +12,7 @@
     "facebook": "https://www.facebook.com/profile.php?id=61553939165114",
     "spotify": null
   },
-  "description": "Česká hardcore-punková kapela z Brna, založená v roce 2018; koncertně aktivní od roku 2021. Kapela se sama charakterizuje jako heavy hardcore punk s metalovými prvky. Bandzone uvádí pětičlenné obsazení a repertoár zahrnující mimo jiné skladby z alba 10 ran rýčem a nahrávky vydané v roce 2023.",
+  "description": "Česká hardcore-punková kapela z Brna, založená v roce 2018; koncertně aktivní od roku 2021. Kapela se sama charakterizuje jako heavy hardcore punk s metalovými prvky. Bandzone uvádí pětičlenné obsazení a repertoár zahrnující mimo jiné skladby z alba 10 ran rýčem a nahrávky vydané v roce 2023. Vystoupili na Nejlepším PUNKOVÉM FESTU 2022 ve VZA Bunkru dne 11. 6. 2022 ve 13:00.",
   "rok-od": 2018,
   "rok-do": null,
   "prvni koncert": null,
@@ -95,6 +95,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_listing",
       "notes": "Koncertní listing potvrzuje Stopif jako hardcore-punkovou kapelu z Brna a dokládá společné vystoupení se Zeměžlučí, Glejtem a Toxic Future v Břeclavi 29. 3. 2025."
+    },
+    {
+      "id": "S6",
+      "title": "Nejlepší PUNKOVEJ FEST 2022 (vol. 2) – program",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/nejlepsi-punkovej-fest-2022-vol-2-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Stopif dne 11. 6. 2022 ve 13:00 ve VZA Bunkru, Mokrá-Horákov."
     }
   ],
   "field_verification": {
@@ -153,7 +162,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -193,7 +203,56 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
+      ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
       ]
     }
   }
