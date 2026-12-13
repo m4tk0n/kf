@@ -3,17 +3,18 @@
   "name": "Vision Days",
   "genres": [
     "punk",
-    "punk rock"
+    "punk rock",
+    "ska punk"
   ],
   "country": "CZ",
   "city": "Brněnec",
   "urls": {
-    "web": null,
-    "bandzone": null,
-    "facebook": null,
+    "web": "https://www.visiondays.cz/",
+    "bandzone": "https://bandzone.cz/visiondays",
+    "facebook": "https://www.facebook.com/visiondays",
     "spotify": null
   },
-  "description": "Punková kapela z Brněnce vznikla 1. července 1990 původně pod názvem WA:VD (We Are:Vision Days). V roce 1992 zkrátila název na Vision Days, vydala nahrávku Významy a prošla personálními změnami. První koncert odehrála na jaře 1991 v pardubické hospodě U Kulaté báby. Později pořádala Brněnecfest.",
+  "description": "Česká punková kapela Vision Days z Brněnce, jejíž počátky sahají k 1. červenci 1990, kdy ji IAn a Dušák založili pod názvem WA:D. Název Vision Days přijala v roce 1992. První koncert odehrála na jaře 1991 v pardubickém klubu U Kulaté báby; první demo Významy vyšlo 30. září 1992. Kapela postupně prošla gothic/post-punkovou, punkovou a ska-punkovou etapou; od roku 2000 se ustálila sestava a výrazně zesílila koncertní činnost i pořádání Brněnecfestu. Vydala řadu dem, alb, živých nahrávek a kompilací, mimo jiné Řetěz od boudy (2002), Na háku (2006), Proti srsti (2008), Viva la ironie (2010), Don't worry be punk (2013), Dokonalý svět (2016), It's time (2019) a Lifehack (2022). Na Festu Pod Parou 2009 vystoupila v Moravské Třebové.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": "1991",
@@ -23,7 +24,47 @@
     {
       "rok": 1992,
       "nazev": "Významy",
-      "nosic": "demo / první nahrávka"
+      "nosic": "demo MC"
+    },
+    {
+      "rok": 1993,
+      "nazev": "Noisferatu",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1995,
+      "nazev": "1914",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1996,
+      "nazev": "What was – will be",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Look at US",
+      "nosic": "live CD"
+    },
+    {
+      "rok": 1998,
+      "nazev": "New cult",
+      "nosic": "CD"
+    },
+    {
+      "rok": 1999,
+      "nazev": "Frozen Selection",
+      "nosic": "compilation"
+    },
+    {
+      "rok": 2000,
+      "nazev": "Before everything ...",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2001,
+      "nazev": "Zkušební řetěz",
+      "nosic": "promo"
     },
     {
       "rok": 2002,
@@ -31,38 +72,100 @@
       "nosic": "CD"
     },
     {
+      "rok": 2005,
+      "nazev": "Živák z Brněnecfestu",
+      "nosic": "DVD"
+    },
+    {
       "rok": 2006,
       "nazev": "Na háku",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Proti srsti",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2010,
+      "nazev": "Viva la ironie",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Don't worry be punk",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2016,
+      "nazev": "Dokonalý svět",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2019,
+      "nazev": "It's time",
+      "nosic": "CD/LP"
+    },
+    {
+      "rok": 2022,
+      "nazev": "Lifehack",
       "nosic": "CD"
     }
   ],
   "sources": [
     {
       "id": "S1",
-      "title": "Vision Days",
-      "publisher": "Punk.cz",
-      "url": "https://www.punk.cz/index.asp?menu=602&pgf0=60&record=5486&tot0=82",
-      "accessed_at": "2026-12-09",
-      "type": "band_profile",
-      "notes": "Uvádí vznik v roce 1990, Brněnec, první koncert na jaře 1991 v Pardubicích a ranou sestavu."
+      "title": "Vision Days – oficiální historie kapely",
+      "publisher": "Vision Days",
+      "url": "https://www.visiondays.cz/historie_kapely",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik 1. 7. 1990 jako WA:D, přejmenování na Vision Days v roce 1992, první koncert 1991, sestavy a chronologii historie."
     },
     {
       "id": "S2",
-      "title": "Rozhovor s kapelou Vision Days",
-      "publisher": "Punk.cz",
-      "url": "https://www.punk.cz/index.asp?menu=1111&record=7838",
-      "accessed_at": "2026-12-09",
-      "type": "oral_history_interview",
-      "notes": "Člen Ian popisuje původní název WA:VD, zkrácení na Vision Days v roce 1992, první nahrávku Významy, dema a další vývoj."
+      "title": "Vision Days – oficiální diskografie",
+      "publisher": "Vision Days",
+      "url": "https://www.visiondays.cz/diskografie",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Uvádí diskografii 1992–2022, včetně dem, alb, živých nahrávek a kompilací."
     },
     {
       "id": "S3",
-      "title": "Na háku – 2006",
+      "title": "Vision Days – profil a historie",
       "publisher": "Punk.cz",
-      "url": "https://www.punk.cz/index.asp?album=6412&menu=602&record=5486",
-      "accessed_at": "2026-12-09",
-      "type": "album_discography",
-      "notes": "Uvádí album Na háku, vydání v lednu 2006 u Cecek Records a hostování členů N.V.Ú. a Volantu."
+      "url": "https://www.punk.cz/index.asp?menu=602&pgf0=0&record=5486&tot0=50",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Potvrzuje vznik 1990, Brněnec, punkový styl, první koncert na jaře 1991 a historii."
+    },
+    {
+      "id": "S4",
+      "title": "Rozhovor s kapelou Vision Days",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=1111&record=7838",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Rozhovor s IAnem potvrzuje vývoj od WA:VD k Vision Days, demo Významy v roce 1992, album Řetěz od boudy (2002) a pořádání Brněnecfestu."
+    },
+    {
+      "id": "S5",
+      "title": "Vision Days – profil a diskografie",
+      "publisher": "Hudebniskupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/vision-days",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_and_discography",
+      "notes": "Uvádí punkový žánr a diskografii včetně alb z let 1993–2013."
+    },
+    {
+      "id": "S6",
+      "title": "Fest Pod Parou 2009 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/fest-pod-parou-2009",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí Vision Days mezi účinkujícími 20.–22. 8. 2009."
     }
   ],
   "field_verification": {
@@ -75,7 +178,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/genres": {
@@ -83,7 +189,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/country": {
@@ -91,7 +200,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
@@ -99,24 +211,55 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/spotify": {
       "verified": false,
@@ -127,7 +270,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -135,24 +281,19 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3"
-      ]
+      "source_ids": []
     },
     "/prvni koncert": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/email": {
       "verified": false,
@@ -167,7 +308,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/0/rok": {
@@ -175,7 +319,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/0/nazev": {
@@ -183,7 +330,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/0/nosic": {
@@ -191,7 +341,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/1/rok": {
@@ -199,7 +352,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/1/nazev": {
@@ -207,7 +363,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/1/nosic": {
@@ -215,7 +374,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/2/rok": {
@@ -223,7 +385,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/2/nazev": {
@@ -231,7 +396,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/diskografie/2/nosic": {
@@ -239,7 +407,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/sources": {
@@ -247,12 +418,510 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/field_verification": {
       "verified": true,
       "source_ids": []
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/11/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/12/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/12/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/12/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/13/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/13/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/13/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/14/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/14/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/14/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/15/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/15/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/15/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/16/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/16/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/16/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/17/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/17/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/17/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     }
   }
 }
