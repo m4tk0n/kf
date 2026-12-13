@@ -56,6 +56,15 @@
       "accessed_at": "2026-12-13",
       "type": "artist_concert_archive",
       "notes": "Uvádí stejný festival 13.–14. 6. 2025 v Letním parketu Újezd u Přelouče."
+    },
+    {
+      "id": "S4",
+      "title": "Festivaly 2025 – Punkplugged Acoustic Fest",
+      "publisher": "Needtohear.cz",
+      "url": "https://needtohear.cz/domains/needtohear.cz/2024/12/19/festivaly-2025/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_announcement",
+      "notes": "Předfestivalové oznámení potvrzuje termín 13.–14. 6. 2025 a 22 původně oznámených kapel včetně N.V.Ú., !V.V.Ú., SPS, Punk Floid, Dukla Vozovna, Driák, Moravian Bastards a Circus Problem. Finální archiv Festivaly.eu eviduje 19 interpretů; rozdíl může souviset se změnami programu."
     }
   ],
   "date_claims": [
@@ -79,7 +88,7 @@
       "notes": "Druhý den festivalu; Punk Floid potvrzuje účast 14. 6."
     }
   ],
-  "notes": "Dvoudenní punk/folk/rock/ska festival. Záznam obsahuje kompletní 19členný line-up dle Festivaly.eu; přesné časy jednotlivých vystoupení nejsou v použitém zdroji rozepsány.",
+  "notes": "Dvoudenní punk/folk/rock/ska festival. Záznam obsahuje kompletní 19členný line-up dle Festivaly.eu; přesné časy jednotlivých vystoupení nejsou v použitém zdroji rozepsány. Předfestivalové oznámení Needtohear uvádělo 22 původně potvrzených kapel, zatímco finální archiv Festivaly.eu uvádí 19 interpretů; zachován je finální archivní line-up 19 kapel. Původní oznámení je připojeno jako historické programové tvrzení.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -94,7 +103,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/datum_od": {
@@ -102,7 +112,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/datum_do": {
@@ -110,7 +121,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/country": {
@@ -142,7 +154,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/band_ids/0": {
@@ -318,7 +331,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -646,7 +660,56 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
