@@ -1,0 +1,275 @@
+{
+  "id": "b000812V",
+  "name": "Vec Verejná",
+  "genres": [
+    "heavy aggro",
+    "punk"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská hudební skupina Vec Verejná, jejíž tvorba je v dobových katalozích řazena k heavy-aggro. Její skladba Típek vyšla na kompilaci Slovak Underground Punx Attack! Vol. 3 v roce 2007; Hudba.sk eviduje také album Koľko ľudí – toľko chutí z roku 2007 a patnáct skladeb. Bandzone ji v roce 2011 uvádí v programu Hali Gali Festu jako Vec Verejná z oravského regionu. Přesné město původu, rok založení a sestava nejsou v dostupných zdrojích spolehlivě doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2007,
+      "nazev": "Koľko ľudí – toľko chutí",
+      "nosic": "album"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Slovak Underground Punx Attack! Vol. 3",
+      "nosic": "compilation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Vec Verejná – profil a diskografie",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/vec-verejna/",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí 1 album, 15 skladeb a album Koľko ľudí – toľko chutí (2007)."
+    },
+    {
+      "id": "S2",
+      "title": "Vec Verejná – albumy",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/vec-verejna/albumy/",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_discography",
+      "notes": "Potvrzuje album Koľko ľudí – toľko chutí z roku 2007."
+    },
+    {
+      "id": "S3",
+      "title": "Hali Gali Fest 2011 – lineup",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/27232-dolny-kubin-hali-gali-fest-2011",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí Vec Verejná jako heavy-aggro z oravského regionu."
+    },
+    {
+      "id": "S4",
+      "title": "Slovak Underground Punx Attack! Volume III",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2847/slovak-underground-punx-attack-volume-iii",
+      "accessed_at": "2026-12-13",
+      "type": "compilation_tracklist",
+      "notes": "Uvádí skladbu Típek od Vec Verejné na kompilaci z roku 2007."
+    },
+    {
+      "id": "S5",
+      "title": "UNDERGROUND fest V – lineup",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Uvádí Vec Verejnú mezi účinkujícími 20.–21. 6. 2008 v Martině."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
