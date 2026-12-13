@@ -21,6 +21,23 @@ Aktualizováno: 2026-12-13
 - Online kompilace / uploadová série `Punkový svinčík`: PUNKWORLD a YouTube tracklist z 31. 8. 2013 uvádějí Šílenou komtesu se skladbou `Barová děvka`. Série kombinuje nahrávky z různých původních vydání; není doloženo, že šlo o původní dobovou fyzickou kompilaci. Nejde o koncert.
 - Kompilace `VA Syrová pravda Blanky Kudeříkové` (1995): štítek PUNKWORLD uvádí Šílenou komtesu mezi tagovanými kapelami. Samotný tag není kompletní tracklist; účast a přesné pořadí skladby zatím nejsou nezávisle potvrzeny. Fobiazine potvrzuje, že šlo o domácí kazetovou kompilaci Papagájova hlasatele; profil Močový Khameni ji rovněž uvádí ve své diskografii kompilací.
 
+## Zásadní ověření článku Kali Music a koncertních svědectví (2026-12-13)
+
+Plný text článku byl úspěšně načten; předchozí stav „nepodařilo se otevřít“ je nahrazen ověřeným obsahem.
+
+- Článek: Jiří Kalemba, `Šílená komtesa – Fetiš (1997)`, publikováno 5. 1. 2022: https://kali-music.cz/silena-komtesa-fetis-1997/
+- Článek uvádí tři kazety a jejich chronologii: `Podřezávání mladejch žil` (1991), několik let pauza, `Fetiš` (1997), `Psychalgie` (1998). Charakterizuje tvorbu jako směs psychedelie, punku, občas hardcore a avantgardy; výslovně zmiňuje výrazný saxofon.
+- Článek přímo potvrzuje, že `Fetiš` byl podle textu na kazetě nahrán „na ex“ dne 20. 12. 1997 v kině Horník ve Zbýšově. Tím je doloženo místo a datum pořízení nahrávky. Zápis „na ex“ samo o sobě stále není automatickým důkazem veřejného koncertu.
+- Článek uvádí celý tracklist `Fetiše` (16 skladeb) a sestavu: Crazy – zpěv; Staš Man – saxofon; Klukáš – kytara; Mara – basa; Motýl Ota – bicí. Tato sestava je nyní doložená pro období/nahrávku `Fetiš`, nikoli automaticky pro celé období kapely.
+- Komentář Jana Floriána z 2. 2. 2023: píše, že kapelu viděl poprvé asi v roce 1996; domnívá se, že hrála jen ve svém okrese, výslovně však označuje tuto část za vlastní domněnku.
+- Komentář Marka Hrouzka z 29. 11. 2024: přímé svědectví návštěvníka, který uvádí, že na Šílené komtese byl dvakrát: poprvé v MC Koňas v Bučovicích, starém kině (dle komentáře dnes vietnamská tržnice), v roce 1995 nebo 1996; podruhé v klubu Brooklyn na Baštách v Brně přibližně v roce 1997 nebo 1998.
+- Jiří Kalemba 30. 11. 2024 na komentář odpovídá a označuje jej za „parádní vzpomínku“; jeho odpověď potvrzuje, že jde o konkrétní pamětnické svědectví, nikoli však o nezávislé ověření data či programu.
+- Koncerty Bučovice a Brno jsou nyní doloženy svědectvím účastníka, ale rok je uveden jako alternativní rozmezí a chybí přesný den/měsíc. Nezakládat zatím přesně datované eventy. V další fázi dohledat MC Koňas, staré kino v Bučovicích, dobové plakáty a archiv Brooklynu.
+- Rock Club Brooklyn: nezávislý rozhovor Echoes z 26. 2. 2013 s majitelem Vilémem Majtnerem potvrzuje, že klub jako rockový podnik funguje asi od roku 1995; předtím byla v místě diskotéka. Klub je v rozhovoru popsán jako sklepní prostor nedaleko hlavního nádraží: https://www.echoes-zine.cz/ozveny/ozveny-brnenskych-klubu-6-brooklyn. Adresu Bašty 6 potvrzuje adresář Kultura.cz: https://www.kultura.cz/profile/15172-rock-club-brooklyn.
+- Pro Rock Club Brooklyn byl vytvořen samostatný venue profil `v000287B` a indexován v CZ/B. Profil eviduje historii a adresu místa a odkazuje na svědectví o koncertu; event zatím nebyl vytvořen kvůli nepřesné dataci.
+- MC Koňas v Bučovicích: zatím nebyla nezávisle potvrzena přesná identita, adresa ani historická podoba místa. Nezakládat venue, dokud nebude ověřeno, zda jde o název klubu, přezdívku prostoru nebo kulturní podnik v bývalém kině.
+- Zdroj Kali Music v profilu kapely S18 byl rozšířen o celý ověřený obsah článku a komentářů.
+
 ## Nové ověření názvových záměn a Kali Music (2026-12-13)
 
 ### Buřinky II – samostatná kapela, nikoli rosická Šílená komtesa
