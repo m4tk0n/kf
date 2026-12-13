@@ -1,0 +1,255 @@
+{
+  "id": "b000819D",
+  "name": "Downbelow",
+  "genres": [
+    "indie rock",
+    "alternative rock",
+    "funk rock"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": "https://downbelow.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká kytarová kapela z Frýdku-Místku, která vznikla na podzim 1999 fúzí dvou frýdecko-frýdlantských studentských skupin 45 a Webload. První koncert odehrála 19. prosince 1999 v brněnském klubu Green. Zpočátku se zaměřovala na funky, postupně se její zvuk posunul k temnějšímu indie a alternativnímu rocku. V roce 2011 vydala debut Roadside Traveler, v roce 2013 následovalo album Other World a později koncepční album Decameron Locis. Kapela propojuje hudbu s obrazem a příběhem a je dlouhodobě spojená s frýdecko-místeckou scénou. Vystoupila na Sweetsen festu 008 v roce 2008.",
+  "rok-od": 1999,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2011,
+      "nazev": "Roadside Traveler",
+      "nosic": "album"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Other World",
+      "nosic": "album"
+    },
+    {
+      "rok": null,
+      "nazev": "Decameron Locis",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Downbelow – oficiální biografie a historie",
+      "publisher": "Downbelow",
+      "url": "https://downbelow.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik na podzim 1999 spojením skupin 45 a Webload, první koncert 19. 12. 1999, vývoj stylu a alba Roadside Traveler, Other World a Decameron Locis."
+    },
+    {
+      "id": "S2",
+      "title": "Downbelow – profil a historie",
+      "publisher": "NašePraha.cz",
+      "url": "https://www.nasepraha.cz/prijdte-zaparit-do-stounu-na-sunshine/",
+      "accessed_at": "2026-12-13",
+      "type": "press_band_history",
+      "notes": "Uvádí vznik z frýdecko-frýdlantských studentských kapel na podzim 1999, první festival 2001 a koncertní historii."
+    },
+    {
+      "id": "S3",
+      "title": "Sweetsen fest 008 – program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_festival_program",
+      "notes": "Uvádí Downbelow mezi účinkujícími Sweetsen festu 4.–5. 7. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
