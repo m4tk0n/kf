@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina vzniklá v roce 1988 z hudebníků spojených s kapelami Barbus a Krach. První koncert jejího předchůdce bez ustáleného názvu se odehrál v březnu 1988 v Drahovcích; pod názvem Lord Alex skupina poprvé vystoupila v srpnu 1988 ve VŠ klubu na Konventní ulici v Bratislavě. V říjnu 1989 hrála na festivalu Punk Eden v Praze. V první polovině roku 1990 se rozpadla. Fanzin In Flagranti č. 11 (1989) obsahuje dobovou koncertní recenzi Lord Alex; podle popisu digitalizovaného čísla recenze zmiňuje osmnáct odehraných skladeb, avšak neumožňuje určit konkrétní datum ani místo koncertu. Bubeník Mikko (Miro Šimboch) současně působil od ledna do léta 1989 v hardcore/metalové skupině Anestezia. První demo Dni a noci bylo podle informace kapely nahráno v září 1988, šestnáct dní po prvním koncertě pod názvem Lord Alex.",
+  "description": "Bratislavská punková skupina vzniklá v roce 1988 z hudebníků spojených s kapelami Barbus a Krach. První koncert jejího předchůdce bez ustáleného názvu se odehrál v březnu 1988 v Drahovcích; pod názvem Lord Alex skupina poprvé vystoupila v srpnu 1988 ve VŠ klubu na Konventní ulici v Bratislavě. V říjnu 1989 hrála na festivalu Punk Eden v Praze. V první polovině roku 1990 se rozpadla. Fanzin In Flagranti č. 11 (1989) obsahuje dobovou koncertní recenzi Lord Alex; podle popisu digitalizovaného čísla recenze zmiňuje osmnáct odehraných skladeb, avšak neumožňuje určit konkrétní datum ani místo koncertu. Bubeník Mikko (Miro Šimboch) současně působil od ledna do léta 1989 v hardcore/metalové skupině Anestezia. První demo Dni a noci bylo podle informace kapely nahráno v září 1988, šestnáct dní po prvním koncertě pod názvem Lord Alex. PUNKGEN uvádí Lord Alex v pátečním programu Punk Islandu V, 21.–22. 7. 2006, v Dobrohošti. Samotný program dokládá zařazení do line-upu, nikoli jistotu odehrání vystoupení.",
   "rok-od": 1988,
   "rok-do": 1990,
   "prvni koncert": "1988-03-xx",
@@ -176,6 +176,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní archiv uvádí Lord Alex jako účinkující na akci 25. 11. 2005 v KD Podlavice, Banská Bystrica."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "Punk Island V – program a line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "PUNKGEN uvádí Lord Alex v pátečním programu Punk Islandu V, 21.–22. 7. 2006, v Dobrohošti."
     }
   ],
   "field_verification": {
@@ -262,7 +271,8 @@
         "S3",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -315,7 +325,8 @@
         "S7",
         "S8",
         "S9",
-        "S4"
+        "S4",
+        "PI2006_PG"
       ]
     },
     "/diskografie/0/rok": {
