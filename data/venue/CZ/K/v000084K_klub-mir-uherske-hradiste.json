@@ -7,7 +7,7 @@
     "street": "náměstí Míru",
     "number": "765"
   },
-  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny. Další doložený koncert: 27. 9. 2024 v rámci Mosh & Pogo Tour 2024.",
+  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny. Další doložený koncert: 27. 9. 2024 v rámci Mosh & Pogo Tour 2024. Venue reference consolidated: the historical 2008 and 2024 events are linked to this canonical Klub Mír record.",
   "urls": {
     "facebook": null,
     "web": null
@@ -39,6 +39,24 @@
       "notes": "Uvádí, že N.V.Ú. a Streetmachine vystoupí 27. 9. 2024 v klubu Mír v Uherském Hradišti.",
       "accessed_at": "2026-12-13",
       "type": "event_listing"
+    },
+    {
+      "id": "S48",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-11",
+      "type": "concert_archive",
+      "notes": "Zdroj dokládá, že Klub Mír v Uherském Hradišti hostil akci Koncert Aqva Silentia – Klub Mír."
+    },
+    {
+      "id": "S49",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-09",
+      "type": "concert_archive",
+      "notes": "Zdroj dokládá, že Klub Mír v Uherském Hradišti hostil akci Houba, Vision Days, Načo Názov, Tryskáči, Bačkůrky z mechu – Mír."
     }
   ],
   "field_verification": {
@@ -79,7 +97,9 @@
       "source_ids": [
         "S45",
         "S46",
-        "S47"
+        "S47",
+        "S48",
+        "S49"
       ]
     },
     "/urls": {
@@ -122,7 +142,9 @@
       "source_ids": [
         "S45",
         "S46",
-        "S47"
+        "S47",
+        "S48",
+        "S49"
       ]
     },
     "/sources/2": {
@@ -171,6 +193,54 @@
       "verified": true,
       "source_ids": [
         "S47"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S49"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S49"
       ]
     }
   }
