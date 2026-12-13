@@ -7,7 +7,7 @@
     "street": "Na Zátiší",
     "number": "593"
   },
-  "description": "Festivalový areál a venkovní koncertní prostor v Nová Bystřice. Konání akce NB Foot Fest 2025 – Fotbalové hřiště Nová Bystřice na tomto místě je doloženo pořadatelskými a festivalovými zdroji.",
+  "description": "Festivalový areál a venkovní koncertní prostor v Nová Bystřice. Konání akce NB Foot Fest 2025 – Fotbalové hřiště Nová Bystřice na tomto místě je doloženo pořadatelskými a festivalovými zdroji. Areál opakovaně hostí benefiční hudební festival NB Foot Fest; doloženy jsou ročníky 2023, 2024 a 2025.",
   "urls": {
     "facebook": null,
     "web": null
@@ -30,6 +30,24 @@
       "accessed_at": "2026-12-13",
       "type": "festival_event_listing",
       "notes": "Potvrzuje datum, místo, čas a stejné účinkující; festival byl benefiční akcí na podporu APLA Jižní Čechy."
+    },
+    {
+      "id": "S3",
+      "title": "NB Foot Fest 2023",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/nb-foot-fest-2023",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_history",
+      "notes": "Dokládá, že fotbalové hřiště v Nové Bystřici hostilo festival NB Foot Fest 2023 dne 2023-08-19."
+    },
+    {
+      "id": "S4",
+      "title": "NB Foot Fest 2024",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/nb-foot-fest-2024",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_history",
+      "notes": "Dokládá, že fotbalové hřiště v Nové Bystřici hostilo festival NB Foot Fest 2024 dne 2024-08-24."
     }
   ],
   "field_verification": {
@@ -83,7 +101,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -102,7 +122,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -174,6 +196,102 @@
     "/sources/1/notes": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     }
   }
 }
