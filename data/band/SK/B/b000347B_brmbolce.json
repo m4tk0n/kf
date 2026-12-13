@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková kapela z Martina, založená v létě 2003. Bandzone uvádí demo Démol a alba Od podlahy na hrane (2011) a Asi sotva! (2017). V roce 2011 zveřejnila řadu skladeb a v roce 2017 vydala album Asi sotva!.",
+  "description": "Punkrocková kapela z Martina, založená v létě 2003. Bandzone uvádí demo Démol a alba Od podlahy na hrane (2011) a Asi sotva! (2017). V roce 2011 zveřejnila řadu skladeb a v roce 2017 vydala album Asi sotva!. Vystoupila také se Stopif a Antikoncepcí na akci Coffee Masacre v Brně 18. 9. 2026.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
@@ -53,6 +53,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí punkrockovou kapelu z Martina, založenou v létě 2003. Demo Démol a alba Od podlahy na hrane (2011) a Asi sotva! (2017); skladby z roku 2011 a 2017."
+    },
+    {
+      "id": "S3",
+      "title": "Coffee Masacre – line-up",
+      "publisher": "Vikendo.cz",
+      "url": "https://vikendo.cz/events/coffee-masacre",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí Brmbolce ze Slovenska jako účinkující společně se Stopif a Antikoncepcí na koncertě v Brně 18. 9. 2026."
     }
   ],
   "field_verification": {
@@ -93,7 +102,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -135,7 +145,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/urls/web": {
