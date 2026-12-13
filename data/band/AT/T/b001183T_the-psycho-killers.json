@@ -2,7 +2,7 @@
   "id": "b001183T",
   "name": "The Psycho Killers",
   "country": "AT",
-  "city": "Burgenland",
+  "city": null,
   "genres": [
     "punk rock"
   ],
@@ -96,11 +96,8 @@
       ]
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/genres": {
       "verified": true,
