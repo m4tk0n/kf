@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Vsetínská ska-punková kapela založená v létě 1999. Původně hrála melodický punk rock v tříčlenné sestavě; v roce 2006 rozšířila obsazení o dechovou sekci a posunula zvuk ke ska-punku. Později přidala akordeon, tubu a ukulele a také akustické punkové prvky. Oficiální historie uvádí téměř 200 koncertů do roku 2006 a pokračující koncertní činnost.",
+  "description": "Vsetínská ska-punková kapela založená v létě 1999. Původně hrála melodický punk rock v tříčlenné sestavě; v roce 2006 rozšířila obsazení o dechovou sekci a posunula zvuk ke ska-punku. Později přidala akordeon, tubu a ukulele a také akustické punkové prvky. Oficiální historie uvádí téměř 200 koncertů do roku 2006 a pokračující koncertní činnost. Vystoupil(a) na Klobuckém punkování 2024 ve Valašských Kloboukách dne 12. 10. 2024.",
   "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
@@ -77,6 +77,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_discography",
       "notes": "Oficiální diskografie uvádí alba Každý to vidí jinak (2002), Punk's not business (2003), Na druhou dobu (2008), Jedna scéna (2013) a Demo 2015."
+    },
+    {
+      "id": "S5",
+      "title": "Klobucké punkování 2024",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/klobucke-punkovani-2024/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv akce potvrzuje účast Vysoké Napětí na Klobuckém punkování 12. 10. 2024 ve Valašských Kloboukách."
     }
   ],
   "field_verification": {
@@ -119,7 +128,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -162,13 +172,62 @@
         "S57",
         "S59",
         "S60",
-        "S61"
+        "S61",
+        "S5"
       ]
     },
     "/urls/web": {
       "verified": true,
       "source_ids": [
         "S60"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
