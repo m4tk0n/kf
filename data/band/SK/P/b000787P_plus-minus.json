@@ -2,8 +2,9 @@
   "id": "b000787P",
   "name": "Plus Mínus",
   "genres": [
-    "punk",
     "punk rock",
+    "punk",
+    "pop punk",
     "hardcore punk"
   ],
   "country": "SK",
@@ -14,8 +15,8 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková kapela z Bratislavy, založená na přelomu let 1999 a 2000 bývalými členy Iné Kafe, bubeníkem Dodem a baskytaristou Wayem Pražencem. Ranou sestavu doplnili zpěvák Cibi a kytarista Robo Bob the Pop; kapela později prošla personálními změnami a krátkým obdobím neaktivity, v roce 2016 obnovila činnost. Debutové album 133 vyšlo v roce 2000, následovalo Workoholix (2001), Najvyšší čas (2006) a EP z roku 2010. Na koncertě Punkový Rej č. 3 v Havlíčkově Brodě je uvedena v programu 11. prosince 2004.",
-  "rok-od": 2000,
+  "description": "Slovenská punkrocková kapela založená koncem roku 1999. Vznikla kolem muzikantů Doda (bicí) a Waya (baskytara), bývalých členů Iné Kafe; původní sestavu doplnili zpěvák Cibi a kytarista Robo „Bob the Pop“. Po personálních změnách se hlavním zpěvákem stal Gza a Wayo přešel ke kytaře. Kapela se na čas přesunula do Prahy, později se vrátila na Slovensko. Po období neaktivity od roku 2013 obnovila činnost v roce 2016 singlem Nádej; v roce 2017 vydala singl 40 a pokračovala v koncertování. V roce 2024–2025 vydávala nové singly a koncertní záznam XXV Live. Diskografie zahrnuje 133 (2000), Workoholix (2002), When I Can't Sleep (2004), Unity split s Flippin Beans (2005), Najvyšší čas (2006), PM 2010 a další novější singly.",
+  "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -24,22 +25,67 @@
     {
       "rok": 2000,
       "nazev": "133",
-      "nosic": null
+      "nosic": "album"
     },
     {
-      "rok": 2001,
+      "rok": 2002,
       "nazev": "Workoholix",
-      "nosic": null
+      "nosic": "EP"
+    },
+    {
+      "rok": 2004,
+      "nazev": "When I Can't Sleep",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2005,
+      "nazev": "Unity split (w/ Flippin Beans)",
+      "nosic": "split CD"
     },
     {
       "rok": 2006,
       "nazev": "Najvyšší čas",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 2010,
-      "nazev": "Plus Mínus EP",
+      "nazev": "PM 2010",
       "nosic": "EP"
+    },
+    {
+      "rok": 2016,
+      "nazev": "Nádej",
+      "nosic": "single"
+    },
+    {
+      "rok": 2017,
+      "nazev": "40",
+      "nosic": "single"
+    },
+    {
+      "rok": 2024,
+      "nazev": "XXV Live",
+      "nosic": "live album"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Na pláž",
+      "nosic": "single"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Srdce a pot",
+      "nosic": "single"
+    },
+    {
+      "rok": 2026,
+      "nazev": "Miesta",
+      "nosic": "single"
+    },
+    {
+      "rok": 2026,
+      "nazev": "Hodnoty slobody",
+      "nosic": "single"
     }
   ],
   "sources": [
@@ -87,6 +133,42 @@
       "accessed_at": "2026-12-13",
       "type": "event_announcement",
       "notes": "Dobové oznámení uvádí Plus Mínus jako účinkující 11. 12. 2004 ve Vagonu v Havlíčkově Brodě."
+    },
+    {
+      "id": "S6",
+      "title": "Plus Mínus – profil, historie a diskografie",
+      "publisher": "CS Music",
+      "url": "https://www.csmusic.cz/skup-1133-plus-minus",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí slovenský původ, vznik koncem roku 1999, současnou sestavu, historické členy a diskografii 2000–2010."
+    },
+    {
+      "id": "S7",
+      "title": "Plus Mínus – diskografie a historie",
+      "publisher": "Písničky-akordy.cz",
+      "url": "https://pisnicky-akordy.cz/diskografie/plus-minus",
+      "accessed_at": "2026-12-13",
+      "type": "discography_and_band_history",
+      "notes": "Uvádí vznik v roce 2000, zakládající členy, personální změny, období neaktivity od 2013, návrat v 2016 a singl 40 (2017)."
+    },
+    {
+      "id": "S8",
+      "title": "Plus Mínus – oficiální YouTube kanál",
+      "publisher": "Plus Mínus",
+      "url": "https://www.youtube.com/@plusminus_punkrock",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_channel",
+      "notes": "Oficiální kanál uvádí nové singly Miesta a Hodnoty slobody, koncertní záznam XXV Live a novější repertoár."
+    },
+    {
+      "id": "S9",
+      "title": "Punkový Rej č. 3 – archiv koncertů 2004",
+      "publisher": "Punk Floid",
+      "url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Retrospektivní archiv potvrzuje Plus Mínus (SK) v line-upu 11. 12. 2004 ve Vagonu v Havlíčkově Brodě."
     }
   ],
   "field_verification": {
@@ -101,7 +183,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/genres": {
@@ -111,7 +197,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/country": {
@@ -121,7 +211,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/city": {
@@ -131,7 +225,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/urls": {
@@ -155,7 +253,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/urls/facebook": {
@@ -173,7 +275,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -183,7 +289,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/rok-do": {
@@ -209,7 +319,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/0/rok": {
@@ -219,7 +333,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/0/nazev": {
@@ -229,17 +347,25 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/0/nosic": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1",
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/1/rok": {
@@ -249,7 +375,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/1/nazev": {
@@ -259,17 +389,25 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/1/nosic": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1",
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/2/rok": {
@@ -279,7 +417,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/2/nazev": {
@@ -289,17 +431,25 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/2/nosic": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1",
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/3/rok": {
@@ -309,7 +459,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/3/nazev": {
@@ -319,7 +473,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/3/nosic": {
@@ -329,7 +487,11 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     },
     "/sources": {
@@ -339,7 +501,389 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/11/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/12/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/12/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    "/diskografie/12/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
       ]
     }
   }
