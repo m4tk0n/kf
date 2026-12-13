@@ -16,7 +16,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká ska-punková a reggae kapela z Prahy, která se formovala v letech 1994–1996. Původně měla hrát hardcore punk, ale pod vlivem amerických ska-punkových skupin brzy přibrala dechovou sekci a stala se jednou z prvních českých kapel zaměřených na ska punk. Od roku 1998 začala pravidelně koncertovat po klubech. Debut Fugison Party vyšel v roce 2000, následovaly ...Last Food?! (2002), Mangustrap (2004), Urban Menu (2006), Feng Shui (2008), Wasting Time (2011), Strange Love (2015) a Viva la Revolution (2020).",
+  "description": "Česká ska-punková a reggae kapela z Prahy, která se formovala v letech 1994–1996. Původně měla hrát hardcore punk, ale pod vlivem amerických ska-punkových skupin brzy přibrala dechovou sekci a stala se jednou z prvních českých kapel zaměřených na ska punk. Od roku 1998 začala pravidelně koncertovat po klubech. Debut Fugison Party vyšel v roce 2000, následovaly ...Last Food?! (2002), Mangustrap (2004), Urban Menu (2006), Feng Shui (2008), Wasting Time (2011), Strange Love (2015) a Viva la Revolution (2020). Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
   "rok-od": 1994,
   "rok-do": null,
   "prvni koncert": null,
@@ -91,6 +91,15 @@
       "accessed_at": "2026-12-13",
       "type": "event_announcement",
       "notes": "Uvádí Fast Food mezi účinkujícími 20.–21. 6. 2008 v Martině; lineup je zkráceně uveden jako FAST FOOD."
+    },
+    {
+      "id": "S4",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Finální festivalový archiv uvádí účast Fast Food Orchestra na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
     }
   ],
   "field_verification": {
@@ -161,7 +170,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -201,7 +211,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/diskografie/0/rok": {
@@ -394,6 +405,54 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
