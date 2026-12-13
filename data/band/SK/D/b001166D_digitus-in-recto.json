@@ -1,0 +1,213 @@
+{
+  "id": "b001166D",
+  "name": "Digitus In Recto",
+  "country": "SK",
+  "city": null,
+  "genres": [
+    "crossover",
+    "nu metal",
+    "nu rock",
+    "punk"
+  ],
+  "rok_od": 1996,
+  "prvni koncert": null,
+  "rok-do": null,
+  "urls": {
+    "web": "https://www.digitusinrecto.sk",
+    "bandzone": "https://bandzone.cz/digitusinrecto",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská crossoverová kapela Digitus In Recto, která kombinovala nu-metal, nu-rock, punk a další metalové i elektronické vlivy. Prameny se rozcházejí v určení domovského města: dobová zpráva Metalopolis z roku 2002 označuje kapelu za martinskou, zatímco pozdější profil Bandzone ji uvádí jako bratislavskou; místo proto zůstává nevyřešené. Kapela se na scéně pohybovala přibližně od let 1994–1997 (Bandzone uvádí vznik 1994, Metalopolis 1996–1997). Vydala album Switch!!! (2003) a nahrávku Fresh Trash; v roce 2002 je doložena také kazeta This Is Mandarincore!!!. Dobový program Punk Islandu V uvádí Digitus In Recto mezi účinkujícími v Dobrohošti v červenci 2006.",
+  "diskografie": [
+    {
+      "title": "This Is Mandarincore!!!",
+      "year": 2002,
+      "type": "demo"
+    },
+    {
+      "title": "Switch!!!",
+      "year": 2003,
+      "type": "album"
+    },
+    {
+      "title": "Fresh Trash",
+      "year": null,
+      "type": "album"
+    }
+  ],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Digitus In Recto – Switch!!!",
+      "publisher": "Metalopolis",
+      "url": "https://www.metalopolis.net/articles/1208/DIGITUS-IN-RECTO-Switch%21%21%21/Radalf%20%7C%20Metalopolis",
+      "accessed_at": "2026-12-13",
+      "type": "album_review",
+      "notes": "Dobová recenze potvrzuje slovenský původ, působení od roku 1996–1997, nu-metal s punkovými vlivy a album Switch!!!."
+    },
+    {
+      "id": "S2",
+      "title": "Digitus In Recto – profil a biografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/digitusinrecto",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Bratislavu, vznik v roce 1994, crossoverový styl kombinující metal, punk, elektroniku a pop, alba Switch!!! a Fresh Trash."
+    },
+    {
+      "id": "S3",
+      "title": "Digitus In Recto – Switch!!!",
+      "publisher": "Musicserver",
+      "url": "https://www.musicserver.cz/clanek/6335/digitus-in-recto-switch",
+      "accessed_at": "2026-12-13",
+      "type": "album_review",
+      "notes": "Potvrzuje slovenský původ, crossover/nu-rock/nu-metal a prolínání metalu, punku, hardcore a elektroniky."
+    },
+    {
+      "id": "S4",
+      "title": "Digitus In Recto – This Is Mandarincore!!!",
+      "publisher": "Rock Music Shop",
+      "url": "https://rockmusicshop.eu/index.php?kat=7&podkat=75",
+      "accessed_at": "2026-12-13",
+      "type": "discography_listing",
+      "notes": "Katalog uvádí kazetu This Is Mandarincore!!! z roku 2002."
+    },
+    {
+      "id": "S5",
+      "title": "Punk Island V – program a line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu V uvádí Digitus In Recto v pátečním programu 21.–22. 7. 2006 v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok_od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
