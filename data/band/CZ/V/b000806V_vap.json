@@ -1,0 +1,200 @@
+{
+  "id": "b000806V",
+  "name": "V.A.P.",
+  "genres": [
+    "punk",
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/vap",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punk-hardcoreová kapela V.A.P. Doložena je koncertní činnost a vlastní skladby Křič, Bojovat neznamená válčit, Zpráva komu?, Smysl života, Nečekej a Čí je to válka. V únoru 2023 vydala sedmipalcové EP V.A.P. se skladbami Křič a Láska; na skladbě Láska hostoval Mark Pickstone z britských kapel Conflict a Schwartzeneggar. V dostupných pramenech zatím není spolehlivě doložen rok založení ani kompletní sestava. Na Underground Festu V v Martině vystoupila v červnu 2008.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2023,
+      "nazev": "V.A.P.",
+      "nosic": "7-inch EP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "V.A.P. – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/vap?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Prahu, punk-hardcoreový žánr, skladby a historii projektu."
+    },
+    {
+      "id": "S2",
+      "title": "V.A.P. – vydání EP",
+      "publisher": "Knockout Booking & Records",
+      "url": "https://knockout-booking.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "label_release_announcement",
+      "notes": "Oznámení z roku 2023 uvádí nové 7-inch EP V.A.P. se skladbami Křič a Láska a hostování Marka Pickstona."
+    },
+    {
+      "id": "S3",
+      "title": "UNDERGROUND fest V – lineup",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Uvádí VAP mezi účinkujícími 20.–21. 6. 2008 v Martině."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
