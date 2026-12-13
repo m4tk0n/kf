@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovinská grindcore/punková kapela Sodn Dan ze Železniků. V dobových a retrospektivních zdrojích se objevuje také zápis Sodn'dan nebo Sodn`Dan. Kapela byla aktivní nejpozději od roku 2000; v roce 2001 vydala split kazetu s kapelou Aktivna Propaganda a v roce 2002 split LP s chorvatskou skupinou Bolesno Grinje. Její skladby se objevily také ve slovinském dokumentu Odpadki druge generacije: Po stopinjah nekega punka (2016), v němž jsou použity nahrávky Petek 13. a Letalski miting (obě původně z roku 2003). Report Új Szó zmiňuje Sodn Dan mezi kapelami, jejichž fanoušci tvořili sobotní publikum Punk Islandu I v červenci 2002; neuvádí však úplný časový rozpis ani výslovné potvrzení odehraného setu.",
+  "description": "Slovinská grindcore/punková kapela Sodn Dan ze Železniků. V dobových a retrospektivních zdrojích se objevuje také zápis Sodn'dan nebo Sodn`Dan. Kapela byla aktivní nejpozději od roku 2000; v roce 2001 vydala split kazetu s kapelou Aktivna Propaganda a v roce 2002 split LP s chorvatskou skupinou Bolesno Grinje. Její skladby se objevily také ve slovinském dokumentu Odpadki druge generacije: Po stopinjah nekega punka (2016), v němž jsou použity nahrávky Petek 13. a Letalski miting (obě původně z roku 2003). Report Új Szó zmiňuje Sodn Dan mezi kapelami, jejichž fanoušci tvořili sobotní publikum Punk Islandu I v červenci 2002; neuvádí však úplný časový rozpis ani výslovné potvrzení odehraného setu. Další dobové a archivní prameny dokládají koncertní činnost nejpozději v letech 2001–2002, stejnojmenné album z roku 2002 a split LP s Bolesno Grinje vydané v roce 2003.",
   "diskografie": [
     {
       "title": "Sodn Dan / Aktivna Propaganda",
@@ -74,6 +74,60 @@
       "accessed_at": "2026-12-13",
       "type": "festival_archive",
       "notes": "Archiv festivalu Krawal uvádí Sodn Dan (Železniki) v line-upu ročníku 2000."
+    },
+    {
+      "id": "S2_2",
+      "title": "Koncertní přehled – Sodn dan v Kranji",
+      "publisher": "Gorenjski glas",
+      "url": "https://arhiv.gorenjskiglas.si/digitar/16298754_2002_57_L.pdf#page=23",
+      "accessed_at": "2026-12-13",
+      "type": "regional_press_concert_listing",
+      "notes": "Dobový regionální tisk z července 2002 uvádí Sodn dan (Železniki) v koncertním programu a označuje hudební kontext crust."
+    },
+    {
+      "id": "S3_2",
+      "title": "Sodn Dan – album a diskografie",
+      "publisher": "Punk 'O' Jama",
+      "url": "https://punkojama.blogspot.com/2009/",
+      "accessed_at": "2026-12-13",
+      "type": "discography_archive",
+      "notes": "Uvádí album Sodn dan z roku 2002, původ kapely v Železnikách ve Slovinsku, grind/hardcore styl a split LP s Bolesno Grinje."
+    },
+    {
+      "id": "S4_2",
+      "title": "Sodn Dan / Aktivna Propaganda – split tape",
+      "publisher": "Punk 'O' Jama",
+      "url": "https://punkojama.blogspot.com/2021/",
+      "accessed_at": "2026-12-13",
+      "type": "discography_archive",
+      "notes": "Popisuje split kazetu obou slovinských kapel z roku 2001 a žánrové zařazení grindcore/anarcho-punk."
+    },
+    {
+      "id": "S5_2",
+      "title": "Krawal 2002 – program",
+      "publisher": "KD ROV",
+      "url": "https://www.rov-drustvo.si/2002/07/12/krawal-2002/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program festivalu Krawal 2002 uvádí Sodn Dan mezi vystupujícími kapelami v Železnikách."
+    },
+    {
+      "id": "S6",
+      "title": "Bolesno Grinje / Sodn Dan – split LP 2003",
+      "publisher": "Slovenski Punk Rock Portal",
+      "url": "https://sprp.bandcamp.com/album/vinyl-albums",
+      "accessed_at": "2026-12-13",
+      "type": "discography_archive",
+      "notes": "Uvádí split LP Bolesno Grinje / Sodn Dan z roku 2003 a kompletní tracklist."
+    },
+    {
+      "id": "S7",
+      "title": "Sodn dan v Kranji – koncertní oznámení",
+      "publisher": "Gorenjski glas",
+      "url": "https://arhiv.gorenjskiglas.si/digitar/16298754_2001_31_L.pdf#page=26",
+      "accessed_at": "2026-12-13",
+      "type": "regional_press_concert_listing",
+      "notes": "Regionální tisk v dubnu 2001 uvádí Sodn dan (Železniki) v koncertním programu v Kranji."
     }
   ],
   "field_verification": {
@@ -145,7 +199,13 @@
         "S3",
         "S4",
         "S5",
-        "PI2002_UJSZO"
+        "PI2002_UJSZO",
+        "S2_2",
+        "S3_2",
+        "S4_2",
+        "S5_2",
+        "S6",
+        "S7"
       ]
     },
     "/diskografie": {
@@ -166,7 +226,13 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S2_2",
+        "S3_2",
+        "S4_2",
+        "S5_2",
+        "S6",
+        "S7"
       ]
     },
     "/diskografie/0": {
@@ -409,6 +475,198 @@
     },
     "/rok-do": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/notes": {
+      "verified": true,
       "source_ids": []
     }
   },
