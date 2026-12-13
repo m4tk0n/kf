@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Interpret uvedený v oficiálním programu Keltské noci 2026; země původu je převzata z označení v GoOut, pokud je uvedena. Město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny.",
+  "description": "Interpret uvedený v oficiálním programu Keltské noci 2026; země původu je převzata z označení v GoOut, pokud je uvedena. Město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny. Účinkoval na koncertu N.V.Ú. + Streetmachine + Záviš v Alternativním klubu Tyjátr ve Svitavách dne 31. 3. 2023.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +35,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_listing",
       "notes": "13.–16. 8. 2026, Skiareál Šachty, Lyžařská 379; seznam 23 účinkujících včetně Degradace."
+    },
+    {
+      "id": "S3",
+      "title": "Zpravodaj města Svitavy – březen 2023",
+      "publisher": "Město Svitavy",
+      "url": "https://www.svitavy.cz/sites/default/files/zpravodaje/2023-03.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_event_program",
+      "notes": "Městský program dokládá účast Záviš na koncertu v Tyjátru ve Svitavách 31. 3. 2023."
     }
   ],
   "field_verification": {
@@ -87,7 +96,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -116,7 +126,11 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -173,6 +187,54 @@
     "/sources/1/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     }
   }
 }
