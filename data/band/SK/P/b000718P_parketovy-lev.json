@@ -1,31 +1,117 @@
 {
   "id": "b000718P",
   "name": "Parketový lev",
-  "genres": [],
+  "genres": [
+    "rock",
+    "rock'n'roll"
+  ],
   "country": "SK",
-  "city": null,
+  "city": "Bratislava",
   "urls": {
-    "web": null,
-    "bandzone": null,
+    "web": "https://bandzone.cz/parketovylev",
+    "bandzone": "https://bandzone.cz/parketovylev",
     "facebook": null,
     "spotify": null
   },
-  "description": "Interpret uvedený v programu festivalu Punkáči deťom 2023 v Opatovcích. Další identifikační údaje nejsou v použitých festivalových soupisech doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
+  "description": "Slovenská rock'n'rollová kapela z Bratislavy, založená bratry Jánem a Jakubem Hrčkovými, známými z kapel Kaktus, Ramones Bratislava a Sveťo Korbeľ & Personál. Vznikla na základech jejich akustického projektu Bratia Hrčkovci a navazuje na domácí rokenrolovou tradici. Rytmickou sekci doplnili bubeník Alex Oplt a baskytarista Michal Barč. První stejnojmenné album Parketový lev vyšlo v roce 2020, následovaly singly Neodchádzaj a V meste čiernych vrán (2022) a řada singlů v roce 2024 včetně Žuvačka, Z Mexika, Som mimo, Milosť, Toxická obeť, Zubaté slnko, Už svietia nám a Jedovatá fólia. Na Punkáči deťom 2022 vystoupila v Trenčíně.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2020,
+      "nazev": "Parketový lev",
+      "nosic": "album"
+    },
+    {
+      "rok": 2022,
+      "nazev": "Neodchádzaj",
+      "nosic": "single"
+    },
+    {
+      "rok": 2022,
+      "nazev": "V meste čiernych vrán",
+      "nosic": "single"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Žuvačka",
+      "nosic": "single"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Z Mexika",
+      "nosic": "single"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Som mimo",
+      "nosic": "single"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Milosť",
+      "nosic": "single"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Toxická obeť",
+      "nosic": "single"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Zubaté slnko",
+      "nosic": "single"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Už svietia nám",
+      "nosic": "single"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Jedovatá fólia",
+      "nosic": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
-      "title": "Punkáči deťom 2023 – archiv akce",
-      "publisher": "Darkzin.cz",
-      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/punkaci-detom-2023/",
-      "accessed_at": "2026-12-12",
-      "type": "festival_lineup_archive",
-      "notes": "Archiv festivalu uvádí interpreta mezi účinkujícími 23.–26. 8. 2023 v kempu Rybníky, Opatovce."
+      "title": "Parketový lev – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/sk/parketovy-lev/pzokdgg/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí bratislavský underground, bratry Jána a Jakuba Hrčkových, další členy a rock'n'rollový styl."
+    },
+    {
+      "id": "S2",
+      "title": "Parketový lev – profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/parketovylev",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí album Parketový lev (2020), singly z let 2022 a 2024 a sestavu."
+    },
+    {
+      "id": "S3",
+      "title": "Parketový lev – koncertní profil",
+      "publisher": "GoOut",
+      "url": "https://goout.net/sk/parketovy-lev/pzokdgg/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_profile",
+      "notes": "Potvrzuje původ v Bratislavě a hudební styl rock/rock'n'roll."
+    },
+    {
+      "id": "S4",
+      "title": "Punkáči deťom 2022 – oficiální lineup",
+      "publisher": "Inviton",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Uvádí Parketový lev mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
     }
   ],
   "field_verification": {
@@ -36,34 +122,65 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -82,22 +199,40 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -106,6 +241,303 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
   }
 }
