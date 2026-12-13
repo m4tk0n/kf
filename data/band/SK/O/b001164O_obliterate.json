@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": "https://obliterate.bandcamp.com/"
   },
-  "description": "Slovenská grindcorová a deathmetalová kapela z Košic, založená v roce 1992. Dobové a pozdější profily ji řadí k death metalu, grindcoru a hardcoru. Nahrávky zahrnují demo Prices of Superior Life (1993), Blindness (1995), album The Feelings (2000), Tangled Ways (2003), Something Wrong (2009) a Superboring (2012); pozdější vydání zahrnují singl Instanity (2023) a další nahrávky publikované v letech 2024–2025. Sestava se v průběhu let měnila; zdroje dokládají mimo jiné Tomáše Macáka, Tomáše Červeňáka, Marcela Malegu, Martina Martončíka a Marka Štromayera v období kolem alba Tangled Ways, zatímco novější sestavu tvoří Ivan Babilonský, Ján Ragančík, Matúš Špak a Gabriel Kunay. Kapela je uvedena v dobovém programu Punk Islandu IV v Dobrohošti (22.–23. 7. 2005); samotný program nepotvrzuje, že vystoupení skutečně proběhlo. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN.",
+  "description": "Slovenská grindcorová a deathmetalová kapela z Košic, založená v roce 1992. Dobové a pozdější profily ji řadí k death metalu, grindcoru a hardcoru. Nahrávky zahrnují demo Prices of Superior Life (1993), Blindness (1995), album The Feelings (2000), Tangled Ways (2003), Something Wrong (2009) a Superboring (2012); pozdější vydání zahrnují singl Instanity (2023) a další nahrávky publikované v letech 2024–2025. Sestava se v průběhu let měnila; zdroje dokládají mimo jiné Tomáše Macáka, Tomáše Červeňáka, Marcela Malegu, Martina Martončíka a Marka Štromayera v období kolem alba Tangled Ways, zatímco novější sestavu tvoří Ivan Babilonský, Ján Ragančík, Matúš Špak a Gabriel Kunay. Kapela je uvedena v dobovém programu Punk Islandu IV v Dobrohošti (22.–23. 7. 2005); samotný program nepotvrzuje, že vystoupení skutečně proběhlo. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy.",
   "rok-od": 1992,
   "rok-do": null,
   "prvni koncert": null,
@@ -120,6 +120,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Ročníkový přehled PUNKGEN uvádí kapelu v pátečním nebo sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Přesný den vystoupení je v tomto záznamu znám pouze tam, kde jej uvádí samostatný denní program."
+    },
+    {
+      "id": "PI2005_PP",
+      "title": "Punk Island – dobový program 2005",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=525",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový program uvádí Obliterate (SK) mezi účinkujícími Punk Islandu 22.–23. 7. 2005."
     }
   ],
   "field_verification": {
@@ -200,7 +209,8 @@
         "S4",
         "S5",
         "S6",
-        "PI2005_PG"
+        "PI2005_PG",
+        "PI2005_PP"
       ]
     },
     "/rok-od": {
@@ -350,7 +360,14 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "PI2005_PG"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "PI2005_PG",
+        "PI2005_PP"
       ]
     },
     "/sources/0": {
@@ -574,6 +591,38 @@
       "source_ids": []
     },
     "/sources/6/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/notes": {
       "verified": true,
       "source_ids": []
     }
