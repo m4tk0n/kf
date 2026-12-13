@@ -1,12 +1,14 @@
 {
   "id": "b000716P",
   "name": "Problems!",
-  "genres": [],
+  "genres": [
+    "punk"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Strakonice",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/incidentpunk",
     "facebook": null,
     "spotify": null
   },
@@ -26,6 +28,24 @@
       "accessed_at": "2026-12-12",
       "type": "event_report",
       "notes": "Report uvádí kapelu jako účinkující na Cidre Punk Fest vol. 5 dne 16. 7. 2022."
+    },
+    {
+      "id": "S2",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Archiv uvádí PROBLEMS! mezi účinkujícími koncertu !V.V.Ú. v Plzni 3. 10. 2025 společně s Jednotou Kolín."
+    },
+    {
+      "id": "S3",
+      "title": "Problems! – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/incidentpunk",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Strakonice a punkové zaměření."
     }
   ],
   "field_verification": {
@@ -40,8 +60,10 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/country": {
       "verified": true,
@@ -50,20 +72,26 @@
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/urls/web": {
       "verified": false,
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -76,7 +104,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -106,7 +135,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     }
   }
