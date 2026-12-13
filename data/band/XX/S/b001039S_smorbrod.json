@@ -1,0 +1,127 @@
+{
+  "id": "b001039S",
+  "name": "Smörbröd",
+  "genres": [
+    "folk"
+  ],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Mnohohlavá hudební kapela využívající množství bubnů, perkusí, chrastítek, tři hlasy, beatbox a brumli. Její vystoupení na akci Mladé kapely 2023 v Brně-Vinohradech dne 24. 6. 2023 uvádí pořadatelský program.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mladé kapely 2023 – line-up",
+      "publisher": "AtlasČeska",
+      "url": "https://www.atlasceska.cz/kalendar-akci/mlade-kapely-2023-brno-133051",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Line-up akce v Brně-Vinohradech 24. 6. 2023 uvádí Babylon, Worn Out Jacket, Morwëna, Rumasku, Smörbröd, Víčko, Stopif a Koupím si kulomet."
+    },
+    {
+      "id": "S2",
+      "title": "Smörbröd – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/smorbrod/pzaccng/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Popisuje nástrojové obsazení a řadí kapelu k lidové hudbě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
