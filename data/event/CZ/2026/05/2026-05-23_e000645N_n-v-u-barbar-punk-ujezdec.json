@@ -20,6 +20,15 @@
       "accessed_at": "2026-12-13",
       "type": "municipal_event_listing",
       "notes": "Městský informační portál uvádí datum 23. 5. 2026, místo Dobré místo Újezdec, oba účinkující N.V.Ú. a Barbar Punk a začátek ve 20:00."
+    },
+    {
+      "id": "S2",
+      "title": "Barbar Punk – oficiální archiv koncertů",
+      "publisher": "Barbar Punk",
+      "url": "https://www.barbarpunk.com/koncerty.htm",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv kapely uvádí 23. 5. 2026 koncert s N.V.Ú. v Újezdci na Dobrým Místě; jde o druhý nezávislý pořadatelský/účinkující zdroj k oznámenému termínu."
     }
   ],
   "date_claims": [
@@ -41,19 +50,22 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
@@ -65,31 +77,36 @@
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -99,7 +116,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims": {
@@ -196,6 +214,54 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
