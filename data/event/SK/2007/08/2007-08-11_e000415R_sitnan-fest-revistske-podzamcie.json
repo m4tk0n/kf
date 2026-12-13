@@ -7,17 +7,18 @@
   "city": "Revištské Podzámčie",
   "venue_id": null,
   "band_ids": [
-    "b000164H",
-    "b000270S",
-    "b000209K",
-    "b000293C",
-    "b000290S",
-    "b000198E",
-    "b000295H",
     "b000048S",
+    "b000164H",
+    "b000198E",
+    "b000209K",
     "b000212N",
+    "b000252P",
+    "b000270S",
+    "b000290S",
+    "b000293C",
+    "b000295H",
     "b000306J",
-    "b000252P"
+    "b001123Z"
   ],
   "tour_id": null,
   "sources": [
@@ -28,7 +29,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2007",
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
-      "notes": "Ročníkový přehled uvádí 13. 8. 2007 Revištské Podzámčie a lineup Konflikt, Volant (CZ), Editor, Hasiaci prístroj, Hospital bukra, ŠHT, Sitňan, Cenzúra, Spray, Nekultúra, Jediná možnosť, Prípad pre Samantu a ZNT."
+      "notes": "Ročníkový přehled uvádí 13. 8. 2007 Revištské Podzámčie a lineup Konflikt, Volant (CZ), Editor, Hasiaci prístroj, Hospital bukra, ŠHT, Sitňan, Cenzúra, Spray, Nekultúra, Jediná možnosť, Prípad pre Samantu a ZNT. ZNT je nyní propojeno s profilem b001123Z; konkrétní účast vychází z archivního line-upu."
     },
     {
       "id": "S2",
@@ -100,7 +101,7 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2"
