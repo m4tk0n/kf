@@ -7,7 +7,7 @@
     "street": "Fügnerova",
     "number": "595/1"
   },
-  "description": "Hudební klub Barrák Music Club v Ostravě, Fügnerova 595/1. Místo konání koncertů Degradace včetně výročního koncertu 25 let kapely dne 26. 12. 2024.",
+  "description": "Hudební klub Barrák Music Club v Ostravě, Fügnerova 595/1. Místo konání koncertů Degradace včetně výročního koncertu 25 let kapely dne 26. 12. 2024. Oficiální archiv klubu potvrzuje koncert The Casualties, Rumkicks, N.V.Ú. a Ostrov P dne 11. 11. 2023.",
   "urls": {
     "facebook": null,
     "web": "https://www.barrak-club.cz/"
@@ -30,20 +30,142 @@
       "accessed_at": "2026-12-12",
       "type": "official_venue_page",
       "notes": "Oficiální stránka klubu pro rok 2013 potvrzuje název BARRÁK MUSIC CLUB a adresu Fügnerova 595/1, 702 00 Ostrava."
+    },
+    {
+      "id": "S3",
+      "title": "Historie 2023 – Barrák Music Club",
+      "publisher": "Barrák Music Club",
+      "url": "https://www.barrak-club.cz/cz/historie/2023",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_history",
+      "notes": "Oficiální historie klubu uvádí 11. 11. 2023 koncert The Casualties, Rumkicks, N.V.Ú. a Ostrov P od 19:00."
     }
   ],
   "field_verification": {
-    "/id": {"verified": true, "source_ids": []},
-    "/name": {"verified": true, "source_ids": ["S3", "S4"]},
-    "/country": {"verified": true, "source_ids": ["S3", "S4"]},
-    "/city": {"verified": true, "source_ids": ["S3", "S4"]},
-    "/address": {"verified": true, "source_ids": ["S3", "S4"]},
-    "/description": {"verified": true, "source_ids": ["S3", "S4"]},
-    "/urls": {"verified": true, "source_ids": ["S3"]},
-    "/address/street": {"verified": true, "source_ids": ["S3", "S4"]},
-    "/address/number": {"verified": true, "source_ids": ["S3", "S4"]},
-    "/urls/facebook": {"verified": false, "source_ids": []},
-    "/urls/web": {"verified": true, "source_ids": ["S3"]},
-    "/sources": {"verified": true, "source_ids": ["S3", "S4"]}
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4",
+        "S3"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
   }
 }
