@@ -28,6 +28,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_biography",
       "notes": "Oficiální biografie uvádí australského frontmana Sama Coopera, Celtic punkový styl a koncertní činnost na evropských festivalech."
+    },
+    {
+      "id": "S2",
+      "title": "Fest Pod Parou 2024 – line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/fest-pod-parou-2024",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Festivalový line-up v Trutnově 25.–27. 7. 2024 uvádí The Cloverhearts mezi účinkujícími společně s N.V.Ú. a dalšími punkovými a hardcore kapelami."
     }
   ],
   "field_verification": {
@@ -84,7 +93,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -116,7 +126,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     }
   }
