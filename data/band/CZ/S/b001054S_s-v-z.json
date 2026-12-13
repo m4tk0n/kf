@@ -1,0 +1,135 @@
+{
+  "id": "b001054S",
+  "name": "S.V.Z.",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Klatovy",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/svz",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Klatov. Archiv Plzeňské hudby uvádí její společná vystoupení s N.V.Ú., Bijolitem, Pilsner Oiquell, S.A.S., Spivo 26 a Tenkej led v roce 2010.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "N.V.Ú. – koncertní archiv 2010–2014",
+      "publisher": "Plzeňská hudba",
+      "url": "https://www.plzenskahudba.cz/kapely.php?detail=546",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv N.V.Ú. uvádí 18. 9. 2010 koncert v Neznašovech s Bijolitem, Pilsner Oiquell, S.A.S., S.V.Z., Spivo 26 a Tenkej led; 27. 11. 2010 koncert v Přehýšově s Glejtem, Pilsner Oiquell, S.A.S., UHO 13 a Vision Days; další profily kapel uvádějí samostatné koncertní historie."
+    },
+    {
+      "id": "S2",
+      "title": "S.V.Z. – profil kapely",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=326",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_concert_archive",
+      "notes": "Uvádí punk, Klatovy a koncertní záznamy z roku 2010."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
