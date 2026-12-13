@@ -1,0 +1,137 @@
+{
+  "id": "b000975Z",
+  "name": "Zupper",
+  "genres": [
+    "garage punk",
+    "garage rock",
+    "grunge"
+  ],
+  "country": "CZ",
+  "city": "Letohrad",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/zupper",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela z Letohradu hrající směs punku, garage rocku, grunge, noise a českého undergroundu. Její účast na Kostlivec festu v Kostelci nad Orlicí 23. 5. 2026 je uvedena v koncertním archivu P.U.M., který na stejnou akci řadí také !V.V.Ú. a další účinkující.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "P.U.M. – koncertní archiv 2026",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pum?at=gig&gy=2026",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí Kostlivec fest v Kostelci nad Orlicí 23. 5. 2026 a jmenuje Zupper mezi účinkujícími společně s !V.V.Ú., Bez Šance, Antikorozní základ, Klika vod hajzlu, Takhle Vole a Víčko."
+    },
+    {
+      "id": "S2",
+      "title": "Zupper – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zupper?at=info&vc=2",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil uvádí Letohrad a charakterizuje hudbu Zupper jako mix punku, garage rocku, grunge, noise a českého undergroundu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
