@@ -1,0 +1,167 @@
+{
+  "id": "b000581O",
+  "name": "Ondra Fencl",
+  "genres": [
+    "folk rock",
+    "rock",
+    "acoustic"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Český hudebník, zpěvák, kytarista a klávesista Ondřej „Ondra“ Fencl vystupuje také sólově. Je frontmanem folk-rockové skupiny Hromosvod, kapelníkem a klávesistou 5P Luboše Pospíšila a působil také ve skupině Schodiště. V sólovém programu na Keltské noci 2026 představil autorské písně Hromosvodu i široký repertoár převzatých skladeb. Tento záznam zachycuje jeho samostatné koncertní vystupování, nikoli profil Hromosvodu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ondra Fencl – profil sólového vystoupení",
+      "publisher": "Keltská noc",
+      "url": "https://www.keltskanoc.cz/kapely/ondra-fencl",
+      "accessed_at": "2026-12-13",
+      "type": "festival_artist_profile",
+      "notes": "Uvádí jeho sólový program, vazby na Hromosvod, Schodiště a Luboše Pospíšila."
+    },
+    {
+      "id": "S2",
+      "title": "Ondřej Fencl – biografie",
+      "publisher": "Hromosvod",
+      "url": "https://www.hromosvod.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_musician_biography",
+      "notes": "Oficiální web Hromosvodu a Ondřeje Fencla."
+    },
+    {
+      "id": "S3",
+      "title": "Ondřej Fencl – biografie a projekty",
+      "publisher": "Poetický večer",
+      "url": "https://poetickyvecer.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "artist_biography",
+      "notes": "Uvádí Fencla jako hudebníka a kapelníka Hromosvodu, 5P a dalších projektů."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
