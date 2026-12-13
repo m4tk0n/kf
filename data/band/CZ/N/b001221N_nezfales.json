@@ -3,7 +3,8 @@
   "name": "Nežfaleš",
   "genres": [
     "punk rock",
-    "rock'n'roll"
+    "rock'n'roll",
+    "punk'n'roll"
   ],
   "country": "CZ",
   "city": "Praha",
@@ -13,13 +14,23 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punkrocková kapela, která vznikla v létě 2002 v Modřanech. U jejího počátku stáli zpěvák Radek Šedivý a kytarista Pavel Kolínský. První koncert se uskutečnil 13. 12. 2002 v sále Řevnického Grandhotelu. Kapela kombinuje melodický punkrock s rock’n’rollovou přímočarostí a českými texty. Po pauze v letech 2015–2016 obnovila koncertní činnost v roce 2017. Kapela vystoupila sobotní 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
+  "description": "Pražská punkrocková kapela, která vznikla v létě 2002 v Modřanech. U jejího počátku stáli zpěvák Radek Šedivý a kytarista Pavel Kolínský. První koncert se uskutečnil 13. 12. 2002 v sále Řevnického Grandhotelu. Kapela kombinuje melodický punk rock s rock’n’rollovou přímočarostí a českými texty. Současnou sestavu tvoří Radek Šedivý (zpěv), Kráťa (kytara), Moucha (baskytara) a Petr Malý (bicí). Po pauze v letech 2015–2016 obnovila koncertní činnost v roce 2017.",
   "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": "2002-12-13",
   "email": null,
   "url_logo": null,
   "diskografie": [
+    {
+      "rok": 2003,
+      "nazev": "Pozor na uchy!",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Prosek live",
+      "nosic": "živé album"
+    },
     {
       "rok": 2005,
       "nazev": "…Jak za války",
@@ -36,6 +47,11 @@
       "nosic": "album"
     },
     {
+      "rok": 2009,
+      "nazev": "Podtrženo/sečteno: výběr 2005–2007",
+      "nosic": "kompilace"
+    },
+    {
       "rok": 2010,
       "nazev": "Pár lacinejch triků",
       "nosic": "album"
@@ -46,9 +62,19 @@
       "nosic": "album"
     },
     {
+      "rok": 2015,
+      "nazev": "Best of Cecek years 2008–2012",
+      "nosic": "kompilace"
+    },
+    {
       "rok": 2017,
       "nazev": "Zločin z vášně",
       "nosic": "album"
+    },
+    {
+      "rok": 2018,
+      "nazev": "Split Nežfaleš / Supertesla",
+      "nosic": "split"
     },
     {
       "rok": 2021,
@@ -59,6 +85,11 @@
       "rok": 2022,
       "nazev": "Dvě desítky let",
       "nosic": "album"
+    },
+    {
+      "rok": 2024,
+      "nazev": "…Jak za války / Není čas na hrdinství",
+      "nosic": "2LP retro reedice"
     },
     {
       "rok": 2026,
@@ -102,6 +133,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_ticketing_event_listing",
       "notes": "Potvrzuje účast kapely Nežfaleš v sobotní programu festivalu 2025-07-19 v Hospůdce U Pavla, Police nad Metují."
+    },
+    {
+      "id": "S5",
+      "title": "Rozhovor s Radkem pro Rock & Pop (2022)",
+      "publisher": "Nežfaleš",
+      "url": "https://www.nezfales.cz/rozhovory/rozhovor-s-radkem-pro-casopis-rock-pop-2022/",
+      "accessed_at": "2026-12-13",
+      "type": "official_interview",
+      "notes": "Potvrzuje vznik v roce 2002, Radka Šedivého jako zakladatele, původ názvu a pauzu 2015–2016."
     }
   ],
   "field_verification": {
@@ -125,7 +165,6 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
         "S3"
       ]
     },
@@ -205,9 +244,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
         "S3",
-        "S4"
+        "S5"
       ]
     },
     "/rok-od": {
@@ -253,297 +291,223 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/0": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/0/rok": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/0/nazev": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/0/nosic": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/1": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/1/rok": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/1/nazev": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/1/nosic": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/2": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/2/rok": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/2/nazev": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/2/nosic": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/3": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/3/rok": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/3/nazev": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/3/nosic": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/4": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/4/rok": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/4/nazev": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/4/nosic": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/5": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/5/rok": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/5/nazev": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/5/nosic": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/6": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/6/rok": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/6/nazev": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/6/nosic": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/7": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/7/rok": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/7/nazev": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/7/nosic": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/8": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/8/rok": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/8/nazev": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/diskografie/8/nosic": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S2"
       ]
     },
     "/sources": {
@@ -552,7 +516,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/sources/0": {
@@ -793,6 +758,205 @@
       "verified": true,
       "source_ids": [
         "S4"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/9": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/10": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/11": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/11/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/12": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/12/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/12/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/12/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/13": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/13/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/13/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/13/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/14": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/14/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/14/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/14/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
