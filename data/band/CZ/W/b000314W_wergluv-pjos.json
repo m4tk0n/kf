@@ -4,57 +4,73 @@
   "genres": [
     "punk rock"
   ],
-  "country": "Česko",
+  "country": "CZ",
   "city": "Moravská Třebová",
   "urls": {
-    "web": null,
-    "bandzone": "https://bandzone.cz/wergluvpjos?at=info&vc=1",
+    "web": "https://www.wergluvpjos.cz/",
+    "bandzone": "https://bandzone.cz/wergluvpjos",
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Moravské Třebové, pojmenovaná v roce 2003 po vzniku původního muzikantského seskupení v roce 2002. Využívá mimo jiné housle.",
+  "description": "Česká punkrocková kapela z Moravské Třebové, založená v roce 2002; jméno Werglův Pjos přijala v roce 2003. Původní sestavu tvořili Martin Sedlák (basa a zpěv), Tomáš Kolkop (bicí a zpěv), Jaroslav „Jarid“ Snášel (kytara) a Aleš „Sam“ Frýbort (zpěv). V roce 2008 kapela rozšířila zvuk o housle, na které hrál Robert Kelnar. Vydala alba Lid Fucktor (2004), Pia Fraus (2009) a Memento doby (2012). Koncertuje po klubech a festivalech, včetně Festu Pod Parou.",
   "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2004,
+      "nazev": "Lid Fucktor",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2009,
+      "nazev": "Pia Fraus",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Memento doby",
+      "nosic": "CD"
+    }
+  ],
   "sources": [
     {
-      "id": "S74",
-      "title": "PUNKGEN – koncerty 2012",
-      "publisher": "PUNKGEN",
-      "url": "https://punkgen.sk/koncerty.php?year=2012",
-      "accessed_at": "2026-12-09",
-      "type": "concert_archive",
-      "notes": "PUNKGEN uvádí v programu 8. 12. 2012 v Kocka rock pubu v Martině účinkujícího pod zápisem „Wergjův Pjos (CZ)“. Nezávislé profily a městská publikace používají kanonický název Werglův Pjos a identifikují českou kapelu z Moravské Třebové; archivní zápis je pravděpodobně pravopisná varianta/překlep."
-    },
-    {
-      "id": "S75",
-      "title": "Werglův Pjos – osobnosti města Moravská Třebová",
-      "publisher": "Město Moravská Třebová",
-      "url": "https://tubusy.moravskatrebova.cz/tubusy/2015/dokumenty/files/13_Osobnosti_mesta.pdf#page=29",
-      "accessed_at": "2026-12-12",
-      "type": "municipal_publication",
-      "notes": "Městská publikace označuje Werglův Pjos za punkrockovou formaci z Moravské Třebové a uvádí působení od roku 2002, vznik názvu v roce 2003."
-    },
-    {
-      "id": "S76",
-      "title": "WERGLŮV PJOS – Memento doby",
-      "publisher": "Fobiazine",
-      "url": "https://www.fobiazine.net/article/5847/wergluv-pjos-memento-doby",
-      "accessed_at": "2026-12-12",
-      "type": "music_press",
-      "notes": "Článek uvádí vznik kapely v roce 2003, alba Lid Fucktor (2004), Pia Fraus (2009), Memento doby (2012) a její koncertní působení."
-    },
-    {
-      "id": "S77",
-      "title": "Werglův Pjos – profil kapely",
+      "id": "S1",
+      "title": "Werglův Pjos – historie a diskografie",
       "publisher": "Bandzone",
       "url": "https://bandzone.cz/wergluvpjos?at=info&vc=1",
-      "accessed_at": "2026-12-12",
-      "type": "band_profile",
-      "notes": "Profil uvádí historii sestavy od roku 2002, pojmenování kapely v roce 2003 a kontaktní údaje."
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí historii 2002–2015, sestavy, vznik názvu, nahrávání alb Lid Fucktor, Pia Fraus a Memento doby."
+    },
+    {
+      "id": "S2",
+      "title": "Werglův Pjos – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/wergluvpjos",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Potvrzuje Moravskou Třebovou, punkrockový žánr a tři alba."
+    },
+    {
+      "id": "S3",
+      "title": "Významné osobnosti města Moravská Třebová – Werglův Pjos",
+      "publisher": "Město Moravská Třebová",
+      "url": "https://tubusy.moravskatrebova.cz/tubusy/2015/dokumenty/files/13_Osobnosti_mesta.pdf#page=29",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_publication",
+      "notes": "Publikace uvádí původ v Moravské Třebové, vznik v roce 2002, ranou sestavu, housle a album Lid Fucktor (2004)."
+    },
+    {
+      "id": "S4",
+      "title": "Fest Pod Parou 2007 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/fest-pod-parou-2007",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí Werglův Pjos mezi účinkujícími 17.–18. 8. 2007."
     }
   ],
   "field_verification": {
@@ -65,55 +81,83 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S74",
-        "S75",
-        "S77"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S75",
-        "S76"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S75"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S75"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S75",
-        "S76"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S75",
-        "S76"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/email": {
       "verified": false,
@@ -124,22 +168,128 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S74",
-        "S75",
-        "S76",
-        "S77"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/bandzone": {
       "verified": true,
       "source_ids": [
-        "S77"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
