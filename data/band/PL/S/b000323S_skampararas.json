@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_website",
       "notes": "Oficiální web je uveden v oborovém katalogu Skatlas a v dobovém profilu vydavatelství Jimmy Jazz Records."
+    },
+    {
+      "id": "S3",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí Skampararas jako účinkující společně s !V.V.Ú., Rozporem a Načo Názov na koncertě v Trenčíně 15. 3. 2025."
     }
   ],
   "field_verification": {
@@ -85,7 +94,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -119,7 +129,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S76"
+        "S76",
+        "S3"
       ]
     },
     "/urls/web": {
