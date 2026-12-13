@@ -1,0 +1,202 @@
+{
+  "id": "b000806V",
+  "name": "V.A.P.",
+  "genres": [
+    "anarchopunk",
+    "hardcore punk",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": "https://voiceofanarchopacifists.noblogs.org/o-nas/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/profile.php?id=100063950319312",
+    "spotify": null
+  },
+  "description": "Česká anarchopunková a punk-hardcorová kapela Voice of Anarchopacifism, zkráceně V.A.P., působila v letech 1993–2014 a je spojena s Prahou. V.A.P. byla součástí české anarchopunkové scény; jako zpěvák je v pramenech uváděn Petr Sova. Kapela se objevila na Underground Festu V v Martině v červnu 2008. V únoru 2023 vydal label Knockout Booking & Records sedmipalcovou nahrávku Křič / Láska, která obsahuje dvě skladby z období 1998–2002. Je třeba rozlišovat kapelu V.A.P. od pozdější Volné komunity VAP a jejího webového/aktivistického projektu; zdroje dokládají jejich historickou návaznost, ale neznamenají, že jde o totožnou entitu ve všech obdobích.",
+  "rok-od": 1993,
+  "rok-do": 2014,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2023,
+      "nazev": "Křič / Láska",
+      "nosic": "7-inch"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Voice of Anarcho Pacifism – vydání Křič / Láska",
+      "publisher": "Knockout Booking & Records",
+      "url": "https://knockout-booking.cz/webftp/kocatalogue.pdf",
+      "accessed_at": "2026-12-13",
+      "type": "label_catalogue",
+      "notes": "Uvádí V.A.P. jako českou anarchopunkovou skupinu z Prahy, činnost 1993–2014 a 7'' Křič / Láska vydaný v únoru 2023; skladby pocházejí z let 1998–2002."
+    },
+    {
+      "id": "S2",
+      "title": "Kdo jsme? – Voice of Anarchopacifists",
+      "publisher": "V.A.P.",
+      "url": "https://voiceofanarchopacifists.noblogs.org/o-nas/",
+      "accessed_at": "2026-12-13",
+      "type": "official_collective_profile",
+      "notes": "Popisuje historii a ideové zaměření volné komunity V.A.P.; jde o komunitní/aktivistický kontext a samo o sobě nepotvrzuje všechny koncertní identity."
+    },
+    {
+      "id": "S3",
+      "title": "Petr Sova a Voice of Anarchopacifism",
+      "publisher": "Univerzita Karlova – monitoring FSV",
+      "url": "https://fsv.cuni.cz/sites/default/files/uploads/files/cerven_2016_monitoring_fsv_uk.pdf#page=32",
+      "accessed_at": "2026-12-13",
+      "type": "academic_press_monitoring",
+      "notes": "Zmiňuje Petra Sovu jako zpěváka punk-hardcorové kapely V.A.P. (Voice of Anarchopacifism)."
+    },
+    {
+      "id": "S4",
+      "title": "Underground Fest V – program",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Uvádí V.A.P. v programu Underground Festu V v Martině 20.–21. 6. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
