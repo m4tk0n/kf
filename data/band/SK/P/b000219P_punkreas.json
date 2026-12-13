@@ -93,6 +93,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_band_profile",
       "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "S59",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový festivalový přehled uvádí Punkreas v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008."
     }
   ],
   "field_verification": {
@@ -103,7 +112,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S53"
+        "S53",
+        "S59"
       ]
     },
     "/genres": {
@@ -203,7 +213,8 @@
         "S57",
         "S58",
         "S2",
-        "S8"
+        "S8",
+        "S59"
       ]
     },
     "/urls/web": {
