@@ -3335,3 +3335,6 @@ Všechny uvedené eventy mají vyplněné `band_ids` a odpovídající položky 
 
 
 - Krasfest 2026: Festivaly.eu v gigografii chybně uvádí N.V.Ú.; oficiální program pořadatele uvádí !V.V.Ú. a N.V.Ú. neuvádí. Není založen koncertní záznam N.V.Ú.; rozpor je evidován v profilu kapely.
+
+
+- `e000245K`: Klobucké punkování 2024 – sedm performer profilů propojeno s existujícím eventem; doplněna i historie venue KD Klobučan. Rozpor The Minority vs. Hrubý domáci produkt zůstává zdokumentován.
