@@ -4,13 +4,13 @@
   "country": "CZ",
   "city": "Ústí nad Labem",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Velká hradební",
+    "number": "619/33"
   },
-  "description": "Hudební klub v Ústí nad Labem. Konání akce Mosh & Pogo Tour 2024 – Kladívko, Ústí nad Labem na tomto místě je doloženo archivním záznamem; přesná adresa a další provozní údaje zatím nebyly ověřeny.",
+  "description": "Multižánrový hudební klub v centru Ústí nad Labem na adrese Velká hradební 619/33. Prostor se zaměřuje na živé koncerty i elektronickou hudbu. Oficiální web popisuje klub jako multižánrový a uvádí jeho sociální sítě a kontaktní kanály.",
   "urls": {
-    "facebook": null,
-    "web": null
+    "facebook": "https://www.facebook.com/kladivkousti/",
+    "web": "https://kladivkousti.webnode.cz/"
   },
   "sources": [
     {
@@ -21,6 +21,33 @@
       "notes": "Zdroj dokládá, že Klub Kladívko v Ústí nad Labem bylo místem konání akce Mosh & Pogo Tour 2024 – Kladívko, Ústí nad Labem.",
       "accessed_at": "2026-12-13",
       "type": "event_listing_or_concert_archive"
+    },
+    {
+      "id": "S2",
+      "title": "Kladívko – oficiální web a informace o klubu",
+      "publisher": "Klub Kladívko",
+      "url": "https://kladivkousti.webnode.cz/o-mne/",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_website",
+      "notes": "Oficiální web popisuje Kladívko jako multižánrový klub v centru Ústí nad Labem, uvádí živé koncerty a elektronickou hudbu."
+    },
+    {
+      "id": "S3",
+      "title": "Klub Kladívko – adresa a kontakty",
+      "publisher": "Cylex",
+      "url": "https://www.cylex.cz/usti-nad-labem/klub%2Bklad%C3%ADvko-487048.html",
+      "accessed_at": "2026-12-13",
+      "type": "business_directory",
+      "notes": "Profil uvádí adresu Velká hradební 619/33, 400 01 Ústí nad Labem a odkaz na web klubu."
+    },
+    {
+      "id": "S4",
+      "title": "Klub Kladívko – profil místa",
+      "publisher": "Eventlook",
+      "url": "https://www.eventlook.cz/mista/klub-kladivko-zafjgc/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_directory",
+      "notes": "Profil potvrzuje adresu Velká hradební 619/33 a odkaz na Facebook klubu."
     }
   ],
   "field_verification": {
@@ -47,39 +74,68 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -128,6 +184,144 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
