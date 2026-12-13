@@ -21,6 +21,31 @@ Aktualizováno: 2026-12-13
 - Online kompilace / uploadová série `Punkový svinčík`: PUNKWORLD a YouTube tracklist z 31. 8. 2013 uvádějí Šílenou komtesu se skladbou `Barová děvka`. Série kombinuje nahrávky z různých původních vydání; není doloženo, že šlo o původní dobovou fyzickou kompilaci. Nejde o koncert.
 - Kompilace `VA Syrová pravda Blanky Kudeříkové` (1995): štítek PUNKWORLD uvádí Šílenou komtesu mezi tagovanými kapelami. Samotný tag není kompletní tracklist; účast a přesné pořadí skladby zatím nejsou nezávisle potvrzeny. Fobiazine potvrzuje, že šlo o domácí kazetovou kompilaci Papagájova hlasatele; profil Močový Khameni ji rovněž uvádí ve své diskografii kompilací.
 
+## Nové ověření názvových záměn a Kali Music (2026-12-13)
+
+### Buřinky II – samostatná kapela, nikoli rosická Šílená komtesa
+- Fobiazine publikoval 20. 8. 2026 recenzi reedice alba/kazety `Mrtvot` skupiny Buřinky II. Recenze uvádí, že nahrávka původně vyšla na kazetě v roce 1990, Buřinky II vznikly v roce 1988 a na albu je skladba `Komtesa`: https://www.fobiazine.net/article/14844/burinky-ii-mrtvot
+- Databáze UJDETO vede text pod názvem `Buřinky II – Komtesa`; refrén obsahuje slovní spojení „Šílená komtesa“ a odkazuje na myšku v domě za Sýkorákem: https://www.ujdeto.cz/lyrics/burinky-ii/komtesa/
+- To vysvětluje část internetových výsledků se slovním spojením „Šílená komtesa“. Jde o text písně ostravských Buřinek II, nikoli o kapelu z Rosic. V databázi K&F neslučovat Buřinky II s profilem `b001305S`, nevytvářet vazbu mezi kapelami a nepřipisovat rosické kapele skladbu `Komtesa`.
+- Samotný rejstřík Projekt Punk uvádí Buřinky II v seznamu Punk III, což dále potvrzuje, že jde o samostatnou kapelu: https://www.projektpunk.cz/online/rejstrik-kapel-kapitoly
+
+### Kali Music – článek o Fetiši je potvrzen
+- Rejstřík Kali Music skutečně vede interpreta Šílená komtesa a odkazuje na článek `Šílená komtesa – Fetiš (1997)`, publikovaný 5. 1. 2022 autorem Jiřím Kalembou: https://kali-music.cz/interpret/silena-komtesa/
+- Přímá URL článku: https://kali-music.cz/silena-komtesa-fetis-1997/
+- Anotace v rejstříku uvádí, že jde o kapelu z Rosic u Brna a že informací o ní je velmi málo. Plný text ani komentáře se při tomto ověřování nepodařilo načíst. Tvrzení o pamětnickém svědectví z Bučovic, konkrétní sestavě a nahrávání „na ex“ proto zůstávají neověřena, dokud nebude článek a diskuse archivována v plném znění.
+- Záznam článku je doplněn do profilu jako zdroj S18; recenze Buřinek II jako S19.
+
+### Další tvrzení dodaná uživatelem – status po tomto ověření
+- `Psychalgie`: Bandzone profil skutečně uvádí čtyři skladby `Maminkám`, `Vrány`, `Málem`, `Co všechno...` pod názvem alba Psychalgie. To potvrzuje playlistové přiřazení, nikoli úplný tracklist kazety ani vydavatele Déoadanoe Agency.
+- `Vrány` je tedy ověřena jako jedna z položek Bandzone playlistu; zatím není ověřeno, zda jde o druhou skladbu strany A původní kazety, jak uvádí uživatel.
+- `Music Park, Vyškov`: stále chybí přesná Discogs URL a konkrétní kredit. Oficiální web Music Parku identifikuje dnešní podnik jako obchod/distributora hudebních nástrojů ve Vyškově, nikoli koncertní klub. Nelze ho bez primárního důkazu evidovat jako venue nebo místo koncertu.
+- `Déoadanoe Agency`: nebyl nalezen nezávislý katalog vydavatele ani ověřený úplný seznam jeho vydání. Hypotéza, že jde o lokální vlastní značku Šílené komtesy/jejího okolí, zůstává hypotézou.
+- `Syrová pravda Blanky Kudeříkové / PH 000`: zatím je doložena existence DIY kazetové kompilace a tag PUNKWORLD, nikoli přesný tracklist ani tři skladby Šílené komtesy. Zkrácené názvy `Těla`, `Poměr`, `Děvka` je nutné ověřit na obalu či kazetě; možné ekvivalenty `Dvě těla` a `Barová děvka` jsou jen pracovní hypotéza.
+- `Johnie Walker / Johnie Wolker`: existence studia Johnie Walker v Brně je doložena jinými dobovými nahrávkami, ale zatím chybí primární kredit na obalu `Podřezávání mladejch žil`. Pravopisnou variantu Wolker zatím zachovat jako variantu pramene.
+- Sestavy 1991 a 1997: přezdívky Crazy, Holohlavej strejda, Poupě, Motýl Ota, Staš Man, Klukáš a Mara zůstávají neověřené, dokud nebude nalezen obal, vložka, dobový zin nebo jiný primární pramen. Nevytvářet z nich civilní profily a nevyvozovat, že tito lidé nikdy nepůsobili v jiných kapelách jen proto, že je vyhledávače či Discogs neukazují.
+- `Bučovice cca 1996`: důležitá konkrétní koncertní stopa, ale zatím chybí dostupná URL, přesné znění a autor komentáře pod článkem Kali Music. Nezakládat event.
+- Novodobý brněnský projekt s týmž názvem (údajně v programu po boku Berlin Manson): uživatelská stopa k prověření; zatím nebyl nalezen nezávislý program, pořadatelský web ani archivní pozvánka. Nepřipojovat k historickému profilu rosické kapely.
+
 ## Zdroje v katalogovém profilu
 
 S1. Bandzone – profil Šílené komtesy: https://bandzone.cz/silenakomtesa  
