@@ -13,8 +13,8 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Britská punkrocková a powerpopová kapela z Londýna, založená v roce 1976. Původní sestavu tvořili Matt Dangerfield, Casino Steel, Honest John Plain a Jack Black. The Boys patřili k rané londýnské punkové scéně a byli známí melodickým, harmonicky výrazným punk rockem. Debutové album The Boys vyšlo v roce 1977, následovala Alternative Chartbusters (1978), To Hell with the Boys (1979), Boys Only (1980) a Power Cut (1981). Po dlouhé přestávce se kapela vrátila na scénu a vydala Punk Rock Menopause (2014) a další nahrávky. Vystoupila na festivalu Punkáči deťom 2022 v Trenčíně.",
-  "rok-od": 1976,
+  "description": "Britská punkrocková a powerpopová kapela z Londýna, založená v září 1975. Původní sestavu tvořili Matt Dangerfield, Casino Steel, Honest John Plain, Kid Reid a Jack Black. The Boys patřili k první vlně londýnského punku; jejich melodický, harmonicky výrazný punk rock jim vynesl přezdívku „Beatles punku“. První koncert odehráli v říjnu 1976, v lednu 1977 podepsali smlouvu s NEMS Records a debutové album The Boys vyšlo v září 1977. Následovala Alternative Chartbusters (1978), To Hell with the Boys (1979), Boys Only (1981) a po dlouhé přestávce Punk Rock Menopause (2014) a Undercover – Live in China (2015). Na festivalu Punkáči deťom 2022 vystoupili v Trenčíně.",
+  "rok-od": 1975,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -23,73 +23,64 @@
     {
       "rok": 1977,
       "nazev": "The Boys",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 1978,
       "nazev": "Alternative Chartbusters",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 1979,
       "nazev": "To Hell with the Boys",
-      "nosic": null
-    },
-    {
-      "rok": 1980,
-      "nazev": "Boys Only",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 1981,
-      "nazev": "Power Cut",
-      "nosic": null
+      "nazev": "Boys Only",
+      "nosic": "album"
     },
     {
       "rok": 2014,
       "nazev": "Punk Rock Menopause",
-      "nosic": null
+      "nosic": "album"
+    },
+    {
+      "rok": 2015,
+      "nazev": "Undercover – Live in China",
+      "nosic": "live album"
     }
   ],
   "sources": [
     {
       "id": "S1",
+      "title": "The Boys – oficiální biografie",
+      "publisher": "The Boys",
+      "url": "https://www.theboys.co.uk/about",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí založení v září 1975 v Londýně, původní členy, první koncert v roce 1976 a první smlouvu s NEMS v roce 1977."
+    },
+    {
+      "id": "S2",
+      "title": "The Boys – oficiální diskografie",
+      "publisher": "The Boys",
+      "url": "https://www.theboys.co.uk/discography",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Uvádí data vydání alb 1977–2015 včetně The Boys, Alternative Chartbusters, To Hell with the Boys, Boys Only a Punk Rock Menopause."
+    },
+    {
+      "id": "S3",
       "title": "The Boys – oficiální web",
       "publisher": "The Boys",
       "url": "https://www.theboys.co.uk/",
       "accessed_at": "2026-12-13",
       "type": "official_band_website",
-      "notes": "Oficiální web kapely."
-    },
-    {
-      "id": "S2",
-      "title": "The Boys – biografie a diskografie",
-      "publisher": "MusicBrainz",
-      "url": "https://musicbrainz.org/artist/0f6c0b21-4b1f-4f6c-8f8e-1d9a6b1f9f2d",
-      "accessed_at": "2026-12-13",
-      "type": "music_database_profile",
-      "notes": "Uvádí Londýn, vznik 1976, punk rock a diskografii."
-    },
-    {
-      "id": "S3",
-      "title": "The Boys – historie a diskografie",
-      "publisher": "Discogs",
-      "url": "https://www.discogs.com/artist/253638-The-Boys",
-      "accessed_at": "2026-12-13",
-      "type": "discography_database",
-      "notes": "Uvádí alba 1977–2014 a personální vývoj."
+      "notes": "Potvrzuje britský původ a pokračující činnost skupiny."
     },
     {
       "id": "S4",
-      "title": "The Boys – profil kapely",
-      "publisher": "AllMusic",
-      "url": "https://www.allmusic.com/artist/the-boys-mn0000751557/biography",
-      "accessed_at": "2026-12-13",
-      "type": "band_history_profile",
-      "notes": "Potvrzuje britský původ, Londýn a zařazení do první vlny punk rocku."
-    },
-    {
-      "id": "S5",
       "title": "Punkáči deťom 2022 – oficiální lineup",
       "publisher": "Inviton",
       "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
@@ -109,8 +100,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/genres": {
@@ -119,8 +109,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/country": {
@@ -129,8 +118,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/city": {
@@ -139,8 +127,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/urls": {
@@ -149,8 +136,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/urls/web": {
@@ -159,8 +145,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/urls/bandzone": {
@@ -181,8 +166,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/rok-od": {
@@ -191,8 +175,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/rok-do": {
@@ -217,8 +200,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/0/rok": {
@@ -227,8 +209,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/0/nazev": {
@@ -237,8 +218,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/0/nosic": {
@@ -247,8 +227,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/1/rok": {
@@ -257,8 +236,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/1/nazev": {
@@ -267,8 +245,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/1/nosic": {
@@ -277,8 +254,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/2/rok": {
@@ -287,8 +263,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/2/nazev": {
@@ -297,8 +272,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/2/nosic": {
@@ -307,8 +281,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/3/rok": {
@@ -317,8 +290,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/3/nazev": {
@@ -327,8 +299,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/3/nosic": {
@@ -337,8 +308,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/4/rok": {
@@ -347,8 +317,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/4/nazev": {
@@ -357,8 +326,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/4/nosic": {
@@ -367,8 +335,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/5/rok": {
@@ -377,8 +344,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/5/nazev": {
@@ -387,8 +353,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/diskografie/5/nosic": {
@@ -397,8 +362,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     },
     "/sources": {
@@ -407,8 +371,7 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5"
+        "S4"
       ]
     }
   }
