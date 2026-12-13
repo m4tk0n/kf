@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká hardcore-metalová kapela z Pardubic, založená v roce 1995. Zakládajícími členy byli Jindra Beneš, Petr Pospíšil „Pospa“ a Honza Fuka. Kolem roku 2000 se sestava rozšířila o kytaristu Davida Papadopulose a zpěváka Radka Papadopulose. Kapela propojuje hardcore, metal, punk a rock; vydala alba Konec hry (2001), Realita (2003), Cena pravdy (2005), Svět tě soudí (2008), Ber nebo nech bejt (2011), Kult (2014) a Živák (2021).",
+  "description": "Česká hardcore-metalová kapela z Pardubic, založená v roce 1995. Zakládajícími členy byli Jindra Beneš, Petr Pospíšil „Pospa“ a Honza Fuka. Kolem roku 2000 se sestava rozšířila o kytaristu Davida Papadopulose a zpěváka Radka Papadopulose. Kapela propojuje hardcore, metal, punk a rock; vydala alba Konec hry (2001), Realita (2003), Cena pravdy (2005), Svět tě soudí (2008), Ber nebo nech bejt (2011), Kult (2014) a Živák (2021). Kapela vystoupila na akci e000660N – N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
@@ -94,6 +94,15 @@
       "notes": "Uvádí diskografii včetně alb Konec hry, Realita, Cena pravdy, Svět tě soudí, Ber nebo nech bejt a Kult.",
       "accessed_at": "2026-12-13",
       "type": "band_profile_and_biography"
+    },
+    {
+      "id": "S5",
+      "title": "N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/42905-n-v-u-streetmachine-upside-down-cz-mosh-pogo-tour-2024-alternativni-klub-tyjatr-svitavy-n-v-u-",
+      "accessed_at": "2026-12-13",
+      "type": "event_lineup_reference",
+      "notes": "Zdroj dokládá účast Streetmachine na akci e000660N: N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy."
     }
   ],
   "field_verification": {
@@ -229,7 +238,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -544,7 +554,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/sources/0": {
@@ -833,6 +844,54 @@
         "S2",
         "S3",
         "S4"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
