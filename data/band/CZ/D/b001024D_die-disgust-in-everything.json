@@ -1,0 +1,123 @@
+{
+  "id": "b001024D",
+  "name": "DIE (Disgust In Everything)",
+  "genres": [
+    "crust",
+    "thrash",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Hodonín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Crust-thrashová kapela z Hodonína. Podle popisu koncertního pořadatele vznikla v roce 2022 jako vedlejší projekt členů Retarders a Patogen. Vystoupila na Black Bridge Festu v Hodoníně 20. 6. 2026 společně se Stopif, Novodobými otroky a dalšími kapelami.",
+  "rok-od": 2022,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Black Bridge Fest – line-up",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/561540-2026-06-20-novodobiotroci-garaze-na-panovske-ulici",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí Novodobí Otroci, Antikoncepci, DIE (Disgust In Everything), Stopif a Zotrwačnosť na koncertě v Hodoníně 20. 6. 2026."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
