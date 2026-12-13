@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pardubická punková kapela aktivní od roku 1996. Zakládajícím členem je Pavel Milichovský „Milich“; v roce 2006 se přidal Jan Hlubocký „Hanzi“. Mezi další uváděné členy patří Lukáš Báchor, Jan Vlasatík, Karel Pavelka a Zdeněk Mašek. Kapela je známá humornými texty a charakteristickým saxofonem. Dobová předfestivalová zpráva z července 2003 oznamuje Volant v programu Punk Islandu 18.–19. července v Doborgazu.",
+  "description": "Pardubická punková kapela aktivní od roku 1996. Zakládajícím členem je Pavel Milichovský „Milich“; v roce 2006 se přidal Jan Hlubocký „Hanzi“. Mezi další uváděné členy patří Lukáš Báchor, Jan Vlasatík, Karel Pavelka a Zdeněk Mašek. Kapela je známá humornými texty a charakteristickým saxofonem. Dobová předfestivalová zpráva z července 2003 oznamuje Volant v programu Punk Islandu 18.–19. července v Doborgazu. Koncertní archiv Totálního nasazení uvádí Volant mezi kapelami Punk Islandu v Dobrohošti 19. 7. 2003.",
   "rok-od": 1996,
   "rok-do": null,
   "prvni koncert": null,
@@ -72,6 +72,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Koncertní archiv uvádí Volant mezi účinkujícími Punk Islandu v Dobrohošti 19. 7. 2003."
+    },
+    {
+      "id": "PI2003_TOTACI",
+      "title": "Punk Island 2003 – koncertní archiv",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Koncertní archiv Totálního nasazení uvádí Volant na Punk Islandu v Dobrohošti dne 19. 7. 2003."
     }
   ],
   "field_verification": {
@@ -113,7 +122,8 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "PI2003_TOTACI"
       ]
     },
     "/rok-od": {
@@ -156,7 +166,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S3"
+        "S2",
+        "S3",
+        "PI2003_TOTACI"
       ]
     },
     "/urls/web": {
