@@ -2,9 +2,11 @@
   "id": "b000368P",
   "name": "Punkrádio",
   "genres": [
-    "punk rock'n'roll"
+    "punk rock'n'roll",
+    "punk",
+    "punk rock"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": "Banská Bystrica",
   "urls": {
     "web": null,
@@ -69,12 +71,14 @@
     "/genres": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2"
       ]
     },
