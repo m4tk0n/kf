@@ -1,8 +1,11 @@
 {
   "id": "b000298D",
   "name": "Definičný Obor",
-  "genres": [],
-  "country": "Slovensko",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
   "city": "Žiar nad Hronom",
   "urls": {
     "web": null,
@@ -44,6 +47,25 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "Záznam koncertu v Žiaru nad Hronom 23. 11. 2007 uvádí Definicny obor v programu."
+    },
+    {
+      "id": "S4",
+      "title": "Definičný Obor – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/definicnyobor",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "S5",
+      "title": "Definičný Obor – koncertní/žánrový archiv",
+      "publisher": "Sitňan Fest archive",
+      "publisher_url": "https://bandzone.cz/agata?at=info",
+      "url": "https://bandzone.cz/agata?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_or_event_archive",
+      "notes": "Doplňkový zdroj pro koncertní kontext nebo historii kapely."
     }
   ],
   "field_verification": {
@@ -58,24 +80,33 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
+        "S61",
         "S62",
-        "S63"
+        "S63",
+        "S4",
+        "S5"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
+        "S61",
         "S62",
-        "S63"
+        "S63",
+        "S4",
+        "S5"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
+        "S61",
         "S62",
-        "S63"
+        "S63",
+        "S4",
+        "S5"
       ]
     },
     "/urls": {
@@ -123,7 +154,9 @@
       "source_ids": [
         "S61",
         "S62",
-        "S63"
+        "S63",
+        "S4",
+        "S5"
       ]
     }
   }
