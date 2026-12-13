@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská rockabilly kapela z Tomášova, hrající neo-rockabilly s prvky psychobilly. Dobová pozvánka ji uvádí mezi účinkujícími Punk 77 Show v Moravanech nad Váhom 18. 9. 2010.",
+  "description": "Slovenská rockabilly kapela z Tomášova, hrající neo-rockabilly s prvky psychobilly. Dobová pozvánka ji uvádí mezi účinkujícími Punk 77 Show v Moravanech nad Váhom 18. 9. 2010. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Ročníkový přehled uvádí Devil Street 13 mezi účinkujícími Punk Islandu 18.–19. 7. 2008."
+    },
+    {
+      "id": "PI2008",
+      "title": "Punk Island 2008 – line-up",
+      "publisher": "PunkGen",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí Devil Street 13 mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -123,7 +132,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2008"
       ]
     },
     "/rok-od": {
@@ -153,7 +163,10 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S1",
+        "S2",
+        "S3",
+        "PI2008"
       ]
     },
     "/sources/0/id": {
