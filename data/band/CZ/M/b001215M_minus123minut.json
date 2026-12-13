@@ -16,7 +16,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká hudební skupina, která propojuje jazz, blues, funk, soul, groove a world music; její koncerty jsou z velké části založené na improvizaci. Vznikla v roce 1997, v letech 2009–2016 měla přestávku a následně obnovila činnost. Trio tvoří Zdeněk Bína (zpěv, kytara), Fredrik Janáček (baskytara) a Dano Šoltis (bicí).",
+  "description": "Česká hudební skupina, která propojuje jazz, blues, funk, soul, groove a world music; její koncerty jsou z velké části založené na improvizaci. Vznikla v roce 1997, v letech 2009–2016 měla přestávku a následně obnovila činnost. Trio tvoří Zdeněk Bína (zpěv, kytara), Fredrik Janáček (baskytara) a Dano Šoltis (bicí). Kapela vystoupila na NB Foot Festu 2025 v Nové Bystřici dne 23. 8. 2025.",
   "rok-od": 1997,
   "rok-do": null,
   "prvni koncert": null,
@@ -86,6 +86,15 @@
       "type": "artist_profile",
       "notes": "Uvádí vznik v roce 1997, žánrové vlivy, sestavu a ranou diskografii.",
       "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S4",
+      "title": "NB Foot Fest 2025",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/nb-foot-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_event_listing",
+      "notes": "Festivalový záznam potvrzuje účast kapely minus123minut na NB Foot Festu 23. 8. 2025 na fotbalovém hřišti v Nové Bystřici."
     }
   ],
   "field_verification": {
@@ -214,7 +223,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -494,7 +504,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -687,6 +698,54 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
