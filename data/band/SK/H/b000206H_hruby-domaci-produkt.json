@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská rocková kapela s koncertní činností na Slovensku a v Česku. Oficiální web uvádí skladby Fakt dobrý plán a Priesečník času a přípravu třetího studiového alba. Databáza slovenského punku lokalizuje Hrubý domáci produkt do Bratislavy; přesný rok založení není v použitých zdrojích doložen.",
+  "description": "Slovenská rocková kapela s koncertní činností na Slovensku a v Česku. Oficiální web uvádí skladby Fakt dobrý plán a Priesečník času a přípravu třetího studiového alba. Databáza slovenského punku lokalizuje Hrubý domáci produkt do Bratislavy; přesný rok založení není v použitých zdrojích doložen. Účinkoval(a) na koncertu Konflikt + N.V.Ú. + Hrubý domácí produkt – Cross Club 6. 10. 2023.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -64,6 +64,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Program Banská Bystrica 20. 2. 2027 uvádí Hrubý Domáci Produkt."
+    },
+    {
+      "id": "S6",
+      "title": "Konflikt + N.V.Ú. + Hrubý domácí produkt – Cross Club 6. 10. 2023",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/konflikt-nvu-hruby-domaci-produkt-cross-club-praha-2023",
+      "accessed_at": "2026-12-13",
+      "type": "concert_event_reference",
+      "notes": "Potvrzuje účast Hrubý domácí produkt na koncertu uvedeném v názvu zdroje."
     }
   ],
   "field_verification": {
@@ -106,7 +115,8 @@
       "source_ids": [
         "S48",
         "S49",
-        "S50"
+        "S50",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -149,8 +159,11 @@
       "verified": true,
       "source_ids": [
         "S47",
+        "S2",
+        "S48",
         "S49",
-        "S50"
+        "S50",
+        "S6"
       ]
     },
     "/urls/web": {
@@ -170,6 +183,54 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
     }
   }
 }
