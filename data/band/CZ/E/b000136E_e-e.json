@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Příbramská punková skupina založená roku 1987. V srpnu 1993 vystoupila na koncertě Zóny A v Miroticích. Původní sestavu tvořili mimo jiné Petr Bakalerov, Robert Kyselo, Miroslav Burgerstein a Vilda; později se ustálila dvojice zpěváků Bořivoj Řehoř a Petr Bakalerov. Mezi rané nahrávky patří demo Obyčejní poserové z roku 1988.",
+  "description": "Příbramská punková skupina založená roku 1987. V srpnu 1993 vystoupila na koncertě Zóny A v Miroticích. Původní sestavu tvořili mimo jiné Petr Bakalerov, Robert Kyselo, Miroslav Burgerstein a Vilda; později se ustálila dvojice zpěváků Bořivoj Řehoř a Petr Bakalerov. Mezi rané nahrávky patří demo Obyčejní poserové z roku 1988. V červenci 2004 vystoupila na Punk Islandu vol. 3 v Dobrohošti, což potvrzuje dobová festivalová reportáž.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -53,6 +53,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Uvádí E!E jako hosta koncertu v Miroticích 28. 8. 1993."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island vol. 3 – reportáž 2004",
+      "publisher": "Metalopolis",
+      "url": "https://www.metalopolis.net/articles/1541/PUNK-ISLAND-VOL-3-Dobrohost-16-17-jula-2004/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Dobová reportáž z Punk Islandu vol. 3 v Dobrohošti (16.–17. 7. 2004) uvádí vystoupení E!E. Identita odpovídá příbramské punkové kapele E!E."
     }
   ],
   "field_verification": {
@@ -111,8 +120,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3"
       ]
     },
     "/rok-od": {
@@ -149,7 +157,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/diskografie/0/rok": {
@@ -214,6 +223,38 @@
         "S1",
         "S2"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
