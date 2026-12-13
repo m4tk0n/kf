@@ -1,0 +1,381 @@
+{
+  "id": "b001202L",
+  "name": "Los Pogos",
+  "genres": [
+    "punk rock",
+    "pogo punk",
+    "street punk",
+    "Oi!"
+  ],
+  "country": "RO",
+  "city": "Cluj-Napoca",
+  "urls": {
+    "web": "https://lospogos.bandcamp.com",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rumunská punkrocková kapela z Cluj-Napoca v Transylvánii, založená v květnu 2002. Vznikla kolem Zsoltiho a Leviho; dobový rumunský rozhovor popisuje jejich přístup jako pogo-punk a uvádí společný vznik kapely po koncertě skupin Trauma a Argies. Kapela se představila na klubových koncertech a festivalech v Rumunsku i dalších zemích regionu. V roce 2009 vydala album That's All Jerks!. Předfestivalový článek Vasárnap ji uvádí mezi rumunskými kapelami plánovanými pro Punk Island III v Dobrohošti v červenci 2004; samostatný report o jejím konkrétním setu se zatím nepodařilo dohledat.",
+  "rok-od": 2002,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2009,
+      "nazev": "That's All Jerks!",
+      "nosic": "album"
+    }
+  ],
+  "members": [
+    {
+      "name": "Zsolti",
+      "instrument": "baskytara"
+    },
+    {
+      "name": "Levi",
+      "instrument": "kytara, zpěv"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Los Pogos – oficiální Bandcamp",
+      "publisher": "Los Pogos",
+      "url": "https://lospogos.bandcamp.com/track/feel-good",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Kapela se identifikuje jako punkrocková skupina z Cluj-Napoca v Rumunsku, aktivní od roku 2002; skladba Feel Good je z alba That's All Jerks! vydaného 6. 3. 2009."
+    },
+    {
+      "id": "S2",
+      "title": "Los Pogos, o formație mereu în schimbare",
+      "publisher": "Gazeta de Sud",
+      "url": "https://www.gds.ro/Local/2006-07-30/Los-Pogos-o-formatie-mereu-in-schimbare/",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_press_interview",
+      "notes": "Článek z 30. 7. 2006 popisuje rumunskou punkovou kapelu, její styl pogo-punk a vznik v květnu 2002; zmiňuje Zsoltiho a Leviho."
+    },
+    {
+      "id": "S3",
+      "title": "Los Pogos – kapelní profil",
+      "publisher": "Zile și Nopți",
+      "url": "https://zilesinopti.ro/evenimente/los-pogos-feat-opozitia-m2/",
+      "accessed_at": "2026-12-13",
+      "type": "band_bio",
+      "notes": "Uvádí vznik Los Pogos v Cluj-Napoca v roce 2002 a koncertní činnost v Rumunsku i v zahraničních klubech a na festivalech."
+    },
+    {
+      "id": "S4",
+      "title": "Kezdődik a Punk Island maraton",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/kezdodik-a-punk-island-maraton",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Předfestivalový článek z 16. 7. 2004 uvádí Los Pogos jako rumunskou kapelu plánovanou na Punk Island III; článek zmiňuje maďarský původ zpěváka."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/0/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1/name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members/1/instrument": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
