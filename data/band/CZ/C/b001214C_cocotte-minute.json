@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká nu-metalová a crossoverová kapela z Prahy, aktivní od roku 2002. Původně hrála nu metal a postupně se posunula ke crossoveru. Historické obsazení zahrnuje zpěváka Martina Zellera a kytaristu Ondřeje Voršilku „Czendála“; sestava se v průběhu let měnila.",
+  "description": "Česká nu-metalová a crossoverová kapela z Prahy, aktivní od roku 2002. Původně hrála nu metal a postupně se posunula ke crossoveru. Historické obsazení zahrnuje zpěváka Martina Zellera a kytaristu Ondřeje Voršilku „Czendála“; sestava se v průběhu let měnila. Kapela vystoupila na NB Foot Festu 2025 v Nové Bystřici dne 23. 8. 2025.",
   "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": null,
@@ -88,6 +88,15 @@
       "type": "band_database_profile",
       "notes": "Uvádí českou kapelu z Prahy, rok vzniku 2002, žánry crossover a nu metal.",
       "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S4",
+      "title": "NB Foot Fest 2025",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/nb-foot-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_event_listing",
+      "notes": "Festivalový záznam potvrzuje účast kapely Cocotte Minute na NB Foot Festu 23. 8. 2025 na fotbalovém hřišti v Nové Bystřici."
     }
   ],
   "field_verification": {
@@ -192,7 +201,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -504,7 +514,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -697,6 +708,54 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
