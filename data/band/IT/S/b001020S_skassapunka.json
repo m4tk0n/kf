@@ -1,0 +1,152 @@
+{
+  "id": "b001020S",
+  "name": "Skassapunka",
+  "genres": [
+    "ska punk"
+  ],
+  "country": "IT",
+  "city": "Lainate (Milán)",
+  "urls": {
+    "web": "https://www.skassapunka.it/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Italská ska-punková kapela z Lainate u Milána, založená v roce 2008. V koncertním archivu !V.V.Ú. je uvedena pod variantou názvu „Skassa Punka“ na koncertě v Praze 11. 7. 2025. Oficiální web potvrzuje vznik, původ a žánr kapely.",
+  "rok-od": 2008,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí účinkující na koncertech v letech 2019–2026, včetně společných vystoupení s Wosa, Prasákovým gaučem, Riot Chaos, Rizikovým pracovištěm, Myšlenkovým pochodem a Skassa Punka."
+    },
+    {
+      "id": "S2",
+      "title": "Skassapunka – oficiální biografie",
+      "publisher": "Skassapunka",
+      "url": "https://www.skassapunka.it/bio-eng/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Uvádí vznik v roce 2008 v Lainate u Milána a ska-punkové zaměření."
+    },
+    {
+      "id": "S3",
+      "title": "Skassapunka – Bandcamp profil",
+      "publisher": "Skassapunka",
+      "url": "https://skassapunka.bandcamp.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_music_profile",
+      "notes": "Uvádí Milán, Itálie a žánr ska punk."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
