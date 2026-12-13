@@ -1,31 +1,112 @@
 {
   "id": "b000663P",
   "name": "Prawda",
-  "genres": [],
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
   "country": "PL",
-  "city": null,
+  "city": "Wrocław",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2007. Kromě názvu a země uvedené u festivalového záznamu nejsou v použitém zdroji doloženy další identifikační údaje; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
+  "description": "Polská punkrocková kapela z Wrocławi, založená v létě 1994 Skuterem a Melonem. V repertoáru navázala několika skladbami na předchozí dolnoslezskou skupinu Zwłoki. Debutový materiál Biologia z drugiej strony nahrála v prosinci 1994. Během první etapy odehrála stovky koncertů a vydala řadu alb, EP a kompilací; po přerušení činnosti se v roce 2016 vrátila s obnovenou sestavou a v roce 2017 vydala album Chaos in Poland. Na Festu Pod Parou 2007 vystoupila v Moravské Třebové.",
+  "rok-od": 1994,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1995,
+      "nazev": "Biologia z drugiej strony",
+      "nosic": null
+    },
+    {
+      "rok": 1998,
+      "nazev": "Zmierzch",
+      "nosic": null
+    },
+    {
+      "rok": 2001,
+      "nazev": "Piosenki Poprawne Politycznie",
+      "nosic": null
+    },
+    {
+      "rok": 2005,
+      "nazev": "Radio Swoboda",
+      "nosic": null
+    },
+    {
+      "rok": 2007,
+      "nazev": "Dobrzy, brzydcy i źli",
+      "nosic": null
+    },
+    {
+      "rok": 2007,
+      "nazev": "77",
+      "nosic": null
+    },
+    {
+      "rok": 2016,
+      "nazev": "Biologia z drugiej strony",
+      "nosic": "CD reissue"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Biologia z drugiej strony",
+      "nosic": "LP reissue"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Split The Analogs / Prawda",
+      "nosic": "7-inch EP"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Chaos in Poland",
+      "nosic": "CD/LP"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
+      "title": "Prawda – historie a diskografie",
+      "publisher": "Legnickie Centrum Kultury",
+      "url": "https://www.archiwum.lck.art.pl/index.php?glowna=szczegoly_kalendarium&nr_kalendarium=1276",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_and_discography",
+      "notes": "Uvádí Wrocław, založení v létě 1994, zakladatele Skutera a Melona, koncertní historii, návrat v roce 2016 a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Prawda – profil kapely",
+      "publisher": "Rock na Bagnie",
+      "url": "https://rocknabagnie.pl/prawda-po-raz-drugi-na-bagnie/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Potvrzuje wrocławský původ, vznik v roce 1994, zakladatele a rozsáhlou koncertní činnost."
+    },
+    {
+      "id": "S3",
+      "title": "Prawda – profil a historie",
+      "publisher": "Písničky-akordy.cz",
+      "url": "https://pisnicky-akordy.cz/prawda",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí polský punkrockový původ ve Wrocławi, rok 1994 a historii kapely."
+    },
+    {
+      "id": "S4",
       "title": "Fest Pod Parou 2007 – lineup",
       "publisher": "Festivaly.eu",
       "url": "https://festivaly.eu/fest-pod-parou-2007",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 17.–18. 8. 2007 v areálu Na Liščí stezce, Moravská Třebová."
+      "notes": "Uvádí Prawdu mezi účinkujícími 17.–18. 8. 2007."
     }
   ],
   "field_verification": {
@@ -36,40 +117,74 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -84,13 +199,21 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
@@ -108,6 +231,276 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
   }
 }
