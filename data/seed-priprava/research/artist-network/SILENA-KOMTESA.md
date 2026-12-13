@@ -118,6 +118,68 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 - Punk.cz seznam kapel CZ/SK Šílenou komtesu neobsahuje; sám provozovatel výslovně upozorňuje, že katalog není úplný. Nepovažovat za důkaz neexistence.
 - Nebyl nalezen plakát, report, dobový program ani archiv kapely, který by potvrzoval konkrétní koncert Šílené komtesy.
 
+## Nové podněty od uživatele a jejich ověřování (13. 12. 2026)
+
+Uživatel dodal soubor konkrétních vodítek z dalších archivních zdrojů. Níže jsou oddělena tvrzení, která mají zatím jen podobu rešeršního podnětu, od skutečně ověřených údajů. Žádné neověřené jméno ani místo není automaticky považováno za člena nebo koncertní venue.
+
+### Akademická práce o fanzinech
+- Martin Mahdal, `Obsahová analýza punkových fanzinů na území střední Moravy mezi lety 1976–2006`, bakalářská práce, Univerzita Palackého v Olomouci, 2020. Katalogový záznam ověřen: https://theses.cz/id/06c554/
+- Záznam uvádí 40 stran a 20 příloh; odkaz na PDF: https://theses.cz/id/06c554/Bakalarka-prace-Mahdal-2020-final-stag.pdf/
+- **Zatím neověřeno:** tvrzení, že práce zachycuje čtyři texty Šílené komtesy v jednom fanzinu. Plný text se nepodařilo stáhnout přes dostupné nástroje; nelze zatím určit název zinu, číslo, strany ani typ textů. Po získání PDF je nutné hledat všechny varianty `Šílená komtesa`, `ŠK`, `Silena komtesa`, názvy skladeb a především ručně projít přílohy.
+- Bibliografický katalog práce je zapsán jako zdroj S16 v profilu kapely; samotný katalog nepotvrzuje zmínky o Šílené komtesě.
+
+### Kali Music
+- Abecední rejstřík Kali Music obsahuje položku `Šílená komtesa`: https://kali-music.cz/obsah/interpreti/
+- **Zatím neověřeno:** konkrétní článek o kazetě `Fetiš` (1997) a zmínce o `Psychalgii` (1998), včetně tvrzení, že kapela hrála převážně lokálně na Rosicku, Zbýšovsku a Brněnsku. Rejstřík sám neobsahuje odkaz na článek ani tyto podrobnosti. Konkrétní článek je třeba dohledat přes vyhledávání Kali Music nebo interní vyhledávání webu.
+- Rejstřík Kali Music je zapsán jako S17 v profilu; je to pouze důkaz katalogového zařazení.
+
+### Kazeta Fetiš (1997) a Kino Horník, Zbýšov
+- Bandzone/Punk Archiv potvrzuje titul `Fetiš (1997)` a 16 skladeb: https://bandzone.cz/silenakomtesa/video/Nsjddox7XvCQT9nH
+- **Nové uživatelské vodítko, zatím bez nezávislého ověření:** údaj na původní kazetě má uvádět, že nahrávka vznikla „na ex“ 20. 12. 1997 v kině Horník ve Zbýšově. Pokud se potvrdí z obrazu kazetového obalu/vložky nebo z katalogového záznamu s reprodukcí obalu, jde o důležitý doklad místa a data živé nahrávky.
+- Pozor na klasifikaci: datum a místo pořízení live nahrávky **není samo o sobě automaticky samostatným koncertním eventem**. Je třeba ověřit, zda se skutečně jednalo o veřejné vystoupení, zda šlo o jeden souvislý záznam koncertu, a zda existuje publikum/plakát/svědectví. Do té doby Kino Horník evidovat jako údajné místo live nahrávky, nikoli potvrzenou koncertní akci.
+- Uživatel uvádí také vydavatele Déoadanoe Agency; tento údaj zatím nebyl doložen dostupným nezávislým zdrojem.
+
+### Další možné koncertní lokace
+- **Bučovice, přibližně 1996:** uživatel uvádí svědectví pamětníka v komentářích pod článkem Kali Music, podle něhož Šílenou komtesu viděl naživo a následná reakce potvrzuje vystoupení v Bučovicích. Konkrétní článek ani komentáře se zatím nepodařilo dohledat. Jde o prioritní stopu k nalezení a archivaci URL, autora, přesného znění, data komentáře a kontextu.
+- **Music Park, Vyškov:** uživatel uvádí, že Discogs spojuje Šílenou komtesu a bubeníka Motýla Otu s Music Parkem. Zatím nebyl nalezen konkrétní Discogs release/artist/credit záznam, který by tento údaj potvrdil. I po potvrzení je nutné rozlišit místo nahrávání, venue uvedené v kreditech a skutečný koncert.
+- **Region Rosice–Zbýšov–Brno:** tvrzení o převážně lokální koncertní činnosti je zatím obecné svědectví bez konkrétních dat a názvů míst. Nepoužívat jako důvod k zakládání eventů.
+
+### Personální sestavy – dosud pouze vodítka
+Uživatel dodal dvě údajné sestavy. Žádné z těchto přezdívek zatím nemáme potvrzené primárním pramenem ani přiřazené ke konkrétním civilním osobám. Nezakládat zatím personální profily s tvrzením o identitě, dokud nebude získán buklet, obal, dobový zin nebo spolehlivá vzpomínka.
+
+**Podřezávání mladejch žil (1991), údajné obsazení:**
+- Crazy – zpěv
+- Holohlavej strejda – kytara, zpěv
+- Poupě – baskytara
+- Motýl Ota – bicí
+
+**Pozdější období, údajné obsazení:**
+- Crazy – zpěv
+- Staš Man – saxofon
+- Klukáš – kytara
+- Mara – baskytara
+- Motýl Ota – bicí
+
+Zvlášť prověřit, zda je Petr Jurníček, o němž Mikroregion Kahan uvádí, že zpíval v Šílené komtesě, totožný s přezdívkou Crazy. Zatím to nelze předpokládat ani spojit.
+
+### Syrová pravda Blanky Kudeříkové (1995)
+- Dosud potvrzeno: PUNKWORLD uvádí Šílenou komtesu mezi tagy příspěvku o kompilaci; Fobiazine a profil Močový Khameni potvrzují existenci kazetové kompilace.
+- **Nové uživatelské vodítko, dosud nepotvrzený tracklist:** Šílená komtesa měla přispět skladbami `Těla`, `Poměr` a `Děvka`; kompilace měla být katalogové číslo PH 000 vydavatelství Papagájův Hlasatel Records.
+- Dosavadní katalogové podklady potvrzují `Dvě těla` a `Poměr` na albu `Podřezávání mladejch žil` a `Barová děvka` na téže nahrávce. Je nutné zjistit, zda `Těla` znamená `Dvě těla` a `Děvka` znamená `Barová děvka`, nebo jde o jiné zkrácené názvy/alternativní verze.
+- Předchozí tvrzení o účasti na kompilaci zůstává zatím jen pravděpodobnou stopou; tag PUNKWORLD není tracklist. Potřebujeme fotografii obalu/vložky, původní kazetu nebo úplný katalog Papagájova hlasatele.
+
+### Discogs – co je třeba konkrétně dohledat
+- Uživatel uvádí Discogs jako zdroj pro katalogizaci kazet, údaje o studiu Roberta Jančíka / Johnie Walker, místo Kino Horník a Music Park Vyškov.
+- Při aktuálním vyhledávání nebyl nalezen konkrétní Discogs záznam, který by tyto údaje potvrdil. Je třeba vyhledat všechny varianty názvu interpreta i jednotlivé tituly a zkontrolovat sekce Notes, Credits, Recorded at, Mixed at, Companies, etc.
+- Údaj o nahrávání `Podřezávání mladejch žil` ve studiu Roberta Jančíka / Johnie Walker v Brně v roce 1991 je zatím uživatelské vodítko, nikoli ověřený údaj v tomto katalogu.
+
+### Ověřené nové skutečnosti při této kontrole
+- Theses.cz potvrzuje bibliografickou existenci a rozsah práce Martina Mahdala; její konkrétní obsah ohledně Šílené komtesy zatím ověřen není.
+- Kali Music má Šílenou komtesu ve svém abecedním rejstříku interpretů; konkrétní článek nebyl nalezen.
+- Bandzone potvrzuje Fetiš (1997) a jeho tracklist, nikoli údaje o místě či datu nahrávání.
+- Hudebniskupiny.cz potvrzuje na albu `Podřezávání mladejch žil` skladby `Dvě těla` a `Poměr`; neprokazuje účast na kompilaci Syrová pravda.
+- Žádný nový koncertní event zatím nebyl vytvořen, protože zatím nebylo získáno nezávisle ověřitelné datum a doklad veřejného vystoupení.
+
 ## Prioritní další kroky
 1. Získat samotný obsah encyklopedického hesla ProjektPunk / Rock proti proudu; index sám nestačí.
 2. Dohledat první ročníky MišMaš party (1994–1998) a ověřit, zda existuje lineup nebo fotografie s kapelou.
