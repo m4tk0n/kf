@@ -1,0 +1,189 @@
+{
+  "id": "b001130C",
+  "name": "Cadaveres",
+  "genres": [
+    "hardcore",
+    "thrash metal"
+  ],
+  "country": "HU",
+  "city": "Székesfehérvár",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Maďarská hardcore/thrashmetalová kapela, která vznikla v létě 2005 po rozpadu skupiny Cadaveres de Tortugas. Novou sestavu založil kytarista Péter Körmöczi; skupina navázala na hudební odkaz předchozí kapely, ale postupně si vytvořila vlastní zvuk. V roce 2006 vydala debutové album Soul of a New Breed, v roce 2007 EP Lost Souls – The Hidden Tracks a v listopadu 2008 druhé album Evilution. Je uvedena v dobovém oznámení Punk Islandu vol. 5 (2006). Nejde o stejnou entitu jako dřívější Cadaveres de Tortugas.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2006,
+      "nazev": "Soul of a New Breed",
+      "nosic": "album"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Lost Souls – The Hidden Tracks",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Evilution",
+      "nosic": "album"
+    },
+    {
+      "rok": 2010,
+      "nazev": "MindStream",
+      "nosic": "album"
+    },
+    {
+      "rok": 2011,
+      "nazev": "Digital Stream",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cadaveres – biografie, sestava a diskografie",
+      "publisher": "A38 Hajó",
+      "url": "https://www.a38.hu/en/artist/cadaveres",
+      "accessed_at": "2026-12-13",
+      "type": "venue_artist_profile",
+      "notes": "Uvádí vznik v roce 2005 po rozpadu Cadaveres de Tortugas, město Székesfehérvár, sestavu, debut Soul of a New Breed (2006), EP Lost Souls (2007) a album Evilution (2008)."
+    },
+    {
+      "id": "S2",
+      "title": "Cadaveres – Punk Island 2006",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1919",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový článek k Punk Island vol. 5 uvádí Cadaveres mezi maďarskými kapelami programu 21.–22. 7. 2006."
+    },
+    {
+      "id": "S3",
+      "title": "Cadaveres de Tortugas – historie kapely",
+      "publisher": "Encyclopaedia Metallum",
+      "url": "https://www.metal-archives.com/bands/Cadaveres_de_Tortugas/3540518266",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_band_profile",
+      "notes": "Dokládá, že Cadaveres de Tortugas působili v letech 1993–2005 a po rozpadu v roce 2005 založil Péter Körmöczi novou kapelu Cadaveres."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
