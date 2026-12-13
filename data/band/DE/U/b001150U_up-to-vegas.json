@@ -22,24 +22,24 @@
   "url_logo": null,
   "diskografie": [
     {
-      "title": "Hellish Nightmare",
-      "year": 2001,
-      "type": "mini CD"
+      "rok": 2001,
+      "nazev": "Hellish Nightmare",
+      "nosic": "mini CD"
     },
     {
-      "title": "For Once and All",
-      "year": 2002,
-      "type": "mini CD"
+      "rok": 2002,
+      "nazev": "For Once and All",
+      "nosic": "mini CD"
     },
     {
-      "title": "Voodoo Truckin'",
-      "year": 2003,
-      "type": "album"
+      "rok": 2003,
+      "nazev": "Voodoo Truckin'",
+      "nosic": "album"
     },
     {
-      "title": "Punkstyle Rock'n'Roll",
-      "year": 2005,
-      "type": "album"
+      "rok": 2005,
+      "nazev": "Punkstyle Rock'n'Roll",
+      "nosic": "album"
     }
   ],
   "sources": [
@@ -433,43 +433,7 @@
         "S4"
       ]
     },
-    "/diskografie/0/title": {
-      "verified": true,
-      "source_ids": [
-        "S4"
-      ]
-    },
-    "/diskografie/0/year": {
-      "verified": true,
-      "source_ids": [
-        "S4"
-      ]
-    },
-    "/diskografie/0/type": {
-      "verified": true,
-      "source_ids": [
-        "S4"
-      ]
-    },
     "/diskografie/1": {
-      "verified": true,
-      "source_ids": [
-        "S4"
-      ]
-    },
-    "/diskografie/1/title": {
-      "verified": true,
-      "source_ids": [
-        "S4"
-      ]
-    },
-    "/diskografie/1/year": {
-      "verified": true,
-      "source_ids": [
-        "S4"
-      ]
-    },
-    "/diskografie/1/type": {
       "verified": true,
       "source_ids": [
         "S4"
@@ -482,49 +446,7 @@
         "S4"
       ]
     },
-    "/diskografie/2/title": {
-      "verified": true,
-      "source_ids": [
-        "S3",
-        "S4"
-      ]
-    },
-    "/diskografie/2/year": {
-      "verified": true,
-      "source_ids": [
-        "S3",
-        "S4"
-      ]
-    },
-    "/diskografie/2/type": {
-      "verified": true,
-      "source_ids": [
-        "S3",
-        "S4"
-      ]
-    },
     "/diskografie/3": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/3/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/3/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S3"
-      ]
-    },
-    "/diskografie/3/type": {
       "verified": true,
       "source_ids": [
         "S1",
@@ -658,6 +580,84 @@
     "/sources/8/id": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
     }
   }
 }
