@@ -88,6 +88,11 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 - ProjektPunk.cz zařazuje název Šílená komtesa do oddílu Rock a folk. Knižní PDF autora Ladislava Ašenbrenera (2021) má 1823 stran; oddíl Rock a folk začíná na straně 1699. PDF je veřejně nabízeno ke stažení, ale jeho přímé načtení přes dostupný webový nástroj selhalo: https://www.projektpunk.cz/kniha. Autor na stránce uvádí veřejný kontakt troomar@gmail.com. Priorita: získat text hesla a ověřit, zda se vztahuje k rosické kapele.
 - Bandzone současný výpis koncertů kapely neposkytl žádný ověřitelný koncert. Negativní výsledek neprokazuje, že kapela nikdy nehrála.
 
+### Hluboká orba – digitalizované fanziny 1993–1999
+- Přes archiv ziny.info jsou dostupné stránky PunkGenu pro čísla Hluboké orby: #1/1993, #3/1994, #5–6/1995, #7/1995, #10–11/1996, #14/1997, #15–16/1998 a #17–18/1999: https://ziny.info/h/hluboka-orba/
+- V textové vrstvě / seznamu obsahu těchto deseti čísel nebyl nalezen řetězec „Šílená“. Stránky však nejsou OCR celých naskenovaných výtisků; negativní výsledek tedy nevylučuje zmínku uvnitř skenů.
+- Priorita: ručně prohlédnout dostupné skeny, zejména rubriky koncertních reportů, recenzí a seznamy demokazet. Samotné zařazení do archivní kolekce není důkazem koncertu.
+
 ## Dosavadní negativní ověření
 - Vyhledány varianty názvu s koncert/festival/akce, Rosice, Brno, Zbýšov, Ivančice, Bojkovice, Znojmo, Křenová, MišMaš, a názvy podobných interpretů.
 - Prošel dostupný archiv štítku PUNKWORLD, vybrané digitalizované fanzinové indexy a části archivu diskuse Punk.cz.
