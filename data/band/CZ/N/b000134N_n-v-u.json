@@ -275,6 +275,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový program uvádí N.V.Ú. (CZ) mezi účinkujícími Punk Islandu 22.–23. 7. 2005."
+    },
+    {
+      "id": "PI2003_VASARNAP",
+      "title": "Doborgazi underground",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/doborgazi-underground",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Předfestivalový článek z 4. 7. 2003 uvádí kapelu N.V.Ú. v seznamu plánovaných účinkujících Punk Islandu v Dobrohošti 18.–19. 7. 2003; text výslovně říká, že jmenuje pouze část účinkujících, nikoli celý line-up."
     }
   ],
   "field_verification": {
@@ -389,7 +398,8 @@
         "PI2003_TOTACI",
         "PI2006_PG",
         "PI2005_PG",
-        "PI2005_PP"
+        "PI2005_PP",
+        "PI2003_VASARNAP"
       ]
     },
     "/rok-od": {
@@ -748,7 +758,8 @@
         "PI2003_TOTACI",
         "PI2006_PG",
         "PI2005_PG",
-        "PI2005_PP"
+        "PI2005_PP",
+        "PI2003_VASARNAP"
       ]
     },
     "/sources/0/id": {
@@ -1530,6 +1541,38 @@
       "source_ids": []
     },
     "/sources/21/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/22": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/22/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/22/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/22/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/22/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/22/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/22/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/22/notes": {
       "verified": true,
       "source_ids": []
     }
