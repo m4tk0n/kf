@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková kapela z Nýřan s kořeny v roce 1993. Prošla několika změnami názvu a sestavy; současné trio tvoří Mařena, Láwa a Pegi. Na koncertě Punks and Skins United v Brně 1. 11. 2025 vystoupila společně se Stopif a Pilsner Oiquell. Účast S.A.S. na Punk Islandu v Dobrohošti 22.–23. 7. 2005 potvrzuje dobový festivalový program. Účast S.A.S. na Punk Islandu v Dobrohošti 22.–23. 7. 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN.",
+  "description": "Punkrocková kapela z Nýřan s kořeny v roce 1993. Prošla několika změnami názvu a sestavy; současné trio tvoří Mařena, Láwa a Pegi. Na koncertě Punks and Skins United v Brně 1. 11. 2025 vystoupila společně se Stopif a Pilsner Oiquell. Účast S.A.S. na Punk Islandu v Dobrohošti 22.–23. 7. 2005 potvrzuje dobový festivalový program. Účast S.A.S. na Punk Islandu v Dobrohošti 22.–23. 7. 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
   "rok-od": 1993,
   "rok-do": null,
   "prvni koncert": null,
@@ -65,6 +65,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Ročníkový přehled PUNKGEN uvádí kapelu v pátečním nebo sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Přesný den vystoupení je v tomto záznamu znám pouze tam, kde jej uvádí samostatný denní program."
+    },
+    {
+      "id": "S6",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Finální festivalový archiv uvádí účast S.A.S. na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
     }
   ],
   "field_verification": {
@@ -129,7 +138,8 @@
         "S4",
         "S5",
         "S_PI2005",
-        "PI2005_PG"
+        "PI2005_PG",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -166,7 +176,8 @@
         "S4",
         "S5",
         "S_PI2005",
-        "PI2005_PG"
+        "PI2005_PG",
+        "S6"
       ]
     },
     "/genres/0": {
@@ -342,6 +353,54 @@
     "/sources/4/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
     }
   }
 }
