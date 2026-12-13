@@ -14,7 +14,7 @@
     "facebook": "https://www.facebook.com/boozeandglory",
     "spotify": null
   },
-  "description": "Britská streetpunková a Oi! kapela založená v Londýně v roce 2009. Její texty se věnují dělnické třídě, fotbalu, přátelství a životu na ulici; hudebně navazuje na klasický britský Oi! a melodický street punk. Debutové album Always on the Wrong Side vyšlo v roce 2011, následovala Trouble Free (2013), As Bold as Brass (2014), Chapter IV (2017), Hurricane (2019) a Boys Will Be Boys (2023). Kapela koncertovala po celém světě a vystoupila také na festivalu Punkáči deťom 2022 v Trenčíně.",
+  "description": "Britská streetpunková a Oi! kapela založená v Londýně v roce 2009 třemi polskými emigranty a londýnským muzikantem. Původní sestavu tvořili Mark RSK, Liam Maher, Bart Łakomý a Mario Pawelczyk. Její texty se věnují dělnické třídě, fotbalu, přátelství a životu na ulici; hudebně navazuje na klasický britský Oi! a melodický street punk. Vydala šest studiových alb: Always on the Wrong Side (2010), Trouble Free (2011), As Bold as Brass (2014), Chapter IV (2017), Hurricane (2019) a Whiskey Tango Foxtrot (2025), vedle řady EP, splitů a singlů. Kapela vystoupila na festivalu Punkáči deťom 2022 v Trenčíně.",
   "rok-od": 2009,
   "rok-do": null,
   "prvni koncert": null,
@@ -22,63 +22,83 @@
   "url_logo": null,
   "diskografie": [
     {
-      "rok": 2011,
+      "rok": 2010,
       "nazev": "Always on the Wrong Side",
-      "nosic": null
+      "nosic": "album"
     },
     {
-      "rok": 2013,
+      "rok": 2011,
       "nazev": "Trouble Free",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 2014,
       "nazev": "As Bold as Brass",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 2017,
       "nazev": "Chapter IV",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 2019,
       "nazev": "Hurricane",
-      "nosic": null
+      "nosic": "album"
     },
     {
-      "rok": 2023,
-      "nazev": "Boys Will Be Boys",
-      "nosic": null
+      "rok": 2025,
+      "nazev": "Whiskey Tango Foxtrot",
+      "nosic": "album"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Back Where We Belong",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2018,
+      "nazev": "The Reggae Sessions Vol. 1",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2021,
+      "nazev": "The Reggae Sessions Vol. 2",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2022,
+      "nazev": "Raising the Roof",
+      "nosic": "EP"
     }
   ],
   "sources": [
     {
       "id": "S1",
+      "title": "Booze & Glory – oficiální biografie",
+      "publisher": "Booze & Glory",
+      "url": "https://www.boozeandglory.com/biography",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik v Londýně v roce 2009, původní sestavu, personální vývoj a historii kapely."
+    },
+    {
+      "id": "S2",
+      "title": "Booze & Glory – oficiální diskografie",
+      "publisher": "Booze & Glory",
+      "url": "https://www.boozeandglory.com/music",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Uvádí šest studiových alb, EP, splity a singly včetně vydání Whiskey Tango Foxtrot (2025)."
+    },
+    {
+      "id": "S3",
       "title": "Booze & Glory – oficiální web",
       "publisher": "Booze & Glory",
       "url": "https://www.boozeandglory.com/",
       "accessed_at": "2026-12-13",
       "type": "official_band_website",
-      "notes": "Oficiální web kapely."
-    },
-    {
-      "id": "S2",
-      "title": "Booze & Glory – biografie a diskografie",
-      "publisher": "MusicBrainz",
-      "url": "https://musicbrainz.org/artist/7bda0b4a-0d8c-4c8b-9e45-3d57a2f6d5aa",
-      "accessed_at": "2026-12-13",
-      "type": "music_database_profile",
-      "notes": "Uvádí Londýn, vznik 2009, street punk/Oi! a diskografii."
-    },
-    {
-      "id": "S3",
-      "title": "Booze & Glory – diskografie",
-      "publisher": "Discogs",
-      "url": "https://www.discogs.com/artist/2148842-Booze-Glory",
-      "accessed_at": "2026-12-13",
-      "type": "discography_database",
-      "notes": "Uvádí vydání alb z let 2011–2023."
+      "notes": "Uvádí 17 let činnosti, 650 odehraných koncertů a 6 studiových alb."
     },
     {
       "id": "S4",
@@ -87,7 +107,7 @@
       "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
       "accessed_at": "2026-12-13",
       "type": "official_festival_lineup",
-      "notes": "Uvádí Booze and Glory mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
+      "notes": "Uvádí Booze & Glory mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
     }
   ],
   "field_verification": {
@@ -372,6 +392,114 @@
       ]
     },
     "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/nosic": {
       "verified": true,
       "source_ids": [
         "S1",
