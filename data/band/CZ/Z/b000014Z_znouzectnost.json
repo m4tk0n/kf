@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Plzeňská punkrocková a alternativní skupina vzniklá v roce 1986. V katalogu Projekt Punk jsou doloženy živé záznamy z Plzně (1986), Dasnice, Dýšiny a Prahy (1988) i další koncertní nahrávky do roku 1993. Předfestivalový článek Vasárnap z 16. 7. 2004 uvádí kapelu v plánovaném line-upu Punk Islandu III; samostatné potvrzení odehraného setu zatím chybí. Kapela vystoupila v pátek 18. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Účinkoval(a) na koncertu Znouzectnost + N.V.Ú. – Polička 10. 3. 2023. Účinkoval(a) na koncertu Znouzectnost + N.V.Ú. – Melodka 7. 4. 2023.",
+  "description": "Plzeňská punkrocková a alternativní skupina vzniklá v roce 1986. V katalogu Projekt Punk jsou doloženy živé záznamy z Plzně (1986), Dasnice, Dýšiny a Prahy (1988) i další koncertní nahrávky do roku 1993. Předfestivalový článek Vasárnap z 16. 7. 2004 uvádí kapelu v plánovaném line-upu Punk Islandu III; samostatné potvrzení odehraného setu zatím chybí. Kapela vystoupila v pátek 18. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Účinkoval(a) na koncertu Znouzectnost + N.V.Ú. – Polička 10. 3. 2023. Účinkoval(a) na koncertu Znouzectnost + N.V.Ú. – Melodka 7. 4. 2023. Vystoupil(a) na Nejlepším PUNKOVÉM FESTU 2022 ve VZA Bunkru dne 10. 6. 2022, 21:30.",
   "rok-od": 1986,
   "rok-do": null,
   "prvni koncert": null,
@@ -75,6 +75,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_event_reference",
       "notes": "Potvrzuje účast Znouzectnost na koncertu uvedeném v názvu zdroje."
+    },
+    {
+      "id": "S7",
+      "title": "Nejlepší PUNKOVEJ FEST 2022 (vol. 2) – program",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/nejlepsi-punkovej-fest-2022-vol-2-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Znouzectnost dne 10. 6. 2022, 21:30 ve VZA Bunkru, Mokrá-Horákov."
     }
   ],
   "field_verification": {
@@ -136,7 +145,8 @@
         "PI2004_VASARNAP",
         "S2005",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -205,7 +215,8 @@
         "PI2004_VASARNAP",
         "S2005",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/sources/3/id": {
@@ -350,6 +361,54 @@
       "verified": true,
       "source_ids": [
         "S6"
+      ]
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/notes": {
+      "verified": true,
+      "source_ids": [
+        "S7"
       ]
     }
   }
