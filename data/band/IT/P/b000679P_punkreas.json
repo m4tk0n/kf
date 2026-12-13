@@ -1,31 +1,147 @@
 {
   "id": "b000679P",
   "name": "Punkreas",
-  "genres": [],
+  "genres": [
+    "punk rock",
+    "ska punk",
+    "hardcore punk"
+  ],
   "country": "IT",
-  "city": null,
+  "city": "Parabiago",
   "urls": {
-    "web": null,
+    "web": "https://punkreas.net/",
     "bandzone": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/punkreas",
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2009. Další identifikační údaje nejsou z použitého festivalového přehledu doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
+  "description": "Italská punkrocková a ska-punková kapela z Parabiaga u Milána, založená v roce 1989. Původní sestavu tvořili Cippa (zpěv), Flaco a Noyse (kytary), Paletta (basa) a Mastino (bicí). Debutovala vlastním EP Isterico (1990), následovaly United Rumors of Punkreas (1992) a Paranoia e potere (1995), které patří k zásadním nahrávkám italského punku. V dalších letech rozšířila zvuk o ska a reggae, ale zachovala punkové kořeny. Na Festu Pod Parou 2007 vystoupila jako zahraniční účinkující.",
+  "rok-od": 1989,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1990,
+      "nazev": "Isterico",
+      "nosic": "EP"
+    },
+    {
+      "rok": 1992,
+      "nazev": "United Rumors of Punkreas",
+      "nosic": null
+    },
+    {
+      "rok": 1995,
+      "nazev": "Paranoia e potere",
+      "nosic": null
+    },
+    {
+      "rok": 1997,
+      "nazev": "Punkreas '90 '93",
+      "nosic": "compilation"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Elettrodomestico",
+      "nosic": null
+    },
+    {
+      "rok": 2000,
+      "nazev": "Pelle",
+      "nosic": null
+    },
+    {
+      "rok": 2002,
+      "nazev": "Falso",
+      "nosic": null
+    },
+    {
+      "rok": 2005,
+      "nazev": "Quello che sei",
+      "nosic": null
+    },
+    {
+      "rok": 2006,
+      "nazev": "Punkreas Live",
+      "nosic": "live"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Futuro imperfetto",
+      "nosic": null
+    },
+    {
+      "rok": 2012,
+      "nazev": "Noblesse oblige",
+      "nosic": null
+    },
+    {
+      "rok": 2014,
+      "nazev": "Radio Punkreas",
+      "nosic": null
+    },
+    {
+      "rok": 2016,
+      "nazev": "Il lato ruvido",
+      "nosic": null
+    },
+    {
+      "rok": 2019,
+      "nazev": "Inequilibrio instabile",
+      "nosic": null
+    },
+    {
+      "rok": 2021,
+      "nazev": "Funny Goes Acoustic",
+      "nosic": null
+    }
+  ],
   "sources": [
     {
       "id": "S1",
-      "title": "Fest Pod Parou 2009 – lineup",
+      "title": "Punkreas – oficiální biografie",
+      "publisher": "Punkreas",
+      "url": "https://punkreas.net/bio/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik v roce 1989 v San Lorenzo di Parabiago, původní sestavu a diskografický vývoj."
+    },
+    {
+      "id": "S2",
+      "title": "Punkreas – oficiální web",
+      "publisher": "Punkreas",
+      "url": "https://punkreas.net/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Potvrzuje původ v Parabiagu, rok 1989 a aktuální sestavu."
+    },
+    {
+      "id": "S3",
+      "title": "Punkreas – biografie a diskografie",
+      "publisher": "Rockol",
+      "url": "https://www.rockol.it/artista/punkreas",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí historii kapely a diskografii od Isterico (1990) dále."
+    },
+    {
+      "id": "S4",
+      "title": "Punkreas – diskografie",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/5f9205a0-05ae-4d1f-825c-6995f999ce5c",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_discography",
+      "notes": "Uvádí vydání od roku 1990 do roku 2021."
+    },
+    {
+      "id": "S5",
+      "title": "Fest Pod Parou 2007 – lineup",
       "publisher": "Festivaly.eu",
-      "url": "https://festivaly.eu/fest-pod-parou-2009",
-      "accessed_at": "2026-12-12",
+      "url": "https://festivaly.eu/fest-pod-parou-2007",
+      "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 20.–22. 8. 2009 v areálu Na Liščí stezce, Moravská Třebová."
+      "notes": "Uvádí Punkreas mezi účinkujícími 17.–18. 8. 2007."
     }
   ],
   "field_verification": {
@@ -36,36 +152,72 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -77,37 +229,515 @@
     },
     "/email": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/url_logo": {
       "verified": false,
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
       "source_ids": []
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/11/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/12/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/12/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/12/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/13/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/13/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/13/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/14/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/14/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/14/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     }
   }
 }
