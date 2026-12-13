@@ -1,0 +1,208 @@
+{
+  "id": "v000282R",
+  "name": "Restaurace Baráčnický Dům (U Meisnerů)",
+  "country": "CZ",
+  "city": "Kladno",
+  "address": {
+    "street": "Milady Horákové",
+    "number": "403",
+    "postal_code": "272 01"
+  },
+  "description": "Restaurace a kulturní prostor U Meisnerů, známý také jako Baráčnický Dům, v Kladně. Kapacita velkého sálu pro koncerty je podle archivu Darkzin až 400 osob. V místě byl plánován Bastardfest vol. VI dne 22. 1. 2022, který byl následně zrušen.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Restaurace Baráčnický Dům – profil místa a archiv akcí",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/mista-cesko/restaurace-baracnicky-dum/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile",
+      "notes": "Uvádí U Meisnerů, M. Horákové 403, Kladno, GPS a kapacitu až 400 osob; v archivu uvádí Bastardfest vol. VI jako zrušený."
+    },
+    {
+      "id": "S2",
+      "title": "Bastardfest vol. VI – U Meisnerů",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/26474-bastardfest-vol-vi",
+      "accessed_at": "2026-12-13",
+      "type": "cancelled_event_listing",
+      "notes": "Uvádí místo U Meisnerů, Kladno, a výslovně označuje akci jako zrušenou."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/postal_code": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
