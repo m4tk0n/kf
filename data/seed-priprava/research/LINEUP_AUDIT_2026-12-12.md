@@ -992,3 +992,10 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - `e000691T` The Casualties / Rumkicks / N.V.Ú. / Ostrov P – Barrák Music Club, Ostrava, 11. 11. 2023 od 19:00. Vytvořen event a doplněn listopadový index.
 - Kompletní čtveřici účinkujících potvrzuje oficiální pořadatel Fest Pod Parou i oficiální archiv Barráku. Pořadatel uvádí, že Ostrov P zahájí program v 19:05.
 - Všechny čtyři profily už měly zdroj oficiálního pořadatele připojený; venue `v000140B` bylo doplněno o další záznam z oficiální historie klubu.
+
+
+### Fest Pod Parou 2023 – sobota 29. 7. (N.V.Ú. day)
+- `e000692F` vytvořen jako samostatný denní záznam pro 29. 7. 2023, Bojiště, Trutnov. Line-up obsahuje všech 15 interpretů z denního rozpisu: RV-4, Falešný obvinění, Paragraf 219, Sex Deviants, Censorshit, Staré Pušky, Streetmachine, Blatoidea, Pestpocken, N.V.Ú., Total Chaos, The Carburetors, The Exploited, Dummy Toys a Call the Cops.
+- N.V.Ú. vystoupila podle programu v 19:00–19:50. Festivaly.eu/setlist.fm i Atlas Česka přiřazují N.V.Ú. k 29. 7.; oficiální pořadatel připomíná její 20. vystoupení na 20. ročníku.
+- Vytvořeny profily chybějících zahraničních kapel: Blatoidea (`b001292B`), Pestpocken (`b001293P`), Dummy Toys (`b001294D`) a Call the Cops (`b001295C`). Všechny nové profily byly zařazeny do band indexů. Ostatní účinkující jsou propojeni s existujícími profily.
+- Dva poslední sloty denního programu (Dummy Toys 00:00–00:50 a Call the Cops 01:05–01:50) následují po půlnoci a kalendářně spadají na 30. 7.; ponechány v denním programu 29. 7. podle zdroje Atlas Česka.
