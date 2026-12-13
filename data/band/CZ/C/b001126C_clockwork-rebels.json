@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punkrocková kapela, kterou Bandzone řadí k punk-rocku a uvádí jako neaktivní. Last.fm ji charakterizuje jako streetpunkovou skupinu z Prahy. Dobový program Punk Islandu ji uvádí mezi českými účinkujícími v Dobrohošti v červenci 2008. Rok založení, sestava a diskografie zatím nejsou doloženy spolehlivými zdroji. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem.",
+  "description": "Pražská punkrocková kapela, kterou Bandzone řadí k punk-rocku a uvádí jako neaktivní. Last.fm ji charakterizuje jako streetpunkovou skupinu z Prahy. Dobový program Punk Islandu ji uvádí mezi českými účinkujícími v Dobrohošti v červenci 2008. Rok založení, sestava a diskografie zatím nejsou doloženy spolehlivými zdroji. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem. Kapela je uvedena také v programu Punk Islandu vol. 7 v červenci 2008.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -56,6 +56,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí Clockwork Rebels mezi účinkujícími."
+    },
+    {
+      "id": "PI2008_PG",
+      "title": "Punk Island vol. 7 – program and line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program Punk Islandu vol. 7 v Dobrohošti 18.–19. 7. 2008 uvádí Clockwork Rebels v line-upu."
     }
   ],
   "field_verification": {
@@ -129,7 +138,8 @@
         "S1",
         "S2",
         "S3",
-        "PI2008"
+        "PI2008",
+        "PI2008_PG"
       ]
     },
     "/rok-od": {
@@ -162,7 +172,8 @@
         "S1",
         "S2",
         "S3",
-        "PI2008"
+        "PI2008",
+        "PI2008_PG"
       ]
     },
     "/sources/0": {
