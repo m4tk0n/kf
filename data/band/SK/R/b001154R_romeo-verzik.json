@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská rocková skupina založená v roce 1995 v Šamoríně. Původní sestavu tvořili Kovács Koppány, Kovács László „Kova“, Kálmán Zsolt „Püke“ a Szamaránszky János „Sancho“. Raný zvuk vycházel z dirty rock'n'rollu a byl ovlivněn Motörheadem a Tankcsapdou; později přibyly metalovější prvky. Dobová zpráva z července 2003 ji uvádí v programu Punk Islandu v Doborgazu.",
+  "description": "Slovenská rocková skupina založená v roce 1995 v Šamoríně. Původní sestavu tvořili Kovács Koppány, Kovács László „Kova“, Kálmán Zsolt „Püke“ a Szamaránszky János „Sancho“. Raný zvuk vycházel z dirty rock'n'rollu a byl ovlivněn Motörheadem a Tankcsapdou; později přibyly metalovější prvky. Dobová zpráva z července 2003 ji uvádí v programu Punk Islandu v Doborgazu. Dobový report zmiňuje kapelu v souvislosti se sobotním publikem prvního Punk Islandu v červenci 2002; neuvádí však úplný časový rozpis.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
@@ -79,6 +79,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_preview",
       "notes": "Dobová zpráva z 4. 7. 2003 oznamuje kapelu v programu Punk Islandu 18.–19. 7. 2003 v Doborgazu."
+    },
+    {
+      "id": "PI2002_UJSZO",
+      "title": "Kinek kell ma egy sziget? – Punk Island I report",
+      "publisher": "Új Szó",
+      "url": "https://ujszo.com/kultura/kinek-kell-ma-egy-sziget",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Report zmiňuje Rómeó Vérzik mezi kapelami, jejichž fanoušci tvořili sobotní publikum prvního Punk Islandu; neuvádí ji výslovně v úplném časovém rozpisu."
     }
   ],
   "field_verification": {
@@ -157,7 +166,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "PI2003_VASARNAP"
+        "PI2003_VASARNAP",
+        "PI2002_UJSZO"
       ]
     },
     "/rok-od": {
@@ -290,7 +300,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "PI2003_VASARNAP"
+        "PI2003_VASARNAP",
+        "PI2002_UJSZO"
       ]
     },
     "/sources/0": {
