@@ -20,7 +20,23 @@
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1991,
+      "nazev": "Podřezávání mladejch žil",
+      "nosic": null
+    },
+    {
+      "rok": 1997,
+      "nazev": "Fetiš",
+      "nosic": "MC"
+    },
+    {
+      "rok": 1998,
+      "nazev": "Psychalgie",
+      "nosic": null
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -29,7 +45,7 @@
       "url": "https://bandzone.cz/silenakomtesa",
       "accessed_at": "2026-12-13",
       "type": "band_profile",
-      "notes": "Potvrzuje název, žánrové štítky Punk a Psychedelic, Rosice, odkaz na profil a nahrávky; profil uvádí ukončení činnosti."
+      "notes": "Potvrzuje název, žánrové štítky Punk a Psychedelic, Rosice, odkaz na profil a nahrávky; profil uvádí ukončení činnosti. Profil aktuálně uvádí tři alba ve své sekci Hudba: Fetiš (1997) a archivní video k Podřezávání mladejch žil (1991); skladby jsou na profilu publikovány jako jednotlivé položky v roce 2013."
     },
     {
       "id": "S2",
@@ -93,6 +109,15 @@
       "accessed_at": "2026-12-13",
       "type": "compilation_reference",
       "notes": "Video zveřejněné 31. 8. 2013 uvádí v tracklistu na pozici 19 skladbu Šílená komtesa – Barová děvka. Jde o kompilaci, nikoli koncertní záznam."
+    },
+    {
+      "id": "S9",
+      "title": "Šílená komtesa – Podřezávání mladejch žil (1991), archivní video a tracklist",
+      "publisher": "Bandzone.cz / Punk Archiv",
+      "url": "https://bandzone.cz/silenakomtesa/video/TFgNdGvJwZ0Tndij",
+      "accessed_at": "2026-12-13",
+      "type": "release_reference",
+      "notes": "Bandzone profil kapely odkazuje na video nazvané Podřezávání mladejch žil (1991); popis uvádí 19 skladeb v pořadí. Podporuje album a tracklist, ale nepředstavuje koncertní záznam."
     }
   ],
   "field_verification": {
@@ -162,7 +187,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -186,8 +212,12 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S9"
+      ]
     },
     "/genres/0": {
       "verified": true,
@@ -409,7 +439,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/sources/4": {
@@ -602,6 +633,130 @@
       "verified": true,
       "source_ids": [
         "S8"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S9"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S9"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S9"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S2",
+        "S9"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/notes": {
+      "verified": true,
+      "source_ids": [
+        "S9"
       ]
     }
   }
