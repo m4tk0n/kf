@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Hardcorepunková kapela z Blatné, založená na jaře 1997; doložena Bandzone.",
+  "description": "Hardcorepunková kapela z Blatné, založená na jaře 1997; doložena Bandzone. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -28,6 +28,24 @@
       "accessed_at": "2026-12-12",
       "type": "band_profile",
       "notes": "Hardcorepunková kapela z Blatné, založená na jaře 1997; doložena Bandzone."
+    },
+    {
+      "id": "S2",
+      "title": "Olomouc – Zatrest Fest",
+      "publisher": "Punk Floid – oficiální web kapely",
+      "url": "https://www.punkfloid.com/olomouc-zatrest-fest",
+      "type": "official_band_festival_lineup",
+      "notes": "Oficiální program Zatrest Festu 20. 6. 2026 uvádí kapelu Funkce šroubu v jedenáctičlenném line-upu.",
+      "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S3",
+      "title": "ZATREST FEST 2026",
+      "publisher": "Festíky.cz",
+      "url": "https://www.festiky.cz/zatrest-fest-2026/",
+      "type": "festival_listing",
+      "notes": "Festivalový přehled potvrzuje účast kapely Funkce šroubu na Zatrest Festu v Olomouci-Chomoutově 20. 6. 2026.",
+      "accessed_at": "2026-12-13"
     }
   ],
   "field_verification": {
@@ -58,13 +76,113 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
