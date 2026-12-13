@@ -1,0 +1,154 @@
+{
+  "id": "b001008P",
+  "name": "Primary Resistance",
+  "genres": [
+    "hardcore",
+    "metal",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Ostrava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/primaryresistance",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ostravská hardcore-metalová kapela založená v roce 2012. Vlastní styl označuje jako „metan core“, kombinující hardcore s deathmetalovými a thrashovými prvky. Její vystoupení s N.V.Ú., Streetmachine a IQ:60 v Ostravě 1. 3. 2024 dokládá koncertní historie N.V.Ú.",
+  "rok-od": 2012,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "N.V.Ú. – odehrané koncerty",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/interpreti/nvu/4958/uskutocnene-akcie",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí koncert N.V.Ú. + Streetmachine + Primary Resistance + IQ:60 v Ostravě 1. 3. 2024."
+    },
+    {
+      "id": "S2",
+      "title": "Primary Resistance – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/primaryresistance",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Ostravu a sestavu členů z kapel Disfigured Corpse, Boycott, Deaf1culto a Deaf99."
+    },
+    {
+      "id": "S3",
+      "title": "Primary Resistance – historie",
+      "publisher": "BackstageHub",
+      "url": "https://backstagehub.cz/e/primary-resistance",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí vznik v roce 2012, Ostravu a styl metan core kombinující hardcore, death metal a thrash."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
