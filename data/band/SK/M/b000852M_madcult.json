@@ -1,0 +1,284 @@
+{
+  "id": "b000852M",
+  "name": "Madcult",
+  "genres": [
+    "hardcore",
+    "alternative metal",
+    "mathcore",
+    "hardcore punk"
+  ],
+  "country": "SK",
+  "city": "Zvolen",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/madcult",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská hardcore-alternativní kapela ze Zvolena, založená v roce 2001. Trio tvořili Ján „Jago“ (bicí), Filip „Fifo“ (kytara a zpěv) a baskytarista Ivan, který koncem roku 2008 nahradil původního basáka Cedriga. Kapela mísila hardcore s alternativními a metalovými vlivy; v rozhovoru uváděla, že stylově ráda kombinuje různé směry. Vydala EP 4 Reasons 4 Failure(s) a promo nahrávky z let 2006–2010. Na Fulnekfestu 2010 vystoupila v programu.",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2006,
+      "nazev": "Promo 06",
+      "nosic": "promo"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Promo 08",
+      "nosic": "promo"
+    },
+    {
+      "rok": 2010,
+      "nazev": "4 Reasons 4 Failure(s)",
+      "nosic": "EP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Madcult – profil a sestava",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/madcult",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Zvolen, vznik 2001, sestavu a nahrávky 2008–2010."
+    },
+    {
+      "id": "S2",
+      "title": "Madcult – rozhovor",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/4316/madcult-deset-otazek",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Rozhovor uvádí vznik 2001, členy, hudební přístup a nahrávání EP."
+    },
+    {
+      "id": "S3",
+      "title": "Madcult – koncertní profil",
+      "publisher": "Děčín.cz",
+      "url": "https://www.decin.cz/2011/04/all-heads-torment-tour-2011/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_profile",
+      "notes": "Uvádí Madcult jako slovenské trio ze Zvolena a styl math hardcore s přesahy."
+    },
+    {
+      "id": "S4",
+      "title": "Fulnekfest 2010 – program",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/3932/fulnekfest-2010-info",
+      "accessed_at": "2026-12-13",
+      "type": "festival_program",
+      "notes": "Uvádí Madcult mezi účinkujícími 14.–15. 5. 2010 ve Fulneku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
