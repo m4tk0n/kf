@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Koncertní klub uvedený v archivu PUNKGEN jako místo koncertu 25. 4. 2015. Přesná adresa a další identifikační údaje nejsou zatím ověřeny.",
+  "description": "Koncertní klub uvedený v archivu PUNKGEN jako místo koncertu 25. 4. 2015. Přesná adresa a další identifikační údaje nejsou zatím ověřeny. Další doložený koncert: 5. 4. 2024 v rámci Mosh a Pogo koncertu.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 25. 4. 2015 v 17:00 v klubu Oko v Havlíčkově Brodě program TOTAL CHAOS, NAČO NÁZOV, ZAČIATOK KONCA, N.V.Ú., DO ŘADY!, ČERTŮF PUNK, JUST WÄR a ANGRY BRIGADE."
+    },
+    {
+      "id": "S76",
+      "title": "V Havlíčkově Brodě se chystá pěkná punk/hardcorová veselice",
+      "publisher": "RockShock",
+      "url": "https://www.irockshock.net/v-havlickove-brode-se-chysta-pekna-punk-hardcorova-veselice/",
+      "notes": "Potvrzuje koncert 5. 4. 2024 od 20:00 v klubu OKO v Havlíčkově Brodě s účastí N.V.Ú., Streetmachine, Tass, Salazar a Carrera Kai.",
+      "accessed_at": "2026-12-13",
+      "type": "event_listing"
     }
   ],
   "field_verification": {
@@ -53,7 +62,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S75"
+        "S75",
+        "S76"
       ]
     },
     "/urls": {
@@ -63,7 +73,56 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S75"
+        "S75",
+        "S76"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S76"
       ]
     }
   }
