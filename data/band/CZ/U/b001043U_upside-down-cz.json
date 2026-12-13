@@ -1,0 +1,155 @@
+{
+  "id": "b001043U",
+  "name": "Upside Down!cz",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Litomyšl",
+  "urls": {
+    "web": "https://www.upsidedownpunk.cz/",
+    "bandzone": "https://bandzone.cz/upsidedowncz",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punkrocková kapela z Litomyšle, která podle vlastního webu působí od roku 2014. Vystoupila na punkovém festivalu v Mírovce 23. 9. 2023 společně se Stopif, Vision Days, Zputnikem a dalšími kapelami.",
+  "rok-od": 2014,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkový festival – Mírovka 2023",
+      "publisher": "RockShock",
+      "url": "https://www.irockshock.net/cecek-records-zve-na-dalsi-varku-koncertu-v-havlickove-brode-a-okoli/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Line-up punkového festivalu v Mírovce u Havlíčkova Brodu 23. 9. 2023 uvádí Vision Days, Zputnik, Žádnej Stres, TASS, Bermudskej kvádr, Barbar Punk, Upside Down ! CZ, Biblbroxx a Stopif."
+    },
+    {
+      "id": "S2",
+      "title": "Upside Down!cz – oficiální web a historie",
+      "publisher": "Upside Down!cz",
+      "url": "https://www.upsidedownpunk.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Litomyšl, punkrockové zaměření a aktivitu od roku 2014."
+    },
+    {
+      "id": "S3",
+      "title": "Upside Down!cz – koncertní historie",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/interpreti/upside-down-cz/1425207/uskutecnene-akce",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí historické koncerty kapely včetně společných akcí s !V.V.Ú. a N.V.Ú."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
