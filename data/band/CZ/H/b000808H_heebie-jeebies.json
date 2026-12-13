@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká ska-punková kapela z Hronova, založená v roce 1993. Ve své tvorbě mísí punk s dechovou sekcí, melodickými vokály, ska a dalšími vlivy. V dlouholeté sestavě se objevili Tomáš Peterka „Bréba“ (zpěv), Honza Říha (bicí), Aleš Kulda (zpěv a kytara), Franěk Hugo (basa), Honza Zajda (trubka), Michal Říha a Martin Poláček; novější sestavu doplnili Borek, Pablo, Jirka Zalis a další. Vydala alba Fuckinboys (1998), Krotitelé ruchů (2004), To se tam nevejde (2008), Ctrl+C, Ctrl+V (2012), Cirkus (2017) a Já jsem Ty (2023). Na Underground Festu V v Martině vystoupila v červnu 2008.",
+  "description": "Česká ska-punková kapela z Hronova, založená v roce 1993. Ve své tvorbě mísí punk s dechovou sekcí, melodickými vokály, ska a dalšími vlivy. V dlouholeté sestavě se objevili Tomáš Peterka „Bréba“ (zpěv), Honza Říha (bicí), Aleš Kulda (zpěv a kytara), Franěk Hugo (basa), Honza Zajda (trubka), Michal Říha a Martin Poláček; novější sestavu doplnili Borek, Pablo, Jirka Zalis a další. Vydala alba Fuckinboys (1998), Krotitelé ruchů (2004), To se tam nevejde (2008), Ctrl+C, Ctrl+V (2012), Cirkus (2017) a Já jsem Ty (2023). Na Underground Festu V v Martině vystoupila v červnu 2008. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
   "rok-od": 1993,
   "rok-do": null,
   "prvni koncert": null,
@@ -88,6 +88,15 @@
       "accessed_at": "2026-12-13",
       "type": "event_announcement",
       "notes": "Uvádí Heebie-Jeebies mezi účinkujícími 20.–21. 6. 2008 v Martině."
+    },
+    {
+      "id": "S5",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Finální festivalový archiv uvádí účast Heebie Jeebies na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
     }
   ],
   "field_verification": {
@@ -167,7 +176,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -377,7 +387,56 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
