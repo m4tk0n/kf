@@ -1,0 +1,134 @@
+{
+  "id": "v000256A",
+  "name": "Alternativní klub Tyjátr",
+  "country": "CZ",
+  "city": "Svitavy",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Koncertní prostor v Svitavy. Jeho využití jako místa koncertu je doloženo archivním záznamem akce N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy. Přesná adresa a další provozní údaje zatím nebyly ověřeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "N.V.Ú., Streetmachine, Upside Down!cz – Mosh & Pogo Tour 2024",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/42905-n-v-u-streetmachine-upside-down-cz-mosh-pogo-tour-2024-alternativni-klub-tyjatr-svitavy-n-v-u-",
+      "notes": "Zdroj dokládá, že Alternativní klub Tyjátr v Svitavy bylo místem konání akce N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy.",
+      "accessed_at": "2026-12-13",
+      "type": "event_listing_or_report"
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
