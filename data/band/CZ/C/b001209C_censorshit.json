@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká hardcore/free-core kapela z Ostrova nad Ohří, založená v lednu 1997. Původní sestavu tvořili pepe B.C. (zpěv), Mr. Zeed (kytara), herrMeiner (bicí) a Yarko (baskytara); v dubnu 1997 se přidal druhý kytarista Klofa. První koncert odehrála 17. 5. 1997 v Ostrovském Domě kultury. Bandzone uvádí nahrávky a skladby z let 2000–2021. Dne 27. 4. 2024 vystoupila v klubu Mekka v Novém Bydžově společně s N.V.Ú. a Streetmachine.",
+  "description": "Česká hardcore/free-core kapela z Ostrova nad Ohří, založená v lednu 1997. Původní sestavu tvořili pepe B.C. (zpěv), Mr. Zeed (kytara), herrMeiner (bicí) a Yarko (baskytara); v dubnu 1997 se přidal druhý kytarista Klofa. První koncert odehrála 17. 5. 1997 v Ostrovském Domě kultury. Bandzone uvádí nahrávky a skladby z let 2000–2021. Dne 27. 4. 2024 vystoupila v klubu Mekka v Novém Bydžově společně s N.V.Ú. a Streetmachine. Vystoupil(a) na Festu Pod Parou 2023 v Trutnově dne 29. 7. 2023.",
   "rok-od": 1997,
   "rok-do": null,
   "prvni koncert": "1997-05-17",
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-13",
       "type": "artist_concert_archive",
       "notes": "Archiv koncertů Streetmachine uvádí 27. 4. 2024 v klubu Mekka v Novém Bydžově společnou akci Censorshit, N.V.Ú. a Streetmachine."
+    },
+    {
+      "id": "S4",
+      "title": "Fest Pod Parou 2023 – program 29. 7.",
+      "publisher": "Atlas Česka",
+      "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Censorshit dne 29. 7. 2023 v Trutnově."
     }
   ],
   "field_verification": {
@@ -139,7 +148,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -188,7 +198,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -349,6 +360,54 @@
       "verified": true,
       "source_ids": [
         "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
