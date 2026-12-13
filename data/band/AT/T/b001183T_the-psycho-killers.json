@@ -16,9 +16,9 @@
   "description": "Rakouská punkrocková kapela The Psycho Killers z Burgenlandu. Rakouský SR-Archiv eviduje její regionální původ, žánr Punkrock, sestavu Andi (kytara), Gerhard (kytara), Mario (zpěv), Mick (bicí) a Pauli (zpěv, baskytara) a nahrávku Troops Of Chaos (2011). Kapela je uvedena v programu Punk Islandu vol. 7 v Dobrohošti v červenci 2008 jako Psycho Killers (Rakousko).",
   "diskografie": [
     {
-      "title": "Troops Of Chaos",
-      "year": 2011,
-      "type": "release"
+      "rok": 2011,
+      "nazev": "Troops Of Chaos",
+      "nosic": "release"
     }
   ],
   "members": [
@@ -160,24 +160,6 @@
       ]
     },
     "/diskografie/0": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/0/title": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/0/year": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/0/type": {
       "verified": true,
       "source_ids": [
         "S1"
@@ -382,6 +364,24 @@
     "/rok-do": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
   "rok-od": null,
