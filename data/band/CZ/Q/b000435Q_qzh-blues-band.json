@@ -1,0 +1,166 @@
+{
+  "id": "b000435Q",
+  "name": "QZH Blues Band",
+  "genres": [
+    "blues",
+    "blues rock"
+  ],
+  "country": "CZ",
+  "city": "Ostrava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/qzhbluesband",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ostravská bluesová kapela QZH Blues Band funguje přibližně od roku 2005. Zkratka QZH znamená „quintet zkušených hudebníků“. Repertoár tvoří především převzaté bluesové skladby, vedle nichž kapela uvádí také vlastní písně. Vystoupila na festivalu Ostrava Music City 2008 a později hrála v ostravských klubech.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "QZH Blues Band – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/qzhbluesband",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí ostravský původ a bluesové zaměření."
+    },
+    {
+      "id": "S2",
+      "title": "QZH Blues Band – rozhovor a historie",
+      "publisher": "Český rozhlas Ostrava",
+      "url": "https://ostrava.rozhlas.cz/qzh-blues-band-chceme-hrat-blues-tak-aby-nam-ho-kazdy-veril-8714623",
+      "accessed_at": "2026-12-13",
+      "type": "radio_interview",
+      "notes": "Uvádí působení od přibližně roku 2005, bluesový repertoár a význam zkratky QZH."
+    },
+    {
+      "id": "S3",
+      "title": "Ostrava Music City 2008 – program",
+      "publisher": "PUNK IS NOT DEAD",
+      "url": "https://hudba-sport.estranky.cz/clanky/kapely_konzerty-a-festivaly.html",
+      "accessed_at": "2026-12-13",
+      "type": "event_program",
+      "notes": "Uvádí QZH Blues Band na Red Stage 20. 9. 2008 v Ostravě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
