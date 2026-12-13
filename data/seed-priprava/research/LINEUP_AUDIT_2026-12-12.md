@@ -1019,3 +1019,9 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - Festivaly.eu uvádí N.V.Ú. v line-upu Krasfestu 5. 9. 2026.
 - Oficiální program pořadatele uvádí !V.V.Ú. v závěrečném slotu a N.V.Ú. vůbec nezmiňuje. !V.V.Ú. je samostatná kapela; podobnost názvu není důkaz totožnosti.
 - Účast N.V.Ú. proto není potvrzena a nebyl vytvořen eventový záznam s N.V.Ú. jako účinkujícím. Rozpor je připojen do profilu N.V.Ú. se zdroji pořadatele a Festivaly.eu.
+
+
+### Doplňující propojení existující akce – Klobucké punkování 2024
+- U existujícího eventu `e000245K` zůstává sedm profilů účinkujících: Konflikt, N.V.Ú., Načo Názov, Degradace, The Minority, Vysoké Napětí a Hrubý domáci produkt.
+- Doplněny reference na akci do profilů účinkujících, které ji dosud neměly, a do historie venue KD Klobučan (`v000085K`).
+- Rozpor v lineupových zdrojích zůstává: Darkzin uvádí The Minority, Festivaly.eu Hrubý domáci produkt; SMS/official archive potvrzuje The Minority, zatímco event zachovává obě doložené varianty.
