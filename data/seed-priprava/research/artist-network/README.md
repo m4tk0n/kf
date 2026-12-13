@@ -3324,3 +3324,8 @@ Všechny uvedené eventy mají vyplněné `band_ids` a odpovídající položky 
 
 
 - `e000692F`: Fest Pod Parou 2023, sobota 29. 7., Bojiště Trutnov. Kompletní denní line-up 15 kapel propojen; N.V.Ú. hrála 19:00–19:50. Nové profily zahraničních účinkujících: Blatoidea, Pestpocken, Dummy Toys a Call the Cops. Dva závěrečné sloty po půlnoci jsou ponechány v rámci programového dne 29. 7. s výslovnou poznámkou o kalendářním přechodu na 30. 7.
+
+
+- `e000693Z`: Znouzectnost + N.V.Ú., Divadelní klub Polička, 10. 3. 2023.
+- `e000694Z`: Znouzectnost + N.V.Ú., Melodka Brno, 7. 4. 2023.
+- `e000695K`: Konflikt + N.V.Ú. + Hrubý domácí produkt, Cross Club Praha, 6. 10. 2023. Nový venue profil `v000280C`.
