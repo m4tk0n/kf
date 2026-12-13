@@ -1052,3 +1052,9 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - Vytvořen venue profil Areál u Kulturního domu Manětín (`v000282A`) a aktualizovány event, venue a band indexy.
 - Zdroje se rozcházejí v začátku akce: Darkzin uvádí 12:00, Bandzone 14:00. Čas zahájení proto zůstává nevyplněn; rozpor je zaznamenán v eventu.
 - Při přidělování ID byla odhalena kolize `b001303K` (již patří kapele Kudla v zádech); profil Krucipüsk byl proto opraven na jedinečné ID `b001305K`.
+
+### Fabrika Hardcore Fest 2023 – kompletní line-up a profily
+- `e000698F`: Fabrika Hardcore Fest 2023, MC Fabrika, České Budějovice, 14. 10. 2023. Vytvořen event s kompletním sedmičlenným line-upem: Worst (BR), Streetmachine, Abbie Falls, No Face No Case, Konfront, Mad Rabbits a Libido Challenge.
+- Nově vytvořeny profily Worst (`b001306W`, BR), Abbie Falls (`b001307A`), No Face No Case (`b001308N`), Mad Rabbits (`b001309M`) a Libido Challenge (`b001310L`). Existující profily Streetmachine (`b001242S`) a Konfront (`b000536K`) propojeny se zdrojem akce.
+- Všech sedm kapel má odpovídající `band_ids` v eventu a zdroj festivalu ve vlastním profilu. Vytvořen venue profil MC Fabrika (`v000283M`) a aktualizovány event, venue a band indexy.
+- Oficiální program rozlišuje otevření klubu v 16:00 a první koncert v 17:00; do `time_start` je zapsán začátek hudebního programu 17:00.
