@@ -1,0 +1,155 @@
+{
+  "id": "b001061R",
+  "name": "Rumkicks",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "KR",
+  "city": "Seoul",
+  "urls": {
+    "web": "https://www.rumkicks.live/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Tříčlenná DIY punková kapela ze Soulu v Jižní Koreji, aktivní od roku 2018. Vystoupila na koncertě Fest Pod Parou Club Tour v Ostravě 11. 11. 2023 společně s The Casualties, N.V.Ú. a Ostrov P.",
+  "rok-od": 2018,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Casualties / Rumkicks / N.V.Ú. / Ostrov P. – Ostrava",
+      "publisher": "Fest Pod Parou",
+      "url": "https://www.podparou.cz/novinky/detail/id/2422",
+      "accessed_at": "2026-12-13",
+      "type": "official_event_lineup",
+      "notes": "Pořadatel uvádí koncert 11. 11. 2023 v ostravském Barráku s kapelami Ostrov P. (SK), Rumkicks (KR), N.V.Ú. (CZ) a The Casualties (USA)."
+    },
+    {
+      "id": "S2",
+      "title": "Rumkicks – oficiální biografie",
+      "publisher": "Rumkicks",
+      "url": "https://www.rumkicks.live/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Uvádí tříčlennou DIY punkovou kapelu ze Soulu a debut v září 2018."
+    },
+    {
+      "id": "S3",
+      "title": "Rumkicks – Bandcamp profil",
+      "publisher": "Rumkicks",
+      "url": "https://rumkicks.bandcamp.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_music_profile",
+      "notes": "Potvrzuje Soul, Jižní Koreu a punkové zaměření."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
