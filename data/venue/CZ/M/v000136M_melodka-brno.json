@@ -7,12 +7,22 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání koncertu Aqva Silentia; adresa nebyla v použitém zdroji specifikována.",
+  "description": "Místo konání koncertu Aqva Silentia; adresa nebyla v použitém zdroji specifikována. Další doložený koncert: N.V.Ú. a Streetmachine dne 28. 9. 2024 v rámci Mosh & Pogo Tour 2024.",
   "urls": {
     "facebook": null,
     "web": null
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Streetmachine – koncertní archiv 2024",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/streetmachine/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Zdroj dokládá, že Melodka v Brně hostila akci Mosh & Pogo Tour 2024 – Melodka, Brno."
+    }
+  ],
   "field_verification": {
     "/id": {
       "verified": true,
@@ -35,8 +45,10 @@
       "source_ids": []
     },
     "/description": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -57,6 +69,60 @@
     "/urls/web": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   }
 }
