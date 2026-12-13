@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Hardcore-punková kapela z Banské Bystrice. Profil Bandzone uvádí nahrávky Fragmenty, Pod lampou je najväčšia tma, split se skupinou SVINĚ!, EP Egoizmus a CD Ráno slnko zapadá.",
+  "description": "Hardcore-punková kapela z Banské Bystrice. Profil Bandzone uvádí nahrávky Fragmenty, Pod lampou je najväčšia tma, split se skupinou SVINĚ!, EP Egoizmus a CD Ráno slnko zapadá. PUNKGEN uvádí Pivnicu v pátečním programu Punk Islandu V, 21.–22. 7. 2006, v Dobrohošti. Samotný program dokládá zařazení do line-upu, nikoli jistotu odehrání vystoupení.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -63,6 +63,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone označuje Pivnicu jako hardcore-punkovou kapelu z Banské Bystrice. Uvádí nahrávky Fragmenty, Pod lampou je najväčšia tma, split se SVINĚ!, EP Egoizmus a CD Ráno slnko zapadá. Kontakty na členy Kubo a Dedo."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "Punk Island V – program a line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "PUNKGEN uvádí Pivnicu v pátečním programu Punk Islandu V, 21.–22. 7. 2006, v Dobrohošti."
     }
   ],
   "field_verification": {
@@ -101,7 +110,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -133,7 +143,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S76"
+        "S76",
+        "S2",
+        "PI2006_PG"
       ]
     },
     "/urls/bandzone": {
