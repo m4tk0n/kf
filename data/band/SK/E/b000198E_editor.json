@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská metalová kapela z Martina, založená v roce 1988 a patřící mezi průkopníky thrash metalu na Slovensku. Později se její tvorba posunula k hardcoru a crossoveru. Hudba.sk uvádí sestavu Doctor (zpěv), Emil (kytara), Stanley (basa) a Prochy (bicí); během existence kapela prošla řadou personálních změn.",
+  "description": "Slovenská metalová kapela z Martina, založená v roce 1988 a patřící mezi průkopníky thrash metalu na Slovensku. Později se její tvorba posunula k hardcoru a crossoveru. Hudba.sk uvádí sestavu Doctor (zpěv), Emil (kytara), Stanley (basa) a Prochy (bicí); během existence kapela prošla řadou personálních změn. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -155,6 +155,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Program Punk Islandu vol. 6 uvádí Editor v pátečním programu 20. 7. 2007."
+    },
+    {
+      "id": "PI2008",
+      "title": "Punk Island 2008 – line-up",
+      "publisher": "PunkGen",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí Editor mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -210,7 +219,8 @@
       "source_ids": [
         "S55",
         "S59",
-        "S60"
+        "S60",
+        "PI2008"
       ]
     },
     "/rok-od": {
@@ -259,7 +269,8 @@
         "S5",
         "S58",
         "S59",
-        "S60"
+        "S60",
+        "PI2008"
       ]
     },
     "/urls/web": {
