@@ -1,0 +1,300 @@
+{
+  "id": "e000688N",
+  "name": "N.V.Ú. + Streetmachine + Záviš – Alternativní klub Tyjátr, Svitavy",
+  "datum_od": "2023-03-31",
+  "datum_do": "2023-03-31",
+  "country": "CZ",
+  "city": "Svitavy",
+  "venue_id": "v000256A",
+  "band_ids": [
+    "b000134N",
+    "b001242S",
+    "b000571Z"
+  ],
+  "tour_id": null,
+  "time_start": "20:00",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zpravodaj města Svitavy – březen 2023",
+      "publisher": "Město Svitavy",
+      "url": "https://www.svitavy.cz/sites/default/files/zpravodaje/2023-03.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_event_program",
+      "notes": "Městský program uvádí 31. 3. 2023 od 20:00 v klubu Tyjátr koncert N.V.Ú., Streetmachine a Záviš; uvádí také žánrové a místní charakteristiky účinkujících."
+    },
+    {
+      "id": "S2",
+      "title": "N.V.Ú. + STREETMACHINE + ZÁVIŠ / Svitavy",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/kluby-cesko/alternativni-klub-tyjatr/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_archive",
+      "notes": "Archiv akcí Alternativního klubu Tyjátr uvádí 31. 3. 2023 koncert N.V.Ú., Streetmachine a Záviš."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2023-03-31",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Městský program i archiv klubu potvrzují 31. 3. 2023."
+    }
+  ],
+  "notes": "Koncert N.V.Ú., Streetmachine a písničkáře Záviše v Alternativním klubu Tyjátr ve Svitavách. Začátek 20:00 podle městského kulturního programu.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
