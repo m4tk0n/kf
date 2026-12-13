@@ -1,0 +1,134 @@
+{
+  "id": "v000257D",
+  "name": "Divadlo pod Lampou",
+  "country": "CZ",
+  "city": "Plzeň",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Koncertní prostor v Plzeň. Konání koncertu N.V.Ú. + Streetmachine – Divadlo pod Lampou, Plzeň na tomto místě je doloženo archivním záznamem. Přesná adresa, provozovatel a další údaje zatím nebyly ověřeny.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "N.V.Ú. – archiv uskutečněných koncertů",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/interpreti/nvu/4958/uskutocnene-akcie",
+      "notes": "Zdroj dokládá, že Divadlo pod Lampou v Plzeň bylo místem konání akce N.V.Ú. + Streetmachine – Divadlo pod Lampou, Plzeň.",
+      "accessed_at": "2026-12-13",
+      "type": "event_listing_or_report"
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
