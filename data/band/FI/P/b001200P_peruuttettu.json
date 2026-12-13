@@ -1,0 +1,423 @@
+{
+  "id": "b001200P",
+  "name": "Peruuttettu",
+  "genres": [
+    "melodic punk rock",
+    "punk rock"
+  ],
+  "country": "FI",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Finská punkrocková kapela z oblasti Helsinek, která vystupovala pod názvem Peruuttettu před přechodem k názvu Valium77 (samostatný profil b001199V). Dobový profil Valium77 uvádí, že Peruuttettu odehráli více než 60 koncertů ve Finsku, absolvovali dvě evropská turné a vydali tři nahrávky. Finská recenze z roku 2006 popisuje přibližně desetiletou historii projektu, z níž prvních sedm let probíhalo pod názvem Peruutettu. Zdroje se tedy rozcházejí v přesném zápisu názvu (Peruuttettu / Peruutettu); varianta zůstává zachována jako pramenný rozpor. Přesný rok vzniku, konkrétní koncerty a názvy tří starších nahrávek zatím nejsou doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Valium77 – kapelní profil a historie",
+      "publisher": "Blicklicht / Kulturmagazin Cottbus",
+      "url": "https://blicklicht.com/wp-content/uploads/Archiv%20-%20PDF/0706.pdf#page=23",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_band_profile",
+      "notes": "Dobový profil Valium77 uvádí předchozí finskou skupinu Peruuttettu, která měla odehrát přes 60 koncertů ve Finsku, absolvovat dvě evropská turné a vydat tři nahrávky. Zmiňuje přechod k názvu Valium77 na začátku roku 2003."
+    },
+    {
+      "id": "S2",
+      "title": "Valium77 – Time to Break Out",
+      "publisher": "Noise.fi",
+      "url": "https://www.noise.fi/levyarvostelut/?id=6113",
+      "accessed_at": "2026-12-13",
+      "type": "record_review",
+      "notes": "Recenze z 25. 9. 2006 uvádí přibližně desetiletou historii projektu a prvních sedm let pod názvem Peruutettu. Zápis staršího názvu se liší od podoby Peruuttettu uvedené v německém profilu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-do/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-do/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-do/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//prvni koncert/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//email/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//url_logo/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//members/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/0/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/1/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/web/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/facebook/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/spotify/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
