@@ -1,0 +1,118 @@
+{
+  "id": "v000283S",
+  "name": "Sokolovna Živanice",
+  "country": "CZ",
+  "city": "Živanice",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Sokolovna v obci Živanice, uváděná jako místo konání OBSCENE PUNK ROCK FEEST dne 21. 5. 2010. Přesná adresa a současný stav prostoru nejsou z dostupných zdrojů ověřeny.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "OBSCENE PUNK ROCK FEEST – koncertní archiv Volant",
+      "publisher": "Volant",
+      "url": "https://www.volant.cz/konc_main.php?year=2010",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí 21. 5. 2010, Živanice u Lázní Bohdanče, Sokolovna."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
