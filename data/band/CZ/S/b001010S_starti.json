@@ -1,0 +1,158 @@
+{
+  "id": "b001010S",
+  "name": "STARTi",
+  "genres": [
+    "punk rock",
+    "rock"
+  ],
+  "country": "CZ",
+  "city": "Velké Meziříčí",
+  "urls": {
+    "web": "https://www.starti.cz/",
+    "bandzone": "https://bandzone.cz/_120863",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rocková kapela s punkovými prvky z okolí Velkého Meziříčí, založená v roce 2023. Koncertní archiv !V.V.Ú. ji uvádí mezi účinkujícími v roce 2024 na akcích ve Velkém Meziříčí a Chrudimi.",
+  "rok-od": 2023,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí účinkující na koncertech a festivalech v letech 2019–2026."
+    },
+    {
+      "id": "S2",
+      "title": "STARTi – oficiální web",
+      "publisher": "STARTi",
+      "url": "https://www.starti.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí rockovou kapelu s trochou punku a vznik v roce 2023 v okolí Velkého Meziříčí."
+    },
+    {
+      "id": "S3",
+      "title": "STARTi – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/_120863",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Velké Meziříčí a punkrockové zařazení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
