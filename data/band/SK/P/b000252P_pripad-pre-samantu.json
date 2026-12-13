@@ -3,9 +3,10 @@
   "name": "Prípad pre Samantu",
   "genres": [
     "rock'n'roll",
-    "dance music"
+    "dance music",
+    "rock"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": "Zvolen",
   "urls": {
     "web": null,
@@ -13,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská zvolenská kapela Prípad pre Samantu, hrající směs rock'n'rollu a dance music. Bandzone uvádí sestavu Dzurko (basa a zpěv), Koláč (kytara) a Richo (bicí); profil je na Bandzone od června 2007.",
+  "description": "Slovenská kapela Prípad pre Samantu ze Zvolena hraje směs rock'n'rollu a dance music. Základní sestavu tvoří baskytarista a zpěvák Dzurko, kytarista Koláč a bubeník Richo. Kapela je doložena na slovenských klubových a festivalových koncertech od roku 2007; mezi jejími zaznamenanými skladbami jsou Irena ďe sťe!??!, Brontosauři a živé tribute nahrávky z roku 2009. Vystupovala mimo jiné na Bažant Majálesu 2008 v Banské Bystrici, v KD Podlavice 2007 a na Sitňan Festu v Revištském Podzámčí.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -47,6 +48,33 @@
       "accessed_at": "2026-12-12",
       "type": "band_profile",
       "notes": "Profil uvádí Zvolen, rock'n'roll a dance music, sestavu Dzurko, Koláč a Richo; profil je na Bandzone od 8. 6. 2007."
+    },
+    {
+      "id": "S4",
+      "title": "Prípad pre Samantu – profil a sestava",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pripadpresamantu",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Zvolen, rock'n'roll a dance music, sestavu Dzurko, Koláč a Richo a skladby z let 2008–2009."
+    },
+    {
+      "id": "S5",
+      "title": "Prípad pre Samantu – účast na Bažant Majáles 2008",
+      "publisher": "I Love Music",
+      "url": "https://www.ilovemusic.sk/clanky/bazant-majales-2008-07-05-streda-banska-bystrica",
+      "accessed_at": "2026-12-13",
+      "type": "festival_program",
+      "notes": "Uvádí Prípad pre Samantu mezi účinkujícími Bažant Majálesu 7. 5. 2008 v Banské Bystrici."
+    },
+    {
+      "id": "S6",
+      "title": "Prípad pre Samantu – koncertní archiv 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Prípad pre Samantu na koncertech v KD Podlavice 16. 3. 2007, Sitňan Festu v Revištském Podzámčí a dalších akcích."
     }
   ],
   "field_verification": {
@@ -63,14 +91,23 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S61",
+        "S62",
+        "S1",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
+        "S61",
+        "S62",
         "S1",
-        "S62"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
@@ -86,9 +123,12 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S61",
-        "S62"
+        "S62",
+        "S1",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -126,9 +166,12 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S61",
-        "S62"
+        "S62",
+        "S1",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/bandzone": {
