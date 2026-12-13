@@ -102,6 +102,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový festivalový přehled uvádí Punkreas v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "S60",
+      "title": "Cestujúci Punk Island vol. 2 – Bratislava 2026",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-bratislava-18-12-2026",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Program Bratislava 18. 12. 2026 uvádí Punkreas jako účinkující."
     }
   ],
   "field_verification": {
@@ -164,7 +173,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S60"
       ]
     },
     "/rok-od": {
@@ -214,7 +224,8 @@
         "S58",
         "S2",
         "S8",
-        "S59"
+        "S59",
+        "S60"
       ]
     },
     "/urls/web": {
