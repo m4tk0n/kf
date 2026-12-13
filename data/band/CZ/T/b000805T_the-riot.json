@@ -1,0 +1,321 @@
+{
+  "id": "b000805T",
+  "name": "The Riot",
+  "genres": [
+    "street punk",
+    "Oi!",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": "http://www.theriot.skinhead.cz/",
+    "bandzone": "https://bandzone.cz/theriot",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Moravská streetpunková a Oi! kapela The Riot, založená kolem roku 1998. Působila v okruhu Vyškova, Uherského Brodu a Nivnice; v sestavě se vystřídali zpěvák Dan, baskytaristé Ondy a Pavouk, kytaristé Švejk a Čapajev a bubeník Lešek. Kapela se hlásí k nepolitickému street Oi! a skinhead/bootboy subkultuře. Vydala alba Dr. Martens Boot Boy (2004), Česká krev (2008) a Ten Years * Deset Let (2010), včetně koncertního záznamu The Riot On Tour. Na Underground Festu V v Martině vystoupila v červnu 2008.",
+  "rok-od": 1998,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2004,
+      "nazev": "Dr. Martens Boot Boy",
+      "nosic": "album"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Warbrothers Gang",
+      "nosic": "single"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Česká krev",
+      "nosic": "album"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Out Of This",
+      "nosic": "single"
+    },
+    {
+      "rok": 2010,
+      "nazev": "Ten Years * Deset Let",
+      "nosic": "album/live"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Riot – profil a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/theriot?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_history",
+      "notes": "Uvádí moravský původ, Vyškov/Uherský Brod/Nivnici, vznik kolem roku 1998, street Oi! a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "The Riot – rozhovor",
+      "publisher": "Backstreet Battalion",
+      "url": "https://back.backstreetbattalion.com/index.php?lang=cz&odd=1&show=theriot",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Rozhovor uvádí vznik nápadu založit Oi! kapelu v roce 2000, členy a personální vývoj."
+    },
+    {
+      "id": "S3",
+      "title": "UNDERGROUND fest V – lineup",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Uvádí The Riot mezi účinkujícími 20.–21. 6. 2008 v Martině."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
