@@ -1,0 +1,200 @@
+{
+  "id": "v000282A",
+  "name": "Areál u Kulturního domu Manětín",
+  "country": "CZ",
+  "city": "Manětín",
+  "address": {
+    "street": null,
+    "number": "253"
+  },
+  "description": "Venkovní kulturní a festivalový areál u Kulturního domu v Manětíně, Plzeňský kraj. Hostí mimo jiné každoroční festival Rock for JK Manětín. V roce 2023 zde proběhl 14. ročník festivalu dne 5. 7. 2023.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Areál u Kulturního domu Manětín – profil místa a archiv akcí",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/mista-cesko/areal-u-kulturniho-domu-manetin/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile_and_event_archive",
+      "notes": "Uvádí místo areál u Kulturního domu Manětín, Manětín 253, Manětín, a archiv ročníků Rock for JK včetně 5. 7. 2023."
+    },
+    {
+      "id": "S2",
+      "title": "Rock for JK Manětín 2023 (vol. 14)",
+      "publisher": "Darkzin",
+      "url": "https://post.darkzin.cz/archiv-probehlych-akci/rock-for-jk-manetin-2023-vol-14-/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_reference",
+      "notes": "Potvrzuje konání festivalu 5. 7. 2023 v areálu u Kulturního domu Manětín."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
