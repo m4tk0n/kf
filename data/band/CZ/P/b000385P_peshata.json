@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Táborská zoopunková kapela založená na jaře 1997 původně jako krátkodobý recesistický projekt. Nečekaný ohlas prvního dema proměnil projekt v regulérní kapelu. Hraje melodický punk rock s veselými texty o zvířatech a bohatými dechovými aranžemi. Zakládající sestavu tvořili Martin Mareda (kytara), Petr Bína (zpěv), Láďa Benák (bicí), Roman Mašát (zpěv) a Mirek Trpák (basa).",
+  "description": "Táborská zoopunková kapela založená na jaře 1997 původně jako krátkodobý recesistický projekt. Nečekaný ohlas prvního dema proměnil projekt v regulérní kapelu. Hraje melodický punk rock s veselými texty o zvířatech a bohatými dechovými aranžemi. Zakládající sestavu tvořili Martin Mareda (kytara), Petr Bína (zpěv), Láďa Benák (bicí), Roman Mašát (zpěv) a Mirek Trpák (basa). Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 1997,
   "rok-do": null,
   "prvni koncert": "1997",
@@ -69,6 +69,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_biography",
       "notes": "Oficiální web uvádí vznik Peshaty na jaře 1997 v Táboře, původně jako jednorázový projekt. První demo Ze života zvířat nahráno v květnu 1997. Další dema Zvířátka nemohou zasadit kouzelný strom a Děti ze stanice ZOO. První regulérní CD Hra na doktora vydáno 1. 4. 2006; DVD Peshata na Krmelci (2006); album Svět za sifonem vyšlo 13. 3. 2010. Styl zoopunk – melodický punk rock s dechovými aranžemi a humornými texty."
+    },
+    {
+      "id": "S3",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Peshata na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -109,7 +118,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -151,7 +161,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls/web": {
@@ -176,6 +188,54 @@
       "verified": false,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
