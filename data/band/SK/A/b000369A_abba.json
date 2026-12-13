@@ -2,9 +2,11 @@
   "id": "b000369A",
   "name": "ABBa",
   "genres": [
-    "punk-rock"
+    "rock",
+    "party rock",
+    "comedy rock"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": "Banská Bystrica",
   "urls": {
     "web": null,
@@ -12,8 +14,8 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punk-rocková kapela ABBa z Banské Bystrice. Databáza slovenského punku ji uvádí v přehledu kapel z Banské Bystrice; koncertní záznamy Bandzone ji identifikují jako punk-rockovou kapelu z BB. PUNKGEN uvádí účinkujícího psaného „ABBa“ na koncertě 28. 12. 2012 v Prešově; shoda názvu a země je podpořena dobovými koncertními záznamy.",
-  "rok-od": null,
+  "description": "ABBa (Asociácia BanskoBystrických alkoholikov) je recesistická rocková kapela z Banské Bystrice, která sama svůj styl označuje jako „chlast-rock“. Vznik nápadu na kapelu její členové kladou přibližně do podzimu 2008 po několikadenním společném popíjení. Sestavu tvoří Richard (zpěv), Mirík (kytara a mluvené slovo), Alek Werner (bicí), Toško (kytara) a Bukelo (basa); dřívějšími členy byli Michal, Zobáčik a Mako. Nejde o švédskou skupinu ABBA; jde o samostatnou slovenskou recesistickou kapelu. Je doložena na klubových a festivalových koncertech v Banské Bystrici a okolí.",
+  "rok-od": 2008,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -46,6 +48,24 @@
       "accessed_at": "2026-12-12",
       "type": "concert_listing",
       "notes": "Koncertní záznam z 11. 6. 2011 uvádí ABBa jako punk-rockovou kapelu z Banské Bystrice (BB); potvrzuje, že jde o samostatnou slovenskou kapelu, nikoli revival ABBA. Další záznamy Bandzone z let 2011 a 2015 uvádějí stejnou lokalizaci."
+    },
+    {
+      "id": "S4",
+      "title": "ABBa – oficiální Bandzone profil a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/abba",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí plný název Asociácia BanskoBystrických alkoholikov, recesistický chlast-rock, sestavu a vznik nápadu přibližně na podzim 2008."
+    },
+    {
+      "id": "S5",
+      "title": "ABBa – městský adresář kapel Banská Bystrica",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kapely/mesto-bansk%C3%A1%20bystrica.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_directory",
+      "notes": "Zařazuje ABBa mezi kapely z Banské Bystrice a uvádí punk-rockové označení."
     }
   ],
   "field_verification": {
@@ -62,19 +82,31 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/urls": {
@@ -86,14 +118,21 @@
     "/description": {
       "verified": true,
       "source_ids": [
+        "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-do": {
@@ -131,7 +170,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/urls/web": {
