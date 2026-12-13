@@ -1,0 +1,288 @@
+{
+  "id": "b000434F",
+  "name": "FiHa",
+  "genres": [
+    "pop rock",
+    "rock",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Ostrava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/fiha",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ostravská pop-rocková kapela FiHa vznikla v roce 2005 jako studentská skupina. Od léta 2010 hrála ve stabilnější sestavě a postupně se prosadila s anglicky zpívaným repertoárem. Vydala album Baby, Baby (2016), You and Me and Victoria (2020) a v roce 2024 singl Agony, který předznamenal album plánované na rok 2025. Spolupracovala mimo jiné s Václavem Neckářem a její videoklipy se dostaly do televizního vysílání. Na Ostrava Music City 2008 vystoupila na Red Stage.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2016,
+      "nazev": "Baby, Baby",
+      "nosic": "album"
+    },
+    {
+      "rok": 2020,
+      "nazev": "You and Me and Victoria",
+      "nosic": "album"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Agony",
+      "nosic": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "FiHa – historie a rozhovor",
+      "publisher": "DWD.cz",
+      "url": "https://www.dwd.cz/article/jak-fiha-dostala-agatu-do-sveho-klipu",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Uvádí vznik názvu v roce 2005, vývoj kapely a sestavu od roku 2010."
+    },
+    {
+      "id": "S2",
+      "title": "FiHa – diskografie a historie",
+      "publisher": "Ostravan.cz",
+      "url": "https://www.ostravan.cz/36846/fiha-odvedla-na-novem-albu-dobrou-praci-po-boku-vaclava-neckare-ji-to-slape/",
+      "accessed_at": "2026-12-13",
+      "type": "music_review",
+      "notes": "Uvádí ostravský původ, vznik 2005, album Baby, Baby a spolupráci s Václavem Neckářem."
+    },
+    {
+      "id": "S3",
+      "title": "FiHa – novější diskografie",
+      "publisher": "Ostravan.cz",
+      "url": "https://www.ostravan.cz/88545/ostravska-poprockova-kapela-fiha-zverejnila-novy-klip-a-na-jare-vyda-dalsi-album/",
+      "accessed_at": "2026-12-13",
+      "type": "release_announcement",
+      "notes": "Uvádí album You and Me and Victoria (2020), singl Agony (2024) a plánované album 2025."
+    },
+    {
+      "id": "S4",
+      "title": "Ostrava Music City 2008 – program",
+      "publisher": "PUNK IS NOT DEAD",
+      "url": "https://hudba-sport.estranky.cz/clanky/kapely_konzerty-a-festivaly.html",
+      "accessed_at": "2026-12-13",
+      "type": "event_program",
+      "notes": "Uvádí Fiha na Red Stage 20. 9. 2008 v Ostravě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
