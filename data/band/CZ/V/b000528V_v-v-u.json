@@ -16,7 +16,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punková kapela z Pardubic, založená na podzim 2019 po odchodu zpěváka Štěpána „Štěpánkáče“ Málka z N.V.Ú. Jde o samostatnou kapelu, nikoli o přejmenování N.V.Ú. Její první repertoár tvořily vybrané skladby N.V.Ú., později přidala vlastní tvorbu. Oficiální web charakterizuje její styl jako melodický punk and roll s prvky ska a reggae i ostřejší hardcore punk. Sestava podle aktuálního oficiálního webu: Štěpán Málek (hlavní zpěv), Liko (baskytara, zpěv), Lukáš „Sandy“ Sandhaus (kytara), Ondřej „Krtek“ Stronček (kytara, zpěv), Jiří „Jyřýček“ Franc (bicí, zpěv) a František „Fanda“ Havránek (alternující kytara). Původní bubeník Ota odešel v říjnu 2021 a nahradil jej Jiří Franc. Kapela vystupuje samostatně na festivalech a klubových koncertech; na Krasfestu 2026 hrála 5. 9. od 22:45 do 23:45.",
+  "description": "Česká punková kapela z Pardubic, založená na podzim 2019 po odchodu zpěváka Štěpána „Štěpánkáče“ Málka z N.V.Ú. Jde o samostatnou kapelu, nikoli o přejmenování N.V.Ú. Její první repertoár tvořily vybrané skladby N.V.Ú., později přidala vlastní tvorbu. Oficiální web charakterizuje její styl jako melodický punk and roll s prvky ska a reggae i ostřejší hardcore punk. Sestava podle aktuálního oficiálního webu: Štěpán Málek (hlavní zpěv), Liko (baskytara, zpěv), Lukáš „Sandy“ Sandhaus (kytara), Ondřej „Krtek“ Stronček (kytara, zpěv), Jiří „Jyřýček“ Franc (bicí, zpěv) a František „Fanda“ Havránek (alternující kytara). Původní bubeník Ota odešel v říjnu 2021 a nahradil jej Jiří Franc. Kapela vystupuje samostatně na festivalech a klubových koncertech; na Krasfestu 2026 hrála 5. 9. od 22:45 do 23:45. Kapela vystoupila v pátek 18. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
   "rok-od": 2019,
   "rok-do": null,
   "prvni koncert": null,
@@ -77,6 +77,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_event_listing",
       "notes": "Archiv Festivaly.eu chybně uvádí N.V.Ú. namísto !V.V.Ú.; rozpor je vyřešen podle oficiálního programu pořadatele a Bandzone."
+    },
+    {
+      "id": "S8",
+      "title": "Bez Šance Fest XI. – kompletní line-up a rozpis po dnech",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/51843-bez-sance-fest-xi-hospudka-u-pavla-police-nad-metuji",
+      "accessed_at": "2026-12-13",
+      "type": "official_ticketing_event_listing",
+      "notes": "Potvrzuje účast kapely !V.V.Ú. v pátečním programu festivalu 18. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
     }
   ],
   "field_verification": {
@@ -144,7 +153,8 @@
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
@@ -178,10 +188,13 @@
     "/sources": {
       "verified": true,
       "source_ids": [
+        "S2",
+        "S3",
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "S8"
       ]
     },
     "/genres/0": {
@@ -395,6 +408,54 @@
     "/sources/5/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/6/notes": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
     }
   }
 }
