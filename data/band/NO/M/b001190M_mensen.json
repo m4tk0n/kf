@@ -151,6 +151,15 @@
       "accessed_at": "2026-12-13",
       "type": "music_database_profile",
       "notes": "Uvádí kapelu z Osla, Norsko, vznik v roce 1995 a rozpad v roce 2004; diskografii Wembley (1998), Hey You! (1999), Delusions of Grandeur (2000), Man from Outer Space (2000), Mean Christine / Catch Fire! (2000), Stand Up For Yourself (2001), Oslo City (2003) a Ready To Go (2004)."
+    },
+    {
+      "id": "S9",
+      "title": "Mensen – Spotify artist profile",
+      "publisher": "Spotify",
+      "url": "https://open.spotify.com/artist/5t0e4fhQgfptdEnqc2Tdam",
+      "accessed_at": "2026-12-13",
+      "type": "streaming_artist_profile",
+      "notes": "Profil interpreta Mensen; bio uvádí norskou punkrockovou čtveřici z Osla a sestavu Mary Currie, Christine Sixteen, Power Plingis a Rambling Roy."
     }
   ],
   "field_verification": {
@@ -228,7 +237,7 @@
     "/urls/spotify": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S9"
       ]
     },
     "/description": {
@@ -271,7 +280,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/diskografie/0": {
@@ -969,6 +979,38 @@
       "source_ids": []
     },
     "/sources/7/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/notes": {
       "verified": true,
       "source_ids": []
     }
