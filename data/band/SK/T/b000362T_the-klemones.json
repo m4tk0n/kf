@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punkrock'n'rollová kapela založená v roce 2001. Bandzone uvádí sestavu Dáša fon fľaša, Paco, Paldo a Danko. Mezi nahrávky patří Bycigľoví pankáči a živé album Rodinný koncert; profil dokumentuje také skladby ze splitu z roku 2009. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Kapela je uvedena v dobovém programu Punk Islandu IV v Dobrohošti (22.–23. 7. 2005); samotný program nepotvrzuje, že vystoupení skutečně proběhlo.",
+  "description": "Bratislavská punkrock'n'rollová kapela založená v roce 2001. Bandzone uvádí sestavu Dáša fon fľaša, Paco, Paldo a Danko. Mezi nahrávky patří Bycigľoví pankáči a živé album Rodinný koncert; profil dokumentuje také skladby ze splitu z roku 2009. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Kapela je uvedena v dobovém programu Punk Islandu IV v Dobrohošti (22.–23. 7. 2005); samotný program nepotvrzuje, že vystoupení skutečně proběhlo. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy.",
   "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
@@ -55,6 +55,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu IV, 22.–23. 7. 2005 v Dobrohošti, uvádí The Kľemones v sobotním programu."
+    },
+    {
+      "id": "PI2005_PP",
+      "title": "Punk Island – dobový program 2005",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=525",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový program uvádí The Klemones (SK) mezi účinkujícími Punk Islandu 22.–23. 7. 2005."
     }
   ],
   "field_verification": {
@@ -97,7 +106,8 @@
       "source_ids": [
         "S2",
         "PI2007",
-        "PI2005_PG"
+        "PI2005_PG",
+        "PI2005_PP"
       ]
     },
     "/rok-od": {
@@ -142,7 +152,8 @@
         "S1",
         "S2",
         "PI2007",
-        "PI2005_PG"
+        "PI2005_PG",
+        "PI2005_PP"
       ]
     },
     "/urls/web": {
@@ -266,6 +277,38 @@
       "source_ids": []
     },
     "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
       "verified": true,
       "source_ids": []
     }
