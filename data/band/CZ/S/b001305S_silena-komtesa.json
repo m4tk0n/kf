@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkově-psychedelická kapela z Rosic u Brna. Její dochovaná diskografie zahrnuje album Podřezávání mladejch žil (1991), Fetiš (1997) a Psychalgie (1998). Bandzone uvádí, že kapela ukončila činnost. Článek Mikroregionu Kahan potvrzuje, že v kapele zpíval Petr Jurníček. Přesný rok vzniku, datum prvního koncertu, kompletní sestava ani přesný rok ukončení činnosti nejsou z dostupných zdrojů doloženy.",
+  "description": "Česká punkově-psychedelická kapela z Rosic u Brna. Její dochovaná diskografie zahrnuje album Podřezávání mladejch žil (1991), Fetiš (1997) a Psychalgie (1998). Bandzone uvádí, že kapela ukončila činnost. Článek Mikroregionu Kahan potvrzuje, že v kapele zpíval Petr Jurníček. Přesný rok vzniku, datum prvního koncertu, kompletní sestava ani přesný rok ukončení činnosti nejsou z dostupných zdrojů doloženy. Historický rešeršní průzkum (stav k 13. 12. 2026) zatím nedoložil konkrétní koncert Šílené komtesy s datem a místem konání. Její název je však uveden mezi štítky příspěvku věnovaného kazetové punkové kompilaci VA Syrová pravda Blanky Kudeříkové (1995); tato stopa dokládá vazbu na kompilaci, nikoli koncert ani společný živý line-up. Příspěvek uvádí vedle Šílené komtesy také B.S.P., Bratrstvo kočičí pracky, D.A.D., If..., NEV!M, Rumex, Sociální teror, Střecha, T.N.T., Tyč a V.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -57,6 +57,24 @@
       "accessed_at": "2026-12-13",
       "type": "release_reference",
       "notes": "Video a popis kazety Fetiš uvádějí rok 1997 a tracklist."
+    },
+    {
+      "id": "S5",
+      "title": "VA Syrová pravda Blanky Kudeříkové 1995",
+      "publisher": "PUNKWORLD",
+      "url": "https://mirapu-punkworld.blogspot.com/2013/12/",
+      "accessed_at": "2026-12-13",
+      "type": "compilation_reference",
+      "notes": "Příspěvek z 24. 12. 2013 označuje kompilaci jako VA Syrová pravda Blanky Kudeříkové 1995 a uvádí Šílenou komtesu mezi štítky spolu s B.S.P., Bratrstvem kočičí pracky, D.A.D., If..., NEV!M, Rumexem, Sociálním terorem, Střechou, T.N.T. a Tyčí. Nejde o doklad koncertu ani přesný tracklist."
+    },
+    {
+      "id": "S6",
+      "title": "Papagájův Hlasatel Records – Nejsme zaopatřovací ústav pro šlechtičny",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/5518/papagajuv-hlasatel-records--nejsme-zaopatrovaci-ustav-pro-slechticny/",
+      "accessed_at": "2026-12-13",
+      "type": "label_history_interview",
+      "notes": "Rozhovor s vydavatelem potvrzuje, že Syrová pravda Blanky Kudeříkové byla podomácku vyráběná kazetová kompilace, kterou předali kapele If v Bojkovicích. Kontext vydání, nikoli koncertní doklad Šílené komtesy."
     }
   ],
   "field_verification": {
@@ -122,7 +140,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -365,7 +385,105 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
       ]
     }
   }
