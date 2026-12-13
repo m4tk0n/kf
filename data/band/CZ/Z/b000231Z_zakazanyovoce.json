@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela zakázanÝovoce, původně ze středočeských Říčan, založená v roce 2005. Zakládajícími členy byli Jarda „Yaris“ Sládeček, Štěpán „Mejdlo“ Soukup, Jan „Hystrix“ Kinšt a Kryštof „Hefr“ Vondráček. První koncert pod novým názvem odehrála 28. 7. 2005 v ústeckém klubu Axel.",
+  "description": "Česká punkrocková kapela zakázanÝovoce, původně ze středočeských Říčan, založená v roce 2005. Zakládajícími členy byli Jarda „Yaris“ Sládeček, Štěpán „Mejdlo“ Soukup, Jan „Hystrix“ Kinšt a Kryštof „Hefr“ Vondráček. První koncert pod novým názvem odehrála 28. 7. 2005 v ústeckém klubu Axel. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 2005,
   "rok-do": null,
   "prvni koncert": null,
@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_biography",
       "notes": "Oficiální historie uvádí původ v Říčanech, založení v roce 2005, zakládající členy a první koncert 28. 7. 2005 v ústeckém klubu Axel."
+    },
+    {
+      "id": "S4",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Zakázaný ovoce na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -87,7 +96,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -130,9 +140,10 @@
     "/sources": {
       "verified": true,
       "source_ids": [
+        "S47",
         "S1",
         "S2",
-        "S47"
+        "S4"
       ]
     },
     "/urls/web": {
@@ -152,6 +163,54 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     }
   }
 }
