@@ -28,7 +28,7 @@
     "b000571Z",
     "b000572S",
     "b000573B",
-    "b000455V",
+    "b000233Z",
     "b000574F",
     "b000577P",
     "b000578H",
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_festival_program",
       "notes": "Festival 13.–16. 8. 2026; Degradace 15. 8. 19:05–19:45 na Vrbatově stage."
+    },
+    {
+      "id": "S2",
+      "title": "Keltská noc 2026 – další festivalový katalog",
+      "publisher": "Rocklina.cz",
+      "url": "https://rocklina.cz/actions/35597-keltska-noc-2026",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_catalog",
+      "notes": "Doplňkový festivalový katalog uvádí účinkující včetně Fret; liší se od aktuálního oficiálního programu Keltské noci v zařazení některých jmen. Z tohoto důvodu je ponechán Fret, zatímco VHS je nahrazen Zputnikem podle oficiálního programu."
     }
   ],
   "date_claims": [
@@ -83,7 +92,7 @@
       "notes": "Závěrečný den festivalu."
     }
   ],
-  "notes": "Festival 13.–16. 8. 2026; Degradace 15. 8. 19:05–19:45 na Vrbatově stage. Seznam obsahuje všechny hudební interprety z programu, nikoli DJs.",
+  "notes": "Festival 13.–16. 8. 2026; Degradace 15. 8. 19:05–19:45 na Vrbatově stage. Seznam obsahuje všechny hudební interprety z programu, nikoli DJs. Aktualizace 13. 12. 2026: oficiální program pořadatele uvádí Zputnik (14. 8.) a nezmiňuje VHS; proto byl ID VHS nahrazen ID Zputnik. Fret je ponechán na základě doplňkového katalogu Rocklina, který jej v programu uvádí. Rozdíl mezi zdroji je zachován.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -128,7 +137,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
