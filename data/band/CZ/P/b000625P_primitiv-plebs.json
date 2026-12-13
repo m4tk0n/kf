@@ -1,0 +1,286 @@
+{
+  "id": "b000625P",
+  "name": "Primitiv Plebs",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Ledeč nad Sázavou",
+  "urls": {
+    "web": "https://www.cecek.com/primitiv.php3",
+    "bandzone": "https://bandzone.cz/primitivplebs",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punková kapela z Ledče nad Sázavou, jejíž počátky sahají na přelom let 1997 a 1998. Založili ji bratři Petr a Pavel Fiedlerovi; původně vystupovala pod názvem Vchod Vedle, po personální změně v roce 1998 přijala jméno Primitiv Plebs. Ranou sestavu tvořili Petr Fiedler (zpěv a kytara), Pavel Fiedler (basa), Honza Och (kytara) a Petr Kloc (bicí). V červnu 2001 vydala debutové demo u Cecek Records, v roce 2004 album O mrtvých jen dobře a později album Pravda vyděsí (2017). V prosinci 2004 byla uvedena v programu koncertu Punkový Rej č. 3 ve Vagonu v Havlíčkově Brodě.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2001,
+      "nazev": "Primitiv Plebs",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2004,
+      "nazev": "O mrtvých jen dobře",
+      "nosic": null
+    },
+    {
+      "rok": 2017,
+      "nazev": "Pravda vyděsí",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Primitiv Plebs – oficiální profil a historie",
+      "publisher": "Cecek Records",
+      "url": "https://www.cecek.com/primitiv.php3",
+      "accessed_at": "2026-12-13",
+      "type": "official_label_band_profile",
+      "notes": "Uvádí vznik na přelomu 1997/1998, předchozí název Vchod Vedle, sestavu, demo z června 2001 a koncertní činnost."
+    },
+    {
+      "id": "S2",
+      "title": "Primitiv Plebs – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/primitivplebs",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí punkový styl, Ledeč nad Sázavou, historii kapely, sestavu a nahrávky."
+    },
+    {
+      "id": "S3",
+      "title": "Primitiv Plebs – profil a diskografie",
+      "publisher": "Hudebniskupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/primitiv-plebs",
+      "accessed_at": "2026-12-13",
+      "type": "band_database_profile",
+      "notes": "Uvádí vznik na přelomu 1997/1998, členy a vydání z let 2001 a 2004."
+    },
+    {
+      "id": "S4",
+      "title": "Punkový Rej č. 3 – oznámení programu",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/911/old",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Dobové oznámení uvádí Primitiv Plebs v programu 11. 12. 2004 ve Vagonu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
