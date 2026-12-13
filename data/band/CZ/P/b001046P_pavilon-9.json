@@ -1,0 +1,138 @@
+{
+  "id": "b001046P",
+  "name": "Pavilon 9",
+  "genres": [
+    "hardcore",
+    "metal"
+  ],
+  "country": "CZ",
+  "city": "Chrudim",
+  "urls": {
+    "web": "http://www.p9shop.cz",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hardcore-metalová kapela z Chrudimi, založená v roce 1998. Její účast na koncertě !V.V.Ú. ve Slatiňanech 20. 7. 2024 uvádí oficiální koncertní archiv !V.V.Ú.; další koncertní záznamy ji spojují s punkovými a hardcore akcemi.",
+  "rok-od": 1998,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. dokládá koncerty s DMK a Undankbar v Lounách 14. 2. 2026, Pavilonem 9 ve Slatiňanech 20. 7. 2024, Bloody Mary a RV4 v Mladé Boleslavi 10. 6. 2023, The Cool Trick v Kutné Hoře 24. 3. 2023, Urticou v Praze 2. 11. 2022, Gun Dreams v Praze 26. 10. 2023, Bandou v Českých Budějovicích 7. 4. 2023 a SBK v Praze 31. 1. 2026."
+    },
+    {
+      "id": "S2",
+      "title": "Pavilon 9 – profil kapely",
+      "publisher": "Muzimax",
+      "url": "https://www.muzimax.cz/hudebni-databaze/pavilon-9-903.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí hardcore/metal, vznik v roce 1998, Chrudim a Českou republiku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
