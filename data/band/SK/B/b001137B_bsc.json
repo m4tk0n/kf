@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková kapela B.S.C. (Bratislavské Sacie Komando), založená Bobem a Rišem v roce 1991. První zkoušky probíhaly s bubeníkem Tiborem; později se sestava rozšířila o kytaristu Paťa a zpěváka Venca. První koncert se uskutečnil v DK Lúky, přesné datum není doloženo. Bandzone uvádí, že od roku 1997 kapela koncertovala a vydala demo Live; jiný retrospektivní zdroj datuje demo Live do roku 1998, proto přesný rok nahrávky ponechávám neuzavřený. B.S.C. je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem.",
+  "description": "Bratislavská punková kapela B.S.C. (Bratislavské Sacie Komando), založená Bobem a Rišem v roce 1991. První zkoušky probíhaly s bubeníkem Tiborem; později se sestava rozšířila o kytaristu Paťa a zpěváka Venca. První koncert se uskutečnil v DK Lúky, přesné datum není doloženo. Bandzone uvádí, že od roku 1997 kapela koncertovala a vydala demo Live; jiný retrospektivní zdroj datuje demo Live do roku 1998, proto přesný rok nahrávky ponechávám neuzavřený. B.S.C. je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem. B.S.C. je uvedena v dobovém programu Punk Islandu V v Dobrohošti v červenci 2006; samotný program nepotvrzuje, že vystoupení skutečně proběhlo.",
   "rok-od": 1991,
   "rok-do": null,
   "prvni koncert": null,
@@ -72,6 +72,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí B.S.C. mezi účinkujícími."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "Punk Island V – program a line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu V uvádí B.S.C. v sobotním programu 21.–22. 7. 2006 v Dobrohošti."
     }
   ],
   "field_verification": {
@@ -157,7 +166,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2008"
+        "PI2008",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -199,7 +209,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2008"
+        "PI2008",
+        "PI2006_PG"
       ]
     },
     "/diskografie/0": {
