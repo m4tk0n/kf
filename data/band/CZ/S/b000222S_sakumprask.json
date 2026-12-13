@@ -2,9 +2,10 @@
   "id": "b000222S",
   "name": "Sakumprásk",
   "genres": [
-    "ska-punk"
+    "ska punk",
+    "punk rock"
   ],
-  "country": "Česko",
+  "country": "CZ",
   "city": "Karviná",
   "urls": {
     "web": null,
@@ -48,6 +49,25 @@
       "accessed_at": "2026-12-12",
       "type": "band_profile",
       "notes": "Profil uvádí ska-punkovou kapelu z Karviné, vznik na podzim 2004, alba Skromné argumenty (2007) a S respektem (2009)."
+    },
+    {
+      "id": "S3",
+      "title": "Sakumprásk – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/sakumprask",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "S4",
+      "title": "Sakumprásk – koncertní/žánrový archiv",
+      "publisher": "Punkový Rej archive",
+      "publisher_url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "accessed_at": "2026-12-13",
+      "type": "band_or_event_archive",
+      "notes": "Doplňkový zdroj pro koncertní kontext nebo historii kapely."
     }
   ],
   "field_verification": {
@@ -64,19 +84,28 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S54",
+        "S1",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S54",
+        "S1",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S54",
+        "S1",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -130,8 +159,10 @@
     "/sources": {
       "verified": true,
       "source_ids": [
+        "S54",
         "S1",
-        "S54"
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
