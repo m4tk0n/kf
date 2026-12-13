@@ -2,19 +2,17 @@
   "id": "b000624N",
   "name": "Nuit",
   "genres": [
-    "sludge metal",
-    "doom metal",
-    "experimental metal"
+    "punk"
   ],
   "country": "CZ",
-  "city": "Jindřichův Hradec",
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká sludge/doommetalová kapela z Jindřichova Hradce. Dochovaný profil kapely uvádí původní sestavu: Iva Líbalová (kytara), Aleš Chyška (kytara), Eva Švecová (housle), Petr Hromádka (baskytara a zpěv), Honza Svobodný (samples) a Vít Heřmánek (bicí). Někteří členové později působili v psychedelické experimentální skupině Five Seconds to Leave, založené v roce 2008. Kapela Nuit je uvedena v programu koncertu U Pacienta v Babicích u Havlíčkova Brodu 20. 4. 2002; vzhledem k tomu, že dostupné prameny nepropojují přímo tuto koncertní položku s pozdějším profilem jindřichohradecké kapely, je tato identifikace pravděpodobná, nikoli definitivně potvrzená. Rok vzniku a diskografie zatím nejsou spolehlivě doloženy.",
+  "description": "Kapela Nuit je doložena v koncertním archivu pořadatele Cecek Records v místní punkové a alternativní koncertní scéně na Vysočině. Vystoupila 23. června 2001 v klubu Roxor v Havlíčkově Brodě po boku kapel Nonsense, S.N.B., Dobře Mířená…, T.B.C., Dezinfekce, Blank a S.P.D.; další doložené vystoupení je 20. dubna 2002 na koncertě U Pacienta v Babicích u Havlíčkova Brodu. Dostupné prameny zatím neumožňují spolehlivě určit domovské město, rok založení, členy, diskografii ani přesnější žánrové zařazení. Označení punk je proto pouze pracovní zařazení podle koncertního kontextu, nikoli potvrzená deklarace kapely.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -24,30 +22,12 @@
   "sources": [
     {
       "id": "S1",
-      "title": "Nuit – profil a původní sestava",
-      "publisher": "Last.fm",
-      "url": "https://www.last.fm/music/Nuit",
-      "accessed_at": "2026-12-13",
-      "type": "music_database_profile",
-      "notes": "Rozlišuje více interpretů jménem Nuit a popisuje českou sludge/doom metalovou kapelu z Jindřichova Hradce včetně původní sestavy."
-    },
-    {
-      "id": "S2",
-      "title": "Five Seconds to Leave – biografie a návaznost na Nuit",
-      "publisher": "THCulture",
-      "url": "https://www.thculture.com/en/news/thculture-five-seconds-to-leave-in-enchanted-circle-tour-rzeszow-vinyl-19-05-2016/82/",
-      "accessed_at": "2026-12-13",
-      "type": "band_history_profile",
-      "notes": "Uvádí, že Five Seconds to Leave vznikli v roce 2008 v Jindřichově Hradci z bývalých členů české sludge kapely Nuit."
-    },
-    {
-      "id": "S3",
-      "title": "Koncert U Pacienta – program",
+      "title": "Cecek Records – archiv koncertů",
       "publisher": "Cecek Records",
       "url": "https://cecek.com/main.php3?id=2",
       "accessed_at": "2026-12-13",
-      "type": "event_announcement",
-      "notes": "Uvádí kapelu Nuit v programu 20. 4. 2002 v Babicích u Havlíčkova Brodu; samotný zdroj neuvádí město původu ani styl, proto propojení s profilem z Jindřichova Hradce zůstává pravděpodobné."
+      "type": "concert_archive",
+      "notes": "Uvádí Nuit v sestavě koncertu 23. 6. 2001 v Roxoru, Havlíčkův Brod, a 20. 4. 2002 v U Pacienta, Babice u Havlíčkova Brodu. Druhý koncert uvádí jako součást programu devíti kapel."
     }
   ],
   "field_verification": {
@@ -58,34 +38,32 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S3"
+        "S1"
       ]
     },
     "/genres": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1",
-        "S2"
+        "S1"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S1"
       ]
     },
     "/city": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S1",
-        "S2"
+        "S1"
       ]
     },
     "/urls": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1"
+      ]
     },
     "/urls/web": {
       "verified": false,
@@ -106,9 +84,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/rok-od": {
@@ -138,9 +114,7 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     }
   }
