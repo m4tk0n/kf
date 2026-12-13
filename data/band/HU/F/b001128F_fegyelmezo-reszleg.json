@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská punková kapela ze Székesfehérváru založená v říjnu 2003 z iniciativy Donáta a Kócose; definitivní sestava se ustavila na konci téhož roku. První koncert odehrála v březnu 2004 ve Székesfehérváru před kapelou Picsa. V roce 2004 vydala demo Nem törtök át! a v roce 2005 demo Aludna a város.... Kapela je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem.",
+  "description": "Maďarská punková kapela ze Székesfehérváru založená v říjnu 2003 z iniciativy Donáta a Kócose; definitivní sestava se ustavila na konci téhož roku. První koncert odehrála v březnu 2004 ve Székesfehérváru před kapelou Picsa. V roce 2004 vydala demo Nem törtök át! a v roce 2005 demo Aludna a város.... Kapela je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem. Kapela je uvedena také v programu Punk Islandu vol. 7 v červenci 2008.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": "2004-03",
@@ -67,6 +67,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí Fegyelmező Részleg mezi účinkujícími."
+    },
+    {
+      "id": "PI2008_PG",
+      "title": "Punk Island vol. 7 – program and line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program Punk Islandu vol. 7 v Dobrohošti 18.–19. 7. 2008 uvádí Fegyelmező Részleg v line-upu."
     }
   ],
   "field_verification": {
@@ -140,7 +149,8 @@
         "S1",
         "S2",
         "S3",
-        "PI2008"
+        "PI2008",
+        "PI2008_PG"
       ]
     },
     "/rok-od": {
@@ -180,7 +190,8 @@
         "S1",
         "S2",
         "S3",
-        "PI2008"
+        "PI2008",
+        "PI2008_PG"
       ]
     },
     "/diskografie/0": {
