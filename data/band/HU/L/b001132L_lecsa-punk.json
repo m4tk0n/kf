@@ -13,7 +13,7 @@
     "facebook": "https://www.facebook.com/lecsapunkhc",
     "spotify": "https://lecsa-punk.bandcamp.com/"
   },
-  "description": "Maďarská hardcorepunková kapela z Hódmezővásárhely, založená v roce 1993. Hraje rychlý hardcore punk s politickými texty v angličtině a maďarštině; koncertovala v řadě evropských zemí i mimo Evropu. Zakládající sestavu tvořili Ferenc „Rocky“ (baskytara, zpěv), Bőrzsák (bicí) a Levente (kytara). V diskografii má demo Zűrzavar (1997), alba Te vagy az ellenség (1999), Rémálom (2000), kompilaci 10 éve szemben az elnyomással (2004), album Legális pusztítás (2007) a Warfare (2013). Kapela je oznámena jako účinkující na Cestujúci Punk Island vol. 2 v Bratislavě 18. 12. 2026 pod variantou názvu Lecsapunk.",
+  "description": "Maďarská hardcorepunková kapela z Hódmezővásárhely, založená v roce 1993. Hraje rychlý hardcore punk s politickými texty v angličtině a maďarštině; koncertovala v řadě evropských zemí i mimo Evropu. Zakládající sestavu tvořili Ferenc „Rocky“ (baskytara, zpěv), Bőrzsák (bicí) a Levente (kytara). V diskografii má demo Zűrzavar (1997), alba Te vagy az ellenség (1999), Rémálom (2000), kompilaci 10 éve szemben az elnyomással (2004), album Legális pusztítás (2007) a Warfare (2013). Kapela je oznámena jako účinkující na Cestujúci Punk Island vol. 2 v Bratislavě 18. 12. 2026 pod variantou názvu Lecsapunk. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž.",
   "rok-od": 1993,
   "rok-do": null,
   "prvni koncert": null,
@@ -87,6 +87,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Program uvádí Lecsapunk (H) v line-upu Cestujúci Punk Island vol. 2 dne 18. 12. 2026."
+    },
+    {
+      "id": "S5",
+      "title": "Punk Island vol. 3 – reportáž 2004",
+      "publisher": "Metalopolis",
+      "url": "https://www.metalopolis.net/articles/1541/PUNK-ISLAND-VOL-3-Dobrohost-16-17-jula-2004/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Dobová reportáž z Punk Islandu vol. 3 v Dobrohošti (16.–17. 7. 2004) výslovně uvádí kapelu mezi vystupujícími."
     }
   ],
   "field_verification": {
@@ -166,7 +175,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -206,7 +216,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/diskografie/0": {
@@ -431,6 +442,38 @@
     },
     "/sources/3/notes": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
