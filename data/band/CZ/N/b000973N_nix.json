@@ -1,0 +1,135 @@
+{
+  "id": "b000973N",
+  "name": "NIX",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Rýmařov",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/share/1EyjJZgRLX/",
+    "spotify": null
+  },
+  "description": "Punková formace z Rýmařova. Pořadatelský popis festivalu Břidla Free Fest ji charakterizuje jako mladou punkovou kapelu z regionu Rýmařovska. Vystoupila na Břidla Free Festu ve Společenském domě v Břidličné 17. 10. 2026 společně s Punk Floid, Volantem, !V.V.Ú. a ZaTrestem. Další údaje o vzniku, sestavě a diskografii zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Břidla Free Fest – Břidličná",
+      "publisher": "Vikendo.cz",
+      "url": "https://vikendo.cz/events/bridla-free-fest",
+      "accessed_at": "2026-12-13",
+      "type": "event_listing",
+      "notes": "Pořadatelský popis akce konané 17. 10. 2026 ve Společenském domě v Břidličné uvádí NIX mezi vystupujícími a charakterizuje jej jako mladou punkovou formaci z Rýmařova."
+    },
+    {
+      "id": "S2",
+      "title": "Odehrané akce – !V.V.Ú.",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. potvrzuje vystoupení 17. 10. 2026 v Břidličné a uvádí NIX mezi dalšími kapelami."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
