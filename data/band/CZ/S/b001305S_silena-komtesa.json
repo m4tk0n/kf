@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkově-psychedelická kapela z Rosic u Brna. Její dochovaná diskografie zahrnuje album Podřezávání mladejch žil (1991), Fetiš (1997) a Psychalgie (1998). Bandzone uvádí, že kapela ukončila činnost. Článek Mikroregionu Kahan potvrzuje, že v kapele zpíval Petr Jurníček. Přesný rok vzniku, datum prvního koncertu, kompletní sestava ani přesný rok ukončení činnosti nejsou z dostupných zdrojů doloženy. Historický rešeršní průzkum (stav k 13. 12. 2026) zatím nedoložil konkrétní koncert Šílené komtesy s datem a místem konání. Její název je však uveden mezi štítky příspěvku věnovaného kazetové punkové kompilaci VA Syrová pravda Blanky Kudeříkové (1995); tato stopa dokládá vazbu na kompilaci, nikoli koncert ani společný živý line-up. Příspěvek uvádí vedle Šílené komtesy také B.S.P., Bratrstvo kočičí pracky, D.A.D., If..., NEV!M, Rumex, Sociální teror, Střecha, T.N.T., Tyč a V.",
+  "description": "Česká punkově-psychedelická kapela z Rosic u Brna. Její dochovaná diskografie zahrnuje album Podřezávání mladejch žil (1991), Fetiš (1997) a Psychalgie (1998). Bandzone uvádí, že kapela ukončila činnost. Článek Mikroregionu Kahan potvrzuje, že v kapele zpíval Petr Jurníček. Přesný rok vzniku, datum prvního koncertu, kompletní sestava ani přesný rok ukončení činnosti nejsou z dostupných zdrojů doloženy. Historický rešeršní průzkum (stav k 13. 12. 2026) zatím nedoložil konkrétní koncert Šílené komtesy s datem a místem konání. Její název je uveden mezi štítky příspěvku věnovaného kazetové punkové kompilaci VA Syrová pravda Blanky Kudeříkové (1995). Další archivní příspěvek PUNKWORLD z 30. 8. 2013 uvádí skladbu Barová děvka na kompilaci Punkový svinčík; ani tato kompilace nedokládá koncert ani společný živý line-up. PUNKWORLD navíc v názvu svého příspěvku z roku 2012 uvádí u alba Podřezávání mladejch žil rok 1996, což je v rozporu s katalogovým údajem 1991 na Hudebniskupiny.cz; rozpor je ponechán jako nevyřešená pramenná odchylka. Příspěvek uvádí vedle Šílené komtesy také B.S.P., Bratrstvo kočičí pracky, D.A.D., If..., NEV!M, Rumex, Sociální teror, Střecha, T.N.T., Tyč a V.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -75,6 +75,15 @@
       "accessed_at": "2026-12-13",
       "type": "label_history_interview",
       "notes": "Rozhovor s vydavatelem potvrzuje, že Syrová pravda Blanky Kudeříkové byla podomácku vyráběná kazetová kompilace, kterou předali kapele If v Bojkovicích. Kontext vydání, nikoli koncertní doklad Šílené komtesy."
+    },
+    {
+      "id": "S7",
+      "title": "PUNKWORLD – štítek ŠÍLENÁ KOMTESA (archivní příspěvky)",
+      "publisher": "PUNKWORLD",
+      "url": "https://mirapu-punkworld.blogspot.com/search/label/%C5%A0%C3%8DLEN%C3%81%20KOMTESA",
+      "accessed_at": "2026-12-13",
+      "type": "compilation_reference",
+      "notes": "Archiv štítku uvádí 30. 8. 2013 skladbu Šílené komtesy Barová děvka jako položku č. 19 na kompilaci Punkový svinčík. U příspěvku z 16. 12. 2012 je album Podřezávání mladejch žil označeno rokem 1996, což je v rozporu s rokem 1991 uvedeným na Hudebniskupiny.cz. Jde o kompilaci a archivní upload, nikoli o doklad živého vystoupení."
     }
   ],
   "field_verification": {
@@ -142,7 +151,8 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -387,7 +397,8 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/sources/4": {
@@ -484,6 +495,54 @@
       "verified": true,
       "source_ids": [
         "S6"
+      ]
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/notes": {
+      "verified": true,
+      "source_ids": [
+        "S7"
       ]
     }
   }
