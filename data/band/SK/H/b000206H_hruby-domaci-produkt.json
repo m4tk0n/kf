@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská rocková kapela s koncertní činností na Slovensku a v Česku. Oficiální web uvádí skladby Fakt dobrý plán a Priesečník času a přípravu třetího studiového alba. Databáza slovenského punku lokalizuje Hrubý domáci produkt do Bratislavy; přesný rok založení není v použitých zdrojích doložen. Účinkoval(a) na koncertu Konflikt + N.V.Ú. + Hrubý domácí produkt – Cross Club 6. 10. 2023.",
+  "description": "Slovenská rocková kapela s koncertní činností na Slovensku a v Česku. Oficiální web uvádí skladby Fakt dobrý plán a Priesečník času a přípravu třetího studiového alba. Databáza slovenského punku lokalizuje Hrubý domáci produkt do Bratislavy; přesný rok založení není v použitých zdrojích doložen. Účinkoval(a) na koncertu Konflikt + N.V.Ú. + Hrubý domácí produkt – Cross Club 6. 10. 2023. Vystoupil(a) na Klobuckém punkování 2024 ve Valašských Kloboukách dne 12. 10. 2024.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -73,6 +73,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_event_reference",
       "notes": "Potvrzuje účast Hrubý domácí produkt na koncertu uvedeném v názvu zdroje."
+    },
+    {
+      "id": "S7",
+      "title": "Klobucké punkování 2024",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/klobucke-punkovani-2024/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv akce potvrzuje účast Hrubý domáci produkt na Klobuckém punkování 12. 10. 2024 ve Valašských Kloboukách."
     }
   ],
   "field_verification": {
@@ -116,7 +125,8 @@
         "S48",
         "S49",
         "S50",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -163,7 +173,8 @@
         "S48",
         "S49",
         "S50",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/urls/web": {
@@ -230,6 +241,54 @@
       "verified": true,
       "source_ids": [
         "S6"
+      ]
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/notes": {
+      "verified": true,
+      "source_ids": [
+        "S7"
       ]
     }
   }
