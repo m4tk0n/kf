@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punková kapela Čertůf punk ze Svitav, založená v roce 1988. Oficiální profil Bandzone a CzechMusic Database dokládají původ, historii a diskografii. Druhý katalogový záznam b000319C byl potvrzen jako duplicitní a jeho zdroje a koncertní vazby se slučují do tohoto kanonického záznamu.",
+  "description": "Česká punková kapela Čertůf punk ze Svitav, založená v roce 1988. Oficiální profil Bandzone a CzechMusic Database dokládají původ, historii a diskografii. Druhý katalogový záznam b000319C byl potvrzen jako duplicitní a jeho zdroje a koncertní vazby se slučují do tohoto kanonického záznamu. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -101,6 +101,24 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Archiv uvádí 24. 2. 2018 od 16:00 v Hale Bodus v Havlíčkově Brodě program Purgen, High Society, Rozpor, Načo Názov, Rúbanisko, N.V.Ú., Do Řady!, P.S., Čertůf Punk, Just War, RV-4, Zputnik a T.D.O. Dobový plakát XII. Punk Fest potvrzuje datum, čas, místo a program. Přímý soubor plakátu: https://punkgen.sk/plagaty/punkfest12.jpg."
+    },
+    {
+      "id": "S78",
+      "title": "Olomouc – Zatrest Fest",
+      "publisher": "Punk Floid – oficiální web kapely",
+      "url": "https://www.punkfloid.com/olomouc-zatrest-fest",
+      "type": "official_band_festival_lineup",
+      "notes": "Oficiální program Zatrest Festu 20. 6. 2026 uvádí kapelu Čertůf punk v jedenáctičlenném line-upu.",
+      "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S79",
+      "title": "ZATREST FEST 2026",
+      "publisher": "Festíky.cz",
+      "url": "https://www.festiky.cz/zatrest-fest-2026/",
+      "type": "festival_listing",
+      "notes": "Festivalový přehled potvrzuje účast kapely Čertůf punk na Zatrest Festu v Olomouci-Chomoutově 20. 6. 2026.",
+      "accessed_at": "2026-12-13"
     }
   ],
   "field_verification": {
@@ -145,7 +163,9 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S78",
+        "S79"
       ]
     },
     "/rok-od": {
@@ -189,7 +209,13 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S54"
+        "S54",
+        "S2",
+        "S3",
+        "S75",
+        "S77",
+        "S78",
+        "S79"
       ]
     },
     "/urls/web": {
@@ -209,6 +235,102 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S78"
+      ]
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/6/notes": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S79"
+      ]
     }
   }
 }
