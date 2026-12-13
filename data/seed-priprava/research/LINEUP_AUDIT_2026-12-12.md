@@ -955,3 +955,26 @@ Zkontrolováno všech 19 zastávek uvedených v `data/index/indext_2024.json`. V
 - Punkplugged Acoustic Fest 2025: `e000651P` ponechán jako kanonický záznam s kompletním 19členným line-upem. Z `e000679P` byl přenesen zdroj Needtohear a záznam byl odstraněn jako duplicita; odstraněna také jeho položka z měsíčního indexu. Všech 19 profilů účinkujících je v eventu propojeno.
 
 Nově vytvořené profily v této dávce: `b001239J`, `b001260V`, `b001261H`, `b001262S`, `b001263V`, `b001264C`, `b001265D`, `b001266F`, `b001267P`, `b001268X`. Všechny byly doplněny do příslušných band indexů. U každého nového eventu jsou uvedeny vazby na existující či nově vytvořené profily účinkujících.
+
+
+## Pokračování – N.V.Ú. 2025–2026 a úplnost lineupů (13. 12. 2026)
+
+### Kontrola čtyř akcí z roku 2025
+Prověřeny existující eventy a všechny vazby na účinkující:
+- `e000653P` Punk Legends Fest 2025, Budapest, 24. 5. 2025: 7 účinkujících – N.V.Ú., GBH, Konflikt, Anti-Nowhere League, Discharge, The Exploited a HétköznaPI CSalódások. Doplněn profil venue Barba Negra (`v000277B`) a vazba eventu na místo; potvrzena adresa Szállító utca 3, 1211 Budapest a scéna Blue Stage.
+- `e000654M` Metla Fest 5, Dubňany, 16. 8. 2025: 7 účinkujících; pořadatelský SMS Ticket dokládá přesné časy všech setů včetně N.V.Ú. 18:20–19:00.
+- `e000655Z` Zimní Metla Fest, Svatobořice-Mistřín, 18. 1. 2025: 4 účinkující – N.V.Ú., Hlavní Jistič, Landscape of Shadows a Street Machine.
+- `e000649F` Fest Pod Parou 2025, Olomouc, 17.–19. 7. 2025: 39 účinkujících; kompletní minutový program pořadatele uvádí N.V.Ú. 19. 7. od 18:25 do 19:15. Kontrola ověřila, že všech 39 ID je v eventu a má odpovídající položku `field_verification`.
+
+### Máj a Les vol. 13 – doplnění úplného programu druhé stage
+Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
+- Hlavní program: doplněna Galea (`b001269G`) k již propojeným kapelám a interpretům.
+- Druhá stage: Lucasch (`b001270L`), Vyrys (`b001271V`), Stereo DJs (`b001272S`), Czida (`b001273C`), Jorge Horacio (`b001274J`), Gerendash (`b001275G`), Kass (`b001276K`), Drumbreakerz (`b001277D`), Jungling Jay (`b001278J`), Sunchez (`b001279S`), Kik (`b001280K`), Vyos (`b001281V`), LU:ST (`b001282L`), PE3X (`b001283P`), MOLA (`b001284M`), Matuch (`b001285M`), Rocksteady (`b001286R`), Beatboob (`b001287B`) a Tilac (`b001288T`).
+- Doplněn kolektiv YellowHills Crew (`b001289Y`), jehož účast na druhé stage uvádí DNB CZ EVENTS.
+- Všech 21 nových profilů má vlastní JSON záznam a položku v odpovídajícím indexu. U DJ aliasů bez ověřené biografie zůstávají neznámé údaje prázdné; nepřiřazuji jim domnělou zemi, město ani žánr. U identifikovaných DJ profilů jsou doplněny ověřené údaje DNB CZ EVENTS.
+- Zachován rozpor v termínu: text pořadatele a Darkzin uvádějí 1.–2. 5. 2026, zatímco záhlaví některých agregátorů uvádí 1.–3. 5. 2026. Stejně tak zůstává rozpor v místě: Areál sokolovny / Sokolská 410 versus označení Cihelna Morkovice / Nádražní 150.
+- DNB CZ EVENTS uvádí v archivu vystoupení LU:ST „Roxtedy & Beatboob“, zatímco SMS Ticket píše „Rocksteady & Beatboob“. Jména Roxtedy a Rocksteady nejsou sloučena; varianta je zaznamenána jako nevyřešený rozpor.
+
+### Doplněný koncert z roku 2023
+- `e000689T` The Casualties / Rumkicks / N.V.Ú. / Ostrov P – První Patro, Brno, 16. 11. 2023 od 19:00. Vytvořen event a index `indexe_CZ_2023-11.json`; propojeny všechny čtyři profily. SMS Ticket potvrzuje kompletní čtveřici, zatímco Festivaly.eu ve svém seznamu účinkujících vynechává Ostrov P. Rozpor je zachován v poznámce eventu.
+- Venue `v000271P` První Patro doplněno o ověřenou adresu Dominikánská 342/19 podle archivu Darkzin a Festivaly.eu.
