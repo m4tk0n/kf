@@ -1,0 +1,323 @@
+{
+  "id": "b001255W",
+  "name": "Wilda Panda aka W23",
+  "genres": [
+    "reggae",
+    "dancehall",
+    "electronic music",
+    "DJ"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": "https://www.w23.cz/",
+    "bandzone": "https://bandzone.cz/wildapanda",
+    "facebook": "https://www.facebook.com/wilda.panda",
+    "spotify": null
+  },
+  "description": "Český DJ a producent vystupující jako Wilda Panda, také pod označením W23. Pohybuje se na pomezí reggae, dancehallu a elektronické taneční hudby; spolupracuje s interprety a projekty okolo Coco Jammin, včetně Cocomana. Oficiální koncertní archiv Cocomana jej uvádí jako samostatně účinkujícího i jako DJ doprovod Cocomana; v programu festivalu Máj a Les vol. 13 v roce 2026 je uveden společný billing „Cocoman + Wilda Panda“. V katalogu je veden odděleně od interpreta Cocoman.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wilda Panda aka W23 – profil interpreta",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/wildapanda",
+      "accessed_at": "2026-12-13",
+      "type": "artist_profile",
+      "notes": "Profil identifikuje interpreta jako Wilda Panda aka W23, uvádí lokaci Prague, Europe, oficiální web W23.cz, facebookové profily a elektronickou tvorbu/DJ sety."
+    },
+    {
+      "id": "S2",
+      "title": "Cocoman – koncertní archiv",
+      "publisher": "Cocoman (oficiální web)",
+      "url": "https://www.cocoman.cz/cs/shows/",
+      "accessed_at": "2026-12-13",
+      "type": "official_artist_concert_archive",
+      "notes": "Archiv uvádí samostatné spoluúčinkování Cocoman & Wilda Panda a Cocoman backed by Wilda Panda; podporuje rozlišení Wilda Panda jako samostatného spolupracujícího účinkujícího."
+    },
+    {
+      "id": "S3",
+      "title": "Wilda Panda aka W23 – profil a koncertní archiv",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/interpreti/wilda-panda-aka-w23/225247",
+      "accessed_at": "2026-12-13",
+      "type": "artist_profile_and_concert_archive",
+      "notes": "Profil uvádí českého interpreta žánru reggae a jeho samostatné koncertní záznamy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
+  }
+}
