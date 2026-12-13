@@ -1,0 +1,451 @@
+{
+  "id": "b000775B",
+  "name": "Bulbulators",
+  "genres": [
+    "punk rock",
+    "street punk",
+    "Oi!"
+  ],
+  "country": "PL",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/bulbulators",
+    "spotify": null
+  },
+  "description": "Polská punkrocková a streetpunková kapela ze Slezska, založená na konci roku 1989 kytaristou Arturem „Burakem“ Latosińským po přerušení činnosti Ramzes & the Hooligans. Počátky nápadu na kapelu sahají podle její vlastní historie do roku 1985 v Jastrzębie-Zdroji, ale současná koncertní sestava se ustavila až v roce 1989. Skupina čerpá z raného punk rocku a klasického street punku; její první album Prawdziwe Życie vyšlo v roce 2000. Následovaly nahrávky Nie! Nie! Nie! (2002), Punkophilia (2005), Aut Punk Aut Nihil (2007), Deja Vu (2009), Principes Mortales Punk Aeterna (2010) a Inter Punk (2015). Kapela koncertovala v Polsku i v dalších evropských zemích. Na Detonatoru 7 ve Frýdku-Místku vystoupila 1. července 2006.",
+  "rok-od": 1989,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2000,
+      "nazev": "Prawdziwe Życie",
+      "nosic": null
+    },
+    {
+      "rok": 2002,
+      "nazev": "Nie! Nie! Nie!",
+      "nosic": null
+    },
+    {
+      "rok": 2005,
+      "nazev": "Punkophilia",
+      "nosic": null
+    },
+    {
+      "rok": 2007,
+      "nazev": "Aut Punk Aut Nihil",
+      "nosic": null
+    },
+    {
+      "rok": 2009,
+      "nazev": "Deja Vu",
+      "nosic": null
+    },
+    {
+      "rok": 2010,
+      "nazev": "Principes Mortales Punk Aeterna",
+      "nosic": null
+    },
+    {
+      "rok": 2015,
+      "nazev": "Inter Punk",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bulbulators – oficiální historie kapely",
+      "publisher": "Bulbulators",
+      "url": "https://bulbulatorsblog.wordpress.com/historia/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Vlastní historie popisuje počátky nápadu v Jastrzębie-Zdroji v roce 1985 a obnovení projektu v roce 1989; uvádí členy raných sestav a debut Prawdziwe Życie (2000)."
+    },
+    {
+      "id": "S2",
+      "title": "Bulbulators – oficiální Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://bulbulators.bandcamp.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí původ ve Slezsku v Polsku a označení Punk Rock Silesia since 1989; obsahuje výběr diskografie."
+    },
+    {
+      "id": "S3",
+      "title": "Bulbulators – koncertní profil a diskografie",
+      "publisher": "Bandsintown",
+      "url": "https://www.bandsintown.com/a/117845-bulbulators",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive_and_band_profile",
+      "notes": "Uvádí polský původ, vznik koncem roku 1989, historii, sestavu a diskografii včetně alb z let 2000–2015."
+    },
+    {
+      "id": "S4",
+      "title": "Bulbulators – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/en/bulbulators/pzwsxsf/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Potvrzuje polský původ, aktivitu od roku 1989 a punkrockové zaměření."
+    },
+    {
+      "id": "S5",
+      "title": "Detonator 7 – dobový festivalový plakát",
+      "publisher": "Město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2006.pdf#page=15",
+      "accessed_at": "2026-12-13",
+      "type": "festival_poster",
+      "notes": "Rozpis sobotního programu 1. 7. 2006 uvádí Bulbulators (PL)."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
