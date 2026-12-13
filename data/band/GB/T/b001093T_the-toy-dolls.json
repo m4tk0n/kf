@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Anglická punkrocková kapela ze Sunderlandu, založená v roce 1979. Vystoupila na Festu Pod Parou v Trutnově 25.–27. 7. 2024 společně s N.V.Ú. a dalšími punkovými kapelami.",
+  "description": "Anglická punkrocková kapela ze Sunderlandu, založená v roce 1979. Vystoupila na Festu Pod Parou v Trutnově 25.–27. 7. 2024 společně s N.V.Ú. a dalšími punkovými kapelami. Účast v programu Punk Islandu V v Dobrohošti 21. 7. 2006 je doložena dobovým archivem festivalového line-upu.",
   "rok-od": 1979,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_profile",
       "notes": "Festivalový profil označuje The Toy Dolls jako britskou punkovou kapelu."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "Punk Island V – program and line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu V v Dobrohošti 21.–22. 7. 2006 uvádí The Toy Dolls (UK) v pátečním line-upu."
     }
   ],
   "field_verification": {
@@ -92,7 +101,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -125,7 +135,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "PI2006_PG"
       ]
     }
   }
