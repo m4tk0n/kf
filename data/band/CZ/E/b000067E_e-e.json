@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Příbramská punkrocková kapela založená koncem roku 1987. Vznik místní punkové party výrazně ovlivnilo vystupování novovlnné skupiny Bon Pari. Koncertní premiéra proběhla v lednu 1988 v příbramské hospodě U Podařilů. V dobových vzpomínkách členové zdůrazňovali, že se považují spíše za partu než za klasickou kapelu.",
+  "description": "Příbramská punkrocková kapela založená koncem roku 1987. Vznik místní punkové party výrazně ovlivnilo vystupování novovlnné skupiny Bon Pari. Koncertní premiéra proběhla v lednu 1988 v příbramské hospodě U Podařilů. V dobových vzpomínkách členové zdůrazňovali, že se považují spíše za partu než za klasickou kapelu. V červenci 2004 vystoupila na Punk Islandu vol. 3 v Dobrohošti, což potvrzuje dobová festivalová reportáž.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": "1988-01",
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_memory",
       "notes": "Koncertní premiéra v lednu 1988 v příbramské hospodě U Podařilů."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island vol. 3 – reportáž 2004",
+      "publisher": "Metalopolis",
+      "url": "https://www.metalopolis.net/articles/1541/PUNK-ISLAND-VOL-3-Dobrohost-16-17-jula-2004/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Dobová reportáž z Punk Islandu vol. 3 v Dobrohošti (16.–17. 7. 2004) uvádí vystoupení E!E. Identita odpovídá příbramské punkové kapele E!E."
     }
   ],
   "field_verification": {
@@ -109,9 +118,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S4"
       ]
     },
     "/rok-od": {
@@ -159,10 +166,43 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/field_verification": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
       "verified": true,
       "source_ids": []
     }
