@@ -4,7 +4,7 @@
   "genres": [
     "punk rock'n'roll"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": "Bratislava",
   "urls": {
     "web": null,
@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punkrock'n'rollová kapela založená v roce 2001. Bandzone uvádí sestavu Dáša fon fľaša, Paco, Paldo a Danko. Mezi nahrávky patří Bycigľoví pankáči a živé album Rodinný koncert; profil dokumentuje také skladby ze splitu z roku 2009.",
+  "description": "Bratislavská punkrock'n'rollová kapela založená v roce 2001. Bandzone uvádí sestavu Dáša fon fľaša, Paco, Paldo a Danko. Mezi nahrávky patří Bycigľoví pankáči a živé album Rodinný koncert; profil dokumentuje také skladby ze splitu z roku 2009. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem.",
   "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
@@ -37,6 +37,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí bratislavskou punkrock'n'rollovou kapelu založenou v roce 2001. Členové: Dáša fon fľaša, Paco, Paldo a Danko. Nahrávky zahrnují Bycigľoví pankáči a živý album Rodinný koncert; profil uvádí také skladby ze splitu z roku 2009."
+    },
+    {
+      "id": "PI2007",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu 20.–21. 7. 2007 v Dobrohošti uvádí The Kľemones mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -77,7 +86,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "PI2007"
       ]
     },
     "/rok-od": {
@@ -119,7 +129,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "PI2007"
       ]
     },
     "/urls/web": {
