@@ -9,8 +9,8 @@
   "country": "PL",
   "city": "Namysłów",
   "urls": {
-    "web": null,
-    "bandcamp": "https://taumaturgia.bandcamp.com/",
+    "web": "https://taumaturgia.bandcamp.com/",
+    "bandzone": null,
     "facebook": null,
     "spotify": null
   },
@@ -77,47 +77,62 @@
   ],
   "field_verification": {
     "/id": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/name": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/genres/0": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/genres/1": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/genres/2": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
@@ -156,14 +171,15 @@
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-do": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/prvni koncert": {
@@ -181,56 +197,80 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1"
       ]
     },
     "/diskografie/0": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/0/title": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/0/year": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/0/type": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/1": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/1/title": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/1/year": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/1/type": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/2": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/2/title": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/2/year": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/diskografie/2/type": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -1250,6 +1290,10 @@
       "source_ids": []
     },
     "/field_verification//field_verification/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
       "verified": false,
       "source_ids": []
     }
