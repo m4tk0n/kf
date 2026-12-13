@@ -2,23 +2,125 @@
   "id": "b000186A",
   "name": "Aurora",
   "genres": [
-    "punk"
+    "punk rock",
+    "hardcore punk"
   ],
-  "country": "Maďarsko",
-  "city": null,
+  "country": "HU",
+  "city": "Győr",
   "urls": {
-    "web": null,
+    "web": "https://aurora.hu/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská punková kapela Auróra/Aurora. Fobiazine ji výslovně označuje jako punkovou legendu z Maďarska a uvádí ji mezi účinkujícími Cestujícího Punk Island Festu v Bratislavě 19. 12. 2025. TicketLIVE uvádí variantu názvu Aurora v programu stejné akce. Město původu, sestava a diskografie zatím nejsou ověřeny. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovým festivalovým programem. V oficiálním koncertním archivu Totálního nasazení je uvedeno vystoupení Aurory na Punk Islandu v Dobrohošti v červenci 2003. V červenci 2002 vystoupila na prvním ročníku Punk Islandu v Dobrohošti.",
-  "rok-od": null,
+  "description": "Maďarská punkrocková kapela Auróra (v některých dobových zápisech Aurora) z Győru, založená v roce 1983. Zakládající sestavu tvořili László „Vigi“ Víg (kytara), János „Galacs“ Pozsgay (baskytara), Attila Polyák (bicí) a János „Dauer“ Demeter (zpěv). Po odchodu původního zpěváka se sestava proměnila; v letech 1983–1984 zpívala Kriszta Botos a později převzal zpěv Vigi. V 90. letech se zvuk kapely vrátil k punkovým kořenům a rozšířil o dechové nástroje. Oficiální biografie popisuje historii od založení přes alba Viszlát Iván (1989), Előre Kurvák, Gengszterek (1992), FelTámadás (1993), Mindhalálig Punk (1994, společně s Wizo), Keserű Cukor (1995), Nincs Karácsony (1996) a Illegális Bál (1997) až po novější tvorbu. Současná sestava uvedená na oficiálním webu: Vigi (zpěv, kytara), Péter Sárközi (baskytara), Norbert Víg (bicí) a Zakor Dávid (doprovodný zpěv). Kapela je doložena na Punk Islandu I (2002), II (2003), IV (2005), V (2006) a na speciálních akcích Punk Island v Bratislavě v roce 2025.",
+  "rok-od": 1983,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1987,
+      "nazev": "Demo",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1989,
+      "nazev": "Viszlát Iván",
+      "nosic": "album"
+    },
+    {
+      "rok": 1992,
+      "nazev": "Előre Kurvák, Gengszterek",
+      "nosic": "album"
+    },
+    {
+      "rok": 1993,
+      "nazev": "FelTámadás",
+      "nosic": "album"
+    },
+    {
+      "rok": 1994,
+      "nazev": "Mindhalálig Punk (with Wizo)",
+      "nosic": "split album"
+    },
+    {
+      "rok": 1995,
+      "nazev": "Keserű Cukor",
+      "nosic": "album"
+    },
+    {
+      "rok": 1996,
+      "nazev": "Nincs Karácsony",
+      "nosic": "album"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Illegális Bál",
+      "nosic": "album"
+    },
+    {
+      "rok": 1999,
+      "nazev": "Válogatás '83–'99",
+      "nosic": "compilation"
+    },
+    {
+      "rok": 1999,
+      "nazev": "Balkán Express",
+      "nosic": "album"
+    },
+    {
+      "rok": 1999,
+      "nazev": "Rúkenstúrcli In Kukenstrasse",
+      "nosic": "split album"
+    },
+    {
+      "rok": 2002,
+      "nazev": "A Rezervátum Mélyén",
+      "nosic": "album"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Meddig Tart?",
+      "nosic": "album"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Tűréshatáron Túl",
+      "nosic": "album"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Még nem ez a tréfa vége",
+      "nosic": "album"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Őrűlt világ",
+      "nosic": "album"
+    },
+    {
+      "rok": 2016,
+      "nazev": "Se fájdalom, se félelem",
+      "nosic": "album"
+    },
+    {
+      "rok": 2020,
+      "nazev": "Más világ",
+      "nosic": "album"
+    },
+    {
+      "rok": 2021,
+      "nazev": "Teszt alatt a türelem",
+      "nosic": "album"
+    },
+    {
+      "rok": 2026,
+      "nazev": "Nehéz Idők",
+      "nosic": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S47",
@@ -91,6 +193,33 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Island IV, 22.–23. 7. 2005 v Dobrohošti, uvádí Aurora mezi účinkujícími."
+    },
+    {
+      "id": "S52",
+      "title": "Auróra – oficiální biografie",
+      "publisher": "Auróra",
+      "url": "https://aurora.hu/biografia/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Uvádí vznik v Győru v roce 1983, zakládající členy Galacs, Polyák a Vigi, raného zpěváka Dauera, následnou zpěvačku Krisztu a historii včetně klíčových alb 1989–1997."
+    },
+    {
+      "id": "S53",
+      "title": "Auróra – oficiální diskografie",
+      "publisher": "Auróra",
+      "url": "https://aurora.hu/diszkografia/",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Oficiální diskografie uvádí současné album Nehéz Idők (2026) a aktuální studiové kredity: Vigi – kytara a zpěv, Víg Norbert – bicí, Sárközi Péter – baskytara, Zakor Dávid – doprovodný zpěv."
+    },
+    {
+      "id": "S54",
+      "title": "Auróra – profil kapely a současná sestava",
+      "publisher": "Zene.hu",
+      "url": "https://zene.hu/aurora",
+      "accessed_at": "2026-12-13",
+      "type": "music_biography",
+      "notes": "Uvádí Győr, Maďarsko, vznik v roce 1983, punkový žánr a současnou sestavu včetně rolí."
     }
   ],
   "field_verification": {
@@ -101,64 +230,63 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S47"
+        "S52",
+        "S54"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S52",
+        "S54"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S3"
+        "S52",
+        "S54"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S2",
-        "S3"
+        "S52",
+        "S54"
       ]
     },
     "/urls": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S52"
       ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S3",
+        "S52",
+        "S53",
+        "S54",
         "S48",
         "S49",
         "S50",
-        "S51",
-        "PI2005_PG"
+        "S51"
       ]
     },
     "/rok-od": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S52",
+        "S54"
       ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": [
-        "S47"
-      ]
+      "source_ids": []
     },
     "/prvni koncert": {
       "verified": false,
-      "source_ids": [
-        "S47"
-      ]
+      "source_ids": []
     },
     "/email": {
       "verified": false,
@@ -173,9 +301,11 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S47"
+        "S52",
+        "S53",
+        "S2"
       ]
     },
     "/sources": {
@@ -188,12 +318,17 @@
         "S49",
         "S50",
         "S51",
-        "PI2005_PG"
+        "PI2005_PG",
+        "S52",
+        "S53",
+        "S54"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S52"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
@@ -208,8 +343,11 @@
       "source_ids": []
     },
     "/genres/0": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S54"
+      ]
     },
     "/sources/0": {
       "verified": true,
@@ -466,6 +604,858 @@
     "/sources/7/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S54"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S54"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/5": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/6": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/7": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/8": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/9": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/10": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/11": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/11/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/12": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/12/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/12/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/12/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/13": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/13/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/13/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/13/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/14": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/14/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/14/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/14/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/15": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/15/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/15/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/15/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/16": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/16/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/16/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/16/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/17": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/17/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/17/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/17/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/18": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/18/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/18/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/18/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/19": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/19/rok": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/19/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/diskografie/19/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S52",
+        "S53",
+        "S2"
+      ]
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/notes": {
+      "verified": true,
+      "source_ids": []
     }
-  }
+  },
+  "members": [
+    {
+      "name": "László „Vigi” Víg",
+      "role": "zpěv, kytara"
+    },
+    {
+      "name": "Péter „Spetya” Sárközi",
+      "role": "baskytara"
+    },
+    {
+      "name": "Norbert „Kisróra” Víg",
+      "role": "bicí"
+    },
+    {
+      "name": "Zakor Dávid „Zaki”",
+      "role": "doprovodný zpěv"
+    }
+  ]
 }
