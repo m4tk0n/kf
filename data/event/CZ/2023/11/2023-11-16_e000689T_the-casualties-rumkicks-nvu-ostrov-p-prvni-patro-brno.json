@@ -1,0 +1,387 @@
+{
+  "id": "e000689T",
+  "name": "The Casualties / Rumkicks / N.V.Ú. / Ostrov P – První Patro, Brno",
+  "datum_od": "2023-11-16",
+  "datum_do": "2023-11-16",
+  "country": "CZ",
+  "city": "Brno",
+  "venue_id": "v000271P",
+  "band_ids": [
+    "b001060T",
+    "b001061R",
+    "b000134N",
+    "b000165O"
+  ],
+  "tour_id": null,
+  "time_start": "19:00",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Casualties /USA/, Rumkicks /KR/, N.V.Ú a Ostrov P",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/38640-the-casualties-usa-rumkicks-kr-n-v-u-a-ostrov-p-prvni-patro-brno-n-v-u-",
+      "accessed_at": "2026-12-13",
+      "type": "ticketing_event_listing",
+      "notes": "Uvádí čtvrtek 16. 11. 2023 od 19:00 v Prvním Patře v Brně a čtyři účinkující: The Casualties, Rumkicks, N.V.Ú. a Ostrov P."
+    },
+    {
+      "id": "S2",
+      "title": "The Casualties /USA/, Rumkicks /KR/, N.V.Ú a Ostrov P – archiv koncertu",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/the-casualties-usa-rumkicks-kr-nvu-a-ostrov-p-prvni-patro-brno-2023",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Potvrzuje datum 16. 11. 2023, 19:00, První Patro, Dominikánská 342/19, Brno; v line-upu uvádí The Casualties, N.V.Ú. a Rumkicks, Ostrov P v seznamu účinkujících vynechává."
+    },
+    {
+      "id": "S3",
+      "title": "The Casualties – Tour Of The Unknown Soldier Europe 2023 – Brno",
+      "publisher": "Darkzin",
+      "url": "https://buyer-api.darkzin.cz/shlednute-kapely/the-casualties/",
+      "accessed_at": "2026-12-13",
+      "type": "artist_concert_archive",
+      "notes": "Archiv koncertů The Casualties potvrzuje 16. 11. 2023 v Prvním Patře v Brně."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2023-11-16",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Všechny zdroje uvádějí 16. 11. 2023."
+    }
+  ],
+  "notes": "Zastávka Fest Pod Parou Club Tour / Tour Of The Unknown Soldier Europe. SMS Ticket uvádí kompletní čtveřici The Casualties, Rumkicks, N.V.Ú. a Ostrov P. Festivaly.eu uvádí jen první tři; Ostrov P je proto v line-upu zachován podle podrobnějšího prodejního programu SMS Ticket.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
