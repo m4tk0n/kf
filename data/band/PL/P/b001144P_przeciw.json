@@ -1,0 +1,397 @@
+{
+  "id": "b001144P",
+  "name": "Przeciw",
+  "genres": [
+    "hardcore punk",
+    "punk rock"
+  ],
+  "country": "PL",
+  "city": "Lublin",
+  "urls": {
+    "web": "http://www.przeciw.band.pl/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Polská hardcorepunková kapela z Lublinu. Její počátky sahají do září 1994 a k tehdejší klubové scéně v Lublinu. Po odchodu dvou členů do Spojeného království v roce 1995 kapela přerušila činnost a v dubnu 1998 se obnovila. První doložená nahrávka Mr Fuck vyšla v lednu 2000 u Enigmatic Records; v červenci 2003 kapela nahrála další materiál, který vyšel u Pasażeru a zahrnoval také starší nahrávky. V roce 2007 vystoupila na Punk Islandu vol. 6 v Dobrohošti. Profil označuje polskou kapelu z Lublinu, nikoli jiné interprety používající název Przeciw.",
+  "rok-od": 1994,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Mr Fuck",
+      "year": 2000,
+      "type": "demo / MC"
+    },
+    {
+      "title": "Krzyczę",
+      "year": 2003,
+      "type": "album"
+    },
+    {
+      "title": "DIY Promo CD vol. 1",
+      "year": null,
+      "type": "promo"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Przeciw – short biography and Irish tour",
+      "publisher": "boards.ie",
+      "url": "https://www.boards.ie/discussion/2054979399/przeciw-poland-irish-tour-sep-20th-24th",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography_interview",
+      "notes": "Dobový profil kapely z Lublinu: počátky v září 1994, přerušení činnosti po odchodu členů do UK, obnovení v dubnu 1998, kazeta Mr Fuck vydaná v lednu 2000, koncertní činnost a nahrávání materiálu v roce 2003."
+    },
+    {
+      "id": "S2",
+      "title": "PRZECIW – profil kapely",
+      "publisher": "Gazeta Współczesna",
+      "url": "https://pbc.biaman.pl/Content/95115/Gazeta%20Wsp%C3%B3%C5%82czesna%202010%2C%20nr%2084.pdf#page=29",
+      "accessed_at": "2026-12-13",
+      "type": "press_profile",
+      "notes": "Profil uvádí Lublin, hardcore/punk rock, vznik v roce 1994 a diskografii Mr Fuck, Krzyczę a DIY Promo CD vol. 1."
+    },
+    {
+      "id": "S3",
+      "title": "Koncert: Przeciw, M 16, Dekapitacja",
+      "publisher": "iswinoujscie.pl",
+      "url": "https://www.iswinoujscie.pl/artykuly/18027/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing_band_bio",
+      "notes": "Článek z května 2011 uvádí Przeciw jako lubelskou punkrockovou skupinu a shrnuje počátky v roce 1994, personální přerušení a obnovení."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program Punk Islandu 20.–21. 7. 2007 uvádí Przeciw (Polsko) jako sobotního účinkujícího."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
