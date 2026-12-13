@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Plzeňská punkrocková a alternativní skupina vzniklá v roce 1986. V katalogu Projekt Punk jsou doloženy živé záznamy z Plzně (1986), Dasnice, Dýšiny a Prahy (1988) i další koncertní nahrávky do roku 1993. Předfestivalový článek Vasárnap z 16. 7. 2004 uvádí kapelu v plánovaném line-upu Punk Islandu III; samostatné potvrzení odehraného setu zatím chybí. Kapela vystoupila v pátek 18. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
+  "description": "Plzeňská punkrocková a alternativní skupina vzniklá v roce 1986. V katalogu Projekt Punk jsou doloženy živé záznamy z Plzně (1986), Dasnice, Dýšiny a Prahy (1988) i další koncertní nahrávky do roku 1993. Předfestivalový článek Vasárnap z 16. 7. 2004 uvádí kapelu v plánovaném line-upu Punk Islandu III; samostatné potvrzení odehraného setu zatím chybí. Kapela vystoupila v pátek 18. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Účinkoval(a) na koncertu Znouzectnost + N.V.Ú. – Polička 10. 3. 2023. Účinkoval(a) na koncertu Znouzectnost + N.V.Ú. – Melodka 7. 4. 2023.",
   "rok-od": 1986,
   "rok-do": null,
   "prvni koncert": null,
@@ -57,6 +57,24 @@
       "accessed_at": "2026-12-13",
       "type": "official_ticketing_event_listing",
       "notes": "Potvrzuje účast kapely Znouzectnost v pátečním programu festivalu 18. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
+    },
+    {
+      "id": "S5",
+      "title": "Znouzectnost + N.V.Ú. – Polička 10. 3. 2023",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/znouzectnost-nvu-divadelni-klub-policka-policka-2023",
+      "accessed_at": "2026-12-13",
+      "type": "concert_event_reference",
+      "notes": "Potvrzuje účast Znouzectnost na koncertu uvedeném v názvu zdroje."
+    },
+    {
+      "id": "S6",
+      "title": "Znouzectnost + N.V.Ú. – Melodka 7. 4. 2023",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/znouzectnost-a-nvu-melodka-brno-2023",
+      "accessed_at": "2026-12-13",
+      "type": "concert_event_reference",
+      "notes": "Potvrzuje účast Znouzectnost na koncertu uvedeném v názvu zdroje."
     }
   ],
   "field_verification": {
@@ -116,7 +134,9 @@
         "S1",
         "S2",
         "PI2004_VASARNAP",
-        "S2005"
+        "S2005",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -183,7 +203,9 @@
         "S1",
         "S2",
         "PI2004_VASARNAP",
-        "S2005"
+        "S2005",
+        "S5",
+        "S6"
       ]
     },
     "/sources/3/id": {
@@ -232,6 +254,102 @@
       "verified": true,
       "source_ids": [
         "S2005"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
       ]
     }
   }
