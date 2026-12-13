@@ -1,0 +1,718 @@
+{
+  "id": "b001198S",
+  "name": "Stanaz",
+  "genres": [
+    "street punk",
+    "hardcore punk",
+    "Oi!"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská bratislavská streetpunková kapela, která vznikla koncem září 2002 po rozpadu skupiny Úkryt. Dobový rozhovor v zinu Real Enemy ji popisuje jako mladou bratislavskou skins kapelu hrající street rock; pozdější recenze alba Nikdy viac! charakterizuje její zvuk jako rychlý hardcore punk s vlivy street punku. PUNKGEN ji v říjnu 2006 označuje jako Oi! kapelu z Bratislavy. Na Punk Islandu IV v Dobrohošti vystoupila v sobotním programu 23. 7. 2005.",
+  "rok-od": 2002,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": null,
+      "nazev": "Nikdy viac!",
+      "nosic": "CD"
+    }
+  ],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Stanaz – rozhovor",
+      "publisher": "Real Enemy, č. 2 (2004)",
+      "url": "https://knihovna.skinhead.cz/real_enemy/re_2.pdf#page=17",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_fanzine_interview",
+      "notes": "Dobový rozhovor uvádí, že Stanaz vznikl koncem září 2002 po rozpadu Úkrytu; úvod jej charakterizuje jako mladou bratislavskou skins kapelu hrající street rock."
+    },
+    {
+      "id": "S2",
+      "title": "Stanaz – Nikdy viac!",
+      "publisher": "Backstreet Battalion",
+      "url": "https://www.backstreetbattalion.com/index.php?lang=cz&page=recenze&s=2006",
+      "accessed_at": "2026-12-13",
+      "type": "album_review",
+      "notes": "Recenze alba Nikdy viac! označuje Stanaz za slovenskou kapelu a popisuje její hudbu jako rychlý HC/punk; album nese titul Bratislava streetpunk."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – Punk Island IV (2005)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí Stanaz v sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island – dobový program 2005",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=525",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Program uvádí Stanaz (SK) v sobotním line-upu dne 23. 7. 2005."
+    },
+    {
+      "id": "S5",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí 5. 10. 2006 v košickém Collosseu Stanaz a výslovně jej charakterizuje jako Oi! kapelu z Bratislavy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-do/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//prvni koncert/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//email/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//url_logo/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//members/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/0/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/1/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/2/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/web/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/facebook/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/spotify/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/0/rok/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/0/nazev/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/0/nosic/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
