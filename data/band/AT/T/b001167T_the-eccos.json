@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Rakouská sedmičlenná ska-punková kapela ze Stockerau. Podle dobového profilu ORF začala v roce 2002 jako tradiční punkrocková skupina a postupně do zvuku přidala ska a dechovou sekci. V sestavě uvedené v profilu z roku 2007 byli Miguel (zpěv), Martin (kytara), Kathi (baskytara), Philipp (bicí) a dechová sekce Andi, Patricia a Gustl (trubky). The Eccos jsou uvedeni v programu Punk Islandu V v červenci 2006.",
+  "description": "Rakouská sedmičlenná ska-punková kapela ze Stockerau. Podle dobového profilu ORF začala v roce 2002 jako tradiční punkrocková skupina a postupně do zvuku přidala ska a dechovou sekci. V sestavě uvedené v profilu z roku 2007 byli Miguel (zpěv), Martin (kytara), Kathi (baskytara), Philipp (bicí) a dechová sekce Andi, Patricia a Gustl (trubky). The Eccos jsou uvedeni v programu Punk Islandu V v červenci 2006. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "diskografie": [],
   "members": [
     {
@@ -73,6 +73,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_artist_profile",
       "notes": "Označuje The Eccos jako rakouskou ska-punkovou kapelu a popisuje kombinaci punkrocku, offbeatu a dechové sekce."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -139,7 +148,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2006_PG"
       ]
     },
     "/diskografie": {
@@ -157,7 +167,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2006_PG"
       ]
     },
     "/members/0": {
@@ -410,6 +421,38 @@
     },
     "/rok-do": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
       "source_ids": []
     }
   },
