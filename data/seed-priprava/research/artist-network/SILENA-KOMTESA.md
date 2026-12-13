@@ -124,7 +124,7 @@ Uživatel dodal soubor konkrétních vodítek z dalších archivních zdrojů. N
 
 ### Akademická práce o fanzinech
 - Martin Mahdal, `Obsahová analýza punkových fanzinů na území střední Moravy mezi lety 1976–2006`, bakalářská práce, Univerzita Palackého v Olomouci, 2020. Katalogový záznam ověřen: https://theses.cz/id/06c554/
-- Záznam uvádí 40 stran a 20 příloh; odkaz na PDF: https://theses.cz/id/06c554/Bakalarka-prace-Mahdal-2020-final-stag.pdf/
+- Anotace uvádí 72 604 znaků, 20 příloh a 9 titulů použité literatury; odkaz na PDF: https://theses.cz/id/06c554/Bakalarka-prace-Mahdal-2020-final-stag.pdf/
 - **Zatím neověřeno:** tvrzení, že práce zachycuje čtyři texty Šílené komtesy v jednom fanzinu. Plný text se nepodařilo stáhnout přes dostupné nástroje; nelze zatím určit název zinu, číslo, strany ani typ textů. Po získání PDF je nutné hledat všechny varianty `Šílená komtesa`, `ŠK`, `Silena komtesa`, názvy skladeb a především ručně projít přílohy.
 - Bibliografický katalog práce je zapsán jako zdroj S16 v profilu kapely; samotný katalog nepotvrzuje zmínky o Šílené komtesě.
 
