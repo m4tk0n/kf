@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková skupina Snížená pracovní schopnost (S.P.S.) vznikla v roce 1988. Její počátky souvisejí s metalovou skupinou Megawatt; zakládajícími členy byli Zdeněk Růžička a Jiří Šebek, sestavu doplnili bubeník Karel Zelenka a baskytarista Lukáš „Brouk“ Brouček. Kapelu postihovaly dobové restrikce proti nové vlně; na jaře 1989 absolvovala obvodní kolo Rockfestu, ale do hlavní soutěže nepostoupila kvůli nepřípustným textům. V roce 1989 pořídila demo Odplata, později doložené i reedicí na CDr v roce 2006. V roce 1990 nahrála pro kompilaci Epidemie tři skladby ve studiu Citron v Ostravě. Album Jsme v hajzlu bylo nahráno v prosinci 1991, ale vydáno až v roce 1992 na LP, MC a CD. Kapela sama svůj styl označovala jako „bigbeat punk“. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. V červenci 2007 kapela vystoupila také na Punk Islandu vol. 6 v Dobrohošti; dobový časový program ji uvádí v pátečním programu. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti.",
+  "description": "Pražská punková skupina Snížená pracovní schopnost (S.P.S.) vznikla v roce 1988. Její počátky souvisejí s metalovou skupinou Megawatt; zakládajícími členy byli Zdeněk Růžička a Jiří Šebek, sestavu doplnili bubeník Karel Zelenka a baskytarista Lukáš „Brouk“ Brouček. Kapelu postihovaly dobové restrikce proti nové vlně; na jaře 1989 absolvovala obvodní kolo Rockfestu, ale do hlavní soutěže nepostoupila kvůli nepřípustným textům. V roce 1989 pořídila demo Odplata, později doložené i reedicí na CDr v roce 2006. V roce 1990 nahrála pro kompilaci Epidemie tři skladby ve studiu Citron v Ostravě. Album Jsme v hajzlu bylo nahráno v prosinci 1991, ale vydáno až v roce 1992 na LP, MC a CD. Kapela sama svůj styl označovala jako „bigbeat punk“. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. V červenci 2007 kapela vystoupila také na Punk Islandu vol. 6 v Dobrohošti; dobový časový program ji uvádí v pátečním programu. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti. Kapela vystoupila na NB Foot Festu 2024 dne 24. 8. 2024 v Nové Bystřici.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": "1988-11",
@@ -195,6 +195,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_preview",
       "notes": "Předfestivalový článek z 16. 7. 2004 uvádí SPS."
+    },
+    {
+      "id": "S17",
+      "title": "NB Foot Fest 2024",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/nb-foot-fest-2024",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Potvrzuje účast SPS na NB Foot Festu 24. 8. 2024 v Nové Bystřici."
     }
   ],
   "field_verification": {
@@ -262,7 +271,8 @@
         "S13",
         "S14",
         "PI2006_PG",
-        "PI2004_VASARNAP"
+        "PI2004_VASARNAP",
+        "S17"
       ]
     },
     "/rok-od": {
@@ -356,7 +366,8 @@
         "S13",
         "S14",
         "PI2006_PG",
-        "PI2004_VASARNAP"
+        "PI2004_VASARNAP",
+        "S17"
       ]
     },
     "/diskografie/2/rok": {
@@ -1010,6 +1021,54 @@
     "/sources/15/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/16": {
+      "verified": true,
+      "source_ids": [
+        "S17"
+      ]
+    },
+    "/sources/16/id": {
+      "verified": true,
+      "source_ids": [
+        "S17"
+      ]
+    },
+    "/sources/16/title": {
+      "verified": true,
+      "source_ids": [
+        "S17"
+      ]
+    },
+    "/sources/16/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S17"
+      ]
+    },
+    "/sources/16/url": {
+      "verified": true,
+      "source_ids": [
+        "S17"
+      ]
+    },
+    "/sources/16/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S17"
+      ]
+    },
+    "/sources/16/type": {
+      "verified": true,
+      "source_ids": [
+        "S17"
+      ]
+    },
+    "/sources/16/notes": {
+      "verified": true,
+      "source_ids": [
+        "S17"
+      ]
     }
   }
 }
