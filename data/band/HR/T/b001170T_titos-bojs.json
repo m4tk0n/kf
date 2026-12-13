@@ -2,7 +2,7 @@
   "id": "b001170T",
   "name": "Tito's Bojs",
   "country": "HR",
-  "city": "Istrie (Rovinj a Sv. Lovreč)",
+  "city": null,
   "genres": [
     "punk rock",
     "indie punk"
@@ -124,12 +124,8 @@
       ]
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/genres": {
       "verified": true,
