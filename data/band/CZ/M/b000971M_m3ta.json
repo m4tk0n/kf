@@ -1,0 +1,182 @@
+{
+  "id": "b000971M",
+  "name": "M3ta",
+  "genres": [
+    "pop punk"
+  ],
+  "country": "CZ",
+  "city": "Třebíz",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/m3ta",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká pop-punková kapela z Třebíze ve Středočeském kraji. Vznikla na jaře 2012; v roce 2014 vydala EP Díky vám. Oficiální rekapitulace turné TOTAL DAYS 2025 ji uvádí mezi supporty vybraných koncertů Vision Days a Totálního nasazení.",
+  "rok-od": 2012,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2014,
+      "nazev": "Díky vám",
+      "nosic": "EP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "M3ta – profil kapely a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/m3ta",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil uvádí pop-punk, původ v Třebízi ve Středočeském kraji, vznik na jaře 2012, sestavu a diskografii včetně EP Díky vám (2014) a singlů do roku 2021."
+    },
+    {
+      "id": "S2",
+      "title": "M3TA (třetí meta) – biografie",
+      "publisher": "Hudební knihovna",
+      "url": "https://www.hudebniknihovna.cz/m3ta-treti-meta.html",
+      "accessed_at": "2026-12-13",
+      "type": "music_biography",
+      "notes": "Profil z 19. 11. 2015 popisuje kapelu z Třebíze (Slaný, střední Čechy), její punk/popové zaměření, vznik a EP díky vám z roku 2014."
+    },
+    {
+      "id": "S3",
+      "title": "TOTAL DAYS 2025 – turné",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/2025",
+      "accessed_at": "2026-12-13",
+      "type": "official_tour_report",
+      "notes": "Oficiální rekapitulace turné Vision Days a Totálního nasazení uvádí M3TA mezi supporty, kteří hráli na vybraných koncertech turné."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
