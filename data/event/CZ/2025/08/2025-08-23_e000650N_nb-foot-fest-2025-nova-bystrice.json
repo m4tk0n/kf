@@ -33,6 +33,24 @@
       "accessed_at": "2026-12-13",
       "type": "festival_event_listing",
       "notes": "Potvrzuje datum, místo, čas a stejné účinkující; festival byl benefiční akcí na podporu APLA Jižní Čechy."
+    },
+    {
+      "id": "S3",
+      "title": "NB.FOOT.FEST 2025",
+      "publisher": "Hradecžije.cz",
+      "url": "https://hradeczije.cz/nb-foot-fest-2025/",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Nezávislý kulturní přehled potvrzuje datum 23. 8. 2025, fotbalové hřiště v Nové Bystřici, benefiční charakter pro APLA Jižní Čechy a lineup Švihadlo, Cocotte Minute, minus123minut, N.V.Ú., The Gangnails a Jiří Schelinger Tribute – Mladen Djelmo. Uvádí začátek 13:00, což se liší od 16:00 na Festivaly.eu."
+    },
+    {
+      "id": "S4",
+      "title": "NB.foot fest 2025 (vol.12)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/nb-foot-fest-2025-vol-12-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_archive",
+      "notes": "Archiv akce potvrzuje datum 23. 8. 2025, fotbalové hřiště Nová Bystřice, adresu Na Zátiší 593, začátek 16:00 a lineup včetně N.V.Ú., Švihadla, Cocotte Minute, The Gangnails, Jiří Schelinger Tribute Mladen Djelmo a minus123minut."
     }
   ],
   "date_claims": [
@@ -46,7 +64,7 @@
       "notes": "Oba zdroje uvádějí sobotu 23. 8. 2025."
     }
   ],
-  "notes": "Benefiční festival na podporu organizace APLA Jižní Čechy. Uvedený line-up obsahuje všech pět kapel doložených archivem Festivaly.eu.",
+  "notes": "Benefiční festival na podporu organizace APLA Jižní Čechy. Uvedený line-up obsahuje všech pět kapel doložených archivem Festivaly.eu. Čas začátku je ve zdrojích rozporný: Festivaly.eu a Darkzin uvádějí 16:00, zatímco Hradecžije.cz 13:00; ponechán údaj 16:00 s evidovaným rozporem.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -59,84 +77,108 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/tour_id": {
@@ -150,14 +192,18 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -332,7 +378,105 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
