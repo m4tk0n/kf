@@ -1,0 +1,272 @@
+{
+  "id": "v000285H",
+  "name": "Hřiště Prusinovice",
+  "country": "CZ",
+  "city": "Prusinovice",
+  "address": {
+    "street": "Zámčisko",
+    "number": "350"
+  },
+  "description": "Fotbalové hřiště v Prusinovicích, používané jako areál Rohál Festu. Festivalový archiv uvádí Rohál Fest 2010 na hřišti v Prusinovicích; pasport sportovišť ČUS identifikuje fotbalové hřiště TJ Prusinovice na adrese Zámčisko 350.",
+  "urls": {
+    "web": "https://www.prusinovice.cz/sportoviste",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Rohál Fest 2010 – festivalový archiv",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/rohal-fest-2010",
+      "accessed_at": "2026-12-13",
+      "type": "festival_archive",
+      "notes": "Uvádí festival 31. 7.–1. 8. 2010 na Hřišti v Prusinovicích."
+    },
+    {
+      "id": "S2",
+      "title": "Fotbalové hřiště TJ Prusinovice – pasport sportoviště",
+      "publisher": "ČUS",
+      "url": "https://iscus.cz/web/pasport/17569",
+      "accessed_at": "2026-12-13",
+      "type": "sports_facility_registry",
+      "notes": "Uvádí fotbalové hřiště TJ Prusinovice na adrese Zámčisko 350, 768 42 Prusinovice."
+    },
+    {
+      "id": "S3",
+      "title": "Sportoviště – obecní přehled",
+      "publisher": "Obec Prusinovice",
+      "url": "https://www.prusinovice.cz/sportoviste",
+      "accessed_at": "2026-12-13",
+      "type": "official_municipal_facility_listing",
+      "notes": "Obecní web potvrzuje existenci travnatého fotbalového hřiště v Prusinovicích."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
+  }
+}
