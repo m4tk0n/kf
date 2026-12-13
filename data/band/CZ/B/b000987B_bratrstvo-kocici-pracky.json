@@ -5,7 +5,7 @@
     "alternative rock"
   ],
   "country": "CZ",
-  "city": null,
+  "city": "Letohrad",
   "urls": {
     "web": null,
     "bandzone": "https://bandzone.cz/bratrstvokocicipracky",
@@ -60,12 +60,14 @@
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S4"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     },
     "/urls": {
       "verified": true,
