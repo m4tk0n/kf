@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Italská streetpunková kapela Inerdzia vznikla na jaře 1995. Pochází z oblasti Padovy a Pescary; dobový recenzent ji označuje za padovské trio. Skupina od počátku koncertovala v Itálii i v zahraničí a sdílela pódia mimo jiné s Peter and the Test Tube Babies, Total Chaos a U.K. Subs. Debutové album Tu Puoi vyšlo v roce 1999, následovalo Never Mind the Borders (2001), vinylová EP Cattivi Pensieri (2003) a No Mercy, Asshole (2004) a album Sasso Carta Forbice (2005). Oficiální historie výslovně uvádí účast na Punk Islandu v Dobrohošti v roce 2005. V sestavě doložené recenzí alba z listopadu 2005 hráli Elena (baskytara, zpěv), Lippo (kytara) a Corvo (bicí).",
+  "description": "Italská streetpunková kapela Inerdzia vznikla na jaře 1995. Pochází z oblasti Padovy a Pescary; dobový recenzent ji označuje za padovské trio. Skupina od počátku koncertovala v Itálii i v zahraničí a sdílela pódia mimo jiné s Peter and the Test Tube Babies, Total Chaos a U.K. Subs. Debutové album Tu Puoi vyšlo v roce 1999, následovalo Never Mind the Borders (2001), vinylová EP Cattivi Pensieri (2003) a No Mercy, Asshole (2004) a album Sasso Carta Forbice (2005). Oficiální historie výslovně uvádí účast na Punk Islandu v Dobrohošti v roce 2005. V sestavě doložené recenzí alba z listopadu 2005 hráli Elena (baskytara, zpěv), Lippo (kytara) a Corvo (bicí). Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN.",
   "diskografie": [
     {
       "rok": 1999,
@@ -92,6 +92,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Program Punk Islandu IV v Dobrohošti 22.–23. 7. 2005 uvádí Inerdzia (Itálie) v sobotním line-upu."
+    },
+    {
+      "id": "PI2005_PG",
+      "title": "PUNKGEN – Punk Island IV (2005)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový přehled PUNKGEN uvádí kapelu v pátečním nebo sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Přesný den vystoupení je v tomto záznamu znám pouze tam, kde jej uvádí samostatný denní program."
     }
   ],
   "field_verification": {
@@ -157,7 +166,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2005_PG"
       ]
     },
     "/diskografie": {
@@ -180,7 +190,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2005_PG"
       ]
     },
     "/diskografie/0": {
@@ -542,6 +553,38 @@
         "S1",
         "S3"
       ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
     }
   },
   "rok-od": 1995,
