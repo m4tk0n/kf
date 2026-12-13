@@ -23,6 +23,15 @@
       "notes": "Archiv uvádí 1. 3. 2024 v Rock Hill music club v Ostravě line-up N.V.Ú., Streetmachine, Primary Resistance a IQ:60.",
       "accessed_at": "2026-12-13",
       "type": "event_listing_or_report"
+    },
+    {
+      "id": "S2",
+      "title": "MOSH & POGO TOUR 2024 – Rock Hill, Ostrava",
+      "publisher": "Bandzone – Streetmachine",
+      "url": "https://bandzone.cz/streetmachine?at=gig&gy=2024&mainTabs-postList-pg=5",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv koncertů Streetmachine uvádí 1. 3. 2024 MOSH & POGO TOUR v Rock Hill music club v Ostravě, účast N.V.Ú., Primary Resistance a IQ:60 a časový rozsah 18:00–23:55. Festivaly.eu uvádí začátek 19:00; rozdíl v čase začátku je zachován jako rozpor."
     }
   ],
   "date_claims": [
@@ -35,7 +44,7 @@
       "notes": "Datum je výslovně uvedeno v použitém koncertním záznamu."
     }
   ],
-  "notes": "Místo konání: Rock Hill music club. Přesný čas začátku nebyl v použitém zdroji doložen.",
+  "notes": "Místo konání: Rock Hill music club. Přesný čas začátku nebyl v použitém zdroji doložen. Čas začátku je rozporný: Festivaly.eu uvádí 19:00, archiv koncertů Streetmachine na Bandzone uvádí 18:00 (časový rozsah 18:00–23:55).",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -46,19 +55,22 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
@@ -76,37 +88,43 @@
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/tour_id": {
@@ -118,13 +136,15 @@
     "/time_start": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources/0": {
@@ -220,7 +240,56 @@
     "/notes": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
