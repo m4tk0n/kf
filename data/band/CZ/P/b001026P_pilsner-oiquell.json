@@ -1,0 +1,132 @@
+{
+  "id": "b001026P",
+  "name": "Pilsner Oiquell",
+  "genres": [
+    "punk",
+    "oi!"
+  ],
+  "country": "CZ",
+  "city": "Plzeň",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Plzně. Její diskografie zahrnuje alba Svatá Pravda (2004), Na Západní Frontě Klid (2008), Pilsner Oiquell (2018) a Vítejte Do Lepší Společnosti (2024). Na koncertě Punks and Skins United v Brně 1. 11. 2025 vystoupila společně se Stopif a S.A.S.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S2",
+      "title": "Punks and Skins United vol. 8 – line-up",
+      "publisher": "SMSticket",
+      "url": "https://www.smsticket.cz/vstupenky/58660-punks-and-skins-united-vol-8-nova-melodka-brno-evil-conduct",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí Evil Conduct, Pilsner Oiquell, S.A.S. a Stopif na koncertě v Brně 1. 11. 2025."
+    },
+    {
+      "id": "S4",
+      "title": "Pilsner Oiquell – profil kapely",
+      "publisher": "PlzeňskéKapely.cz",
+      "url": "https://www.plzenskekapely.cz/kapely/pilsner-oiquell",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_discography",
+      "notes": "Uvádí Plzeň, punkové zařazení a diskografii."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  }
+}
