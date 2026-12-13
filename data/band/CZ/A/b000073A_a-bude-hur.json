@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká underpunková skupina spojená s Hříměždicemi a dobříšským okolím. Kapela uvádí, že vznikla 24. dubna 1992, název přijala 30. dubna, první zkoušku absolvovala 2. května a první koncert odehrála 9. května 1992 v hostinci U Drobečka. V počátcích odehrála přibližně patnáct koncertů do roku 1997 a pořídila tři dema. Vystoupení na Punk Islandu v Dobrohošti 22.–23. 7. 2005 dokládá dobový festivalový program.",
+  "description": "Česká underpunková skupina spojená s Hříměždicemi a dobříšským okolím. Kapela uvádí, že vznikla 24. dubna 1992, název přijala 30. dubna, první zkoušku absolvovala 2. května a první koncert odehrála 9. května 1992 v hostinci U Drobečka. V počátcích odehrála přibližně patnáct koncertů do roku 1997 a pořídila tři dema. Vystoupení na Punk Islandu v Dobrohošti 22.–23. 7. 2005 dokládá dobový festivalový program. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN.",
   "rok-od": 1992,
   "rok-do": null,
   "prvni koncert": "1992-05-09",
@@ -101,6 +101,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_band_history",
       "notes": "Oficiální historie, styl underpunk a historické sestavy."
+    },
+    {
+      "id": "PI2005_PG",
+      "title": "PUNKGEN – Punk Island IV (2005)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový přehled PUNKGEN uvádí kapelu v pátečním nebo sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Přesný den vystoupení je v tomto záznamu znám pouze tam, kde jej uvádí samostatný denní program."
     }
   ],
   "field_verification": {
@@ -167,7 +176,8 @@
         "S2",
         "S3",
         "S_PI2005",
-        "S_HISTORY"
+        "S_HISTORY",
+        "PI2005_PG"
       ]
     },
     "/rok-od": {
@@ -385,7 +395,8 @@
         "S2",
         "S3",
         "S_PI2005",
-        "S_HISTORY"
+        "S_HISTORY",
+        "PI2005_PG"
       ]
     },
     "/field_verification": {
@@ -621,6 +632,38 @@
       "source_ids": []
     },
     "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
       "verified": true,
       "source_ids": []
     }
