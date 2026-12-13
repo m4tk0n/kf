@@ -1,0 +1,147 @@
+{
+  "id": "b000624N",
+  "name": "Nuit",
+  "genres": [
+    "sludge metal",
+    "doom metal",
+    "experimental metal"
+  ],
+  "country": "CZ",
+  "city": "Jindřichův Hradec",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká sludge/doommetalová kapela z Jindřichova Hradce. Dochovaný profil kapely uvádí původní sestavu: Iva Líbalová (kytara), Aleš Chyška (kytara), Eva Švecová (housle), Petr Hromádka (baskytara a zpěv), Honza Svobodný (samples) a Vít Heřmánek (bicí). Někteří členové později působili v psychedelické experimentální skupině Five Seconds to Leave, založené v roce 2008. Kapela Nuit je uvedena v programu koncertu U Pacienta v Babicích u Havlíčkova Brodu 20. 4. 2002; vzhledem k tomu, že dostupné prameny nepropojují přímo tuto koncertní položku s pozdějším profilem jindřichohradecké kapely, je tato identifikace pravděpodobná, nikoli definitivně potvrzená. Rok vzniku a diskografie zatím nejsou spolehlivě doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Nuit – profil a původní sestava",
+      "publisher": "Last.fm",
+      "url": "https://www.last.fm/music/Nuit",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Rozlišuje více interpretů jménem Nuit a popisuje českou sludge/doom metalovou kapelu z Jindřichova Hradce včetně původní sestavy."
+    },
+    {
+      "id": "S2",
+      "title": "Five Seconds to Leave – biografie a návaznost na Nuit",
+      "publisher": "THCulture",
+      "url": "https://www.thculture.com/en/news/thculture-five-seconds-to-leave-in-enchanted-circle-tour-rzeszow-vinyl-19-05-2016/82/",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí, že Five Seconds to Leave vznikli v roce 2008 v Jindřichově Hradci z bývalých členů české sludge kapely Nuit."
+    },
+    {
+      "id": "S3",
+      "title": "Koncert U Pacienta – program",
+      "publisher": "Cecek Records",
+      "url": "https://cecek.com/main.php3?id=2",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Uvádí kapelu Nuit v programu 20. 4. 2002 v Babicích u Havlíčkova Brodu; samotný zdroj neuvádí město původu ani styl, proto propojení s profilem z Jindřichova Hradce zůstává pravděpodobné."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
