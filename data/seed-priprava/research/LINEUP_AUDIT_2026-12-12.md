@@ -1031,3 +1031,10 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - `e000697B` Bastardfest vol. VI, U Meisnerů / Restaurace Baráčnický Dům, Kladno, původně 22. 1. 2022 od 11:00. Event je vytvořen se stavem `cancelled`; není vykazován jako odehraný koncert.
 - SMS Ticket uvádí deset plánovaných kapel: Totální nasazení, Malomocnost Prázdnoty, Vision Days, Tragedis, N.V.Ú., The Fialky, P.U.M., RV-4, Svoloč a Reckless. Festivaly.eu uvádí osm jmen; SMS Ticket obsahuje navíc RV4 a Svoloč.
 - Vznikl profil venue `v000282R` s adresou M. Horákové 403, Kladno. Všechny plánované kapely mají existující profily a byly propojeny s událostí; v jejich profilech je výslovně uvedeno, že akce byla zrušena.
+
+
+### Nejlepší PUNKOVEJ FEST 2022 (vol. 2) – kompletní dvoudenní program
+- `e000698N` vytvořen pro 10.–11. 6. 2022, VZA Bunkr – veřejný zábavní areál, Horákov 188, Mokrá-Horákov. Venue má ID `v000283V`.
+- Propojeno všech 14 kapel: Kudla v zádech, Bloody Mary, Inseminační stanice, N.V.Ú., Barbar Punk, Znouzectnost, Volant, Stopif, Zbytky sluchu!, Uzavretá spoločnosť, Zeměžluč, Dukla Vozovna, Vision Days a !V.V.Ú.
+- Vznikly profily Kudla v zádech (`b001303K`), Zbytky sluchu! (`b001301Z`) a Uzavretá spoločnosť (`b001302U`); ostatní účinkující mají existující profily, které byly propojeny s akcí.
+- Program rozdělen do `lineup_by_day`. N.V.Ú. hrála 10. 6. v 18:50; !V.V.Ú. je samostatná kapela a hrála 11. 6. ve 23:00. Záměna názvů je výslovně vyloučena.
