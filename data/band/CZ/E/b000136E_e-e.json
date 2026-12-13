@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Příbramská punková skupina založená roku 1987. V srpnu 1993 vystoupila na koncertě Zóny A v Miroticích. Původní sestavu tvořili mimo jiné Petr Bakalerov, Robert Kyselo, Miroslav Burgerstein a Vilda; později se ustálila dvojice zpěváků Bořivoj Řehoř a Petr Bakalerov. Mezi rané nahrávky patří demo Obyčejní poserové z roku 1988. V červenci 2004 vystoupila na Punk Islandu vol. 3 v Dobrohošti, což potvrzuje dobová festivalová reportáž. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti.",
+  "description": "Příbramská punková skupina založená roku 1987. V srpnu 1993 vystoupila na koncertě Zóny A v Miroticích. Původní sestavu tvořili mimo jiné Petr Bakalerov, Robert Kyselo, Miroslav Burgerstein a Vilda; později se ustálila dvojice zpěváků Bořivoj Řehoř a Petr Bakalerov. Mezi rané nahrávky patří demo Obyčejní poserové z roku 1988. V červenci 2004 vystoupila na Punk Islandu vol. 3 v Dobrohošti, což potvrzuje dobová festivalová reportáž. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti. Účast na Punk Islandu V v Dobrohošti 21.–22. 7. 2006 uvádí archiv koncertů PUNKGEN.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -71,6 +71,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_preview",
       "notes": "Předfestivalový článek z 16. 7. 2004 uvádí E!E (v textu uvedený název)  v plánovaném line-upu Punk Islandu 16.–17. 7. 2004; sám o sobě nepotvrzuje, že se vystoupení uskutečnilo."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – koncerty 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Archiv koncertů uvádí kapelu E!E v line-upu Punk Islandu V v Dobrohošti 21.–22. 7. 2006. Festivalový program je uveden u záznamu 21.–22. 7. 2006; fotoarchiv PUNKGEN má pro album odlišnou dataci 14.–15. 7. 2006, kterou nepřebíráme jako datum festivalu."
     }
   ],
   "field_verification": {
@@ -130,7 +139,8 @@
       "verified": true,
       "source_ids": [
         "S3",
-        "PI2004_VASARNAP"
+        "PI2004_VASARNAP",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -169,7 +179,8 @@
         "S1",
         "S2",
         "S3",
-        "PI2004_VASARNAP"
+        "PI2004_VASARNAP",
+        "PI2006_PG"
       ]
     },
     "/diskografie/0/rok": {
@@ -296,6 +307,38 @@
       "source_ids": []
     },
     "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
       "verified": true,
       "source_ids": []
     }
