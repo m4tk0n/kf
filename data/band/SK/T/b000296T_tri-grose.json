@@ -13,10 +13,10 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková skupina z Čadce, založená v říjnu 1988. Profil Bandzone uvádí několik kazet a tři řadová alba Prohibito, Pochybnosti a Omyly.",
+  "description": "Punkrocková skupina z Čadce, založená 10. října 1988 trojicí spolužáků Jánem Cimborou, Róbertem Šírou a Danielem Šteiningerem. První koncert odehrála v lednu 1989 v Rakové u Čadce. V průběhu let vydala několik kazet a alba Prohibito, Pochybnosti a Omyly; pozdější tvorba zachycuje také retrospektivní album Koniec jednej epizódy (2025), sestavené z nahrávek z let 2010–2024. Kapela je doložena také v programu Punk Islandu v Dobrohošti v červenci 2008.",
   "rok-od": 1988,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "1989-01",
   "email": null,
   "url_logo": null,
   "diskografie": [
@@ -72,6 +72,33 @@
       "accessed_at": "2026-12-13",
       "type": "official_band_profile",
       "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "S5",
+      "title": "TRI GROŠE – Koniec jednej epizódy",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/article/14601/tri-grose-",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_and_record_review",
+      "notes": "Retrospektiva uvádí vznik 10. 10. 1988 v Čadci, zakladatelskou trojici Čimo, Šišo a Dano, historii nahrávání a album Koniec jednej epizódy z roku 2025 s materiálem z let 2010–2024."
+    },
+    {
+      "id": "S6",
+      "title": "Punk rock v Československu v období normalizácie",
+      "publisher": "Univerzita Palackého v Olomouci",
+      "url": "https://theses.cz/id/d3d0mo/Krocity_bakalarska_praca.pdf#page=61",
+      "accessed_at": "2026-12-13",
+      "type": "academic_thesis",
+      "notes": "Práce uvádí vznik kapely v říjnu 1988 v Čadci, zakladatele a první koncert v Rakové v lednu 1989; tvrzení odkazuje na písemné vyjádření Jana Cimboru z 22. 10. 2023."
+    },
+    {
+      "id": "S7",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový program uvádí Tri Groše mezi účinkujícími Punk Islandu v Dobrohošti 18.–19. 7. 2008."
     }
   ],
   "field_verification": {
@@ -82,7 +109,9 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S5",
+        "S7"
       ]
     },
     "/genres": {
@@ -119,7 +148,10 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -135,9 +167,10 @@
       ]
     },
     "/prvni koncert": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S6"
       ]
     },
     "/email": {
@@ -160,7 +193,10 @@
         "S61",
         "S74",
         "S2",
-        "S4"
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/urls/bandzone": {
