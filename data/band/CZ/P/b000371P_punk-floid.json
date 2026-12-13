@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká melodická punkrocková kapela Punk Floid ze Zábřehu na Moravě, aktivní od roku 1999. Hraje melodický punk rock s vlivy starší britské a novější americké školy. Oficiální archiv dokládá koncertní činnost již v roce 2008; diskografie zahrnuje alba z let 1999, 2001, 2005, 2007, 2010 a EP z roku 2015. Kapela vystoupila sobotní 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče). Kapela vystoupila na Podzimním punkování v Lesnici dne 7. 11. 2026.",
+  "description": "Česká melodická punkrocková kapela Punk Floid ze Zábřehu na Moravě, aktivní od roku 1999. Hraje melodický punk rock s vlivy starší britské a novější americké školy. Oficiální archiv dokládá koncertní činnost již v roce 2008; diskografie zahrnuje alba z let 1999, 2001, 2005, 2007, 2010 a EP z roku 2015. Kapela vystoupila sobotní 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče). Kapela vystoupila na Podzimním punkování v Lesnici dne 7. 11. 2026. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
@@ -141,6 +141,15 @@
       "accessed_at": "2026-12-13",
       "type": "event_lineup_reference",
       "notes": "Potvrzuje účast Punk Floid na Podzimním punkování v Lesnici 7. 11. 2026."
+    },
+    {
+      "id": "S10",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Punk Floid na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -189,7 +198,8 @@
         "S63",
         "S64",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     },
     "/rok-od": {
@@ -239,7 +249,8 @@
         "S63",
         "S64",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     },
     "/urls/web": {
@@ -504,6 +515,54 @@
       "verified": true,
       "source_ids": [
         "S9"
+      ]
+    },
+    "/sources/9": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/id": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/title": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/url": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/type": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/notes": {
+      "verified": true,
+      "source_ids": [
+        "S10"
       ]
     }
   }
