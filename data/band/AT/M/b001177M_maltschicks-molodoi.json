@@ -1,0 +1,200 @@
+{
+  "id": "b001177M",
+  "name": "Maltschicks Molodoi",
+  "country": "AT",
+  "city": "Vienna",
+  "genres": [
+    "street punk",
+    "hardcore punk",
+    "chaospunk"
+  ],
+  "rok_od": 1998,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": "https://maltschicksmolodoi.bandcamp.com/"
+  },
+  "description": "Rakouská streetpunková a hardcorepunková kapela z Vídně, založená v roce 1998. Její zvuk navazuje na chaospunk, syrový skandinávský hardcore 80. let a americký street punk 90. let. Kapela byla aktivní s přestávkami až do roku 2019; mezi jejími nahrávkami jsou EP K.u.K Punx (2001) a další tituly Momento Mori a Tot In Wien. Ticketportal zařadil Maltschicks Molodoi mezi zahraniční účinkující Punk Islandu vol. 6 v roce 2007, avšak kapela není uvedena v dochovaném časovém rozpisu Punk Portálu; proto je účast zaznamenána jako oznámení v širším festivalovém line-upu, nikoli jako potvrzené odehrané vystoupení.",
+  "diskografie": [
+    {
+      "title": "K.u.K Punx",
+      "year": 2001,
+      "type": "EP"
+    }
+  ],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "maltschick's molodoi – oficiální Bandcamp",
+      "publisher": "Maltschicks Molodoi",
+      "url": "https://maltschicksmolodoi.bandcamp.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Kapela uvádí Vídeň, Rakousko; bio uvádí vznik v roce 1998, street punk a chaospunkové vlivy."
+    },
+    {
+      "id": "S2",
+      "title": "K.u.K Punx – vydání EP",
+      "publisher": "Maltschicks Molodoi Bandcamp",
+      "url": "https://maltschicksmolodoi.bandcamp.com/album/k-u-k-punx",
+      "accessed_at": "2026-12-13",
+      "type": "album_release",
+      "notes": "Uvádí vydání EP K.u.K Punx v listopadu 2001, vídeňský původ a styl rychlého hardcore punku/street punku."
+    },
+    {
+      "id": "S3",
+      "title": "Up The Punx – Maltschicks Molodoi",
+      "publisher": "XIV-Archive",
+      "url": "https://xivhq.wordpress.com/2022/07/31/28-up-the-punx/",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí vídeňský původ, vznik v roce 1998, činnost s přestávkami do roku 2019, personální historii a vydání 7-inch a dvou dlouhohrajících nahrávek."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island vol. 6 – zahraniční line-up",
+      "publisher": "Ticketportal",
+      "url": "https://www.ticketportal.sk/Article/749",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_announcement",
+      "notes": "Ticketportal uvádí Maltschicks Molodoi (A) mezi zahraničními interprety Punk Islandu vol. 6, 20.–21. 7. 2007; kapela není v časovém rozpisu Punk Portálu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
