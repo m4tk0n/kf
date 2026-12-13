@@ -1,18 +1,21 @@
 {
   "id": "b000681O",
   "name": "Oranžovej vykřičník",
-  "genres": [],
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Moravská Třebová",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/oranzovejvykricnik",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v koncertním archivu polské skupiny Leniwiec mezi dalšími účinkujícími festivalu Fest Pod Parou v Moravské Třebové v srpnu 2007. Název je převzat přesně ze zápisu „Oranzovej vykřičník“ v archivu; další údaje nejsou ověřeny.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Česká kašparpunková kapela z Moravské Třebové, nejaktivnější v letech 2005–2009. Tříčlennou sestavu tvořili Dan Vertígo (zpěv a kytara), Dirbi (baskytara) a Dejv (bicí). Bandzone eviduje její vlastní skladby a koncertní činnost; kapela je uvedena také v programu Festu Pod Parou 2007 v Moravské Třebové.",
+  "rok-od": 2005,
+  "rok-do": 2009,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
@@ -20,12 +23,21 @@
   "sources": [
     {
       "id": "S1",
-      "title": "Leniwiec – koncertní archiv",
-      "publisher": "Leniwiec – oficiální web kapely",
-      "url": "https://leniwiec.eu/koncerty_arch_e.html",
-      "accessed_at": "2026-12-12",
-      "type": "official_band_concert_archive",
-      "notes": "Oficiální archiv Leniwiec uvádí při festivalu Fest Pod Parou v Moravské Třebové 17.–18. 8. 2007 také kapelu zapsanou jako „Oranzovej vykřičník“."
+      "title": "Oranžovej vykřičník – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/oranzovejvykricnik",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Moravskou Třebovou, kašparpunkové zaměření, nejaktivnější období 2005–2009 a tříčlennou sestavu."
+    },
+    {
+      "id": "S2",
+      "title": "Fest Pod Parou 2007 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/fest-pod-parou-2007",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí Oranžovej vykřičník mezi účinkujícími 17.–18. 8. 2007."
     }
   ],
   "field_verification": {
@@ -36,42 +48,65 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/rok-do": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/email": {
       "verified": false,
@@ -83,12 +118,16 @@
     },
     "/diskografie": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls/web": {
@@ -96,8 +135,11 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
