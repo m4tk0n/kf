@@ -76,6 +76,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový festivalový přehled uvádí Street Spirit v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "S62",
+      "title": "Punk Island IV – 2005",
+      "publisher": "PunkGen",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "PunkGen uvádí Street Spirit v pátečním programu Punk Islandu IV 22. 7. 2005."
     }
   ],
   "field_verification": {
@@ -118,7 +127,8 @@
       "verified": true,
       "source_ids": [
         "S60",
-        "S2"
+        "S2",
+        "S62"
       ]
     },
     "/rok-od": {
@@ -157,7 +167,8 @@
       "verified": true,
       "source_ids": [
         "S60",
-        "S61"
+        "S61",
+        "S62"
       ]
     },
     "/urls/bandzone": {
