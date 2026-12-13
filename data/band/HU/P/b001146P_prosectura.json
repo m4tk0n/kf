@@ -13,7 +13,7 @@
     "facebook": "https://www.facebook.com/prosectura",
     "spotify": null
   },
-  "description": "Maďarská punkrocková kapela ze Szekszárdu, založená na jaře 1989 Imre Norbertem a Polgár Tamásem. V počáteční etapě používala název Anális Coitus; po příchodu baskytaristy Blazsó Pétera a bubeníka Gerendai Attily začala vystupovat jako Prosectura. Hraje melodický punk rock s výrazně ironickými a satirickými texty. V sestavě se později objevili také Nagy Lajos a další hudebníci. Kapela vystoupila na Punk Islandu vol. 3 v Dobrohošti v červenci 2004. Předchozí název Anális Coitus je uveden jako raná vývojová etapa; samostatný záznam pro něj není založen, protože zatím není doložen samostatný koncert pod tímto názvem. Účast na Punk Islandu vol. 6 dne 21. 7. 2007 je doložena časovým programem festivalu. Report Új Szó z prvního Punk Islandu v červenci 2002 cituje zpěváka Prosectury Imre Norberta přímo z místa festivalu; samotné vystoupení kapely ale v textu není výslovně potvrzeno.",
+  "description": "Maďarská punkrocková kapela ze Szekszárdu, založená na jaře 1989 Imre Norbertem a Polgár Tamásem. V počáteční etapě používala název Anális Coitus; po příchodu baskytaristy Blazsó Pétera a bubeníka Gerendai Attily začala vystupovat jako Prosectura. Hraje melodický punk rock s výrazně ironickými a satirickými texty. V sestavě se později objevili také Nagy Lajos a další hudebníci. Kapela vystoupila na Punk Islandu vol. 3 v Dobrohošti v červenci 2004. Předchozí název Anális Coitus je uveden jako raná vývojová etapa; samostatný záznam pro něj není založen, protože zatím není doložen samostatný koncert pod tímto názvem. Účast na Punk Islandu vol. 6 dne 21. 7. 2007 je doložena časovým programem festivalu. Report Új Szó z prvního Punk Islandu v červenci 2002 cituje zpěváka Prosectury Imre Norberta přímo z místa festivalu; samotné vystoupení kapely ale v textu není výslovně potvrzeno. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti.",
   "rok-od": 1989,
   "rok-do": null,
   "prvni koncert": null,
@@ -169,6 +169,24 @@
       "accessed_at": "2026-12-13",
       "type": "festival_report",
       "notes": "Článek obsahuje rozhovor s Imre Norbertem, zpěvákem Prosectury, přímo v reportáži z Punk Islandu I. Je to doklad přítomnosti zástupce kapely na festivalu, nikoli výslovné potvrzení vystoupení Prosectury."
+    },
+    {
+      "id": "PI2004_VASARNAP",
+      "title": "Kezdődik a Punk Island maraton",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/kezdodik-a-punk-island-maraton",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Předfestivalový článek z 16. 7. 2004 uvádí Prosectura."
+    },
+    {
+      "id": "PI2004_SETLIST",
+      "title": "Punk Island 2004 – archiv festivalových setlistů",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/festival/2004/punk-island-2004-6bd4ba56.html",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Sekundární archiv uvádí Prosectura."
     }
   ],
   "field_verification": {
@@ -254,7 +272,9 @@
         "S4",
         "S5",
         "PI2007_PG",
-        "PI2002_UJSZO"
+        "PI2002_UJSZO",
+        "PI2004_VASARNAP",
+        "PI2004_SETLIST"
       ]
     },
     "/rok-od": {
@@ -416,7 +436,9 @@
         "S4",
         "S5",
         "PI2007_PG",
-        "PI2002_UJSZO"
+        "PI2002_UJSZO",
+        "PI2004_VASARNAP",
+        "PI2004_SETLIST"
       ]
     },
     "/sources/0": {
@@ -999,6 +1021,70 @@
         "S2",
         "S3"
       ]
+    },
+    "/sources/7": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
