@@ -1,0 +1,167 @@
+{
+  "id": "b000972Z",
+  "name": "Zvýšený Riziko",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Klatovy",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/zvysenyriziko",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z Klatov a okolí, aktivní od roku 2019. Podle historie kapely začala veřejně vystupovat v červnu 2019; název Zvýšený Riziko přijala po příchodu dalších členů včetně zpěváka Jaroslava Adámka. Vystupuje také na společných akcích s kapelou !V.V.Ú.; její účast na koncertě ve Strakonicích 27. 11. 2026 uvádí oficiální koncertní přehled !V.V.Ú.",
+  "rok-od": 2018,
+  "rok-do": null,
+  "prvni koncert": "2019-06-01",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zvýšený Riziko – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zvysenyriziko",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil potvrzuje kapelu, její punkrockové zařazení, Klatovy a sestavu."
+    },
+    {
+      "id": "S2",
+      "title": "Zvýšený Riziko – historie kapely",
+      "publisher": "Hudební skupiny.cz",
+      "url": "https://o-skupine.hudebniskupiny.cz/zvyseny-riziko",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Historie uvádí vznik formace v roce 2018, první veřejné vystoupení 1. 6. 2019 v Neznašovech u Klatov a následné přijetí názvu Zvýšený Riziko."
+    },
+    {
+      "id": "S3",
+      "title": "!V.V.Ú. – koncerty",
+      "publisher": "Oficiální web !V.V.Ú.",
+      "url": "https://www.veveucka.cz/koncerty",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_listing",
+      "notes": "Oficiální koncertní přehled !V.V.Ú. uvádí 27. 11. 2026 Strakonice, Klub Křemelka, společně s E!E a Zvýšeným Rizikem."
+    },
+    {
+      "id": "S4",
+      "title": "Punk v rozkvětu – report z akce",
+      "publisher": "Luděk Blovský",
+      "url": "https://ludek.blovsky.cz/velkou-davku-energie-v-sobe-skryvala-akce-punk-v-rozkvetu-konana-na-plzenske-periferii-14-3-2026",
+      "accessed_at": "2026-12-13",
+      "type": "concert_report",
+      "notes": "Report uvádí Zvýšený Riziko jako punk-rockovou kapelu z Klatov; dokládá její koncertní činnost."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
