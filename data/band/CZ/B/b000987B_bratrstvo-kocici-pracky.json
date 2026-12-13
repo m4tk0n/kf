@@ -1,0 +1,133 @@
+{
+  "id": "b000987B",
+  "name": "Bratrstvo kočičí pracky",
+  "genres": [
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/bratrstvokocicipracky",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební projekt vystupující také pod zkratkou BKP. Festivalový pořadatel jej popisuje jako malý orchestr zaměřený na specifický žánr alternative rocku. Vystoupil na Benefičáku na číču ve Vraclavi 18. 7. 2026.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Benefičák na číču – program a profily účinkujících",
+      "publisher": "Spolek Společně srdcem pro zvířata",
+      "url": "https://festival.sspz.cz/index.html",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Oficiální program uvádí účinkující festivalu Benefičák na číču ve Vraclavi 17.–18. 7. 2026 a popisuje jejich žánry či původ."
+    },
+    {
+      "id": "S4",
+      "title": "BKP – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/bratrstvokocicipracky",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil uvádí název BKP, Letohrad a sestavu Josefa a Petra Červinkových; žánrové zařazení v profilu se liší od festivalového popisu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  }
+}
