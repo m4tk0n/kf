@@ -99,7 +99,7 @@
       "source_ids": []
     },
     "/urls/web": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1"
       ]
@@ -166,12 +166,16 @@
       ]
     },
     "/genres/0": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/genres/1": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
