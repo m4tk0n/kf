@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Olomoucká melodic punk-rocková kapela založená v roce 2019, původně pod pracovním názvem Masturband. Vystoupila na Žakovinách v Brně 18. 2. 2023 společně se Stopif, Voltage a Údolím dutých hlav.",
+  "description": "Olomoucká melodic punk-rocková kapela založená v roce 2019, původně pod pracovním názvem Masturband. Vystoupila na Žakovinách v Brně 18. 2. 2023 společně se Stopif, Voltage a Údolím dutých hlav. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026.",
   "rok-od": 2019,
   "rok-do": null,
   "prvni koncert": null,
@@ -47,6 +47,24 @@
       "accessed_at": "2026-12-13",
       "type": "band_profile",
       "notes": "Potvrzuje Olomouc, rock-punk a historii kapely."
+    },
+    {
+      "id": "S6",
+      "title": "Olomouc – Zatrest Fest",
+      "publisher": "Punk Floid – oficiální web kapely",
+      "url": "https://www.punkfloid.com/olomouc-zatrest-fest",
+      "type": "official_band_festival_lineup",
+      "notes": "Oficiální program Zatrest Festu 20. 6. 2026 uvádí kapelu Koupím si kulomet v jedenáctičlenném line-upu.",
+      "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S7",
+      "title": "ZATREST FEST 2026",
+      "publisher": "Festíky.cz",
+      "url": "https://www.festiky.cz/zatrest-fest-2026/",
+      "type": "festival_listing",
+      "notes": "Festivalový přehled potvrzuje účast kapely Koupím si kulomet na Zatrest Festu v Olomouci-Chomoutově 20. 6. 2026.",
+      "accessed_at": "2026-12-13"
     }
   ],
   "field_verification": {
@@ -117,7 +135,9 @@
       "source_ids": [
         "S1",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -152,7 +172,105 @@
       "source_ids": [
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S7"
       ]
     }
   }
