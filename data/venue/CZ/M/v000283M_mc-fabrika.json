@@ -1,0 +1,206 @@
+{
+  "id": "v000283M",
+  "name": "MC Fabrika",
+  "country": "CZ",
+  "city": "České Budějovice",
+  "address": {
+    "street": "Jeronýmova",
+    "number": "6"
+  },
+  "description": "Hudební klub v Českých Budějovicích na adrese Jeronýmova 6. Prostor pořádá koncerty a klubové festivaly, včetně Fabrika Hardcore Festu. Pro ročník 2023 je doloženo sedm účinkujících a program od 17:00.",
+  "urls": {
+    "web": "https://www.mcfabrika.cz/",
+    "facebook": "https://www.facebook.com/mcfabrika"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MC Fabrika – oficiální web a kontaktní adresa",
+      "publisher": "MC Fabrika",
+      "url": "https://www.mcfabrika.cz/kalendar-akci/2023/10",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_website",
+      "notes": "Uvádí klub MC Fabrika, Jeronýmova 6, 370 01 České Budějovice."
+    },
+    {
+      "id": "S2",
+      "title": "Fabrika Hardcore Fest 2023",
+      "publisher": "MC Fabrika",
+      "url": "https://www.mcfabrika.cz/akce/fabrika-hardcore-fest-2023",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_reference",
+      "notes": "Potvrzuje konání festivalu 14. 10. 2023 v MC Fabrika."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
