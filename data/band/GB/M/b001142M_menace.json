@@ -1,0 +1,493 @@
+{
+  "id": "b001142M",
+  "name": "Menace",
+  "genres": [
+    "punk",
+    "Oi!",
+    "street punk"
+  ],
+  "country": "GB",
+  "city": "London",
+  "urls": {
+    "web": "https://www.menace77.co.uk/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Britská punková a Oi! kapela z Islingtonu v severním Londýně, založená v roce 1976. Původní sestava Morgan Webster, Steve Tannett, Charlie Casey a Noel Martin patřila k první generaci londýnských punkových kapel; mezi rané nahrávky patří singly Screwed Up (1977), G.L.C. (1978), I Need Nothing (1979) a Final Vinyl (1979). Po původním období 1976–1979 se kapela vrátila na scénu v 90. letech a pokračovala v několika personálních etapách. Oficiální historie rozlišuje jednotlivé sestavy od obnovení v roce 1999; sestava v letech 2005–2009 zahrnovala Noela Martina, Charlieho Caseyho, Johnnyho Mosese a Jaspera Hooda. V roce 2007 Menace vystoupili na Punk Islandu vol. 6 v Dobrohošti na Slovensku. Tento profil označuje britskou punkovou kapelu Menace, nikoli jiné stejnojmenné interprety.",
+  "rok-od": 1976,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Screwed Up",
+      "year": 1977,
+      "type": "single"
+    },
+    {
+      "title": "G.L.C.",
+      "year": 1978,
+      "type": "single"
+    },
+    {
+      "title": "I Need Nothing",
+      "year": 1979,
+      "type": "single"
+    },
+    {
+      "title": "Final Vinyl",
+      "year": 1979,
+      "type": "EP"
+    },
+    {
+      "title": "The Young Ones",
+      "year": 1980,
+      "type": "EP"
+    },
+    {
+      "title": "Crisis",
+      "year": 2001,
+      "type": "album"
+    },
+    {
+      "title": "Rogue's Gallery",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "No Escape from Nowhere",
+      "year": null,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Menace – official band history",
+      "publisher": "Menace",
+      "url": "https://www.menace77.co.uk/history/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Oficiální historie uvádí vznik v Islingtonu v roce 1976, historické sestavy a etapy 1976–1979, obnovení od roku 1999 a následné sestavy včetně období 2005–2009."
+    },
+    {
+      "id": "S2",
+      "title": "Menace – artist discography",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/783fef5d-1bef-43ca-984f-30d4ac568ce3",
+      "accessed_at": "2026-12-13",
+      "type": "music_database",
+      "notes": "Uvádí britskou punk/Oi! skupinu z Islingtonu, rok vzniku 1976 a diskografii včetně alb Crisis (2001), Rogue's Gallery (2004), singlů a kompilací."
+    },
+    {
+      "id": "S3",
+      "title": "Menace – biography",
+      "publisher": "AllMusic",
+      "url": "https://www.allmusic.com/artist/menace-mn0000873943",
+      "accessed_at": "2026-12-13",
+      "type": "music_biography",
+      "notes": "Biografie potvrzuje vznik koncem roku 1976, ranou sestavu Morgan Webster, Steve Tannett, Charley Casey a Noel Martin a počátky britské punkové scény."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program Punk Islandu 20.–21. 7. 2007 v Dobrohošti uvádí Menace (UK) jako sobotního účinkujícího."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/5/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/6": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/6/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/6/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/6/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/7": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/7/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/7/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/7/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
