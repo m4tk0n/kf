@@ -1,0 +1,136 @@
+{
+  "id": "b001185L",
+  "name": "Last Voice",
+  "country": "AT",
+  "city": null,
+  "genres": [
+    "punk rock"
+  ],
+  "rok_od": null,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rakouská kapela Last Voice uvedená v programu Punk Islandu vol. 7 v Dobrohošti v červenci 2008. Její rakouský původ potvrzují dva nezávislé dobové festivalové přehledy: časový rozpis Punk Portálu a koncertní archiv Cenzúry. Samostatnou biografii, přesné město, rok vzniku, sestavu ani diskografii se zatím nepodařilo spolehlivě dohledat; žánrové zařazení do punk rocku je proto pouze pracovní podle kontextu festivalu, nikoli ověřený údaj kapely.",
+  "diskografie": [],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punk Island vol. 7 – program a line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program Punk Islandu 18.–19. 7. 2008 uvádí Last Voice (Rakousko) v pátečním line-upu."
+    },
+    {
+      "id": "S2",
+      "title": "Cenzúra – koncertní archiv 2008",
+      "publisher": "Cenzúra",
+      "url": "https://cenzuraband.szm.com/htm/htm2/koncerty08.htm",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Archiv koncertů potvrzuje Last Voice (A) v sestavě Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island vol. 7 – časový program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program uvádí Last Voice (A) v pátek 18. 7. 2008 v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok_od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
