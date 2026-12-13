@@ -1,0 +1,292 @@
+{
+  "id": "b000964B",
+  "name": "Bez Šance",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Police nad Metují",
+  "urls": {
+    "web": "https://www.bezsance.com/",
+    "bandzone": "https://bandzone.cz/bezsance?at=info",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punkrocková kapela z Police nad Metují, která vznikla v roce 2014. Oficiální historie kapely uvádí první koncert 3. 10. 2014 v Polici nad Metují; kapela pořádá vlastní festival Bez Šance Fest a koncertuje v Česku i zahraničí. Je uvedena v programu křtu alba Driák v KD Střelnice ve Vrchlabí 1. 11. 2025.",
+  "rok-od": 2014,
+  "rok-do": null,
+  "prvni koncert": "2014-10-03",
+  "email": "info@bezsance.com",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2017,
+      "nazev": "To je boj!",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2019,
+      "nazev": "Končíš kámo",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2021,
+      "nazev": "RA-DOST",
+      "nosic": "album"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Zdrhnout",
+      "nosic": "album"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Výběr mezi spodinou",
+      "nosic": "vinyl / výběr a nové písně"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "O kapele – historie a členové",
+      "publisher": "Bez Šance – oficiální web",
+      "url": "https://www.bezsance.com/o-nas/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Historie uvádí vznik kapely v roce 2014, její původ v Polici nad Metují, první koncert 3. 10. 2014, členy, průběh činnosti a vydaná alba/EP."
+    },
+    {
+      "id": "S2",
+      "title": "Bez Šance – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/bezsance?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Potvrzuje punkrockovou identitu, původ v Polici nad Metují, členy a historický údaj o prvním koncertu 3. 10. 2014."
+    },
+    {
+      "id": "S3",
+      "title": "Driák – křest alba Klid před bouří",
+      "publisher": "Vrchlabí žije / město Vrchlabí",
+      "url": "https://www.mestovrchlabi.cz/events/driak-krest-alba-klid-pred-bouri",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_event_listing",
+      "notes": "Program akce 1. 11. 2025 v KD Střelnice výslovně uvádí Bez Šance jako punkrockovou kapelu z Police nad Metují; vedle ní uvádí Driák, Punk Floid, Tragedis, Štamgasti a VHS."
+    },
+    {
+      "id": "S4",
+      "title": "Driák – křest alba Klid před bouří",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/driak-krest-alba-klid-pred-bouri-/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Nezávislý koncertní přehled uvádí Bez Šance v line-upu akce 1. 11. 2025 ve Vrchlabí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
