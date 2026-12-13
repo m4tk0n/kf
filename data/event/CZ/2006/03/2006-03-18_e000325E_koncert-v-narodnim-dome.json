@@ -9,7 +9,8 @@
   "band_ids": [
     "b000070A",
     "b000014Z",
-    "b000080T"
+    "b000080T",
+    "b000965O"
   ],
   "tour_id": null,
   "sources": [
@@ -68,12 +69,12 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1",
         "S2"
       ],
-      "notes": "Dobový městský program uvádí čtyři kapely: Znouzectnost, Totální nasazení, Aqva Silentia a O.A.M.V.Z. První tři mají kanonická ID; O.A.M.V.Z. zatím nemá bezpečně dohledaný profil/ID. Lineup proto není kompletně propojen."
+      "notes": "Všechny čtyři skupiny zveřejněného programu jsou propojeny s kanonickými profily; účast O.A.M.V.Z. dokládá dobový městský program S2."
     },
     "/band_ids/1": {
       "verified": true,
@@ -86,7 +87,13 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
   },
-  "notes": "Dobový městský program potvrzuje název Punk Picnic 10, datum, začátek ve 20:00, Národní dům a čtyři kapely: Znouzectnost, Totální nasazení, Aqva Silentia a O.A.M.V.Z. O.A.M.V.Z. je doloženo jako účinkující, ale jeho identita a kanonické ID zůstávají otevřené. Event neoznačovat ok, dokud nebude kapela bezpečně identifikována a profil propojen."
+  "notes": "Dobový městský program potvrzuje název Punk Picnic 10, datum, začátek ve 20:00, Národní dům a čtyři kapely: Znouzectnost, Totální nasazení, Aqva Silentia a O.A.M.V.Z. Všechny čtyři skupiny jsou nyní propojeny s kanonickými profily. Identita O.A.M.V.Z. mimo doložené koncertní jméno zůstává neznámá."
 }
