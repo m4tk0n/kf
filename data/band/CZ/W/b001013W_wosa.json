@@ -1,0 +1,154 @@
+{
+  "id": "b001013W",
+  "name": "Wosa",
+  "genres": [
+    "punk",
+    "punk pop"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": "https://wosaci.cz/",
+    "bandzone": "https://bandzone.cz/wosa",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punková kapela založená na jaře 2005. Její koncertní účast s !V.V.Ú. v Hradci Králové a Praze v červnu 2025 uvádí oficiální archiv !V.V.Ú. Punk.cz popisuje její styl jako punk-pop.",
+  "rok-od": 2005,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí účinkující na koncertech v letech 2019–2026, včetně společných vystoupení s Wosa, Prasákovým gaučem, Riot Chaos, Rizikovým pracovištěm, Myšlenkovým pochodem a Skassa Punka."
+    },
+    {
+      "id": "S2",
+      "title": "Wosa – profil kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=9881",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí Prahu, punk-popový styl a založení na jaře 2005."
+    },
+    {
+      "id": "S3",
+      "title": "Wosa – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/wosa/pzvxu/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Označuje Wosa za punkovou kapelu z Prahy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
