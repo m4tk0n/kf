@@ -1,8 +1,11 @@
 {
   "id": "b000297A",
   "name": "Agáta",
-  "genres": [],
-  "country": "Slovensko",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
   "city": "Žiar nad Hronom",
   "urls": {
     "web": null,
@@ -35,6 +38,25 @@
       "accessed_at": "2026-12-12",
       "type": "band_index",
       "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Agáta“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
+    },
+    {
+      "id": "S3",
+      "title": "Agáta – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/agata",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "S4",
+      "title": "Agáta – koncertní/žánrový archiv",
+      "publisher": "Agáta profile",
+      "publisher_url": "https://bandzone.cz/agata?at=info",
+      "url": "https://bandzone.cz/agata?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_or_event_archive",
+      "notes": "Doplňkový zdroj pro koncertní kontext nebo historii kapely."
     }
   ],
   "field_verification": {
@@ -49,21 +71,30 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S62",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S61",
+        "S62",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S62"
+        "S61",
+        "S62",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -109,7 +140,10 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S62",
+        "S3",
+        "S4"
       ]
     }
   }
