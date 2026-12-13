@@ -1,0 +1,213 @@
+{
+  "id": "b001132L",
+  "name": "Lecsa-Punk",
+  "genres": [
+    "hardcore punk",
+    "anarcho-punk"
+  ],
+  "country": "HU",
+  "city": "Hódmezővásárhely",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/lecsapunkhc",
+    "spotify": "https://lecsa-punk.bandcamp.com/"
+  },
+  "description": "Maďarská hardcorepunková kapela z Hódmezővásárhely, založená v roce 1993. Hraje rychlý hardcore punk s politickými texty v angličtině a maďarštině; koncertovala v řadě evropských zemí i mimo Evropu. Zakládající sestavu tvořili Ferenc „Rocky“ (baskytara, zpěv), Bőrzsák (bicí) a Levente (kytara). V diskografii má demo Zűrzavar (1997), alba Te vagy az ellenség (1999), Rémálom (2000), kompilaci 10 éve szemben az elnyomással (2004), album Legális pusztítás (2007) a Warfare (2013). Kapela je oznámena jako účinkující na Cestujúci Punk Island vol. 2 v Bratislavě 18. 12. 2026 pod variantou názvu Lecsapunk.",
+  "rok-od": 1993,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1997,
+      "nazev": "Zűrzavar",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1999,
+      "nazev": "Te vagy az ellenség",
+      "nosic": "album"
+    },
+    {
+      "rok": 2000,
+      "nazev": "Rémálom",
+      "nosic": "album"
+    },
+    {
+      "rok": 2004,
+      "nazev": "10 éve szemben az elnyomással",
+      "nosic": "kompilace"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Legális pusztítás",
+      "nosic": "album"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Warfare",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lecsa-Punk – oficiální Bandcamp",
+      "publisher": "Lecsa-Punk",
+      "url": "https://lecsa-punk.bandcamp.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí původ v Maďarsku a hardcore punk od roku 1993; stránka obsahuje nahrávky kapely."
+    },
+    {
+      "id": "S2",
+      "title": "Lecsa-Punk – biografie a diskografie",
+      "publisher": "CK13",
+      "url": "https://ck13.space/program/punk-vece-sa-lecsa-punk-i-snb/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_artist_profile",
+      "notes": "Uvádí vznik v roce 1993 v Hódmezővásárhely, hardcore punk, politické texty a diskografii: Zűrzavar (1997), Te vagy az ellenség (1999), Rémálom (2000), 10 éve szemben az elnyomással (2004), Legális pusztítás (2007), Warfare (2013)."
+    },
+    {
+      "id": "S3",
+      "title": "Lecsa-Punk – biografie a sestava",
+      "publisher": "RockTheNight.eu",
+      "url": "https://rockthenight.eu/event/lesca-punk-22-mai-2026-grindhouse-skateboard-club-sofiya/",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Potvrzuje Hódmezővásárhely, Maďarsko, rok vzniku 1993 a zakládající členy Ferenc „Rocky“, Bőrzsák a Levente."
+    },
+    {
+      "id": "S4",
+      "title": "Cestujúci Punk Island vol. 2 – Bratislava 2026",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-bratislava-18-12-2026",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Program uvádí Lecsapunk (H) v line-upu Cestujúci Punk Island vol. 2 dne 18. 12. 2026."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
