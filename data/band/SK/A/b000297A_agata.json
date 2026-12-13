@@ -47,16 +47,6 @@
       "accessed_at": "2026-12-13",
       "type": "official_band_profile",
       "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
-    },
-    {
-      "id": "S4",
-      "title": "Agáta – koncertní/žánrový archiv",
-      "publisher": "Agáta profile",
-      "publisher_url": "https://bandzone.cz/agata?at=info",
-      "url": "https://bandzone.cz/agata?at=info",
-      "accessed_at": "2026-12-13",
-      "type": "band_or_event_archive",
-      "notes": "Doplňkový zdroj pro koncertní kontext nebo historii kapely."
     }
   ],
   "field_verification": {
@@ -75,8 +65,7 @@
       "source_ids": [
         "S61",
         "S62",
-        "S3",
-        "S4"
+        "S3"
       ]
     },
     "/country": {
@@ -84,8 +73,7 @@
       "source_ids": [
         "S61",
         "S62",
-        "S3",
-        "S4"
+        "S3"
       ]
     },
     "/city": {
@@ -93,8 +81,7 @@
       "source_ids": [
         "S61",
         "S62",
-        "S3",
-        "S4"
+        "S3"
       ]
     },
     "/urls": {
@@ -142,8 +129,7 @@
       "source_ids": [
         "S61",
         "S62",
-        "S3",
-        "S4"
+        "S3"
       ]
     }
   }
