@@ -6,7 +6,7 @@
     "punk-rock",
     "screamo"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": "Trenčín",
   "urls": {
     "web": null,
@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punková kapela z Trenčína založená v máji 2002. Vlastný profil kapely na Punk.cz uvádza, že názov vznikol v októbri 2002 postupným skomolením pôvodného výrazu; v koncertných archívoch sa názov zapisoval aj ako „Náhodný výskyt“. Kapela hrala punk-rock s prvkami screama. Prvý koncert odohrala 6. 12. 2002 v trenčianskom Lúči (vtedajšie bistro Saturn). Zostava uvádzaná pre rok 2008: Malý Galo (bicie), Prachenzi (sólová gitara), Gallo (gitara, spev), Bahno (spev, basa).",
+  "description": "Slovenská punková kapela z Trenčína založená v máji 2002. Vlastný profil kapely na Punk.cz uvádza, že názov vznikol v októbri 2002 postupným skomolením pôvodného výrazu; v koncertných archívoch sa názov zapisoval aj ako „Náhodný výskyt“. Kapela hrala punk-rock s prvkami screama. Prvý koncert odohrala 6. 12. 2002 v trenčianskom Lúči (vtedajšie bistro Saturn). Zostava uvádzaná pre rok 2008: Malý Galo (bicie), Prachenzi (sólová gitara), Gallo (gitara, spev), Bahno (spev, basa). Vystoupení na Punk Islandu 6 v Dobrohošti 20.–21. 7. 2007 je doloženo archivním programem PUNKGEN; festivalový zdroj uvádí název „Náhodný wiskit“, který je v profilu kapely doložen jako běžný přepis stylizovaného názvu.",
   "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": "2002-12-06",
@@ -57,6 +57,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_profile",
       "notes": "Profil s biografiou písanou v prvej osobe uvádza Trenčín, Slovensko, vznik v máji 2002, názov ustálený v októbri 2002, punk-screamo, prvý koncert 6. 12. 2002 v Lúči/Saturn a zostavu z roku 2008. Zápis „Náhodný výskyt“ v PUNKGEN z 4. 10. 2008 zodpovedá tejto kapele podľa zhody miesta, mena a potvrdenej histórie; ide o bežný prepis štylizovaného názvu."
+    },
+    {
+      "id": "S65",
+      "title": "PUNKGEN – koncerty 2007 / Punk Island 6",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Archiv uvádí Náhodný wískit mezi účinkujícími Punk Islandu 6 v Dobrohošti, konaného 20.–21. 7. 2007. Festivalový program neuvádí přesný den vystoupení."
     }
   ],
   "field_verification": {
@@ -77,6 +86,18 @@
         "S64"
       ]
     },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/2": {
+      "verified": false,
+      "source_ids": []
+    },
     "/country": {
       "verified": true,
       "source_ids": [
@@ -95,12 +116,29 @@
         "S64"
       ]
     },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
     "/description": {
       "verified": true,
       "source_ids": [
         "S64",
         "S61",
-        "S62"
+        "S62",
+        "S65"
       ]
     },
     "/rok-od": {
@@ -139,8 +177,169 @@
         "S61",
         "S62",
         "S63",
-        "S64"
+        "S64",
+        "S65"
       ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
