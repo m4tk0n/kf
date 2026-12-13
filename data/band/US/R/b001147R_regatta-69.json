@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Americká ska-punková skupina Regatta 69, jejíž počátky sahají do roku 1988. Vznikla v Pensylvánii a její hudební i koncertní zázemí se později spojilo s Chapel Hill v Severní Karolíně. Kombinuje ska, reggae, punkové kořeny a rockovou energii; mezi jejími vydavatelskými aktivitami je album Prime Time (1997). Vystoupení Regatta 69 na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 uvádí dobová festivalová reportáž i archiv festivalových setlistů.",
+  "description": "Americká ska-punková skupina Regatta 69, jejíž počátky sahají do roku 1988. Vznikla v Pensylvánii a její hudební i koncertní zázemí se později spojilo s Chapel Hill v Severní Karolíně. Kombinuje ska, reggae, punkové kořeny a rockovou energii; mezi jejími vydavatelskými aktivitami je album Prime Time (1997). Vystoupení Regatta 69 na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 uvádí dobová festivalová reportáž i archiv festivalových setlistů. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -82,6 +82,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Uvádí Regatta 69 mezi plánovanými účinkujícími v sobotu 17. 7. 2004 v Dobrohošti."
+    },
+    {
+      "id": "PI2004_VASARNAP",
+      "title": "Kezdődik a Punk Island maraton",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/kezdodik-a-punk-island-maraton",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Předfestivalový článek z 16. 7. 2004 uvádí Regatta 69."
     }
   ],
   "field_verification": {
@@ -176,7 +185,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "PI2004_VASARNAP"
       ]
     },
     "/rok-od": {
@@ -214,7 +224,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "PI2004_VASARNAP"
       ]
     },
     "/sources/0": {
@@ -448,6 +459,38 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
