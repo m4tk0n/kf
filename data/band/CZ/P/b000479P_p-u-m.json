@@ -10,7 +10,7 @@
     "web": "https://pum-band.cz/",
     "bandzone": "https://bandzone.cz/pum",
     "facebook": "https://www.facebook.com/PUM.metal.punk",
-    "spotify": "https://open.spotify.com/artist/4p7k2v9x9v3Y6n9z3x9q3A"
+    "spotify": null
   },
   "description": "Pražská metal-punková kapela P.U.M., která podle oficiálního webu působí od roku 2010. Koncertní archivy dokládají její vystoupení na festivalech a klubových akcích v Česku i na Slovensku. Kapela má vlastní koncertní archiv a oficiální profily.",
   "rok-od": null,
@@ -119,11 +119,8 @@
       ]
     },
     "/urls/spotify": {
-      "verified": true,
-      "source_ids": [
-        "S3",
-        "S4"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/description": {
       "verified": true,
