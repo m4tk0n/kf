@@ -1,18 +1,21 @@
 {
   "id": "b000662B",
   "name": "Benjaming Band",
-  "genres": [],
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Petříkovice u Trutnova",
   "urls": {
-    "web": null,
+    "web": "https://www.benjamingsclan.com/kapela/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2007. Kromě názvu a země uvedené u festivalového záznamu nejsou v použitém zdroji doloženy další identifikační údaje; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Česká rodinná punková kapela z Petříkovic u Trutnova, založená v roce 2002 rodinou Dlouhých. Tvořili ji otec Olda a jeho synové Kuba, Lukáš a Matyáš; v průběhu let se sestava měnila. Kapela ukončila činnost na začátku roku 2013, kdy navázala nová formace Benjaming's Clan s rozšířeným obsazením a odlišným hudebním pojetím, které kombinuje punkové kořeny s folkem a keltskými nástroji. Benjaming Band a Benjaming's Clan jsou proto vedeny jako samostatné entity.",
+  "rok-od": 2002,
+  "rok-do": 2013,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
@@ -20,12 +23,21 @@
   "sources": [
     {
       "id": "S1",
-      "title": "Fest Pod Parou 2007 – lineup",
-      "publisher": "Festivaly.eu",
-      "url": "https://festivaly.eu/fest-pod-parou-2007",
-      "accessed_at": "2026-12-12",
-      "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 17.–18. 8. 2007 v areálu Na Liščí stezce, Moravská Třebová."
+      "title": "Benjaming's Clan – historie kapely",
+      "publisher": "Benjaming's Clan",
+      "url": "https://www.benjamingsclan.com/kapela/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Oficiální web uvádí Benjaming Band jako rodinnou punkovou sestavu založenou v roce 2002 v Petříkovicích u Trutnova a přechod k Benjaming's Clan v roce 2013."
+    },
+    {
+      "id": "S2",
+      "title": "Benjaming's Clan – profil a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/bclan?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil potvrzuje, že Benjaming's Clan vznikl v roce 2013 jako pokračování Benjaming Band založeného v roce 2002."
     }
   ],
   "field_verification": {
@@ -36,40 +48,58 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/rok-do": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -85,17 +115,24 @@
     },
     "/diskografie": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
