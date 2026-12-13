@@ -1,22 +1,109 @@
 {
   "id": "b000683C",
   "name": "Čad",
-  "genres": [],
+  "genres": [
+    "crust punk",
+    "grindcore",
+    "thrash",
+    "hardcore",
+    "punk"
+  ],
   "country": "SK",
-  "city": null,
+  "city": "Svätý Jur",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Skupina uvedená mezi účinkujícími festivalu Urpín Fest 2017 v Banské Bystrici. Další údaje o městě původu, žánru, sestavě a diskografii nejsou z použitého programu doloženy.",
-  "rok-od": null,
+  "description": "Slovenská crust-punková, grindcoreová a thrashmetalová kapela Čad vznikla v roce 1994 ve Svätém Juru. Její kořeny jsou v punku, extrémním hardcoru a metalu; texty se věnují sociálním tématům, historii a osobní frustraci. Kapelu vede zpěvák a kytarista Pišta Vandal; současnou sestavu tvoří Pišta Vandal, Grizly Zlý a Valér Tornád. Vydává u vlastního DIY labelu Vandal Records a patří k nejdéle nepřetržitě působícím extrémním kapelám regionu. Diskografie zahrnuje Na odstrel (1998), Deadnation (2000), Psia krv (2006), Súkromná vojna (2009), Ťažký kov (2011), Čertova kovadlina (2014), Bastard (2017), Zabi ma (2019), Medvede (2021) a Veľký tresk (2024).",
+  "rok-od": 1994,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1998,
+      "nazev": "Na odstrel",
+      "nosic": "album"
+    },
+    {
+      "rok": 2000,
+      "nazev": "Deadnation",
+      "nosic": "album"
+    },
+    {
+      "rok": 2001,
+      "nazev": "Čad / Dischord",
+      "nosic": "split EP"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Čad / Entrails Massacre",
+      "nosic": "split EP"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Čad / Grossmember",
+      "nosic": "split EP"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Čad / Unholy Grave",
+      "nosic": "split EP"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Čad / Rabies",
+      "nosic": "split EP"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Psia krv",
+      "nosic": "album"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Beton",
+      "nosic": "split LP"
+    },
+    {
+      "rok": 2009,
+      "nazev": "Súkromná vojna",
+      "nosic": "album"
+    },
+    {
+      "rok": 2011,
+      "nazev": "Ťažký kov",
+      "nosic": "album"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Čertova kovadlina",
+      "nosic": "album"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Bastard",
+      "nosic": "album"
+    },
+    {
+      "rok": 2019,
+      "nazev": "Zabi ma",
+      "nosic": "album"
+    },
+    {
+      "rok": 2021,
+      "nazev": "Medvede",
+      "nosic": "album"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Veľký tresk",
+      "nosic": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -26,6 +113,42 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Kapela je uvedena v přehledu účinkujících Urpín Festu 2017 v Banské Bystrici."
+    },
+    {
+      "id": "S2",
+      "title": "ČAD – oficiální web a sestava",
+      "publisher": "ČAD",
+      "url": "https://www.cad-band.sk/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website_and_lineup",
+      "notes": "Uvádí současnou sestavu Pišta Vandal, Valér Tornád a Grizly Zlý."
+    },
+    {
+      "id": "S3",
+      "title": "ČAD – historie a diskografie",
+      "publisher": "Obscene Extreme",
+      "url": "https://obsceneextreme.cz/cs/bands/detail/id/cad",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_history_and_discography",
+      "notes": "Uvádí vznik 1994, kořeny v punku/hardcore/metalu, diskografii a koncertní historii."
+    },
+    {
+      "id": "S4",
+      "title": "ČAD – profil a diskografie",
+      "publisher": "TheMetalNet",
+      "url": "https://www.themetalnet.com/band/cad",
+      "accessed_at": "2026-12-13",
+      "type": "metal_band_database",
+      "notes": "Uvádí Svätý Jur, vznik 1994, crust punk, sestavu a alba 1998–2024."
+    },
+    {
+      "id": "S5",
+      "title": "ČAD – profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/cad",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí diskografii a skladby z alb 2006–2024."
     }
   ],
   "field_verification": {
@@ -40,16 +163,34 @@
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/country": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls": {
       "verified": false,
@@ -58,12 +199,22 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -82,13 +233,23 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/urls/web": {
@@ -106,6 +267,486 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/11/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/12/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/12/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/12/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/13/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/13/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/13/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/14/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/14/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/14/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/15/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/15/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/15/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     }
   }
 }
