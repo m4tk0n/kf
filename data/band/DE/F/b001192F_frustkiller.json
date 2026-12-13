@@ -1,0 +1,547 @@
+{
+  "id": "b001192F",
+  "name": "Frustkiller",
+  "genres": [
+    "punk rock",
+    "melodic hardcore"
+  ],
+  "country": "DE",
+  "city": "Hannover",
+  "urls": {
+    "web": "https://frustkiller.de/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá punkrocková kapela z regionu Hannover. Datace vzniku je v pramenech rozporná: rozhovor z roku 2017 popisuje začátky v létě 1996, zatímco Pressure Magazine uvádí založení na konci roku 1997; přesný rok proto zůstává nejednoznačný. Kapela hraje energický německy zpívaný punk rock s vlivy melodic-core a ska. V sestavě popsané v roce 2013 byli Marcel (zpěv, kytara), Martin (kytara), Raffael (baskytara) a Tobias (bicí). Diskografie zahrnuje demo z roku 1998 a alba Die Bagger kommen… (1999), Das Grauen (2002), Serum (2005) a Treibgut (2017). Dobová reportáž Új Szó o Punk Islandu I v roce 2002 jmenuje Frustkiller mezi kapelami, jejichž fanoušci tvořili sobotní publikum; text však výslovně nepotvrzuje odehrané vystoupení, proto je vazba na line-up vedena jako pravděpodobná programová stopa.",
+  "rok-od": 1996,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "members": [
+    {
+      "name": "Marcel",
+      "role": "zpěv, kytara"
+    },
+    {
+      "name": "Martin",
+      "role": "kytara"
+    },
+    {
+      "name": "Raffael",
+      "role": "baskytara"
+    },
+    {
+      "name": "Tobias",
+      "role": "bicí"
+    }
+  ],
+  "diskografie": [
+    {
+      "rok": 1998,
+      "nazev": "Demo",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1999,
+      "nazev": "Die Bagger kommen…",
+      "nosic": "album"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Das Grauen",
+      "nosic": "album"
+    },
+    {
+      "rok": 2005,
+      "nazev": "Serum",
+      "nosic": "album"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Treibgut",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Frustkiller – rozhovor k 20. výročí kapely",
+      "publisher": "Blueprint Fanzine",
+      "url": "https://blueprint-fanzine.de/frustkiller-20-jahre-und-kein-ende-in-sicht/",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Rozhovor z 27. 2. 2017 uvádí založení v roce 1996, počáteční sestavu Marcel, Raffael a Stefan, pozdější příchod Tobiase a Mattena a třetí album Treibgut."
+    },
+    {
+      "id": "S2",
+      "title": "Frustkiller – kapelový profil, sestava a diskografie",
+      "publisher": "Pressure Magazine",
+      "url": "https://www.pressure-magazine.de/bandprofil/frustkiller-5628/",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography_discography",
+      "notes": "Uvádí vznik na konci roku 1997 v regionu Hannover, německy zpívaný punk rock s vlivy melodic-core a ska, sestavu Marcel, Martin, Raffael a Tobias a nahrávky Demo (1998), Die Bagger kommen… (1999), Das Grauen (2002), Serum (2005) a Treibgut (2017)."
+    },
+    {
+      "id": "S3",
+      "title": "Frustkiller – oficiální Bandcamp",
+      "publisher": "Frustkiller",
+      "url": "https://frustkiller.bandcamp.com/track/presse",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil označuje Frustkiller jako kapelu z Hannoveru v Německu a obsahuje vydání Die Bagger kommen."
+    },
+    {
+      "id": "PI2002_UJSZO",
+      "title": "Kinek kell ma egy sziget? – reportáž z Punk Islandu I",
+      "publisher": "Új Szó",
+      "url": "https://ujszo.com/kultura/kinek-kell-ma-egy-sziget",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Dobová reportáž z 26. 7. 2002 jmenuje Frustkiller mezi kapelami, jejichž fanoušci byli součástí sobotního publika Punk Islandu I. Nejde o výslovné potvrzení odehraného vystoupení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "PI2002_UJSZO"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "PI2002_UJSZO"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
