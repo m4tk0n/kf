@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Nitrianská melodická punkrock'n'rollová kapela založená v létě 2000, původně pod názvem Voice 77. Bandzone uvádí sestavu Raki (basa, zpěv), Ešus (bicí, zpěv), Horala (kytara, vokály) a Dawyt (kytara). V profilu je popsán i starší vývoj sestavy a účast na několika slovenských a českých punkových kompilacích.",
+  "description": "Nitrianská melodická punkrock'n'rollová kapela založená v létě 2000, původně pod názvem Voice 77. Bandzone uvádí sestavu Raki (basa, zpěv), Ešus (bicí, zpěv), Horala (kytara, vokály) a Dawyt (kytara). V profilu je popsán i starší vývoj sestavy a účast na několika slovenských a českých punkových kompilacích. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "rok-od": 2000,
   "rok-do": null,
   "prvni koncert": null,
@@ -94,6 +94,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí nitrianskou melodickou punkrock'n'roll kapelu založenou v létě 2000, původně pod názvem Voice 77. Sestava v profilu: Raki (basa/zpěv), Ešus (bicí/zpěv), Horala (kytara/vokály), Dawyt (kytara). Diskografie: Mr. Vagabund (2003), Zhoda Náhod (2004), Rýchla Jazda (2006), Zlaté časy (2008), Randal Naživo (2008), Struny, drevo, rakenrol (2010); kompilace 2003–2009."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -132,7 +141,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -172,7 +182,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "PI2006_PG"
       ]
     },
     "/urls/bandzone": {
@@ -423,6 +434,38 @@
         "S61",
         "S2"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
