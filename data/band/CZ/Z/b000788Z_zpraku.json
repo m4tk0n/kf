@@ -1,0 +1,229 @@
+{
+  "id": "b000788Z",
+  "name": "Zpraku!",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": "http://www.zpraku.cz/",
+    "bandzone": "https://bandzone.cz/zpraku",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punkrocková kapela Zpraku!, aktivní od roku 2001. Ranou sestavu tvořili Dawe (kytara), Jirka (bicí a zpěv), Machy (kytara) a Tom (zpěv a basa); Gerry působil jako manažer. První demo Kecy si nechte... vzniklo na podzim 2001, následovalo album Budoucnost chceš znát... (2004) a pozdější nahrávka Za hranici. Kapela je doložena také na koncertě Punkový Rej č. 3 v prosinci 2004.",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2001,
+      "nazev": "Kecy si nechte...",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Budoucnost chceš znát...",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zpraku! – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zpraku",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí pražský původ, vznik 2001 a alba Budoucnost chceš znát… a Za hranici."
+    },
+    {
+      "id": "S2",
+      "title": "Zpraku! – historie a sestava",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5529",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí založení v roce 2001, město Praha, ranou sestavu a demo Kecy si nechte... z podzimu 2001 i album Budoucnost chceš znát... z roku 2004."
+    },
+    {
+      "id": "S3",
+      "title": "Punkový Rej č. 3 – oznámení programu",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/911/old",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Dobové oznámení uvádí Zpraku! v line-upu 11. 12. 2004 ve Vagonu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
