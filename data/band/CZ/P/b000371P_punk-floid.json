@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká melodická punkrocková kapela Punk Floid ze Zábřehu na Moravě, aktivní od roku 1999. Hraje melodický punk rock s vlivy starší britské a novější americké školy. Oficiální archiv dokládá koncertní činnost již v roce 2008; diskografie zahrnuje alba z let 1999, 2001, 2005, 2007, 2010 a EP z roku 2015. Kapela vystoupila sobotní 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026.",
+  "description": "Česká melodická punkrocková kapela Punk Floid ze Zábřehu na Moravě, aktivní od roku 1999. Hraje melodický punk rock s vlivy starší britské a novější americké školy. Oficiální archiv dokládá koncertní činnost již v roce 2008; diskografie zahrnuje alba z let 1999, 2001, 2005, 2007, 2010 a EP z roku 2015. Kapela vystoupila sobotní 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
   "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
@@ -123,6 +123,15 @@
       "type": "festival_listing",
       "notes": "Festivalový přehled potvrzuje účast kapely Punk Floid na Zatrest Festu v Olomouci-Chomoutově 20. 6. 2026.",
       "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S8",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Finální festivalový archiv uvádí účast Punk Floid na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
     }
   ],
   "field_verification": {
@@ -169,7 +178,8 @@
         "S61",
         "S62",
         "S63",
-        "S64"
+        "S64",
+        "S8"
       ]
     },
     "/rok-od": {
@@ -217,7 +227,8 @@
         "S3",
         "S62",
         "S63",
-        "S64"
+        "S64",
+        "S8"
       ]
     },
     "/urls/web": {
@@ -386,6 +397,54 @@
       "verified": true,
       "source_ids": [
         "S64"
+      ]
+    },
+    "/sources/7": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/id": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/title": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/url": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/type": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/notes": {
+      "verified": true,
+      "source_ids": [
+        "S8"
       ]
     }
   }
