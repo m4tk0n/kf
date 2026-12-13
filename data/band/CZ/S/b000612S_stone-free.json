@@ -1,0 +1,213 @@
+{
+  "id": "b000612S",
+  "name": "Stone Free",
+  "genres": [
+    "rock-pop"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/stonefree",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rock-popová kapela z Frýdku-Místku, která se v ustálené sestavě zformovala koncem roku 2007 kolem zakládajícího člena Karla. Podle profilu Bandzone měla první neoficiální nahrávku již v roce 2006 a v roce 2008 vydala promo album Feelings. V roce 2009 nahrála skladbu On The Runaway v rámci projektu Ostrava music city. Vystoupila na Sweetsen festu 008 v červenci 2008.",
+  "rok-od": 2007,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2006,
+      "nazev": "Neoficiální nahrávka",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Feelings",
+      "nosic": "promo album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Stone Free – profil a historie kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/stonefree",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Frýdek-Místek, rock-pop, ustálení sestavy koncem roku 2007 kolem zakládajícího člena Karla, neoficiální nahrávku 2006 a promo album Feelings (2008)."
+    },
+    {
+      "id": "S2",
+      "title": "Stone Free – novinky a nahrávky",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/stonefree?at=news",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_news",
+      "notes": "Uvádí singl On The Runaway nahraný v rámci projektu Ostrava music city 2009, skladby z promo alba Feelings a hledání klávesisty v březnu 2010."
+    },
+    {
+      "id": "S3",
+      "title": "Sweetsen fest 008 – program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_festival_program",
+      "notes": "Uvádí Stone Free mezi účinkujícími Sweetsen festu 4.–5. 7. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
