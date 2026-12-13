@@ -1038,3 +1038,9 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - Propojeno všech 14 kapel: Kudla v zádech, Bloody Mary, Inseminační stanice, N.V.Ú., Barbar Punk, Znouzectnost, Volant, Stopif, Zbytky sluchu!, Uzavretá spoločnosť, Zeměžluč, Dukla Vozovna, Vision Days a !V.V.Ú.
 - Vznikly profily Kudla v zádech (`b001303K`), Zbytky sluchu! (`b001301Z`) a Uzavretá spoločnosť (`b001302U`); ostatní účinkující mají existující profily, které byly propojeny s akcí.
 - Program rozdělen do `lineup_by_day`. N.V.Ú. hrála 10. 6. v 18:50; !V.V.Ú. je samostatná kapela a hrála 11. 6. ve 23:00. Záměna názvů je výslovně vyloučena.
+
+
+### Punk fest Chrudim 2022 (vol. 2)
+- `e000699P` vytvořen pro 6. 8. 2022 v Letním kině Chrudim (`v000284L`).
+- Kompletní osmipoložkový line-up podle koncertního archivu Vision Days: Znouzectnost, Malomocnost Prázdnoty, N.V.Ú., Záviš, Driák, Banda, Bez Šance a Němá Barikáda.
+- Všechny profily účinkujících existují a byly propojeny s akcí. Čas začátku nebyl v ověřených zdrojích nalezen a zůstává prázdný.
