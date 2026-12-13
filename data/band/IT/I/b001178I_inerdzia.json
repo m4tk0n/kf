@@ -1,0 +1,398 @@
+{
+  "id": "b001178I",
+  "name": "Inerdzia",
+  "country": "IT",
+  "city": "Padova / Pescara",
+  "genres": [
+    "street punk",
+    "punk rock",
+    "hardcore punk"
+  ],
+  "rok_od": 1995,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": "https://inerdziaofficial.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Italská streetpunková kapela Inerdzia vznikla na jaře 1995. Pochází z oblasti Padovy a Pescary; dobový recenzent ji označuje za padovské trio. Skupina od počátku koncertovala v Itálii i v zahraničí a sdílela pódia mimo jiné s Peter and the Test Tube Babies, Total Chaos a U.K. Subs. Debutové album Tu Puoi vyšlo v roce 1999, následovalo Never Mind the Borders (2001), vinylová EP Cattivi Pensieri (2003) a No Mercy, Asshole (2004) a album Sasso Carta Forbice (2005). Oficiální historie výslovně uvádí účast na Punk Islandu v Dobrohošti v roce 2005. V sestavě doložené recenzí alba z listopadu 2005 hráli Elena (baskytara, zpěv), Lippo (kytara) a Corvo (bicí).",
+  "diskografie": [
+    {
+      "title": "Tu Puoi",
+      "year": 1999,
+      "type": "album"
+    },
+    {
+      "title": "Never Mind the Borders",
+      "year": 2001,
+      "type": "album"
+    },
+    {
+      "title": "Cattivi Pensieri",
+      "year": 2003,
+      "type": "EP"
+    },
+    {
+      "title": "No Mercy, Asshole",
+      "year": 2004,
+      "type": "EP"
+    },
+    {
+      "title": "Sasso Carta Forbice",
+      "year": 2005,
+      "type": "album"
+    }
+  ],
+  "members": [
+    {
+      "name": "Elena",
+      "role": "baskytara, zpěv"
+    },
+    {
+      "name": "Lippo",
+      "role": "kytara"
+    },
+    {
+      "name": "Corvo",
+      "role": "bicí"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Inerdzia – oficiální historie kapely",
+      "publisher": "Inerdzia",
+      "url": "https://inerdziaofficial.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik na jaře 1995, původ Padova/Pescara, žánr street punk rock, historii, diskografii 1999–2005 a výslovně účast na Punk Island festivalu v Dobrohošti v roce 2005."
+    },
+    {
+      "id": "S2",
+      "title": "Inerdzia – Sasso Carta Forbice",
+      "publisher": "Hardsounds",
+      "url": "https://hardsounds.it/recensioni/inerdzia-sasso-carta-forbice",
+      "accessed_at": "2026-12-13",
+      "type": "album_review",
+      "notes": "Recenze z 24. 11. 2005 uvádí žánr street punk, původ v oblasti Padovy a sestavu Elena (baskytara, zpěv), Lippo (kytara), Corvo (bicí)."
+    },
+    {
+      "id": "S3",
+      "title": "Inerdzia – biografie a diskografie",
+      "publisher": "Klub Gromka",
+      "url": "https://www.klubgromka.org/index.php?id=569&lang=eng&mode=program",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí vznik na jaře 1995, původní název Nerdz, koncertní historii a vydání Tu Puoi (1999), Never Mind the Borders (2001), Cattivi Pensieri (2003) a No Mercy, Asshole (2004)."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island IV – program a line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program Punk Islandu IV v Dobrohošti 22.–23. 7. 2005 uvádí Inerdzia (Itálie) v sobotním line-upu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/4/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
