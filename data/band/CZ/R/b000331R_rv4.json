@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Benešovská punk-hardcorová kapela RV-4 (RV4), vzniklá na začátku roku 2001. Bandzone uvádí alba V rytmu punku, Svou cestou a Chladnokrevně (2012); další doložená vydání zahrnují Lidskej svět?! (2005), Nasrat (2003), Názor (2018) a Split K.O. (2022).",
+  "description": "Benešovská punk-hardcorová kapela RV-4 (RV4), vzniklá na začátku roku 2001. Bandzone uvádí alba V rytmu punku, Svou cestou a Chladnokrevně (2012); další doložená vydání zahrnují Lidskej svět?! (2005), Nasrat (2003), Názor (2018) a Split K.O. (2022). Kapela byla uvedena v plánovaném line-upu Bastardfestu vol. VI v Kladně 22. 1. 2022; akce byla zrušena.",
   "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
@@ -82,6 +82,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_concert_archive",
       "notes": "Archiv uvádí RV4 mezi účinkujícími koncertu !V.V.Ú. v Mladé Boleslavi 10. 6. 2023 společně s Konfront a Bloody Mary."
+    },
+    {
+      "id": "S4",
+      "title": "Bastardfest vol. VI – plánovaný, následně zrušený line-up",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/26474-bastardfest-vol-vi",
+      "accessed_at": "2026-12-13",
+      "type": "cancelled_event_reference",
+      "notes": "SMS Ticket uvádí RV-4 mezi plánovanými účinkujícími Bastardfestu vol. VI dne 22. 1. 2022; akce byla zrušena, nejde o doklad odehraného koncertu."
     }
   ],
   "field_verification": {
@@ -121,7 +130,8 @@
       "verified": true,
       "source_ids": [
         "S77",
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -155,15 +165,64 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S77",
-        "S2"
+        "S1",
+        "S2",
+        "S4"
       ]
     },
     "/urls/bandzone": {
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
