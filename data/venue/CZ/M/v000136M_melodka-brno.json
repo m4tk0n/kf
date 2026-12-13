@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání koncertu Aqva Silentia; adresa nebyla v použitém zdroji specifikována. Další doložený koncert: N.V.Ú. a Streetmachine dne 28. 9. 2024 v rámci Mosh & Pogo Tour 2024.",
+  "description": "Místo konání koncertu Aqva Silentia; adresa nebyla v použitém zdroji specifikována. Další doložený koncert: N.V.Ú. a Streetmachine dne 28. 9. 2024 v rámci Mosh & Pogo Tour 2024. Hostilo koncert Znouzectnost + N.V.Ú. Znouzectnost + N.V.Ú. – 7. 4. 2023.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Zdroj dokládá, že Melodka v Brně hostila akci Mosh & Pogo Tour 2024 – Melodka, Brno."
+    },
+    {
+      "id": "S2",
+      "title": "Znouzectnost + N.V.Ú. – 7. 4. 2023",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/znouzectnost-a-nvu-melodka-brno-2023",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_reference",
+      "notes": "Potvrzuje koncert Znouzectnost + N.V.Ú. – 7. 4. 2023 v místě Melodka."
     }
   ],
   "field_verification": {
@@ -47,7 +56,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls": {
@@ -73,7 +83,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources/0": {
@@ -122,6 +133,54 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
