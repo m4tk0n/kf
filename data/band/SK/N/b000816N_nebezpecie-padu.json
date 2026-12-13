@@ -1,0 +1,275 @@
+{
+  "id": "b000816N",
+  "name": "Nebezpečie Pádu",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela doložená v koncertních archivech východního Slovenska nejpozději od roku 2006. Vystupovala na akcích v Turčianských Teplicích, Žilině a Martině; v roce 2007 hrála například v Žilině po boku Houby a Proti Směru a v říjnu na akci v Záturčí. Její skladba Čo bude ďalej...?! vyšla na kompilaci Slovak Underground Punx Attack! Vol. 3 v roce 2007 a skladba Vadí – nevadí na Punk Rock Made in Slovakia vol. 6. Dostupné zdroje zatím nedokládají město původu, sestavu ani rok založení.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2007,
+      "nazev": "Slovak Underground Punx Attack! Vol. 3",
+      "nosic": "compilation"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Punk Rock Made in Slovakia vol. 6",
+      "nosic": "compilation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Nebezpečie Pádu – koncertní archiv 2006",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Nebezpečie Pádu na koncertě v Turčianských Teplicích 19. 5. 2006 a na dalších slovenských akcích."
+    },
+    {
+      "id": "S2",
+      "title": "Nebezpečie Pádu – koncertní archiv 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí kapelu na koncertě v Žilině a v Záturčí v roce 2007."
+    },
+    {
+      "id": "S3",
+      "title": "Slovak Underground Punx Attack! Volume III",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2847/slovak-underground-punx-attack-volume-iii",
+      "accessed_at": "2026-12-13",
+      "type": "compilation_tracklist",
+      "notes": "Uvádí skladbu Čo bude ďalej...?! od Nebezpečie Pádu na kompilaci z roku 2007."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Rock Made in Slovakia vol. 6",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/spravy/2007-10-12-punk-rock-made-in-slovakia-uz-vol-6/",
+      "accessed_at": "2026-12-13",
+      "type": "compilation_tracklist",
+      "notes": "Uvádí skladbu Vadí – nevadí od Nebezpečie Pádu na slovenské punkové kompilaci."
+    },
+    {
+      "id": "S5",
+      "title": "Problem – historie kapely",
+      "publisher": "CS Music",
+      "url": "https://www.csmusic.cz/skup-753-problem",
+      "accessed_at": "2026-12-13",
+      "type": "band_member_history",
+      "notes": "Uvádí, že Jožko z kapely Nebezpečie Pádu nastoupil v roce 2008 do slovenské kapely Problem."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
