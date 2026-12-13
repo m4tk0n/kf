@@ -1,17 +1,20 @@
 {
   "id": "b000666P",
   "name": "Paragraf 219",
-  "genres": [],
+  "genres": [
+    "punk",
+    "alkopunk"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Praha",
   "urls": {
-    "web": null,
-    "bandzone": null,
+    "web": "https://www.paragraf219.com/",
+    "bandzone": "https://bandzone.cz/paragraf219",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2007. Kromě názvu a země uvedené u festivalového záznamu nejsou v použitém zdroji doloženy další identifikační údaje; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
+  "description": "Česká pražská punková kapela Paragraf 219, která vznikla kolem dubna 2004 jako parta přátel inspirovaných koncerty E!E, Krucipüsk a Alkeholu. Sama svůj styl označuje jako alkopunk. V doložené sestavě působili Hanz Piss (zpěv), Milan Péďa (kytara a zpěv), Jirka Marda (kytara), Vláďa Machr (basa) a Jirka Cajk (bicí). Kapela je doložena na Festu Pod Parou 2007 a v dalších klubových koncertech v Praze i mimo ni.",
+  "rok-od": 2004,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
@@ -20,12 +23,39 @@
   "sources": [
     {
       "id": "S1",
+      "title": "Paragraf 219 – historie a sestava",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5337",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí začátek činnosti kolem dubna 2004, hudební motivace a sestavu."
+    },
+    {
+      "id": "S2",
+      "title": "Paragraf 219 – oficiální web",
+      "publisher": "Paragraf 219",
+      "url": "https://www.paragraf219.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Oficiální web kapely a archiv koncertů."
+    },
+    {
+      "id": "S3",
+      "title": "Paragraf 219 – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/paragraf219",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil označuje kapelu jako alkopunk z Prahy."
+    },
+    {
+      "id": "S4",
       "title": "Fest Pod Parou 2007 – lineup",
       "publisher": "Festivaly.eu",
       "url": "https://festivaly.eu/fest-pod-parou-2007",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 17.–18. 8. 2007 v areálu Na Liščí stezce, Moravská Třebová."
+      "notes": "Uvádí Paragraf 219 mezi účinkujícími 17.–18. 8. 2007."
     }
   ],
   "field_verification": {
@@ -36,40 +66,74 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -85,21 +149,39 @@
     },
     "/diskografie": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
