@@ -5,7 +5,7 @@
   "datum_do": "2016-04-02",
   "country": "CZ",
   "city": "Olomouc",
-  "venue_id": "v000178M",
+  "venue_id": "v000178#",
   "band_ids": [
     "b000278D",
     "b000472R",
@@ -103,7 +103,10 @@
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/band_ids": {
