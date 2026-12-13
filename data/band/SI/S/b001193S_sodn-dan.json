@@ -91,6 +91,24 @@
       "accessed_at": "2026-12-13",
       "type": "festival_report",
       "notes": "Dobová reportáž z 26. 7. 2002 jmenuje Sodn Dan mezi kapelami, jejichž fanoušci byli součástí sobotního publika Punk Islandu I. Nejde o výslovné potvrzení odehraného vystoupení."
+    },
+    {
+      "id": "S6",
+      "title": "Bolesno Grinje / Sodn Dan – split LP 2003",
+      "publisher": "Slovenski Punk Rock Portal",
+      "url": "https://sprp.bandcamp.com/album/vinyl-albums",
+      "accessed_at": "2026-12-13",
+      "type": "discography_archive",
+      "notes": "Uvádí split LP Bolesno Grinje / Sodn Dan z roku 2003 a kompletní tracklist."
+    },
+    {
+      "id": "S7",
+      "title": "Sodn dan v Kranji – koncertní oznámení",
+      "publisher": "Gorenjski glas",
+      "url": "https://arhiv.gorenjskiglas.si/digitar/16298754_2001_31_L.pdf#page=26",
+      "accessed_at": "2026-12-13",
+      "type": "regional_press_concert_listing",
+      "notes": "Regionální tisk v dubnu 2001 uvádí Sodn dan (Železniki) v koncertním programu v Kranji."
     }
   ],
   "field_verification": {
@@ -166,6 +184,8 @@
         "S3",
         "S4",
         "S5",
+        "S6",
+        "S7",
         "PI2002_UJSZO"
       ]
     },
@@ -203,85 +223,73 @@
     "/diskografie/0": {
       "verified": true,
       "source_ids": [
-        "S3",
         "S4"
       ]
     },
     "/diskografie/0/rok": {
       "verified": true,
       "source_ids": [
-        "S3",
         "S4"
       ]
     },
     "/diskografie/0/nazev": {
       "verified": true,
       "source_ids": [
-        "S3",
         "S4"
       ]
     },
     "/diskografie/0/nosic": {
       "verified": true,
       "source_ids": [
-        "S3",
         "S4"
       ]
     },
     "/diskografie/1": {
       "verified": true,
       "source_ids": [
-        "S3",
-        "S4"
+        "S3"
       ]
     },
     "/diskografie/1/rok": {
       "verified": true,
       "source_ids": [
-        "S3",
-        "S4"
+        "S3"
       ]
     },
     "/diskografie/1/nazev": {
       "verified": true,
       "source_ids": [
-        "S3",
-        "S4"
+        "S3"
       ]
     },
     "/diskografie/1/nosic": {
       "verified": true,
       "source_ids": [
-        "S3",
-        "S4"
+        "S3"
       ]
     },
     "/diskografie/2": {
       "verified": true,
       "source_ids": [
-        "S3",
-        "S4"
+        "S6"
       ]
     },
     "/diskografie/2/rok": {
       "verified": true,
       "source_ids": [
-        "S3",
-        "S4"
+        "S6"
       ]
     },
     "/diskografie/2/nazev": {
       "verified": true,
       "source_ids": [
-        "S3",
-        "S4"
+        "S6"
       ]
     },
     "/diskografie/2/nosic": {
       "verified": true,
       "source_ids": [
-        "S3",
-        "S4"
+        "S6"
       ]
     },
     "/sources": {
@@ -292,7 +300,9 @@
         "S3",
         "S4",
         "S5",
-        "PI2002_UJSZO"
+        "PI2002_UJSZO",
+        "S6",
+        "S7"
       ]
     },
     "/sources/0": {
