@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_index",
       "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Hrubý Domáci Produkt“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
+    },
+    {
+      "id": "S49",
+      "title": "Cestujúci Punk Island vol. 2 – Bratislava 2026",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-bratislava-18-12-2026",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Program Bratislava 18. 12. 2026 uvádí Hrubý Domáci Produkt jako účinkující."
     }
   ],
   "field_verification": {
@@ -86,7 +95,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S48"
+        "S48",
+        "S49"
       ]
     },
     "/rok-od": {
@@ -128,7 +138,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S47"
+        "S47",
+        "S49"
       ]
     },
     "/urls/web": {
