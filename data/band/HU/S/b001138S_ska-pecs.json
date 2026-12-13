@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská ska-punková kapela z města Pécs, založená v roce 2005 jako tribute skupina zaměřená na tvorbu španělské/baskické kapely Ska-P. Vedle ska základů kombinuje latinskoamerické a folklorní prvky s rockem. V roce 2014 nahrála své první dlouhohrající album Magyar Vírus, vydané 20. 11. 2014. Ska-Pécs je doložena na Punk Islandu vol. 6 v roce 2007 a v programu ročníku 2008. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 6 dne 20. 7. 2007 je doložena časovým programem festivalu.",
+  "description": "Maďarská ska-punková kapela z města Pécs, založená v roce 2005 jako tribute skupina zaměřená na tvorbu španělské/baskické kapely Ska-P. Vedle ska základů kombinuje latinskoamerické a folklorní prvky s rockem. V roce 2014 nahrála své první dlouhohrající album Magyar Vírus, vydané 20. 11. 2014. Ska-Pécs je doložena na Punk Islandu vol. 6 v roce 2007 a v programu ročníku 2008. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 6 dne 20. 7. 2007 je doložena časovým programem festivalu. Kapela je uvedena také v programu Punk Islandu vol. 7 v červenci 2008.",
   "rok-od": 2005,
   "rok-do": null,
   "prvni koncert": null,
@@ -80,6 +80,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Časový program uvádí Ska-Pécs (H) v pátek 20. 7. 2007 v Dobrohošti."
+    },
+    {
+      "id": "PI2008_PG",
+      "title": "Punk Island vol. 7 – program and line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program Punk Islandu vol. 7 v Dobrohošti 18.–19. 7. 2008 uvádí Ska-Pécs v line-upu."
     }
   ],
   "field_verification": {
@@ -159,7 +168,8 @@
         "S3",
         "S4",
         "PI2008",
-        "PI2007_PG"
+        "PI2007_PG",
+        "PI2008_PG"
       ]
     },
     "/rok-od": {
@@ -200,7 +210,8 @@
         "S3",
         "S4",
         "PI2008",
-        "PI2007_PG"
+        "PI2007_PG",
+        "PI2008_PG"
       ]
     },
     "/diskografie/0": {
