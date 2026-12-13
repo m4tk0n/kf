@@ -1,31 +1,97 @@
 {
   "id": "b000678T",
   "name": "The Rabble",
-  "genres": [],
+  "genres": [
+    "punk rock",
+    "hardcore punk",
+    "street punk"
+  ],
   "country": "NZ",
-  "city": null,
+  "city": "Auckland",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2009. Další identifikační údaje nejsou z použitého festivalového přehledu doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Novozélandská punkrocková kapela z Aucklandu, založená v roce 2001 bratry Chazzem a Rupertem Hill-Hayrem. Trio doplnil baskytarista Jamie Douglass; kapela kombinovala melodický punk rock s hardcore a streetpunkovým výrazem. Debutové album No Clue, No Future vyšlo v roce 2006, následovalo EP This Is Our Lives! (2006), album The Battle's Almost Over (2007), The New Generation (2008) a Life's a Journey (2011). V letech 2009–2010 absolvovala evropské a britské turné. Na Festu Pod Parou 2009 vystoupila v Moravské Třebové.",
+  "rok-od": 2001,
+  "rok-do": 2013,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2006,
+      "nazev": "No Clue, No Future",
+      "nosic": null
+    },
+    {
+      "rok": 2006,
+      "nazev": "This Is Our Lives!",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2007,
+      "nazev": "The Battle's Almost Over",
+      "nosic": null
+    },
+    {
+      "rok": 2008,
+      "nazev": "The New Generation",
+      "nosic": null
+    },
+    {
+      "rok": 2011,
+      "nazev": "Life's a Journey",
+      "nosic": null
+    }
+  ],
   "sources": [
     {
       "id": "S1",
+      "title": "The Rabble – profil a historie",
+      "publisher": "NZ On Screen",
+      "url": "https://www.nzonscreen.com/music-artists/the-rabble/",
+      "accessed_at": "2026-12-13",
+      "type": "national_music_archive",
+      "notes": "Uvádí vznik v Aucklandu v roce 2001, zakladatele, debutové album a turné."
+    },
+    {
+      "id": "S2",
+      "title": "The Rabble – rozhovor",
+      "publisher": "Undertheradar",
+      "url": "https://www.undertheradar.co.nz/utr/interviewMore/CID/74/N/The-Rabble.utr",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Rozhovor z roku 2010 potvrzuje vznik v roce 2001, členy a hudební historii."
+    },
+    {
+      "id": "S3",
+      "title": "The Rabble – oficiální Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://therabble.bandcamp.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Auckland, Nový Zéland a punkrockové zaměření; nabízí nahrávky."
+    },
+    {
+      "id": "S4",
+      "title": "The Rabble – diskografie",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/07ac82f4-9141-4907-bc94-db93b8464235",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_discography",
+      "notes": "Uvádí alba a EP z let 2006–2011 a ukončení činnosti v roce 2013."
+    },
+    {
+      "id": "S5",
       "title": "Fest Pod Parou 2009 – lineup",
       "publisher": "Festivaly.eu",
       "url": "https://festivaly.eu/fest-pod-parou-2009",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 20.–22. 8. 2009 v areálu Na Liščí stezce, Moravská Třebová."
+      "notes": "Uvádí The Rabble mezi účinkujícími ročníku 20.–22. 8. 2009."
     }
   ],
   "field_verification": {
@@ -36,40 +102,82 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/rok-do": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -84,13 +192,23 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/urls/web": {
@@ -108,6 +226,156 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     }
   }
 }
