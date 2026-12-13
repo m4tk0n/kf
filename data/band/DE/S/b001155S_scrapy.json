@@ -1,0 +1,400 @@
+{
+  "id": "b001155S",
+  "name": "Scrapy",
+  "genres": [
+    "ska punk",
+    "street punk",
+    "streetska"
+  ],
+  "country": "DE",
+  "city": "Vilshofen an der Donau",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá ska-punková kapela založená v dubnu 1996 ve Vilshofenu an der Donau, koncertně spojená s Passau. Původně hrála punk se ska vlivy; později rozvinula vlastní styl „Streetska“, propojující ska, rocksteady a Oi!/street punk. Kapela ukončila činnost v roce 2010. Byla oznámena v programu Punk Islandu v Doborgazu v červenci 2003.",
+  "rok-od": 1996,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "You Better Wake Up!",
+      "year": 1999,
+      "type": "album"
+    },
+    {
+      "title": "The Riot EP",
+      "year": 2001,
+      "type": "EP"
+    },
+    {
+      "title": "Local Pub",
+      "year": 2002,
+      "type": "single"
+    },
+    {
+      "title": "Saturday Night...",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Unsteady Times",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "The Smart Sensation",
+      "year": 2007,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Scrapy – oficiální biografie",
+      "publisher": "Scrapy",
+      "url": "https://scrapy.net/biographie",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Uvádí vznik v roce 1996, vývoj od punku se ska vlivy ke stylu streetska, rozšířenou dechovou sekci a vydaná alba."
+    },
+    {
+      "id": "S2",
+      "title": "Scrapy – kapelní profil a diskografie",
+      "publisher": "Skatlas",
+      "url": "https://skatlas.org/en/groupe/scrapy/",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí původ v Passau, aktivitu 1996–2010, žánr ska-punk a diskografii 1999–2007."
+    },
+    {
+      "id": "PI2003_VASARNAP",
+      "title": "Doborgazi underground – předfestivalová zpráva",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/doborgazi-underground",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Dobová zpráva z 4. 7. 2003 oznamuje kapelu v programu Punk Islandu 18.–19. 7. 2003 v Doborgazu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
