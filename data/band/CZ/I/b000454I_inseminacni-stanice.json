@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Brněnská punková kapela Inseminační stanice, založená v roce 2008. Bandzone ji řadí k Aggro Punk; v sestavě se v různých obdobích vystřídali zpěvák, kytary, basa a bicí. První nahrávka První odběr vyšla v roce 2008, následovalo EP Trochu mimo (2009), V naznamení vítězství (2010), Trvalý následky (2012) a album Pravdě se koukni do očí (2014). Kapela je doložena na Brněnecfestu XIV v červnu 2013.",
+  "description": "Brněnská punková kapela Inseminační stanice, založená v roce 2008. Bandzone ji řadí k Aggro Punk; v sestavě se v různých obdobích vystřídali zpěvák, kytary, basa a bicí. První nahrávka První odběr vyšla v roce 2008, následovalo EP Trochu mimo (2009), V naznamení vítězství (2010), Trvalý následky (2012) a album Pravdě se koukni do očí (2014). Kapela je doložena na Brněnecfestu XIV v červnu 2013. Vystoupil(a) na Nejlepším PUNKOVÉM FESTU 2022 ve VZA Bunkru dne 10. 6. 2022, 17:40.",
   "rok-od": 2008,
   "rok-do": null,
   "prvni koncert": null,
@@ -82,6 +82,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_poster",
       "notes": "Uvádí Inseminační stanici jako punkovou kapelu z Brna v programu 29. 6. 2013."
+    },
+    {
+      "id": "S5",
+      "title": "Nejlepší PUNKOVEJ FEST 2022 (vol. 2) – program",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/nejlepsi-punkovej-fest-2022-vol-2-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Inseminační stanice dne 10. 6. 2022, 17:40 ve VZA Bunkru, Mokrá-Horákov."
     }
   ],
   "field_verification": {
@@ -140,7 +149,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -339,7 +349,56 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
