@@ -5,7 +5,7 @@
   "datum_do": "2024-09-27",
   "country": "CZ",
   "city": "Uherské Hradiště",
-  "venue_id": null,
+  "venue_id": "v000084K",
   "band_ids": [
     "b000134N",
     "b001242S"
@@ -30,6 +30,15 @@
       "notes": "Uvádí 27. 9. 2024, N.V.Ú. & Streetmachine, Mír, Uherské Hradiště.",
       "accessed_at": "2026-12-13",
       "type": "event_listing_or_press"
+    },
+    {
+      "id": "S2",
+      "title": "N.V.Ú. a Streetmachine se vrací na místo činu – Mosh & Pogo Tour",
+      "publisher": "Dobrý den s kurýrem",
+      "url": "https://www.ddk.cz/repository/papers/7cab59ef-739e-11ef-be81-005056ab0011.pdf#page=11",
+      "accessed_at": "2026-12-13",
+      "type": "event_listing",
+      "notes": "Dobový článek potvrzuje koncert N.V.Ú. a Streetmachine v pátek 27. 9. 2024 v klubu Mír v Uherském Hradišti."
     }
   ],
   "date_claims": [
@@ -305,6 +314,54 @@
       "verified": true,
       "source_ids": [
         "S1",
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
         "S2"
       ]
     }
