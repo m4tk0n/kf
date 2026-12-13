@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Brněnská punkrock'n'rollová kapela působící na scéně od roku 2013 a hlásící se k myšlence Punks and Skins United. Její vystoupení s !V.V.Ú. a RV4 v Mladé Boleslavi 10. 6. 2023 uvádí oficiální koncertní archiv !V.V.Ú.",
+  "description": "Brněnská punkrock'n'rollová kapela působící na scéně od roku 2013 a hlásící se k myšlence Punks and Skins United. Její vystoupení s !V.V.Ú. a RV4 v Mladé Boleslavi 10. 6. 2023 uvádí oficiální koncertní archiv !V.V.Ú. Vystoupil(a) na Nejlepším PUNKOVÉM FESTU 2022 ve VZA Bunkru dne 10. 6. 2022, 16:20.",
   "rok-od": 2013,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_profile_and_history",
       "notes": "Uvádí Brno, punkrock'n'roll a působení od roku 2013."
+    },
+    {
+      "id": "S3",
+      "title": "Nejlepší PUNKOVEJ FEST 2022 (vol. 2) – program",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/nejlepsi-punkovej-fest-2022-vol-2-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Bloody Mary dne 10. 6. 2022, 16:20 ve VZA Bunkru, Mokrá-Horákov."
     }
   ],
   "field_verification": {
@@ -98,7 +107,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -131,7 +141,56 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
