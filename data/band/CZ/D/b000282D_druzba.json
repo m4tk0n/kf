@@ -5,7 +5,7 @@
     "punk",
     "punk rock"
   ],
-  "country": "Česko",
+  "country": "CZ",
   "city": "Kralupy nad Vltavou",
   "urls": {
     "web": "http://www.druzba.wz.cz/uvodni.php",
@@ -126,6 +126,39 @@
     "/urls/web": {
       "verified": true,
       "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S61",
         "S2"
       ]
     }
