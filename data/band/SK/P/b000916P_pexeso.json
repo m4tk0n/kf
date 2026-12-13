@@ -1,0 +1,889 @@
+{
+  "id": "b000916P",
+  "name": "Pexeso",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": "Lučenec",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/pexeso",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela z Lučenca, založená v roce 1997. Původní sestavu tvořili Miki (bicí, zpěv), Ľubo (basa, občasný zpěv) a Maroš (kytara, zpěv); v roce 2001 Ľuba nahradil Peťo. Po přerušení činnosti v roce 2002 se v letech 2003–2006 obnovila sestava na troskách skupin TomCat a V.A.M. s Ďurem, Majem, Falkem a Marošem. Kapela odehrála koncerty na slovenské punkové scéně včetně Punk Islandu vol. 3 v Dobrohošti v červenci 2004. Dobový profil uváděl, že v roce 2007 skupina fakticky nehrála kvůli rozchodu členů do zahraničí; pozdější rozhovor potvrzuje obnovenou koncertní aktivitu.",
+  "rok-od": 1997,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pexeso – profil kapely a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pexeso?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí žánr punk, město Lučenec a chronologii sestav 1997–2001, pauzu v roce 2002, obnovenou sestavu 2003–2006 a faktické přerušení hraní od roku 2007."
+    },
+    {
+      "id": "S2",
+      "title": "Rozhovor s Marošom z kapely Pexeso",
+      "publisher": "Angelusfest",
+      "url": "https://angelusfest.com/rozhovory/270-rozhovor-s-marosom-z-kapely-pexeso",
+      "accessed_at": "2026-12-13",
+      "type": "interview",
+      "notes": "Rozhovor potvrzuje vznik kapely v roce 1997, původní sestavu, obnovení po pauze v roce 2002 a hudební zařazení do slovenského punku/punk rocku."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island vol. 3 – reportáž 2004",
+      "publisher": "Metalopolis",
+      "url": "https://www.metalopolis.net/articles/1541/PUNK-ISLAND-VOL-3-Dobrohost-16-17-jula-2004/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Dobová reportáž uvádí PEXESO mezi kapelami sobotního programu Punk Islandu vol. 3 v Dobrohošti 16.–17. 7. 2004."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//id/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/0/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/0/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/0/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/0/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/1/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/1/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/1/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/1/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/web/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/web/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/facebook/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/facebook/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/spotify/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/spotify/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-do/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-do/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//prvni koncert/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//prvni koncert/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//email/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//email/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//url_logo/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//url_logo/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/id/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/title/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/publisher/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/url/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/accessed_at/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/type/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/notes/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/id/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/title/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/publisher/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/url/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/accessed_at/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/type/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/notes/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/id/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/title/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/publisher/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/url/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/accessed_at/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/type/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/notes/source_ids": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//field_verification": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//field_verification/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//field_verification/source_ids": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
