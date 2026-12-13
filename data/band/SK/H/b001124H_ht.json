@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková kapela zo Žiliny, ktorá vznikla na prelome rokov 1989–1990 pod názvom Hotentoten. V roku 1993 začala vystupovať pod skráteným názvom HT. Dobové a retrospektívne profily sa mierne rozchádzajú v roku vzniku; preto nie je presný rok v poli rok-od určený. Hudba.sk uvádza začiatky s demonahrávkami Smetný kôš a Obete systému, následné nahrávky Mentálna samovražda a Harmónia zla a návrat na koncertné pódiá v decembri 2002. HT je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Předchozí název Hotentoten je evidován samostatně jako koncertně doložená kapela (b000183H); souvislost je historická a vychází z doloženého přejmenování. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem.",
+  "description": "Slovenská punkrocková kapela zo Žiliny, ktorá vznikla na prelome rokov 1989–1990 pod názvom Hotentoten. V roku 1993 začala vystupovať pod skráteným názvom HT. Dobové a retrospektívne profily sa mierne rozchádzajú v roku vzniku; preto nie je presný rok v poli rok-od určený. Hudba.sk uvádza začiatky s demonahrávkami Smetný kôš a Obete systému, následné nahrávky Mentálna samovražda a Harmónia zla a návrat na koncertné pódiá v decembri 2002. HT je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Předchozí název Hotentoten je evidován samostatně jako koncertně doložená kapela (b000183H); souvislost je historická a vychází z doloženého přejmenování. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -112,6 +112,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí HT mezi účinkujícími."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island vol. 3 – reportáž 2004",
+      "publisher": "Metalopolis",
+      "url": "https://www.metalopolis.net/articles/1541/PUNK-ISLAND-VOL-3-Dobrohost-16-17-jula-2004/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Dobová reportáž z Punk Islandu vol. 3 v Dobrohošti (16.–17. 7. 2004) výslovně uvádí kapelu mezi vystupujícími."
     }
   ],
   "field_verification": {
@@ -188,7 +197,8 @@
         "S1",
         "S2",
         "S3",
-        "PI2008"
+        "PI2008",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -226,7 +236,8 @@
         "S1",
         "S2",
         "S3",
-        "PI2008"
+        "PI2008",
+        "S4"
       ]
     },
     "/diskografie/0": {
@@ -530,6 +541,38 @@
       "source_ids": []
     },
     "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
       "verified": true,
       "source_ids": []
     }
