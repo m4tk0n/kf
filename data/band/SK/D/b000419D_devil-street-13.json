@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_announcement",
       "notes": "Dobová pozvánka z 17. 9. 2010 uvádí 18. 9. 2010 v KD Moravany nad Váhom a kapely The Fialky, Degradace, Street Spirit, Kaktus, Zašitá Diera, Devil Street 13, The Bullboxers a Comédya. Uvádí, že jde o minifest s devíti kapelami, ale jmenuje pouze osm."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island – 2008",
+      "publisher": "PunkGen",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový přehled uvádí Devil Street 13 mezi účinkujícími Punk Islandu 18.–19. 7. 2008."
     }
   ],
   "field_verification": {
@@ -113,7 +122,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -142,7 +152,9 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S3"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
