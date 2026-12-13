@@ -1,0 +1,197 @@
+{
+  "id": "b000810P",
+  "name": "Pandemia Sistema",
+  "genres": [
+    "hardcore punk",
+    "crust punk",
+    "punk"
+  ],
+  "country": "PL",
+  "city": "Piła / Chodzież",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Polská šestice Pandemia Sistema z oblasti Chodzież a Piła ve Velkopolsku. Vznikla v polovině roku 2006 v Chodzieżi; po několika měsících se přesunula do Piły, kde nahrála materiál vydaný v roce 2007. Hrála energickou směs punku, hardcore punku a crustu s vícehlasými vokály, rychlým tempem a angažovanými texty. Koncertovala především ve Velkopolsku, například v Poznani, Leszně a Pile. Činnost ukončila na začátku roku 2009. Na Underground Festu V v Martině vystoupila v červnu 2008.",
+  "rok-od": 2006,
+  "rok-do": 2009,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2007,
+      "nazev": "Pandemia Sistema",
+      "nosic": "demo/album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pandemia Sistema – historie kapely",
+      "publisher": "Punkowa Strona",
+      "url": "https://punkowastrona.wordpress.com/2023/08/30/kiedys-to-grali-183-pandemia-sistema/",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí vznik v polovině 2006 v Chodzieżi, přesun do Piły, hardcore/crust/punk styl, nahrávku z roku 2007 a konec činnosti na začátku 2009."
+    },
+    {
+      "id": "S2",
+      "title": "Pandemia Sistema – koncertní archiv 2007",
+      "publisher": "Rozbrat",
+      "url": "https://www.rozbrat.org/koncerty-archiwum/357-archiwum-koncertow-2007",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí šest členů, původ v Piłe/Chodzieżi, hardcore punk/crust a koncerty v roce 2007."
+    },
+    {
+      "id": "S3",
+      "title": "UNDERGROUND fest V – lineup",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Uvádí Pandemia Sistema (Polsko) mezi účinkujícími 20.–21. 6. 2008 v Martině."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
