@@ -2,7 +2,7 @@
   "id": "b001188F",
   "name": "Frustkiller",
   "country": "DE",
-  "city": "Region Hannover",
+  "city": null,
   "genres": [
     "Deutschpunk",
     "punk rock",
@@ -125,12 +125,8 @@
       ]
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/genres": {
       "verified": true,
