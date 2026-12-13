@@ -1,0 +1,151 @@
+{
+  "id": "b001029U",
+  "name": "Údolí dutých hlav",
+  "genres": [
+    "country punk",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Sedlec-Prčice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/udolidutychhlav",
+    "facebook": "https://www.facebook.com/Dutaci/",
+    "spotify": null
+  },
+  "description": "Country-punková kapela ze Sedlce-Prčice, která svůj styl označuje jako vidlopunk a mísí punk, rock, metal, country, hardcore, ska, pop i jazz. Vystoupila na Žakovinách v Brně 18. 2. 2023 společně se Stopif, Voltage a Koupím si kulomet.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S3",
+      "title": "Žakoviny 30 let – line-up",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/zakoviny-30-let/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí Voltage, Údolí dutých hlav, Stopif a Koupím si kulomet na koncertě v Brně 18. 2. 2023."
+    },
+    {
+      "id": "S4",
+      "title": "Údolí dutých hlav – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/udoli-dutych-hlav/pzsxrlg/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí country-punkové zařazení a Sedlec-Prčice."
+    },
+    {
+      "id": "S5",
+      "title": "Údolí dutých hlav – oficiální kanál",
+      "publisher": "YouTube",
+      "url": "https://www.youtube.com/@udolidutychhlav",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Popisuje vidlopunkový styl, sestavu a původ v České republice."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
