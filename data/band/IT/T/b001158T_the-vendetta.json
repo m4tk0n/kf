@@ -66,6 +66,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový program uvádí The Vendetta (I) mezi účinkujícími Punk Islandu 22.–23. 7. 2005."
+    },
+    {
+      "id": "PI2005_PRAVDA",
+      "title": "Leto plné hudobných hviezd pokračuje",
+      "publisher": "Pravda",
+      "url": "https://www.pravda.sk/spravy/kultura/clanok/34585-leto-plne-hudobnych-hviezd-pokracuje",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Dobový článek Pravda.sk z července 2005 označuje festival Punk Island 2005 v Dobrohošti za čtvrtý ročník a mezi hlavními účinkujícími výslovně jmenuje kapelu The Vendetta. Jde o nezávislé potvrzení účasti v propagovaném programu."
     }
   ],
   "field_verification": {
@@ -143,7 +152,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2005_PP"
+        "PI2005_PP",
+        "PI2005_PRAVDA"
       ]
     },
     "/rok-od": {
@@ -180,7 +190,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2005_PP"
+        "PI2005_PP",
+        "PI2005_PRAVDA"
       ]
     },
     "/sources/0": {
@@ -340,6 +351,38 @@
       "source_ids": []
     },
     "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
       "verified": true,
       "source_ids": []
     }
