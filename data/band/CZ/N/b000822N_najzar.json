@@ -1,0 +1,163 @@
+{
+  "id": "b000822N",
+  "name": "Najzar",
+  "genres": [
+    "rock",
+    "rock pop",
+    "crossover"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela z Beskyd, jejíž počátky sahají do roku 1993. Původně vystupovala pod názvem Viadukt, v roce 1994 přijala název Mary's Green Head (MGH) a později začala používat jméno Najzar. V devadesátých letech hrála vlastní tvorbu a koncertovala po českých klubech; v roce 2005 se dostala do semifinále soutěže Coca-Cola PopStar. S kapelou je spojeno jméno zpěváka a kytaristy Davida Stypky. V roce 2008 vystoupila na Sweetsen festu ve Frýdku-Místku.",
+  "rok-od": 1993,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Najzar – oficiální profil a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/najzar?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí původ v Beskydech, vývoj názvů Viadukt, Mary's Green Head a Najzar, počátky v roce 1993 a Davida Stypku."
+    },
+    {
+      "id": "S2",
+      "title": "David Stypka & Bandjeez – koncertní premiéra",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/david-stypka-bandjeez-v-koncertni-premiere/",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_music_article",
+      "notes": "Uvádí Davida Stypku jako zpěváka a kytaristu kapely Najzar."
+    },
+    {
+      "id": "S3",
+      "title": "Sweetsen fest 008 – program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_festival_program",
+      "notes": "Uvádí Najzar mezi účinkujícími Sweetsen festu 4.–5. 7. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
