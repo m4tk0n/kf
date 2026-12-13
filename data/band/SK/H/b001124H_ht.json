@@ -1,0 +1,222 @@
+{
+  "id": "b001124H",
+  "name": "HT",
+  "genres": [
+    "punk rock",
+    "punk"
+  ],
+  "country": "SK",
+  "city": "Žilina",
+  "urls": {
+    "web": "http://ht.fast.sk/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková kapela zo Žiliny, ktorá vznikla na prelome rokov 1989–1990 pod názvom Hotentoten. V roku 1993 začala vystupovať pod skráteným názvom HT. Dobové a retrospektívne profily sa mierne rozchádzajú v roku vzniku; preto nie je presný rok v poli rok-od určený. Hudba.sk uvádza začiatky s demonahrávkami Smetný kôš a Obete systému, následné nahrávky Mentálna samovražda a Harmónia zla a návrat na koncertné pódiá v decembri 2002. HT je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Předchozí název Hotentoten je evidován samostatně jako koncertně doložená kapela (b000183H); souvislost je historická a vychází z doloženého přejmenování.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1990,
+      "nazev": "Smetný kôš",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1991,
+      "nazev": "Obete systému",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1993,
+      "nazev": "Mentálna samovražda",
+      "nosic": "album"
+    },
+    {
+      "rok": 1993,
+      "nazev": "Harmónia zla",
+      "nosic": "album"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Predstieranie šťastia",
+      "nosic": "album"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Hotentot’n’roll",
+      "nosic": "album"
+    },
+    {
+      "rok": 1998,
+      "nazev": "Unplugged",
+      "nosic": "živá nahrávka"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Plan B",
+      "nosic": "album"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Absinth",
+      "nosic": "album"
+    },
+    {
+      "rok": 2009,
+      "nazev": "Biele noci / Vlčie roky",
+      "nosic": "dvojalbum"
+    },
+    {
+      "rok": 2011,
+      "nazev": "1000 rokov od raja",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "HT – profil a biografia",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/ht/",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_band_profile",
+      "notes": "Uvádí slovenskou kapelu, žánry rock a punk rock, zemi Slovensko, web ht.fast.sk, původní název HOTENTOTEN, zkrácení na HT v roce 1993, vývoj činnosti a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "HT – profil kapely",
+      "publisher": "Rockboard",
+      "url": "https://rockboard.cz/profil.php?gid=1415",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_band_profile",
+      "notes": "Uvádí slovenskou punkrockovou kapelu, vznik v roce 1989 pod názvem Hoten Toten, pozdější zkrácení na HT, Žilinu a současnou sestavu."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový program uvádí HT mezi účinkujícími Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
