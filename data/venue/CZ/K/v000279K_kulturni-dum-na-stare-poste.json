@@ -1,0 +1,130 @@
+{
+  "id": "v000279K",
+  "name": "Kulturní dům Na Staré poště",
+  "country": "CZ",
+  "city": "Městec Králové",
+  "address": {
+    "street": "Palackého",
+    "number": "117"
+  },
+  "description": "Městský kulturní dům Na Staré poště v Městci Králové, využívaný pro kulturní, společenské a hudební akce. Volantův oficiální koncertní archiv uvádí 30. 1. 2010 v Městci Králové společný koncert s N.V.Ú. a Tleskačem v kulturním domě.",
+  "urls": {
+    "web": "https://www.mesteckralove.cz/zivot-ve-meste/kultura/kulturni-dum/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kulturní dům – oficiální profil místa",
+      "publisher": "Město Městec Králové",
+      "url": "https://www.mesteckralove.cz/zivot-ve-meste/kultura/kulturni-dum/",
+      "accessed_at": "2026-12-13",
+      "type": "official_municipal_venue_profile",
+      "notes": "Oficiální web města identifikuje Kulturní dům Na Staré poště, Palackého 117, Městec Králové."
+    },
+    {
+      "id": "S2",
+      "title": "Kulturní dům Městec Králové – profil místa",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/mista/2930-kulturni-dum-mestec-kralove",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile",
+      "notes": "Uvádí Kulturní dům Městec Králové na adrese Palackého 117, 289 03."
+    },
+    {
+      "id": "S3",
+      "title": "Kulturní dům Na Staré poště",
+      "publisher": "Firmy.cz",
+      "url": "https://www.firmy.cz/detail/12757476-kulturni-dum-na-stare-poste-mestec-kralove.html",
+      "accessed_at": "2026-12-13",
+      "type": "business_listing",
+      "notes": "Potvrzuje název Kulturní dům Na Staré poště a adresu Palackého 117, Městec Králové."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
