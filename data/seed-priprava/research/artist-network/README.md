@@ -3347,3 +3347,5 @@ Všechny uvedené eventy mají vyplněné `band_ids` a odpovídající položky 
 
 
 - `e000699P`: Punk fest Chrudim 2022 (vol. 2), 6. 8. 2022, Letní kino Chrudim. Osm kapel včetně N.V.Ú. propojeno; venue `v000284L`.
+
+- `e000697R`: Rock for JK Manětín 2023, areál u Kulturního domu Manětín, 5. 7. 2023. Kompletní line-up 9 kapel: Trautenberk, Krucipüsk, Vypsaná fiXa, Cocotte Minute, SPS, Streetmachine, Totální nasazení, Sodoma Gomora a Artur. Nové profily Trautenberk (`b001301T`), Artur (`b001302A`), Krucipüsk (`b001305K`) a Sodoma Gomora (`b001304S`); ostatní profily aktualizovány. Venue `v000282A`. Začátek je rozporný (12:00 Darkzin vs. 14:00 Bandzone), proto není vyplněn.
