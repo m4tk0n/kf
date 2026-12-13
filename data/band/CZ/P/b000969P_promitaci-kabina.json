@@ -1,0 +1,157 @@
+{
+  "id": "b000969P",
+  "name": "Promítací Kabina",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Letohrad",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punkrocková kapela z Letohradu a okolí Žamberka, doložená v místní scéně nejpozději v roce 2002. Vystoupila na Kravál festu No. 3 dne 8. 8. 2003 a je uvedena také v koncertním archivu festivalu Pod Parou 2004. Bandzone ji označuje jako neaktivní.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Rozhovor s Němou Barikádou – místní scéna a kapely",
+      "publisher": "Czechcore / fanzin Impregnate",
+      "url": "https://nemabarikada.czechcore.cz/rozimpregnate.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Rozhovor z roku 2002 označuje Promítací Kabinu za punkrockovou kapelu z okolí Žamberka a řadí ji do místní scény."
+    },
+    {
+      "id": "S2",
+      "title": "Promítací Kabina – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kapely/mesto-rad/podle-popularity.html?p=10",
+      "accessed_at": "2026-12-13",
+      "type": "band_directory_profile",
+      "notes": "Adresář Bandzone uvádí Promítací Kabinu jako punkovou kapelu z Letohradu a označuje ji jako neaktivní."
+    },
+    {
+      "id": "S3",
+      "title": "Report z třetího Kunčického Kraválu",
+      "publisher": "Němá barikáda / Czechcore",
+      "url": "https://nemabarikada.czechcore.cz/archiv3.html",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_event_report",
+      "notes": "Dobový report jmenuje Promítací Kabinu mezi 11 kapelami, které skutečně vystoupily 8. 8. 2003."
+    },
+    {
+      "id": "S4",
+      "title": "Kdy a kde – koncertní archiv",
+      "publisher": "Malá Hudební Deformace",
+      "url": "https://www.mhd.nu/kdy-a-kde.html",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Koncertní archiv uvádí Promítací Kabinu v line-upu festivalu Pod Parou v Moravské Třebové 20. 8. 2004."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
