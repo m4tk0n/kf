@@ -3321,3 +3321,6 @@ Všechny uvedené eventy mají vyplněné `band_ids` a odpovídající položky 
 
 
 - `e000691T`: 11. 11. 2023, Barrák Ostrava – The Casualties, Rumkicks, N.V.Ú. a Ostrov P. Oficiální pořadatel i archiv klubu potvrzují kompletní čtveřici; Ostrov P zahájil program v 19:05.
+
+
+- `e000692F`: Fest Pod Parou 2023, sobota 29. 7., Bojiště Trutnov. Kompletní denní line-up 15 kapel propojen; N.V.Ú. hrála 19:00–19:50. Nové profily zahraničních účinkujících: Blatoidea, Pestpocken, Dummy Toys a Call the Cops. Dva závěrečné sloty po půlnoci jsou ponechány v rámci programového dne 29. 7. s výslovnou poznámkou o kalendářním přechodu na 30. 7.
