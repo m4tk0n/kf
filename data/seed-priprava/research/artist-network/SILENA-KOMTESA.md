@@ -82,6 +82,8 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 - Muzika–Komunika zveřejnila stopu na Mysch+Masch gazetu č. 4 (pravděpodobně 1993) a č. 5 (pravděpodobně 1994); číslo 4 je popsané jako český punk/alternativní/eko fanzin: https://muzika-komunika.blogspot.com/2011/12/myschmasch-gazeta-no4-1993.html?m=0
 - Původní odkazy na multiupload (QE4YNFF13X, UNHVG5DOGQ) se nepodařilo otevřít ani dohledat v dostupném indexu. Zkusit jiné digitální archivy, fyzické exempláře, sběratele nebo kontakt na vydavatele.
 - Ziny.info samostatně eviduje titul Myš Maš jako kulturní obšťastník z Bojkovic z let 1993–2004, ale u něj zatím nemá veřejnou detailní stránku ani skeny: https://ziny.info/seznam-tiskovin/. Může jít o tentýž titul jako Mysch+Masch, ale totožnost názvu je nutné ověřit.
+- Bazar.sk obsahuje starší sběratelský seznam, který uvádí Mysch+Masch Gazeta 1993 (A5/16 stran, Zeměžluč), č. 4 (A5/20 stran, Nšo či) a č. 5 (A5/32 stran, Dog Faced Hermans, Junk): https://www.bazar.sk/vyhladavanie/?p%5Bkeyword%5D=1993+1994%2F%2F%2F%2F%2F%2F%2F%2F%2F&p%5Bpage%5D=2. Jde o sekundární sběratelský seznam, nikoli o prohlídku obsahu výtisků.
+- Autor blogu Muzika–Komunika uvádí, že nefunkční odkazy obnovuje na požádání, pokud soubor ještě má. Veřejný kontaktní e-mail uvedený na blogu: miso.komunikacia@gmail.com. Je to cesta k získání skenů č. 4 a 5; kontaktovat až se souhlasem uživatele.
 - Fanzin je časově a geograficky zajímavý pro hledání, ale jeho existence sama o sobě nedokládá zmínku ani koncert Šílené komtesy.
 
 ### Regionální a žánrové vodítka
