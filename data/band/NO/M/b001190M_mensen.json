@@ -1,0 +1,521 @@
+{
+  "id": "b001190M",
+  "name": "Mensen",
+  "country": "NO",
+  "city": "Oslo",
+  "genres": [
+    "punk rock",
+    "garage punk",
+    "pop punk",
+    "garage rock"
+  ],
+  "rok_od": 1995,
+  "prvni_koncert": null,
+  "rok_do": 2004,
+  "urls": {
+    "web": "https://mensen.bandcamp.com/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": "https://open.spotify.com/artist/5t0e4fhQgfptdEnqc2Tdam"
+  },
+  "description": "Norská čtyřčlenná punkrocková a garage-rocková kapela Mensen z Osla. Podle databáze Musicbase vznikla v roce 1995 a ukončila činnost v roce 2004; vydavatel Gearhead Records ji popisoval jako trojici žen a jednoho muže, která čerpala z The Runaways, Girlschool, Dead Boys a Dead Moon. Sestavu tvořili Mary Currie (zpěv, kytara), Christine Sixteen (sólová kytara), Power Plingis (bicí) a Ramblin' Roy (baskytara). Kapela vydala singly Wembley (1998), Hey You! (1999) a Stand Up for Yourself (2001), alba Delusions of Grandeur (2000/2001 podle katalogu) a Oslo City (2003) a singl Ready to Go / Down the Road (2004). Mensen je doložena v koncertním archivu na Punk Islandu 19. 7. 2003.",
+  "diskografie": [
+    {
+      "title": "Wembley",
+      "year": 1998,
+      "type": "7-inch single"
+    },
+    {
+      "title": "Hey You!",
+      "year": 1999,
+      "type": "7-inch single"
+    },
+    {
+      "title": "Delusions of Grandeur",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "Man from Outer Space",
+      "year": 2000,
+      "type": "release"
+    },
+    {
+      "title": "Stand Up for Yourself",
+      "year": 2001,
+      "type": "single"
+    },
+    {
+      "title": "Oslo City",
+      "year": 2003,
+      "type": "album"
+    },
+    {
+      "title": "Ready to Go / Down the Road",
+      "year": 2004,
+      "type": "single"
+    }
+  ],
+  "members": [
+    {
+      "name": "Mary Currie / Maryanne Martinsen",
+      "role": "zpěv, kytara"
+    },
+    {
+      "name": "Christine Sixteen",
+      "role": "sólová kytara"
+    },
+    {
+      "name": "Power Plingis / Tiny",
+      "role": "bicí"
+    },
+    {
+      "name": "Ramblin' Roy / Lars Fox",
+      "role": "baskytara"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mensen – oficiální biografie",
+      "publisher": "Gearhead Records",
+      "url": "https://www.gearheadhq.com/mensen.html",
+      "accessed_at": "2026-12-13",
+      "type": "label_artist_profile",
+      "notes": "Vydavatel uvádí Oslo, Norsko, čtyřčlennou sestavu Maryanne, Christine Sixteen, Tiny/Power Plingis a Lars Fox a charakterizuje punk/garage rockové vlivy."
+    },
+    {
+      "id": "S2",
+      "title": "Mensen – diskografie a historie",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/mensen",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí kapelu z Osla, vznik v roce 1995, rozpad v roce 2004 a diskografii včetně Wembley (1998), Hey You! (1999), Delusions of Grandeur (2000), Oslo City (2003) a Ready To Go (2004)."
+    },
+    {
+      "id": "S3",
+      "title": "Mensen – Oslo City",
+      "publisher": "Bandcamp",
+      "url": "https://mensen.bandcamp.com/album/oslo-city",
+      "accessed_at": "2026-12-13",
+      "type": "official_album_release",
+      "notes": "Oficiální Bandcamp uvádí Oslo, Norway, vydání alba Oslo City 8. 4. 2003 a členy kapely v poznámkách k nahrávce."
+    },
+    {
+      "id": "S4",
+      "title": "Mensen – biografie a diskografie",
+      "publisher": "AllMusic",
+      "url": "https://www.allmusic.com/artist/mensen-mn0000421215",
+      "accessed_at": "2026-12-13",
+      "type": "music_biography",
+      "notes": "Potvrzuje norský původ v Oslu, punk rockový styl, sestavu Mary Currie, Christine Sixteen, Power Plingis a Rambling Roy a alba Delusions of Grandeur a Oslo City."
+    },
+    {
+      "id": "S5",
+      "title": "Mensen – Punk Island 2003 concert history",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlists/mensen-63d35a9f.html",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Eviduje Mensen na Punk Islandu 19. 7. 2003 na fotbalovém hřišti v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  }
+}
