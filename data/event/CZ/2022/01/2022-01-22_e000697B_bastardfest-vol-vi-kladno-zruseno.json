@@ -1,0 +1,445 @@
+{
+  "id": "e000697B",
+  "name": "Bastardfest vol. VI – U Meisnerů, Kladno (ZRUŠENO)",
+  "datum_od": "2022-01-22",
+  "datum_do": "2022-01-22",
+  "country": "CZ",
+  "city": "Kladno",
+  "venue_id": "v000282R",
+  "band_ids": [
+    "b000080T",
+    "b000776M",
+    "b000072V",
+    "b000486T",
+    "b000134N",
+    "b000349T",
+    "b000479P",
+    "b000331R",
+    "b000970S",
+    "b000690R"
+  ],
+  "tour_id": null,
+  "time_start": "11:00",
+  "status": "cancelled",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bastardfest vol. VI – U Meisnerů – Kladno",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/26474-bastardfest-vol-vi",
+      "accessed_at": "2026-12-13",
+      "type": "cancelled_event_listing",
+      "notes": "Prodejní stránka výslovně uvádí „Akce byla zrušena“. Původní program 22. 1. 2022 od 11:00 a plánovaná sestava: Totální nasazení, Malomocnost Prázdnoty, Vision Days, Tragedis, N.V.Ú., The Fialky, P.U.M., RV4, Svoloč a Reckless."
+    },
+    {
+      "id": "S2",
+      "title": "Restaurace Baráčnický Dům – archiv akcí",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/mista-cesko/restaurace-baracnicky-dum/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_archive",
+      "notes": "Archiv místa uvádí 22. 1. 2022 položku (ZRUŠENO) BASTARDFEST VOL. 6."
+    },
+    {
+      "id": "S3",
+      "title": "Bastardfest vol. VI – program",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/bastardfest-vol-vi",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_listing",
+      "notes": "Uvádí datum, místo a osm kapel v původním programu: Malomocnost Prázdnoty, Totální nasazení, N.V.Ú., P.U.M., Reckless, The Fialky, Tragedis a Vision Days. SMS Ticket obsahuje navíc RV4 a Svoloč."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2022-01-22",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Původní plánovaný termín; akce byla zrušena."
+    }
+  ],
+  "notes": "ZRUŠENO. Záznam zachycuje pouze plánovanou akci a její oznámený line-up; žádný z uvedených interpretů není tímto eventem evidován jako skutečně vystoupivší. SMS Ticket uvádí deset kapel, Festivaly.eu osm; RV4 a Svoloč jsou doloženy pouze SMS Ticket.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/status": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
