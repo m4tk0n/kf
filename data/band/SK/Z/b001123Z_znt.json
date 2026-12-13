@@ -1,0 +1,209 @@
+{
+  "id": "b001123Z",
+  "name": "ZNT",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punková kapela ZNT, doložená v koncertních archivech na Slovensku nejpozději od roku 2007. Dobový komentář k festivalu Rock Show ve Vrábľoch ji výslovně označuje za punkovou kapelu; pořadatelé a koncertní archivy ji uvádějí například v Bratislavě, Banské Bystrici, Vrábľoch a na dalších slovenských akcích. Na kompilaci Slovak Underground Punx Attack Vol. III (2007) přispěla skladbou Clockwork Orange. Dostupné zdroje zatím spolehlivě neurčují domovské město, rok založení, kompletní sestavu ani vlastní samostatnou diskografii.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2007,
+      "nazev": "Slovak Underground Punx Attack Vol. III – Clockwork Orange",
+      "nosic": "compilation appearance"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ZNT – skladba Clockwork Orange na kompilaci",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2847/slovak-underground-punx-attack-volume-iii",
+      "accessed_at": "2026-12-13",
+      "type": "compilation_track_listing",
+      "notes": "Uvádí ZNT a skladbu Clockwork Orange na slovenské punkové kompilaci vydané v roce 2007."
+    },
+    {
+      "id": "S2",
+      "title": "ZNT – profil punkové kapely a koncertní komentář",
+      "publisher": "Město Vráble",
+      "url": "https://www.vrable.sk/caption/7/rock-show-vrable-2007.html",
+      "accessed_at": "2026-12-13",
+      "type": "local_event_report",
+      "notes": "Komentář z 11. 8. 2007 výslovně označuje ZNT za punkovou kapelu."
+    },
+    {
+      "id": "S3",
+      "title": "ZNT – koncertní archiv 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí ZNT v programu 16. 3. 2007 v KD Podlavice, 13. 8. 2007 v Revištském Podzámčí a 16. 11. 2007 v Banské Bystrici."
+    },
+    {
+      "id": "S4",
+      "title": "ZNT – koncertní archiv 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí ZNT v programu Streetrock Festu 8.–9. 8. 2008 v Šuranech a v dalších slovenských koncertech."
+    },
+    {
+      "id": "S5",
+      "title": "ZNT – diskografie",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/gb/song/1556411206",
+      "accessed_at": "2026-12-13",
+      "type": "music_streaming_discography",
+      "notes": "Uvádí skladbu Clockwork Orange od ZNT na kompilaci Slovak Underground Punx Attack, Vol. 3."
+    },
+    {
+      "id": "S6",
+      "title": "ZNT – koncertní program Kozelklikkfest 2007",
+      "publisher": "Topky",
+      "url": "https://www.topky.sk/cl/5/164233/Jimmy-Cliff-na-Kozelklikkfeste-",
+      "accessed_at": "2026-12-13",
+      "type": "festival_program",
+      "notes": "Uvádí ZNT jako slovenskou punkrockovou kapelu v programu Kozelklikkfestu 9.–11. 8. 2007."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S6"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4",
+        "S6"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S5"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    }
+  }
+}
