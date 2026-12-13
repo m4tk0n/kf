@@ -1,0 +1,362 @@
+{
+  "id": "b001150U",
+  "name": "Up To Vegas",
+  "genres": [
+    "punkabilly",
+    "psychobilly",
+    "punk rock"
+  ],
+  "country": "DE",
+  "city": "Karlsruhe",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá punkabilly a psychobilly kapela z Karlsruhe, založená na začátku roku 2001. Čtyřčlennou sestavu tvořili zpěvák Dr. F., baskytarista Carl, bubeník Ace a kytarista Shaft. Jejich zvuk propojuje psychobilly, punk rock, rockabilly a rock'n'roll; kapela sama jej označovala jako punkstyle rock'n'roll. Vydala nahrávky Hellish Nightmare, For Once and All, Voodoo Truckin' a Punkstyle Rock'n'Roll. Archiv festivalových setlistů uvádí Up To Vegas jako plánovaného účinkujícího na Punk Islandu v Dobrohošti 17. července 2004; dobová reportáž Metalopolis kapelu nejmenuje, proto je účast vedena jako archivní programová stopa.",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Up To Vegas – rozhovor",
+      "publisher": "Ox-Fanzine",
+      "url": "https://www.ox-fanzine.de/interview/up-to-vegas-1562",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Uvádí čtyřčlennou kapelu z Karlsruhe, vznik na začátku roku 2001, členy a styl punkstyle rock'n'roll s vlivy psychobilly a punku."
+    },
+    {
+      "id": "S2",
+      "title": "Up To Vegas – rozhovor",
+      "publisher": "GoPsycho",
+      "url": "https://gopsycho.alwaysdata.net/P_Interview/interview-uptovegas-en.php",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Potvrzuje sestavu Dr. F., Carlos, Ace a Shaft, původ v Karlsruhe a směs psychobilly, rockabilly a punk rocku."
+    },
+    {
+      "id": "S3",
+      "title": "Up To Vegas – diskografie a profil",
+      "publisher": "Musik-Sammler",
+      "url": "https://www.musik-sammler.de/artist/up-to-vegas/",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí německý původ kapely a nahrávky Voodoo Truckin (2003) a Punkstyle Rock'n'Roll (2005), další kompilace."
+    },
+    {
+      "id": "S4",
+      "title": "Up To Vegas – profil a historie",
+      "publisher": "Podiuminfo",
+      "url": "https://www.podiuminfo.nl/artist/6306/Up-to-Vegas/",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí původ v Karlsruhe, Německo, začátky v roce 2001 a rané nahrávky Hellish Nightmare a For Once and All."
+    },
+    {
+      "id": "S5",
+      "title": "Punk Island 2004 – archiv festivalových setlistů",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/festival/2004/punk-island-2004-6bd4ba56.html",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí Up to Vegas jako plánovaného účinkujícího v sobotu 17. 7. 2004 na Punk Islandu v Dobrohošti; samostatná dobová reportáž Metalopolis kapelu nejmenuje."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
