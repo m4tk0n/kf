@@ -1,0 +1,133 @@
+{
+  "id": "b000802K",
+  "name": "Kenta",
+  "genres": [
+    "hip-hop",
+    "rap",
+    "MC"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Český hiphopový interpret Kenta je doložen v programu Hip-Hop & RNB Party na Stoun Stage festivalu Sweetsen fest 008 ve Frýdku-Místku v červenci 2008. Bandzone profil DJ Shupsta uvádí Kenta jako hostujícího MC v tracku Party pes a ve spolupráci s Payou na skladbě Den za dnem. Přesné občanské jméno, město původu, rok zahájení činnosti a samostatná diskografie zatím nejsou z dostupných zdrojů doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sweetsen fest 008 – oficiální program",
+      "publisher": "Statutární město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2008.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_festival_program",
+      "notes": "Jmenuje Kenta mezi live účinkujícími na Hip-Hop & RNB Party na Stoun Stage."
+    },
+    {
+      "id": "S2",
+      "title": "DJ Shupsta – profil a tracklist",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/djshupsta",
+      "accessed_at": "2026-12-13",
+      "type": "artist_collaboration_profile",
+      "notes": "Uvádí Kenta jako hostujícího interpreta ve skladbách Party pes a Den za dnem."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
