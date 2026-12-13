@@ -1,16 +1,19 @@
 {
   "id": "b000279J",
   "name": "Jelly babies",
-  "genres": [],
-  "country": "Slovensko",
-  "city": null,
+  "genres": [
+    "rock",
+    "rock'n'roll"
+  ],
+  "country": "SK",
+  "city": "Martin",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN jako účinkující s Načo Názov 1. 11. 2008 v Martině. Původ, sestava a diskografie zatím nejsou ověřeny.",
+  "description": "Slovenská kapela Jelly Babies z Martina, kterou Bandzone řadí k rocku a rock'n'rollu; profil uvádí, že kapela již není aktivní. Její koncertní činnost je doložena v martinské klubové scéně nejpozději v roce 2008. Vystoupila na Underground Festu V v amfiteátru v Martině v červnu 2008 a 1. listopadu 2008 v klubu Kocka po boku Street Spirit a Degradace. V roce 2009 se objevila také v programu koncertu Pipes and Pints v Žilině a v listopadu téhož roku na akci v Martině. Přesný rok vzniku, sestava a diskografie nejsou z dostupných zdrojů spolehlivě doloženy.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -44,6 +47,24 @@
       "accessed_at": "2026-12-12",
       "type": "festival_lineup",
       "notes": "Program festivalu 20.–21. 6. 2008 v Martině uvádí Jelly Babies v B-stage programu, který pořadatel výslovně charakterizuje jako podporu slovenské scény."
+    },
+    {
+      "id": "S2",
+      "title": "Jelly Babies – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kapely/podle-popularity.html?p=41",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí Jelly Babies jako rock/rock'n'roll kapelu z Martina a její neaktivní status."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – koncerty 2009",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2009",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Jelly Babies 24. 2. 2009 v klubu Smerr v Žilině a 21. 11. 2009 v klubu 69 v Martině."
     }
   ],
   "field_verification": {
@@ -54,28 +75,30 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S61",
-        "S63"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61",
-        "S63"
+        "S2"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S61",
-        "S63"
+        "S2",
+        "S1",
+        "S3"
       ]
     },
     "/urls": {
@@ -86,15 +109,15 @@
       "verified": true,
       "source_ids": [
         "S61",
-        "S63"
+        "S63",
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
       "verified": false,
-      "source_ids": [
-        "S61",
-        "S63"
-      ]
+      "source_ids": []
     },
     "/rok-do": {
       "verified": false,
@@ -125,9 +148,11 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S61",
-        "S63"
+        "S63",
+        "S1",
+        "S2",
+        "S3"
       ]
     }
   }
