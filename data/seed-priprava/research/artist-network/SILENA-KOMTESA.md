@@ -18,7 +18,7 @@ Aktualizováno: 2026-12-13
 - `Podřezávání mladejch žil` – 1991; rok potvrzuje Hudebniskupiny.cz a Bandzone, 19 skladeb. PUNKWORLD v příspěvku z 2012 uvádí 1996; rozpor je zachován v katalogovém profilu.
 - `Fetiš` – 1997; 16 skladeb, tracklist na Bandzone. Uploader označuje nahrávku jako kompletní kazetu, ale formát je doložen především uživatelským komentářem / archivním uploadem, nikoli vydavatelským katalogem.
 - `Psychalgie` – 1998; rok uvádí Hudebniskupiny.cz, Bandzone playlist obsahuje čtyři skladby.
-- Kompilace `Punkový svinčík`: PUNKWORLD a YouTube tracklist uvádějí Šílenou komtesu se skladbou `Barová děvka`. Jde o kompilaci, nikoli koncert.
+- Online kompilace / uploadová série `Punkový svinčík`: PUNKWORLD a YouTube tracklist z 31. 8. 2013 uvádějí Šílenou komtesu se skladbou `Barová děvka`. Série kombinuje nahrávky z různých původních vydání; není doloženo, že šlo o původní dobovou fyzickou kompilaci. Nejde o koncert.
 - Kompilace `VA Syrová pravda Blanky Kudeříkové` (1995): štítek PUNKWORLD uvádí Šílenou komtesu mezi tagovanými kapelami. Samotný tag není kompletní tracklist; účast a přesné pořadí skladby zatím nejsou nezávisle potvrzeny. Fobiazine potvrzuje, že šlo o domácí kazetovou kompilaci Papagájova hlasatele; profil Močový Khameni ji rovněž uvádí ve své diskografii kompilací.
 
 ## Zdroje v katalogovém profilu
@@ -42,10 +42,10 @@ S6. Fobiazine – rozhovor s Papagájovým hlasatelem: https://www.fobiazine.net
 Vydavatel vzpomíná, že `Syrová pravda Blanky Kudeříkové` byla podomácku vyráběná kazetová kompilace, kterou předali kapele If v Bojkovicích. Kontext kompilace, ne koncertní doklad Šílené komtesy.
 
 S7. PUNKWORLD – štítek Šílená komtesa: https://mirapu-punkworld.blogspot.com/search/label/%C5%A0%C3%8DLEN%C3%81%20KOMTESA  
-Příspěvek z 30. 8. 2013 uvádí `Barová děvka` na kompilaci Punkový svinčík; příspěvek z 16. 12. 2012 uvádí `Podřezávání mladejch žil` s rokem 1996 (rozpor s rokem 1991).
+Příspěvek z 30. 8. 2013 uvádí `Barová děvka` v online kompilaci / uploadové sérii Punkový svinčík; příspěvek z 16. 12. 2012 uvádí `Podřezávání mladejch žil` s rokem 1996 (rozpor s rokem 1991).
 
 S8. YouTube – Punkový svinčík: https://www.youtube.com/watch?v=QoQl1PTqyFs  
-Tracklist uvádí Šílenou komtesu – Barová děvka. Kompilace, nikoli koncert.
+Upload z 31. 8. 2013 uvádí Šílenou komtesu – Barová děvka. Jde o online kompilaci sestavenou z nahrávek různých vydání, nikoli o doloženou původní fyzickou kompilaci nebo koncert.
 
 S9. Bandzone video Podřezávání mladejch žil: https://bandzone.cz/silenakomtesa/video/TFgNdGvJwZ0Tndij  
 Potvrzuje název, rok 1991 a tracklist 19 skladeb.
