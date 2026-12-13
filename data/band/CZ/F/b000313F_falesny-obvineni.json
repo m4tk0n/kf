@@ -1,22 +1,35 @@
 {
   "id": "b000313F",
   "name": "Falešný Obvinění",
-  "genres": [],
+  "genres": [
+    "punk rock"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Kladno",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/fo",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN: 8. 12. 2012 v 17:00 v Kocka rock pubu, Martin. PUNKGEN u jejího jména výslovně uvádí označení (CZ). Stejnojmenná česká punkrocková kapela z Kladna, založená roku 2003, je doložena profily Punk.cz, Bandzone a CS MUSIC. Shoda názvu, země a žánru činí totožnost s účinkujícím v Martině silně pravděpodobnou, ale bez přímého propojení nelze Kladno uvést jako ověřené město původu. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem.",
-  "rok-od": null,
+  "description": "Česká punkrocková kapela z Kladna. Její počátky sahají k nápadu založit skupinu na přelomu let 2001–2002; kapela byla znovu ustavena 17. 11. 2003 a první koncert odehrála 17. 12. 2004 v kladenském baru Barnie. V roce 2005 natočila demo Ocelové Město a v listopadu 2008 druhé demo Zrozen v Bolesti. V roce 2007 odešel baskytarista Landis a jeho místo převzal Wajgi; po odchodu zpěváka Stanleyho v únoru 2008 převzal Wajgi také zpěv. Sestava od roku 2009: Wajgi (zpěv, baskytara), MildaLik (kytara, zpěv), Bart (sólová kytara) a Jarda (bicí). V programu Punk Islandu vol. 6 je uvedena pod variantou „Falošní Obvinění“ (CZ); propojení s kladenskou kapelou Falešný Obvinění považujeme za pravděpodobné, nikoli výslovně potvrzené.",
+  "rok-od": 2003,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": "2004-12-17",
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2005,
+      "nazev": "Ocelové Město",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Zrozen v Bolesti",
+      "nosic": "demo"
+    }
+  ],
   "sources": [
     {
       "id": "S74",
@@ -61,7 +74,7 @@
       "url": "https://www.punkportal.hu/newslong.php?from=1645&id=3537",
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
-      "notes": "Dobový kompletní program Punk Islandu vol. 6, 20.–21. 7. 2007 v Dobrohošti, uvádí Falešný Obvinění mezi účinkujícími."
+      "notes": "Dobový program uvádí 20. 7. 2007 název „Falošní Obvinění“ (CZ). V databázi existuje česká kladenská punkrocková kapela Falešný Obvinění; pravopisná varianta a shoda země i žánru ukazují na pravděpodobnou identitu, ale samotný program totožnost výslovně nevysvětluje."
     }
   ],
   "field_verification": {
@@ -76,7 +89,7 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S75",
         "S76",
@@ -93,7 +106,7 @@
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S75",
         "S76",
@@ -107,21 +120,27 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S74",
+        "S75",
+        "S76",
+        "S77",
         "PI2007"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
     },
     "/rok-do": {
       "verified": false,
       "source_ids": []
     },
     "/prvni koncert": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
     },
     "/email": {
       "verified": false,
@@ -132,8 +151,10 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -150,8 +171,10 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S76"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -320,6 +343,62 @@
     "/sources/4/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S75",
+        "S76",
+        "S77"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S75"
+      ]
     }
   }
 }
