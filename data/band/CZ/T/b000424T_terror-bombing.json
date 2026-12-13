@@ -1,0 +1,167 @@
+{
+  "id": "b000424T",
+  "name": "Terror Bombing",
+  "genres": [
+    "crust punk",
+    "hardcore punk",
+    "rock'n'roll"
+  ],
+  "country": "CZ",
+  "city": "Ostrava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/terrorbombing",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ostravská crust-hardcoreová kapela, kterou dobové zdroje z roku 2007 popisují jako novou sestavu složenou ze známých tváří místní scény. Hudebně se pohybuje mezi crustem, hardcore punkem a rock'n'rollem. Kapela je doložena na koncertních programech v Ostravě a v září 2008 na festivalu Ostrava Music City v klubu Boomerang. Přesný rok vzniku, kompletní sestava a diskografie zatím nejsou z dostupných zdrojů spolehlivě doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Terror Bombing – koncertní profil a žánr",
+      "publisher": "Sheeva Yoga / Czechcore",
+      "url": "https://sheevayoga.czechcore.cz/index2.php",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Oznámení z roku 2007 představuje Terror Bombing jako novou ostravskou crust/HC/rock'n'roll kapelu."
+    },
+    {
+      "id": "S2",
+      "title": "Terror Bombing – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/terrorbombing",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Bandzone profil identifikuje kapelu Terror Bombing."
+    },
+    {
+      "id": "S3",
+      "title": "Ostrava Music City 2008 – program",
+      "publisher": "PUNK IS NOT DEAD",
+      "url": "https://hudba-sport.estranky.cz/clanky/kapely_konzerty-a-festivaly.html",
+      "accessed_at": "2026-12-13",
+      "type": "event_program",
+      "notes": "Uvádí Terror Bombing na Black Stage 20. 9. 2008 v Ostravě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
