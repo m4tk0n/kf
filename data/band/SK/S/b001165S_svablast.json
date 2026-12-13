@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská metalová kapela Švablast z Bratislavy, pohybující se mezi death metalem, hardcorem a grindem. Zdroje se rozcházejí v datování vzniku: Encyclopaedia Metallum uvádí rok 2003, zatímco profil TicketLIVE popisuje formování kapely již v roce 1992 z členů hardcoreové skupiny Testimony. Bez dalšího primárního pramene proto nelze počátek působení bezpečně sjednotit. Archiv Encyclopaedia Metallum zaznamenává členy Tibora „Cibiho“ Adamce, Petera Antala a další pozdější sestavu; Bandzone uvádí také novější singl Dance of Oblivion. Kapela je uvedena v dobovém programu Punk Islandu IV v Dobrohošti (22.–23. 7. 2005); samotný program nepotvrzuje, že vystoupení skutečně proběhlo. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN.",
+  "description": "Slovenská metalová kapela Švablast z Bratislavy, pohybující se mezi death metalem, hardcorem a grindem. Zdroje se rozcházejí v datování vzniku: Encyclopaedia Metallum uvádí rok 2003, zatímco profil TicketLIVE popisuje formování kapely již v roce 1992 z členů hardcoreové skupiny Testimony. Bez dalšího primárního pramene proto nelze počátek působení bezpečně sjednotit. Archiv Encyclopaedia Metallum zaznamenává členy Tibora „Cibiho“ Adamce, Petera Antala a další pozdější sestavu; Bandzone uvádí také novější singl Dance of Oblivion. Kapela je uvedena v dobovém programu Punk Islandu IV v Dobrohošti (22.–23. 7. 2005); samotný program nepotvrzuje, že vystoupení skutečně proběhlo. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -66,6 +66,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Ročníkový přehled PUNKGEN uvádí kapelu v pátečním nebo sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Přesný den vystoupení je v tomto záznamu znám pouze tam, kde jej uvádí samostatný denní program."
+    },
+    {
+      "id": "PI2005_PP",
+      "title": "Punk Island – dobový program 2005",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=525",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový program uvádí Švablast (SK) mezi účinkujícími Punk Islandu 22.–23. 7. 2005."
     }
   ],
   "field_verification": {
@@ -145,7 +154,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2005_PG"
+        "PI2005_PG",
+        "PI2005_PP"
       ]
     },
     "/rok-od": {
@@ -177,7 +187,12 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "PI2005_PG"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "PI2005_PG",
+        "PI2005_PP"
       ]
     },
     "/sources/0": {
@@ -337,6 +352,38 @@
       "source_ids": []
     },
     "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
       "verified": true,
       "source_ids": []
     }
