@@ -16,7 +16,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Polská kapela z města Nowy Sącz v Malopolsku, založená v roce 2001. Její hudba kombinuje folk punk a punk rock se ska a reggae; výrazným prvkem je akordeon. Kapela uvádí více než 150 koncertních akcí a vystupování v Polsku, na Slovensku a v Česku. V diskografii jsou doložena CD Chcete byť (2004) a Road to... (2009); v roce 2010 zveřejňovala také jednotlivé skladby. Awariat Nato je uvedena v programu Punk Islandu V v červenci 2006.",
+  "description": "Polská kapela z města Nowy Sącz v Malopolsku, založená v roce 2001. Její hudba kombinuje folk punk a punk rock se ska a reggae; výrazným prvkem je akordeon. Kapela uvádí více než 150 koncertních akcí a vystupování v Polsku, na Slovensku a v Česku. V diskografii jsou doložena CD Chcete byť (2004) a Road to... (2009); v roce 2010 zveřejňovala také jednotlivé skladby. Awariat Nato je uvedena v programu Punk Islandu V v červenci 2006. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "diskografie": [
     {
       "title": "Chcete byť",
@@ -74,6 +74,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Archiv koncertů PUNKGEN dokládá koncertní činnost kapely na Slovensku v roce 2006, mimo festivalový program."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -141,7 +150,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2006_PG"
       ]
     },
     "/diskografie": {
@@ -161,7 +171,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2006_PG"
       ]
     },
     "/diskografie/0": {
@@ -424,6 +435,38 @@
     },
     "/rok-do": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
       "source_ids": []
     }
   },
