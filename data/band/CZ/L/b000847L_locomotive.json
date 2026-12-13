@@ -1,0 +1,316 @@
+{
+  "id": "b000847L",
+  "name": "Locomotive",
+  "genres": [
+    "death metal",
+    "thrash metal",
+    "hardcore",
+    "metalcore"
+  ],
+  "country": "CZ",
+  "city": "Český Krumlov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/locomotive1",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká metalová kapela z Českého Krumlova, založená v roce 1995 na troskách deathmetalové skupiny Extraxe. Kombinuje death metal, thrash, hardcore a metalcore. Během své existence vydala několik alb a EP, účastnila se tribute a kompilačních nahrávek a v roce 2006 vydala DVD Live in Bratislava. Album Malleus Carnalis vyšlo v roce 2009; kapela koncertovala také po boku významných zahraničních metalových a hardcoreových skupin. Vystoupila na Fulnekfestu 2010.",
+  "rok-od": 1995,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1996,
+      "nazev": "Demo",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Promo",
+      "nosic": "promo"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Live in Bratislava",
+      "nosic": "DVD"
+    },
+    {
+      "rok": 2009,
+      "nazev": "Malleus Carnalis",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Locomotive – profil a historie",
+      "publisher": "Czech Death Fest",
+      "url": "https://arch.czechdeathfest.cz/archiv13/cs/k-locomotive.php",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Uvádí vznik na troskách Extraxe v Českém Krumlově, styl, diskografii a koncertní historii."
+    },
+    {
+      "id": "S2",
+      "title": "Locomotive – profil a diskografie",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/bands/Locomotive/12116",
+      "accessed_at": "2026-12-13",
+      "type": "metal_band_database",
+      "notes": "Uvádí Český Krumlov, vznik 1995, death/thrash metal a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Locomotive – oficiální profil",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/locomotive1",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Potvrzuje vznik 1995 v Českém Krumlově, žánry a vybraná vydání."
+    },
+    {
+      "id": "S4",
+      "title": "Fulnekfest 2010 – program",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/3932/fulnekfest-2010-info",
+      "accessed_at": "2026-12-13",
+      "type": "festival_program",
+      "notes": "Uvádí Locomotive mezi účinkujícími 14.–15. 5. 2010 ve Fulneku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
