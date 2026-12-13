@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková kapela z Nových Zámků, založená v červnu 2005. PUNKGEN ji uvádí 26. 9. 2008 v Ostravě/Tančírně s Degradací a Kohoutem plaší smrt.",
+  "description": "Slovenská punkrocková kapela z Nových Zámků, založená v červnu 2005. PUNKGEN ji uvádí 26. 9. 2008 v Ostravě/Tančírně s Degradací a Kohoutem plaší smrt. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "rok-od": 2005,
   "rok-do": null,
   "prvni koncert": null,
@@ -37,6 +37,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí 26. 9. 2008 Ostrava/Tančírna: Slobodná Európa, Degradace, Kohout plaší smrt, Prikázaný smer."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -97,7 +106,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -128,7 +138,9 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "PI2006_PG"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -183,6 +195,38 @@
       "source_ids": []
     },
     "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
       "verified": true,
       "source_ids": []
     }
