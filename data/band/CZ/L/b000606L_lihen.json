@@ -1,0 +1,163 @@
+{
+  "id": "b000606L",
+  "name": "Líheň",
+  "genres": [
+    "folk rock",
+    "folk",
+    "alko-folk"
+  ],
+  "country": "CZ",
+  "city": "Frýdek-Místek",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pětičlenná frýdecko-místecká folkrocková skupina založená přibližně v roce 2007 zpěvákem Ondřejem Turoněm. Sama svůj styl označovala jako alko-folk; její texty se tematicky točily kolem alkoholu a každodenního života. Původně vystupovala jako akustické trio se dvěma kytarami a houslemi, později se rozšířila do pětičlenné sestavy. Kapela se zapojila do soutěže Radegast Líheň 2009 a opakovaně vystupovala na Sweetsen festu, kde podle zpěváka odehrála svůj první koncert již po měsíci existence.",
+  "rok-od": 2007,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Líheň se dostala do Líhně – profil kapely",
+      "publisher": "POLAR",
+      "url": "https://polar.cz/zpravy/frydeckomistecko/frydek-mistek/26400/lihen-se-dostala-do-lihne",
+      "accessed_at": "2026-12-13",
+      "type": "regional_tv_band_profile",
+      "notes": "Uvádí vznik přibližně v roce 2007, zakladatele Ondřeje Turoně, pětičlennou sestavu, alko-folk a počátky jako akustické trio."
+    },
+    {
+      "id": "S2",
+      "title": "Líheň – historie soutěže a účast kapely",
+      "publisher": "Líheň",
+      "url": "https://www.lihen.cz/historie.html",
+      "accessed_at": "2026-12-13",
+      "type": "festival_archive",
+      "notes": "Zachycuje kapelu Líheň v kontextu soutěže Radegast Líheň 2008/2009."
+    },
+    {
+      "id": "S3",
+      "title": "Sweetsen fest 2010 – program a report",
+      "publisher": "POLAR",
+      "url": "https://polar.cz/zpravy/frydeckomistecko/frydek-mistek/4296/letosni--sweetsen-fest-ve-frydkumistku-navstivilo-10-000-navstevniku",
+      "accessed_at": "2026-12-13",
+      "type": "regional_tv_event_report",
+      "notes": "Potvrzuje účast kapely Líheň na Sweetsen festu a uvádí vyjádření zpěváka o jejích začátcích."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
