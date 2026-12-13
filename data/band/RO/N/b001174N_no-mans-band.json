@@ -12,7 +12,7 @@
   "prvni_koncert": null,
   "rok_do": null,
   "urls": {
-    "web": "http://nomansband.go.ro/",
+    "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
@@ -107,14 +107,12 @@
       "source_ids": []
     },
     "/urls": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/urls/web": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls/bandzone": {
       "verified": false,
