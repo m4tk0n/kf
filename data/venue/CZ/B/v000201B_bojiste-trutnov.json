@@ -7,7 +7,7 @@
     "street": "Královédvorská",
     "number": "90"
   },
-  "description": "Festivalový areál na Bojišti v Trutnově, místo konání festivalu Pod Parou 2023 ve dnech 27.–29. 7. 2023.",
+  "description": "Festivalový areál na Bojišti v Trutnově, místo konání festivalu Pod Parou 2023 ve dnech 27.–29. 7. 2023. Areál hostil Fest Pod Parou 2023 ve dnech 27.–29. 7. 2023.",
   "urls": {
     "web": "https://www.podparou.cz/",
     "facebook": "https://www.facebook.com/FestPodParou"
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_archive",
       "notes": "Archiv uvádí festival 27.–29. 7. 2023 v areálu na Bojišti, Královédvorská 90, Trutnov, a celkový line-up včetně Degradace."
+    },
+    {
+      "id": "S2",
+      "title": "Fest Pod Parou 2023 – program a areál",
+      "publisher": "Atlas Česka",
+      "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_reference",
+      "notes": "Potvrzuje konání Festu Pod Parou 27.–29. 7. 2023 v areálu Bojiště v Trutnově."
     }
   ],
   "field_verification": {
@@ -90,7 +99,10 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S2",
+        "S2"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -119,6 +131,54 @@
     "/sources/0/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
   }
 }
