@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí Zatrest na stejných akcích s Degradací."
+    },
+    {
+      "id": "S4",
+      "title": "Cestujúci Punk Island vol. 2 – Banská Bystrica 2027",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/event/cestujuci-punk-island-banska-bystrica-20-02-2027",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Program Banská Bystrica 20. 2. 2027 uvádí Zatrest (CZ)."
     }
   ],
   "field_verification": {
@@ -106,7 +115,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -137,7 +147,9 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S4"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
