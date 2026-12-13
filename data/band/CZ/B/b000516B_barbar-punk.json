@@ -90,6 +90,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_biography_and_contact",
       "notes": "Uvádí sestavu, rok založení 2007, styl punk-folk, historii kapely, web a bookingový e-mail Horsetbloom@seznam."
+    },
+    {
+      "id": "S7",
+      "title": "Barbaři Táhnou Do Sveta – album Barbar Punk",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/barbari-t%C3%A1hnou-do-sveta/1489491874",
+      "accessed_at": "2026-12-13",
+      "type": "album_release",
+      "notes": "Uvádí album Barbar Punk Barbaři Táhnou Do Sveta vydané 25. 11. 2019."
     }
   ],
   "field_verification": {
@@ -272,11 +281,8 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S1",
         "S2",
-        "S3",
-        "S4",
-        "S5"
+        "S7"
       ]
     },
     "/diskografie/0": {
@@ -407,7 +413,8 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/sources/0": {
