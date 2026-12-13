@@ -4,13 +4,13 @@
   "country": "CZ",
   "city": "Uherský Brod",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Luhačovská",
+    "number": "335"
   },
-  "description": "Koncertní prostor v Uherský Brod. Konání akce Mosh & Pogo Tour 2024 – Dobré Místo Újezdec, Uherský Brod na tomto místě je doloženo archivním nebo pořadatelským záznamem. Přesná adresa a další provozní údaje zatím nebyly ověřeny. Dne 23. 5. 2026 zde vystoupily N.V.Ú. a Barbar Punk.",
+  "description": "Dobré Místo Újezdec je kulturní a společenský areál v Újezdci u Uherského Brodu na adrese Luhačovská 335. Prostor kombinuje koncerty, další kulturní akce, gastronomii a venkovní aktivity; areál nabízí pořadatelům pódium, zvuk a světla.",
   "urls": {
     "facebook": null,
-    "web": null
+    "web": "https://dobremistoujezdec.cz/"
   },
   "sources": [
     {
@@ -30,6 +30,24 @@
       "accessed_at": "2026-12-13",
       "type": "municipal_event_listing",
       "notes": "Zdroj dokládá, že Dobré Místo Újezdec hostilo akci N.V.Ú. / Barbar Punk – Dobré místo Újezdec dne 23. 5. 2026."
+    },
+    {
+      "id": "S2",
+      "title": "Dobré Místo Újezdec – oficiální kontakty",
+      "publisher": "Dobré Místo Újezdec",
+      "url": "https://dobremistoujezdec.cz/kontakty",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_website",
+      "notes": "Oficiální kontaktní stránka uvádí adresu Luhačovská 335, 687 34 Uherský Brod a kontakty pro pořadatele a kapely."
+    },
+    {
+      "id": "S3",
+      "title": "Dobré Místo Újezdec – oficiální prezentace areálu",
+      "publisher": "Dobré Místo Újezdec",
+      "url": "https://dobremistoujezdec.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_website",
+      "notes": "Oficiální web popisuje areál jako místo pro kulturní akce a koncerty a uvádí adresu Luhačovská 335."
     }
   ],
   "field_verification": {
@@ -56,41 +74,57 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
       "source_ids": []
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -148,10 +182,8 @@
       ]
     },
     "/sources/1/id": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/sources/1/title": {
       "verified": true,
@@ -187,6 +219,98 @@
       "verified": true,
       "source_ids": [
         "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
