@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská ska kapela založená v roce 1999. Původně se její členové chtěli věnovat punku, po příchodu muzikanta zaměřeného na ska však změnili směr a začali kombinovat ska s rockem, punkem a reggae. V sestavě působili Vlado Konček (kytara a zpěv), Ramon Esteves (basa a zpěv), Rasťo Peteraj (kytara), Juraj Lehuta (bicí), Katka Sapáková (tenor saxofon), Rado Vraník a Braňo Zervan (alt saxofony), Imrich Kamenár (pozoun) a další. Vydala alba sKATASTROFA (2007), TOTO TI ZACHUTÍ (2009) a Ska2tonics (2012), vedle demo nahrávek z let 2003–2006. Na Underground Festu V v Martině vystoupila v červnu 2008.",
+  "description": "Bratislavská ska kapela založená v roce 1999. Původně se její členové chtěli věnovat punku, po příchodu muzikanta zaměřeného na ska však změnili směr a začali kombinovat ska s rockem, punkem a reggae. V sestavě působili Vlado Konček (kytara a zpěv), Ramon Esteves (basa a zpěv), Rasťo Peteraj (kytara), Juraj Lehuta (bicí), Katka Sapáková (tenor saxofon), Rado Vraník a Braňo Zervan (alt saxofony), Imrich Kamenár (pozoun) a další. Vydala alba sKATASTROFA (2007), TOTO TI ZACHUTÍ (2009) a Ska2tonics (2012), vedle demo nahrávek z let 2003–2006. Na Underground Festu V v Martině vystoupila v červnu 2008. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
@@ -103,6 +103,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový článek k Punk Island vol. 5 (21.–22. 7. 2006) uvádí kapelu v seznamu účinkujících."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -188,7 +197,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -426,8 +436,41 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "PI2006_PG"
       ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
