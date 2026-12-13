@@ -1,40 +1,136 @@
 {
   "id": "b000753E",
   "name": "Empty Hall of Fame",
-  "genres": [],
+  "genres": [
+    "hardcore punk",
+    "hardcore",
+    "melodic hardcore"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Olomouc",
   "urls": {
-    "web": null,
-    "bandzone": null,
+    "web": "https://emptyhalloffame.bandcamp.com/",
+    "bandzone": "https://bandzone.cz/emptyhalloffame",
     "facebook": null,
     "spotify": null
   },
-  "description": "Interpret uvedený v programu festivalu Punkáči deťom 2022. Další identifikační údaje nejsou v použitých festivalových zdrojích doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
+  "description": "Olomoucká hardcorepunková kapela Empty Hall of Fame funguje od roku 2006. Hraje ve čtyřčlenné sestavě Karel, Filip, Luke a Tomáš; její tvorbu ovlivnil hardcore 80. a 90. let, DIY etika, lidská a zvířecí práva a antirasistická témata. Kapela koncertovala po Česku i v zahraničí, včetně Brazílie, a vystupovala na festivalech Mighty Sounds a Fluff Fest. Diskografie zahrnuje demo (2006), There Is Always Hope (2008), split s Burning Steps (2010), The Road (2012), Flags Down Hearts Up (2015), Follow Your Leaders, You Small-Minded Czech Racist Bastards (2016), Science Over Religion (2017), Minuty ticha EP (2019), Minuty ticha Live (2020), Sirény a zvony (2023) a Cesty zpátky (2026). Na Punkáči deťom 2022 vystoupila v Trenčíně.",
+  "rok-od": 2006,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2006,
+      "nazev": "Demo",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2008,
+      "nazev": "There Is Always Hope",
+      "nosic": null
+    },
+    {
+      "rok": 2010,
+      "nazev": "Split w. Burning Steps",
+      "nosic": "split"
+    },
+    {
+      "rok": 2012,
+      "nazev": "The Road",
+      "nosic": "7-inch"
+    },
+    {
+      "rok": 2015,
+      "nazev": "Flags Down Hearts Up",
+      "nosic": null
+    },
+    {
+      "rok": 2016,
+      "nazev": "Follow Your Leaders, You Small-Minded Czech Racist Bastards",
+      "nosic": null
+    },
+    {
+      "rok": 2017,
+      "nazev": "Science Over Religion",
+      "nosic": null
+    },
+    {
+      "rok": 2019,
+      "nazev": "Minuty ticha",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2020,
+      "nazev": "Minuty ticha Live (SF Mini Benefit)",
+      "nosic": "live"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Sirény a zvony",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2026,
+      "nazev": "Cesty zpátky",
+      "nosic": "single/EP"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
-      "title": "Punkáči deťom 2022 – festivalový lineup",
-      "publisher": "Inviton / organizátor festivalu",
-      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
-      "accessed_at": "2026-12-12",
-      "type": "official_festival_lineup",
-      "notes": "Interpret je uveden v publikovaném seznamu účinkujících 11. ročníku festivalu Punkáči deťom, 24.–27. 8. 2022 na letišti v Trenčíně."
+      "title": "Empty Hall of Fame – profil a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/emptyhalloffame",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_history",
+      "notes": "Uvádí Olomouc, hardcore punk, vznik v roce 2006, sestavu a diskografii."
     },
     {
       "id": "S2",
-      "title": "Punkáči deťom 2022 – seznam vystupujících",
-      "publisher": "GoOut",
-      "url": "https://goout.net/en/punkaci-detom-2022/ezgrsjf/",
-      "accessed_at": "2026-12-12",
-      "type": "festival_artist_listing",
-      "notes": "Doplňkový festivalový seznam uvádí interpreta mezi vystupujícími ročníku 2022."
+      "title": "Empty Hall of Fame – oficiální Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://emptyhalloffame.bandcamp.com/music",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_discography",
+      "notes": "Uvádí Olomoucký kraj, hardcore punk od roku 2006 a vydání z let 2006–2026."
+    },
+    {
+      "id": "S3",
+      "title": "Empty Hall of Fame – Cesty zpátky",
+      "publisher": "Bandcamp",
+      "url": "https://emptyhalloffame.bandcamp.com/track/cesty-zp-tky",
+      "accessed_at": "2026-12-13",
+      "type": "official_release",
+      "notes": "Potvrzuje vydání Cesty zpátky 20. 8. 2026 a žánry punk/emo/hardcore."
+    },
+    {
+      "id": "S4",
+      "title": "Empty Hall of Fame – Sirény a zvony",
+      "publisher": "Bandcamp",
+      "url": "https://emptyhalloffame.bandcamp.com/album/sir-ny-a-zvony",
+      "accessed_at": "2026-12-13",
+      "type": "official_release",
+      "notes": "Potvrzuje vydání EP Sirény a zvony 10. 8. 2023."
+    },
+    {
+      "id": "S5",
+      "title": "Empty Hall of Fame 20 let",
+      "publisher": "Czechcore",
+      "url": "https://www.czechcore.cz/Empty-Hall-of-Fame-20-let-P7046270.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_anniversary_profile",
+      "notes": "Článek uvádí 20 let existence, historii, tři stálé členy a mezinárodní koncertní činnost."
+    },
+    {
+      "id": "S6",
+      "title": "Punkáči deťom 2022 – oficiální lineup",
+      "publisher": "Inviton",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Uvádí Empty Hall of Fame mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
     }
   ],
   "field_verification": {
@@ -46,36 +142,78 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -94,23 +232,48 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -119,6 +282,369 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     }
   }
 }
