@@ -1,0 +1,151 @@
+{
+  "id": "b001181F",
+  "name": "Frontális Ütközés",
+  "country": "SK",
+  "city": "Kráľovský Chlmec",
+  "genres": [
+    "punk rock"
+  ],
+  "rok_od": null,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": "https://frontalisutkozes.fw.hu/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela z Kráľovského Chlmce na Slovensku. Městský časopis Királyhelmeci NÉZetek ji v roce 2006 označuje za místní kapelu; její členové organizovali koncerty v Kráľovském Chlmci a pozvali tam také skupinu Konflikt. Dobový program Punk Islandu 2005 ji uvádí s označením „(H)“, které může souviset s maďarskojazyčnou identitou či scénou, ale neodpovídá doloženému místu původu na Slovensku. Rok vzniku, sestava a diskografie zatím nejsou z dostupných zdrojů ověřeny.",
+  "diskografie": [],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "KONFLIKT – koncertní report a rozhovor",
+      "publisher": "Királyhelmeci NÉZetek / město Kráľovský Chlmec",
+      "url": "https://www.kralovskychlmec.org/modules/file_storage/download.php?file=41334b34%7C6&inline=1#page=4",
+      "accessed_at": "2026-12-13",
+      "type": "local_press_article",
+      "notes": "Městský časopis z roku 2006 označuje Frontális Ütközés za místní kapelu v Kráľovském Chlmci; její členové pozvali Konflikt do města. Dokládá místní původ na území Slovenska."
+    },
+    {
+      "id": "S2",
+      "title": "Frontális Ütközés – koncertní oznámení",
+      "publisher": "Új Szó",
+      "url": "https://ujszo.com/regio/ajanlo-358",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Oznámení z května 2005 označuje Frontális Ütközés za punkovou kapelu vystupující v Királyhelmeci (Kráľovský Chlmec)."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island – 2005 festival programme",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=525",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program uvádí Frontális Ütközés (H) v pátečním line-upu Punk Islandu 22. 7. 2005. Označení H je v rozporu s místním původem doloženým městským časopisem; může odkazovat na maďarskojazyčnou scénu, nikoli místo vzniku."
+    },
+    {
+      "id": "S4",
+      "title": "Frontális Ütközés – dobový odkaz kapely",
+      "publisher": "Punk Portál",
+      "url": "https://frontalisutkozes.fw.hu/",
+      "accessed_at": "2026-12-13",
+      "type": "archived_band_link",
+      "notes": "Punk Portál eviduje historický odkaz kapely; původní web již není dostupný."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok_od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
