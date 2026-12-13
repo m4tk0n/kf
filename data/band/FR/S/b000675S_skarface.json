@@ -1,31 +1,123 @@
 {
   "id": "b000675S",
   "name": "Skarface",
-  "genres": [],
+  "genres": [
+    "ska",
+    "ska punk",
+    "punk rock"
+  ],
   "country": "FR",
-  "city": null,
+  "city": "Paris",
   "urls": {
-    "web": null,
+    "web": "https://www.skarface.com/",
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2009. Další identifikační údaje nejsou z použitého festivalového přehledu doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
+  "description": "Francouzská ska kapela z Paříže, založená v roce 1991. Vychází z jamajského ska, britského punku a tradice 2 Tone; její členové se hlásí k antirasistickému postoji SHARP. Během dlouhé kariéry odehrála tisíce koncertů v Evropě i mimo ni a vydala řadu alb. Mezi doložené nahrávky patří Cheap Pounk Skaa! (1992), Hold Up in Skacity! (1993), Live, Panic & Chaos (1994), Sex, Scooters and R'N'R (1995), Skankuat Nec Mergitur (1996), Skuck Off! (1997), Full Fool Rules! (1998), Best & Next (1999), Last Music Warriors (2000), Merci (2002), Mythic Enemy No. 1 (2003) a Longlife Legendary Bastards (2008). Na Festu Pod Parou 2009 vystoupila v Moravské Třebové.",
+  "rok-od": 1991,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1992,
+      "nazev": "Cheap Pounk Skaa!",
+      "nosic": null
+    },
+    {
+      "rok": 1993,
+      "nazev": "Hold Up in Skacity!",
+      "nosic": null
+    },
+    {
+      "rok": 1994,
+      "nazev": "Live, Panic & Chaos",
+      "nosic": "live"
+    },
+    {
+      "rok": 1995,
+      "nazev": "Sex, Scooters and R'N'R",
+      "nosic": null
+    },
+    {
+      "rok": 1996,
+      "nazev": "Skankuat Nec Mergitur",
+      "nosic": null
+    },
+    {
+      "rok": 1997,
+      "nazev": "Skuck Off!",
+      "nosic": null
+    },
+    {
+      "rok": 1998,
+      "nazev": "Full Fool Rules!",
+      "nosic": null
+    },
+    {
+      "rok": 1999,
+      "nazev": "Best & Next",
+      "nosic": "compilation"
+    },
+    {
+      "rok": 2000,
+      "nazev": "Last Music Warriors",
+      "nosic": null
+    },
+    {
+      "rok": 2002,
+      "nazev": "Merci",
+      "nosic": null
+    },
+    {
+      "rok": 2003,
+      "nazev": "Mythic Enemy No. 1",
+      "nosic": null
+    },
+    {
+      "rok": 2008,
+      "nazev": "Longlife Legendary Bastards",
+      "nosic": null
+    }
+  ],
   "sources": [
     {
       "id": "S1",
+      "title": "Skarface – biografie",
+      "publisher": "AllMusic",
+      "url": "https://www.allmusic.com/artist/skarface-mn0000749498",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí francouzský původ a založení v roce 1991."
+    },
+    {
+      "id": "S2",
+      "title": "Skarface – dobový profil a historie",
+      "publisher": "iDNES.cz",
+      "url": "https://www.idnes.cz/kultura/hudba/100-ska-v-podani-francouzskych-skarface.A_991202_153644_hudba_cfa",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_press_profile",
+      "notes": "Článek z roku 1999 uvádí francouzský původ, vznik v květnu 1991, ska styl a ranou diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Skarface – biografie a diskografie",
+      "publisher": "Muzikum",
+      "url": "https://muzikum.eu/en/skarface/biography",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_and_discography",
+      "notes": "Uvádí Paříž, rok 1991, ska a diskografii."
+    },
+    {
+      "id": "S4",
       "title": "Fest Pod Parou 2009 – lineup",
       "publisher": "Festivaly.eu",
       "url": "https://festivaly.eu/fest-pod-parou-2009",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 20.–22. 8. 2009 v areálu Na Liščí stezce, Moravská Třebová."
+      "notes": "Uvádí Skarface mezi účinkujícími ročníku 20.–22. 8. 2009."
     }
   ],
   "field_verification": {
@@ -36,40 +128,74 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -84,18 +210,31 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/bandzone": {
       "verified": false,
@@ -108,6 +247,330 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/11/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
   }
 }
