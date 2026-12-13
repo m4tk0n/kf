@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punk-folková kapela z Brna, založená 2. 11. 2007 Horstem (Horset) a Mamutem. Její zvuk kombinuje punkrock s irskou píšťalou, dudami, mandolínou a středověkými motivy; členové vystupují v barbarských kostýmech. První koncert odehrála 19. 9. 2009 na Barbarfestu. Historické zdroje uvádějí členy Horset (zpěv, píšťala), Mamut (kytara), Navrtal (baskytara) a Piramida (bicí); sestava se v průběhu let měnila. Vydala demo Juch! (2009), album Vždycky budeme někomu vadit (2010/2011) a Barbaři táhnou do světa! (2019).",
+  "description": "Česká punk-folková kapela z Brna, založená 2. 11. 2007 Horstem (Horset) a Mamutem. Její zvuk kombinuje punkrock s irskou píšťalou, dudami, mandolínou a středověkými motivy; členové vystupují v barbarských kostýmech. První koncert odehrála 19. 9. 2009 na Barbarfestu. Historické zdroje uvádějí členy Horset (zpěv, píšťala), Mamut (kytara), Navrtal (baskytara) a Piramida (bicí); sestava se v průběhu let měnila. Vydala demo Juch! (2009), album Vždycky budeme někomu vadit (2010/2011) a Barbaři táhnou do světa! (2019). Dne 23. 5. 2026 vystoupila v Dobré Místo Újezdec společně s druhou kapelou programu N.V.Ú. / Barbar Punk.",
   "rok-od": 2007,
   "rok-do": null,
   "prvni koncert": "2009-09-19",
@@ -99,6 +99,15 @@
       "accessed_at": "2026-12-13",
       "type": "album_release",
       "notes": "Uvádí album Barbar Punk Barbaři Táhnou Do Sveta vydané 25. 11. 2019."
+    },
+    {
+      "id": "S8",
+      "title": "N.V.Ú. & Barbar Punk",
+      "publisher": "Co je v Brodě – informační a turistický portál města Uherský Brod",
+      "url": "https://www.cojevbrode.cz/akce/n-v-u-barbar-punk",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_event_listing",
+      "notes": "Městský informační portál uvádí účast kapely Barbar Punk na koncertě 23. 5. 2026 v Dobré Místo Újezdec, začátek ve 20:00."
     }
   ],
   "field_verification": {
@@ -229,7 +238,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S8"
       ]
     },
     "/rok-od": {
@@ -414,7 +424,8 @@
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "S8"
       ]
     },
     "/sources/0": {
@@ -880,6 +891,54 @@
     "/sources/6/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/7": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/id": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/title": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/url": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/type": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/sources/7/notes": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
     }
   }
 }
