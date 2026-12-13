@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Interpret uvedený v archivním programu festivalu Punkáči deťom 2025. Země původu je převzata z označení v programu, pokud je uvedena; město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny.",
+  "description": "Interpret uvedený v archivním programu festivalu Punkáči deťom 2025. Země původu je převzata z označení v programu, pokud je uvedena; město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -26,6 +26,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_archive",
       "notes": "Archiv uvádí termín 28.–30. 8. 2025, Kemping Rybníky Opatovce a kompletní line-up i denní program. Degradace vystoupila 30. 8. 2025 v čase 20:00–20:40 na United Stage; v programu jsou uvedeni i další interpreti všech tří festivalových dnů."
+    },
+    {
+      "id": "S2",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Finální festivalový archiv uvádí účast Dukla Vozovna na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
     }
   ],
   "field_verification": {
@@ -76,7 +85,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -105,7 +115,10 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -134,6 +147,54 @@
     "/sources/0/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
   }
 }
