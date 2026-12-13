@@ -65,6 +65,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_band_profile",
       "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "S64",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový festivalový přehled uvádí Grobiani v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008."
     }
   ],
   "field_verification": {
@@ -75,7 +84,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S64"
       ]
     },
     "/genres": {
@@ -158,7 +168,8 @@
         "S61",
         "S62",
         "S63",
-        "S5"
+        "S5",
+        "S64"
       ]
     },
     "/urls/web": {
