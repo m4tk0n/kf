@@ -1,0 +1,135 @@
+{
+  "id": "b000992K",
+  "name": "Klika vod hajzlu",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Blansko",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/_115168",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Tříčlenná pseudo-teen punková kapela z Blanska. Vystoupila na Kostlivec festu v Kostelci nad Orlicí 23. 5. 2026; koncertní archiv P.U.M. ji uvádí mezi účinkujícími.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S2",
+      "title": "P.U.M. – koncertní archiv 2026",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pum?at=gig&gy=2026",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv koncertů P.U.M. uvádí kompletní line-up Kostlivec festu v Kostelci nad Orlicí 23. 5. 2026."
+    },
+    {
+      "id": "S4",
+      "title": "Klika vod hajzlu – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/_115168?at=dashboard",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil potvrzuje Blansko a punkové zařazení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  }
+}
