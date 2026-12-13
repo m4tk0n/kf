@@ -88,6 +88,12 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 - ProjektPunk.cz zařazuje název Šílená komtesa do oddílu Rock a folk. Knižní PDF autora Ladislava Ašenbrenera (2021) má 1823 stran; oddíl Rock a folk začíná na straně 1699. PDF je veřejně nabízeno ke stažení, ale jeho přímé načtení přes dostupný webový nástroj selhalo: https://www.projektpunk.cz/kniha. Autor na stránce uvádí veřejný kontakt troomar@gmail.com. Priorita: získat text hesla a ověřit, zda se vztahuje k rosické kapele.
 - Bandzone současný výpis koncertů kapely neposkytl žádný ověřitelný koncert. Negativní výsledek neprokazuje, že kapela nikdy nehrála.
 
+### Brněnské fanziny 1991 – Malárie #2 a Brněnská vrtule #1
+- PunkGen má naskenované `Malárie #2 / 1991` (32 stran), které obsahuje několik oddílů „Recenze koncert“: https://www.punkgen.sk/ziny.php?issue=281
+- PunkGen má naskenované `Brněnská vrtule #1 / 1991` (28 stran), včetně oddílu „Recenze koncertů“ a „News & infos“: https://www.punkgen.sk/ziny.php?issue=331
+- V textové vrstvě těchto dvou stránek se řetězce „Šílená“ ani „Rosice“ nenacházejí. Stránky jsou však seznamem naskenovaných stran, nikoli OCR celého obsahu. Priorita: ručně prohlédnout stránky koncertních recenzí a zpráv; rok 1991 odpovídá doloženému roku alba `Podřezávání mladejch žil`.
+- Brněnská vrtule #1 uvádí jako autora Richťa; její stránka má komentář Miša Šticha z 25. 5. 2020 s odkazem na web projektu. To je možná cesta k získání skenů ve vyšší kvalitě, ne důkaz koncertu kapely.
+
 ### Hluboká orba – digitalizované fanziny 1993–1999
 - Přes archiv ziny.info jsou dostupné stránky PunkGenu pro čísla Hluboké orby: #1/1993, #3/1994, #5–6/1995, #7/1995, #10–11/1996, #14/1997, #15–16/1998 a #17–18/1999: https://ziny.info/h/hluboka-orba/
 - V textové vrstvě / seznamu obsahu těchto deseti čísel nebyl nalezen řetězec „Šílená“. Stránky však nejsou OCR celých naskenovaných výtisků; negativní výsledek tedy nevylučuje zmínku uvnitř skenů.
