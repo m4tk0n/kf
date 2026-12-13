@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slánská punkrocková skupina vzniklá na přelomu listopadu a prosince 1990 z punk-metalové kapely Dehöt, kterou tvořili spolužáci ze slánského gymnázia. Po odchodu zpěváka Viktora pokračovala trojice Martin Janda (kytara, zpěv), Svatopluk Šváb (baskytara, zpěv) a Pavel Pospíšil (bicí) pod novým názvem. První koncert pod názvem Totální nasazení Punk.cz klade do roku 1991. V září 1991 vzniklo demo Wiktorovy ostatky, v září 1992 demo Dneska má svátek Marie. Kapela zůstala aktivní a postupně vydala řadu studiových i živých nahrávek. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem.",
+  "description": "Slánská punkrocková skupina vzniklá na přelomu listopadu a prosince 1990 z punk-metalové kapely Dehöt, kterou tvořili spolužáci ze slánského gymnázia. Po odchodu zpěváka Viktora pokračovala trojice Martin Janda (kytara, zpěv), Svatopluk Šváb (baskytara, zpěv) a Pavel Pospíšil (bicí) pod novým názvem. První koncert pod názvem Totální nasazení Punk.cz klade do roku 1991. V září 1991 vzniklo demo Wiktorovy ostatky, v září 1992 demo Dneska má svátek Marie. Kapela zůstala aktivní a postupně vydala řadu studiových i živých nahrávek. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. V oficiálním koncertním archivu kapely je uvedeno její vystoupení na Punk Islandu v Dobrohošti v červenci 2003.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": "1991",
@@ -136,6 +136,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu 20.–21. 7. 2007 v Dobrohošti uvádí Totální nasazení mezi účinkujícími."
+    },
+    {
+      "id": "PI2003_TN",
+      "title": "Totální nasazení – official concert archive",
+      "publisher": "Totální nasazení",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální koncertní archiv uvádí 19. 7. 2003 vystoupení Totálního nasazení na open-air punkovém festivalu Punk Island v Dobrohošti (SK); ve stejném záznamu jmenuje Zónu A, N.V.Ú., Davovou psychózu, Horkýže Slíže, Volant a Auroru."
     }
   ],
   "field_verification": {
@@ -210,7 +219,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2007"
+        "PI2007",
+        "PI2003_TN"
       ]
     },
     "/rok-od": {
@@ -253,7 +263,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2007"
+        "PI2007",
+        "PI2003_TN"
       ]
     },
     "/diskografie/0/rok": {
