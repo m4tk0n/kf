@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Rumunský hudební projekt z města Sibiu, který poprvé vystoupil pod názvem Trauma 11. 9. 2001. V roce 2003 se projekt přestěhoval do Cluj-Napoca a přijal název Dance Trauma; následná etapa je evidována samostatně pod ID b001135D, protože pod oběma názvy jsou doložena živá vystoupení. Žánrové zařazení ska-punk je doloženo u navazující formace Dance Trauma; pro původní etapu Trauma zůstává toto zařazení předběžné.",
+  "description": "Rumunský hudební projekt z města Sibiu, který poprvé vystoupil pod názvem Trauma 11. 9. 2001. V roce 2003 se projekt přestěhoval do Cluj-Napoca a přijal název Dance Trauma; následná etapa je evidována samostatně pod ID b001135D, protože pod oběma názvy jsou doložena živá vystoupení. Žánrové zařazení ska-punk je doloženo u navazující formace Dance Trauma; pro původní etapu Trauma zůstává toto zařazení předběžné. V roce 2005 je projekt pod názvem Dance Trauma uveden v programu Punk Islandu IV v Dobrohošti.",
   "rok-od": 2001,
   "rok-do": 2003,
   "prvni koncert": "2001-09-11",
@@ -37,6 +37,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_biography",
       "notes": "Uvádí, že Trauma poprvé vystoupila 11. 9. 2001 v Sibiu a v roce 2003 se po přesunu do Cluj-Napoca přeměnila na Dance Trauma."
+    },
+    {
+      "id": "PI2005_PG",
+      "title": "PUNKGEN – koncerty 2005",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Ročníkový archiv PUNKGEN uvádí Dance Trauma v pátečním programu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Profil Trauma popisuje přechod projektu pod názvem Dance Trauma v roce 2003, takže jde o pozdější název téhož projektu."
     }
   ],
   "field_verification": {
@@ -103,7 +112,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "PI2005_PG"
       ]
     },
     "/rok-od": {
@@ -142,7 +152,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "PI2005_PG"
       ]
     },
     "/sources/0": {
@@ -207,6 +218,38 @@
     },
     "/sources/1/notes": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
