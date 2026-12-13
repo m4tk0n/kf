@@ -1,0 +1,243 @@
+{
+  "id": "e000683N",
+  "name": "N.V.Ú. / S.P.S. / Werglův Pjos – Klub Metro",
+  "datum_od": "2010-04-24",
+  "datum_do": "2010-04-24",
+  "country": "CZ",
+  "city": "Brno",
+  "venue_id": "v000281M",
+  "tour_id": null,
+  "band_ids": [
+    "b000134N",
+    "b000021S",
+    "b000314W"
+  ],
+  "time_start": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bastard Tour 010 – N.V.Ú., S.P.S.",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=10331",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Dobové oznámení uvádí 24. 4. 2010 v Klubu Metro v Brně kapely S.P.S., N.V.Ú. a Werglův Pjos."
+    },
+    {
+      "id": "S2",
+      "title": "Metro Music Bar – kontakt a adresa",
+      "publisher": "Metro Music Bar",
+      "url": "https://www.metromusic.cz/kontakt/",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_profile",
+      "notes": "Oficiální web uvádí Metro Music Bar v Alfa pasáži, Poštovská 6, Brno."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-04-24",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum je doloženo dobovým koncertním oznámením; samotné odehrání není tímto oznámením potvrzeno."
+    }
+  ],
+  "notes": "Dobové oznámení uvádí plánovaný koncert v Klubu Metro; identifikace s dnešním Metro Music Bar v Alfa pasáži vychází z kontinuity názvu a polohy klubu, ale přesné historické označení místa je zachováno v názvu akce. Oznámení samo nepotvrzuje, že se koncert skutečně uskutečnil.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
