@@ -1,0 +1,424 @@
+{
+  "id": "b001167T",
+  "name": "The Eccos",
+  "country": "AT",
+  "city": "Stockerau",
+  "genres": [
+    "ska punk",
+    "punk rock"
+  ],
+  "rok_od": 2002,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": "https://theeccos.com",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rakouská sedmičlenná ska-punková kapela ze Stockerau. Podle dobového profilu ORF začala v roce 2002 jako tradiční punkrocková skupina a postupně do zvuku přidala ska a dechovou sekci. V sestavě uvedené v profilu z roku 2007 byli Miguel (zpěv), Martin (kytara), Kathi (baskytara), Philipp (bicí) a dechová sekce Andi, Patricia a Gustl (trubky). The Eccos jsou uvedeni v programu Punk Islandu V v červenci 2006.",
+  "diskografie": [],
+  "members": [
+    {
+      "name": "Miguel",
+      "role": "zpěv"
+    },
+    {
+      "name": "Martin",
+      "role": "kytara"
+    },
+    {
+      "name": "Kathi",
+      "role": "baskytara"
+    },
+    {
+      "name": "Philipp",
+      "role": "bicí"
+    },
+    {
+      "name": "Andi",
+      "role": "trubka"
+    },
+    {
+      "name": "Patricia",
+      "role": "trubka"
+    },
+    {
+      "name": "Gustl",
+      "role": "trubka"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Eccos – profil a vlastní biografie",
+      "publisher": "FM4 ORF Soundpark",
+      "url": "https://fm4.orf.at/soundpark/t/theeccos/main",
+      "accessed_at": "2026-12-13",
+      "type": "artist_profile",
+      "notes": "Dobový profil uvádí Stockerau, vznik v roce 2002, ska-punkový styl, sedmičlennou sestavu a jména i role členů."
+    },
+    {
+      "id": "S2",
+      "title": "Punk Island V – program a line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program Punk Islandu V v Dobrohošti 21.–22. 7. 2006 uvádí The Eccos v pátečním line-upu."
+    },
+    {
+      "id": "S3",
+      "title": "The Eccos – profil kapely",
+      "publisher": "Mighty Sounds",
+      "url": "https://www.mightysounds.cz/de/kapela/the-eccos/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_artist_profile",
+      "notes": "Označuje The Eccos jako rakouskou ska-punkovou kapelu a popisuje kombinaci punkrocku, offbeatu a dechové sekce."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/4/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/4/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/5/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/5/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/6/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/6/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok_do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
