@@ -13,7 +13,7 @@
     "facebook": "https://www.facebook.com/ZaseklyStroje/",
     "spotify": null
   },
-  "description": "Česká punková kapela z Příbrami, která se na Bandzone žánrově označuje jako thrash-punk. Archiv Plzeňské hudby eviduje její koncerty nejméně od roku 2018, mimo jiné v Nýřanech, Plzni a na společném vystoupení se SPS v říjnu 2023. V březnu 2023 vystoupila jako host SPS v příbramském PB Bowlingu a pokřtila CD Karty nikdy nelžou. Festivalový profil Keltské noci ji rovněž označuje za punkovou kapelu z Příbrami. Rok vzniku, kompletní sestava a první koncert zatím nejsou spolehlivě doloženy.",
+  "description": "Česká punková kapela z Příbrami, která se na Bandzone žánrově označuje jako thrash-punk. Archiv Plzeňské hudby eviduje její koncerty nejméně od roku 2018, mimo jiné v Nýřanech, Plzni a na společném vystoupení se SPS v říjnu 2023. V březnu 2023 vystoupila jako host SPS v příbramském PB Bowlingu a pokřtila CD Karty nikdy nelžou. Festivalový profil Keltské noci ji rovněž označuje za punkovou kapelu z Příbrami. Rok vzniku, kompletní sestava a první koncert zatím nejsou spolehlivě doloženy. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -63,6 +63,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_band_profile",
       "notes": "Festivalový profil označuje Zaseklý Stroje za punkovou kapelu z Příbrami a odkazuje na její Bandzone a Facebook."
+    },
+    {
+      "id": "S5",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Finální festivalový archiv uvádí účast Zaseklý stroje na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
     }
   ],
   "field_verification": {
@@ -148,7 +157,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -207,7 +217,13 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/sources/0": {
       "verified": true,
@@ -336,6 +352,54 @@
     "/sources/3/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
     }
   }
 }
