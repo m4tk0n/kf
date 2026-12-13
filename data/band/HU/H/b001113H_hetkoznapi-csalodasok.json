@@ -104,31 +104,38 @@
   ],
   "field_verification": {
     "/id": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S8",
+        "PI2007_PG",
+        "PI2008_PG"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S8"
       ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S8",
+        "PI2008_PG"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S8"
       ]
     },
     "/urls": {
@@ -155,11 +162,12 @@
       "verified": true,
       "source_ids": [
         "S8",
-        "PI2008_PG",
+        "S2",
+        "S3",
         "PI2007_PG",
         "PI2005_PG",
+        "PI2008_PG",
         "PI2006_PG",
-        "S3",
         "PI2008_PP"
       ]
     },
@@ -191,23 +199,7 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3",
-        "PI2007_PG",
-        "PI2005_PG",
-        "PI2008_PG",
-        "PI2006_PG",
-        "S8",
-        "PI2008_PP"
-      ]
-    },
-    "/genres/0": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "source_ids": []
     },
     "/sources/0": {
       "verified": true,
@@ -430,6 +422,70 @@
       "source_ids": []
     },
     "/sources/6/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/notes": {
       "verified": true,
       "source_ids": []
     }
