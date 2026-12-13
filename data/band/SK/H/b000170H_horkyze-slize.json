@@ -2,7 +2,8 @@
   "id": "b000170H",
   "name": "Horkýže Slíže",
   "genres": [
-    "rock"
+    "punk rock",
+    "punk"
   ],
   "country": "SK",
   "city": "Nitra",
@@ -48,13 +49,13 @@
       "notes": "Koncertní archiv uvádí Horkýže slíže mezi účinkujícími Punk Islandu v Dobrohošti 19. 7. 2003."
     },
     {
-      "id": "PI2003_TOTACI",
-      "title": "Punk Island 2003 – koncertní archiv",
-      "publisher": "Totální nasazení",
-      "url": "https://totaci.cz/koncerty",
+      "id": "S4",
+      "title": "Horkýže Slíže – profil kapely",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=221-Horkyze-slize",
       "accessed_at": "2026-12-13",
-      "type": "concert_archive",
-      "notes": "Koncertní archiv Totálního nasazení uvádí Horkýže Slíže na Punk Islandu v Dobrohošti dne 19. 7. 2003."
+      "type": "band_database_profile",
+      "notes": "Uvádí slovenskou punkovou kapelu z Nitry, aktivní od roku 1992, sestavu a diskografii."
     }
   ],
   "field_verification": {
@@ -152,7 +153,8 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S4"
       ]
     },
     "/country": {
@@ -172,8 +174,7 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3",
-        "PI2003_TOTACI"
+        "S3"
       ]
     },
     "/rok-od": {
@@ -195,7 +196,7 @@
         "S1",
         "S2",
         "S3",
-        "PI2003_TOTACI"
+        "S4"
       ]
     },
     "/id": {
@@ -220,6 +221,70 @@
     },
     "/diskografie": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
