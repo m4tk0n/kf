@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská rock'n'rollová kapela z Bratislavy, založená bratry Jánem a Jakubem Hrčkovými, známými z kapel Kaktus, Ramones Bratislava a Sveťo Korbeľ & Personál. Vznikla na základech jejich akustického projektu Bratia Hrčkovci a navazuje na domácí rokenrolovou tradici. Rytmickou sekci doplnili bubeník Alex Oplt a baskytarista Michal Barč. První stejnojmenné album Parketový lev vyšlo v roce 2020, následovaly singly Neodchádzaj a V meste čiernych vrán (2022) a řada singlů v roce 2024 včetně Žuvačka, Z Mexika, Som mimo, Milosť, Toxická obeť, Zubaté slnko, Už svietia nám a Jedovatá fólia. Na Punkáči deťom 2022 vystoupila v Trenčíně.",
+  "description": "Slovenská rock'n'rollová kapela z Bratislavy, založená bratry Jánem a Jakubem Hrčkovými, známými z kapel Kaktus, Ramones Bratislava a Sveťo Korbeľ & Personál. Vznikla na základech jejich akustického projektu Bratia Hrčkovci a navazuje na domácí rokenrolovou tradici. Rytmickou sekci doplnili bubeník Alex Oplt a baskytarista Michal Barč. První stejnojmenné album Parketový lev vyšlo v roce 2020, následovaly singly Neodchádzaj a V meste čiernych vrán (2022) a řada singlů v roce 2024 včetně Žuvačka, Z Mexika, Som mimo, Milosť, Toxická obeť, Zubaté slnko, Už svietia nám a Jedovatá fólia. Na Punkáči deťom 2022 vystoupila v Trenčíně. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -112,6 +112,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_festival_lineup",
       "notes": "Uvádí Parketový lev mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
+    },
+    {
+      "id": "S5",
+      "title": "Bez Šance Fest XI. – kompletní line-up a rozpis po dnech",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/51843-bez-sance-fest-xi-hospudka-u-pavla-police-nad-metuji",
+      "accessed_at": "2026-12-13",
+      "type": "official_ticketing_event_listing",
+      "notes": "Potvrzuje účast kapely Parketový lev v sobotním programu festivalu 19. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
     }
   ],
   "field_verification": {
@@ -170,7 +179,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -213,7 +223,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/urls/web": {
@@ -537,6 +548,54 @@
         "S2",
         "S3",
         "S4"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
