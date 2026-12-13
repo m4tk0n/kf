@@ -1,0 +1,137 @@
+{
+  "id": "b001016R",
+  "name": "Rizikové pracoviště",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Česká Skalice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/rizikovepracoviste1",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková kapela z České Skalice. Její počátky sahají do roku 2001; první koncert proběhl na podzim 2001 v České Skalici. Vystoupení s !V.V.Ú. na akci Žernovský bajk 8. 6. 2024 uvádí oficiální koncertní archiv !V.V.Ú.",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí účinkující na koncertech v letech 2019–2026, včetně společných vystoupení s Wosa, Prasákovým gaučem, Riot Chaos, Rizikovým pracovištěm, Myšlenkovým pochodem a Skassa Punka."
+    },
+    {
+      "id": "S2",
+      "title": "Rizikové pracoviště – profil a historie kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/rizikovepracoviste1",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí Českou Skalici, punkové zaměření, počátky tvorby v létě 2001 a první koncert na podzim 2001."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
