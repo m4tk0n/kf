@@ -2,7 +2,11 @@
   "id": "b000213O",
   "name": "Odpad",
   "genres": [
-    "punk"
+    "punk",
+    "hardcore punk",
+    "Oi!",
+    "ska",
+    "heavy metal"
   ],
   "country": "SK",
   "city": "Martin",
@@ -12,13 +16,64 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punková kapela z Martina. Oficiální historie uvádí počátky předchůdce Vrakové šrotovisko kolem roku 1993 a vznik kapely Odpad v roce 1995.",
+  "description": "Slovenská punková kapela Odpad z Martina vznikla v roce 1995 z předchozího projektu Vrakové šrotovisko, jehož počátky sahají do roku 1993. První sestavu tvořili Wlasta, Šero, Joky a Ruto. Vydala dema Garážové demo (1995), Odpad (1997) a demo z roku 1999; debut Choďte s tým preč!!! vyšel v roce 2000. Následovaly Vrútočká 12° Demo (2004), album Útok (2005), živé album Live (2006), Viva la Punk Musica (2012) a Ostrov Slobody (2025). Stylově zůstává věrná punku, v jednotlivých obdobích využívala také hardcore, Oi!, ska a metalové prvky. Kapela koncertovala na Slovensku, v Česku, Polsku a Německu; od roku 2022 působí se čtyřčlennou sestavou Wlasta, Rada, Dano a Goldo.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 1995,
+      "nazev": "Garážové demo",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Odpad",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1999,
+      "nazev": "Demo (Núdzový vchod)",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2000,
+      "nazev": "Choďte s tým preč!!!",
+      "nosic": "album"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Vrútočká 12°",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2005,
+      "nazev": "Útok",
+      "nosic": "album"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Live",
+      "nosic": "live album"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Fayn II.",
+      "nosic": "single"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Viva la Punk Musica",
+      "nosic": "album"
+    },
+    {
+      "rok": 2025,
+      "nazev": "Ostrov Slobody",
+      "nosic": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S53",
@@ -73,6 +128,24 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Oficiální web identifikuje Odpad jako punk/metalovou kapelu z Martina. Historie uvádí vznik předchůdce Vrakové šrotovisko kolem roku 1993 a přeměnu na kapelu Odpad v roce 1995; uvádí členy a diskografii."
+    },
+    {
+      "id": "S7",
+      "title": "Odpad – oficiální biografie a diskografie",
+      "publisher": "Odpad",
+      "url": "https://punkodpad.sk/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history_and_discography",
+      "notes": "Oficiální historie uvádí vznik Odpad v roce 1995 z projektu Vrakové šrotovisko, sestavy, hudební vývoj, koncertování a kompletní diskografii 1995–2025."
+    },
+    {
+      "id": "S8",
+      "title": "Odpad – oficiální diskografie",
+      "publisher": "Odpad",
+      "url": "https://punkodpad.sk/?lang=en",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Potvrzuje alba Choďte s tým preč, Vrútočká 12° Demo, Útok, Live, Viva la Punk Musica a Ostrov Slobody."
     }
   ],
   "field_verification": {
@@ -89,19 +162,40 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S78"
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S78"
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S78"
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
       ]
     },
     "/urls": {
@@ -113,13 +207,27 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S78"
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S78"
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
       ]
     },
     "/rok-do": {
@@ -147,9 +255,16 @@
       ]
     },
     "/diskografie": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S53"
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
       ]
     },
     "/sources": {
@@ -160,7 +275,9 @@
         "S75",
         "S76",
         "S77",
-        "S78"
+        "S78",
+        "S7",
+        "S8"
       ]
     },
     "/urls/web": {
@@ -180,6 +297,396 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S53",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S7",
+        "S8"
+      ]
     }
   }
 }
