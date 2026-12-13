@@ -1,0 +1,153 @@
+{
+  "id": "b001040G",
+  "name": "Galanti",
+  "genres": [
+    "hardcore punk",
+    "shoegaze-violence",
+    "dad'a-core"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/galantilepsihosveta",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská hardcore-punková / shoegaze-violence kapela, dříve vystupující jako Galanti lepšího světa. Podle městského profilu vznikla kolem roku 2009. Vystoupila na akci Punx & Summer vol. X v Českém Krumlově 4. 7. 2026 společně se Stopif a dalšími punkovými kapelami.",
+  "rok-od": 2009,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punx & Summer vol. X – line-up",
+      "publisher": "Vikendo.cz",
+      "url": "https://vikendo.cz/events/punx-summer-vol-x",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí Galanti mezi účinkujícími 4. 7. 2026 v Českém Krumlově společně se Stopif, T.D.O., VT Marvin, Šanov 1, Dimenzia X a Do Řady!."
+    },
+    {
+      "id": "S2",
+      "title": "Galanti – profil kapely",
+      "publisher": "Praha 6",
+      "url": "https://praha6.cz/akce/akce_galanti-spots-2026-09-10_79394.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Popisuje Galanti jako českou hardcore-punkovou/shoegaze-violence kapelu z Prahy a Středočeského kraje, vzniklou kolem roku 2009."
+    },
+    {
+      "id": "S3",
+      "title": "Galanti – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/galantilepsihosveta",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Prahu, styl shoegaze-violence, členy a diskografii."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
