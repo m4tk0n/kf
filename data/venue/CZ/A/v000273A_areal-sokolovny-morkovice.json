@@ -1,0 +1,261 @@
+{
+  "id": "v000273A",
+  "name": "Areál sokolovny Morkovice",
+  "country": "CZ",
+  "city": "Morkovice-Slížany",
+  "address": {
+    "street": "Sokolská",
+    "number": "410"
+  },
+  "description": "Festivalový a kulturní areál u sokolovny v Morkovicích-Slížanech. Využití jako místo konání festivalu Máj a Les vol. 13 v květnu 2026 dokládají pořadatelská ticketingová stránka a festivalové přehledy. Jiný archivní zdroj uvádí pro stejnou akci označení Cihelna Morkovice a adresu Nádražní 150; toto označení nebylo nezávisle ztotožněno s areálem sokolovny a zůstává zaznamenáno jako rozpor.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Máj a Les vol 13. – kompletní hlavní line-up",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/65938-maj-a-les-vol-13-areal-sokolovny-morkovice-morkovice-slizany-hannibal-lecter-michajlov-dark-gamballe",
+      "accessed_at": "2026-12-13",
+      "type": "official_ticketing_event_listing",
+      "notes": "Pořadatelská stránka uvádí místo konání Areál sokolovny Morkovice."
+    },
+    {
+      "id": "S2",
+      "title": "Máj a Les 2026 – festivalový archiv",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/maj-a-les-2026",
+      "accessed_at": "2026-12-13",
+      "type": "festival_event_listing",
+      "notes": "Uvádí Areál sokolovny Morkovice, Sokolská 410, Morkovice-Slížany."
+    },
+    {
+      "id": "S3",
+      "title": "Máj a Les vol 13. – akce a line-up",
+      "publisher": "Kdykde.cz",
+      "url": "https://www.kdykde.cz/akce/maj-a-les-vol-13/",
+      "accessed_at": "2026-12-13",
+      "type": "event_aggregator_listing",
+      "notes": "Uvádí Areál sokolovny Morkovice, Sokolská 410, Morkovice-Slížany."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
+  }
+}
