@@ -1,0 +1,491 @@
+{
+  "id": "b001193S",
+  "name": "Sodn Dan",
+  "genres": [
+    "crust punk",
+    "grindcore",
+    "hardcore punk"
+  ],
+  "country": "SI",
+  "city": "Železniki",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovinská crustpunková a grindcoreová kapela ze Železniků. Dobový regionální tisk ji uvádí jako skupinu z tohoto města a dokládá koncertní činnost nejpozději v roce 2001–2002. Vydala split kazetu s Aktivna Propaganda (2001), album Sodn Dan (2002) a split LP s Bolesno Grinje (2003). Zpráva Új Szó o Punk Islandu I v červenci 2002 uvádí Sodn Dan mezi kapelami, jejichž fanoušci tvořili sobotní publikum; článek však výslovně nepotvrzuje odehrané vystoupení, takže spojení s line-upem zůstává pravděpodobnou programovou stopou.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2001,
+      "nazev": "Sodn Dan / Aktivna Propaganda",
+      "nosic": "split kazeta"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Sodn Dan",
+      "nosic": "album"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Bolesno Grinje / Sodn Dan",
+      "nosic": "split LP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sodn Dan – profil slovinské kapely",
+      "publisher": "Baza slovenskih filmov",
+      "url": "https://bsf.si/en/organization/sodn-dan/",
+      "accessed_at": "2026-12-13",
+      "type": "national_film_database_artist_profile",
+      "notes": "Uvádí Sodn Dan jako hudební skupinu ze Železniků ve Slovinsku a eviduje její hudební nahrávky ve filmovém soundtracku."
+    },
+    {
+      "id": "S2",
+      "title": "Koncertní přehled – Sodn dan v Kranji",
+      "publisher": "Gorenjski glas",
+      "url": "https://arhiv.gorenjskiglas.si/digitar/16298754_2002_57_L.pdf#page=23",
+      "accessed_at": "2026-12-13",
+      "type": "regional_press_concert_listing",
+      "notes": "Dobový regionální tisk z července 2002 uvádí Sodn dan (Železniki) v koncertním programu a označuje hudební kontext crust."
+    },
+    {
+      "id": "S3",
+      "title": "Sodn Dan – album a diskografie",
+      "publisher": "Punk 'O' Jama",
+      "url": "https://punkojama.blogspot.com/2009/",
+      "accessed_at": "2026-12-13",
+      "type": "discography_archive",
+      "notes": "Uvádí album Sodn dan z roku 2002, původ kapely v Železnikách ve Slovinsku, grind/hardcore styl a split LP s Bolesno Grinje."
+    },
+    {
+      "id": "S4",
+      "title": "Sodn Dan / Aktivna Propaganda – split tape",
+      "publisher": "Punk 'O' Jama",
+      "url": "https://punkojama.blogspot.com/2021/",
+      "accessed_at": "2026-12-13",
+      "type": "discography_archive",
+      "notes": "Popisuje split kazetu obou slovinských kapel z roku 2001 a žánrové zařazení grindcore/anarcho-punk."
+    },
+    {
+      "id": "S5",
+      "title": "Krawal 2002 – program",
+      "publisher": "KD ROV",
+      "url": "https://www.rov-drustvo.si/2002/07/12/krawal-2002/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program festivalu Krawal 2002 uvádí Sodn Dan mezi vystupujícími kapelami v Železnikách."
+    },
+    {
+      "id": "PI2002_UJSZO",
+      "title": "Kinek kell ma egy sziget? – reportáž z Punk Islandu I",
+      "publisher": "Új Szó",
+      "url": "https://ujszo.com/kultura/kinek-kell-ma-egy-sziget",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Dobová reportáž z 26. 7. 2002 jmenuje Sodn Dan mezi kapelami, jejichž fanoušci byli součástí sobotního publika Punk Islandu I. Nejde o výslovné potvrzení odehraného vystoupení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "PI2002_UJSZO"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "PI2002_UJSZO"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
