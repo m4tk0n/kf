@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká pražská punková kapela Paragraf 219, která vznikla kolem dubna 2004 jako parta přátel inspirovaných koncerty E!E, Krucipüsk a Alkeholu. Sama svůj styl označuje jako alkopunk. V doložené sestavě působili Hanz Piss (zpěv), Milan Péďa (kytara a zpěv), Jirka Marda (kytara), Vláďa Machr (basa) a Jirka Cajk (bicí). Kapela je doložena na Festu Pod Parou 2007 a v dalších klubových koncertech v Praze i mimo ni.",
+  "description": "Česká pražská punková kapela Paragraf 219, která vznikla kolem dubna 2004 jako parta přátel inspirovaných koncerty E!E, Krucipüsk a Alkeholu. Sama svůj styl označuje jako alkopunk. V doložené sestavě působili Hanz Piss (zpěv), Milan Péďa (kytara a zpěv), Jirka Marda (kytara), Vláďa Machr (basa) a Jirka Cajk (bicí). Kapela je doložena na Festu Pod Parou 2007 a v dalších klubových koncertech v Praze i mimo ni. Vystoupil(a) na Festu Pod Parou 2023 v Trutnově dne 29. 7. 2023.",
   "rok-od": 2004,
   "rok-do": null,
   "prvni koncert": null,
@@ -56,6 +56,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Uvádí Paragraf 219 mezi účinkujícími 17.–18. 8. 2007."
+    },
+    {
+      "id": "S5",
+      "title": "Fest Pod Parou 2023 – program 29. 7.",
+      "publisher": "Atlas Česka",
+      "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Paragraf 219 dne 29. 7. 2023 v Trutnově."
     }
   ],
   "field_verification": {
@@ -114,7 +123,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -162,7 +172,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/urls/web": {
@@ -190,6 +201,54 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
     }
   }
 }
