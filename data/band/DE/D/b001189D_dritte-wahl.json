@@ -1,0 +1,497 @@
+{
+  "id": "b001189D",
+  "name": "Dritte Wahl",
+  "country": "DE",
+  "city": "Rostock",
+  "genres": [
+    "Deutschpunk",
+    "punk rock",
+    "political punk",
+    "crossover"
+  ],
+  "rok_od": 1986,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": "https://www.drittewahl.de/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/drittewahl",
+    "spotify": null
+  },
+  "description": "Německá punkrocková kapela z Rostocku, založená v roce 1986. První koncert odehrála v roce 1988; prameny se tedy liší v tom, zda jako rok vzniku uvádějí založení kapely (1986), nebo první vystoupení (1988). V rané sestavě hráli Marko „Busch'n“ Busch (zpěv), Toralf „Holm“ Bornhöft (baskytara), Gunnar Schröder (kytara) a Jörn „Krel“ Schröder (bicí). Po odchodu Bornhöfta v roce 1991 převzal baskytaru Busch'n a kapela pokračovala jako trio. Busch'n zemřel v lednu 2005; kapela pokračovala se Stefanem Ladwigem na baskytaře. Dritte Wahl je doložena na Punk Islandu v Dobrohošti dne 19. 7. 2003.",
+  "diskografie": [
+    {
+      "title": "Fasching in Bonn",
+      "year": 1992,
+      "type": "album"
+    },
+    {
+      "title": "Auge um Auge",
+      "year": 1994,
+      "type": "album"
+    },
+    {
+      "title": "Strahlen",
+      "year": 1996,
+      "type": "album"
+    },
+    {
+      "title": "Halt mich fest",
+      "year": 2001,
+      "type": "album"
+    },
+    {
+      "title": "Tooth for Tooth",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "Gib Acht!",
+      "year": 2005,
+      "type": "album"
+    }
+  ],
+  "members": [
+    {
+      "name": "Marko „Busch'n“ Busch",
+      "role": "zpěv, baskytara (do 2005)"
+    },
+    {
+      "name": "Toralf „Holm“ Bornhöft",
+      "role": "baskytara (do 1991)"
+    },
+    {
+      "name": "Gunnar Schröder",
+      "role": "kytara, zpěv"
+    },
+    {
+      "name": "Jörn „Krel“ Schröder",
+      "role": "bicí"
+    },
+    {
+      "name": "Stefan Ladwig",
+      "role": "baskytara, zpěv (od 2005)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Dritte Wahl – oficiální web a sestava",
+      "publisher": "Dritte Wahl",
+      "url": "https://www.drittewahl.de/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Oficiální web potvrzuje Rostock jako domov kapely a současnou sestavu; navazuje na oficiální diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Dritte Wahl – biografie",
+      "publisher": "WDR Rockpalast",
+      "url": "https://www1.wdr.de/fernsehen/rockpalast/bands/ueber-dritte-wahl-100.html",
+      "accessed_at": "2026-12-13",
+      "type": "music_biography",
+      "notes": "Uvádí vznik v roce 1986, Rostock, ranou sestavu, odchod baskytaristy v roce 1991, pokračování jako trio, úmrtí Busch'n v roce 2005 a příchod Stefana Ladwiga."
+    },
+    {
+      "id": "S3",
+      "title": "Dritte Wahl – discografie a založení",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/a1635236-1d0e-4ff3-b87b-216850cc421d",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí vznik v roce 1988 v Rostocku, punk/punk rock a oficiální diskografii; rok 1988 se vztahuje k prvnímu vystoupení, zatímco WDR uvádí založení v roce 1986."
+    },
+    {
+      "id": "S4",
+      "title": "Dritte Wahl – Punk Island 2003 concert history",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/bands/dritte-wahl?year=2003",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Eviduje Dritte Wahl na Punk Islandu 19. 7. 2003 v Doborgaz/Dobrohošť."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/4/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/4/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
