@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punková kapela, která přijala definitivní název Svoloč koncem roku 2003. Bandzone uvádí alba Běda Vám...! (2005), Denní tisk (2009) a Je mi tě líto Republiko (2011). Kapela vystoupila s Vision Days a Švindlem 19. 1. 2024 v Auto DA FÉ music pub na Kladně. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
+  "description": "Česká punková kapela, která přijala definitivní název Svoloč koncem roku 2003. Bandzone uvádí alba Běda Vám...! (2005), Denní tisk (2009) a Je mi tě líto Republiko (2011). Kapela vystoupila s Vision Days a Švindlem 19. 1. 2024 v Auto DA FÉ music pub na Kladně. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024. Kapela byla uvedena v plánovaném line-upu Bastardfestu vol. VI v Kladně 22. 1. 2022; akce byla zrušena.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
@@ -71,6 +71,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_reference",
       "notes": "Archiv festivalu potvrzuje účast Svoloč na Valníku ve Slaném 16.–17. 8. 2024."
+    },
+    {
+      "id": "S5",
+      "title": "Bastardfest vol. VI – plánovaný, následně zrušený line-up",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/26474-bastardfest-vol-vi",
+      "accessed_at": "2026-12-13",
+      "type": "cancelled_event_reference",
+      "notes": "SMS Ticket uvádí Svoloč mezi plánovanými účinkujícími Bastardfestu vol. VI dne 22. 1. 2022; akce byla zrušena, nejde o doklad odehraného koncertu."
     }
   ],
   "field_verification": {
@@ -133,7 +142,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -225,7 +235,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/sources/3": {
@@ -274,6 +285,54 @@
       "verified": true,
       "source_ids": [
         "S4"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
