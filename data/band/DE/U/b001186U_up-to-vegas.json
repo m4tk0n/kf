@@ -9,9 +9,7 @@
     "rockabilly",
     "punk rock"
   ],
-  "rok_od": null,
   "prvni_koncert": null,
-  "rok_do": null,
   "urls": {
     "web": null,
     "bandzone": null,
@@ -151,10 +149,6 @@
         "S2",
         "S4"
       ]
-    },
-    "/rok_od": {
-      "verified": false,
-      "source_ids": []
     },
     "/prvni_koncert": {
       "verified": false,
@@ -346,10 +340,6 @@
         "S2",
         "S4"
       ]
-    },
-    "/rok_do": {
-      "verified": false,
-      "source_ids": []
     },
     "/sources/0": {
       "verified": true,
@@ -614,6 +604,16 @@
     "/sources/5/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
     }
-  }
+  },
+  "rok-od": null,
+  "rok-do": null
 }
