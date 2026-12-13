@@ -1,0 +1,170 @@
+{
+  "id": "b000860P",
+  "name": "Pressure Wave",
+  "genres": [
+    "hardcore metal",
+    "hardcore"
+  ],
+  "country": "CZ",
+  "city": "Ostrava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/pressurewave",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Ostravská hardcore-metalová kapela Pressure Wave, doložená na Bandzone a v programu Fulnekfestu 2010. Bandzone ji řadí k hardcore metalu a archivuje alespoň živou pracovní verzi skladby Bastard; další záznam zachycuje společné vystoupení se zpěvákem Machety v Opavě. Přesný rok založení, kompletní sestava a diskografie nejsou z dostupných zdrojů spolehlivě doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pressure Wave – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pressurewave",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí ostravský původ a žánr hardcore metal."
+    },
+    {
+      "id": "S2",
+      "title": "Pressure Wave – živý záznam",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pressurewave/video/58219-pressure-wave.html",
+      "accessed_at": "2026-12-13",
+      "type": "live_video_archive",
+      "notes": "Uvádí živé vystoupení a skladbu Bastard; záznam popisuje také hostování zpěváka Machety v Opavě."
+    },
+    {
+      "id": "S3",
+      "title": "Fulnekfest 2010 – program",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/3932/fulnekfest-2010-info",
+      "accessed_at": "2026-12-13",
+      "type": "festival_program",
+      "notes": "Uvádí Pressure Wave mezi účinkujícími 14.–15. 5. 2010 ve Fulneku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
