@@ -1,0 +1,150 @@
+{
+  "id": "b001049T",
+  "name": "The Cool Trick",
+  "genres": [
+    "punk",
+    "punk rock",
+    "rock and roll"
+  ],
+  "country": "NL",
+  "city": "Neede",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Tříčlenná punk'n'rollová kapela z Neede v Nizozemsku, založená v roce 2013. Vystoupila na koncertě v Kutné Hoře 24. 3. 2023 společně s !V.V.Ú., Blank Out, Bez Šance a dalšími kapelami; místní report potvrzuje nizozemský původ.",
+  "rok-od": 2013,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punk rock for Bery – report z koncertu",
+      "publisher": "Svoboda.info",
+      "url": "https://www.svoboda.info/galerie/party/foto_punk-rock-for-bery_v-ceske-1_vzpominka-na-tomase-beranka/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_report",
+      "notes": "Uvádí The Cool Trick jako nizozemskou kapelu na punkrockovém večírku v Kutné Hoře 24. 3. 2023."
+    },
+    {
+      "id": "S2",
+      "title": "The Cool Trick – profil kapely",
+      "publisher": "Gigstarter",
+      "url": "https://www.gigstarter.nl/artists/the-cool-trick",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí Neede, Nizozemsko, punk'n'roll a založení v roce 2013."
+    },
+    {
+      "id": "S3",
+      "title": "The Cool Trick – koncertní historie",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/bands/the-cool-trick",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Potvrzuje koncert v Praze 25. 3. 2023 a punkové žánrové zařazení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
