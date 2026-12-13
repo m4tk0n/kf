@@ -1,0 +1,330 @@
+{
+  "id": "b001173P",
+  "name": "Parasite",
+  "country": "HU",
+  "city": null,
+  "genres": [
+    "punk",
+    "fast punk"
+  ],
+  "rok_od": 2005,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Maďarská punková kapela Parasite, založená v roce 2005. Dostupný retrospektivní zdroj ji charakterizuje jako rychlý punk a uvádí pětičlennou sestavu: Záb (zpěv), Lajos (kytara a zpěv), Sebi (kytara), Zsoca (baskytara) a Zsolti (bicí). Dochovalo se demo z roku 2005 a nahrávka Gyere le Isten z roku 2006, která podle autora retrospektivy nebyla oficiálně vydána a byla zveřejněna až po rozpadu kapely. V lednu 2008 se kapela sama představila na Punk Portálu a podepsala příspěvek jmény Záb, Lajos, Sebi, Zsoca a Zsolti. Parasite je uvedena v sobotním programu Punk Islandu vol. 6 dne 21. 7. 2007.",
+  "diskografie": [
+    {
+      "title": "Demo",
+      "year": 2005,
+      "type": "demo"
+    },
+    {
+      "title": "Gyere le Isten",
+      "year": 2006,
+      "type": "unofficial recording"
+    }
+  ],
+  "members": [
+    {
+      "name": "Záb",
+      "role": "zpěv"
+    },
+    {
+      "name": "Lajos",
+      "role": "kytara, zpěv"
+    },
+    {
+      "name": "Sebi",
+      "role": "kytara"
+    },
+    {
+      "name": "Zsoca",
+      "role": "baskytara"
+    },
+    {
+      "name": "Zsolti",
+      "role": "bicí"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Parasite – Gyere le Isten (2006), retrospektiva",
+      "publisher": "Járványveszély",
+      "url": "https://jarvanyveszely.blogspot.com/2020/02/parasite-gyere-le-isten-2006.html",
+      "accessed_at": "2026-12-13",
+      "type": "discography_and_band_history",
+      "notes": "Uvádí vznik v roce 2005, rychlý punk, pětičlennou sestavu, demo z roku 2005 a nahrávku Gyere le Isten z roku 2006; autor upozorňuje, že druhá nahrávka oficiálně nevyšla."
+    },
+    {
+      "id": "S2",
+      "title": "Parasite – příspěvek kapely a členové",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1437",
+      "accessed_at": "2026-12-13",
+      "type": "band_forum_post",
+      "notes": "Příspěvek z 16. 1. 2008 je podepsán „Parasite zenekar“ a uvádí členy Záb, Lajos, Sebi, Zsoca a Zsolti."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program uvádí Parasite (H) v sobotu 21. 7. 2007 v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok_do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/4/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/4/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
