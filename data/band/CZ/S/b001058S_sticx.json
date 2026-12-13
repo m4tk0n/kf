@@ -1,0 +1,153 @@
+{
+  "id": "b001058S",
+  "name": "SticX",
+  "genres": [
+    "punk",
+    "ska punk"
+  ],
+  "country": "CZ",
+  "city": "Domažlice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/sticx",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Šestičlenná punk-ska kapela z Domažlic, která působí od roku 2006. Její koncertní historie zahrnuje vystoupení s Degradací, Houbou a N.V.Ú. v Domažlicích 25. 10. 2014; další koncerty jsou doloženy už v roce 2010.",
+  "rok-od": 2006,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "N.V.Ú. – koncertní archiv 2010–2014",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=546",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Uvádí koncert N.V.Ú. + Degradace + Houba + Sticx v Domažlicích 25. 10. 2014."
+    },
+    {
+      "id": "S2",
+      "title": "SticX – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/sticx?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí punk-ska zaměření a Domažlice."
+    },
+    {
+      "id": "S3",
+      "title": "SticX – profil a historie kapely",
+      "publisher": "i-klik.cz",
+      "url": "https://i-klik.cz/novinky/divokej-bill-ovladl-uvaly/",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí šestičlennou kapelu z Domažlic a působení od roku 2006."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
