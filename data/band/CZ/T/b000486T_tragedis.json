@@ -1,0 +1,584 @@
+{
+  "id": "b000486T",
+  "name": "Tragedis",
+  "genres": [
+    "punk rock",
+    "folk punk"
+  ],
+  "country": "CZ",
+  "city": "Jindřichův Hradec",
+  "urls": {
+    "web": "https://tragedis.cz/",
+    "bandzone": "https://bandzone.cz/tragedis",
+    "facebook": "https://www.facebook.com/tragedis",
+    "spotify": null
+  },
+  "description": "Česká punkrocková a folkpunková kapela z Lodhéřova u Jindřichova Hradce, založená 4. dubna 2008. Vychází z punk rocku, který obohacuje o akordeon, housle a folkové prvky; sama se označuje jako harmonikový punk-rock. V sestavě působili Vojtěch (zpěv a akustická kytara), Rosťa (kytara), Dan (bicí), Tonda (basa), Vendula (akordeon) a další muzikanti. Vydala alba Za tím si stůj (2013), Nikdy to nevzdám (2017) a Periferie (2023), vedle řady singlů. Na festivalu Punkáči deťom 2022 vystoupila v Trenčíně.",
+  "rok-od": 2008,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "tragedis.punk@gmail.com",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2013,
+      "nazev": "Za tím si stůj",
+      "nosic": "album"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Nikdy to nevzdám",
+      "nosic": "album"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Periferie",
+      "nosic": "album"
+    },
+    {
+      "rok": 2015,
+      "nazev": "Poselství",
+      "nosic": "single"
+    },
+    {
+      "rok": 2019,
+      "nazev": "Cesta",
+      "nosic": "single"
+    },
+    {
+      "rok": 2020,
+      "nazev": "Kapela – tribute to Zavařovací sklenice",
+      "nosic": "single"
+    },
+    {
+      "rok": 2021,
+      "nazev": "Pod okny paneláku",
+      "nosic": "single"
+    },
+    {
+      "rok": 2022,
+      "nazev": "Poštovní známka",
+      "nosic": "single"
+    },
+    {
+      "rok": 2023,
+      "nazev": "15 y.o.",
+      "nosic": "single/EP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tragedis – oficiální web a historie",
+      "publisher": "Tragedis",
+      "url": "https://tragedis.cz/v2/modules/all/all.php",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website_and_history",
+      "notes": "Uvádí Jindřichův Hradec, folk-punkové zaměření, více než 15 let činnosti a aktuální koncerty."
+    },
+    {
+      "id": "S2",
+      "title": "Punkrocková kapela TRAGEDIS",
+      "publisher": "Obec Lodhéřov",
+      "url": "https://www.lodherov.cz/zivot-v-obci/spolky-a-sdruzeni/punkrockova-kapela-tragedis/",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_band_profile",
+      "notes": "Uvádí vznik 4. 4. 2008 v Lodhéřově, historii, sestavu, diskografii a koncertní činnost."
+    },
+    {
+      "id": "S3",
+      "title": "Tragedis – profil a diskografie",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/tragedis/",
+      "accessed_at": "2026-12-13",
+      "type": "band_database_profile",
+      "notes": "Uvádí Česko, rok vzniku 2008, Jindřichův Hradec a punk rock."
+    },
+    {
+      "id": "S4",
+      "title": "Tragedis – profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/tragedis?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí folk-punk/punk-rock, Jindřichův Hradec, členy, kontakty a vydání z let 2013–2023."
+    },
+    {
+      "id": "S5",
+      "title": "Tragedis – diskografie",
+      "publisher": "Stagezone",
+      "url": "https://www.stagezone.cz/sk/kapely/tragedis",
+      "accessed_at": "2026-12-13",
+      "type": "band_discography",
+      "notes": "Uvádí alba Za tím si stůj (2013), Nikdy to nevzdám (2017), Periferie (2023) a singly 2019–2023."
+    },
+    {
+      "id": "S6",
+      "title": "Punkáči deťom 2022 – oficiální lineup",
+      "publisher": "Inviton",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Uvádí Tragedis mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    }
+  }
+}
