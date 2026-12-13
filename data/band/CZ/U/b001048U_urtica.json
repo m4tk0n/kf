@@ -1,0 +1,132 @@
+{
+  "id": "b001048U",
+  "name": "Urtica",
+  "genres": [
+    "hardcore punk",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská hardcore-punková kapela. Její sestavu tvoří Barča Korandová, Idžis Fidžis Didžis, Lukáš Ježek a Viliam Karoli. Vystoupila s P.U.M. na koncertě v pražském Vagonu 2. 11. 2022, jak uvádí oficiální koncertní archiv !V.V.Ú.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. dokládá koncerty s DMK a Undankbar v Lounách 14. 2. 2026, Pavilonem 9 ve Slatiňanech 20. 7. 2024, Bloody Mary a RV4 v Mladé Boleslavi 10. 6. 2023, The Cool Trick v Kutné Hoře 24. 3. 2023, Urticou v Praze 2. 11. 2022, Gun Dreams v Praze 26. 10. 2023, Bandou v Českých Budějovicích 7. 4. 2023 a SBK v Praze 31. 1. 2026."
+    },
+    {
+      "id": "S2",
+      "title": "Urtica – profil kapely",
+      "publisher": "Czech Blade",
+      "url": "https://czechblade.cz/freshbloodprofily/urtica-399/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí hardcore/punk, Prahu a sestavu kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
