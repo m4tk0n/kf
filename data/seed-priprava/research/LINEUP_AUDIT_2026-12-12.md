@@ -1025,3 +1025,9 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - U existujícího eventu `e000245K` zůstává sedm profilů účinkujících: Konflikt, N.V.Ú., Načo Názov, Degradace, The Minority, Vysoké Napětí a Hrubý domáci produkt.
 - Doplněny reference na akci do profilů účinkujících, které ji dosud neměly, a do historie venue KD Klobučan (`v000085K`).
 - Rozpor v lineupových zdrojích zůstává: Darkzin uvádí The Minority, Festivaly.eu Hrubý domáci produkt; SMS/official archive potvrzuje The Minority, zatímco event zachovává obě doložené varianty.
+
+
+### Bastardfest vol. VI – plánovaná, následně zrušená akce
+- `e000697B` Bastardfest vol. VI, U Meisnerů / Restaurace Baráčnický Dům, Kladno, původně 22. 1. 2022 od 11:00. Event je vytvořen se stavem `cancelled`; není vykazován jako odehraný koncert.
+- SMS Ticket uvádí deset plánovaných kapel: Totální nasazení, Malomocnost Prázdnoty, Vision Days, Tragedis, N.V.Ú., The Fialky, P.U.M., RV-4, Svoloč a Reckless. Festivaly.eu uvádí osm jmen; SMS Ticket obsahuje navíc RV4 a Svoloč.
+- Vznikl profil venue `v000282R` s adresou M. Horákové 403, Kladno. Všechny plánované kapely mají existující profily a byly propojeny s událostí; v jejich profilech je výslovně uvedeno, že akce byla zrušena.
