@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Polská kapela z Jelení Góry, působící od roku 1994. Její hudba kombinuje punk rock, reggae, ska a folk; skupina se dlouhodobě hlásí k městu Jelenia Góra a Krkonoším. Vydala řadu alb včetně Z tarczą lub na tarczy (2001), Uprzedzenia (2003), společného projektu Crazy Bros s českou Houbou (2004), Reklamy na niebie (2008), Droga (2011), Rozpaczliwie wolny – Piosenki Edwarda Stachury (2013), Raj (2016) a Świat nie jest gotowy na Polskę (2025). Na Sloboda Festu v Banské Bystrici vystoupila 28. května 2016.",
+  "description": "Polská kapela z Jelení Góry, působící od roku 1994. Její hudba kombinuje punk rock, reggae, ska a folk; skupina se dlouhodobě hlásí k městu Jelenia Góra a Krkonoším. Vydala řadu alb včetně Z tarczą lub na tarczy (2001), Uprzedzenia (2003), společného projektu Crazy Bros s českou Houbou (2004), Reklamy na niebie (2008), Droga (2011), Rozpaczliwie wolny – Piosenki Edwarda Stachury (2013), Raj (2016) a Świat nie jest gotowy na Polskę (2025). Na Sloboda Festu v Banské Bystrici vystoupila 28. května 2016. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
   "rok-od": 1994,
   "rok-do": null,
   "prvni koncert": null,
@@ -117,6 +117,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Plakát Sloboda Festu 28. 5. 2016 uvádí Leniwiec."
+    },
+    {
+      "id": "S7",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Finální festivalový archiv uvádí účast Leniwiec na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
     }
   ],
   "field_verification": {
@@ -187,7 +196,8 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
@@ -243,7 +253,8 @@
         "S3",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/urls/web": {
@@ -531,6 +542,54 @@
         "S4",
         "S5",
         "S6"
+      ]
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    "/sources/6/notes": {
+      "verified": true,
+      "source_ids": [
+        "S7"
       ]
     }
   }
