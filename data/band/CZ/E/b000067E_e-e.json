@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Příbramská punkrocková kapela založená koncem roku 1987. Vznik místní punkové party výrazně ovlivnilo vystupování novovlnné skupiny Bon Pari. Koncertní premiéra proběhla v lednu 1988 v příbramské hospodě U Podařilů. V dobových vzpomínkách členové zdůrazňovali, že se považují spíše za partu než za klasickou kapelu. V červenci 2004 vystoupila na Punk Islandu vol. 3 v Dobrohošti, což potvrzuje dobová festivalová reportáž.",
+  "description": "Příbramská punkrocková kapela založená koncem roku 1987. Vznik místní punkové party výrazně ovlivnilo vystupování novovlnné skupiny Bon Pari. Koncertní premiéra proběhla v lednu 1988 v příbramské hospodě U Podařilů. V dobových vzpomínkách členové zdůrazňovali, že se považují spíše za partu než za klasickou kapelu. V červenci 2004 vystoupila na Punk Islandu vol. 3 v Dobrohošti, což potvrzuje dobová festivalová reportáž. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": "1988-01",
@@ -56,6 +56,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_report",
       "notes": "Dobová reportáž z Punk Islandu vol. 3 v Dobrohošti (16.–17. 7. 2004) uvádí vystoupení E!E. Identita odpovídá příbramské punkové kapele E!E."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -118,7 +127,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S4"
+        "S4",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -167,7 +177,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2006_PG"
       ]
     },
     "/field_verification": {
@@ -203,6 +214,38 @@
       "source_ids": []
     },
     "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
       "verified": true,
       "source_ids": []
     }
