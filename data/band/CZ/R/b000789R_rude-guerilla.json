@@ -1,0 +1,201 @@
+{
+  "id": "b000789R",
+  "name": "Rude Guerilla",
+  "genres": [
+    "punk",
+    "street punk",
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/rudeguerilla",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punková a streetpunková kapela Rude Guerilla vznikla v roce 2000 přejmenováním sestavy, jejíž základy sahaly do roku 1997, kdy část muzikantů hrála pod názvem Sranci Jehovovi. Ranou sestavu tvořili Pavel Houška (zpěv), Jiří Koutný (basa), Jiří Baloun a Jan Neumann (kytary) a Standa Helige (bicí). Kapela vydala album Děti města (2002) a čtyřpísňové promo (2005); její hudba kombinovala melodický street punk s prvky hardcore punku. Na Punkovém Reji č. 3 v prosinci 2004 je uvedena v koncertním programu.",
+  "rok-od": 2000,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2002,
+      "nazev": "Děti města",
+      "nosic": null
+    },
+    {
+      "rok": 2005,
+      "nazev": "Promo",
+      "nosic": "promo"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Rude Guerilla – profil a historie kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/rudeguerilla",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí pražský původ, ranou sestavu, vznik předchůdce Sranci Jehovovi v roce 1997 a přechod k názvu Rude Guerilla v roce 2000; popisuje album Děti města (2002) a promo (2005)."
+    },
+    {
+      "id": "S2",
+      "title": "Punkový Rej č. 3 – oznámení programu",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/911/old",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Dobové oznámení uvádí Rude Guerilla v line-upu 11. 12. 2004 ve Vagonu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
