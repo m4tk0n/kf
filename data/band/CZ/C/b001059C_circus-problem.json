@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká sedmičlenná kapela kombinující ska rytmy, balkánskou dechovku, smyčce, šansonový zpěv a world music. Vznikla v roce 2012 kolem frontmana Jiřího Čevely. Vystoupila na Punkplugged Acoustic Festivalu v Újezdě u Přelouče v červnu 2025 společně s N.V.Ú. a dalšími punkovými kapelami.",
+  "description": "Česká sedmičlenná kapela kombinující ska rytmy, balkánskou dechovku, smyčce, šansonový zpěv a world music. Vznikla v roce 2012 kolem frontmana Jiřího Čevely. Vystoupila na Punkplugged Acoustic Festivalu v Újezdě u Přelouče v červnu 2025 společně s N.V.Ú. a dalšími punkovými kapelami. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
   "rok-od": 2012,
   "rok-do": null,
   "prvni koncert": null,
@@ -49,6 +49,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_profile_and_history",
       "notes": "Uvádí vznik v roce 2012 a žánry Balkan Folkpunk."
+    },
+    {
+      "id": "S4",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Finální festivalový archiv uvádí účast Circus Problem na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
     }
   ],
   "field_verification": {
@@ -110,7 +119,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -144,7 +154,56 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
