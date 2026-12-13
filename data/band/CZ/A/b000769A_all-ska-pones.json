@@ -1,0 +1,185 @@
+{
+  "id": "b000769A",
+  "name": "All Ska Pone's",
+  "genres": [
+    "ska",
+    "reggae"
+  ],
+  "country": "CZ",
+  "city": "Karviná",
+  "urls": {
+    "web": "http://www.allskapones.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká ska-reggae kapela z Karviné. Dobové a koncertní zdroje ji uvádějí jako místní karvinskou ska formaci; vystupovala na klubových koncertech v Českém Těšíně, Karviné a na festivalech v Česku. V roce 2006 byla uvedena v programu festivalu Detonator 7 ve Frýdku-Místku. Dostupné prameny zatím neumožňují spolehlivě určit rok založení, kompletní sestavu ani diskografii.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Allskapone's – odkaz na oficiální stránky",
+      "publisher": "Odkazy Seznam.cz",
+      "url": "https://odkazy.seznam.cz/Kultura-a-umeni/Hudba/Hudebni-skupiny-a-interpreti/Stranky-skupin-hrajicich-ska/",
+      "accessed_at": "2026-12-13",
+      "type": "band_directory",
+      "notes": "Adresář označuje Allskapone's jako karvinskou ska kapelu a odkazuje na její web."
+    },
+    {
+      "id": "S2",
+      "title": "UNDERGROUND vol. 11 – program",
+      "publisher": "Bandzone / pořadatel Underground Fest",
+      "url": "https://bandzone.cz/fan/undergroundfest?at=blog",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Pozvánka pořadatele uvádí Allskapone's jako ska/reggae kapelu z Karviné."
+    },
+    {
+      "id": "S3",
+      "title": "Va Taip Vat (LT), AllSKApone's, Rhizom",
+      "publisher": "Xichty.cz",
+      "url": "https://xichty.cz/en/reports/va-taip-vat-lt-allskapone-s-rhizom",
+      "accessed_at": "2026-12-13",
+      "type": "concert_report",
+      "notes": "Fotoreport z 11. 4. 2008 v klubu Liberte v Českém Těšíně uvádí AllSKApone's jako účinkující."
+    },
+    {
+      "id": "S4",
+      "title": "Detonator 7 – dobový festivalový plakát",
+      "publisher": "Město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2006.pdf#page=15",
+      "accessed_at": "2026-12-13",
+      "type": "festival_poster",
+      "notes": "Páteční rozpis 30. 6. 2006 uvádí All Ska Pone's."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
