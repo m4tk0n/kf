@@ -8,12 +8,17 @@
   "venue_id": "v000285H",
   "tour_id": null,
   "band_ids": [
-    "b000134N",
     "b000021S",
-    "b000371P",
+    "b000134N",
+    "b000227V",
     "b000314W",
     "b000360V",
-    "b000680P"
+    "b000371P",
+    "b000411K",
+    "b000662B",
+    "b000680P",
+    "b000959E",
+    "b001005F"
   ],
   "time_start": null,
   "sources": [
@@ -37,7 +42,7 @@
       "notes": "Festivalový archiv uvádí sobotu 31. 7. až neděli 1. 8. 2010."
     }
   ],
-  "notes": "Druhý ročník open-air festivalu Rohál Fest. Line-up archivovaný Festivaly.eu: Benjaming Band, Dementors, Elektrïck Mann, Fousatej Hat, Kohout plaší smrt, N.V.Ú., No Respond!, Pick of Destiny, Promile, Punk Floid, S.P.S., Volant, VPV a Werglův Pjos. V band_ids jsou zatím pouze kapely s již ověřenými existujícími profily; zbývající jména je třeba samostatně identifikovat a doplnit.",
+  "notes": "Druhý ročník open-air festivalu Rohál Fest. Line-up archivovaný Festivaly.eu: Benjaming Band, Dementors, Elektrïck Mann, Fousatej Hat, Kohout plaší smrt, N.V.Ú., No Respond!, Pick of Destiny, Promile, Punk Floid, S.P.S., Volant, VPV a Werglův Pjos. V band_ids jsou propojeny profily, které se podařilo jednoznačně identifikovat: N.V.Ú., S.P.S., Punk Floid, Werglův Pjos, Volant, Promile, Benjaming Band, Elektrïck Mann, Fousatej Hat, Kohout plaší smrt a VPV. Samostatnou identifikaci a profily ještě vyžadují Dementors, No Respond! a Pick of Destiny.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -86,43 +91,43 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S2013"
+        "S1"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S2013"
+        "S1"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S2013"
+        "S1"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S2013"
+        "S1"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S2013"
+        "S1"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S2013"
+        "S1"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S2013"
+        "S1"
       ]
     },
     "/time_start": {
@@ -223,6 +228,36 @@
       "verified": true,
       "source_ids": [
         "S2013"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S1"
       ]
     }
   }
