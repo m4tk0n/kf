@@ -1,0 +1,186 @@
+{
+  "id": "b000853F",
+  "name": "Filthy Minds",
+  "genres": [
+    "hardcore",
+    "NYHC",
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/filthyminds",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká hardcoreová kapela z okruhu Brna a Bučovic. Dobové a pozdější profily ji řadí k brněnské hardcore scéně a uvádějí, že v roce 2025 fungovala přibližně dvacet let; po pětileté přestávce se muzikanti znovu dali dohromady. Kapela sdílela členy a koncertní vazby s projekty Crouch, Pigsty, Hellstrike a The Breed. V roce 2010 nahrávala v pardubickém studiu Streetsound; v roce 2012 vystoupila jako host Streetmachine a Sodoma Gomora. Na Fulnekfestu 2010 představila podle pořadatele newyorský hardcore s brněnským charakterem. Přesný rok vzniku a úplná diskografie zatím nejsou spolehlivě doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Filthy Minds – profil a historie kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/filthyminds",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil kapely uvádí hardcore z Brna/Bučovic."
+    },
+    {
+      "id": "S2",
+      "title": "Filthy Minds – současný návrat a historie",
+      "publisher": "Brno – město hudby",
+      "url": "https://www.mestohudby.cz/calendar/kabinet-muz/event-26288",
+      "accessed_at": "2026-12-13",
+      "type": "concert_profile",
+      "notes": "Text z roku 2025 uvádí hardcore Brno/Bučovice, přibližně 20 let existence a návrat po pětileté přestávce."
+    },
+    {
+      "id": "S3",
+      "title": "Crouch – rozhovor o propojení s Filthy Minds",
+      "publisher": "Czechblade",
+      "url": "https://czechblade.cz/clanek/255/crouch-hardcorovi-motorhead/?mobile=1",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Členové Crouch popisují personální a koncertní propojení s Filthy Minds, Pigsty, Hellstrike a dalšími kapelami."
+    },
+    {
+      "id": "S4",
+      "title": "Filthy Minds – nahrávání a koncertní kontext",
+      "publisher": "Hudební fórum",
+      "url": "https://hudebniforum.cz/viewtopic.php?t=18127",
+      "accessed_at": "2026-12-13",
+      "type": "music_forum_archive",
+      "notes": "Příspěvek z roku 2010 uvádí nahrávání kapely ve studiu Streetsound v Pardubicích a odkazuje na její Bandzone profil."
+    },
+    {
+      "id": "S5",
+      "title": "Fulnekfest 2010 – program",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/3932/fulnekfest-2010-info",
+      "accessed_at": "2026-12-13",
+      "type": "festival_program",
+      "notes": "Pořadatel uvádí Filthy Minds jako první brněnskou kapelu v historii festivalu a popisuje její styl jako NYHC/SBHC."
+    },
+    {
+      "id": "S6",
+      "title": "Streetmachine / Sodoma Gomora Tour – Filthy Minds jako host",
+      "publisher": "Marast Music",
+      "url": "https://www.marastmusic.com/novinky/streetmachine-novy-singl-decibely-hnevu",
+      "accessed_at": "2026-12-13",
+      "type": "concert_announcement",
+      "notes": "Oznámení z roku 2012 uvádí Filthy Minds jako hardcoreový support v rámci koncertu Streetmachine a Sodoma Gomora."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    }
+  }
+}
