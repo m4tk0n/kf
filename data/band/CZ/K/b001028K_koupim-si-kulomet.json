@@ -1,0 +1,159 @@
+{
+  "id": "b001028K",
+  "name": "Koupím si kulomet",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Olomouc",
+  "urls": {
+    "web": "https://www.koupimsikulomet.cz/",
+    "bandzone": "https://bandzone.cz/ksk",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Olomoucká melodic punk-rocková kapela založená v roce 2019, původně pod pracovním názvem Masturband. Vystoupila na Žakovinách v Brně 18. 2. 2023 společně se Stopif, Voltage a Údolím dutých hlav.",
+  "rok-od": 2019,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S3",
+      "title": "Žakoviny 30 let – line-up",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/archiv-probehlych-akci/zakoviny-30-let/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí Voltage, Údolí dutých hlav, Stopif a Koupím si kulomet na koncertě v Brně 18. 2. 2023."
+    },
+    {
+      "id": "S4",
+      "title": "Koupím si kulomet – oficiální historie",
+      "publisher": "Koupím si kulomet",
+      "url": "https://www.koupimsikulomet.cz/o-mne/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Uvádí Olomouc, punk-rockové zaměření a vznik v roce 2019."
+    },
+    {
+      "id": "S5",
+      "title": "Koupím si kulomet – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/ksk",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Potvrzuje Olomouc, rock-punk a historii kapely."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
