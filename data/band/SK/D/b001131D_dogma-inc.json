@@ -1,0 +1,201 @@
+{
+  "id": "b001131D",
+  "name": "Dogma Inc.",
+  "genres": [
+    "thrash metal",
+    "hardcore",
+    "grindcore",
+    "punk"
+  ],
+  "country": "SK",
+  "city": "Šaľa",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/dogmainc",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská metalová kapela ze Šale, založená v květnu 2001. Její hudba kombinuje thrash metal, hardcore, grindcore a prvky punku i industrialu. V roce 2003 vydala demo Authority, v roce 2009 album Before and After a v roce 2017 album Blacksun Flowers. Archiv festivalových setlistů uvádí Dogma Inc. v programu Punk Islandu 21.–22. 7. 2006.",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "dogmamusic.inc@gmail.com",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2003,
+      "nazev": "Authority",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2009,
+      "nazev": "Before and After",
+      "nosic": "album"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Blacksun Flowers",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Dogma Inc. – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/dogmainc",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí kapelu ze Šale, vznik v květnu 2001, kombinaci punku, industrialu, thrash metalu, hardcoru a grindcoru, demo Authority a alba Before and After a Blacksun Flowers."
+    },
+    {
+      "id": "S2",
+      "title": "Dogma Inc. – biografie a diskografie",
+      "publisher": "Encyclopaedia Metallum",
+      "url": "https://www.metal-archives.com/bands/Dogma_Inc./108114",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_band_profile",
+      "notes": "Uvádí původ na Slovensku, Šaľu, vznik v roce 2001, žánry thrash metal/hardcore/grindcore a diskografii Authority (2003), Before and After (2009), Blacksun Flowers (2017)."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island 2006 – setlistový archiv",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/festival/2006/punk-island-2006-73d4ba55.html",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Archiv uvádí Dogma Inc. v sobotním programu Punk Islandu 22. 7. 2006."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
