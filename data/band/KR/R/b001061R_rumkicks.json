@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Tříčlenná DIY punková kapela ze Soulu v Jižní Koreji, aktivní od roku 2018. Vystoupila na koncertě Fest Pod Parou Club Tour v Ostravě 11. 11. 2023 společně s The Casualties, N.V.Ú. a Ostrov P.",
+  "description": "Tříčlenná DIY punková kapela ze Soulu v Jižní Koreji, aktivní od roku 2018. Vystoupila na koncertě Fest Pod Parou Club Tour v Ostravě 11. 11. 2023 společně s The Casualties, N.V.Ú. a Ostrov P. Vystoupil(a) na společném koncertu The Casualties, Rumkicks, N.V.Ú. a Ostrov P v Prvním Patře v Brně dne 16. 11. 2023.",
   "rok-od": 2018,
   "rok-do": null,
   "prvni koncert": null,
@@ -56,6 +56,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Festivalový line-up v Trutnově 25.–27. 7. 2024 uvádí Rumkicks mezi účinkujícími společně s N.V.Ú. a dalšími punkovými a hardcore kapelami."
+    },
+    {
+      "id": "S5",
+      "title": "The Casualties / Rumkicks / N.V.Ú. / Ostrov P – První Patro, Brno",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/38640-the-casualties-usa-rumkicks-kr-n-v-u-a-ostrov-p-prvni-patro-brno-n-v-u-",
+      "accessed_at": "2026-12-13",
+      "type": "concert_event_reference",
+      "notes": "Potvrzuje účast Rumkicks na koncertu v Prvním Patře v Brně 16. 11. 2023."
     }
   ],
   "field_verification": {
@@ -124,7 +133,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -159,7 +169,56 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
