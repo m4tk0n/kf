@@ -1,0 +1,162 @@
+{
+  "id": "b000671J",
+  "name": "Jo!SKA",
+  "genres": [
+    "ska",
+    "ska punk"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká ska formace doložená v koncertním okruhu východních Čech v letech 2006–2010. Vystupovala na akcích společně s Vision Days, Existence Nové Doby a dalšími punkovými a ska kapelami; v roce 2010 uzavírala koncert Folk3Mail a Vypsané fixy v Horních Bučicích u Čáslavi jako skapunková formace. Přesné město původu, rok založení, sestava a diskografie zatím nejsou v dostupných pramenech spolehlivě doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty – archiv Existence Nové Doby",
+      "publisher": "Existence Nové Doby",
+      "url": "https://www.existencenovedoby.com/index.php?page=koncerty",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Jo!Ska na koncertech v letech 2006–2009, mimo jiné na akcích v České Skalici, Kunčině a dalších místech."
+    },
+    {
+      "id": "S2",
+      "title": "Folk3Mail hráli na statku",
+      "publisher": "Český rozhlas Radio Wave",
+      "url": "https://wave.rozhlas.cz/folk3mail-hrali-na-statku-5316279",
+      "accessed_at": "2026-12-13",
+      "type": "concert_report",
+      "notes": "Zpráva z 23. 9. 2010 označuje Jo-Ska za skapunkovou formaci a potvrzuje její vystoupení v Horních Bučicích."
+    },
+    {
+      "id": "S3",
+      "title": "Fest Pod Parou 2009 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/fest-pod-parou-2009",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí Jo!SKA mezi 34 účinkujícími ročníku 20.–22. 8. 2009."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
