@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká šestičlenná celtic punk/rocková kapela z Třebíče, založená v roce 2020. Spojuje irský, skotský a moravský folklór s punk rockem a používá lidové nástroje, například irskou píšťalu, akordeon a skotské dudy. Sestava zahrnuje Honzu (zpěv, harmonika), Annie (dudy, píšťaly, flétny, zpěv), Miloše (akordeon), Vojtu (kytara, mandolína, zpěv), Frenka (baskytara, zpěv) a Michala (bicí). Debutové album Old Tavern Tales vyšlo v roce 2024.",
+  "description": "Česká šestičlenná celtic punk/rocková kapela z Třebíče, založená v roce 2020. Spojuje irský, skotský a moravský folklór s punk rockem a používá lidové nástroje, například irskou píšťalu, akordeon a skotské dudy. Sestava zahrnuje Honzu (zpěv, harmonika), Annie (dudy, píšťaly, flétny, zpěv), Miloše (akordeon), Vojtu (kytara, mandolína, zpěv), Frenka (baskytara, zpěv) a Michala (bicí). Debutové album Old Tavern Tales vyšlo v roce 2024. Kapela vystoupila na NB Foot Festu 2024 dne 24. 8. 2024 v Nové Bystřici.",
   "rok-od": 2020,
   "rok-do": null,
   "prvni koncert": null,
@@ -45,6 +45,15 @@
       "notes": "Uvádí členy a album Old Tavern Tales (2024).",
       "accessed_at": "2026-12-13",
       "type": "band_profile_or_biography"
+    },
+    {
+      "id": "S3",
+      "title": "NB Foot Fest 2024",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/nb-foot-fest-2024",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Potvrzuje účast Moravian Bastards na NB Foot Festu 24. 8. 2024 v Nové Bystřici."
     }
   ],
   "field_verification": {
@@ -143,7 +152,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -220,7 +230,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -333,6 +344,54 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
