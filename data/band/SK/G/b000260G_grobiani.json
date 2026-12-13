@@ -74,6 +74,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový festivalový přehled uvádí Grobiani v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "S65",
+      "title": "Punk Island – 2008",
+      "publisher": "PunkGen",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový přehled uvádí Grobiani mezi účinkujícími Punk Islandu 18.–19. 7. 2008."
     }
   ],
   "field_verification": {
@@ -126,7 +135,8 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S65"
       ]
     },
     "/rok-od": {
@@ -169,7 +179,8 @@
         "S62",
         "S63",
         "S5",
-        "S64"
+        "S64",
+        "S65"
       ]
     },
     "/urls/web": {
