@@ -1013,3 +1013,9 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - Všech 25 již existujících profilů účinkujících bylo doplněno o odkaz na festival; event obsahuje 30 `band_ids` s odpovídajícím `field_verification`.
 - Vytvořen profil venue Letní kino Slaný (`v000281L`) s adresou Politických vězňů 1493/9, Slaný.
 - Krucipüsk se objevuje v některých předběžných pozvánkách, ale archiv Darkzin jej označuje jako odpadlou kapelu; není proto v line-upu 30 skutečně uváděných účinkujících. Přesný čas setu N.V.Ú. nebyl v ověřených zdrojích nalezen.
+
+
+### Rozpor v gigografii N.V.Ú. – Krasfest 2026
+- Festivaly.eu uvádí N.V.Ú. v line-upu Krasfestu 5. 9. 2026.
+- Oficiální program pořadatele uvádí !V.V.Ú. v závěrečném slotu a N.V.Ú. vůbec nezmiňuje. !V.V.Ú. je samostatná kapela; podobnost názvu není důkaz totožnosti.
+- Účast N.V.Ú. proto není potvrzena a nebyl vytvořen eventový záznam s N.V.Ú. jako účinkujícím. Rozpor je připojen do profilu N.V.Ú. se zdroji pořadatele a Festivaly.eu.
