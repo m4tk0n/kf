@@ -112,45 +112,66 @@
   ],
   "field_verification": {
     "/id": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/name": {
       "verified": true,
       "source_ids": [
-        "S61",
-        "S5",
-        "S7"
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S61",
-        "S74",
         "S2",
         "S4"
       ]
     },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S61",
-        "S74",
         "S2",
-        "S4"
+        "S5"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S61",
-        "S74",
         "S2",
-        "S4"
+        "S5",
+        "S6"
       ]
     },
     "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
       "verified": false,
       "source_ids": []
     },
@@ -159,28 +180,24 @@
       "source_ids": [
         "S2",
         "S5",
-        "S6",
-        "S7",
-        "S75",
-        "S61"
+        "S6"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S5",
+        "S6"
       ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": [
-        "S61"
-      ]
+      "source_ids": []
     },
     "/prvni koncert": {
       "verified": true,
       "source_ids": [
-        "S61",
         "S6"
       ]
     },
@@ -195,47 +212,9 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S2"
-      ]
-    },
-    "/sources": {
-      "verified": true,
-      "source_ids": [
-        "S61",
-        "S74",
         "S2",
-        "S4",
-        "S5",
-        "S6",
-        "S7",
-        "S75"
+        "S5"
       ]
-    },
-    "/urls/bandzone": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
-    },
-    "/genres/0": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/genres/1": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/urls/web": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/urls/spotify": {
-      "verified": false,
-      "source_ids": []
     },
     "/diskografie/0": {
       "verified": false,
@@ -283,6 +262,10 @@
     },
     "/diskografie/2/type": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
       "source_ids": []
     },
     "/sources/0": {
