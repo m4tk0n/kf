@@ -1,0 +1,372 @@
+{
+  "id": "b001305S",
+  "name": "Šílená komtesa",
+  "genres": [
+    "punk",
+    "psychedelic",
+    "punk-psychedelic"
+  ],
+  "country": "CZ",
+  "city": "Rosice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/silenakomtesa",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punkově-psychedelická kapela z Rosic u Brna. Její dochovaná diskografie zahrnuje album Podřezávání mladejch žil (1991), Fetiš (1997) a Psychalgie (1998). Bandzone uvádí, že kapela ukončila činnost. Článek Mikroregionu Kahan potvrzuje, že v kapele zpíval Petr Jurníček. Přesný rok vzniku, datum prvního koncertu, kompletní sestava ani přesný rok ukončení činnosti nejsou z dostupných zdrojů doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Šílená Komtesa – profil kapely",
+      "publisher": "Bandzone.cz",
+      "url": "https://bandzone.cz/silenakomtesa",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Potvrzuje název, žánrové štítky Punk a Psychedelic, Rosice, odkaz na profil a nahrávky; profil uvádí ukončení činnosti."
+    },
+    {
+      "id": "S2",
+      "title": "Šílená komtesa – diskografie a album Podřezávání mladejch žil",
+      "publisher": "Hudebniskupiny.cz",
+      "url": "https://text.hudebniskupiny.cz/kamos-161313",
+      "accessed_at": "2026-12-13",
+      "type": "discography_reference",
+      "notes": "Uvádí album Podřezávání mladejch žil z roku 1991 a seznam jeho skladeb; v diskografii uvádí také Psychalgie (1998) a Fetiš bez roku."
+    },
+    {
+      "id": "S3",
+      "title": "Hrnčíř, nápaditý a manuálně zručný chemik",
+      "publisher": "Mikroregion Kahan",
+      "url": "https://www.mikroregionkahan.cz/aktuality-a-akce/12-ostatni-aktuality/126-hrncir-napadity-a-manualne-zrucny-chemik",
+      "accessed_at": "2026-12-13",
+      "type": "article",
+      "notes": "Dokládá působení Petra Jurníčka v kapele Šílená komtesa jako zpěváka a jeho tehdejší spojení s Rosicemi."
+    },
+    {
+      "id": "S4",
+      "title": "Šílená komtesa Fetiš (1997)",
+      "publisher": "Bandzone.cz / Punk archiv",
+      "url": "https://bandzone.cz/silenakomtesa/video/Nsjddox7XvCQT9nH",
+      "accessed_at": "2026-12-13",
+      "type": "release_reference",
+      "notes": "Video a popis kazety Fetiš uvádějí rok 1997 a tracklist."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
