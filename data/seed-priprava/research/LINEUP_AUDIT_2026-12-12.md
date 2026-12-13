@@ -1044,3 +1044,11 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - `e000699P` vytvořen pro 6. 8. 2022 v Letním kině Chrudim (`v000284L`).
 - Kompletní osmipoložkový line-up podle koncertního archivu Vision Days: Znouzectnost, Malomocnost Prázdnoty, N.V.Ú., Záviš, Driák, Banda, Bez Šance a Němá Barikáda.
 - Všechny profily účinkujících existují a byly propojeny s akcí. Čas začátku nebyl v ověřených zdrojích nalezen a zůstává prázdný.
+
+### Rock for JK Manětín 2023 – kompletní line-up a profily
+- `e000697R`: Rock for JK Manětín 2023 (vol. 14), areál u Kulturního domu Manětín, 5. 7. 2023. Vytvořen event s kompletním line-upem 9 kapel.
+- Nově vytvořeny profily Trautenberk (`b001301T`), Artur (`b001302A`), Krucipüsk (`b001305K`) a Sodoma Gomora (`b001304S`). Profily byly zařazeny do indexů a propojeny se zdrojem festivalu.
+- Existující profily Vypsaná fiXa (`b000563V`), Cocotte Minute (`b001214C`), SPS (`b000021S`), Streetmachine (`b001242S`) a Totální nasazení (`b000080T`) byly aktualizovány o festivalový zdroj.
+- Vytvořen venue profil Areál u Kulturního domu Manětín (`v000282A`) a aktualizovány event, venue a band indexy.
+- Zdroje se rozcházejí v začátku akce: Darkzin uvádí 12:00, Bandzone 14:00. Čas zahájení proto zůstává nevyplněn; rozpor je zaznamenán v eventu.
+- Při přidělování ID byla odhalena kolize `b001303K` (již patří kapele Kudla v zádech); profil Krucipüsk byl proto opraven na jedinečné ID `b001305K`.
