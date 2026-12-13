@@ -9,9 +9,7 @@
     "pop punk",
     "garage rock"
   ],
-  "rok_od": 1995,
   "prvni_koncert": null,
-  "rok_do": 2004,
   "urls": {
     "web": "https://mensen.bandcamp.com/",
     "bandzone": null,
@@ -210,12 +208,6 @@
         "S1",
         "S2",
         "S4"
-      ]
-    },
-    "/rok_od": {
-      "verified": true,
-      "source_ids": [
-        "S8"
       ]
     },
     "/prvni_koncert": {
@@ -691,12 +683,6 @@
         "S4"
       ]
     },
-    "/rok_do": {
-      "verified": true,
-      "source_ids": [
-        "S8"
-      ]
-    },
     "/sources/0": {
       "verified": true,
       "source_ids": []
@@ -1024,6 +1010,20 @@
     "/sources/8/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S8"
+      ]
     }
-  }
+  },
+  "rok-od": 1995,
+  "rok-do": 2004
 }
