@@ -114,6 +114,12 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 - `Papagájův hlasatel #14 + 15 / 1997` (56 stran): https://www.punkgen.sk/ziny.php?issue=17 a `#18 / 1997` (48 stran): https://www.punkgen.sk/ziny.php?issue=24. Vydavatelsky zajímavé vzhledem k Papagájovu hlasateli a kompilaci Syrová pravda z roku 1995; v textové vrstvě nebyl nalezen název kapely. Prohlédnout případné inzeráty, recenze a seznamy vydání.
 - Žádný z těchto záznamů sám o sobě nedokládá koncert ani účast Šílené komtesy.
 
+### Archív DIY fanzinov – seznam dostupných skenů a další tituly
+- Archív DIY fanzinov zveřejňuje seznam digitalizovaných titulů a samostatné Dropbox složky se skeny. V dostupném seznamu jsou mimo jiné Malárie #3 (1991), #4 (1992), #5 (1993); Papagájův hlasatel #10 (1996), #14–15 (1997), #18 (1997); Hluboká orba #14–17; Hluk přírody #1, #3, #4; No Heart #1; Pružina #1–5; Podzemák #3, #5, #6; Stage Diving Hardcore Journal #1–9 a další: https://ziny-archiv.blogspot.com/2016/08/archiv_24.html
+- Seznam má samostatné rubriky „Rozhovor / profil kapely“, „Recenze nahrávky“, „Text písně“ a „Report z koncertu“. V textovém indexu archivu nebyla nalezena Šílená komtesa ani její skladby Barová děvka a Dvě těla; to ale nevylučuje výskyt ve skenech, které nejsou OCR prohledatelné.
+- Papagájův hlasatel #14–15/1997 je dostupný přes Dropbox složku odkazovanou z archivu (webový nástroj zobrazil jen stránku sdílené složky, nikoli soubory): https://www.dropbox.com/scl/fo/qolmuyyvicdvi68la5l5s/ABxgX-Y_NHYVPurPK6uPq64?rlkey=s40cmbf5qf274zv5wy5ox2cxq
+- Priorita: získat fyzické nebo lokální kopie těchto výtisků a ručně projít texty kapel, recenze, inzeráty a koncertní reporty. Papagájův hlasatel #14–15 a #18 jsou zvlášť důležité kvůli možné vazbě na vydavatelskou síť a kompilaci Syrová pravda, ale samotné zařazení do archivu není důkazem zmínky o Šílené komtesě.
+
 ### Hluboká orba – digitalizované fanziny 1993–1999
 - Přes archiv ziny.info jsou dostupné stránky PunkGenu pro čísla Hluboké orby: #1/1993, #3/1994, #5–6/1995, #7/1995, #10–11/1996, #14/1997, #15–16/1998 a #17–18/1999: https://ziny.info/h/hluboka-orba/
 - V textové vrstvě / seznamu obsahu těchto deseti čísel nebyl nalezen řetězec „Šílená“. Stránky však nejsou OCR celých naskenovaných výtisků; negativní výsledek tedy nevylučuje zmínku uvnitř skenů.
