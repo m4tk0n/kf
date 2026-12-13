@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Americká punková kapela Total Chaos z Kalifornie, založená v roce 1989. Je spojována se street punkem a hardcore punkem. PUNKGEN ji výslovně označuje jako americkou kapelu (USA) při evropském turné v roce 2015; na stejné akci v Havlíčkově Brodě vystoupila s Načo Názov a dalšími českými a slovenskými kapelami.",
+  "description": "Americká punková kapela Total Chaos z Kalifornie, založená v roce 1989. Je spojována se street punkem a hardcore punkem. PUNKGEN ji výslovně označuje jako americkou kapelu (USA) při evropském turné v roce 2015; na stejné akci v Havlíčkově Brodě vystoupila s Načo Názov a dalšími českými a slovenskými kapelami. Vystoupil(a) na Festu Pod Parou 2023 v Trutnově dne 29. 7. 2023.",
   "rok-od": 1989,
   "rok-do": null,
   "prvni koncert": null,
@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_band_biography",
       "notes": "Profil uvádí zemi USA, původ v Kalifornii, vznik v roce 1989 a žánry punk, streetpunk a hardcore punk."
+    },
+    {
+      "id": "S3",
+      "title": "Fest Pod Parou 2023 – program 29. 7.",
+      "publisher": "Atlas Česka",
+      "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Total Chaos dne 29. 7. 2023 v Trutnově."
     }
   ],
   "field_verification": {
@@ -77,7 +86,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S75"
+        "S75",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -109,8 +119,57 @@
     "/sources": {
       "verified": true,
       "source_ids": [
+        "S75",
         "S1",
-        "S75"
+        "S3"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
