@@ -18,29 +18,29 @@
   "description": "Maďarská punkrocková kapela Szakadék. Podle biografického profilu se skupina dala dohromady přibližně v letech 1997–1998; ustálená trojčlenná sestava začala společně hrát 2. ledna 2000. Hudba propojuje punková témata s metalovějšími riffy a prvky grunge a crossoveru. Členové ustálené sestavy: Bönditz Szabolcs „Bébi“ (baskytara), Piskor Balázs „Baska“ (bicí) a Tóth István „Totya“ (kytara, zpěv). Nahrávky zahrnují Törv. Védve (2000), Hat (2002), Bimetál (promo, 2004), Parabellum reggel, délben, este (2005) a Szív (EP, 2009). Szakadék je uvedena v časovém programu Punk Islandu vol. 6 dne 20. 7. 2007.",
   "diskografie": [
     {
-      "title": "Törv. Védve",
-      "year": 2000,
-      "type": "demo"
+      "rok": 2000,
+      "nazev": "Törv. Védve",
+      "nosic": "demo"
     },
     {
-      "title": "Hat",
-      "year": 2002,
-      "type": "demo"
+      "rok": 2002,
+      "nazev": "Hat",
+      "nosic": "demo"
     },
     {
-      "title": "Bimetál",
-      "year": 2004,
-      "type": "promo"
+      "rok": 2004,
+      "nazev": "Bimetál",
+      "nosic": "promo"
     },
     {
-      "title": "Parabellum reggel, délben, este",
-      "year": 2005,
-      "type": "album"
+      "rok": 2005,
+      "nazev": "Parabellum reggel, délben, este",
+      "nosic": "album"
     },
     {
-      "title": "Szív",
-      "year": 2009,
-      "type": "EP"
+      "rok": 2009,
+      "nazev": "Szív",
+      "nosic": "EP"
     }
   ],
   "members": [
@@ -180,49 +180,7 @@
         "S2"
       ]
     },
-    "/diskografie/0/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/0/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/0/type": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
     "/diskografie/1": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/1/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/1/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/1/type": {
       "verified": true,
       "source_ids": [
         "S1",
@@ -236,27 +194,6 @@
         "S2"
       ]
     },
-    "/diskografie/2/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/2/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/2/type": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
     "/diskografie/3": {
       "verified": true,
       "source_ids": [
@@ -264,49 +201,7 @@
         "S2"
       ]
     },
-    "/diskografie/3/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/3/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/3/type": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
     "/diskografie/4": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/4/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/4/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/4/type": {
       "verified": true,
       "source_ids": [
         "S1",
@@ -503,6 +398,111 @@
     "/rok-do": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   },
   "rok-od": 1997,
