@@ -18,7 +18,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Německá čtyřčlenná kapela Up To Vegas z Karlsruhe, která propojuje psychobilly, rockabilly a punk rock; sama sebe a vydavatelské katalogy označují také jako Punkabilly. V rozhovoru z roku 2003 členové uvedli, že spolu hrají přibližně dva roky, tedy od začátku dekády. Před prvním dlouhohrajícím albem Voodoo Truckin (2003) vydali mini-CD For Once and All; následovalo album Punkstyle Rock'n'Roll (2005) a EP Hellish Nightmare (rok vydání neuveden). Předfestivalový článek Vasárnap z 16. 7. 2004 řadí Up to Vegas mezi očekávané účinkující Punk Islandu 16.–17. 7. 2004 a popisuje jejich rockabilly zvuk s kontrabasem místo baskytary; jde o oznámení v předfestivalovém preview, nikoli samostatné potvrzení odehraného vystoupení.",
+  "description": "Německá čtyřčlenná kapela Up To Vegas z Karlsruhe, která propojuje psychobilly, rockabilly a punk rock; sama sebe a vydavatelské katalogy označují také jako Punkabilly. V rozhovoru z roku 2003 členové uvedli, že spolu hrají přibližně dva roky, tedy od začátku dekády. Vydali mini-CD For Once and All, album Voodoo Truckin (2003), album Punkstyle Rock'n'Roll (2005) a EP Hellish Nightmare (rok vydání neuveden). Dobový rozhovor uvádí sestavu Dr. F. (zpěv), Carlos (baskytara), Ace (bicí) a Shaft (kytara). Předfestivalový článek Vasárnap z 16. 7. 2004 řadí Up to Vegas mezi očekávané účinkující Punk Islandu 16.–17. 7. 2004 a popisuje jejich rockabilly zvuk s kontrabasem místo baskytary; jde o oznámení v předfestivalovém preview, nikoli samostatné potvrzení odehraného vystoupení.",
   "diskografie": [
     {
       "title": "For Once and All",
@@ -41,7 +41,24 @@
       "type": "EP"
     }
   ],
-  "members": [],
+  "members": [
+    {
+      "name": "Dr. F.",
+      "role": "zpěv"
+    },
+    {
+      "name": "Carlos",
+      "role": "baskytara"
+    },
+    {
+      "name": "Ace",
+      "role": "bicí"
+    },
+    {
+      "name": "Shaft",
+      "role": "kytara"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -172,8 +189,10 @@
       ]
     },
     "/members": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/sources": {
       "verified": true,
@@ -480,6 +499,78 @@
     "/sources/4/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   }
 }
