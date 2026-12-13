@@ -1,0 +1,103 @@
+# Šílená komtesa – historická rešerše a neověřené stopy
+
+Aktualizováno: 2026-12-13
+
+## Katalogový záznam
+
+- Kapela: Šílená komtesa
+- ID: `b001305S`
+- Profil: https://github.com/m4tk0n/kf/blob/main/data/band/CZ/S/b001305S_silena-komtesa.json
+- Původ: Rosice, CZ
+- Žánry evidované v profilu: punk, psychedelic
+- Stav: ukončená činnost; přesný rok ukončení není doložen.
+- Známý člen: Petr Jurníček – zpěv (doloženo článkem Mikroregion Kahan). Není to úplná sestava.
+- **Koncerty:** dosud nebyl nalezen žádný dostatečně doložený konkrétní koncert s datem a místem. Nezakládat event, dokud nebude nalezen eventový důkaz. To neznamená, že kapela nikdy nekoncertovala.
+
+## Doložená diskografie a nahrávky
+
+- `Podřezávání mladejch žil` – 1991; rok potvrzuje Hudebniskupiny.cz a Bandzone, 19 skladeb. PUNKWORLD v příspěvku z 2012 uvádí 1996; rozpor je zachován v katalogovém profilu.
+- `Fetiš` – 1997; 16 skladeb, tracklist na Bandzone. Uploader označuje nahrávku jako kompletní kazetu, ale formát je doložen především uživatelským komentářem / archivním uploadem, nikoli vydavatelským katalogem.
+- `Psychalgie` – 1998; rok uvádí Hudebniskupiny.cz, Bandzone playlist obsahuje čtyři skladby.
+- Kompilace `Punkový svinčík`: PUNKWORLD a YouTube tracklist uvádějí Šílenou komtesu se skladbou `Barová děvka`. Jde o kompilaci, nikoli koncert.
+- Kompilace `VA Syrová pravda Blanky Kudeříkové` (1995): štítek PUNKWORLD uvádí Šílenou komtesu mezi tagovanými kapelami. Samotný tag není kompletní tracklist; účast a přesné pořadí skladby zatím nejsou nezávisle potvrzeny. Fobiazine potvrzuje, že šlo o domácí kazetovou kompilaci Papagájova hlasatele; profil Močový Khameni ji rovněž uvádí ve své diskografii kompilací.
+
+## Zdroje v katalogovém profilu
+
+S1. Bandzone – profil Šílené komtesy: https://bandzone.cz/silenakomtesa  
+Identita kapely, Rosice, žánrové zařazení, playlist, videa a komentáře. Bandzone profil byl založen 2. 3. 2013; toto datum není datem vzniku kapely.
+
+S2. Hudebniskupiny.cz – skladba Kámoš / album Podřezávání mladejch žil: https://text.hudebniskupiny.cz/kamos-161313  
+Potvrzuje album a rok 1991, tracklist 19 skladeb a Psychalgie 1998.
+
+S3. Mikroregion Kahan – článek o Petru Jurníčkovi: https://www.mikroregionkahan.cz/aktuality-a-akce/12-ostatni-aktuality/126-hrncir-napadity-a-manualne-zrucny-chemik  
+Petr Jurníček v mládí zpíval v Šílené komtesě. Nedokládá ostatní členy ani koncerty.
+
+S4. Bandzone video Fetiš 1997: https://bandzone.cz/silenakomtesa/video/Nsjddox7XvCQT9nH  
+Tracklist 16 skladeb; archivní upload PUNK ARCHIV.
+
+S5. PUNKWORLD – prosinec 2013, příspěvek VA Syrová pravda Blanky Kudeříkové 1995: https://mirapu-punkworld.blogspot.com/2013/12/  
+Tagy příspěvku obsahují Šílenou komtesu a další kapely. Tagy nepovažovat za úplný tracklist.
+
+S6. Fobiazine – rozhovor s Papagájovým hlasatelem: https://www.fobiazine.net/article/5518/papagajuv-hlasatel-records--nejsme-zaopatrovaci-ustav-pro-slechticny/  
+Vydavatel vzpomíná, že `Syrová pravda Blanky Kudeříkové` byla podomácku vyráběná kazetová kompilace, kterou předali kapele If v Bojkovicích. Kontext kompilace, ne koncertní doklad Šílené komtesy.
+
+S7. PUNKWORLD – štítek Šílená komtesa: https://mirapu-punkworld.blogspot.com/search/label/%C5%A0%C3%8DLEN%C3%81%20KOMTESA  
+Příspěvek z 30. 8. 2013 uvádí `Barová děvka` na kompilaci Punkový svinčík; příspěvek z 16. 12. 2012 uvádí `Podřezávání mladejch žil` s rokem 1996 (rozpor s rokem 1991).
+
+S8. YouTube – Punkový svinčík: https://www.youtube.com/watch?v=QoQl1PTqyFs  
+Tracklist uvádí Šílenou komtesu – Barová děvka. Kompilace, nikoli koncert.
+
+S9. Bandzone video Podřezávání mladejch žil: https://bandzone.cz/silenakomtesa/video/TFgNdGvJwZ0Tndij  
+Potvrzuje název, rok 1991 a tracklist 19 skladeb.
+
+S10. Punk.cz – diskuse Vaše oblíbené kapely, příspěvek 14. 2. 2009: https://www.punk.cz/index.asp?menu=1017  
+Komunitní zmínka v seznamu oblíbených kapel; nedokládá koncert ani sestavu.
+
+S11. ProjektPunk.cz – rejstřík kapel dle kapitoly: https://www.projektpunk.cz/online/rejstrik-kapel-kapitoly  
+Rejstřík encyklopedie československé alternativní scény 1968–1993 uvádí Šílenou komtesu v oddílu Rock a folk. Není k dispozici samostatné heslo ani údaje o identitě, sestavě či koncertech; spojení s rosickou kapelou je pravděpodobné podle jedinečného názvu, ale rejstříkem není samostatně ověřeno.
+
+S12. Punk.cz – Vaše oblíbené kapely, příspěvek 4. 2. 2007: https://www.punk.cz/index.asp?menu=1017&pgf0=250&tot0=405  
+Další komunitní zmínka; nikoli koncertní doklad.
+
+S13. Bandzone – profil Močový Khameni: https://bandzone.cz/mocovykhameni?at=info&vc=1  
+Uvádí `Syrová pravda Blanky Kudeříkové` v seznamu kompilací. Potvrzuje existenci a kazetový formát kompilace, nikoli účast Šílené komtesy.
+
+S14. Punk.cz – Nejdivnější název kapely, příspěvek 18. 1. 2007: https://www.punk.cz/index.asp?menu=1251&pgf0=100&tot0=144  
+Šílená komtesa je uvedena jako kapela s neobvyklým názvem. Komunitní zmínka, ne koncertní doklad.
+
+S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.punk.cz/index.asp?menu=1017&pgf0=200&tot0=424  
+Šílená komtesa je součástí rozsáhlého seznamu oblíbených punkových interpretů. Komunitní zmínka, ne koncertní doklad.
+
+## Neověřené stopy a směry dalšího pátrání
+
+### MišMaš party / Bojkovice, od roku 1994
+- Econnect v článku z 7. 6. 2006 uvádí, že první ročník MišMaš party vznikl v roce 1994 jako narozeninová veselice a že tehdy mohly hrát i hudební formace, které na místo dorazily: https://nno.ecn.cz/?apc=zkzx1-1905237&x=1904597
+- Jde o potenciální archivní stopu pro prověření, nikoli o důkaz, že Šílená komtesa na MišMaš party hrála.
+- Zkoumat zejména první ročníky 1994–1998, pozvánky, soukromé archivy pořadatelů, fotografie a pamětnická svědectví. Názvy účinkujících v pozdějších ročnících nelze zpětně přenášet na první ročníky.
+- FullMoon 2015 popisuje historické zaměření MišMaš party a uvádí, že punkové kapely v některých obdobích festival otevíraly; nejde o potvrzení účasti Šílené komtesy: https://www.fullmoonzine.cz/mismas-musi-zustat-tecka/
+- Econnect 2006 uvádí místo konání na statku Ústsko u Bojkovic; neznamená to, že první ročník měl totožné místo a program bez dalšího dokladu.
+
+### Mysch+Masch gazeta / bojkovičský DIY okruh
+- Muzika–Komunika zveřejnila stopu na Mysch+Masch gazetu č. 4 (pravděpodobně 1993) a č. 5 (pravděpodobně 1994); číslo 4 je popsané jako český punk/alternativní/eko fanzin: https://muzika-komunika.blogspot.com/2011/12/myschmasch-gazeta-no4-1993.html?m=0
+- Původní odkazy na multiupload (QE4YNFF13X, UNHVG5DOGQ) se nepodařilo otevřít ani dohledat v dostupném indexu. Zkusit jiné digitální archivy, fyzické exempláře, sběratele nebo kontakt na vydavatele.
+- Fanzin je časově a geograficky zajímavý pro hledání, ale jeho existence sama o sobě nedokládá zmínku ani koncert Šílené komtesy.
+
+### Regionální a žánrové vodítka
+- Bandzone uvádí podobné interprety T.D.O. Punk (Znojmo), Terč společnosti (Znojmo), Skunk Punk (Petrovice), Resurgo (Brno), Lži (Brno) a Rozruch! (Znojmo). Jde o algoritmické/systémové doporučení podobných interpretů, nikoli o důkaz společných koncertů. Používat pouze jako vyhledávací vodítko.
+- ProjektPunk.cz zařazuje název Šílená komtesa do oddílu Rock a folk; je třeba získat samotné heslo nebo knižní/PDF text, pokud existuje.
+- Bandzone současný výpis koncertů kapely neposkytl žádný ověřitelný koncert. Negativní výsledek neprokazuje, že kapela nikdy nehrála.
+
+## Dosavadní negativní ověření
+- Vyhledány varianty názvu s koncert/festival/akce, Rosice, Brno, Zbýšov, Ivančice, Bojkovice, Znojmo, Křenová, MišMaš, a názvy podobných interpretů.
+- Prošel dostupný archiv štítku PUNKWORLD, vybrané digitalizované fanzinové indexy a části archivu diskuse Punk.cz.
+- Punk.cz seznam kapel CZ/SK Šílenou komtesu neobsahuje; sám provozovatel výslovně upozorňuje, že katalog není úplný. Nepovažovat za důkaz neexistence.
+- Nebyl nalezen plakát, report, dobový program ani archiv kapely, který by potvrzoval konkrétní koncert Šílené komtesy.
+
+## Prioritní další kroky
+1. Získat samotný obsah encyklopedického hesla ProjektPunk / Rock proti proudu; index sám nestačí.
+2. Dohledat první ročníky MišMaš party (1994–1998) a ověřit, zda existuje lineup nebo fotografie s kapelou.
+3. Získat Mysch+Masch gazety č. 4 a 5, případně jiné dobové fanziny z jihovýchodní Moravy.
+4. Prohledat archivy T.D.O., Terč společnosti, Skunk Punk, Resurgo, Lži a Rozruch!, ale společné vystoupení uznat pouze při explicitním eventovém důkazu.
+5. Hledat plakáty a lokální tisk v Rosicích, Zbýšově, Ivančicích, Brně a Znojmě pro období 1990–1999.
+6. Zkusit dohledat další veřejné vzpomínky Petra Jurníčka nebo ostatních členů, ale žádnou sestavu neodvozovat z jediné známé osoby.
+7. Jakmile bude nalezen potvrzený koncert, okamžitě vytvořit event a venue záznam, zkontrolovat všechny účinkující a založit/aktualizovat profily všech doložených kapel podle pravidel K&F.
