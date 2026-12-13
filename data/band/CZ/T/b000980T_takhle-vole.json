@@ -1,0 +1,138 @@
+{
+  "id": "b000980T",
+  "name": "Takhle Vole",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Kardašova Řečice",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/takhlevole",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Čtyřčlenná punk-rocková kapela z Kardašovy Řečice, vzniklá v roce 2022. Vydala živé album Live Lodhéřov (2024) a studiové singly v roce 2025. Její účast na festivalu Kostlivec fest 23. 5. 2026 dokládá koncertní archiv P.U.M.",
+  "rok-od": 2022,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S2",
+      "title": "P.U.M. – koncertní archiv 2026",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pum?at=gig&gy=2026",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv koncertů P.U.M. uvádí kompletní line-up Kostlivec festu v Kostelci nad Orlicí 23. 5. 2026."
+    },
+    {
+      "id": "S4",
+      "title": "Takhle Vole – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/takhlevole",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil potvrzuje punk-rockové zaměření, Kardašovu Řečici a vznik kapely 25. 2. 2022."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  }
+}
