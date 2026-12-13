@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká hardcore-metalová kapela z Pardubic, založená v roce 1995. Zakládajícími členy byli Jindra Beneš, Petr Pospíšil „Pospa“ a Honza Fuka. Kolem roku 2000 se sestava rozšířila o kytaristu Davida Papadopulose a zpěváka Radka Papadopulose. Kapela propojuje hardcore, metal, punk a rock; vydala alba Konec hry (2001), Realita (2003), Cena pravdy (2005), Svět tě soudí (2008), Ber nebo nech bejt (2011), Kult (2014) a Živák (2021). Kapela vystoupila na akci e000660N – N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy. Kapela vystoupila na akci e000671H – Mosh a Pogo koncert 2024 – Klub OKO, Havlíčkův Brod. Kapela vystoupila na akci e000675N – Censorshit, N.V.Ú. a Streetmachine – Mekka, Nový Bydžov. Kapela vystoupila na NB Foot Festu 2024 dne 24. 8. 2024 v Nové Bystřici. Účinkoval na koncertu N.V.Ú. + Streetmachine + Záviš v Alternativním klubu Tyjátr ve Svitavách dne 31. 3. 2023. Vystoupil(a) na Festu Pod Parou 2023 v Trutnově dne 29. 7. 2023.",
+  "description": "Česká hardcore-metalová kapela z Pardubic, založená v roce 1995. Zakládajícími členy byli Jindra Beneš, Petr Pospíšil „Pospa“ a Honza Fuka. Kolem roku 2000 se sestava rozšířila o kytaristu Davida Papadopulose a zpěváka Radka Papadopulose. Kapela propojuje hardcore, metal, punk a rock; vydala alba Konec hry (2001), Realita (2003), Cena pravdy (2005), Svět tě soudí (2008), Ber nebo nech bejt (2011), Kult (2014) a Živák (2021). Kapela vystoupila na akci e000660N – N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy. Kapela vystoupila na akci e000671H – Mosh a Pogo koncert 2024 – Klub OKO, Havlíčkův Brod. Kapela vystoupila na akci e000675N – Censorshit, N.V.Ú. a Streetmachine – Mekka, Nový Bydžov. Kapela vystoupila na NB Foot Festu 2024 dne 24. 8. 2024 v Nové Bystřici. Účinkoval na koncertu N.V.Ú. + Streetmachine + Záviš v Alternativním klubu Tyjátr ve Svitavách dne 31. 3. 2023. Vystoupil(a) na Festu Pod Parou 2023 v Trutnově dne 29. 7. 2023. Vystoupil(a) na festivalu Rock for JK Manětín 2023 dne 5. 7. 2023.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
@@ -148,6 +148,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_reference",
       "notes": "Program festivalu potvrzuje účast Streetmachine dne 29. 7. 2023 v Trutnově."
+    },
+    {
+      "id": "S11",
+      "title": "Rock for JK Manětín 2023 (vol. 14)",
+      "publisher": "Darkzin",
+      "url": "https://post.darkzin.cz/archiv-probehlych-akci/rock-for-jk-manetin-2023-vol-14-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Potvrzuje účast Streetmachine na festivalu 5. 7. 2023 v Manětíně."
     }
   ],
   "field_verification": {
@@ -289,7 +298,8 @@
         "S7",
         "S8",
         "S9",
-        "S10"
+        "S10",
+        "S11"
       ]
     },
     "/rok-od": {
@@ -610,7 +620,8 @@
         "S7",
         "S8",
         "S9",
-        "S10"
+        "S10",
+        "S11"
       ]
     },
     "/sources/0": {
@@ -1187,6 +1198,54 @@
       "verified": true,
       "source_ids": [
         "S10"
+      ]
+    },
+    "/sources/10": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/id": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/title": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/url": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/type": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/notes": {
+      "verified": true,
+      "source_ids": [
+        "S11"
       ]
     }
   }
