@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Německá Oi!/streetpunková kapela z Weidenu v Horní Falci, založená v roce 1994 jako projekt čtyř školních přátel. Hraje německý punk rock inspirovaný zvukem 80. let. Vydala demo Bück dich (1995), album Im Visier (1998), Wir sind wieder da (2002) a další nahrávky; na konci roku 2008 vyšel čtvrtý dlouhohrající titul Wenn ihr es so wollt. Kapela koncertovala také v Itálii, Rakousku, Finsku, Velké Británii a v zemích střední a východní Evropy. Na Festu Pod Parou 2007 vystoupila v Moravské Třebové. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. Dobová předfestivalová zpráva z července 2003 uvádí Speichelbroiss mezi účinkujícími Punk Islandu v Doborgazu. Kapela je uvedena také v programu Punk Islandu V v červenci 2006. Dobový report z prvního Punk Islandu v červenci 2002 zmiňuje Speichelbroiss mezi kapelami, jejichž fanoušci tvořili sobotní publikum; nejde o úplný časový rozpis.",
+  "description": "Německá Oi!/streetpunková kapela z Weidenu v Horní Falci, založená v roce 1994 jako projekt čtyř školních přátel. Hraje německý punk rock inspirovaný zvukem 80. let. Vydala demo Bück dich (1995), album Im Visier (1998), Wir sind wieder da (2002) a další nahrávky; na konci roku 2008 vyšel čtvrtý dlouhohrající titul Wenn ihr es so wollt. Kapela koncertovala také v Itálii, Rakousku, Finsku, Velké Británii a v zemích střední a východní Evropy. Na Festu Pod Parou 2007 vystoupila v Moravské Třebové. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. Dobová předfestivalová zpráva z července 2003 uvádí Speichelbroiss mezi účinkujícími Punk Islandu v Doborgazu. Kapela je uvedena také v programu Punk Islandu V v červenci 2006. Dobový report z prvního Punk Islandu v červenci 2002 zmiňuje Speichelbroiss mezi kapelami, jejichž fanoušci tvořili sobotní publikum; nejde o úplný časový rozpis. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti.",
   "rok-od": 1994,
   "rok-do": null,
   "prvni koncert": null,
@@ -114,6 +114,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_report",
       "notes": "Dobový report z 26. 7. 2002 jmenuje Speichelbroiss mezi kapelami, jejichž fanoušci tvořili sobotní publikum prvního Punk Islandu v Dobrohošti."
+    },
+    {
+      "id": "PI2004_VASARNAP",
+      "title": "Kezdődik a Punk Island maraton",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/kezdodik-a-punk-island-maraton",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Předfestivalový článek z 16. 7. 2004 uvádí Speichelbroiss."
     }
   ],
   "field_verification": {
@@ -171,7 +180,8 @@
         "S4",
         "PI2003_VASARNAP",
         "PI2006_PG",
-        "PI2002_UJSZO"
+        "PI2002_UJSZO",
+        "PI2004_VASARNAP"
       ]
     },
     "/rok-od": {
@@ -220,7 +230,8 @@
         "S4",
         "PI2003_VASARNAP",
         "PI2006_PG",
-        "PI2002_UJSZO"
+        "PI2002_UJSZO",
+        "PI2004_VASARNAP"
       ]
     },
     "/urls/web": {
@@ -620,6 +631,38 @@
       "source_ids": []
     },
     "/sources/7/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/notes": {
       "verified": true,
       "source_ids": []
     }
