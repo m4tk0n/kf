@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská thrash-rock’n’rollová kapela založená v roce 2005. Kombinuje thrash metal, rock’n’roll a crossover.",
+  "description": "Pražská thrash-rock’n’rollová kapela založená v roce 2005. Kombinuje thrash metal, rock’n’roll a crossover. Kapela vystoupila v pátek 18. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
   "rok-od": 2005,
   "rok-do": null,
   "prvni koncert": null,
@@ -48,6 +48,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_announcement",
       "notes": "Uvádí Hentai Corporation v line-upu festivalu, kde hrála také punková Zeměžluč a Vydrapená Bužírka Punk System."
+    },
+    {
+      "id": "S4",
+      "title": "Bez Šance Fest XI. – kompletní line-up a rozpis po dnech",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/51843-bez-sance-fest-xi-hospudka-u-pavla-police-nad-metuji",
+      "accessed_at": "2026-12-13",
+      "type": "official_ticketing_event_listing",
+      "notes": "Potvrzuje účast kapely Hentai Corporation v pátečním programu festivalu 18. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
     }
   ],
   "field_verification": {
@@ -96,7 +105,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -132,7 +142,56 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
