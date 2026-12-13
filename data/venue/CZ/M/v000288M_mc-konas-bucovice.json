@@ -4,7 +4,7 @@
   "country": "CZ",
   "city": "Bučovice",
   "address": null,
-  "description": "Hudební prostor uváděný pamětníkem jako MC Koňas v budově starého kina v Bučovicích. V roce 2024 zdejší pamětník uvedl, že zde v roce 1995 nebo 1996 navštívil koncert Šílené komtesy. Přesná adresa, oficiální název budovy a doba provozu zatím nejsou nezávisle ověřeny.",
+  "description": "Hudební prostor uváděný pamětníkem jako MC Koňas v Bučovicích, v budově označené jako staré kino. V roce 2024 pamětník uvedl, že zde v roce 1995 nebo 1996 navštívil koncert Šílené komtesy. Přesná adresa, oficiální název budovy a doba provozu zatím nejsou nezávisle ověřeny. Nelze jej automaticky ztotožnit s kinem Brigáda: historický přehled uvádí, že kino Brigáda bylo postaveno v roce 1961 a nahradilo meziválečné kino Oko v budově sokolovny; není doloženo, který z těchto prostorů měl svědek na mysli.",
   "urls": {
     "web": null,
     "facebook": null
@@ -18,6 +18,15 @@
       "accessed_at": "2026-12-13",
       "type": "eyewitness_comment",
       "notes": "Komentář Marka Hrouzka z 29. 11. 2024 uvádí přímou vzpomínku na koncert Šílené komtesy v MC Koňas v Bučovicích, v prostoru starého kina. Rok uvádí nejistě jako 1995 nebo 1996. Jde o svědectví návštěvníka; přesný den, rok, adresa a právní/oficiální název prostoru nejsou doloženy."
+    },
+    {
+      "id": "S2",
+      "title": "Kino Brigáda – historický popis a předchůdce Kino Oko",
+      "publisher": "Atlas české architektury",
+      "url": "https://archmap.cz/cs/objekt/9273",
+      "accessed_at": "2026-12-13",
+      "type": "architectural_history",
+      "notes": "Historický popis uvádí, že v Bučovicích na konci 50. let dosluhovalo meziválečné kino Oko v budově sokolovny a nově je nahradilo kino Brigáda postavené v roce 1961. Zdroj neidentifikuje MC Koňas ani nedokládá, ve kterém starém kině se koncert konal; je použit pouze k zabránění záměny dvou různých kin."
     }
   ],
   "field_verification": {
@@ -50,7 +59,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls": {
@@ -68,7 +78,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources/0": {
@@ -117,6 +128,54 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
