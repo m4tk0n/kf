@@ -8,9 +8,7 @@
     "grunge",
     "crossover"
   ],
-  "rok_od": 1997,
   "prvni_koncert": null,
-  "rok_do": null,
   "urls": {
     "web": "http://www.szakadek.hu",
     "bandzone": null,
@@ -114,12 +112,6 @@
       "source_ids": []
     },
     "/genres": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/rok_od": {
       "verified": true,
       "source_ids": [
         "S1"
@@ -406,10 +398,6 @@
       "verified": false,
       "source_ids": []
     },
-    "/rok_do": {
-      "verified": false,
-      "source_ids": []
-    },
     "/sources/0": {
       "verified": true,
       "source_ids": []
@@ -505,6 +493,18 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
     }
-  }
+  },
+  "rok-od": 1997,
+  "rok-do": null
 }
