@@ -1,0 +1,266 @@
+{
+  "id": "v000287B",
+  "name": "Rock Club Brooklyn",
+  "country": "CZ",
+  "city": "Brno",
+  "address": {
+    "street": "Bašty",
+    "number": "6"
+  },
+  "description": "Brněnský rockový klub v suterénu domu v centru města, nedaleko hlavního nádraží. Podle rozhovoru s majitelem existuje jako rockový klub přibližně od roku 1995; předtím zde byla diskotéka. V roce 2004 prošel rekonstrukcí.",
+  "urls": {
+    "facebook": null,
+    "web": "https://www.rcbrooklyn.com"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ozvěny brněnských klubů 6 – Brooklyn",
+      "publisher": "Echoes zine",
+      "url": "https://www.echoes-zine.cz/ozveny/ozveny-brnenskych-klubu-6-brooklyn",
+      "accessed_at": "2026-12-13",
+      "type": "interview_and_venue_history",
+      "notes": "Rozhovor z 26. 2. 2013 s majitelem Vilémem Majtnerem: klub jako rockový existuje asi od roku 1995; předtím diskotéka. Uvádí polohu v suterénu poblíž hlavního nádraží a rekonstrukci v roce 2004."
+    },
+    {
+      "id": "S2",
+      "title": "Rock Club Brooklyn – profil podniku",
+      "publisher": "Kultura.cz",
+      "url": "https://www.kultura.cz/profile/15172-rock-club-brooklyn",
+      "accessed_at": "2026-12-13",
+      "type": "venue_directory",
+      "notes": "Uvádí adresu Bašty, Brno-střed a charakter rockového klubu."
+    },
+    {
+      "id": "S3",
+      "title": "Šílená komtesa – Fetiš (1997)",
+      "publisher": "Kali Music",
+      "url": "https://kali-music.cz/silena-komtesa-fetis-1997/",
+      "accessed_at": "2026-12-13",
+      "type": "eyewitness_comment",
+      "notes": "Komentář Marka Hrouzka z 29. 11. 2024 uvádí jeho návštěvu koncertu Šílené komtesy v klubu Brooklyn na Baštách přibližně v roce 1997 nebo 1998. Jde o svědectví návštěvníka, nikoli přesně datovaný archivní program."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
+  }
+}
