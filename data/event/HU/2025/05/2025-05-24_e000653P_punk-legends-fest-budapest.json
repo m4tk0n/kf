@@ -5,7 +5,7 @@
   "datum_do": "2025-05-24",
   "country": "HU",
   "city": "Budapest",
-  "venue_id": null,
+  "venue_id": "v000277B",
   "band_ids": [
     "b000134N",
     "b001226G",
@@ -44,6 +44,15 @@
       "accessed_at": "2026-12-13",
       "type": "artist_setlist_entry",
       "notes": "Eviduje N.V.Ú. na Blue Stage v Barba Negra, Budapest dne 24. 5. 2025; show 16:00–17:00 a setlist."
+    },
+    {
+      "id": "S4",
+      "title": "Barba Negra – profil místa",
+      "publisher": "PORT.hu",
+      "url": "https://port.hu/helyszin/koncert/barba-negra/place-25590",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile",
+      "notes": "Potvrzuje adresu 1211 Budapest, Szállító utca 3 a existenci Red Stage a Blue Stage."
     }
   ],
   "date_claims": [
@@ -58,7 +67,7 @@
       "notes": "Všechny zdroje uvádějí sobotu 24. 5. 2025."
     }
   ],
-  "notes": "Festival se konal na dvou scénách v Barba Negra v Budapešti. N.V.Ú. měla podle Tixa a setlist.fm vystoupit na Blue Stage od 16:00 do 17:00. Časové pořadí ostatních účinkujících je uvedeno v poznámce zdroje S1.",
+  "notes": "Festival se konal na dvou scénách v Barba Negra v Budapešti. N.V.Ú. měla podle Tixa a setlist.fm vystoupit na Blue Stage od 16:00 do 17:00. Časové pořadí ostatních účinkujících je uvedeno v poznámce zdroje S1. Místo konání je propojeno s novým profilem Barba Negra (v000277B), adresa Szállító utca 3, 1211 Budapest; N.V.Ú. hrála na Blue Stage.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -112,8 +121,7 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S4"
       ]
     },
     "/band_ids": {
@@ -201,7 +209,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -473,7 +482,56 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
