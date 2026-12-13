@@ -2,9 +2,10 @@
   "id": "b000260G",
   "name": "Grobiani",
   "genres": [
-    "punk rock"
+    "punk rock",
+    "punk"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": null,
   "urls": {
     "web": "https://grobiani.sk/",
@@ -55,6 +56,25 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí bratislavskou punkrockovou kapelu a sestavu Alex (zpěv), Mendo a Svobo (kytary/vokály), RaTko a Faky (basa/vokály), Brendžis a Peto (bicí). Zveřejněné skladby a koncertní záznamy sahají nejméně do roku 2009–2018. Oficiální historie kapely uvádí založení v Chorvátskom Grobe; rozdíl mezi místem vzniku a městskou lokalizací Bandzone je zachován."
+    },
+    {
+      "id": "S5",
+      "title": "Grobiani – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/grobiani",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "S6",
+      "title": "Grobiani – koncertní/žánrový archiv",
+      "publisher": "Grobiani archive",
+      "publisher_url": "https://bandzone.cz/grobiani?at=info",
+      "url": "https://bandzone.cz/grobiani?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_or_event_archive",
+      "notes": "Doplňkový zdroj pro koncertní kontext nebo historii kapely."
     }
   ],
   "field_verification": {
@@ -71,19 +91,34 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S60",
+        "S61",
+        "S62",
+        "S63",
+        "S5",
+        "S6"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S60",
+        "S61",
+        "S62",
+        "S63",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
       "verified": false,
       "source_ids": [
-        "S2"
+        "S60",
+        "S61",
+        "S62",
+        "S63",
+        "S5",
+        "S6"
       ]
     },
     "/urls": {
@@ -132,7 +167,12 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S60"
+        "S60",
+        "S61",
+        "S62",
+        "S63",
+        "S5",
+        "S6"
       ]
     },
     "/urls/web": {
