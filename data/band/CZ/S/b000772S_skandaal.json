@@ -1,0 +1,147 @@
+{
+  "id": "b000772S",
+  "name": "Ska'N'Daal",
+  "genres": [
+    "ska",
+    "reggae"
+  ],
+  "country": "CZ",
+  "city": "Hradec Králové",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/skandaalmusicensemble",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Český ska-reggae soubor spojovaný s Hradcem Králové. Bandzone jej popisuje jako hudební těleso, které vyrostlo z reggae a ska a kombinuje různé žánrové, barevné a personální vlivy. V doložené sestavě účinkovali Ajka (zpěv), Eydamn (trubka a zpěv), Janča (tenorsaxofon), Agnes (barytonsaxofon a zpěv), Maren (kytara), Patrik (klávesy), Tomáš (baskytara) a Kuba (bicí). Na Detonatoru 7 ve Frýdku-Místku je kapela uvedena v programu 1. července 2006.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ska'N'Daal music ensemble – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/skandaalmusicensemble?at=info&np=1",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil uvádí ska-reggae zaměření, Hradec Králové a členy i nástrojové obsazení."
+    },
+    {
+      "id": "S2",
+      "title": "Detonator 7 – dobový festivalový plakát",
+      "publisher": "Město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2006.pdf#page=15",
+      "accessed_at": "2026-12-13",
+      "type": "festival_poster",
+      "notes": "Rozpis sobotního programu 1. 7. 2006 uvádí Ska'N'Daal."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
