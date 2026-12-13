@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Litomyšle, která podle vlastního webu působí od roku 2014. Vystoupila na punkovém festivalu v Mírovce 23. 9. 2023 společně se Stopif, Vision Days, Zputnikem a dalšími kapelami.",
+  "description": "Česká punkrocková kapela z Litomyšle, která podle vlastního webu působí od roku 2014. Vystoupila na punkovém festivalu v Mírovce 23. 9. 2023 společně se Stopif, Vision Days, Zputnikem a dalšími kapelami. Dne 22. 3. 2024 vystoupila jako host na koncertě N.V.Ú. a Streetmachine v klubu Tyjátr ve Svitavách v rámci Mosh & Pogo Tour 2024.",
   "rok-od": 2014,
   "rok-do": null,
   "prvni koncert": null,
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Uvádí historické koncerty kapely včetně společných akcí s !V.V.Ú. a N.V.Ú."
+    },
+    {
+      "id": "S4",
+      "title": "N.V.Ú., Streetmachine, Upside Down!cz – Mosh & Pogo Tour 2024",
+      "publisher": "SMSticket / klub TYJÁTR Svitavy",
+      "url": "https://www.smsticket.cz/vstupenky/42905-n-v-u-streetmachine-upside-down-cz-mosh-pogo-tour-2024-alternativni-klub-tyjatr-svitavy-n-v-u-",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Pořadatelské vstupenkové oznámení potvrzuje koncert 22. 3. 2024 v klubu Tyjátr ve Svitavách a uvádí Upside Down!cz jako hosta společného turné N.V.Ú. a Streetmachine."
     }
   ],
   "field_verification": {
@@ -114,7 +123,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -148,8 +158,41 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
