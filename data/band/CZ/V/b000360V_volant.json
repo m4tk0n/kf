@@ -72,15 +72,6 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Koncertní archiv uvádí Volant mezi účinkujícími Punk Islandu v Dobrohošti 19. 7. 2003."
-    },
-    {
-      "id": "PI2003_TOTACI",
-      "title": "Punk Island 2003 – koncertní archiv",
-      "publisher": "Totální nasazení",
-      "url": "https://totaci.cz/koncerty",
-      "accessed_at": "2026-12-13",
-      "type": "concert_archive",
-      "notes": "Koncertní archiv Totálního nasazení uvádí Volant na Punk Islandu v Dobrohošti dne 19. 7. 2003."
     }
   ],
   "field_verification": {
@@ -122,8 +113,7 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3",
-        "PI2003_TOTACI"
+        "S3"
       ]
     },
     "/rok-od": {
@@ -167,8 +157,7 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3",
-        "PI2003_TOTACI"
+        "S3"
       ]
     },
     "/urls/web": {
@@ -299,6 +288,102 @@
         "S1",
         "S2"
       ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
