@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punková kapela, která přijala definitivní název Svoloč koncem roku 2003. Bandzone uvádí alba Běda Vám...! (2005), Denní tisk (2009) a Je mi tě líto Republiko (2011). Kapela vystoupila s Vision Days a Švindlem 19. 1. 2024 v Auto DA FÉ music pub na Kladně.",
+  "description": "Česká punková kapela, která přijala definitivní název Svoloč koncem roku 2003. Bandzone uvádí alba Běda Vám...! (2005), Denní tisk (2009) a Je mi tě líto Republiko (2011). Kapela vystoupila s Vision Days a Švindlem 19. 1. 2024 v Auto DA FÉ music pub na Kladně. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
@@ -62,6 +62,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_biography",
       "notes": "Historický text popisuje vývoj sestavy a uvádí, že kapela přijala definitivní název Svoloč koncem roku 2003."
+    },
+    {
+      "id": "S4",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Svoloč na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -123,7 +132,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -214,7 +224,56 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
