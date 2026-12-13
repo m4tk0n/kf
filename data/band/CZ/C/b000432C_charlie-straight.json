@@ -1,0 +1,282 @@
+{
+  "id": "b000432C",
+  "name": "Charlie Straight",
+  "genres": [
+    "indie rock",
+    "indie pop",
+    "britpop"
+  ],
+  "country": "CZ",
+  "city": "Třinec",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/charliestraight",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Třinecká indie-rocková a britpopová kapela Charlie Straight vznikla v roce 2006 jako školní skupina. Tvořili ji Albert Černý (zpěv, kytara), Michal Šupák (klávesy a kytary), Jan „Johnny“ Cienciala (baskytara) a Pavel Pilch (bicí). Debut She's a Good Swimmer (2009) získal tři ceny Anděl, následovalo album Someone With a Slow Heartbeat (2012). Kapela získala také ocenění MTV EMA Best Czech/Slovak Act a v říjnu 2013 oznámila neurčitou pauzu, která znamenala konec její činnosti. Vystoupila na Ostrava Music City 2008.",
+  "rok-od": 2006,
+  "rok-do": 2013,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2009,
+      "nazev": "She's a Good Swimmer",
+      "nosic": "album"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Someone With a Slow Heartbeat",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Charlie Straight – profil a diskografie",
+      "publisher": "CzechMusic",
+      "url": "https://www.czechmusic.net/band.php?id=1869-Charlie-Straight",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí Třinec, aktivitu 2006–2013, sestavu a dvě alba."
+    },
+    {
+      "id": "S2",
+      "title": "Charlie Straight – historie a diskografie",
+      "publisher": "Hudební knihovna",
+      "url": "https://www.hudebniknihovna.cz/charlie-straight.html",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí vznik v roce 2006, sestavu, žánr indie pop a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Charlie Straight – rozhovor a historie",
+      "publisher": "Radio Prague International",
+      "url": "https://english.radio.cz/charlie-straight-young-czech-britpop-or-indy-pop-band-8552451",
+      "accessed_at": "2026-12-13",
+      "type": "radio_interview",
+      "notes": "Potvrzuje vznik v Třinci v roce 2006 a britpopové/indie zaměření."
+    },
+    {
+      "id": "S4",
+      "title": "Charlie Straight – konec kapely",
+      "publisher": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/kultura-skupina-charlie-straight-konci-207037",
+      "accessed_at": "2026-12-13",
+      "type": "press_report",
+      "notes": "Uvádí oznámení pauzy v říjnu 2013 a historii kapely."
+    },
+    {
+      "id": "S5",
+      "title": "Ostrava Music City 2008 – program",
+      "publisher": "PUNK IS NOT DEAD",
+      "url": "https://hudba-sport.estranky.cz/clanky/kapely_konzerty-a-festivaly.html",
+      "accessed_at": "2026-12-13",
+      "type": "event_program",
+      "notes": "Uvádí Charlie Straight na Red Stage 20. 9. 2008 v Ostravě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
