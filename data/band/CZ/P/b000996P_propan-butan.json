@@ -1,0 +1,153 @@
+{
+  "id": "b000996P",
+  "name": "Propan-Butan",
+  "genres": [
+    "punk",
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": "Kladno",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/pb",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punk-hardcoreová kapela z Kladna. Podle kapelního profilu funguje od roku 2001. Vystoupila na VoBrKo festu IV v Brandýsku 13. 6. 2026 společně s Fiaskem, E!E, P.U.M., Reckless a The Basketles.",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Fiasko – koncerty",
+      "publisher": "Kapela Fiasko",
+      "url": "https://www.kapelafiasko.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí Fiasko a účinkující VoBrKo festu IV v Brandýsku 13. 6. 2026: E!E, P.U.M., Propan-Butan, Reckless a The Basketles."
+    },
+    {
+      "id": "S2",
+      "title": "Propan-Butan – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pb",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil označuje Propan-Butan jako punk-hardcoreovou kapelu z Kladna."
+    },
+    {
+      "id": "S3",
+      "title": "Propan-Butan – profil kapely",
+      "publisher": "Kapely.com",
+      "url": "https://www.kapely.com/detail:Propan-Butan:1495:57::::111111:0",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí Kladno, punkové zaměření, rok fungování od 2001 a pětičlennou sestavu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
