@@ -55,6 +55,15 @@
       "accessed_at": "2026-12-12",
       "type": "music_archive_band_profile",
       "notes": "Punk.cz uvádí bratislavskou Oi! punkovou kapelu založenou 6. 6. 2000, první koncert v roce 2001 v Labyrint Pube v Bratislavě. Profil uvádí sestavu Roman (kytara/zpěv), Neupi (basa), Andrej (bicí), Zelo (harmonika/kytara/zpěv/klávesy), Pista (zpěv) a e-mail cenzura@atlas.sk."
+    },
+    {
+      "id": "S64",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový festivalový přehled uvádí Cenzúru v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008. Přehled obsahuje časový program obou festivalových dnů."
     }
   ],
   "field_verification": {
@@ -65,7 +74,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S64"
       ]
     },
     "/genres": {
@@ -133,7 +143,8 @@
       "source_ids": [
         "S61",
         "S62",
-        "S63"
+        "S63",
+        "S64"
       ]
     },
     "/urls/web": {
