@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská punkrocková kapela Auróra (v některých dobových zápisech Aurora) z Győru, založená v roce 1983. Zakládající sestavu tvořili László „Vigi“ Víg (kytara), János „Galacs“ Pozsgay (baskytara), Attila Polyák (bicí) a János „Dauer“ Demeter (zpěv). Po odchodu původního zpěváka se sestava proměnila; v letech 1983–1984 zpívala Kriszta Botos a později převzal zpěv Vigi. V 90. letech se zvuk kapely vrátil k punkovým kořenům a rozšířil o dechové nástroje. Oficiální biografie popisuje historii od založení přes alba Viszlát Iván (1989), Előre Kurvák, Gengszterek (1992), FelTámadás (1993), Mindhalálig Punk (1994, společně s Wizo), Keserű Cukor (1995), Nincs Karácsony (1996) a Illegális Bál (1997) až po novější tvorbu. Současná sestava uvedená na oficiálním webu: Vigi (zpěv, kytara), Péter Sárközi (baskytara), Norbert Víg (bicí) a Zakor Dávid (doprovodný zpěv). Kapela je doložena na Punk Islandu I (2002), II (2003), IV (2005), V (2006) a na speciálních akcích Punk Island v Bratislavě v roce 2025.",
+  "description": "Maďarská punkrocková kapela Auróra (v některých dobových zápisech Aurora) z Győru, založená v roce 1983. Zakládající sestavu tvořili László „Vigi“ Víg (kytara), János „Galacs“ Pozsgay (baskytara), Attila Polyák (bicí) a János „Dauer“ Demeter (zpěv). Po odchodu původního zpěváka se sestava proměnila; v letech 1983–1984 zpívala Kriszta Botos a později převzal zpěv Vigi. V 90. letech se zvuk kapely vrátil k punkovým kořenům a rozšířil o dechové nástroje. Oficiální biografie popisuje historii od založení přes alba Viszlát Iván (1989), Előre Kurvák, Gengszterek (1992), FelTámadás (1993), Mindhalálig Punk (1994, společně s Wizo), Keserű Cukor (1995), Nincs Karácsony (1996) a Illegális Bál (1997) až po novější tvorbu. Současná sestava uvedená na oficiálním webu: Vigi (zpěv, kytara), Péter Sárközi (baskytara), Norbert Víg (bicí) a Zakor Dávid (doprovodný zpěv). Kapela je doložena na Punk Islandu I (2002), II (2003), IV (2005), V (2006) a na speciálních akcích Punk Island v Bratislavě v roce 2025. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "rok-od": 1983,
   "rok-do": null,
   "prvni koncert": null,
@@ -220,6 +220,15 @@
       "accessed_at": "2026-12-13",
       "type": "music_biography",
       "notes": "Uvádí Győr, Maďarsko, vznik v roce 1983, punkový žánr a současnou sestavu včetně rolí."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -270,7 +279,8 @@
         "S48",
         "S49",
         "S50",
-        "S51"
+        "S51",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -321,7 +331,8 @@
         "PI2005_PG",
         "S52",
         "S53",
-        "S54"
+        "S54",
+        "PI2006_PG"
       ]
     },
     "/urls/web": {
@@ -1436,6 +1447,38 @@
       "source_ids": []
     },
     "/sources/10/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/notes": {
       "verified": true,
       "source_ids": []
     }
