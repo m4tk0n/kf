@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slánská punkrocková skupina vzniklá na přelomu listopadu a prosince 1990 z punk-metalové kapely Dehöt, kterou tvořili spolužáci ze slánského gymnázia. Po odchodu zpěváka Viktora pokračovala trojice Martin Janda (kytara, zpěv), Svatopluk Šváb (baskytara, zpěv) a Pavel Pospíšil (bicí) pod novým názvem. První koncert pod názvem Totální nasazení Punk.cz klade do roku 1991. V září 1991 vzniklo demo Wiktorovy ostatky, v září 1992 demo Dneska má svátek Marie. Kapela zůstala aktivní a postupně vydala řadu studiových i živých nahrávek. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. V oficiálním koncertním archivu kapely je uvedeno její vystoupení na Punk Islandu v Dobrohošti v červenci 2003. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024. Kapela byla uvedena v plánovaném line-upu Bastardfestu vol. VI v Kladně 22. 1. 2022; akce byla zrušena.",
+  "description": "Slánská punkrocková skupina vzniklá na přelomu listopadu a prosince 1990 z punk-metalové kapely Dehöt, kterou tvořili spolužáci ze slánského gymnázia. Po odchodu zpěváka Viktora pokračovala trojice Martin Janda (kytara, zpěv), Svatopluk Šváb (baskytara, zpěv) a Pavel Pospíšil (bicí) pod novým názvem. První koncert pod názvem Totální nasazení Punk.cz klade do roku 1991. V září 1991 vzniklo demo Wiktorovy ostatky, v září 1992 demo Dneska má svátek Marie. Kapela zůstala aktivní a postupně vydala řadu studiových i živých nahrávek. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. V oficiálním koncertním archivu kapely je uvedeno její vystoupení na Punk Islandu v Dobrohošti v červenci 2003. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024. Kapela byla uvedena v plánovaném line-upu Bastardfestu vol. VI v Kladně 22. 1. 2022; akce byla zrušena. Vystoupil(a) na festivalu Rock for JK Manětín 2023 dne 5. 7. 2023.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": "1991",
@@ -181,6 +181,15 @@
       "accessed_at": "2026-12-13",
       "type": "cancelled_event_reference",
       "notes": "SMS Ticket uvádí Totální nasazení mezi plánovanými účinkujícími Bastardfestu vol. VI dne 22. 1. 2022; akce byla zrušena, nejde o doklad odehraného koncertu."
+    },
+    {
+      "id": "S11",
+      "title": "Rock for JK Manětín 2023 (vol. 14)",
+      "publisher": "Darkzin",
+      "url": "https://post.darkzin.cz/archiv-probehlych-akci/rock-for-jk-manetin-2023-vol-14-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Potvrzuje účast Totální nasazení na festivalu 5. 7. 2023 v Manětíně."
     }
   ],
   "field_verification": {
@@ -260,7 +269,8 @@
         "PI2005_PG",
         "PI2005_PP",
         "S9",
-        "S10"
+        "S10",
+        "S11"
       ]
     },
     "/rok-od": {
@@ -308,7 +318,8 @@
         "PI2005_PG",
         "PI2005_PP",
         "S9",
-        "S10"
+        "S10",
+        "S11"
       ]
     },
     "/diskografie/0/rok": {
@@ -1061,6 +1072,54 @@
       "verified": true,
       "source_ids": [
         "S10"
+      ]
+    },
+    "/sources/10": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/id": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/title": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/url": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/type": {
+      "verified": true,
+      "source_ids": [
+        "S11"
+      ]
+    },
+    "/sources/10/notes": {
+      "verified": true,
+      "source_ids": [
+        "S11"
       ]
     }
   }
