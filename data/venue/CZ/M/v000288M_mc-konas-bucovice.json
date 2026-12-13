@@ -1,0 +1,123 @@
+{
+  "id": "v000288M",
+  "name": "MC Koňas",
+  "country": "CZ",
+  "city": "Bučovice",
+  "address": null,
+  "description": "Hudební prostor uváděný pamětníkem jako MC Koňas v budově starého kina v Bučovicích. V roce 2024 zdejší pamětník uvedl, že zde v roce 1995 nebo 1996 navštívil koncert Šílené komtesy. Přesná adresa, oficiální název budovy a doba provozu zatím nejsou nezávisle ověřeny.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Šílená komtesa – Fetiš (1997), včetně komentářů",
+      "publisher": "Kali Music",
+      "url": "https://kali-music.cz/silena-komtesa-fetis-1997/",
+      "accessed_at": "2026-12-13",
+      "type": "eyewitness_comment",
+      "notes": "Komentář Marka Hrouzka z 29. 11. 2024 uvádí přímou vzpomínku na koncert Šílené komtesy v MC Koňas v Bučovicích, v prostoru starého kina. Rok uvádí nejistě jako 1995 nebo 1996. Jde o svědectví návštěvníka; přesný den, rok, adresa a právní/oficiální název prostoru nejsou doloženy."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
