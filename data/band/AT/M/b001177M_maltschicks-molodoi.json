@@ -18,9 +18,9 @@
   "description": "Rakouská streetpunková a hardcorepunková kapela z Vídně, založená v roce 1998. Její zvuk navazuje na chaospunk, syrový skandinávský hardcore 80. let a americký street punk 90. let. Kapela byla aktivní s přestávkami až do roku 2019; mezi jejími nahrávkami jsou EP K.u.K Punx (2001) a další tituly Momento Mori a Tot In Wien. Ticketportal zařadil Maltschicks Molodoi mezi zahraniční účinkující Punk Islandu vol. 6 v roce 2007, avšak kapela není uvedena v dochovaném časovém rozpisu Punk Portálu; proto je účast zaznamenána jako oznámení v širším festivalovém line-upu, nikoli jako potvrzené odehrané vystoupení. Punk Portál navíc dokládá koncertní činnost kapely pod variantou zápisu „Maltschik's Molodoi“ v Budapešti (18. 12. 2004) a ve Vídni (5. 3. 2005).",
   "diskografie": [
     {
-      "title": "K.u.K Punx",
-      "year": 2001,
-      "type": "EP"
+      "rok": 2001,
+      "nazev": "K.u.K Punx",
+      "nosic": "EP"
     }
   ],
   "members": [],
@@ -167,27 +167,6 @@
       ]
     },
     "/diskografie/0": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/0/title": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/0/year": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/diskografie/0/type": {
       "verified": true,
       "source_ids": [
         "S1",
@@ -388,6 +367,27 @@
     "/rok-do": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   },
   "rok-od": 1998,
