@@ -1,0 +1,247 @@
+{
+  "id": "b001174N",
+  "name": "No Man's Band",
+  "country": "RO",
+  "city": "Timișoara",
+  "genres": [
+    "punk rock",
+    "hardcore punk",
+    "ska"
+  ],
+  "rok_od": 2003,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": "http://nomansband.go.ro/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rumunská punkrocková kapela z Timișoary, založená v roce 2003. Její hudba kombinuje punk rock s hardcore a ska vlivy; texty se věnují společenským problémům i osobním tématům a jsou psány rumunsky i anglicky. Biografický profil uvádí jako základní sestavu Arthura (kytara, zpěv), Oanu (baskytara, zpěv) a Richieho (bicí, scream); v rané etapě se připojili také Florutz (zpěv, 2004–2005) a Vladutz (kytara, 2003). No Man's Band je uvedena v časovém programu Punk Islandu vol. 6 dne 20. 7. 2007.",
+  "diskografie": [],
+  "members": [
+    {
+      "name": "Arthur",
+      "role": "kytara, zpěv"
+    },
+    {
+      "name": "Oana",
+      "role": "baskytara, zpěv"
+    },
+    {
+      "name": "Richie",
+      "role": "bicí, scream"
+    },
+    {
+      "name": "Florutz",
+      "role": "zpěv (2004–2005)"
+    },
+    {
+      "name": "Vladutz",
+      "role": "kytara (2003)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "No Man's Band – biografie",
+      "publisher": "Urban.ro",
+      "url": "https://www.urban.ro/summer-of-punk-iv-in-underworld-club/",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Profil uvádí Timișoaru, Rumunsko, vznik v roce 2003, punk rock s hardcore a ska vlivy, jazyk textů a členy včetně jejich rolí a období."
+    },
+    {
+      "id": "S2",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program uvádí Noman´s Band (RO) v pátek 20. 7. 2007 v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok_do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/4/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/4/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
