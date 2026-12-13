@@ -7,9 +7,7 @@
     "punk rock",
     "indie punk"
   ],
-  "rok_od": 1999,
   "prvni_koncert": null,
-  "rok_do": null,
   "urls": {
     "web": "https://titosbojs.bandcamp.com/",
     "bandzone": null,
@@ -131,14 +129,6 @@
       "verified": true,
       "source_ids": [
         "S1"
-      ]
-    },
-    "/rok_od": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3"
       ]
     },
     "/prvni koncert": {
@@ -405,10 +395,6 @@
       "verified": false,
       "source_ids": []
     },
-    "/rok_do": {
-      "verified": false,
-      "source_ids": []
-    },
     "/sources/0": {
       "verified": true,
       "source_ids": []
@@ -536,6 +522,20 @@
     "/sources/3/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
     }
-  }
+  },
+  "rok-od": 1999,
+  "rok-do": null
 }
