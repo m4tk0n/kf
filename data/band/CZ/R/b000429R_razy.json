@@ -1,0 +1,287 @@
+{
+  "id": "b000429R",
+  "name": "Rázy",
+  "genres": [
+    "rock",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Velká Polom",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/razy",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Moravská alternativně-rocková kapela Rázy vznikla v polovině roku 2004 ve Velké Polomi u Ostravy. Vydala demo CD Déšť (2008), Probuzení (2010), miniCD Spolu (2014) a album ZeMĚ (2016). V únoru 2017 oznámila ukončení činnosti; v roce 2018 se její členové znovu spojili a pokračovali pod názvem OdZeMě, s odlišným hudebním zaměřením. Vystoupila na festivalu Ostrava Music City 2008.",
+  "rok-od": 2004,
+  "rok-do": 2017,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2008,
+      "nazev": "Déšť",
+      "nosic": "demo CD"
+    },
+    {
+      "rok": 2010,
+      "nazev": "Probuzení",
+      "nosic": "demo CD"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Spolu",
+      "nosic": "mini CD"
+    },
+    {
+      "rok": 2016,
+      "nazev": "ZeMĚ",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Rázy – profil, historie a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/razy",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí vznik ve Velké Polomi v polovině roku 2004, nahrávky a konec kapely v roce 2017."
+    },
+    {
+      "id": "S2",
+      "title": "OdZeMě – oficiální historie",
+      "publisher": "OdZeMě",
+      "url": "https://odzeme.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik OdZeMě v roce 2018 přerodem kapely Rázy."
+    },
+    {
+      "id": "S3",
+      "title": "Ostrava Music City 2008 – program",
+      "publisher": "PUNK IS NOT DEAD",
+      "url": "https://hudba-sport.estranky.cz/clanky/kapely_konzerty-a-festivaly.html",
+      "accessed_at": "2026-12-13",
+      "type": "event_program",
+      "notes": "Uvádí Rázy na Red Stage 20. 9. 2008 v Ostravě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
