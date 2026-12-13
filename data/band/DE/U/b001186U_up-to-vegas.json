@@ -18,7 +18,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Německá čtyřčlenná kapela Up To Vegas z Karlsruhe, která propojuje psychobilly, rockabilly a punk rock; sama sebe a vydavatelské katalogy označují také jako Punkabilly. V rozhovoru z roku 2003 členové uvedli, že spolu hrají přibližně dva roky, tedy od začátku dekády. Vydali mini-CD For Once and All, album Voodoo Truckin (2003), album Punkstyle Rock'n'Roll (2005) a EP Hellish Nightmare (rok vydání neuveden). Dobový rozhovor uvádí sestavu Dr. F. (zpěv), Carlos (baskytara), Ace (bicí) a Shaft (kytara). Předfestivalový článek Vasárnap z 16. 7. 2004 řadí Up to Vegas mezi očekávané účinkující Punk Islandu 16.–17. 7. 2004 a popisuje jejich rockabilly zvuk s kontrabasem místo baskytary; jde o oznámení v předfestivalovém preview, nikoli samostatné potvrzení odehraného vystoupení.",
+  "description": "Německá čtyřčlenná kapela Up To Vegas z Karlsruhe, která propojuje psychobilly, rockabilly a punk rock; sama sebe a vydavatelské katalogy označují také jako Punkabilly. V rozhovoru z roku 2003 členové uvedli, že spolu hrají přibližně dva roky, tedy od začátku dekády. Vydali mini-CD For Once and All, album Voodoo Truckin (2003), album Punkstyle Rock'n'Roll (2005) a EP Hellish Nightmare (rok vydání neuveden). Dobový rozhovor uvádí sestavu Dr. F. (zpěv), Carlos (baskytara), Ace (bicí) a Shaft (kytara). Předfestivalový článek Vasárnap z 16. 7. 2004 řadí Up to Vegas mezi očekávané účinkující Punk Islandu 16.–17. 7. 2004 a popisuje jejich rockabilly zvuk s kontrabasem místo baskytary; jde o oznámení v předfestivalovém preview, nikoli samostatné potvrzení odehraného vystoupení. Koncertní archiv Jazznrhythm dokládá jejich vystupování v Německu v letech 2004–2007.",
   "diskografie": [
     {
       "title": "For Once and All",
@@ -104,6 +104,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_preview",
       "notes": "Článek z 16. 7. 2004 uvádí německou rockabilly kapelu Up to Vegas v programu Punk Islandu 16.–17. 7. 2004; popisuje také její kontrabas místo baskytary."
+    },
+    {
+      "id": "S7",
+      "title": "Up To Vegas – concert archive",
+      "publisher": "Jazznrhythm – Karlsruher Archiv",
+      "url": "https://jazznrhythm.com/up-to-vegas",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Archiv eviduje koncerty Up To Vegas v Karlsruhe, Erlangenu a dalších německých městech v letech 2004–2007, včetně koncertů v roce 2004 a 2006."
     }
   ],
   "field_verification": {
@@ -178,7 +187,8 @@
         "S2",
         "S3",
         "S4",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/diskografie": {
@@ -201,7 +211,8 @@
         "S2",
         "S3",
         "S4",
-        "S6"
+        "S6",
+        "S7"
       ]
     },
     "/diskografie/0": {
@@ -571,6 +582,38 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
