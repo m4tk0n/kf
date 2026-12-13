@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Britská punková kapela založená v roce 1979 v Tunbridge Wells. Vystoupila na Festu Pod Parou v Trutnově 25.–27. 7. 2024 společně s N.V.Ú. a dalšími kapelami. V červenci 2008 vystoupila také na festivalu Punk Island v Dobrohošti na Slovensku.",
+  "description": "Britská punková kapela založená v roce 1979 v Tunbridge Wells. Vystoupila na Festu Pod Parou v Trutnově 25.–27. 7. 2024 společně s N.V.Ú. a dalšími kapelami. V červenci 2008 vystoupila také na festivalu Punk Island v Dobrohošti na Slovensku. Kapela je uvedena také v programu Punk Islandu vol. 7 v červenci 2008.",
   "rok-od": 1979,
   "rok-do": null,
   "prvni koncert": null,
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový festivalový přehled uvádí Anti-Nowhere League v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "PI2008_PG",
+      "title": "Punk Island vol. 7 – program and line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program Punk Islandu vol. 7 v Dobrohošti 18.–19. 7. 2008 uvádí Anti-Nowhere League v line-upu."
     }
   ],
   "field_verification": {
@@ -103,7 +112,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2008_PG"
       ]
     },
     "/rok-od": {
@@ -137,7 +147,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2008_PG"
       ]
     }
   }
