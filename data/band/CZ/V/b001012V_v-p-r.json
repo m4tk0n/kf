@@ -1,0 +1,134 @@
+{
+  "id": "b001012V",
+  "name": "V.P.R.",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Pardubice",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pardubická punkrocková kapela V.P.R. je zkratkou názvu Vražda pana Reimonta. Podle profilu kapely vznikla v roce 1997 a první koncert odehrála 1. 9. 1999. Její účast na akcích s !V.V.Ú. uvádí oficiální koncertní archiv !V.V.Ú.",
+  "rok-od": 1997,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí účinkující na koncertech a festivalech v letech 2019–2026."
+    },
+    {
+      "id": "S2",
+      "title": "V.P.R. – profil a historie kapely",
+      "publisher": "Effect Music Club",
+      "url": "https://effectmusic.cz/partydetail.php?d=122006&s=melo.php",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí punkrockové zaměření, Pardubice, vznik v roce 1997 a první koncert 1. 9. 1999."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
