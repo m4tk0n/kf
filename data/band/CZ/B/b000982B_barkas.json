@@ -1,0 +1,151 @@
+{
+  "id": "b000982B",
+  "name": "Barkas",
+  "genres": [
+    "punk",
+    "oi!"
+  ],
+  "country": "CZ",
+  "city": "Hradec Králové",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/barkas",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punková a Oi! kapela z Hradce Králové, konkrétně ze Slezského Předměstí. Její vystoupení je doloženo na festivalu Benefičák na číču ve Vraclavi 18. 7. 2026 a také na akci v Plzni-Božkově 30. 5. 2026.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Benefičák na číču – program a profily účinkujících",
+      "publisher": "Spolek Společně srdcem pro zvířata",
+      "url": "https://festival.sspz.cz/index.html",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Oficiální program uvádí účinkující festivalu Benefičák na číču ve Vraclavi 17.–18. 7. 2026 a popisuje jejich žánry či původ."
+    },
+    {
+      "id": "S4",
+      "title": "Barkas – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/barkas",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil uvádí Hradec Králové a charakterizuje kapelu jako punk/Oi! United."
+    },
+    {
+      "id": "S5",
+      "title": "Barkas – koncertní záznam",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=11745",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí Barkas mezi účinkujícími akce 30. 5. 2026 v Plzni-Božkově."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
