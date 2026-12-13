@@ -1,0 +1,234 @@
+{
+  "id": "v000273K",
+  "name": "Korunní pevnůstka",
+  "country": "CZ",
+  "city": "Olomouc",
+  "address": {
+    "street": "17. listopadu",
+    "number": "939"
+  },
+  "description": "Festivalový areál a venkovní koncertní prostor v Olomouc. Konání akce Fest Pod Parou 2025 – Korunní pevnůstka, Olomouc na tomto místě je doloženo pořadatelskými a festivalovými zdroji.",
+  "urls": {
+    "facebook": null,
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Program Fest Pod Parou 2025 – kompletní minutový line-up",
+      "publisher": "Fest Pod Parou",
+      "url": "https://podparou.cz/lineup",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_running_order",
+      "notes": "Oficiální program pořadatele uvádí 39 kapel včetně přesných dat a časů jednotlivých setů na třech festivalových dnech 17.–19. 7. 2025. N.V.Ú. vystoupila 19. 7. 2025 od 18:25 do 19:15."
+    },
+    {
+      "id": "S2",
+      "title": "LINE UP FPP 2025 – oznámení pořadatele",
+      "publisher": "Fest Pod Parou",
+      "url": "https://www.podparou.cz/index.php/novinky/detail/id/2459",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup_announcement",
+      "notes": "Pořadatel potvrzuje 22. ročník festivalu 17.–19. 7. 2025 v Korunní pevnůstce v Olomouci a účast 39 kapel z 11 zemí."
+    },
+    {
+      "id": "S3",
+      "title": "FEST POD PAROU 2025 – událost a účinkující",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/554656-olomouc-korunni-pevnustka-fest-pod-parou-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_event_listing",
+      "notes": "Událost uvádí Korunní pevnůstku, adresu 17. listopadu 939, Olomouc a další podrobnosti programu. Některé dny/pořadí jsou v textu Bandzone zkrácené; autoritativní časový program je S1."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
