@@ -8,9 +8,7 @@
     "hardcore punk",
     "ska"
   ],
-  "rok_od": 2003,
   "prvni_koncert": null,
-  "rok_do": null,
   "urls": {
     "web": null,
     "bandzone": null,
@@ -92,17 +90,7 @@
         "S1"
       ]
     },
-    "/rok_od": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
     "/prvni_koncert": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/rok_do": {
       "verified": false,
       "source_ids": []
     },
@@ -322,6 +310,18 @@
     "/sources/1/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
     }
-  }
+  },
+  "rok-od": 2003,
+  "rok-do": null
 }
