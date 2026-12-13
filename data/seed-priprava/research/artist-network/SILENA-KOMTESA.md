@@ -297,3 +297,13 @@ Zvlášť prověřit, zda je Petr Jurníček, o němž Mikroregion Kahan uvádí
 5. Hledat plakáty a lokální tisk v Rosicích, Zbýšově, Ivančicích, Brně a Znojmě pro období 1990–1999.
 6. Zkusit dohledat další veřejné vzpomínky Petra Jurníčka nebo ostatních členů, ale žádnou sestavu neodvozovat z jediné známé osoby.
 7. Jakmile bude nalezen potvrzený koncert, okamžitě vytvořit event a venue záznam, zkontrolovat všechny účinkující a založit/aktualizovat profily všech doložených kapel podle pravidel K&F.
+
+
+## Dodatečné ověření nahrávací lokace Fetiše – Kino Horník, Zbýšov (2026-12-13)
+
+- Článek Jiřího Kalemby na Kali Music uvádí, že kazeta `Fetiš` byla nahrána „na ex“ dne 20. 12. 1997 v kině Horník ve Zbýšově. Tento údaj je nutné chápat jako místo a datum pořízení nahrávky; sám o sobě nedokládá veřejný koncert ani samostatnou koncertní akci.
+- Městské kulturní centrum Zbýšov na oficiální stránce Kina Horník uvádí adresu Masarykova 582, Zbýšov a současné využití sálu pro kulturní akce: https://mkczbysov.cz/kino-hornik/.
+- Katalog kin Biograf.sk uvádí u kina Horník adresu Masarykova 582 a období provozu 1977–2000; stavba byla dokončena v květnu 1977 a slavnostně otevřena 3. 9. 1977: https://tubolokino.sk/mapa/hornik-zbysov/.
+- ČTK / Seznam Zprávy potvrzují, že kino ukončilo běžné promítání na konci roku 2000 a po rekonstrukci znovu otevřelo v roce 2022: https://www.seznamzpravy.cz/clanek/regiony-zpravy-jihomoravsky-kraj-ve-zbysove-opravili-kino-hornik-promitat-bude-po-22-letech-196743.
+- Časová a místní identifikace kina je tedy konzistentní s tvrzením Kali Music o nahrávání v roce 1997. Prozatím však není důvod vytvářet samostatný event ani evidovat Kino Horník jako koncertní venue této kapely: doložena je nahrávací session, nikoli veřejné vystoupení.
+- Sestava uvedená v článku Kali Music zůstává přiřazena pouze k nahrávce/období `Fetiš`: Crazy – zpěv; Staš Man – saxofon; Klukáš – kytara; Mara – baskytara; Motýl Ota – bicí. Bez dalších pramenů nelze tuto sestavu zobecnit na album z roku 1991, `Psychalgii` ani všechny koncerty kapely.
