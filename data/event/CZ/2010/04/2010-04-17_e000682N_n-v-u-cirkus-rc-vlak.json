@@ -1,0 +1,182 @@
+{
+  "id": "e000682N",
+  "name": "N.V.Ú. / Cirkus – RC Vlak",
+  "datum_od": "2010-04-17",
+  "datum_do": "2010-04-17",
+  "country": "CZ",
+  "city": "Liberec",
+  "venue_id": "v000280R",
+  "tour_id": null,
+  "band_ids": [
+    "b000134N"
+  ],
+  "time_start": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "N.V.Ú., Cirkus – koncertní oznámení",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=10600",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Dobové oznámení uvádí 17. 4. 2010 v RC Vlak v Liberci kapely N.V.Ú. a Cirkus."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-04-17",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum je doloženo dobovým koncertním oznámením; samotné odehrání není tímto oznámením potvrzeno."
+    }
+  ],
+  "notes": "Dobové oznámení uvádí line-up N.V.Ú. a Cirkus. Identita kapely Cirkus není z dostupných pramenů jednoznačně určena, proto zatím nemá samostatné ID a není připojena do band_ids. V diskusi návštěvník doplnil Konflikt, ale bez potvrzení pořadatelem; Konflikt není zahrnut do line-upu. Oznámení nepotvrzuje samotné odehrání.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
