@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská punkrocková kapela Auróra (v některých dobových zápisech Aurora) z Győru, založená v roce 1983. Zakládající sestavu tvořili László „Vigi“ Víg (kytara), János „Galacs“ Pozsgay (baskytara), Attila Polyák (bicí) a János „Dauer“ Demeter (zpěv). Po odchodu původního zpěváka se sestava proměnila; v letech 1983–1984 zpívala Kriszta Botos a později převzal zpěv Vigi. V 90. letech se zvuk kapely vrátil k punkovým kořenům a rozšířil o dechové nástroje. Oficiální biografie popisuje historii od založení přes alba Viszlát Iván (1989), Előre Kurvák, Gengszterek (1992), FelTámadás (1993), Mindhalálig Punk (1994, společně s Wizo), Keserű Cukor (1995), Nincs Karácsony (1996) a Illegális Bál (1997) až po novější tvorbu. Současná sestava uvedená na oficiálním webu: Vigi (zpěv, kytara), Péter Sárközi (baskytara), Norbert Víg (bicí) a Zakor Dávid (doprovodný zpěv). Kapela je doložena na Punk Islandu I (2002), II (2003), IV (2005), V (2006) a na speciálních akcích Punk Island v Bratislavě v roce 2025. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy.",
+  "description": "Maďarská punkrocková kapela Auróra (v některých dobových zápisech Aurora) z Győru, založená v roce 1983. Zakládající sestavu tvořili László „Vigi“ Víg (kytara), János „Galacs“ Pozsgay (baskytara), Attila Polyák (bicí) a János „Dauer“ Demeter (zpěv). Po odchodu původního zpěváka se sestava proměnila; v letech 1983–1984 zpívala Kriszta Botos a později převzal zpěv Vigi. V 90. letech se zvuk kapely vrátil k punkovým kořenům a rozšířil o dechové nástroje. Oficiální biografie popisuje historii od založení přes alba Viszlát Iván (1989), Előre Kurvák, Gengszterek (1992), FelTámadás (1993), Mindhalálig Punk (1994, společně s Wizo), Keserű Cukor (1995), Nincs Karácsony (1996) a Illegális Bál (1997) až po novější tvorbu. Současná sestava uvedená na oficiálním webu: Vigi (zpěv, kytara), Péter Sárközi (baskytara), Norbert Víg (bicí) a Zakor Dávid (doprovodný zpěv). Kapela je doložena na Punk Islandu I (2002), II (2003), IV (2005), V (2006) a na speciálních akcích Punk Island v Bratislavě v roce 2025. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy. Dobový report Új Szó z července 2002 ji uvádí mezi účinkujícími prvního Punk Islandu v Dobrohošti.",
   "rok-od": 1983,
   "rok-do": null,
   "prvni koncert": null,
@@ -238,6 +238,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_preview",
       "notes": "Předfestivalový článek z 4. 7. 2003 uvádí Auróru jako maďarskou kapelu plánovanou na Punk Island v Dobrohošti 18.–19. 7. 2003; text jmenuje pouze část účinkujících."
+    },
+    {
+      "id": "PI2002_UJSZO",
+      "title": "Kinek kell ma egy sziget?",
+      "publisher": "Új Szó",
+      "url": "https://ujszo.com/kultura/kinek-kell-ma-egy-sziget",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Dobový report z 26. 7. 2002 uvádí Auróru mezi účinkujícími prvního Punk Islandu v Dobrohošti; článek zmiňuje maďarské kapely a shrnuje festival."
     }
   ],
   "field_verification": {
@@ -291,7 +300,8 @@
         "S51",
         "PI2006_PG",
         "PI2005_PP",
-        "PI2003_VASARNAP"
+        "PI2003_VASARNAP",
+        "PI2002_UJSZO"
       ]
     },
     "/rok-od": {
@@ -344,7 +354,8 @@
         "S54",
         "PI2006_PG",
         "PI2005_PP",
-        "PI2003_VASARNAP"
+        "PI2003_VASARNAP",
+        "PI2002_UJSZO"
       ]
     },
     "/urls/web": {
@@ -1523,6 +1534,38 @@
       "source_ids": []
     },
     "/sources/12/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/notes": {
       "verified": true,
       "source_ids": []
     }
