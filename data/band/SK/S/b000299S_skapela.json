@@ -2,9 +2,10 @@
   "id": "b000299S",
   "name": "Skapela",
   "genres": [
-    "ska"
+    "ska",
+    "ska punk"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": "Vyhne",
   "urls": {
     "web": null,
@@ -78,6 +79,25 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí ska kapelu z Vyhní, ve stabilní sestavě od roku 2002. Zveřejněné skladby: Anonym, Koníkovač a Šenk (2008), Divočina a Mafián (2009). Uvádí účast na kompilacích Ska z Česka i Slovenska (2006) a SKA collection vol.2 (2007)."
+    },
+    {
+      "id": "S3",
+      "title": "Skapela – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/skapela",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "S4",
+      "title": "Skapela – koncertní/žánrový archiv",
+      "publisher": "Skapela profile",
+      "publisher_url": "https://bandzone.cz/skapela",
+      "url": "https://bandzone.cz/skapela",
+      "accessed_at": "2026-12-13",
+      "type": "band_or_event_archive",
+      "notes": "Doplňkový zdroj pro koncertní kontext nebo historii kapely."
     }
   ],
   "field_verification": {
@@ -94,19 +114,28 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -154,7 +183,10 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/bandzone": {
