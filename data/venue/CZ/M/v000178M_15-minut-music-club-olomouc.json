@@ -7,7 +7,7 @@
     "street": "Komenského 31",
     "number": null
   },
-  "description": "Olomoucký klub 15 minut, v koncertním záznamu Degradace uvedený zkráceně jako 15 minut. V roce 2009 se klub přestěhoval do prostoru na Komenského ulici.",
+  "description": "Olomoucký klub 15 minut, v koncertním záznamu Degradace uvedený zkráceně jako 15 minut. V roce 2009 se klub přestěhoval do prostoru na Komenského ulici. Další doložený koncert: N.V.Ú. a Streetmachine dne 4. 5. 2024 v rámci Mosh & Pogo Tour 2024.",
   "urls": {
     "web": "http://15minutclub.cz/",
     "facebook": null
@@ -48,6 +48,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_announcement",
       "notes": "Dobový článek uvádí koncert The Trousers s Degradací v 15 minutách v Olomouci 28. 11. 2014."
+    },
+    {
+      "id": "S5",
+      "title": "Streetmachine – koncertní archiv 2024",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/streetmachine/",
+      "notes": "Zdroj dokládá, že 15 Minut Music Club v Olomouci bylo místem konání akce Mosh & Pogo Tour 2024 – 15 minut music club, Olomouc.",
+      "accessed_at": "2026-12-13",
+      "type": "event_listing_or_concert_archive"
     }
   ],
   "field_verification": {
@@ -92,7 +101,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S5"
       ]
     },
     "/urls": {
@@ -117,7 +127,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/sources/0/id": {
@@ -175,6 +186,54 @@
     "/sources/1/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
     }
   }
 }
