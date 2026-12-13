@@ -16,7 +16,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká ska-punková a reggae kapela z Prahy, která se formovala v letech 1994–1996. Původně měla hrát hardcore punk, ale pod vlivem amerických ska-punkových skupin brzy přibrala dechovou sekci a stala se jednou z prvních českých kapel zaměřených na ska punk. Od roku 1998 začala pravidelně koncertovat po klubech. Debut Fugison Party vyšel v roce 2000, následovaly ...Last Food?! (2002), Mangustrap (2004), Urban Menu (2006), Feng Shui (2008), Wasting Time (2011), Strange Love (2015) a Viva la Revolution (2020). Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
+  "description": "Česká ska-punková a reggae kapela z Prahy, která se formovala v letech 1994–1996. Původně měla hrát hardcore punk, ale pod vlivem amerických ska-punkových skupin brzy přibrala dechovou sekci a stala se jednou z prvních českých kapel zaměřených na ska punk. Od roku 1998 začala pravidelně koncertovat po klubech. Debut Fugison Party vyšel v roce 2000, následovaly ...Last Food?! (2002), Mangustrap (2004), Urban Menu (2006), Feng Shui (2008), Wasting Time (2011), Strange Love (2015) a Viva la Revolution (2020). Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče). Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 1994,
   "rok-do": null,
   "prvni koncert": null,
@@ -100,6 +100,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_reference",
       "notes": "Finální festivalový archiv uvádí účast Fast Food Orchestra na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
+    },
+    {
+      "id": "S5",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Fast Food Orchestra na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -171,7 +180,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -212,7 +222,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/diskografie/0/rok": {
@@ -453,6 +464,54 @@
       "verified": true,
       "source_ids": [
         "S4"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
