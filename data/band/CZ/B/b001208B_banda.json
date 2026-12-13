@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká ska-punková kapela z Chrudimi. Bandzone uvádí sestavu s vícehlasým zpěvem, kytarou Honczka, baskytarou Wlcka/Jirky, bicími Radise a pozounem Páji. Vydané skladby na profilu zahrnují nahrávky z let 2017–2021; úplná diskografie zatím nebyla doložena.",
+  "description": "Česká ska-punková kapela z Chrudimi. Bandzone uvádí sestavu s vícehlasým zpěvem, kytarou Honczka, baskytarou Wlcka/Jirky, bicími Radise a pozounem Páji. Vydané skladby na profilu zahrnují nahrávky z let 2017–2021; úplná diskografie zatím nebyla doložena. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -37,6 +37,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_band_profile",
       "notes": "Zařazuje Banda jako ska-punk / CZ."
+    },
+    {
+      "id": "S3",
+      "title": "Bez Šance Fest XI. – kompletní line-up a rozpis po dnech",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/51843-bez-sance-fest-xi-hospudka-u-pavla-police-nad-metuji",
+      "accessed_at": "2026-12-13",
+      "type": "official_ticketing_event_listing",
+      "notes": "Potvrzuje účast kapely Banda v sobotním programu festivalu 19. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
     }
   ],
   "field_verification": {
@@ -121,7 +130,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -170,7 +180,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -283,6 +294,54 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
