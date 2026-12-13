@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská hardcorepunková kapela založená v roce 1993. Její účast na akci Punkové Vánoce v Hradci Králové 16. 12. 2017 je uvedena v koncertním archivu Vysokého Napětí.",
+  "description": "Pražská hardcorepunková kapela založená v roce 1993. Její účast na akci Punkové Vánoce v Hradci Králové 16. 12. 2017 je uvedena v koncertním archivu Vysokého Napětí. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
   "rok-od": 1993,
   "rok-do": null,
   "prvni koncert": null,
@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Archiv Vysokého Napětí uvádí 16. 12. 2017 Punkové Vánoce v Hradci Králové (U Bejka) s kapelami Thalidomide, Degradace, Vysoké Napětí a dalšími nejmenovanými účinkujícími."
+    },
+    {
+      "id": "S3",
+      "title": "Bez Šance Fest XI. – kompletní line-up a rozpis po dnech",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/51843-bez-sance-fest-xi-hospudka-u-pavla-police-nad-metuji",
+      "accessed_at": "2026-12-13",
+      "type": "official_ticketing_event_listing",
+      "notes": "Potvrzuje účast kapely Thalidomide v sobotním programu festivalu 19. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
     }
   ],
   "field_verification": {
@@ -145,7 +154,12 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S1",
+        "S3"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -230,6 +244,54 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     }
   }
 }
