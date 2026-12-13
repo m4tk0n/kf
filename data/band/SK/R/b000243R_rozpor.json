@@ -115,6 +115,33 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový festivalový přehled uvádí Rozpor v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "S80",
+      "title": "Punk Island IV – 2005",
+      "publisher": "PunkGen",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Přehled uvádí Rozpor v sobotním programu 22.–23. 7. 2005."
+    },
+    {
+      "id": "S81",
+      "title": "Punk Island vol. 5 – 2006",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1919",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový článek uvádí Rozpor mezi účinkujícími 21.–22. 7. 2006."
+    },
+    {
+      "id": "S82",
+      "title": "Punk Island – 2008",
+      "publisher": "PunkGen",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Přehled uvádí Rozpor v programu 18.–19. 7. 2008."
     }
   ],
   "field_verification": {
@@ -154,7 +181,10 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S78"
+        "S78",
+        "S80",
+        "S81",
+        "S82"
       ]
     },
     "/rok-od": {
@@ -196,7 +226,10 @@
         "S73",
         "S77",
         "S6",
-        "S79"
+        "S79",
+        "S80",
+        "S81",
+        "S82"
       ]
     },
     "/sources/3": {
