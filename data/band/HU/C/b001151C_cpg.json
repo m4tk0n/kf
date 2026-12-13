@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská punková skupina CPg (často zapisovaná také jako CPG), založená v roce 1979 v Szegedu. Patřila k výrazným představitelům rané maďarské punkové scény; její protirežimní texty vedly v roce 1983 k trestnímu stíhání členů a přerušení činnosti. Skupina se později znovu dala dohromady a po určitou dobu opět koncertovala. Festivalový archiv setlist.fm uvádí CPG v programu Punk Islandu v Dobrohošti 17. července 2004 jako plánovaného účinkujícího; nezávislá dobová reportáž z festivalu kapelu nejmenuje, proto je tato účast vedena pouze jako archivní programová stopa.",
+  "description": "Maďarská punková skupina CPg (často zapisovaná také jako CPG), založená v roce 1979 v Szegedu. Patřila k výrazným představitelům rané maďarské punkové scény; její protirežimní texty vedly v roce 1983 k trestnímu stíhání členů a přerušení činnosti. Skupina se později znovu dala dohromady a po určitou dobu opět koncertovala. Festivalový archiv setlist.fm uvádí CPG v programu Punk Islandu v Dobrohošti 17. července 2004 jako plánovaného účinkujícího; nezávislá dobová reportáž z festivalu kapelu nejmenuje, proto je tato účast vedena pouze jako archivní programová stopa. Předfestivalový článek Vasárnap z 16. 7. 2004 uvádí kapelu v plánovaném line-upu Punk Islandu III; samostatné potvrzení odehraného setu zatím chybí. Sekundární archiv setlist.fm ji rovněž uvádí mezi plánovanými účinkujícími.",
   "rok-od": 1979,
   "rok-do": null,
   "prvni koncert": null,
@@ -56,6 +56,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Uvádí CPG jako plánovaného účinkujícího v sobotu 17. 7. 2004 na Punk Islandu v Dobrohošti; samostatná dobová reportáž Metalopolis kapelu nejmenuje."
+    },
+    {
+      "id": "PI2004_VASARNAP",
+      "title": "Kezdődik a Punk Island maraton",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/kezdodik-a-punk-island-maraton",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Předfestivalový článek z 16. 7. 2004 uvádí CPG."
     }
   ],
   "field_verification": {
@@ -137,7 +146,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2004_VASARNAP"
       ]
     },
     "/rok-od": {
@@ -174,7 +184,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2004_VASARNAP"
       ]
     },
     "/sources/0": {
@@ -302,6 +313,38 @@
       "source_ids": []
     },
     "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
       "verified": true,
       "source_ids": []
     }
