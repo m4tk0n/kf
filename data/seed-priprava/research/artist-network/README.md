@@ -3332,3 +3332,6 @@ Všechny uvedené eventy mají vyplněné `band_ids` a odpovídající položky 
 
 
 - `e000696S`: Slánský festival Valník 2024, Letní kino Slaný, 16.–17. 8. 2024. V eventu je všech 30 účinkujících. Nové profily: Mňága a Žďorp, Pokáč, Covers for Lovers, Wotazník a Rozkvěty; ostatní profily byly propojeny s akcí. Venue Letní kino Slaný má ID `v000281L`. Krucipüsk byl odvolán a do finálního line-upu není zařazen.
+
+
+- Krasfest 2026: Festivaly.eu v gigografii chybně uvádí N.V.Ú.; oficiální program pořadatele uvádí !V.V.Ú. a N.V.Ú. neuvádí. Není založen koncertní záznam N.V.Ú.; rozpor je evidován v profilu kapely.
