@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká hardcore-metalová kapela z Pardubic, založená v roce 1995. Zakládajícími členy byli Jindra Beneš, Petr Pospíšil „Pospa“ a Honza Fuka. Kolem roku 2000 se sestava rozšířila o kytaristu Davida Papadopulose a zpěváka Radka Papadopulose. Kapela propojuje hardcore, metal, punk a rock; vydala alba Konec hry (2001), Realita (2003), Cena pravdy (2005), Svět tě soudí (2008), Ber nebo nech bejt (2011), Kult (2014) a Živák (2021). Kapela vystoupila na akci e000660N – N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy.",
+  "description": "Česká hardcore-metalová kapela z Pardubic, založená v roce 1995. Zakládajícími členy byli Jindra Beneš, Petr Pospíšil „Pospa“ a Honza Fuka. Kolem roku 2000 se sestava rozšířila o kytaristu Davida Papadopulose a zpěváka Radka Papadopulose. Kapela propojuje hardcore, metal, punk a rock; vydala alba Konec hry (2001), Realita (2003), Cena pravdy (2005), Svět tě soudí (2008), Ber nebo nech bejt (2011), Kult (2014) a Živák (2021). Kapela vystoupila na akci e000660N – N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy. Kapela vystoupila na akci e000671H – Mosh a Pogo koncert 2024 – Klub OKO, Havlíčkův Brod.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
@@ -103,6 +103,15 @@
       "accessed_at": "2026-12-13",
       "type": "event_lineup_reference",
       "notes": "Zdroj dokládá účast Streetmachine na akci e000660N: N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy."
+    },
+    {
+      "id": "S6",
+      "title": "Mosh a Pogo koncert 2024 – Klub OKO, Havlíčkův Brod",
+      "publisher": "RockShock",
+      "url": "https://www.irockshock.net/v-havlickove-brode-se-chysta-pekna-punk-hardcorova-veselice/",
+      "accessed_at": "2026-12-13",
+      "type": "event_lineup_reference",
+      "notes": "Zdroj dokládá účast Streetmachine na akci e000671H: Mosh a Pogo koncert 2024 – Klub OKO, Havlíčkův Brod."
     }
   ],
   "field_verification": {
@@ -239,7 +248,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -555,7 +565,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/sources/0": {
@@ -892,6 +903,54 @@
       "verified": true,
       "source_ids": [
         "S5"
+      ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
       ]
     }
   }
