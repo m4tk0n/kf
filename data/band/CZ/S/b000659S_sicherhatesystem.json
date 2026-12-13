@@ -1,0 +1,219 @@
+{
+  "id": "b000659S",
+  "name": "Sicherhatesystem",
+  "genres": [
+    "thrash punk",
+    "hardcore punk",
+    "crust"
+  ],
+  "country": "CZ",
+  "city": "Kostelec nad Orlicí",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/sicherhatesystem",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká thrash-hardcore/crustová kapela z Kostelce nad Orlicí, aktivní od konce 90. let. Prošla výraznými personálními změnami; mezi doložené nahrávky patří demo Chyba z roku 2002. Festivalový profil MNFL Festu ji charakterizuje jako thrash/hardcore punk a uvádí novou sestavu i nahrávku. Kapela je doložena v programu koncertu Punkový Rej č. 3 v Havlíčkově Brodě v prosinci 2004 a na dalších koncertech v následujících letech.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2002,
+      "nazev": "Chyba",
+      "nosic": "demo"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sicherhatesystem – historie a festivalový profil",
+      "publisher": "MNFL Fest",
+      "url": "https://www.mnflfest.cz/history-bands/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Uvádí thrash hardcore/crust, Kostelec nad Orlicí, činnost od konce 90. let a demo Chyba (2002)."
+    },
+    {
+      "id": "S2",
+      "title": "Sicherhatesystem – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/sicherhatesystem",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Odkaz na kapelní profil; sekundární profily a koncertní záznamy uvádějí thrash-crust a Kostelec nad Orlicí."
+    },
+    {
+      "id": "S3",
+      "title": "Punkový Rej č. 3 – oznámení programu",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/911/old",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Dobové oznámení uvádí Sicherhatesystem v programu 11. 12. 2004 ve Vagonu."
+    },
+    {
+      "id": "S4",
+      "title": "Sicherhatesystem – koncertní záznam",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/40453-liberec-azyl-gum-bleed-china-sicherhatesystem",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Koncertní záznam z 20. 10. 2011 uvádí Sicherhatesystem jako účinkující a označuje je jako thrash-crust z Kostelce nad Orlicí."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
