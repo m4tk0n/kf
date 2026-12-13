@@ -1,0 +1,346 @@
+{
+  "id": "b000787P",
+  "name": "Plus Mínus",
+  "genres": [
+    "punk",
+    "punk rock",
+    "hardcore punk"
+  ],
+  "country": "SK",
+  "city": "Bratislava",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/plusminus",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská punkrocková kapela z Bratislavy, založená na přelomu let 1999 a 2000 bývalými členy Iné Kafe, bubeníkem Dodem a baskytaristou Wayem Pražencem. Ranou sestavu doplnili zpěvák Cibi a kytarista Robo Bob the Pop; kapela později prošla personálními změnami a krátkým obdobím neaktivity, v roce 2016 obnovila činnost. Debutové album 133 vyšlo v roce 2000, následovalo Workoholix (2001), Najvyšší čas (2006) a EP z roku 2010. Na koncertě Punkový Rej č. 3 v Havlíčkově Brodě je uvedena v programu 11. prosince 2004.",
+  "rok-od": 2000,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2000,
+      "nazev": "133",
+      "nosic": null
+    },
+    {
+      "rok": 2001,
+      "nazev": "Workoholix",
+      "nosic": null
+    },
+    {
+      "rok": 2006,
+      "nazev": "Najvyšší čas",
+      "nosic": null
+    },
+    {
+      "rok": 2010,
+      "nazev": "Plus Mínus EP",
+      "nosic": "EP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Plus Mínus – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/plusminus",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Bratislavu, punkrockový žánr, vznik na přelomu 1999/2000 a alba Workoholix (2001) a Najvyšší čas (2006)."
+    },
+    {
+      "id": "S2",
+      "title": "Plus Mínus – profil a historie",
+      "publisher": "GoOut",
+      "url": "https://goout.net/sk/plus-minus/pzbsgqf/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Potvrzuje slovenský původ, punkový žánr, vznik v roce 2000 a zakladatele Doda a Waya."
+    },
+    {
+      "id": "S3",
+      "title": "Plus Mínus – profil festivalové kapely",
+      "publisher": "Uprising Festival",
+      "url": "https://www.uprising.sk/artist/plus-minus/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Uvádí bratislavský původ, punkrockový styl a historii kapely."
+    },
+    {
+      "id": "S4",
+      "title": "Plus Mínus – diskografie",
+      "publisher": "Písničky-akordy.cz",
+      "url": "https://pisnicky-akordy.cz/diskografie/plus-minus",
+      "accessed_at": "2026-12-13",
+      "type": "discography_profile",
+      "notes": "Uvádí album 133 (2000), následné personální etapy a další vydání."
+    },
+    {
+      "id": "S5",
+      "title": "Punkový Rej č. 3 – oznámení programu",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/911/old",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Dobové oznámení uvádí Plus Mínus jako účinkující 11. 12. 2004 ve Vagonu v Havlíčkově Brodě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
