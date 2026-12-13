@@ -55,6 +55,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_biography_and_discography",
       "notes": "Historie uvádí vznik v roce 1990, rané členy a první demo Kričím o pomoc! z roku 1994."
+    },
+    {
+      "id": "S76",
+      "title": "Punk Island vol. 5 – 2006",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1919",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový článek k Punk Island vol. 5 (21.–22. 7. 2006) uvádí kapelu v seznamu účinkujících."
     }
   ],
   "field_verification": {
@@ -98,7 +107,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S76"
       ]
     },
     "/rok-od": {
@@ -144,7 +154,8 @@
         "S1",
         "S2",
         "S53",
-        "S75"
+        "S75",
+        "S76"
       ]
     },
     "/urls/web": {
