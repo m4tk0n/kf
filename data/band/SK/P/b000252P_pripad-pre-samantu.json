@@ -75,6 +75,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Uvádí Prípad pre Samantu na koncertech v KD Podlavice 16. 3. 2007, Sitňan Festu v Revištském Podzámčí a dalších akcích."
+    },
+    {
+      "id": "S63",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový festivalový přehled uvádí Prípad pre Samantu mezi účinkujícími Punk Islandu v Dobrohošti 18.–19. 7. 2008."
     }
   ],
   "field_verification": {
@@ -85,7 +94,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S63"
       ]
     },
     "/genres": {
@@ -171,7 +181,8 @@
         "S1",
         "S4",
         "S5",
-        "S6"
+        "S6",
+        "S63"
       ]
     },
     "/urls/bandzone": {
