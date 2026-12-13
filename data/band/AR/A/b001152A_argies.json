@@ -1,0 +1,392 @@
+{
+  "id": "b001152A",
+  "name": "Argies",
+  "genres": [
+    "punk rock",
+    "ska punk",
+    "reggae punk"
+  ],
+  "country": "AR",
+  "city": "Rosario",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Argentinská punkrocková kapela založená v roce 1984 v Rosariu. Její hudba vychází z britského punku 70. let a kombinuje jej se ska, reggae, dubem, rock'n'rollem a latinskoamerickými rytmy. V polovině 90. let se kapela přesunula do Buenos Aires a od roku 1999 pravidelně koncertuje na mezinárodních turné. Oficiální biografie uvádí vystoupení Argies na Punk Island Festu v roce 2003.",
+  "rok-od": 1984,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Historias & Corridas",
+      "year": 1996,
+      "type": "album"
+    },
+    {
+      "title": "A media asta",
+      "year": 1998,
+      "type": "album"
+    },
+    {
+      "title": "La Frontera",
+      "year": 2001,
+      "type": "album"
+    },
+    {
+      "title": "Great Combat Performances",
+      "year": 2002,
+      "type": "compilation"
+    },
+    {
+      "title": "Himnos de combate",
+      "year": 2003,
+      "type": "compilation"
+    },
+    {
+      "title": "Fake Reaction",
+      "year": 2003,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Argies – oficiální biografie",
+      "publisher": "Argies",
+      "url": "https://www.argies.net/biografia.htm",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Uvádí vznik v roce 1984 v Rosariu, přesun do Buenos Aires v polovině 90. let, hudební kořeny v punku a vlivy ska, reggae, dubu a rock'n'rollu; zmiňuje vystoupení na Punk Island Fest 2003."
+    },
+    {
+      "id": "S2",
+      "title": "Argies – oficiální diskografie",
+      "publisher": "Argies",
+      "url": "https://www.argies.net/images/Bio2026ES.pdf",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Oficiální biografie uvádí diskografii včetně titulů Historias & Corridas (1996), A media asta (1998), La Frontera (2001), Great Combat Performances (2002), Himnos de combate (2003) a Fake Reaction (2003)."
+    },
+    {
+      "id": "PI2003_VASARNAP",
+      "title": "Doborgazi underground – předfestivalová zpráva",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/doborgazi-underground",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Dobová zpráva z 4. 7. 2003 oznamuje kapelu v programu Punk Islandu 18.–19. 7. 2003 v Doborgazu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": {
+        "verified": false,
+        "source_ids": []
+      }
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
