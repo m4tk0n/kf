@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punková kapela spojovaná s Topoľčany. Regionální retrospektiva řadí Ostrov P. mezi první kapely topoľčanské scény, která se začala rozvíjet kolem roku 1990. Kapela je uvedena mezi účinkujícími na prvním veřejném koncertě Containeru v Banské Bystrici v roce 1989 a také na jeho prvním oficiálním koncertě 2. 2. 1990 podle kapelní historie Containeru. Přesný rok založení, sestava a diskografie zatím nejsou ověřeny.",
+  "description": "Slovenská punková kapela spojovaná s Topoľčany. Regionální retrospektiva řadí Ostrov P. mezi první kapely topoľčanské scény, která se začala rozvíjet kolem roku 1990. Kapela je uvedena mezi účinkujícími na prvním veřejném koncertě Containeru v Banské Bystrici v roce 1989 a také na jeho prvním oficiálním koncertě 2. 2. 1990 podle kapelní historie Containeru. Přesný rok založení, sestava a diskografie zatím nejsou ověřeny. Vystoupil(a) na společném koncertu The Casualties, Rumkicks, N.V.Ú. a Ostrov P v Prvním Patře v Brně dne 16. 11. 2023.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -55,6 +55,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_event_lineup",
       "notes": "Pořadatel uvádí koncert 11. 11. 2023 v ostravském Barráku s kapelami Ostrov P. (SK), Rumkicks (KR), N.V.Ú. (CZ) a The Casualties (USA)."
+    },
+    {
+      "id": "S5",
+      "title": "The Casualties / Rumkicks / N.V.Ú. / Ostrov P – První Patro, Brno",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/38640-the-casualties-usa-rumkicks-kr-n-v-u-a-ostrov-p-prvni-patro-brno-n-v-u-",
+      "accessed_at": "2026-12-13",
+      "type": "concert_event_reference",
+      "notes": "Potvrzuje účast Ostrov P na koncertu v Prvním Patře v Brně 16. 11. 2023."
     }
   ],
   "field_verification": {
@@ -124,7 +133,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -157,7 +167,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S1",
+        "S5"
       ]
     },
     "/sources/0": {
@@ -255,6 +266,54 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
     }
   }
 }
