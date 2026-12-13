@@ -71,11 +71,12 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 ## Neověřené stopy a směry dalšího pátrání
 
 ### MišMaš party / Bojkovice, od roku 1994
-- Econnect v článku z 7. 6. 2006 uvádí, že první ročník MišMaš party vznikl v roce 1994 jako narozeninová veselice a že tehdy mohly hrát i hudební formace, které na místo dorazily: https://nno.ecn.cz/?apc=zkzx1-1905237&x=1904597
-- Jde o potenciální archivní stopu pro prověření, nikoli o důkaz, že Šílená komtesa na MišMaš party hrála.
-- Zkoumat zejména první ročníky 1994–1998, pozvánky, soukromé archivy pořadatelů, fotografie a pamětnická svědectví. Názvy účinkujících v pozdějších ročnících nelze zpětně přenášet na první ročníky.
+- Econnect v článku z 7. 6. 2006 uvádí, že první ročník MišMaš party vznikl v roce 1994 jako narozeninová veselice k prvním narozeninám kulturního časopisu Myš maš gazeta. První ročník byl otevřený: mohly hrát i jakékoliv hudební formace, které dorazily. Zdroj: https://nno.ecn.cz/index.stm?apc=zkzx1-1909551&x=1904597
+- Ziny.info eviduje Myš Maš jako kulturní obšťastník z Bojkovic z let 1993–2004; Muzika–Komunika zveřejnila Mysch+Masch gazetu č. 4 (1993?) a č. 5 (1994?). Je pravděpodobné, že jde o tentýž titul / okruh, ale přesnou bibliografickou identitu je třeba ověřit. Zdroje: https://ziny.info/seznam-tiskovin/ a https://muzika-komunika.blogspot.com/2011/12/myschmasch-gazeta-no4-1993.html?m=0
+- Jde o potenciální archivní stopu pro prověření, nikoli o důkaz, že Šílená komtesa na MišMaš party hrála. Zkoumat zejména první ročníky 1994–1998, pozvánky, soukromé archivy pořadatelů, fotografie a pamětnická svědectví. Názvy účinkujících v pozdějších ročnících nelze zpětně přenášet na první ročníky.
 - FullMoon 2015 popisuje historické zaměření MišMaš party a uvádí, že punkové kapely v některých obdobích festival otevíraly; nejde o potvrzení účasti Šílené komtesy: https://www.fullmoonzine.cz/mismas-musi-zustat-tecka/
 - Econnect 2006 uvádí místo konání na statku Ústsko u Bojkovic; neznamená to, že první ročník měl totožné místo a program bez dalšího dokladu.
+- Jeden z hlavních organizátorů, Radim Pešek, je v článku Econnect citován jako pamětník vzniku festivalu. Veřejný podnikatelský kontakt jeho ovocné školky je ajsa1@seznam.cz (https://www.stareodrudy.org/kontakty/). Jde o potenciální cestu k ověření, zda si pamatuje účast Šílené komtesy; kontaktovat až na základě uživatelova rozhodnutí.
 
 ### Mysch+Masch gazeta / bojkovičský DIY okruh
 - Muzika–Komunika zveřejnila stopu na Mysch+Masch gazetu č. 4 (pravděpodobně 1993) a č. 5 (pravděpodobně 1994); číslo 4 je popsané jako český punk/alternativní/eko fanzin: https://muzika-komunika.blogspot.com/2011/12/myschmasch-gazeta-no4-1993.html?m=0
