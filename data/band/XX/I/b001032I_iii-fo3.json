@@ -1,0 +1,111 @@
+{
+  "id": "b001032I",
+  "name": "III.FO3",
+  "genres": [],
+  "country": null,
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Účinkující uvedený na koncertě The Neunikneš + Stopif + III.FO3 v Uničově dne 14. 10. 2023. Pořadatel Bandzone výslovně uvádí, že III.FO3 nemá profil kapely; další údaje nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Neunikneš, Stopif a III.FO3 – koncertní lineup",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/539970-2023-10-14-theneuniknes-na-strelnici-4-2023new",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí The Neunikneš, Stopif a III.FO3; u III.FO3 je poznámka, že kapela nemá Bandzone profil."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
