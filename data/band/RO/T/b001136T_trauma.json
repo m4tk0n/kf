@@ -1,0 +1,213 @@
+{
+  "id": "b001136T",
+  "name": "Trauma",
+  "genres": [
+    "ska-punk"
+  ],
+  "country": "RO",
+  "city": "Sibiu",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rumunský hudební projekt z města Sibiu, který poprvé vystoupil pod názvem Trauma 11. 9. 2001. V roce 2003 se projekt přestěhoval do Cluj-Napoca a přijal název Dance Trauma; následná etapa je evidována samostatně pod ID b001135D, protože pod oběma názvy jsou doložena živá vystoupení. Žánrové zařazení ska-punk je doloženo u navazující formace Dance Trauma; pro původní etapu Trauma zůstává toto zařazení předběžné.",
+  "rok-od": 2001,
+  "rok-do": 2003,
+  "prvni koncert": "2001-09-11",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Dance Trauma – historie kapely",
+      "publisher": "Adevărul",
+      "url": "https://adevarul.ro/stiri-locale/oradea/dance-trauma-a-cantat-aseara-pentru-oradenii-punk-1179559.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí vznik skupiny Trauma v Sibiu v roce 2001, přestěhování do Cluj-Napoca a přejmenování na Dance Trauma v roce 2003."
+    },
+    {
+      "id": "S2",
+      "title": "Dance Trauma – biografie",
+      "publisher": "Atelier LiterNet",
+      "url": "https://atelier.liternet.ro/articol/21389/Dance-Trauma/E-uri-Ska-Punk-Ska.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí, že Trauma poprvé vystoupila 11. 9. 2001 v Sibiu a v roce 2003 se po přesunu do Cluj-Napoca přeměnila na Dance Trauma."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
