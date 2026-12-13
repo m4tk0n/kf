@@ -1,0 +1,132 @@
+{
+  "id": "b001018T",
+  "name": "Three Wild Guns",
+  "genres": [
+    "punk",
+    "rockabilly"
+  ],
+  "country": "CZ",
+  "city": "Hradec Králové",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká rockabilly-punková kapela z Hradce Králové. Vystoupila na akci !V.V.Ú. v Jaroměři 26. 11. 2022 společně s Three Wild Guns, jak uvádí oficiální koncertní archiv !V.V.Ú.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí účinkující na koncertech v letech 2019–2026, včetně společných vystoupení s Wosa, Prasákovým gaučem, Riot Chaos, Rizikovým pracovištěm, Myšlenkovým pochodem a Skassa Punka."
+    },
+    {
+      "id": "S2",
+      "title": "Three Wild Guns – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/sk/three-wild-guns/pzarvh/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Označuje Three Wild Guns za českou rockabilly-punkovou kapelu z Hradce Králové."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
