@@ -1,0 +1,298 @@
+{
+  "id": "b000331R",
+  "name": "RV-4",
+  "genres": [
+    "hardcore punk",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Benešov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/rv4",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punk-hardcorová kapela z Benešova, založená na začátku roku 2001. Ranou sestavu tvořili Kampa (zpěv), Jirka (kytara a zpěv), David (baskytara) a Šlacha (bicí). Kapela vydala dema Nasrat (2003) a Lidskej svět?! (2005), následovala alba V rytmu punku (2007), Svou cestou (2009) a Chladnokrevně (2012). Pozdější profil kapely uvádí také další nahrávky a koncertní činnost. Na XII. Punk Festu v Havlíčkově Brodě 24. února 2018 vystoupila společně s Purgenem, High Society, Rozporem, Načo Názov, Rúbaniskem, N.V.Ú., Do Řady!, P.S., Čertůf Punkem, Just Wär, Zputnikem a T.D.O.",
+  "rok-od": 2001,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2003,
+      "nazev": "Nasrat",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2005,
+      "nazev": "Lidskej svět?!",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2007,
+      "nazev": "V rytmu punku",
+      "nosic": null
+    },
+    {
+      "rok": 2009,
+      "nazev": "Svou cestou",
+      "nosic": null
+    },
+    {
+      "rok": 2012,
+      "nazev": "Chladnokrevně",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "RV4 – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/rv4",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Benešov, hardcore punk, vznik na začátku roku 2001, ranou sestavu a nahrávky včetně alb V rytmu punku, Svou cestou a Chladnokrevně."
+    },
+    {
+      "id": "S2",
+      "title": "RV-4",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/shlednute-kapely/rv-4/",
+      "accessed_at": "2026-12-13",
+      "type": "band_database_profile",
+      "notes": "Uvádí český původ, Benešov, vznik 2001 a žánr hardcore punk."
+    },
+    {
+      "id": "S3",
+      "title": "RV-4",
+      "publisher": "Hudebniskupiny.cz",
+      "url": "https://www.hudebniskupiny.cz/rv-4",
+      "accessed_at": "2026-12-13",
+      "type": "band_database_profile",
+      "notes": "Uvádí punkový profil a diskografii: Svou cestou (2009), V rytmu punku (2007), Lidskej svět?! (2005), Nasrat (2003)."
+    },
+    {
+      "id": "S4",
+      "title": "XII. Punk Fest – koncertní archiv",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí RV-4 v programu XII. Punk Festu 24. 2. 2018 v Hale Bodus v Havlíčkově Brodě."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  }
+}
