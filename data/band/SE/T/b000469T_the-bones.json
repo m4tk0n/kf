@@ -1,0 +1,416 @@
+{
+  "id": "b000469T",
+  "name": "The Bones",
+  "genres": [
+    "punk rock",
+    "rock'n'roll",
+    "psychobilly"
+  ],
+  "country": "SE",
+  "city": "Karlskrona",
+  "urls": {
+    "web": "https://www.thebones.se/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/thebonesofficial",
+    "spotify": null
+  },
+  "description": "Švédská punkrocková a rock'n'rollová kapela z Karlskrony, založená v roce 1996. Její zvuk spojuje punk rock, rockabilly, garage rock a psychobilly. Původní sestavu tvořili Beef Bonanza (zpěv a kytara), Spooky Fred (kytara), Andi Nero (basa) a Robban (bicí). Kapela vydala řadu alb, mimo jiné Screwed, Blued & Tattooed (2000), Bigger Than Jesus (2002), Straight Flush Ghetto (2004), Burnout Boulevard (2007), Monkeys With Guns (2012), Flash the Leather (2015) a Zeitgeist (2023). Vystoupila na festivalu Punkáči deťom 2022 v Trenčíně.",
+  "rok-od": 1996,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2000,
+      "nazev": "Screwed, Blued & Tattooed",
+      "nosic": null
+    },
+    {
+      "rok": 2002,
+      "nazev": "Bigger Than Jesus",
+      "nosic": null
+    },
+    {
+      "rok": 2004,
+      "nazev": "Straight Flush Ghetto",
+      "nosic": null
+    },
+    {
+      "rok": 2007,
+      "nazev": "Burnout Boulevard",
+      "nosic": null
+    },
+    {
+      "rok": 2012,
+      "nazev": "Monkeys With Guns",
+      "nosic": null
+    },
+    {
+      "rok": 2015,
+      "nazev": "Flash the Leather",
+      "nosic": null
+    },
+    {
+      "rok": 2023,
+      "nazev": "Zeitgeist",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Bones – oficiální web",
+      "publisher": "The Bones",
+      "url": "https://www.thebones.se/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Oficiální web kapely."
+    },
+    {
+      "id": "S2",
+      "title": "The Bones – biografie a diskografie",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/1d32e7e8-0a0f-4f4f-9f4e-6e8f4bca1f5a",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí švédský původ, Karlskronu, vznik v roce 1996 a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "The Bones – historie a diskografie",
+      "publisher": "Discogs",
+      "url": "https://www.discogs.com/artist/274108-The-Bones",
+      "accessed_at": "2026-12-13",
+      "type": "discography_database",
+      "notes": "Uvádí vydání alb z let 2000–2023."
+    },
+    {
+      "id": "S4",
+      "title": "Punkáči deťom 2022 – oficiální lineup",
+      "publisher": "Inviton",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Uvádí The Bones mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
