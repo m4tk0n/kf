@@ -3338,3 +3338,6 @@ Všechny uvedené eventy mají vyplněné `band_ids` a odpovídající položky 
 
 
 - `e000245K`: Klobucké punkování 2024 – sedm performer profilů propojeno s existujícím eventem; doplněna i historie venue KD Klobučan. Rozpor The Minority vs. Hrubý domáci produkt zůstává zdokumentován.
+
+
+- `e000697B`: Bastardfest vol. VI, Kladno, 22. 1. 2022 – zrušeno. Zaznamenán plánovaný line-up 10 kapel, venue `v000282R`; stav eventu je `cancelled`, nejde o potvrzené vystoupení.
