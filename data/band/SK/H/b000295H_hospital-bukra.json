@@ -5,7 +5,7 @@
     "punk",
     "hard rock"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": "Leopoldov",
   "urls": {
     "web": "https://hospitalbukra.sk",
@@ -47,6 +47,25 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_website",
       "notes": "Oficiální web kapely je propojen z jejího profilu na Bandzone."
+    },
+    {
+      "id": "S4",
+      "title": "Hospital Bukra – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/hospitalbukra",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "S5",
+      "title": "Hospital Bukra – koncertní/žánrový archiv",
+      "publisher": "Punkový Rej archive",
+      "publisher_url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "accessed_at": "2026-12-13",
+      "type": "band_or_event_archive",
+      "notes": "Doplňkový zdroj pro koncertní kontext nebo historii kapely."
     }
   ],
   "field_verification": {
@@ -63,19 +82,31 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S61",
+        "S1",
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S61",
+        "S1",
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S61",
+        "S1",
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/urls": {
@@ -122,8 +153,11 @@
     "/sources": {
       "verified": true,
       "source_ids": [
+        "S61",
         "S1",
-        "S2"
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/urls/bandzone": {
