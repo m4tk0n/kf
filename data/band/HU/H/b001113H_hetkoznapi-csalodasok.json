@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská punková kapela z Pécse. Vystoupila na Festu Pod Parou v Olomouci 18. 7. 2025 společně s N.V.Ú. a dalšími punkovými kapelami. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž.",
+  "description": "Maďarská punková kapela z Pécse. Vystoupila na Festu Pod Parou v Olomouci 18. 7. 2025 společně s N.V.Ú. a dalšími punkovými kapelami. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. Účast na Punk Islandu vol. 6 dne 20. 7. 2007 je doložena časovým programem festivalu.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_review",
       "notes": "Reportáž z Punk Islandu vol. 3 (16.–17. 7. 2004) uvádí HétköznaPI CSalódások v pátečním programu."
+    },
+    {
+      "id": "PI2007_PG",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program uvádí HétköznaPICSAlódások (H) v pátek 20. 7. 2007 v Dobrohošti."
     }
   ],
   "field_verification": {
@@ -102,7 +111,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2007_PG"
       ]
     },
     "/rok-od": {
@@ -134,7 +144,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2007_PG"
       ]
     }
   }
