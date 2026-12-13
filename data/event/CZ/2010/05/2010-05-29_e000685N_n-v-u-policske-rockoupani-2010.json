@@ -1,0 +1,267 @@
+{
+  "id": "e000685N",
+  "name": "N.V.Ú. – Poličské Rockoupání 2010",
+  "datum_od": "2010-05-29",
+  "datum_do": "2010-05-29",
+  "country": "CZ",
+  "city": "Polička",
+  "venue_id": "v000284K",
+  "tour_id": null,
+  "band_ids": [
+    "b000134N"
+  ],
+  "time_start": "01:00",
+  "sources": [
+    {
+      "id": "S2012",
+      "title": "Poličské Rockoupání 2010 – kompletní program",
+      "publisher": "Město Polička",
+      "url": "https://www.policka.org/detail/4320/kultura/policske-rockoupani/-MULTIZANROVY-FESTIVAL-POLICSKE-ROCKOUPANI-2010",
+      "accessed_at": "2026-12-13",
+      "type": "official_municipal_festival_program",
+      "notes": "Oficiální program města Poličky uvádí N.V.Ú. v sobotním programu 29. 5. 2010 od 01:00 na hlavní scéně festivalu 28.–30. 5. 2010 v areálu koupaliště. Na hlavní scéně předtím vystoupili Domingo, Hypnotic Face, Mr. Mostash, Zdeněk Bína, Fleret, Terne Čhave, Pitocha, Support Lesbiens, První Hoře a Born from Pain."
+    },
+    {
+      "id": "S2",
+      "title": "Poličské Rockoupání 2010 – festivalový program",
+      "publisher": "Město Polička",
+      "url": "https://www.policka.org/detail/4320/kultura/policske-rockoupani/-MULTIZANROVY-FESTIVAL-POLICSKE-ROCKOUPANI-2010",
+      "accessed_at": "2026-12-13",
+      "type": "official_municipal_festival_program",
+      "notes": "Sobotní hlavní scéna 29. 5. 2010 uvádí N.V.Ú. od 01:00. Hlavní scéna před N.V.Ú. zahrnovala Domingo, Hypnotic Face, Mr. Mostash, Zdeněk Bína, Fleret, Terne Čhave, Pitocha, Support Lesbiens, První Hoře a Born from Pain."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-05-29",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Oficiální program řadí set N.V.Ú. do sobotního programu 29. 5. 2010 od 01:00; festival jako celek probíhal 28.–30. 5. 2010."
+    }
+  ],
+  "notes": "N.V.Ú. vystoupila na hlavní scéně v sobotu 29. 5. 2010 od 01:00. Kompletní hlavní scénu před setem tvořily Domingo, Hypnotic Face, Mr. Mostash, Zdeněk Bína, Fleret, Terne Čhave, Pitocha, Support Lesbiens, První Hoře a Born from Pain. Tyto další účinkující zatím nejsou připojeni přes band_ids; jejich profily a identifikátory je nutné doplnit samostatným ověřením. Festival trval 28.–30. 5. 2010.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2012",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S2012"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S2012"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2012"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S2012"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2012"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S2012"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2012"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
