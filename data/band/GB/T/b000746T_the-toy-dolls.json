@@ -35,6 +35,24 @@
       "accessed_at": "2026-12-12",
       "type": "festival_artist_listing",
       "notes": "Doplňkový festivalový seznam uvádí interpreta mezi vystupujícími ročníku 2022."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island vol. 5 – 2006",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1919",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový článek uvádí The Toy Dolls jako hlavní zahraniční atrakci ročníku 21.–22. 7. 2006."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island 2006 – setlistový archiv",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/festival/2006/punk-island-2006-73d4ba55.html",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Archiv uvádí The Toy Dolls v pátečním programu 21. 7. 2006."
     }
   ],
   "field_verification": {
@@ -70,7 +88,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -101,7 +121,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls/web": {
