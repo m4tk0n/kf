@@ -1,0 +1,150 @@
+{
+  "id": "b001023V",
+  "name": "Vadnej Hrošík",
+  "genres": [
+    "folk punk",
+    "punk rock",
+    "rock"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": "https://www.vratahosek.cz/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kapela doprovázející písničkáře Vráťu Hoška. Kombinuje folk, punk a rock; v roce 2025 vydala debutové EP První krev. Vystoupení s !V.V.Ú. v pražském Vagonu 11. 6. 2025 uvádí oficiální koncertní archiv !V.V.Ú.",
+  "rok-od": 2025,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí vystoupení s Vráťou Hoškem a Vadným Hrošíkem v Praze 11. 6. 2025 a s S.N.A.D. a Riot Chaos v Děčíně 11. 4. 2025."
+    },
+    {
+      "id": "S2",
+      "title": "Vráťa Hošek & Vadnej Hrošík – oficiální web",
+      "publisher": "Vráťa Hošek",
+      "url": "https://www.vratahosek.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Popisuje Vadný Hrošík jako kapelu, která převádí písničkářské texty do živé folk-punk-rockové show."
+    },
+    {
+      "id": "S3",
+      "title": "Vadnej Hrošík – profil kapely",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/vadnej-hrosik/pznftog/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Identifikuje Vadný Hrošík jako kapelu písničkáře Vráti Hoška."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
