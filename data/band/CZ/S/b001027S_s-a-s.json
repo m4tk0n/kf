@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková kapela z Nýřan s kořeny v roce 1993. Prošla několika změnami názvu a sestavy; současné trio tvoří Mařena, Láwa a Pegi. Na koncertě Punks and Skins United v Brně 1. 11. 2025 vystoupila společně se Stopif a Pilsner Oiquell.",
+  "description": "Punkrocková kapela z Nýřan s kořeny v roce 1993. Prošla několika změnami názvu a sestavy; současné trio tvoří Mařena, Láwa a Pegi. Na koncertě Punks and Skins United v Brně 1. 11. 2025 vystoupila společně se Stopif a Pilsner Oiquell. Účast S.A.S. na Punk Islandu v Dobrohošti 22.–23. 7. 2005 potvrzuje dobový festivalový program.",
   "rok-od": 1993,
   "rok-do": null,
   "prvni koncert": null,
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_biography",
       "notes": "Popisuje historii kapely od první sestavy Lahvátor na Domažlicku."
+    },
+    {
+      "id": "S_PI2005",
+      "title": "Punk Island 2005 – program a line-up",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=525",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program Punk Islandu 22.–23. 7. 2005 v Dobrohošti uvádí S.A.S. mezi pátečními účinkujícími."
     }
   ],
   "field_verification": {
@@ -111,7 +120,8 @@
       "source_ids": [
         "S1",
         "S4",
-        "S5"
+        "S5",
+        "S_PI2005"
       ]
     },
     "/rok-od": {
@@ -146,7 +156,8 @@
       "source_ids": [
         "S2",
         "S4",
-        "S5"
+        "S5",
+        "S_PI2005"
       ]
     }
   }
