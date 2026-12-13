@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Olomoucká punkrocková kapela, podle Bandzone vzniklá roku 1995 v Chomoutově. Její koncertní archiv potvrzuje vystoupení ve Zlíně/U Tetoura 22. 2. 2008 a v Ostravě/Chlívu 11. 5. 2008, shodně s programem PUNKGEN.",
+  "description": "Olomoucká punkrocková kapela, podle Bandzone vzniklá roku 1995 v Chomoutově. Její koncertní archiv potvrzuje vystoupení ve Zlíně/U Tetoura 22. 2. 2008 a v Ostravě/Chlívu 11. 5. 2008, shodně s programem PUNKGEN. Účast na Punk Islandu v roce 2005 je doložena dobovým festivalovým programem.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
@@ -64,6 +64,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "PunkGen uvádí Zatrest v pátečním programu Punk Islandu IV 22. 7. 2005."
+    },
+    {
+      "id": "PI2005_PG",
+      "title": "Punk Island IV – program a line-up",
+      "publisher": "PunkGen",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu IV, 22.–23. 7. 2005 v Dobrohošti uvádí Zatrest mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -126,7 +135,8 @@
       "source_ids": [
         "S1",
         "S4",
-        "S5"
+        "S5",
+        "PI2005_PG"
       ]
     },
     "/rok-od": {
@@ -158,8 +168,12 @@
     "/sources": {
       "verified": true,
       "source_ids": [
+        "S1",
+        "S2",
+        "S3",
         "S4",
-        "S5"
+        "S5",
+        "PI2005_PG"
       ]
     },
     "/sources/0/id": {
