@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_profile",
       "notes": "Označuje kapelu jako britský punk a uvádí její festivalové vystoupení."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový festivalový přehled uvádí Anti-Nowhere League v programu Punk Islandu v Dobrohošti 18.–19. 7. 2008."
     }
   ],
   "field_verification": {
@@ -49,7 +58,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/genres": {
@@ -125,7 +135,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     }
   }
