@@ -1,0 +1,177 @@
+{
+  "id": "b000854P",
+  "name": "Pipi-Dupu",
+  "genres": [
+    "progressive rock",
+    "alternative rock"
+  ],
+  "country": "CZ",
+  "city": "Fulnek",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/pipidupu",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební projekt Pipi-Dupu z Fulneku, doložený v roce 2010. Bandzone profil obsahuje vlastní skladby Liquid Adrenalin, Operace Pipiny, Drekes Hands, Balada, The Experiment a Children. V květnu 2011 kapela oznámila, že její členové pracují na novém projektu The Truth Is Out There (T.T.I.O.T.), který vznikl ze společného projektu členů Crashpoint a Pipi-Dupu a přerostl v samostatnou kapelu. Přesný rok vzniku a úplná sestava Pipi-Dupu nejsou spolehlivě doloženy. Na Fulnekfestu 2010 vystoupila v programu.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2010,
+      "nazev": "Pipi-Dupu",
+      "nosic": "demo / nahrávky"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pipi-Dupu – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pipidupu",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Fulnek, skladby z roku 2010 a oznámení o navazujícím projektu The Truth Is Out There."
+    },
+    {
+      "id": "S2",
+      "title": "Fulnekfest 2010 – program",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/3932/fulnekfest-2010-info",
+      "accessed_at": "2026-12-13",
+      "type": "festival_program",
+      "notes": "Uvádí Pipi-Dupu v programu Fulnekfestu 14.–15. 5. 2010."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
