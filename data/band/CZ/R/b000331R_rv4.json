@@ -73,6 +73,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Profil uvádí benešovskou punk-hardcorovou kapelu, vznik na začátku roku 2001 a alba V rytmu punku, Svou cestou a Chladnokrevně (2012). Přehled vydání dále uvádí Nasrat (2003), Lidskej svět?! (2005), Názor (2018) a Split K.O. (2022)."
+    },
+    {
+      "id": "S2",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Archiv uvádí RV4 mezi účinkujícími koncertu !V.V.Ú. v Mladé Boleslavi 10. 6. 2023 společně s Konfront a Bloody Mary."
     }
   ],
   "field_verification": {
@@ -111,7 +120,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S77"
+        "S77",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -146,7 +156,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S77"
+        "S77",
+        "S2"
       ]
     },
     "/urls/bandzone": {
