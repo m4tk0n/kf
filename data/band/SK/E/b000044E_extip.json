@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina navazující na formaci Tip, jejíž počátky sahají do roku 1979. Pod názvem Ex-Tip začala v roce 1981 koncertovat s vlastním repertoárem a patřila k prvním koncertně aktivním punkovým kapelám na Slovensku. Projekt Punk uvádí období činnosti 1981–1985 a obnovení v roce 1988. Mezi významné členy patřili Miki Mikuška, Sveťo Korbeľ a Ozi; Korbeľ a Ozi později působili v Zóně A. Fanzin In Flagranti č. 15 (březen 1991) obsahoval rodokmen Ex-Tipu; digitalizovaný sken je dostupný v archivu Muzika-Komunika. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem.",
+  "description": "Bratislavská punková skupina navazující na formaci Tip, jejíž počátky sahají do roku 1979. Pod názvem Ex-Tip začala v roce 1981 koncertovat s vlastním repertoárem a patřila k prvním koncertně aktivním punkovým kapelám na Slovensku. Projekt Punk uvádí období činnosti 1981–1985 a obnovení v roce 1988. Mezi významné členy patřili Miki Mikuška, Sveťo Korbeľ a Ozi; Korbeľ a Ozi později působili v Zóně A. Fanzin In Flagranti č. 15 (březen 1991) obsahoval rodokmen Ex-Tipu; digitalizovaný sken je dostupný v archivu Muzika-Komunika. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Dobová předfestivalová zpráva z července 2003 uvádí Ex-Tip v programu Punk Islandu 18.–19. července v Doborgazu.",
   "rok-od": 1981,
   "rok-do": null,
   "prvni koncert": null,
@@ -196,6 +196,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu 20.–21. 7. 2007 v Dobrohošti uvádí Extip mezi účinkujícími."
+    },
+    {
+      "id": "PI2003_VASARNAP",
+      "title": "Doborgazi underground – předfestivalová zpráva",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/doborgazi-underground",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Dobová zpráva z 4. 7. 2003 oznamuje Ex-Tip mezi účinkujícími Punk Islandu 18.–19. 7. 2003 v Doborgazu."
     }
   ],
   "field_verification": {
@@ -285,7 +294,8 @@
         "S6",
         "S7",
         "S8",
-        "PI2007"
+        "PI2007",
+        "PI2003_VASARNAP"
       ]
     },
     "/rok-od": {
@@ -438,7 +448,8 @@
         "S12",
         "S13",
         "S14",
-        "PI2007"
+        "PI2007",
+        "PI2003_VASARNAP"
       ]
     },
     "/diskografie/4/rok": {
