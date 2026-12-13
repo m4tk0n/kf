@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská punková kapela ze Székesfehérváru založená v říjnu 2003 z iniciativy Donáta a Kócose; definitivní sestava se ustavila na konci téhož roku. První koncert odehrála v březnu 2004 ve Székesfehérváru před kapelou Picsa. V roce 2004 vydala demo Nem törtök át! a v roce 2005 demo Aludna a város.... Kapela je doložena v programu Punk Islandu v Dobrohošti v červenci 2008.",
+  "description": "Maďarská punková kapela ze Székesfehérváru založená v říjnu 2003 z iniciativy Donáta a Kócose; definitivní sestava se ustavila na konci téhož roku. První koncert odehrála v březnu 2004 ve Székesfehérváru před kapelou Picsa. V roce 2004 vydala demo Nem törtök át! a v roce 2005 demo Aludna a város.... Kapela je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": "2004-03",
@@ -58,6 +58,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_history_article",
       "notes": "Retrospektivní text potvrzuje založení 31. 12. 2003 v Székesfehérváru a vydání prvního dema v roce 2004."
+    },
+    {
+      "id": "PI2008",
+      "title": "Punk Island 2008 – line-up",
+      "publisher": "PunkGen",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí Fegyelmező Részleg mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -130,7 +139,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2008"
       ]
     },
     "/rok-od": {
@@ -169,7 +179,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2008"
       ]
     },
     "/diskografie/0": {
