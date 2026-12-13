@@ -36,7 +36,7 @@
       "url": "https://www.smsticket.cz/vstupenky/51843-bez-sance-fest-xi-hospudka-u-pavla-police-nad-metuji",
       "accessed_at": "2026-12-13",
       "type": "official_ticketing_event_listing",
-      "notes": "Uvádí 18.–19. 7. 2025 od 17:00 v Hospůdce U Pavla v Polici nad Metují, benefiční účel a všech 18 kapel rozdělených na pátek a sobotu: Hentai Corporation, Znouzectnost, Žádnej Stres, V.V.Ú., Bermudskej Kvádr, Cela pro Klárku, Punk Floid, Nežfaleš, Stará Puška, Benjaming's Clan, Bez Šance, VHS, Thalidomide, Parketový Lev, Banda, Dobrovolná Deviace, Brmbolce a Takhle Vole."
+      "notes": "Primární prodejní stránka uvádí termín, místo, benefiční účel a kompletní line-up 18 kapel s rozdělením na pátek 18. 7. (6 kapel) a sobotu 19. 7. (12 kapel). N.V.Ú. v tomto oficiálním seznamu není."
     },
     {
       "id": "S2",
@@ -58,6 +58,15 @@
     },
     {
       "id": "S4",
+      "title": "Hospůdka U Pavla – profil místa a archiv akcí",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/mista-cesko/hospudka-u-pavla-/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile",
+      "notes": "Potvrzuje, že Hospůdka U Pavla v Žděřině, Police nad Metují, hostila Bez Šance Fest XI. v termínu 18.–19. 7. 2025."
+    },
+    {
+      "id": "S5",
       "title": "Hospůdka U Pavla – profil místa a archiv akcí",
       "publisher": "Darkzin",
       "url": "https://www.darkzin.cz/mista-cesko/hospudka-u-pavla-/",
@@ -88,7 +97,7 @@
       "notes": "Druhý den festivalu."
     }
   ],
-  "notes": "Benefiční festival na podporu dětské hemato-onkologie Fakultní nemocnice Hradec Králové. Primární prodejní stránka SMS Ticket uvádí kompletní line-up 18 kapel rozdělených do jednotlivých dnů; tento seznam je použit pro vazby band_ids. Archiv Darkzin uvádí navíc N.V.Ú., což je v rozporu s kompletním seznamem na SMS Ticket; N.V.Ú. proto není do potvrzeného line-upu propojena a rozpor zůstává zaznamenán. Festival se konal v Hospůdce U Pavla v lokalitě Žděřina, Police nad Metují. Přesný čas setu jednotlivých kapel je převzat pouze z denního programu, nikoli odhadován.",
+  "notes": "Benefiční festival na podporu dětské hemato-onkologie Fakultní nemocnice Hradec Králové. Primární prodejní stránka SMS Ticket uvádí kompletní line-up 18 kapel a rozpis po dnech: pátek 18. 7. šest kapel, sobota 19. 7. dvanáct kapel. Vazby band_ids i lineup_by_day odpovídají tomuto programu. Archiv Darkzin uvádí navíc N.V.Ú., což je v rozporu s kompletním programem SMS Ticket; N.V.Ú. proto není součástí potvrzeného line-upu. Kapela V.V.Ú. v programu znamená samostatnou skupinu !V.V.Ú., nikoli N.V.Ú.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -281,7 +290,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/sources/0": {
@@ -617,8 +627,158 @@
       "source_ids": [
         "S1",
         "S2",
-        "S4"
+        "S5"
+      ]
+    },
+    "/lineup_by_day": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-18": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-18/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-18/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-18/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-18/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-18/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-18/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/7": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/8": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/9": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/10": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day/2025-07-19/11": {
+      "verified": true,
+      "source_ids": [
+        "S1"
       ]
     }
+  },
+  "lineup_by_day": {
+    "2025-07-18": [
+      "b000949H",
+      "b000014Z",
+      "b001042Z",
+      "b000528V",
+      "b000540B",
+      "b001223C"
+    ],
+    "2025-07-19": [
+      "b000371P",
+      "b001221N",
+      "b000534S",
+      "b000573B",
+      "b000444B",
+      "b000455V",
+      "b000442T",
+      "b000718P",
+      "b001208B",
+      "b001224D",
+      "b001225B",
+      "b000980T"
+    ]
   }
 }
