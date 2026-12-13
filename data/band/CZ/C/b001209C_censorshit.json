@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká hardcore/free-core kapela z Ostrova nad Ohří, založená v lednu 1997. Původní sestavu tvořili pepe B.C. (zpěv), Mr. Zeed (kytara), herrMeiner (bicí) a Yarko (baskytara); v dubnu 1997 se přidal druhý kytarista Klofa. První koncert odehrála 17. 5. 1997 v Ostrovském Domě kultury. Bandzone uvádí nahrávky a skladby z let 2000–2021.",
+  "description": "Česká hardcore/free-core kapela z Ostrova nad Ohří, založená v lednu 1997. Původní sestavu tvořili pepe B.C. (zpěv), Mr. Zeed (kytara), herrMeiner (bicí) a Yarko (baskytara); v dubnu 1997 se přidal druhý kytarista Klofa. První koncert odehrála 17. 5. 1997 v Ostrovském Domě kultury. Bandzone uvádí nahrávky a skladby z let 2000–2021. Dne 27. 4. 2024 vystoupila v klubu Mekka v Novém Bydžově společně s N.V.Ú. a Streetmachine.",
   "rok-od": 1997,
   "rok-do": null,
   "prvni koncert": "1997-05-17",
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_band_profile",
       "notes": "Zařazuje Censorshit jako free core / CZ."
+    },
+    {
+      "id": "S3",
+      "title": "Streetmachine – koncertní archiv Bandzone 2024",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/streetmachine?at=gig&gy=2024",
+      "accessed_at": "2026-12-13",
+      "type": "artist_concert_archive",
+      "notes": "Archiv koncertů Streetmachine uvádí 27. 4. 2024 v klubu Mekka v Novém Bydžově společnou akci Censorshit, N.V.Ú. a Streetmachine."
     }
   ],
   "field_verification": {
@@ -129,7 +138,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -177,7 +187,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -290,6 +301,54 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
