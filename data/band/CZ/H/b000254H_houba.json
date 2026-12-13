@@ -2,8 +2,8 @@
   "id": "b000254H",
   "name": "Houba",
   "genres": [
-    "punk",
     "punk rock",
+    "punk",
     "grind punk"
   ],
   "country": "CZ",
@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Ústí nad Labem, založená roku 1995 na troskách grind/punkové skupiny SRPŠ. První koncerty odehrála v roce 1996. Oficiální biografie popisuje raný vývoj kapely a její nahrávky od dema Fičící pes (1997) po alba a splity vydané v dalších letech.",
+  "description": "Česká punkrocková kapela z Ústí nad Labem, založená v roce 1995 na troskách grind/punkové skupiny SRPŠ. První demo Fičící pes nahrála v lednu 1997, ve stejném roce následovalo demo Hnus fialovej. Debutové album Pan Káč vyšlo v roce 1999. Kapela odehrála přes 900 koncertů v Česku i zahraničí a dlouhodobě patří k výrazným jménům českého melodického punk rocku. V letech 2000–2002 navázala úzkou koncertní spolupráci s N.V.Ú. a odehrála s nimi značnou část koncertů. Diskografie zahrnuje Pan Káč (1999), Kuře Punk Pao (2000), ...Ať von zacvrč! (2002), Crazy Bros – split s Leniwiec (2004), 10 let punkrocku v Ústí nad Labem (2005), U šílena nesersrny (2007), split s Punk Floid (2010), Tom 77 / Přišel čas (2012), Houba2013 (2014), Ničeho nelitujem! (2019) a kompilaci Svět sám pro sebe 2004–2022 (2023).",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": "1996",
@@ -22,54 +22,69 @@
   "url_logo": null,
   "diskografie": [
     {
-      "title": "Fičící pes",
-      "year": 1997,
-      "type": "demo"
+      "rok": 1997,
+      "nazev": "Fičící pes",
+      "nosic": "demo"
     },
     {
-      "title": "Hnus fialovej",
-      "year": 1997,
-      "type": "demo"
+      "rok": 1997,
+      "nazev": "Hnus fialovej",
+      "nosic": "demo"
     },
     {
-      "title": "Pan Káč",
-      "year": 1999,
-      "type": "album"
+      "rok": 1999,
+      "nazev": "Pan Káč",
+      "nosic": "album"
     },
     {
-      "title": "Kuře Punk Pao",
-      "year": 2000,
-      "type": "album"
+      "rok": 2000,
+      "nazev": "Kuře Punk Pao",
+      "nosic": "album"
     },
     {
-      "title": "...Ať von zacvrč!",
-      "year": 2002,
-      "type": "album"
+      "rok": 2002,
+      "nazev": "...Ať von zacvrč!",
+      "nosic": "album"
     },
     {
-      "title": "Houba/Leniwiec – Crazy Bros",
-      "year": 2004,
-      "type": "split"
+      "rok": 2004,
+      "nazev": "Crazy Bros – Houba vs. Leniwiec",
+      "nosic": "split album"
     },
     {
-      "title": "10 let punkrocku v Ústí nad Labem",
-      "year": 2005,
-      "type": "release"
+      "rok": 2005,
+      "nazev": "10 let punkrocku v Ústí nad Labem",
+      "nosic": "compilation"
     },
     {
-      "title": "U Šílena Nesersrny",
-      "year": 2007,
-      "type": "album"
+      "rok": 2007,
+      "nazev": "U šílena nesersrny",
+      "nosic": "album"
     },
     {
-      "title": "Split CD s Punk Floid",
-      "year": 2010,
-      "type": "split"
+      "rok": 2010,
+      "nazev": "Split CD Houba / Punk Floid",
+      "nosic": "split album"
     },
     {
-      "title": "Přišel čas",
-      "year": 2012,
-      "type": "release"
+      "rok": 2012,
+      "nazev": "Přišel čas (Houba a Tom77)",
+      "nosic": "album"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Houba2013",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2019,
+      "nazev": "Ničeho nelitujem!",
+      "nosic": "album"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Svět sám pro sebe 2004–2022",
+      "nosic": "compilation"
     }
   ],
   "sources": [
@@ -90,6 +105,42 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_biography",
       "notes": "Oficiální biografie uvádí vznik v roce 1995 z grind/punkové kapely SRPŠ, první koncerty od roku 1996 a první nahrávku Fičící pes (1997), dále Hnus fialovej (1997), Pan Káč (1999), Kuře Punk Pao (2000), ...Ať von zacvrč! (2002), split Houba/Leniwiec – Crazy Bros (2004), 10 let punkrocku v Ústí nad Labem (2005), U Šílena Nesersrny (2007), split s Punk Floid (2010), Přišel čas (2012)."
+    },
+    {
+      "id": "S3",
+      "title": "Houba – oficiální biografie",
+      "publisher": "Houba",
+      "url": "https://houba.info/biografie/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik v roce 1995, předchozí kapelu SRPŠ, historii, koncertování, vazbu na N.V.Ú. a přehled diskografie."
+    },
+    {
+      "id": "S4",
+      "title": "Houba – oficiální diskografie",
+      "publisher": "Houba",
+      "url": "https://houba.info/diskografie/",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Uvádí vydání od Fičící pes (1997) po Svět sám pro sebe 2004–2022 (2023)."
+    },
+    {
+      "id": "S5",
+      "title": "Houba – profil a diskografie",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/1206e382-a889-46ac-906e-24b615d53da5?all=1",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí Ústí nad Labem, vznik 1995, žánry punk rock/punk a diskografii."
+    },
+    {
+      "id": "S6",
+      "title": "Punkový Rej č. 3 – archiv koncertů 2004",
+      "publisher": "Punk Floid",
+      "url": "https://www.punkfloid.com/2004-archiv-koncertu",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Potvrzuje Houba v line-upu 11. 12. 2004 ve Vagonu v Havlíčkově Brodě."
     }
   ],
   "field_verification": {
@@ -100,25 +151,45 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls": {
@@ -128,20 +199,28 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": [
-        "S61"
-      ]
+      "source_ids": []
     },
     "/prvni koncert": {
       "verified": true,
@@ -160,19 +239,34 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/web": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/bandzone": {
@@ -395,6 +489,435 @@
       "source_ids": [
         "S61",
         "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/9/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/9/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/9/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/10/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/10/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/10/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/11/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/11/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/11/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/12/rok": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/12/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/12/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S61",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     }
   }
