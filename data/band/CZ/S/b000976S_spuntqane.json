@@ -1,0 +1,134 @@
+{
+  "id": "b000976S",
+  "name": "ŠpuntQaně",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Andělská Hora",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/spuntqane"
+  },
+  "description": "Punkrocková kapela z Andělské Hory na Karlovarsku, vzniklá v roce 2003. Bandzone uvádí čtyřčlennou sestavu a tři vydaná CD. Vystoupila na akci Punkovice v Toužimi 12. 9. 2026.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkovice – koncertní lineup",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/562876-2026-09-12-spuntqane-zamek",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Koncertní stránka uvádí vystoupení ŠpuntQaně, Plesnivý Fazole, P.U.M., KT Bandits a Vypitý Lahváče na akci Punkovice v Toužimi 12. 9. 2026."
+    },
+    {
+      "id": "S2",
+      "title": "ŠpuntQaně – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/spuntqane",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil uvádí punkrockové zaměření, Andělskou Horu, rok vzniku 2003 a diskografii."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
