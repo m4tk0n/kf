@@ -4,13 +4,13 @@
   "country": "CZ",
   "city": "Poděbrady",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Fügnerova",
+    "number": "253/54"
   },
-  "description": "Hudební klub a koncertní prostor v Poděbrady. Konání akce Mosh & Pogo Tour 2024 – Boss Bar, Poděbrady na tomto místě je doloženo archivním záznamem. Přesná adresa a další provozní údaje zatím nebyly ověřeny.",
+  "description": "Hudební a noční klub v Poděbradech na adrese Fügnerova 253/54. Pořádá koncerty, párty a další hudební akce. Klub je veden jako aktivní hudební prostor; Darkzin uvádí kapacitu 120 osob.",
   "urls": {
-    "facebook": null,
-    "web": null
+    "facebook": "https://www.facebook.com/BOSS.BAR.official",
+    "web": "http://www.bossbarboss.cz"
   },
   "sources": [
     {
@@ -21,6 +21,24 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Zdroj dokládá, že Boss Bar v Poděbrady bylo místem konání akce Mosh & Pogo Tour 2024 – Boss Bar, Poděbrady."
+    },
+    {
+      "id": "S2",
+      "title": "Boss Bar – kontakty a adresa",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/klub/bossbar?at=contacts",
+      "accessed_at": "2026-12-13",
+      "type": "venue_directory",
+      "notes": "Kontaktní profil klubu uvádí adresu Fügnerova 253, Poděbrady III, telefon a odkazy na web a Facebook."
+    },
+    {
+      "id": "S3",
+      "title": "Boss Bar – profil klubu a aktuální údaje",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/kluby-cesko/boss-bar/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_database",
+      "notes": "Profil uvádí adresu Fügnerova 253/54, město Poděbrady, kapacitu 120 osob a stav funguje ano."
     }
   ],
   "field_verification": {
@@ -47,39 +65,60 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -128,6 +167,98 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
