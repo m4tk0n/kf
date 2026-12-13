@@ -1,0 +1,393 @@
+{
+  "id": "b001154R",
+  "name": "Rómeó Vérzik",
+  "genres": [
+    "rock",
+    "hard rock",
+    "rock'n'roll"
+  ],
+  "country": "SK",
+  "city": "Šamorín",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenská rocková skupina založená v roce 1995 v Šamoríně. Původní sestavu tvořili Kovács Koppány, Kovács László „Kova“, Kálmán Zsolt „Püke“ a Szamaránszky János „Sancho“. Raný zvuk vycházel z dirty rock'n'rollu a byl ovlivněn Motörheadem a Tankcsapdou; později přibyly metalovější prvky. Dobová zpráva z července 2003 ji uvádí v programu Punk Islandu v Doborgazu.",
+  "rok-od": 1995,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Fest majd egy embert",
+      "year": 1996,
+      "type": "demo"
+    },
+    {
+      "title": "Íme az ember",
+      "year": 1998,
+      "type": "demo"
+    },
+    {
+      "title": "Kettőre indulunk",
+      "year": 1999,
+      "type": "album"
+    },
+    {
+      "title": "Életöröm",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Engedd belém",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "Rock’n’roll az élet",
+      "year": 2007,
+      "type": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Rómeó Vérzik – oficiální historie a diskografie",
+      "publisher": "Rómeó Vérzik",
+      "url": "https://romeoverzik.sk/rolunk/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Uvádí založení v Somorji v roce 1995, původní sestavu, vývoj stylu a diskografii od dema Fest majd egy embert (1996) po Szűk a tér (2020)."
+    },
+    {
+      "id": "S2",
+      "title": "Rómeó Vérzik – profil města Šamorín",
+      "publisher": "Město Šamorín",
+      "url": "https://samorin.sk/wp-content/uploads/2022/07/brozsura2021-smaoll.pdf",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_cultural_profile",
+      "notes": "Městská publikace uvádí vznik kapely v roce 1995 v Šamoríně a její postavení mezi známými slovenskými maďarskými rockovými skupinami."
+    },
+    {
+      "id": "PI2003_VASARNAP",
+      "title": "Doborgazi underground – předfestivalová zpráva",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/doborgazi-underground",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Dobová zpráva z 4. 7. 2003 oznamuje kapelu v programu Punk Islandu 18.–19. 7. 2003 v Doborgazu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/5/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "PI2003_VASARNAP"
+      ]
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
