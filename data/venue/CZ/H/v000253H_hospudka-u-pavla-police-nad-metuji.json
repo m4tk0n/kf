@@ -1,0 +1,142 @@
+{
+  "id": "v000253H",
+  "name": "Hospůdka U Pavla",
+  "country": "CZ",
+  "city": "Police nad Metují",
+  "address": {
+    "street": "Žděřina",
+    "number": null
+  },
+  "description": "Hospůdka a venkovní koncertní areál v osadě Žděřina, která spadá pod město Police nad Metují v Královéhradeckém kraji. Prostor je pravidelným dějištěm benefičního punkového festivalu Bez Šance Fest. Přesná adresa je ve veřejných zdrojích uváděna nejednotně: Firmy.cz uvádí Žděřina 390, Akce.cz pro ročník 2026 uvádí Žděřina 50/50 a agregátor Hapsy uvádí Husova 368. Proto je v adresním poli zatím zachována pouze lokalita Žděřina bez čísla popisného.",
+  "urls": {
+    "facebook": "https://www.facebook.com/ZderinaHospudka",
+    "web": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hospůdka U Pavla – profil místa a archiv akcí",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/mista-cesko/hospudka-u-pavla-/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile",
+      "notes": "Uvádí fungující hospůdku v lokalitě Zděřina, Police nad Metují, GPS 50.5264927, 16.2199838 a archiv festivalů Bez Šance Fest 2020–2026."
+    },
+    {
+      "id": "S2",
+      "title": "Hospůdka U Pavla – firemní profil a adresa",
+      "publisher": "Firmy.cz",
+      "url": "https://www.firmy.cz/detail/13261299-hospudka-u-pavla-police-nad-metuji.html",
+      "accessed_at": "2026-12-13",
+      "type": "business_directory",
+      "notes": "Uvádí adresu Žděřina 390, 549 54 Police nad Metují a facebookový odkaz."
+    },
+    {
+      "id": "S3",
+      "title": "Bez Šance Fest XII. – místo konání",
+      "publisher": "Akce.cz",
+      "url": "https://www.akce.cz/detail-akce/64199",
+      "accessed_at": "2026-12-13",
+      "type": "event_venue_listing",
+      "notes": "Uvádí Hospůdku U Pavla, Žděřina 50/50, 549 54 Police nad Metují jako místo festivalu; číslo adresy se liší od Firmy.cz."
+    },
+    {
+      "id": "S4",
+      "title": "Hospůdka u Pavla – místo a akce",
+      "publisher": "Hapsy",
+      "url": "https://hapsy.co/v/hospudka-u-pavla",
+      "accessed_at": "2026-12-13",
+      "type": "venue_listing",
+      "notes": "Uvádí Hospůdku u Pavla, Police nad Metují a adresu Husova 368; adresa se liší od jiných zdrojů, proto nebyla převzata jako ověřená."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
