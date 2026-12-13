@@ -7,7 +7,7 @@
     "street": "náměstí Míru",
     "number": "765"
   },
-  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny. Další doložený koncert: 27. 9. 2024 v rámci Mosh & Pogo Tour 2024.",
   "urls": {
     "facebook": null,
     "web": null
@@ -30,6 +30,15 @@
       "accessed_at": "2026-12-09",
       "type": "event_poster",
       "notes": "Přímá URL obrazového souboru plakátu Night Punk 3. 9. 2022 v klubu Mír, Uherské Hradiště. Na plakátu je uvedena Načo Názov a další účinkující. Odkaz patří do event.url_plakat, nikoli do band.url_logo."
+    },
+    {
+      "id": "S47",
+      "title": "N.V.Ú. a Streetmachine se vrací na místo činu – Mosh & Pogo Tour",
+      "publisher": "Dobrý den s kurýrem",
+      "url": "https://www.ddk.cz/repository/papers/7cab59ef-739e-11ef-be81-005056ab0011.pdf#page=11",
+      "notes": "Uvádí, že N.V.Ú. a Streetmachine vystoupí 27. 9. 2024 v klubu Mír v Uherském Hradišti.",
+      "accessed_at": "2026-12-13",
+      "type": "event_listing"
     }
   ],
   "field_verification": {
@@ -66,10 +75,11 @@
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S45",
-        "S46"
+        "S46",
+        "S47"
       ]
     },
     "/urls": {
@@ -105,6 +115,62 @@
       "source_ids": [
         "S45",
         "S46"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S45",
+        "S46",
+        "S47"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S47"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S47"
       ]
     }
   }
