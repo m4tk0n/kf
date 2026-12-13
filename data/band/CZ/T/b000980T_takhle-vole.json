@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Čtyřčlenná punk-rocková kapela z Kardašovy Řečice, vzniklá v roce 2022. Vydala živé album Live Lodhéřov (2024) a studiové singly v roce 2025. Její účast na festivalu Kostlivec fest 23. 5. 2026 dokládá koncertní archiv P.U.M.",
+  "description": "Čtyřčlenná punk-rocková kapela z Kardašovy Řečice, vzniklá v roce 2022. Vydala živé album Live Lodhéřov (2024) a studiové singly v roce 2025. Její účast na festivalu Kostlivec fest 23. 5. 2026 dokládá koncertní archiv P.U.M. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
   "rok-od": 2022,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_profile",
       "notes": "Profil potvrzuje punk-rockové zaměření, Kardašovu Řečici a vznik kapely 25. 2. 2022."
+    },
+    {
+      "id": "S5",
+      "title": "Bez Šance Fest XI. – kompletní line-up a rozpis po dnech",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/51843-bez-sance-fest-xi-hospudka-u-pavla-police-nad-metuji",
+      "accessed_at": "2026-12-13",
+      "type": "official_ticketing_event_listing",
+      "notes": "Potvrzuje účast kapely Takhle Vole v sobotním programu festivalu 19. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
     }
   ],
   "field_verification": {
@@ -98,7 +107,8 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -131,7 +141,56 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S4"
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
