@@ -14,7 +14,7 @@
     "facebook": "https://www.facebook.com/thebonesofficial",
     "spotify": null
   },
-  "description": "Švédská punkrocková a rock'n'rollová kapela z Karlskrony, založená v roce 1996. Její zvuk spojuje punk rock, rockabilly, garage rock a psychobilly. Původní sestavu tvořili Beef Bonanza (zpěv a kytara), Spooky Fred (kytara), Andi Nero (basa) a Robban (bicí). Kapela vydala řadu alb, mimo jiné Screwed, Blued & Tattooed (2000), Bigger Than Jesus (2002), Straight Flush Ghetto (2004), Burnout Boulevard (2007), Monkeys With Guns (2012), Flash the Leather (2015) a Zeitgeist (2023). Vystoupila na festivalu Punkáči deťom 2022 v Trenčíně.",
+  "description": "Švédská punkrocková a rock'n'rollová kapela z Karlskrony, založená v roce 1996. Její zvuk spojuje punk rock, rockabilly, garage rock a psychobilly. Původní sestavu tvořili Beef Bonanza (zpěv a kytara), Spooky Fred (bicí), Andi Nero (basa) a Marcus „Boner“ Petersson (kytara a zpěv). První EP The Horrorway vyšlo v roce 1997, následovalo Six Feet Down, Two Fingers Up (1999) a alba Screwed, Blued & Tattooed (2000), Bigger Than Jesus (2002), Straight Flush Ghetto (2004), Burnout Boulevard (2007), Berlin Burnout (live, 2010), Monkeys With Guns (2012) a Flash the Leather (2015). Vystoupila na festivalu Punkáči deťom 2022 v Trenčíně.",
   "rok-od": 1996,
   "rok-do": null,
   "prvni koncert": null,
@@ -22,68 +22,78 @@
   "url_logo": null,
   "diskografie": [
     {
+      "rok": 1997,
+      "nazev": "The Horrorway",
+      "nosic": "EP"
+    },
+    {
+      "rok": 1999,
+      "nazev": "Six Feet Down, Two Fingers Up",
+      "nosic": "EP"
+    },
+    {
       "rok": 2000,
       "nazev": "Screwed, Blued & Tattooed",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 2002,
       "nazev": "Bigger Than Jesus",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 2004,
       "nazev": "Straight Flush Ghetto",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 2007,
       "nazev": "Burnout Boulevard",
-      "nosic": null
+      "nosic": "album"
+    },
+    {
+      "rok": 2010,
+      "nazev": "Berlin Burnout",
+      "nosic": "live album"
     },
     {
       "rok": 2012,
       "nazev": "Monkeys With Guns",
-      "nosic": null
+      "nosic": "album"
     },
     {
       "rok": 2015,
       "nazev": "Flash the Leather",
-      "nosic": null
-    },
-    {
-      "rok": 2023,
-      "nazev": "Zeitgeist",
-      "nosic": null
+      "nosic": "album"
     }
   ],
   "sources": [
     {
       "id": "S1",
-      "title": "The Bones – oficiální web",
-      "publisher": "The Bones",
-      "url": "https://www.thebones.se/",
+      "title": "The Bones – profil a diskografie",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/9a5f37c3-7273-41eb-a984-88271ed32e96",
       "accessed_at": "2026-12-13",
-      "type": "official_band_website",
-      "notes": "Oficiální web kapely."
+      "type": "music_database_profile",
+      "notes": "Uvádí švédský punk/rock původ, Karlskronu a diskografii."
     },
     {
       "id": "S2",
-      "title": "The Bones – biografie a diskografie",
-      "publisher": "MusicBrainz",
-      "url": "https://musicbrainz.org/artist/1d32e7e8-0a0f-4f4f-9f4e-6e8f4bca1f5a",
+      "title": "The Bones – historie a diskografie",
+      "publisher": "Qobuz",
+      "url": "https://www.qobuz.com/us-en/interpreter/the-bones/300069",
       "accessed_at": "2026-12-13",
-      "type": "music_database_profile",
-      "notes": "Uvádí švédský původ, Karlskronu, vznik v roce 1996 a diskografii."
+      "type": "music_database_profile_and_discography",
+      "notes": "Uvádí Karlskronu, vznik v roce 1996, původní sestavu, EP z let 1997 a 1999 a alba 2000–2015."
     },
     {
       "id": "S3",
-      "title": "The Bones – historie a diskografie",
-      "publisher": "Discogs",
-      "url": "https://www.discogs.com/artist/274108-The-Bones",
+      "title": "The Bones – profil a diskografie",
+      "publisher": "Musicbase",
+      "url": "https://musicbase.net/the-bones",
       "accessed_at": "2026-12-13",
-      "type": "discography_database",
-      "notes": "Uvádí vydání alb z let 2000–2023."
+      "type": "band_history_and_discography",
+      "notes": "Potvrzuje švédský původ v Karlskroně, založení 1996, sestavu a diskografii."
     },
     {
       "id": "S4",
@@ -404,6 +414,60 @@
       ]
     },
     "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/8/nosic": {
       "verified": true,
       "source_ids": [
         "S1",
