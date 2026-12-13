@@ -1,0 +1,158 @@
+{
+  "id": "b001041B",
+  "name": "Biblbroxx",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": "https://www.biblbroxx.com/",
+    "bandzone": "https://bandzone.cz/biblbroxx",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská punkrocková kapela založená v roce 1995. Od roku 1997 pravidelně koncertuje na lokálních i celostátních punkových a undergroundových akcích. Její účast na punkovém festivalu v Mírovce 23. 9. 2023 společně se Stopif dokládá pořadatelský přehled.",
+  "rok-od": 1995,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkový festival – Mírovka 2023",
+      "publisher": "RockShock",
+      "url": "https://www.irockshock.net/cecek-records-zve-na-dalsi-varku-koncertu-v-havlickove-brode-a-okoli/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Line-up punkového festivalu v Mírovce u Havlíčkova Brodu 23. 9. 2023 uvádí Vision Days, Zputnik, Žádnej Stres, TASS, Bermudskej kvádr, Barbar Punk, Upside Down ! CZ, Biblbroxx a Stopif."
+    },
+    {
+      "id": "S2",
+      "title": "Biblbroxx – profil a historie kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/biblbroxx?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí Brno, punkrockový styl a historii kapely včetně diskografie a odehraných koncertů."
+    },
+    {
+      "id": "S3",
+      "title": "Biblbroxx – historie kapely",
+      "publisher": "Fest Pod Parou",
+      "url": "https://www.podparou.cz/novinky/detail/id/2374",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí vznik v roce 1995 v Brně a koncertní činnost od roku 1997."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
