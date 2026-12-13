@@ -7,63 +7,122 @@
   "country": "CZ",
   "city": "Lánov",
   "urls": {
-    "web": null,
-    "bandzone": null,
-    "facebook": null,
+    "web": "https://driak.cz/",
+    "bandzone": "https://bandzone.cz/driak",
+    "facebook": "https://www.facebook.com/driak.cz",
     "spotify": null
   },
-  "description": "Česká punkrocková kapela Driák, vznik 2003. Darkzin a městský informační web Vrchlabí ji spojují s Lánovem. Plakát Brněnecfest XIV z roku 2013 uvádí Driák jako punkrock z Vrchlabí; rozdíl v uváděném městě je zachován jako rozpor zdrojů. Dřívější samostatný záznam b000493D byl potvrzen jako duplicitní a jeho koncertní prameny jsou sloučeny zde.",
+  "description": "Česká punkrocková kapela z Lánova, založená v roce 2003. První veřejné vystoupení odehrála v roce 2005 na maturitním plese v Horním Lánově; v roce 2007 se ustálila sestava s baskytaristou a vznikla první koncertní nahrávka. V roce 2009 nahrála demo Nikdy nikde nikdajs nikec, v roce 2010 vydala debut Drobný za milion a v roce 2012 album Kam to saháš!. Následovala alba Tvrdá realita (2015), To Není, Jak To Vypadá (2021) a Klid před bouří (2025), stejně jako singly a EP. Kapela kombinuje punk rock s melodickými prvky a akordeonem. Na Brněnecfestu XIV vystoupila 29. června 2013.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2009,
+      "nazev": "Nikdy nikde nikdajs nikec",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2010,
+      "nazev": "Drobný za milion",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Kam to saháš!",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Politik",
+      "nosic": "single"
+    },
+    {
+      "rok": 2015,
+      "nazev": "Tvrdá realita",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2017,
+      "nazev": "Starý rybář",
+      "nosic": "single"
+    },
+    {
+      "rok": 2021,
+      "nazev": "To Není, Jak To Vypadá",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2025,
+      "nazev": "Klid před bouří",
+      "nosic": "CD"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
-      "title": "Driák – profil kapely",
-      "publisher": "Darkzin",
-      "url": "https://www.darkzin.cz/shlednute-kapely/driak/",
-      "accessed_at": "2026-12-12",
-      "type": "band_profile",
-      "notes": "Uvádí českou kapelu, vznik v roce 2003, žánr punk rock a původ v Lánově."
+      "title": "Driák – oficiální web",
+      "publisher": "Driák",
+      "url": "https://driak.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Oficiální web kapely, uvádí punk rock a historii i koncertní činnost."
     },
     {
       "id": "S2",
-      "title": "20 let kapely Driák",
-      "publisher": "Vrchlabí žije – městský informační web",
-      "url": "https://www.mestovrchlabi.cz/events/20-let-kapely-driak",
-      "accessed_at": "2026-12-12",
-      "type": "municipal_event_page",
-      "notes": "Program z roku 2023 označuje Driák jako harmonic punk z Lánova."
+      "title": "Driák – profil kapely a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/driak",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí Lánov, vznik 2003, sestavu, akordeon a vydání Drobný za milion, Kam to saháš!, Tvrdá realita a To Není Jak To Vypadá."
     },
     {
       "id": "S3",
-      "title": "Brněnecfest XIV – festivalový plakát",
-      "publisher": "PUNKGEN / Brněnecfest",
-      "url": "https://punkgen.sk/plagaty/brnenec14.jpg",
-      "accessed_at": "2026-12-12",
-      "type": "festival_poster",
-      "notes": "Plakát z 29. 6. 2013 uvádí Driák jako punkrock Vrchlabí; ponecháno jako historický rozpor vůči novějším údajům Lánov."
+      "title": "Driák – diskografie",
+      "publisher": "Stagezone",
+      "url": "https://www.stagezone.cz/en/kapely/driak-bd8f04cc",
+      "accessed_at": "2026-12-13",
+      "type": "band_discography",
+      "notes": "Uvádí osm vydání včetně alb z let 2010, 2012, 2015, 2021 a 2025 a singlů."
     },
     {
       "id": "S4",
-      "title": "Driák – koncertní archiv 2021",
-      "publisher": "Bandzone",
-      "url": "https://bandzone.cz/driak?at=gig&gy=2021",
-      "accessed_at": "2026-12-12",
-      "type": "band_concert_archive",
-      "notes": "Archiv Driáku uvádí 22. 10. 2021 Punkový Dýchánek v pražské Modré Vopici a seznam účinkujících."
+      "title": "Driák – historie a diskografie",
+      "publisher": "Písničky-akordy.cz",
+      "url": "https://pisnicky-akordy.cz/driak",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_and_discography",
+      "notes": "Uvádí vznik v roce 2003, první koncert 2005, demo z roku 2009, Drobný za milion (2010) a Kam to saháš! (2012)."
     },
     {
       "id": "S5",
-      "title": "Punkový Dýchánek 2020 + 2021",
-      "publisher": "Darkzin",
-      "url": "https://www.darkzin.cz/koncerty/koncerty-2021/punkovy-dychanek-2020-2021/",
-      "accessed_at": "2026-12-12",
-      "type": "concert_announcement",
-      "notes": "Pozvánka uvádí Punkový Dýchánek 22. 10. 2021 v Modré Vopici, původně plánovaný na 31. 10. 2020 a přesunutý kvůli pandemii. Jmenuje Znouzectnost, Berlin Blackouts, The Higgins, The Zsa Zsa Gabor's, Headstag, Toy Pištoľs, Dimenzia X, Zeměžluč, A bude hůř, Aqva Silentia, Degradace, Driák, Kohout plaší smrt, IN Public iLL, Žádnej stres, M.Z.H., VímeProč, Roztrhlej dedáč a Za poslední prachy."
+      "title": "Driák – recenze alba Kam to saháš!",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/article/5966/driak---kam-to-sahas",
+      "accessed_at": "2026-12-13",
+      "type": "album_review",
+      "notes": "Potvrzuje Lánov, desetiletou historii v roce 2012, album Kam to saháš! a jeho nahrávání."
+    },
+    {
+      "id": "S6",
+      "title": "Driák – profil a koncertní archiv",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=4317",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí punk rock, Lánov a koncertní činnost."
+    },
+    {
+      "id": "S7",
+      "title": "Brněnecfest XIV – festivalový plakát",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/plagaty/brnenec14.jpg",
+      "accessed_at": "2026-12-13",
+      "type": "festival_poster",
+      "notes": "Uvádí Driák jako punkrockovou kapelu z Vrchlabí v programu 29. 6. 2013."
     }
   ],
   "field_verification": {
@@ -76,7 +135,11 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/genres": {
@@ -84,14 +147,23 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/city": {
@@ -99,25 +171,47 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-do": {
@@ -137,8 +231,356 @@
       "source_ids": []
     },
     "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
     }
   }
 }
