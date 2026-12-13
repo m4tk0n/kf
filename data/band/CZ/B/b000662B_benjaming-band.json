@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-13",
       "type": "band_profile",
       "notes": "Profil potvrzuje, že Benjaming's Clan vznikl v roce 2013 jako pokračování Benjaming Band založeného v roce 2002."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island IV – 2005",
+      "publisher": "PunkGen",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "PunkGen uvádí Benjaming Band v pátečním programu Punk Islandu IV 22. 7. 2005."
     }
   ],
   "field_verification": {
@@ -84,7 +93,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -124,7 +134,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/urls/web": {
