@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková skupina založená koncem roku 1989 v Žilině na gymnáziu Hlinská (tehdy Wolkerova). Zakládající sestavu tvořili zpěvák Svetozár Vladař, bubeník Roman Orešan a kytarista Pavol Hlávka. V letech 1991 a 1992 vydala dema Smetný kôš a Obete systému; v roce 1993 zkrátila název na HT. Koncertní přehled uvádí Hoten Toten (HT) 9. 5. 1992 v Novákoch společně s Ostrov P. a 12°.",
+  "description": "Slovenská punkrocková skupina založená koncem roku 1989 v Žilině na gymnáziu Hlinská (tehdy Wolkerova). Zakládající sestavu tvořili zpěvák Svetozár Vladař, bubeník Roman Orešan a kytarista Pavol Hlávka. V letech 1991 a 1992 vydala dema Smetný kôš a Obete systému; v roce 1993 zkrátila název na HT. Koncertní přehled uvádí Hoten Toten (HT) 9. 5. 1992 v Novákoch společně s Ostrov P. a 12°. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026.",
   "rok-od": 1989,
   "rok-do": null,
   "prvni koncert": null,
@@ -66,6 +66,24 @@
       "accessed_at": "2026-12-09",
       "type": "fanzine_derived_concert_index",
       "notes": "Uvádí Hoten Toten (HT) jako účinkující 9. 5. 1992 v Novákoch společně s Ostrov P. a 12°."
+    },
+    {
+      "id": "S5",
+      "title": "Olomouc – Zatrest Fest",
+      "publisher": "Punk Floid – oficiální web kapely",
+      "url": "https://www.punkfloid.com/olomouc-zatrest-fest",
+      "type": "official_band_festival_lineup",
+      "notes": "Oficiální program Zatrest Festu 20. 6. 2026 uvádí kapelu Hoten Toten v jedenáctičlenném line-upu.",
+      "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S6",
+      "title": "ZATREST FEST 2026",
+      "publisher": "Festíky.cz",
+      "url": "https://www.festiky.cz/zatrest-fest-2026/",
+      "type": "festival_listing",
+      "notes": "Festivalový přehled potvrzuje účast kapely Hoten Toten na Zatrest Festu v Olomouci-Chomoutově 20. 6. 2026.",
+      "accessed_at": "2026-12-13"
     }
   ],
   "field_verification": {
@@ -298,7 +316,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -328,7 +348,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/email": {
@@ -338,6 +360,102 @@
     "/url_logo": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
     }
   }
 }
