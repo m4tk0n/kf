@@ -13,7 +13,7 @@
     "facebook": "https://www.facebook.com/davovapsychozaofficial",
     "spotify": null
   },
-  "description": "Bratislavská punková skupina založená na podzim 1987 hudebníky z kapel Kota 22 a Ditruvit. V původní sestavě působili Martin Šebeň, Marcel Duchoň, Roman „Klinec“ Hlobeň a od roku 1988 zpěvák Ján Kassa. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladými rozlety. V říjnu 1989 nahrála v Opus studiu své první demo, které nikdy oficiálně nevyšlo. V roce 1991 vydala debutové album Antropofóbia. U druhého alba Svet žaluje se zdroje rozcházejí: CS MUSIC uvádí prosinec 1992, CzechMusic Database rok 1993; rozpor zatím není vyřešen. Později vydala alba Kríza vedomia (1998), Nakŕmte prežratých (2004) a Emancipácia (2019). V oficiálním koncertním archivu Totálního nasazení je uvedeno vystoupení Davové psychózy na Punk Islandu v Dobrohošti v červenci 2003.",
+  "description": "Bratislavská punková skupina založená na podzim 1987 hudebníky z kapel Kota 22 a Ditruvit. V původní sestavě působili Martin Šebeň, Marcel Duchoň, Roman „Klinec“ Hlobeň a od roku 1988 zpěvák Ján Kassa. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladými rozlety. V říjnu 1989 nahrála v Opus studiu své první demo, které nikdy oficiálně nevyšlo. V roce 1991 vydala debutové album Antropofóbia. U druhého alba Svet žaluje se zdroje rozcházejí: CS MUSIC uvádí prosinec 1992, CzechMusic Database rok 1993; rozpor zatím není vyřešen. Později vydala alba Kríza vedomia (1998), Nakŕmte prežratých (2004) a Emancipácia (2019). V oficiálním koncertním archivu Totálního nasazení je uvedeno vystoupení Davové psychózy na Punk Islandu v Dobrohošti v červenci 2003. Dobová předfestivalová zpráva z července 2003 uvádí kapelu mezi účinkujícími Punk Islandu II v Dobrohošti.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": "1988-xx-xx",
@@ -118,6 +118,15 @@
       "accessed_at": "2026-12-13",
       "type": "artist_concert_archive",
       "notes": "Koncertní archiv Totálního nasazení uvádí Davovou psychózu mezi účinkujícími Punk Islandu v Dobrohošti 19. 7. 2003."
+    },
+    {
+      "id": "PI2003_VASARNAP",
+      "title": "Doborgazi underground – předfestivalová zpráva",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/doborgazi-underground",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Dobová zpráva z 4. 7. 2003 uvádí Davovou psychózu mezi kapelami programu Punk Islandu 18.–19. 7. 2003 v Doborgazu."
     }
   ],
   "field_verification": {
@@ -201,7 +210,7 @@
       "source_ids": []
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1",
         "S2",
@@ -209,7 +218,8 @@
         "S4",
         "S5",
         "S7",
-        "S8"
+        "S8",
+        "PI2003_VASARNAP"
       ]
     },
     "/rok-od": {
@@ -257,7 +267,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "PI2003_VASARNAP"
       ]
     },
     "/diskografie/1/rok": {
