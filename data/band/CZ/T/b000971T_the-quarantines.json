@@ -1,0 +1,150 @@
+{
+  "id": "b000971T",
+  "name": "The Quarantines",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": "https://linktr.ee/the_quarantines",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punková kapela, která vznikla na jaře 2020 během pandemických omezení. Kulturní přehled České televize uvádí, že skupina hraje český punk, má čtyřčlennou sestavu a od svého vzniku vystupovala v klubech; v roce 2023 vydala debutové album Radio Q. Kapela sama na svém Linktree odkazuje na novější EP Hlavou o Vostrej Šutr.",
+  "rok-od": 2020,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Quarantines + BULIT + Drunken Strings",
+      "publisher": "Česká televize – Kulturní přehled",
+      "url": "https://art.ceskatelevize.cz/kulturni-prehled/quarantines-bulit-drunken-strings/0DQEi",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing_and_band_profile",
+      "notes": "Kulturní přehled popisuje The Quarantines jako českou punkovou kapelu z Prahy; uvádí vznik na jaře 2020, čtyřčlennou sestavu a dvě studiová alba. Zároveň dokládá koncert Quarantines + BULIT + Drunken Strings v Kampusu Hybernská 23. 4. 2026."
+    },
+    {
+      "id": "S2",
+      "title": "!V.V.Ú. + P.U.M. + The Quarantines – Děčín",
+      "publisher": "eDěčínsko.cz",
+      "url": "https://www.edecinsko.cz/zpravy/co-se-chysta/91422-cira-natuzit-decin-dnes-vecer-ovladnou-tri-punkove-kapely",
+      "accessed_at": "2026-12-13",
+      "type": "concert_report_and_listing",
+      "notes": "Článek potvrzuje vystoupení The Quarantines společně s !V.V.Ú. a P.U.M. v klubu Le Garage Noir v Děčíně dne 20. 11. 2026 a výslovně je označuje za punkovou kapelu."
+    },
+    {
+      "id": "S3",
+      "title": "The Quarantines – oficiální odkazy kapely",
+      "publisher": "Linktree",
+      "url": "https://linktr.ee/the_quarantines",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_links",
+      "notes": "Oficiální rozcestník kapely odkazuje na její Bandcamp a další kanály; uvádí nové EP Hlavou o Vostrej Šutr."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
