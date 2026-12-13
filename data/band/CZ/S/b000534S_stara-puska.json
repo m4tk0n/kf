@@ -1,0 +1,232 @@
+{
+  "id": "b000534S",
+  "name": "Stará Puška",
+  "genres": [
+    "punk",
+    "rock",
+    "singer-songwriter"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": "https://starepusky.cz/starapuska/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/sidneystarepusky",
+    "spotify": null
+  },
+  "description": "Český sólový hudební projekt Petra „Sydneyho“ Matěje, zpěváka, textaře a skladatele známého jako frontman kapely Staré Pušky a dříve Degradace. Pod jménem Stará Puška vydává vlastní autorské písně, v nichž se prolínají punkové kořeny s rockem, country a šansonem. Debutové sólové album Maminko, vzbuďte mě, až bude vidět moře vyšlo v prosinci 2020; druhé album Děkuji, jsem syt! vyšlo v červnu 2024. Projekt je samostatný od kapely Staré Pušky, která vznikla v roce 2010. Na festivalu Punkáči deťom 2022 vystoupila Stará Puška jako samostatně uvedený interpret.",
+  "rok-od": 2020,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "stara.puska@email.cz",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2020,
+      "nazev": "Maminko, vzbuďte mě, až bude vidět moře",
+      "nosic": "album"
+    },
+    {
+      "rok": 2024,
+      "nazev": "Děkuji, jsem syt!",
+      "nosic": "LP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Stará Puška – oficiální profil a diskografie",
+      "publisher": "Starepusky.cz",
+      "url": "https://starepusky.cz/starapuska/",
+      "accessed_at": "2026-12-13",
+      "type": "official_artist_profile_and_discography",
+      "notes": "Uvádí sólový projekt Petra Matěje, začátky autorské tvorby po roce 2000, album Maminko, vzbuďte mě, až bude vidět moře (2020), Děkuji, jsem syt! (2024) a kontakt."
+    },
+    {
+      "id": "S2",
+      "title": "Stará Puška – profil interpreta",
+      "publisher": "GoOut",
+      "url": "https://goout.net/sk/stara-puska/pzfkmjg/",
+      "accessed_at": "2026-12-13",
+      "type": "artist_profile",
+      "notes": "Uvádí, že Sidney alias Stará Puška je zpěvák, textař, skladatel a frontman kapely Staré Pušky."
+    },
+    {
+      "id": "S3",
+      "title": "Stará Puška – historie a diskografie",
+      "publisher": "SOS Event Society",
+      "url": "https://www.sos-festival.cz/kapely-djs.htm",
+      "accessed_at": "2026-12-13",
+      "type": "artist_profile",
+      "notes": "Popisuje Starou Pušku jako komornější sólovou podobu kapely Staré Pušky a potvrzuje sólové album z roku 2020 a druhé album."
+    },
+    {
+      "id": "S4",
+      "title": "Punkáči deťom 2022 – oficiální lineup",
+      "publisher": "Inviton",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Uvádí Starou Pušku mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
