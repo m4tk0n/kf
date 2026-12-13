@@ -1,31 +1,99 @@
 {
   "id": "b000673Q",
   "name": "Queens of Everything",
-  "genres": [],
+  "genres": [
+    "punk rock",
+    "rock'n'roll",
+    "rockabilly",
+    "ska",
+    "swing"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Praha",
   "urls": {
-    "web": null,
-    "bandzone": null,
-    "facebook": null,
+    "web": "https://queensofeverything.bandcamp.com/",
+    "bandzone": "https://bandzone.cz/queensofeverything",
+    "facebook": "https://www.facebook.com/queensofeverything",
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2009. Další identifikační údaje nejsou z použitého festivalového přehledu doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
+  "description": "Pražská punkrock'n'rollová kapela Queens of Everything, aktivní od roku 2008. Vznikla z muzikantů kapel Bad Tones, Flaming Cocks, 2v1 a Unity. Její zvuk spojuje punk, rock'n'roll, rockabilly, ska a swing s výraznou dechovou sekcí a kontrabasem. V sestavě se objevují Krleesh (kytara a zpěv), Gegen/Rafan (kontrabas), Hanz (alt saxofon), Bozez (baryton saxofon), Mili a Dočki (pozouny) a další bubeníci. Debutové album Game for Life vyšlo v roce 2010, druhé album God Save the Queens! v roce 2014; předcházela jim demo EP z roku 2008. Na Festu Pod Parou 2009 vystoupila v Moravské Třebové.",
+  "rok-od": 2008,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2008,
+      "nazev": "Lousy Saturday",
+      "nosic": "demo EP"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Out of Luck",
+      "nosic": "demo EP"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Price to Pay",
+      "nosic": "demo EP"
+    },
+    {
+      "rok": 2010,
+      "nazev": "Game for Life",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2014,
+      "nazev": "God Save the Queens!",
+      "nosic": "LP"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
+      "title": "Queens of Everything – profil a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/queensofeverything",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_history",
+      "notes": "Uvádí Prahu, vznik 2008, předchozí kapely členů, sestavu, hudební styl a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Queens of Everything – oficiální Bandcamp",
+      "publisher": "Bandcamp",
+      "url": "https://queensofeverything.bandcamp.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí Prague, Czech Republic, aktivitu od roku 2008, styl punk/swing/rockabilly a alba Game for Life a God Save the Queens!."
+    },
+    {
+      "id": "S3",
+      "title": "Queens of Everything – profil a diskografie",
+      "publisher": "Stagezone",
+      "url": "https://www.stagezone.cz/kapely/queens-of-everything",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_discography",
+      "notes": "Potvrzuje Prahu, rock'n'roll punk, alba z let 2010 a 2014."
+    },
+    {
+      "id": "S4",
+      "title": "Queens of Everything – historie a biografie",
+      "publisher": "BackstageHub",
+      "url": "https://backstagehub.cz/e/queensofeverything",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí Prahu, vznik v roce 2008, historii členů, hudební směs a alba z let 2010 a 2014."
+    },
+    {
+      "id": "S5",
       "title": "Fest Pod Parou 2009 – lineup",
       "publisher": "Festivaly.eu",
       "url": "https://festivaly.eu/fest-pod-parou-2009",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 20.–22. 8. 2009 v areálu Na Liščí stezce, Moravská Třebová."
+      "notes": "Uvádí Queens of Everything mezi účinkujícími 20.–22. 8. 2009."
     }
   ],
   "field_verification": {
@@ -36,36 +104,72 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -84,30 +188,208 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     },
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
     }
   }
 }
