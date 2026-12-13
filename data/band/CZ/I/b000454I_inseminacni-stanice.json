@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Brněnská punková kapela Inseminační stanice, založená v roce 2008. Bandzone ji řadí k Aggro Punk; plakát Brněnecfest XIV ji uvádí jako punkovou kapelu z Brna.",
+  "description": "Brněnská punková kapela Inseminační stanice, založená v roce 2008. Bandzone ji řadí k Aggro Punk; v sestavě se v různých obdobích vystřídali zpěvák, kytary, basa a bicí. První nahrávka První odběr vyšla v roce 2008, následovalo EP Trochu mimo (2009), V naznamení vítězství (2010), Trvalý následky (2012) a album Pravdě se koukni do očí (2014). Kapela je doložena na Brněnecfestu XIV v červnu 2013.",
   "rok-od": 2008,
   "rok-do": null,
   "prvni koncert": null,
@@ -21,42 +21,65 @@
   "url_logo": null,
   "diskografie": [
     {
+      "rok": 2008,
+      "nazev": "První odběr",
+      "nosic": null
+    },
+    {
       "rok": 2009,
       "nazev": "Trochu mimo",
-      "nosic": "album"
+      "nosic": null
     },
     {
       "rok": 2010,
       "nazev": "V naznamení vítězství",
-      "nosic": "album"
+      "nosic": null
     },
     {
       "rok": 2012,
       "nazev": "Trvalý následky",
-      "nosic": "album"
+      "nosic": "EP"
     },
     {
       "rok": 2014,
       "nazev": "Pravdě se koukni do očí",
-      "nosic": "album"
+      "nosic": null
     }
   ],
   "sources": [
     {
       "id": "S1",
-      "title": "Inseminační stanice – oficiální profil kapely",
+      "title": "Inseminační stanice – oficiální profil a diskografie",
       "publisher": "Bandzone",
-      "url": "https://bandzone.cz/inseminacnistanice",
-      "accessed_at": "2026-12-12",
-      "type": "official_band_profile",
-      "notes": "Uvádí Brno, žánr Aggro Punk, vznik v roce 2008 a diskografii včetně alb z let 2009, 2010, 2012 a 2014."
+      "url": "https://bandzone.cz/inseminacnistanice?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí Brno, vznik 2008, Aggro Punk a kompletní diskografii 2008–2014."
     },
     {
       "id": "S2",
+      "title": "Inseminační stanice – diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/inseminacnistanice?at=albums",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Potvrzuje alba První odběr (2008), Trochu mimo (2009), V naznamení vítězství (2010), Trvalý následky (2012) a Pravdě se koukni do očí (2014)."
+    },
+    {
+      "id": "S3",
+      "title": "Inseminační stanice – koncertní historie",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/sk/interpreti/inseminacni-stanice/2161/uskutocnene-akcie",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí český původ, punkový žánr a koncertní historii včetně Brněnecfestu 2013."
+    },
+    {
+      "id": "S4",
       "title": "Brněnecfest XIV – festivalový plakát",
-      "publisher": "PUNKGEN / Brněnecfest",
+      "publisher": "PUNKGEN",
       "url": "https://punkgen.sk/plagaty/brnenec14.jpg",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_poster",
       "notes": "Uvádí Inseminační stanici jako punkovou kapelu z Brna v programu 29. 6. 2013."
     }
@@ -70,47 +93,63 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-do": {
@@ -132,7 +171,175 @@
     "/diskografie": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
