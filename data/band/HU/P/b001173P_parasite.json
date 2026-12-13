@@ -17,14 +17,14 @@
   "description": "Maďarská punková kapela Parasite, založená v roce 2005. Dostupný retrospektivní zdroj ji charakterizuje jako rychlý punk a uvádí pětičlennou sestavu: Záb (zpěv), Lajos (kytara a zpěv), Sebi (kytara), Zsoca (baskytara) a Zsolti (bicí). Dochovalo se demo z roku 2005 a nahrávka Gyere le Isten z roku 2006, která podle autora retrospektivy nebyla oficiálně vydána a byla zveřejněna až po rozpadu kapely. V lednu 2008 se kapela sama představila na Punk Portálu a podepsala příspěvek jmény Záb, Lajos, Sebi, Zsoca a Zsolti. Parasite je uvedena v sobotním programu Punk Islandu vol. 6 dne 21. 7. 2007.",
   "diskografie": [
     {
-      "title": "Demo",
-      "year": 2005,
-      "type": "demo"
+      "rok": 2005,
+      "nazev": "Demo",
+      "nosic": "demo"
     },
     {
-      "title": "Gyere le Isten",
-      "year": 2006,
-      "type": "unofficial recording"
+      "rok": 2006,
+      "nazev": "Gyere le Isten",
+      "nosic": "unofficial recording"
     }
   ],
   "members": [
@@ -167,43 +167,7 @@
         "S1"
       ]
     },
-    "/diskografie/0/title": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/0/year": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/0/type": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
     "/diskografie/1": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/1/title": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/1/year": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/1/type": {
       "verified": true,
       "source_ids": [
         "S1"
@@ -431,6 +395,42 @@
     "/rok-do": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   },
   "rok-od": 2005,
