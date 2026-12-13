@@ -4,13 +4,13 @@
   "country": "CZ",
   "city": "Praha",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Národní",
+    "number": "20"
   },
-  "description": "Hudební klub a koncertní prostor v Praha. Konání akce Mosh & Pogo Tour 2024 – Rock Café, Praha na tomto místě je doloženo archivním záznamem. Přesná adresa a další provozní údaje zatím nebyly ověřeny.",
+  "description": "Hudební a kulturní klub v centru Prahy na Národní třídě. Prostor zahrnuje hudební sál, divadelní a kino sál, galerii a bar. Klub byl založen v roce 1990. Oficiální web uvádí adresu Národní 20, 110 00 Praha 1.",
   "urls": {
     "facebook": null,
-    "web": null
+    "web": "https://rockcafe.cz/cs/"
   },
   "sources": [
     {
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_archive",
       "notes": "Zdroj dokládá, že Rock Café v Praha bylo místem konání akce Mosh & Pogo Tour 2024 – Rock Café, Praha."
+    },
+    {
+      "id": "S2",
+      "title": "Rock Café – oficiální informace a kontakty",
+      "publisher": "Rock Café",
+      "url": "https://rockcafe.cz/cs/info-a-kontakty/",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_website",
+      "notes": "Oficiální stránka uvádí adresu Národní 20, 110 00 Praha 1, kontaktní údaje a historii klubu; web klubu potvrzuje jeho kulturní a koncertní funkci."
     }
   ],
   "field_verification": {
@@ -47,39 +56,50 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
       "source_ids": []
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources/0": {
@@ -128,6 +148,52 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
