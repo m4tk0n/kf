@@ -1,0 +1,130 @@
+{
+  "id": "b001000L",
+  "name": "Lidské Zdroje",
+  "genres": [
+    "hardcore punk",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hardcore-punková kapela působící v česko-rakouském prostředí. Pořadatel klubu Vegalité ji popisuje jako součást místní hardcore-punkové scény a jako kapelu s old-school punkovým zvukem. Na Bez Šance Festu X v Police nad Metují v červenci 2024 ji uvádí archiv P.U.M.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "P.U.M. – koncertní archiv 2024",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pum?at=gig&gy=2024",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí line-upy Číro Festu, Koupáku vítá léto, Bez Šance Festu, Vodolského Punku a dalších akcí roku 2024."
+    },
+    {
+      "id": "S2",
+      "title": "The Vile (UK) // Lidské Zdroje (CZ)",
+      "publisher": "Vegalité",
+      "url": "https://vegalite.cz/koncerty/257/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_concert_listing",
+      "notes": "Profil uvádí Lidské Zdroje jako CZ/AT kapelu spojenou s hardcore-punkovou scénou a old-school punkem."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
