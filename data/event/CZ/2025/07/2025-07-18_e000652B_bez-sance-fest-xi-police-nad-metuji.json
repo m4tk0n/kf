@@ -5,7 +5,7 @@
   "datum_do": "2025-07-19",
   "country": "CZ",
   "city": "Police nad Metují",
-  "venue_id": null,
+  "venue_id": "v000253H",
   "band_ids": [
     "b000949H",
     "b000014Z",
@@ -55,6 +55,15 @@
       "accessed_at": "2026-12-13",
       "type": "event_aggregator_listing",
       "notes": "Uvádí festival 18. 7. 2025 od 17:00 do 20. 7. 2025 01:00, místo Hospůdka U Pavla a line-up včetně Benjaming's Clan, Takhle Vole a dalších kapel."
+    },
+    {
+      "id": "S4",
+      "title": "Hospůdka U Pavla – profil místa a archiv akcí",
+      "publisher": "Darkzin",
+      "url": "https://www.darkzin.cz/mista-cesko/hospudka-u-pavla-/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile",
+      "notes": "Potvrzuje, že Hospůdka U Pavla v Žděřině, Police nad Metují, hostila Bez Šance Fest XI. v termínu 18.–19. 7. 2025."
     }
   ],
   "date_claims": [
@@ -79,7 +88,7 @@
       "notes": "Druhý den festivalu."
     }
   ],
-  "notes": "Benefiční festival na podporu dětské hemato-onkologie Fakultní nemocnice Hradec Králové. SMS Ticket uvádí kompletní line-up 18 kapel; Festivaly.eu ve veřejném náhledu zobrazuje pouze 16 jmen, proto je pro úplnost použita primární prodejní stránka S1. N.V.Ú. vystoupila v line-upu festivalu; přesný čas jejího setu nebyl zjištěn.",
+  "notes": "Benefiční festival na podporu dětské hemato-onkologie Fakultní nemocnice Hradec Králové. Primární prodejní stránka SMS Ticket uvádí kompletní line-up 18 kapel rozdělených do jednotlivých dnů; tento seznam je použit pro vazby band_ids. Archiv Darkzin uvádí navíc N.V.Ú., což je v rozporu s kompletním seznamem na SMS Ticket; N.V.Ú. proto není do potvrzeného line-upu propojena a rozpor zůstává zaznamenán. Festival se konal v Hospůdce U Pavla v lokalitě Žděřina, Police nad Metují. Přesný čas setu jednotlivých kapel je převzat pouze z denního programu, nikoli odhadován.",
   "field_verification": {
     "/id": {
       "verified": true,
@@ -133,160 +142,121 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
-        "S3"
+        "S4"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/0": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/3": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/4": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/5": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/6": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/7": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/8": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/9": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/10": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/11": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/12": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/13": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/14": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/15": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/16": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/band_ids/17": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3"
+        "S1"
       ]
     },
     "/tour_id": {
@@ -310,7 +280,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -646,7 +617,7 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S4"
       ]
     }
   }
