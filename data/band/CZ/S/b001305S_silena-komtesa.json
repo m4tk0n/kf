@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkově-psychedelická kapela z Rosic u Brna. Její dochovaná diskografie zahrnuje album Podřezávání mladejch žil (1991), Fetiš (1997) a Psychalgie (1998). Bandzone uvádí, že kapela ukončila činnost. Článek Mikroregionu Kahan potvrzuje, že v kapele zpíval Petr Jurníček. Přesný rok vzniku, datum prvního koncertu, kompletní sestava ani přesný rok ukončení činnosti nejsou z dostupných zdrojů doloženy. Historický rešeršní průzkum (stav k 13. 12. 2026) zatím nedoložil konkrétní koncert Šílené komtesy s datem a místem konání. Její název je uveden mezi štítky příspěvku věnovaného kazetové punkové kompilaci VA Syrová pravda Blanky Kudeříkové (1995). Další archivní příspěvek PUNKWORLD z 30. 8. 2013 uvádí skladbu Barová děvka na kompilaci Punkový svinčík; ani tato kompilace nedokládá koncert ani společný živý line-up. PUNKWORLD navíc v názvu svého příspěvku z roku 2012 uvádí u alba Podřezávání mladejch žil rok 1996, což je v rozporu s katalogovým údajem 1991 na Hudebniskupiny.cz; rozpor je ponechán jako nevyřešená pramenná odchylka. Příspěvek uvádí vedle Šílené komtesy také B.S.P., Bratrstvo kočičí pracky, D.A.D., If..., NEV!M, Rumex, Sociální teror, Střecha, T.N.T., Tyč a V.",
+  "description": "Česká punkově-psychedelická kapela z Rosic u Brna. Její dochovaná diskografie zahrnuje album Podřezávání mladejch žil (1991), Fetiš (1997) a Psychalgie (1998). Bandzone uvádí, že kapela ukončila činnost. Článek Mikroregionu Kahan potvrzuje, že v kapele zpíval Petr Jurníček. Přesný rok vzniku, datum prvního koncertu, kompletní sestava ani přesný rok ukončení činnosti nejsou z dostupných zdrojů doloženy. Historický rešeršní průzkum (stav k 13. 12. 2026) zatím nedoložil konkrétní koncert Šílené komtesy s datem a místem konání. Její název je uveden mezi štítky příspěvku věnovaného kazetové punkové kompilaci VA Syrová pravda Blanky Kudeříkové (1995). Další archivní příspěvek PUNKWORLD z 30. 8. 2013 uvádí skladbu Barová děvka na kompilaci Punkový svinčík; ani tato kompilace nedokládá koncert ani společný živý line-up. PUNKWORLD navíc v názvu svého příspěvku z roku 2012 uvádí u alba Podřezávání mladejch žil rok 1996, což je v rozporu s katalogovým údajem 1991 na Hudebniskupiny.cz; rozpor je ponechán jako nevyřešená pramenná odchylka. Příspěvek uvádí vedle Šílené komtesy také B.S.P., Bratrstvo kočičí pracky, D.A.D., If..., NEV!M, Rumex, Sociální teror, Střecha, T.N.T., Tyč a V. V diskusi na Punk.cz z ledna 2009 byla Šílená komtesa uvedena mezi oblíbenými kapelami jednoho z účastníků; jde o komunitní zmínku, nikoli koncertní doklad.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -103,7 +103,7 @@
     },
     {
       "id": "S8",
-      "title": "PUN​​KOVÝ SVINČÍK – playlist kompilace",
+      "title": "PUNKOVÝ SVINČÍK – playlist kompilace",
       "publisher": "YouTube / Miroslav Novotný (Pulec)",
       "url": "https://www.youtube.com/watch?v=QoQl1PTqyFs",
       "accessed_at": "2026-12-13",
@@ -118,6 +118,15 @@
       "accessed_at": "2026-12-13",
       "type": "release_reference",
       "notes": "Bandzone profil kapely odkazuje na video nazvané Podřezávání mladejch žil (1991); popis uvádí 19 skladeb v pořadí. Podporuje album a tracklist, ale nepředstavuje koncertní záznam."
+    },
+    {
+      "id": "S10",
+      "title": "Punk.cz – diskusní vlákno Vaše oblíbené kapely?",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=1017",
+      "accessed_at": "2026-12-13",
+      "type": "community_reference",
+      "notes": "V diskusi z 25. 1. 2009 uživatel uvádí Šílenou komtesu mezi oblíbenými českými i zahraničními punkovými kapelami. Dokládá povědomí o kapele v punkové komunitě nejpozději v roce 2009, nikoli koncert, sestavu ani konkrétní spoluúčinkující."
     }
   ],
   "field_verification": {
@@ -188,7 +197,8 @@
         "S6",
         "S7",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     },
     "/rok-od": {
@@ -440,7 +450,8 @@
         "S6",
         "S7",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     },
     "/sources/4": {
@@ -658,10 +669,7 @@
     },
     "/diskografie/0/nosic": {
       "verified": false,
-      "source_ids": [
-        "S2",
-        "S9"
-      ]
+      "source_ids": []
     },
     "/diskografie/1": {
       "verified": true,
@@ -707,9 +715,7 @@
     },
     "/diskografie/2/nosic": {
       "verified": false,
-      "source_ids": [
-        "S2"
-      ]
+      "source_ids": []
     },
     "/sources/8": {
       "verified": true,
@@ -757,6 +763,54 @@
       "verified": true,
       "source_ids": [
         "S9"
+      ]
+    },
+    "/sources/9": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/id": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/title": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/url": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/type": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/notes": {
+      "verified": true,
+      "source_ids": [
+        "S10"
       ]
     }
   }
