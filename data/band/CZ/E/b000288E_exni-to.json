@@ -2,9 +2,10 @@
   "id": "b000288E",
   "name": "Exni! to",
   "genres": [
-    "punk"
+    "punk",
+    "punk rock"
   ],
-  "country": "Česko",
+  "country": "CZ",
   "city": "České Budějovice",
   "urls": {
     "web": "http://www.exnito.com/",
@@ -88,13 +89,17 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3"
       ]
     },
     "/city": {
@@ -110,7 +115,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
