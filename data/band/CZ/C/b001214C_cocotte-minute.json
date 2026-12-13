@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká nu-metalová a crossoverová kapela z Prahy, aktivní od roku 2002. Původně hrála nu metal a postupně se posunula ke crossoveru. Historické obsazení zahrnuje zpěváka Martina Zellera a kytaristu Ondřeje Voršilku „Czendála“; sestava se v průběhu let měnila. Kapela vystoupila na NB Foot Festu 2025 v Nové Bystřici dne 23. 8. 2025.",
+  "description": "Česká nu-metalová a crossoverová kapela z Prahy, aktivní od roku 2002. Původně hrála nu metal a postupně se posunula ke crossoveru. Historické obsazení zahrnuje zpěváka Martina Zellera a kytaristu Ondřeje Voršilku „Czendála“; sestava se v průběhu let měnila. Kapela vystoupila na NB Foot Festu 2025 v Nové Bystřici dne 23. 8. 2025. Vystoupil(a) na festivalu Rock for JK Manětín 2023 dne 5. 7. 2023.",
   "rok-od": 2002,
   "rok-do": null,
   "prvni koncert": null,
@@ -97,6 +97,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_event_listing",
       "notes": "Festivalový záznam potvrzuje účast kapely Cocotte Minute na NB Foot Festu 23. 8. 2025 na fotbalovém hřišti v Nové Bystřici."
+    },
+    {
+      "id": "S5",
+      "title": "Rock for JK Manětín 2023 (vol. 14)",
+      "publisher": "Darkzin",
+      "url": "https://post.darkzin.cz/archiv-probehlych-akci/rock-for-jk-manetin-2023-vol-14-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Potvrzuje účast Cocotte Minute na festivalu 5. 7. 2023 v Manětíně."
     }
   ],
   "field_verification": {
@@ -202,7 +211,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -515,7 +525,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/sources/0": {
@@ -756,6 +767,54 @@
       "verified": true,
       "source_ids": [
         "S4"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": [
+        "S5"
       ]
     }
   }
