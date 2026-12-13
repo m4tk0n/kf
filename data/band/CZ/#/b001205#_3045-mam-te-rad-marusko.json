@@ -61,6 +61,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_festival_lineup",
       "notes": "Line-up festivalu 20. 6. 2026 uvádí 3045 Mám tě rád Maruško jako účinkující."
+    },
+    {
+      "id": "S5",
+      "title": "Předrevoluční punk – diskusní zmínka o 3045 Mám Tě rád Maruško",
+      "publisher": "Punk.cz – diskusní fórum",
+      "url": "https://www.punk.cz/index.asp?menu=1750&pgf0=1100&tot0=1631",
+      "accessed_at": "2026-12-13",
+      "type": "historical_forum_reference",
+      "notes": "Příspěvek z 29. 1. 2008 uvádí kapelu 3045 Mám Tě rád Maruško, vznik v roce 1991, původ v Litomyšli a členy. Jde o komunitní historickou vzpomínku, proto rok vzniku zůstává méně jistý než údaje z databázového profilu."
     }
   ],
   "field_verification": {
@@ -124,7 +133,8 @@
     "/rok-od": {
       "verified": false,
       "source_ids": [
-        "S1"
+        "S1",
+        "S5"
       ]
     },
     "/rok-do": {
@@ -173,7 +183,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/genres/0": {
