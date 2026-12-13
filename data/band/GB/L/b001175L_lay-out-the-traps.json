@@ -1,0 +1,135 @@
+{
+  "id": "b001175L",
+  "name": "Lay Out The Traps",
+  "country": "GB",
+  "city": null,
+  "genres": [
+    "punk rock"
+  ],
+  "rok_od": null,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Britská punková kapela Lay Out The Traps. Dobové koncertní záznamy dokládají její koncertní činnost v roce 2007: v červnu byla oznámena na londýnském koncertě v klubu Underworld a v červenci absolvovala společné turné s českou kapelou The Fialky a ukrajinskou skupinou Stinx po Slovensku. Časový program Punk Islandu vol. 6 uvádí Lay Out The Traps jako sobotního účinkujícího 21. 7. 2007. Přesné město původu, rok vzniku, sestava a diskografie zatím nejsou spolehlivě doloženy.",
+  "diskografie": [],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The Fialky – koncerty 2000–2015",
+      "publisher": "The Fialky",
+      "url": "https://thefialky.cz/koncerty-2000-2015/",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv uvádí společné koncerty s Lay Out The Traps (UK) a Stinx (UA) v Prešově, Humenném a Košicích 25.–27. 7. 2007."
+    },
+    {
+      "id": "S2",
+      "title": "The Analogs + Lay Out The Traps – koncertní oznámení",
+      "publisher": "Jimmy Jazz Records",
+      "url": "https://www.jimmyjazz.pl/THE-ANALOGS-LAY-OUT-THE-TRAPS-KUNTENSTEIN-ARMED-RESPONSE-UNIT-LOCAL-MADMAN-blog-pol-610.html",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Oznámení z 16. 4. 2007 uvádí Lay Out The Traps na koncertě v londýnském klubu Underworld 8. 6. 2007."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program uvádí Lay Out The Traps (UK) v sobotu 21. 7. 2007 v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/rok_od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok_do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
