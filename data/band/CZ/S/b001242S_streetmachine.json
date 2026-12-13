@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká hardcore-metalová kapela z Pardubic, založená v roce 1995. Zakládajícími členy byli Jindra Beneš, Petr Pospíšil „Pospa“ a Honza Fuka. Kolem roku 2000 se sestava rozšířila o kytaristu Davida Papadopulose a zpěváka Radka Papadopulose. Kapela propojuje hardcore, metal, punk a rock; vydala alba Konec hry (2001), Realita (2003), Cena pravdy (2005), Svět tě soudí (2008), Ber nebo nech bejt (2011), Kult (2014) a Živák (2021). Kapela vystoupila na akci e000660N – N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy. Kapela vystoupila na akci e000671H – Mosh a Pogo koncert 2024 – Klub OKO, Havlíčkův Brod. Kapela vystoupila na akci e000675N – Censorshit, N.V.Ú. a Streetmachine – Mekka, Nový Bydžov. Kapela vystoupila na NB Foot Festu 2024 dne 24. 8. 2024 v Nové Bystřici.",
+  "description": "Česká hardcore-metalová kapela z Pardubic, založená v roce 1995. Zakládajícími členy byli Jindra Beneš, Petr Pospíšil „Pospa“ a Honza Fuka. Kolem roku 2000 se sestava rozšířila o kytaristu Davida Papadopulose a zpěváka Radka Papadopulose. Kapela propojuje hardcore, metal, punk a rock; vydala alba Konec hry (2001), Realita (2003), Cena pravdy (2005), Svět tě soudí (2008), Ber nebo nech bejt (2011), Kult (2014) a Živák (2021). Kapela vystoupila na akci e000660N – N.V.Ú. / Streetmachine / Upside Down!cz – Tyjátr, Svitavy. Kapela vystoupila na akci e000671H – Mosh a Pogo koncert 2024 – Klub OKO, Havlíčkův Brod. Kapela vystoupila na akci e000675N – Censorshit, N.V.Ú. a Streetmachine – Mekka, Nový Bydžov. Kapela vystoupila na NB Foot Festu 2024 dne 24. 8. 2024 v Nové Bystřici. Účinkoval na koncertu N.V.Ú. + Streetmachine + Záviš v Alternativním klubu Tyjátr ve Svitavách dne 31. 3. 2023.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
@@ -130,6 +130,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_reference",
       "notes": "Potvrzuje účast Streetmachine na NB Foot Festu 24. 8. 2024 v Nové Bystřici."
+    },
+    {
+      "id": "S9",
+      "title": "Zpravodaj města Svitavy – březen 2023",
+      "publisher": "Město Svitavy",
+      "url": "https://www.svitavy.cz/sites/default/files/zpravodaje/2023-03.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_event_program",
+      "notes": "Městský program dokládá účast Streetmachine na koncertu v Tyjátru ve Svitavách 31. 3. 2023."
     }
   ],
   "field_verification": {
@@ -269,7 +278,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -588,7 +598,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/sources/0": {
@@ -1069,6 +1080,54 @@
       "verified": true,
       "source_ids": [
         "S8"
+      ]
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": [
+        "S9"
+      ]
+    },
+    "/sources/8/notes": {
+      "verified": true,
+      "source_ids": [
+        "S9"
       ]
     }
   }
