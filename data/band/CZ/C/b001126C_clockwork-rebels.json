@@ -1,0 +1,158 @@
+{
+  "id": "b001126C",
+  "name": "Clockwork Rebels",
+  "genres": [
+    "street punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská punkrocková kapela, kterou Bandzone řadí k punk-rocku a uvádí jako neaktivní. Last.fm ji charakterizuje jako streetpunkovou skupinu z Prahy. Dobový program Punk Islandu ji uvádí mezi českými účinkujícími v Dobrohošti v červenci 2008. Rok založení, sestava a diskografie zatím nejsou doloženy spolehlivými zdroji.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Clockwork Rebels – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kapely.html?g=38&p=19",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_band_listing",
+      "notes": "Uvádí Clockwork Rebels jako punk-rockovou kapelu z Prahy a stav „kapela není aktivní“."
+    },
+    {
+      "id": "S2",
+      "title": "Clockwork Rebels – informace o kapele",
+      "publisher": "Last.fm",
+      "url": "https://www.last.fm/festival/658298%2BPunk%2BIsland%2Bvol.7%2B%282008%29/lineup",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_and_artist_bio",
+      "notes": "Line-up Punk Islandu 2008 uvádí Clockwork Rebels; profilový popis je označuje jako streetpunkovou kapelu z Prahy."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový program uvádí Clockwork Rebels s označením CZ mezi účinkujícími Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
