@@ -1,0 +1,140 @@
+{
+  "id": "b000981V",
+  "name": "Víčko",
+  "genres": [
+    "pop punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Brno",
+  "urls": {
+    "web": "https://vickoband.cz/",
+    "bandzone": "https://bandzone.cz/vicko",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Brněnská kytarová pop-punková kapela s českými texty, saxofonem a občasnými rapovými prvky. Vlastní historie datuje první koncert a vznik kapely na 6. 7. 2016 v Hájence v Křižánkách. Účast na Kostlivec festu 23. 5. 2026 uvádí koncertní archiv P.U.M.",
+  "rok-od": 2016,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S2",
+      "title": "P.U.M. – koncertní archiv 2026",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pum?at=gig&gy=2026",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv koncertů P.U.M. uvádí kompletní line-up Kostlivec festu v Kostelci nad Orlicí 23. 5. 2026."
+    },
+    {
+      "id": "S4",
+      "title": "Víčko – profil a historie kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/vicko?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí Brno, pop-punkové zaměření, historii vzniku a první koncert 6. 7. 2016."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  }
+}
