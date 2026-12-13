@@ -1,0 +1,221 @@
+{
+  "id": "b000970S",
+  "name": "Svoloč",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/svoloc",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká punková kapela, která přijala definitivní název Svoloč koncem roku 2003. Bandzone uvádí alba Běda Vám...! (2005), Denní tisk (2009) a Je mi tě líto Republiko (2011). Kapela vystoupila s Vision Days a Švindlem 19. 1. 2024 v Auto DA FÉ music pub na Kladně.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2005,
+      "nazev": "Běda Vám...!",
+      "nosic": "album"
+    },
+    {
+      "rok": 2009,
+      "nazev": "Denní tisk",
+      "nosic": "album"
+    },
+    {
+      "rok": 2011,
+      "nazev": "Je mi tě líto Republiko",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Svoloč – profil kapely a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/svoloc",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Profil označuje Svoloč jako punkovou kapelu, uvádí vznik koncem roku 2003 a nahrávky Běda Vám...! (2005), Denní tisk (2009) a Je mi tě líto Republiko (2011)."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKROCK LIVE – Vision Days, Svoloč a Švindl",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/542110-2024-01-19-visiondays-auto-da-fe-music-pub",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Line-up koncertu 19. 1. 2024 v Auto DA FÉ music pub na Kladně uvádí Svoloč a Vision Days; potvrzuje účast Svoloče na koncertu z okruhu Vision Days."
+    },
+    {
+      "id": "S3",
+      "title": "Svoloč – historie kapely",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5437",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Historický text popisuje vývoj sestavy a uvádí, že kapela přijala definitivní název Svoloč koncem roku 2003."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
