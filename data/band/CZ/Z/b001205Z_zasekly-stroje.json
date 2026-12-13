@@ -1,0 +1,341 @@
+{
+  "id": "b001205Z",
+  "name": "Zaseklý stroje",
+  "genres": [
+    "thrash-punk",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Příbram",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/zs",
+    "facebook": "https://www.facebook.com/ZaseklyStroje/",
+    "spotify": null
+  },
+  "description": "Česká punková kapela z Příbrami, která se na Bandzone žánrově označuje jako thrash-punk. Archiv Plzeňské hudby eviduje její koncerty nejméně od roku 2018, mimo jiné v Nýřanech, Plzni a na společném vystoupení se SPS v říjnu 2023. V březnu 2023 vystoupila jako host SPS v příbramském PB Bowlingu a pokřtila CD Karty nikdy nelžou. Festivalový profil Keltské noci ji rovněž označuje za punkovou kapelu z Příbrami. Rok vzniku, kompletní sestava a první koncert zatím nejsou spolehlivě doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2023,
+      "nazev": "Karty nikdy nelžou",
+      "nosic": "CD"
+    }
+  ],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zaseklý stroje – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zs",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Příbram, žánrové označení thrash-punk, nahrávky a videa včetně Karty nikdy nelžou a aktivní koncertní činnost."
+    },
+    {
+      "id": "S2",
+      "title": "Zaseklý stroje – archiv odehraných koncertů",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=7810",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv eviduje vystoupení 19. 5. 2018 v Nýřanech, 5. 2. 2022 a 27. 1. 2023 v Plzni, 20. 10. 2023 s SPS, 27. 1. 2024 a 16. 8. 2024."
+    },
+    {
+      "id": "S3",
+      "title": "PB Bowling se otřese v základech. Do Příbrami míří legenda českého punku SPS",
+      "publisher": "Příbram.cz",
+      "url": "https://www.pribram.cz/clanek/pb-bowling-se-otrese-v-zakladech-do-pribrami-miri-legenda-ceskeho-punku-sps/26310/",
+      "accessed_at": "2026-12-13",
+      "type": "local_news_report",
+      "notes": "Článek z 14. 3. 2023 uvádí, že místní kapela Zaseklý stroje vystoupí jako host SPS v PB Bowlingu 18. 3. 2023 a pokřtí nové CD Karty nikdy nelžou."
+    },
+    {
+      "id": "S4",
+      "title": "Zaseklý Stroje – profil kapely",
+      "publisher": "Keltská noc",
+      "url": "https://www.keltskanoc.cz/kapely/zasekly-stroje",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Festivalový profil označuje Zaseklý Stroje za punkovou kapelu z Příbrami a odkazuje na její Bandzone a Facebook."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
