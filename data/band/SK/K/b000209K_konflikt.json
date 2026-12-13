@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková kapela založená v dubnu 1990 pod názvem Azyl. V roce 1992 používala název Konflikt A a od roku 1998 vystupuje jako Konflikt. Oficiální web uvádí současné členy Jury, Kristián, Tomax a Laco. Databáza slovenského punku lokalizuje kapelu do Šamorína. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. V oficiálním koncertním archivu Totálního nasazení je uvedeno vystoupení Konfliktu na Punk Islandu v Dobrohošti v červenci 2003. Dobový report z prvního Punk Islandu v červenci 2002 zmiňuje Konflikt mezi kapelami, jejichž fanoušci tvořili sobotní publikum; neuvádí však úplný časový rozpis. Dobový report o prvním Punk Islandu v červenci 2002 kapelu zmiňuje v souvislosti se sobotním publikem.",
+  "description": "Slovenská punkrocková kapela založená v dubnu 1990 pod názvem Azyl. V roce 1992 používala název Konflikt A a od roku 1998 vystupuje jako Konflikt. Oficiální web uvádí současné členy Jury, Kristián, Tomax a Laco. Databáza slovenského punku lokalizuje kapelu do Šamorína. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. V oficiálním koncertním archivu Totálního nasazení je uvedeno vystoupení Konfliktu na Punk Islandu v Dobrohošti v červenci 2003. Dobový report z prvního Punk Islandu v červenci 2002 zmiňuje Konflikt mezi kapelami, jejichž fanoušci tvořili sobotní publikum; neuvádí však úplný časový rozpis. Dobový report o prvním Punk Islandu v červenci 2002 kapelu zmiňuje v souvislosti se sobotním publikem. Dobová předfestivalová zpráva z července 2003 uvádí Konflikt mezi domácími kapelami Punk Islandu II.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": null,
@@ -231,6 +231,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_report",
       "notes": "Report explicitly names Zóna A and N.V.Ú. as performers and refers to Konflikt among the bands whose fans made up Saturday's audience at Punk Island I; it documents the festival context but does not provide a complete timetable."
+    },
+    {
+      "id": "PI2003_VASARNAP",
+      "title": "Doborgazi underground – předfestivalová zpráva",
+      "publisher": "Vasárnap",
+      "url": "https://vasarnap.com/archivum/doborgazi-underground",
+      "accessed_at": "2026-12-13",
+      "type": "festival_preview",
+      "notes": "Dobová zpráva z 4. 7. 2003 uvádí Konflikt mezi domácími kapelami programu Punk Islandu 18.–19. 7. 2003 v Doborgazu."
     }
   ],
   "field_verification": {
@@ -285,7 +294,8 @@
         "S65",
         "PI2005_PG",
         "PI2007",
-        "PI2002_UJSZO"
+        "PI2002_UJSZO",
+        "PI2003_VASARNAP"
       ]
     },
     "/rok-od": {
@@ -349,7 +359,8 @@
         "S65",
         "PI2005_PG",
         "PI2007",
-        "PI2002_UJSZO"
+        "PI2002_UJSZO",
+        "PI2003_VASARNAP"
       ]
     },
     "/urls/web": {
