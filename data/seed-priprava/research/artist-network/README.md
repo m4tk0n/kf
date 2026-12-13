@@ -3341,3 +3341,6 @@ Všechny uvedené eventy mají vyplněné `band_ids` a odpovídající položky 
 
 
 - `e000697B`: Bastardfest vol. VI, Kladno, 22. 1. 2022 – zrušeno. Zaznamenán plánovaný line-up 10 kapel, venue `v000282R`; stav eventu je `cancelled`, nejde o potvrzené vystoupení.
+
+
+- `e000698N`: Nejlepší PUNKOVEJ FEST 2022 (vol. 2), VZA Bunkr, Mokrá-Horákov, 10.–11. 6. 2022. Všech 14 kapel propojeno; N.V.Ú. hrála 10. 6. v 18:50 a samostatná !V.V.Ú. 11. 6. ve 23:00. Nové profily Kudla v zádech, Zbytky sluchu! a Uzavretá spoločnosť; venue `v000283V`.
