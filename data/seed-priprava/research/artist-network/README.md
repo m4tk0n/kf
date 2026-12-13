@@ -3318,3 +3318,6 @@ Všechny uvedené eventy mají vyplněné `band_ids` a odpovídající položky 
 - `e000690P`: 7. 11. 2026, Kulturní dům Lesnice. Line-up podle podrobného rozpisu: Punkce, Do Řady, Bez Šance, Punk Floid, N.V.Ú., Volant a Doživotní Lekce. N.V.Ú. má set 21:35–22:20.
 - Založeny profily Punkce (`b001290P`) a Doživotní Lekce (`b001291D`); ostatní kapely propojeny se stávajícími profily.
 - Místo a počet účinkujících mají v sekundárních zdrojích rozpory (souhrn Vikendo uvádí šest kapel, jeho rozpis sedm; Kulturní dům 168 vs. Obecní úřad 46 / „Punk Floid 370“). Bez primárního důkazu neslučuji alternativní místa.
+
+
+- `e000691T`: 11. 11. 2023, Barrák Ostrava – The Casualties, Rumkicks, N.V.Ú. a Ostrov P. Oficiální pořadatel i archiv klubu potvrzují kompletní čtveřici; Ostrov P zahájil program v 19:05.
