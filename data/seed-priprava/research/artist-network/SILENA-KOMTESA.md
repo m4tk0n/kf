@@ -114,6 +114,11 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 - `Papagájův hlasatel #14 + 15 / 1997` (56 stran): https://www.punkgen.sk/ziny.php?issue=17 a `#18 / 1997` (48 stran): https://www.punkgen.sk/ziny.php?issue=24. Vydavatelsky zajímavé vzhledem k Papagájovu hlasateli a kompilaci Syrová pravda z roku 1995; v textové vrstvě nebyl nalezen název kapely. Prohlédnout případné inzeráty, recenze a seznamy vydání.
 - Žádný z těchto záznamů sám o sobě nedokládá koncert ani účast Šílené komtesy.
 
+### Šílená společnost #2 (1999) – nízkoprioritní možný fanzin
+- Archív DIY fanzinov nabízí sken čísla Šílená společnost #2 (1999) přes Dropbox: https://www.dropbox.com/scl/fo/nn9n1nedsw50wpsqilb0a/AHdLAcOqevBu9WYOIjjZJIo?rlkey=ycj1y0ahegcha1lnjva92596e
+- Název zinu je podobný názvu kapely, ale není žádný doklad, že jde o fanzin, v němž byly otištěny čtyři texty Šílené komtesy. Považovat pouze za nízkoprioritní exemplář k ruční kontrole, nikoli za identifikaci hledaného zinu.
+- Dropbox stránka sdílené složky se přes dostupný webový nástroj neotevřela, takže nebylo možné ověřit obsah ani stáhnout sken.
+
 ### Archív DIY fanzinov – seznam dostupných skenů a další tituly
 - Archív DIY fanzinov zveřejňuje seznam digitalizovaných titulů a samostatné Dropbox složky se skeny. V dostupném seznamu jsou mimo jiné Malárie #3 (1991), #4 (1992), #5 (1993); Papagájův hlasatel #10 (1996), #14–15 (1997), #18 (1997); Hluboká orba #14–17; Hluk přírody #1, #3, #4; No Heart #1; Pružina #1–5; Podzemák #3, #5, #6; Stage Diving Hardcore Journal #1–9 a další: https://ziny-archiv.blogspot.com/2016/08/archiv_24.html
 - Seznam má samostatné rubriky „Rozhovor / profil kapely“, „Recenze nahrávky“, „Text písně“ a „Report z koncertu“. V textovém indexu archivu nebyla nalezena Šílená komtesa ani její skladby Barová děvka a Dvě těla; to ale nevylučuje výskyt ve skenech, které nejsou OCR prohledatelné.
