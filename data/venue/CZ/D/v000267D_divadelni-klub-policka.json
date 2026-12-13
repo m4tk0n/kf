@@ -4,13 +4,13 @@
   "country": "CZ",
   "city": "Polička",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Vrchlického",
+    "number": "53"
   },
-  "description": "Koncertní prostor v Polička. Konání akce Mosh & Pogo Tour 2024 – Divadelní klub, Polička na tomto místě je doloženo archivním nebo pořadatelským záznamem. Přesná adresa a další provozní údaje zatím nebyly ověřeny.",
+  "description": "Divadelní klub v Poličce sídlí v budově Tylova domu na adrese Vrchlického 53; vstup do klubu je v zadní části budovy od parkoviště. Jde o víceúčelový kulturní prostor pro koncerty, divadelní představení, výstavy a další akce.",
   "urls": {
     "facebook": null,
-    "web": null
+    "web": "https://www.divadelniklub.cz/"
   },
   "sources": [
     {
@@ -21,6 +21,24 @@
       "notes": "Zdroj dokládá, že Divadelní klub v Polička bylo místem konání akce Mosh & Pogo Tour 2024 – Divadelní klub, Polička.",
       "accessed_at": "2026-12-13",
       "type": "event_listing_or_concert_archive"
+    },
+    {
+      "id": "S2",
+      "title": "Divadelní klub Polička – oficiální kontakt",
+      "publisher": "Divadelní spolek TYL Polička",
+      "url": "https://www.divadelniklub.cz/kontakt/",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_website",
+      "notes": "Oficiální kontaktní stránka uvádí adresu Vrchlického 53, Polička, umístění v budově Tylova domu a umístění vstupu."
+    },
+    {
+      "id": "S3",
+      "title": "Divadelní klub – kulturní zařízení města Polička",
+      "publisher": "Město Polička",
+      "url": "https://www.policka.org/info/kultura/divadelni-klub/",
+      "accessed_at": "2026-12-13",
+      "type": "municipal_culture_listing",
+      "notes": "Městský web popisuje klub jako víceúčelové kulturní zařízení pro koncerty, divadelní představení, výstavy a další kulturní akce."
     }
   ],
   "field_verification": {
@@ -47,39 +65,57 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
       "source_ids": []
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -128,6 +164,98 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
