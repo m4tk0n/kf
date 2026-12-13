@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Kladna. Její počátky sahají k nápadu založit skupinu na přelomu let 2001–2002; kapela byla znovu ustavena 17. 11. 2003 a první koncert odehrála 17. 12. 2004 v kladenském baru Barnie. V roce 2005 natočila demo Ocelové Město a v listopadu 2008 druhé demo Zrozen v Bolesti. V roce 2007 odešel baskytarista Landis a jeho místo převzal Wajgi; po odchodu zpěváka Stanleyho v únoru 2008 převzal Wajgi také zpěv. Sestava od roku 2009: Wajgi (zpěv, baskytara), MildaLik (kytara, zpěv), Bart (sólová kytara) a Jarda (bicí). V programu Punk Islandu vol. 6 je uvedena pod variantou „Falošní Obvinění“ (CZ); propojení s kladenskou kapelou Falešný Obvinění považujeme za pravděpodobné, nikoli výslovně potvrzené.",
+  "description": "Česká punkrocková kapela z Kladna. Její počátky sahají k nápadu založit skupinu na přelomu let 2001–2002; kapela byla znovu ustavena 17. 11. 2003 a první koncert odehrála 17. 12. 2004 v kladenském baru Barnie. V roce 2005 natočila demo Ocelové Město a v listopadu 2008 druhé demo Zrozen v Bolesti. V roce 2007 odešel baskytarista Landis a jeho místo převzal Wajgi; po odchodu zpěváka Stanleyho v únoru 2008 převzal Wajgi také zpěv. Sestava od roku 2009: Wajgi (zpěv, baskytara), MildaLik (kytara, zpěv), Bart (sólová kytara) a Jarda (bicí). V programu Punk Islandu vol. 6 je uvedena pod variantou „Falošní Obvinění“ (CZ); propojení s kladenskou kapelou Falešný Obvinění považujeme za pravděpodobné, nikoli výslovně potvrzené. Vystoupil(a) na Festu Pod Parou 2023 v Trutnově dne 29. 7. 2023.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": "2004-12-17",
@@ -75,6 +75,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program uvádí 20. 7. 2007 název „Falošní Obvinění“ (CZ). V databázi existuje česká kladenská punkrocková kapela Falešný Obvinění; pravopisná varianta a shoda země i žánru ukazují na pravděpodobnou identitu, ale samotný program totožnost výslovně nevysvětluje."
+    },
+    {
+      "id": "S6",
+      "title": "Fest Pod Parou 2023 – program 29. 7.",
+      "publisher": "Atlas Česka",
+      "url": "https://www.atlasceska.cz/kalendar-akci/fest-pod-parou-2023-trutnov-133333",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Falešný obvinění dne 29. 7. 2023 v Trutnově."
     }
   ],
   "field_verification": {
@@ -123,7 +132,8 @@
         "S75",
         "S76",
         "S77",
-        "PI2007"
+        "PI2007",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -163,7 +173,8 @@
         "S75",
         "S76",
         "S77",
-        "PI2007"
+        "PI2007",
+        "S6"
       ]
     },
     "/urls/web": {
@@ -398,6 +409,54 @@
       "verified": true,
       "source_ids": [
         "S75"
+      ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S6"
       ]
     }
   }
