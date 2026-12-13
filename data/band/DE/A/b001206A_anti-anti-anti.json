@@ -1,0 +1,346 @@
+{
+  "id": "b001206A",
+  "name": "Anti Anti Anti",
+  "genres": [
+    "thrash-punk",
+    "thrash metal",
+    "crossover"
+  ],
+  "country": "DE",
+  "city": "Köln",
+  "urls": {
+    "web": "https://www.antiantianti.de/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/AntiAntiAntiOfficial/",
+    "spotify": null
+  },
+  "description": "Německá thrashpunková kapela z Kolína nad Rýnem, aktivní od roku 2018. Kombinuje old-school thrashmetalové riffy s punkrockovým přístupem; Encyclopaedia Metallum ji žánrově řadí k thrash metalu a crossoveru. Oficiální web uvádí sestavu Steff (zpěv), Alex (bicí), Lars (baskytara) a Thorsten (kytara); databáze Metal Archives uvádí jejich plná jména jako Steff Hunter, Alex Regnidlebärg, Lars Kaufmann a Thorsten Hühn. Koncertní reportáže Bierschinken dokládají vystoupení v Düsseldorfu 3. 2. 2024 a Mülheimu 26. 10. 2024. V programu Punkového Večírku vol. 16 v Trutnově 15. 10. 2022 byla kapela uvedena jako účinkující s N.V.Ú. a dalšími českými punkovými skupinami; samotné odehrání tohoto konkrétního setu není samostatně potvrzeno.",
+  "rok-od": 2018,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": "contact@antiantianti.de",
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": null,
+      "nazev": "Amor Anti",
+      "nosic": "album"
+    }
+  ],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ANTI ANTI ANTI – official band website",
+      "publisher": "Anti Anti Anti",
+      "url": "https://www.antiantianti.de/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Oficiální web popisuje kapelu jako old-school thrashpunk z Kolína nad Rýnem, aktivní od poloviny roku 2018; uvádí členy Steff (zpěv), Alex (bicí), Lars (basa), Thorsten (kytara) a album Amor Anti."
+    },
+    {
+      "id": "S2",
+      "title": "Anti Anti Anti – band profile",
+      "publisher": "Encyclopaedia Metallum",
+      "url": "https://www.metal-archives.com/bands/Anti_Anti_Anti/3540465311",
+      "accessed_at": "2026-12-13",
+      "type": "metal_music_database",
+      "notes": "Uvádí Německo, Kolín nad Rýnem, vznik 2018, žánry thrash metal/crossover a členy Lars Kaufmann, Alex Regnidlebärg, Thorsten Hühn a Steff Hunter."
+    },
+    {
+      "id": "S3",
+      "title": "Anti Anti Anti – koncertní reportáže",
+      "publisher": "Bierschinken",
+      "url": "https://www.bierschinken.net/band/Anti_Anti_Anti",
+      "accessed_at": "2026-12-13",
+      "type": "concert_report_archive",
+      "notes": "Archiv uvádí reportáže z koncertů Anti Anti Anti v Mülheimu 26. 10. 2024 a Düsseldorfu 3. 2. 2024; dokládá koncertní činnost pod tímto názvem."
+    },
+    {
+      "id": "S4",
+      "title": "Punkovej Večírek vol. 16",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/31033-punkovej-vecirek-vol-16",
+      "accessed_at": "2026-12-13",
+      "type": "event_listing_with_running_order",
+      "notes": "Program uvádí ANTI ANTI ANTI (DE) dne 15. 10. 2022 v Bojišti Trutnov v 14:30; dále Zaseklý stroje, Dukla Vozovna, Volant, N.V.Ú., VHS, Punk Floid a Houba. Stránka nedokládá samostatně uskutečnění jednotlivých setů."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
