@@ -3,9 +3,10 @@
   "name": "Streetfight",
   "genres": [
     "Oi!",
-    "punk"
+    "punk",
+    "street punk"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": null,
   "urls": {
     "web": null,
@@ -54,12 +55,14 @@
     "/genres": {
       "verified": true,
       "source_ids": [
+        "S60",
         "S2"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
+        "S60",
         "S2"
       ]
     },
