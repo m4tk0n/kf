@@ -1,40 +1,98 @@
 {
   "id": "b000573B",
   "name": "Benjaming's Clan",
-  "genres": [],
+  "genres": [
+    "celtic punk",
+    "folk rock",
+    "rock",
+    "folk",
+    "rock'n'roll"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Petříkovice u Trutnova",
   "urls": {
-    "web": null,
-    "bandzone": null,
+    "web": "https://www.benjamingsclan.com/",
+    "bandzone": "https://bandzone.cz/bclan",
     "facebook": null,
     "spotify": null
   },
-  "description": "Interpret uvedený v oficiálním programu Keltské noci 2026; země původu je převzata z označení v GoOut, pokud je uvedena. Město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny.",
-  "rok-od": null,
+  "description": "Česká rodinná kapela z Petříkovic u Trutnova, která svůj osobitý styl označuje jako Rock’n’Dudy – směs rocku, punku, folku a rock’n’rollu s výrazným keltským nádechem. Současná formace Benjaming’s Clan vznikla v roce 2013 jako pokračování rodinné punkové kapely Benjaming Band (2002), která pod původním názvem ukončila činnost. Zvuk kapely propojuje skotské dudy, housle, akordeon, banjo, akustické a elektrické kytary, baskytaru a bicí. Oficiální profil uvádí v sestavě Kubu Dlouhého (kytary, zpěv), Oldu Dlouhého (baskytara, zpěv), Lukáše Dlouhého (dudy, akordeon, kytara, zpěv), Barču Baron Vránovou (housle, zpěv) a Martina „Mazzana“ Hejcmana (bicí). Kapela vystupovala také v Německu, Polsku, Rakousku, na Slovensku a ve Finsku.",
+  "rok-od": 2013,
   "rok-do": null,
   "prvni koncert": null,
-  "email": null,
+  "email": "info@benjamingsclan.com",
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Století páry",
+      "year": 2013,
+      "type": "album"
+    },
+    {
+      "title": "Sedm statečných",
+      "year": 2016,
+      "type": "album"
+    },
+    {
+      "title": "Rock’n’dudy",
+      "year": 2023,
+      "type": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
       "title": "Program festivalu Keltská noc 2026",
       "publisher": "Keltská noc",
       "url": "https://www.keltskanoc.cz/program-keltska-noc/program-festivalu-keltska-noc-2026",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "official_festival_program",
-      "notes": "Festival 13.–16. 8. 2026; Degradace 15. 8. 19:05–19:45 na Vrbatově stage."
+      "notes": "Dokládá účast kapely v programu festivalu; zdroj byl převzat z předchozího profilu."
     },
     {
       "id": "S2",
       "title": "Keltská noc 2026",
       "publisher": "GoOut",
       "url": "https://goout.net/cs/keltska-noc-2026/szaarxx/",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_listing",
-      "notes": "13.–16. 8. 2026, Skiareál Šachty, Lyžařská 379; seznam 23 účinkujících včetně Degradace."
+      "notes": "Festivalový profil uvádí kapelu mezi účinkujícími."
+    },
+    {
+      "id": "S3",
+      "title": "Kapela s dudama – Benjaming's Clan",
+      "publisher": "Benjaming's Clan",
+      "url": "https://www.benjamingsclan.com/kapela/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Oficiální profil potvrzuje český původ, Petříkovice u Trutnova, styl Rock’n’Dudy (rock, punk, folk, rock’n’roll), vznik Benjaming’s Clan v roce 2013, historii Benjaming Band od roku 2002, současné členy a nástroje."
+    },
+    {
+      "id": "S4",
+      "title": "Diskografie – Benjaming's Clan",
+      "publisher": "Benjaming's Clan",
+      "url": "https://www.benjamingsclan.com/diskografie/",
+      "accessed_at": "2026-12-13",
+      "type": "official_discography",
+      "notes": "Oficiální diskografie uvádí Století páry (2013), Sedm statečných (2016) a Rock’n’dudy (2023), dále singly a tribute nahrávky."
+    },
+    {
+      "id": "S5",
+      "title": "Benjaming's Clan – Bandzone",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/bclan?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Trutnov, český původ, vznik v roce 2013, předchozí Benjaming Band (2002), hudební charakteristiku, sestavu a nástroje."
+    },
+    {
+      "id": "S6",
+      "title": "Benjaming's Clan – Český rozhlas Hradec Králové",
+      "publisher": "Český rozhlas",
+      "url": "https://hradec.rozhlas.cz/benjamings-clan-je-sedm-statecnych-kteri-predavaji-lidem-kilowatty-pozitivni-6126117",
+      "accessed_at": "2026-12-13",
+      "type": "radio_interview",
+      "notes": "Rozhovor z 7. 3. 2017 popisuje původ kapely, vznik v roce 2013, členy a vývoj stylu."
     }
   ],
   "field_verification": {
@@ -45,35 +103,91 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3",
+        "S5"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
+    },
+    "/genres/3": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
+    },
+    "/genres/4": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S3",
+        "S5"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -86,13 +200,18 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2"
+        "S3",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S5",
+        "S6"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -103,20 +222,85 @@
       "source_ids": []
     },
     "/email": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/url_logo": {
       "verified": false,
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/2/year": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -171,6 +355,118 @@
       "source_ids": []
     },
     "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
       "verified": true,
       "source_ids": []
     }
