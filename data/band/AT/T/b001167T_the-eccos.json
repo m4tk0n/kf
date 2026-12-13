@@ -7,9 +7,7 @@
     "ska punk",
     "punk rock"
   ],
-  "rok_od": 2002,
   "prvni_koncert": null,
-  "rok_do": null,
   "urls": {
     "web": null,
     "bandzone": null,
@@ -110,12 +108,6 @@
         "S1",
         "S2",
         "S3"
-      ]
-    },
-    "/rok_od": {
-      "verified": true,
-      "source_ids": [
-        "S1"
       ]
     },
     "/prvni koncert": {
@@ -314,10 +306,6 @@
       "verified": false,
       "source_ids": []
     },
-    "/rok_do": {
-      "verified": false,
-      "source_ids": []
-    },
     "/sources/0": {
       "verified": true,
       "source_ids": []
@@ -413,6 +401,18 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
     }
-  }
+  },
+  "rok-od": 2002,
+  "rok-do": null
 }
