@@ -140,6 +140,13 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 
 Uživatel dodal soubor konkrétních vodítek z dalších archivních zdrojů. Níže jsou oddělena tvrzení, která mají zatím jen podobu rešeršního podnětu, od skutečně ověřených údajů. Žádné neověřené jméno ani místo není automaticky považováno za člena nebo koncertní venue.
 
+### Kojetínské fanziny v rozsahu Mahdalovy práce – možná cesta ke čtyřem textům
+- IS/STAG u Mahdalovy práce výslovně uvádí mezi analyzovanými tituly Xtemplettonx a Zmačkni spoušť. Archiv ziny.info eviduje Xtemplettonx jako hardcore fanzin z Kojetína od roku 2001 a Zmačkni spoušť jako kojetínský titul od přibližně roku 2007: https://ziny.info/seznam-tiskovin/
+- GRF Records v článku z 24. 6. 2008 popisuje Zmačkni spoušť #1 jako moravský hardcore-punkový časopis v DIY stylu, s rozhovory se Skitsystem, Demarche a Sayyadina: https://grfrecords.estranky.cz/clanky/fanzinarium/dil-patnacty___aneb-ceskomoravska-rise.html
+- Tyto dva ziny jsou proto konkrétní kandidáti pro ruční kontrolu, pokud uživatelova stopa o čtyřech textech vychází z Mahdalovy práce. Časové zařazení (2001 a přibližně 2007) je až po nejpravděpodobnějším období činnosti Šílené komtesy, takže by případné texty mohly být retrospektivní přetisky nebo vzpomínky. Zatím není doloženo, že se v kterémkoli z těchto zinů kapela objevila.
+- Pozor na odlišení: Hluk prírody je podle ziny.info slovenský zin z Čadce, nikoli kojetínský titul. Mean Metal Swine je další zine z Kojetína, ale není v seznamu zkoumaných titulů Mahdalovy práce podle dostupného IS/STAG výpisu.
+- Práce uvádí také Oslí uši (Lipník nad Bečvou 1989) a Odvrácenou tvář (Hranice na Moravě 2004). To jsou další moravské tituly, ale vzhledem k časovému odstupu či ranému datu mají nižší prioritu než kojetínské ziny.
+
 ### Akademická práce o fanzinech
 - Martin Mahdal, `Obsahová analýza punkových fanzinů na území střední Moravy mezi lety 1976–2006`, bakalářská práce, Univerzita Palackého v Olomouci, 2020. Katalogový záznam ověřen: https://theses.cz/id/06c554/
 - Anotace uvádí 72 604 znaků, 20 příloh a 9 titulů použité literatury; odkaz na PDF: https://theses.cz/id/06c554/Bakalarka-prace-Mahdal-2020-final-stag.pdf/
