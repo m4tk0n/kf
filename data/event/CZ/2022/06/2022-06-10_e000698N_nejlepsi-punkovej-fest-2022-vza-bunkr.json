@@ -1,0 +1,666 @@
+{
+  "id": "e000698N",
+  "name": "Nejlepší PUNKOVEJ FEST 2022 (vol. 2) – VZA Bunkr, Mokrá-Horákov",
+  "datum_od": "2022-06-10",
+  "datum_do": "2022-06-11",
+  "country": "CZ",
+  "city": "Mokrá-Horákov",
+  "venue_id": "v000283V",
+  "band_ids": [
+    "b001303K",
+    "b001047B",
+    "b000454I",
+    "b000134N",
+    "b000516B",
+    "b000014Z",
+    "b000360V",
+    "b000928S",
+    "b001301Z",
+    "b001302U",
+    "b000111Z",
+    "b000552D",
+    "b000072V",
+    "b000528V"
+  ],
+  "tour_id": null,
+  "time_start": "14:30",
+  "lineup_by_day": {
+    "2022-06-10": [
+      "b001303K",
+      "b001047B",
+      "b000454I",
+      "b000134N",
+      "b000516B",
+      "b000014Z",
+      "b000360V"
+    ],
+    "2022-06-11": [
+      "b000928S",
+      "b001301Z",
+      "b001302U",
+      "b000111Z",
+      "b000552D",
+      "b000072V",
+      "b000528V"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Nejlepší PUNKOVEJ FEST 2022 (vol. 2) – kompletní line-up a časový program",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/nejlepsi-punkovej-fest-2022-vol-2-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_schedule",
+      "notes": "Uvádí termín 10.–11. 6. 2022, VZA Bunkr, Horákov 188, Mokrá-Horákov a 14 účinkujících. Pátek: Kudla v zádech 15:00, Bloody Mary 16:20, Inseminační stanice 17:40, N.V.Ú. 18:50, Barbar Punk 20:10, Znouzectnost 21:30, Volant 22:50. Sobota: Stopif 13:00, Zbytky sluchu! 14:30, Uzavretá spoločnosť 16:00, Zeměžluč 17:30, Dukla Vozovna 19:00, Vision Days 21:00, !V.V.Ú. 23:00."
+    },
+    {
+      "id": "S2",
+      "title": "NEJLEPŠÍ PUNKOVEJ FEST – vystupující kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/521008-2022-06-10-barbarpunk-vza-bunkr",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_listing",
+      "notes": "Uvádí všech 14 kapel včetně N.V.Ú. a samostatné !V.V.Ú.; potvrzuje termín 10.–11. 6. 2022 a VZA Bunkr."
+    },
+    {
+      "id": "S3",
+      "title": "Zeměžluč – koncertní archiv 2022",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/zemezluc?at=gig&gy=2022",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Archiv Zeměžluče uvádí 10.–11. 6. 2022 Nejlepší Punkovej Fest ve VZA Bunkru a potvrzuje účast N.V.Ú. a dalších kapel."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2022-06-10",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "První festivalový den; N.V.Ú. vystoupila v 18:50."
+    },
+    {
+      "date": "2022-06-11",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Druhý festivalový den; vystoupila také samostatná kapela !V.V.Ú. ve 23:00."
+    }
+  ],
+  "notes": "Dvoudenní festival v areálu VZA Bunkr v Horákově, Mokrá-Horákov. N.V.Ú. a !V.V.Ú. jsou dva samostatné účinkující: N.V.Ú. hrála v pátek 10. 6. v 18:50, !V.V.Ú. v sobotu 11. 6. ve 23:00. Line-up je rozdělen do lineup_by_day podle zveřejněného programu; neztotožňovat obě kapely.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/lineup_by_day": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-10/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-10/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-10/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-10/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-10/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-10/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-10/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-11/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-11/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-11/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-11/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-11/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-11/5": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/lineup_by_day/2022-06-11/6": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1/source_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
