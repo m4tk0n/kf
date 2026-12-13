@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká melodická punkrocková kapela Punk Floid ze Zábřehu na Moravě, aktivní od roku 1999. Hraje melodický punk rock s vlivy starší britské a novější americké školy. Oficiální archiv dokládá koncertní činnost již v roce 2008; diskografie zahrnuje alba z let 1999, 2001, 2005, 2007, 2010 a EP z roku 2015. Kapela vystoupila sobotní 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
+  "description": "Česká melodická punkrocková kapela Punk Floid ze Zábřehu na Moravě, aktivní od roku 1999. Hraje melodický punk rock s vlivy starší britské a novější americké školy. Oficiální archiv dokládá koncertní činnost již v roce 2008; diskografie zahrnuje alba z let 1999, 2001, 2005, 2007, 2010 a EP z roku 2015. Kapela vystoupila sobotní 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Kapela vystoupila na Zatrest Festu v Olomouci-Chomoutově dne 20. 6. 2026.",
   "rok-od": 1999,
   "rok-do": null,
   "prvni koncert": null,
@@ -105,6 +105,24 @@
       "accessed_at": "2026-12-13",
       "type": "official_ticketing_event_listing",
       "notes": "Potvrzuje účast kapely Punk Floid v sobotní programu festivalu 2025-07-19 v Hospůdce U Pavla, Police nad Metují."
+    },
+    {
+      "id": "S63",
+      "title": "Olomouc – Zatrest Fest",
+      "publisher": "Punk Floid – oficiální web kapely",
+      "url": "https://www.punkfloid.com/olomouc-zatrest-fest",
+      "type": "official_band_festival_lineup",
+      "notes": "Oficiální program Zatrest Festu 20. 6. 2026 uvádí kapelu Punk Floid v jedenáctičlenném line-upu.",
+      "accessed_at": "2026-12-13"
+    },
+    {
+      "id": "S64",
+      "title": "ZATREST FEST 2026",
+      "publisher": "Festíky.cz",
+      "url": "https://www.festiky.cz/zatrest-fest-2026/",
+      "type": "festival_listing",
+      "notes": "Festivalový přehled potvrzuje účast kapely Punk Floid na Zatrest Festu v Olomouci-Chomoutově 20. 6. 2026.",
+      "accessed_at": "2026-12-13"
     }
   ],
   "field_verification": {
@@ -149,7 +167,9 @@
         "S2",
         "S3",
         "S61",
-        "S62"
+        "S62",
+        "S63",
+        "S64"
       ]
     },
     "/rok-od": {
@@ -195,7 +215,9 @@
         "S2",
         "S61",
         "S3",
-        "S62"
+        "S62",
+        "S63",
+        "S64"
       ]
     },
     "/urls/web": {
@@ -268,6 +290,102 @@
       "verified": true,
       "source_ids": [
         "S62"
+      ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S63"
+      ]
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": [
+        "S64"
+      ]
+    },
+    "/sources/6/id": {
+      "verified": true,
+      "source_ids": [
+        "S64"
+      ]
+    },
+    "/sources/6/title": {
+      "verified": true,
+      "source_ids": [
+        "S64"
+      ]
+    },
+    "/sources/6/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S64"
+      ]
+    },
+    "/sources/6/url": {
+      "verified": true,
+      "source_ids": [
+        "S64"
+      ]
+    },
+    "/sources/6/type": {
+      "verified": true,
+      "source_ids": [
+        "S64"
+      ]
+    },
+    "/sources/6/notes": {
+      "verified": true,
+      "source_ids": [
+        "S64"
+      ]
+    },
+    "/sources/6/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S64"
       ]
     }
   }
