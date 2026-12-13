@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká nu-metalová a hardcoreová kapela. Bandzone ji řadí do stylu nu-metal-hardcore; další pořadatelský profil uvádí působení od roku 1997, původní sestavu se zpěvákem a kytaristou Lukášem, baskytaristou Zedem a bubeníkem Davidem a nahrání MC Departure from Normal v roce 1998. Působiště je v jednom profilu uvedeno jako „Hell“, jeho přesnou geografickou identifikaci se zatím nepodařilo bezpečně potvrdit.",
+  "description": "Česká nu-metalová a hardcoreová kapela. Bandzone ji řadí do stylu nu-metal-hardcore; další pořadatelský profil uvádí působení od roku 1997, původní sestavu se zpěvákem a kytaristou Lukášem, baskytaristou Zedem a bubeníkem Davidem a nahrání MC Departure from Normal v roce 1998. Působiště je v jednom profilu uvedeno jako „Hell“, jeho přesnou geografickou identifikaci se zatím nepodařilo bezpečně potvrdit. Kapela vystoupila na NB Foot Festu 2023 dne 19. 8. 2023 v Nové Bystřici.",
   "rok-od": 1997,
   "rok-do": null,
   "prvni koncert": null,
@@ -44,6 +44,15 @@
       "accessed_at": "2026-12-13",
       "type": "concert_band_biography",
       "notes": "Uvádí vznik v roce 1997, původní sestavu a MC Departure from Normal z roku 1998."
+    },
+    {
+      "id": "S3",
+      "title": "NB Foot Fest 2023",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/nb-foot-fest-2023",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Potvrzuje účast Hannibal Lecter na festivalu 19. 8. 2023 v Nové Bystřici."
     }
   ],
   "field_verification": {
@@ -135,7 +144,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -212,7 +222,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -325,6 +336,54 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
