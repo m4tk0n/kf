@@ -2,7 +2,7 @@
   "id": "b000990I",
   "name": "Iranon",
   "genres": [],
-  "country": "CZ",
+  "country": null,
   "city": null,
   "urls": {
     "web": null,
@@ -44,10 +44,8 @@
       "source_ids": []
     },
     "/country": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/city": {
       "verified": false,
