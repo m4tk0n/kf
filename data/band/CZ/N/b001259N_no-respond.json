@@ -1,0 +1,371 @@
+{
+  "id": "b001259N",
+  "name": "No Respond!",
+  "genres": [
+    "punk rock",
+    "rock'n'roll",
+    "hardcore punk",
+    "psychobilly"
+  ],
+  "country": "CZ",
+  "city": "Přerov",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/norespond",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrock'n'rollová kapela z Přerova. Dobový profil Bandzone popisuje směs zahraničního punk-rocku, rock'n'rollu, hardcore a psychobilly s dívčím zpěvem. Kořeny kapely sahají přibližně do roku 2003; Bandzone uvádí profil od konce roku 2009. Kapela vydala nahrávky Otevři oči, We don't care a Zombie Lovesong (2010) a album Pull the Trigger! (2012).",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2010,
+      "nazev": "Otevři oči",
+      "nosic": "singl; později zveřejněn na Bandzone"
+    },
+    {
+      "rok": 2010,
+      "nazev": "We don't care",
+      "nosic": "singl; později zveřejněn na Bandzone"
+    },
+    {
+      "rok": 2010,
+      "nazev": "Zombie Lovesong",
+      "nosic": "singl; později zveřejněn na Bandzone"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Pull the Trigger!",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "No Respond! – profil kapely a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/norespond",
+      "accessed_at": "2026-12-13",
+      "type": "artist_profile",
+      "notes": "Uvádí Přerov, punk-rock'n'roll, punk-rock, rock'n'roll, hardcore a psychobilly; profil je na Bandzone od 31. 12. 2009 a obsahuje nahrávky z let 2010 a 2012."
+    },
+    {
+      "id": "S2",
+      "title": "Pankáči budou ve Valašském Meziříčí nahánět zajíce",
+      "publisher": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/vase-zpravy-pankaci-budou-ve-valasskem-mezirici-nahanet-zajice-40123639",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_band_profile",
+      "notes": "Článek z 16. 11. 2010 uvádí kořeny přerovské kapely No Respond! kolem roku 2003 a popisuje její punk-rock'n'roll, Oi!, hardcore a psychobilly vlivy."
+    },
+    {
+      "id": "S3",
+      "title": "Rohál Fest 2010 – festivalový line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/rohal-fest-2010",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí No Respond! v line-upu Rohál Festu 31. 7.–1. 8. 2010 v Prusinovicích."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
