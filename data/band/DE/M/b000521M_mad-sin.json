@@ -1,0 +1,527 @@
+{
+  "id": "b000521M",
+  "name": "Mad Sin",
+  "genres": [
+    "psychobilly",
+    "punk rock",
+    "rockabilly"
+  ],
+  "country": "DE",
+  "city": "Berlin",
+  "urls": {
+    "web": "https://www.madsin.de/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/madsinofficial",
+    "spotify": null
+  },
+  "description": "Německá psychobilly kapela z Berlína, založená v roce 1987. Patří k výrazným evropským představitelům psychobilly; kombinuje punk rock, rockabilly, horror punk a prvky country. V čele kapely stojí zpěvák Köfte de Ville, mezi dlouholeté členy patřili také Valle a Stein. Debutové album Chills and Thrills in a Drama of Mad Sin and Mystery vyšlo v roce 1988, následovala řada desek včetně Amphigory (1990), A Ticket into Underworld (1991), Break the Rules (1992), God Save the Sin (1996), Survival of the Sickest (2002), Dead Moon's Calling (2005), Burn and Rise (2010) a The Nuclear Monster (2018). Vystoupila na festivalu Punkáči deťom 2022 v Trenčíně.",
+  "rok-od": 1987,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1988,
+      "nazev": "Chills and Thrills in a Drama of Mad Sin and Mystery",
+      "nosic": null
+    },
+    {
+      "rok": 1990,
+      "nazev": "Amphigory",
+      "nosic": null
+    },
+    {
+      "rok": 1991,
+      "nazev": "A Ticket into Underworld",
+      "nosic": null
+    },
+    {
+      "rok": 1992,
+      "nazev": "Break the Rules",
+      "nosic": null
+    },
+    {
+      "rok": 1996,
+      "nazev": "God Save the Sin",
+      "nosic": null
+    },
+    {
+      "rok": 2002,
+      "nazev": "Survival of the Sickest",
+      "nosic": null
+    },
+    {
+      "rok": 2005,
+      "nazev": "Dead Moon's Calling",
+      "nosic": null
+    },
+    {
+      "rok": 2010,
+      "nazev": "Burn and Rise",
+      "nosic": null
+    },
+    {
+      "rok": 2018,
+      "nazev": "The Nuclear Monster",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mad Sin – oficiální web",
+      "publisher": "Mad Sin",
+      "url": "https://www.madsin.de/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Oficiální web kapely."
+    },
+    {
+      "id": "S2",
+      "title": "Mad Sin – biografie a diskografie",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/7fbbd9e0-7c5d-4c2b-9a68-2a7f6f7c1c18",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí Berlín, vznik 1987, psychobilly a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Mad Sin – historie a diskografie",
+      "publisher": "Discogs",
+      "url": "https://www.discogs.com/artist/252099-Mad-Sin",
+      "accessed_at": "2026-12-13",
+      "type": "discography_database",
+      "notes": "Uvádí alba od roku 1988 a personální vývoj."
+    },
+    {
+      "id": "S4",
+      "title": "Mad Sin – biografie",
+      "publisher": "AllMusic",
+      "url": "https://www.allmusic.com/artist/mad-sin-mn0000234753/biography",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí německý původ, Berlín a psychobilly styl."
+    },
+    {
+      "id": "S5",
+      "title": "Punkáči deťom 2022 – oficiální lineup",
+      "publisher": "Inviton",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Uvádí Mad Sin mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
