@@ -1,0 +1,276 @@
+{
+  "id": "v000281M",
+  "name": "Metro Music Bar",
+  "country": "CZ",
+  "city": "Brno",
+  "address": {
+    "street": "Poštovská",
+    "number": "450/6"
+  },
+  "description": "Hudební klub Metro v Alfa pasáži v centru Brna, v dobových pramenech z roku 2010 označovaný jako Klub Metro. Prostor má dlouhou historii pod názvem Metro; současný provozovatel uvádí adresu Poštovská 450/6. Dobový koncertní inzerát zde avizoval N.V.Ú., S.P.S. a Werglův Pjos dne 24. 4. 2010.",
+  "urls": {
+    "web": "https://www.metromusic.cz/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bastard Tour 010 – N.V.Ú., S.P.S. – koncertní oznámení",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=10331",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí 24. 4. 2010, Brno, Klub Metro a účinkující S.P.S., N.V.Ú. a Werglův Pjos."
+    },
+    {
+      "id": "S2",
+      "title": "Metro Music Bar – kontakt a adresa",
+      "publisher": "Metro Music Bar",
+      "url": "https://www.metromusic.cz/kontakt/",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_profile",
+      "notes": "Oficiální web uvádí Alfa pasáž, Poštovská 6, Brno a provozovatele na adrese Poštovská 450/6."
+    },
+    {
+      "id": "S3",
+      "title": "Metro Music Bar – historie klubu",
+      "publisher": "Metro Music Bar",
+      "url": "https://www.metromusic.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_profile",
+      "notes": "Oficiální web uvádí fungování klubu Metro v různých podobách od roku 1937."
+    },
+    {
+      "id": "S4",
+      "title": "Klub Metro – historie a současnost",
+      "publisher": "iDNES.cz",
+      "url": "https://www.idnes.cz/brno/zpravy/metro-music-bar-klub-hudba-josef-buchta-pavel-rehor-rozhovor.A230920_749460_brno-zpravy_krut",
+      "accessed_at": "2026-12-13",
+      "type": "news_article",
+      "notes": "Článek uvádí, že klub Metro sídlí v Paláci Alfa v Poštovské ulici a jeho současní provozovatelé jej převzali před patnácti lety."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
