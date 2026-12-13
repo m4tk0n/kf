@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela doložená v koncertním archivu PUNKGEN: 8. 12. 2012 v 17:00 v Kocka rock pubu, Martin. PUNKGEN u jejího jména výslovně uvádí označení (CZ). Stejnojmenná česká punkrocková kapela z Kladna, založená roku 2003, je doložena profily Punk.cz, Bandzone a CS MUSIC. Shoda názvu, země a žánru činí totožnost s účinkujícím v Martině silně pravděpodobnou, ale bez přímého propojení nelze Kladno uvést jako ověřené město původu.",
+  "description": "Kapela doložená v koncertním archivu PUNKGEN: 8. 12. 2012 v 17:00 v Kocka rock pubu, Martin. PUNKGEN u jejího jména výslovně uvádí označení (CZ). Stejnojmenná česká punkrocková kapela z Kladna, založená roku 2003, je doložena profily Punk.cz, Bandzone a CS MUSIC. Shoda názvu, země a žánru činí totožnost s účinkujícím v Martině silně pravděpodobnou, ale bez přímého propojení nelze Kladno uvést jako ověřené město původu. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -53,6 +53,15 @@
       "accessed_at": "2026-12-12",
       "type": "music_archive_band_profile",
       "notes": "Profil uvádí Česko, Kladno a historii kapely; odpovídá názvu a charakteristice kladenského projektu."
+    },
+    {
+      "id": "PI2007",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový kompletní program Punk Islandu vol. 6, 20.–21. 7. 2007 v Dobrohošti, uvádí Falešný Obvinění mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -98,7 +107,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S74"
+        "S74",
+        "PI2007"
       ]
     },
     "/rok-od": {
@@ -131,7 +141,8 @@
         "S74",
         "S75",
         "S76",
-        "S77"
+        "S77",
+        "PI2007"
       ]
     }
   }
