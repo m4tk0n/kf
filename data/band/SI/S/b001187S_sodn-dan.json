@@ -1,0 +1,238 @@
+{
+  "id": "b001187S",
+  "name": "Sodn Dan",
+  "country": "SI",
+  "city": "Železniki",
+  "genres": [
+    "grindcore",
+    "punk",
+    "hardcore punk"
+  ],
+  "rok_od": null,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovinská grindcore/punková kapela Sodn Dan ze Železniků. V dobových a retrospektivních zdrojích se objevuje také zápis Sodn'dan nebo Sodn`Dan. Kapela byla aktivní nejpozději od roku 2000; v roce 2001 vydala split kazetu s kapelou Aktivna Propaganda a v roce 2002 split LP s chorvatskou skupinou Bolesno Grinje. Její skladby se objevily také ve slovinském dokumentu Odpadki druge generacije: Po stopinjah nekega punka (2016), v němž jsou použity nahrávky Petek 13. a Letalski miting (obě původně z roku 2003). Časopis Új Szó uvádí Sodn Dan mezi kapelami Punk Islandu I v Dobrohošti v červenci 2002.",
+  "diskografie": [
+    {
+      "title": "Sodn Dan / Aktivna Propaganda",
+      "year": 2001,
+      "type": "split cassette"
+    },
+    {
+      "title": "Bolesno Grinje / Sodn' Dan",
+      "year": 2002,
+      "type": "split LP"
+    }
+  ],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Sodn dan – band profile",
+      "publisher": "Slovenian Film Database",
+      "url": "https://bsf.si/en/organization/sodn-dan/",
+      "accessed_at": "2026-12-13",
+      "type": "national_film_database",
+      "notes": "Eviduje Sodn dan jako slovinskou kapelu z Železniků a uvádí použití skladeb Petek 13. a Letalski miting (2003) ve filmu Odpadki druge generacije: Po stopinjah nekega punka (2016)."
+    },
+    {
+      "id": "S2",
+      "title": "Sodn dan / Aktivna propaganda – split tape",
+      "publisher": "Punk 'O' Jama",
+      "url": "https://punkojama.blogspot.com/2021/05/sodn-dan-aktivna-propaganda-split-tape.html",
+      "accessed_at": "2026-12-13",
+      "type": "release_review",
+      "notes": "Uvádí split kazetu vydanou v roce 2001 u Dhpak47, slovinský původ obou kapel a žánry grindcore/anarcho-punk; popisuje pozdější přehrání části skladeb Sodn Dan."
+    },
+    {
+      "id": "S3",
+      "title": "Bolesno Grinje / Sodn' Dan – split LP",
+      "publisher": "Encyclopaedia Metallum",
+      "url": "https://www.metal-archives.com/albums/Bolesno_Grinje/Bolesno_Grinje_-_Sodn%27_Dan/164118",
+      "accessed_at": "2026-12-13",
+      "type": "split_release",
+      "notes": "Eviduje split Bolesno Grinje / Sodn'dan jako LP vydané v roce 2002 u Humanita Nova."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island – 2002 festival report",
+      "publisher": "Új Szó",
+      "url": "https://ujszo.com/kultura/kinek-kell-ma-egy-sziget",
+      "accessed_at": "2026-12-13",
+      "type": "festival_report",
+      "notes": "Dobový report z 26. 7. 2002 jmenuje Sodn Dan mezi kapelami, jejichž fanoušci tvořili sobotní publikum prvního Punk Islandu v Dobrohošti."
+    },
+    {
+      "id": "S5",
+      "title": "Krawal 2000 – line-up",
+      "publisher": "KD ROV",
+      "url": "https://www.rov-drustvo.si/2026/08/30/krawal-bendi/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_archive",
+      "notes": "Archiv festivalu Krawal uvádí Sodn Dan (Železniki) v line-upu ročníku 2000."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok_od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
