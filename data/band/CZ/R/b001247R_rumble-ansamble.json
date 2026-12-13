@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Kladna, založená v roce 2020. Vznikla z nápadu navázat na rozpracované skladby muzikantů z kapely Bezstarost, která působila v letech 2007/2009–2015. V roce 2022 kapela natočila první skladby a připravila se na koncertní činnost. Sestava zahrnuje Ďuďu, Svobiho, Peťáka, Vojtu, Cirila a dalšího kytaristu Alfy. V roce 2022 zveřejnila demo se skladbami Krásný a zvláštní a Kladenskej punk.",
+  "description": "Česká punkrocková kapela z Kladna, založená v roce 2020. Vznikla z nápadu navázat na rozpracované skladby muzikantů z kapely Bezstarost, která působila v letech 2007/2009–2015. V roce 2022 kapela natočila první skladby a připravila se na koncertní činnost. Sestava zahrnuje Ďuďu, Svobiho, Peťáka, Vojtu, Cirila a dalšího kytaristu Alfy. V roce 2022 zveřejnila demo se skladbami Krásný a zvláštní a Kladenskej punk. Dne 17. 2. 2024 vystoupila na akci e000658M.",
   "rok-od": 2020,
   "rok-do": null,
   "prvni koncert": null,
@@ -44,6 +44,15 @@
       "notes": "Uvádí profil kapely a její koncertní činnost.",
       "accessed_at": "2026-12-13",
       "type": "band_profile_and_biography"
+    },
+    {
+      "id": "S3",
+      "title": "V hudebním klubu Česká 1 v sobotu zněl punk i hardcore metal",
+      "publisher": "Svoboda.info",
+      "url": "https://www.svoboda.info/galerie/party/foto_v-hudebnim-klubu-ceska-1-v-sobotu-znel-punk-i-hardcore-metal/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_event_listing",
+      "notes": "Potvrzuje účast kapely Rumble Ansamble na akci e000658M dne 17. 2. 2024."
     }
   ],
   "field_verification": {
@@ -135,7 +144,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -212,7 +222,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -325,6 +336,54 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
