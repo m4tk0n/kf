@@ -8,10 +8,12 @@
   "venue_id": null,
   "band_ids": [
     "b000021S",
+    "b000067E",
     "b000164H",
     "b000213O",
     "b000252P",
-    "b000290S"
+    "b000290S",
+    "b000489M"
   ],
   "tour_id": null,
   "sources": [
@@ -22,7 +24,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2007",
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
-      "notes": "PUNKGEN uvádí 16. 3. 2007 v 18:00 Banská Bystrica, KD Podlavice a lineup S.P.S., E!E, MZH, Hasiaci prístroj, Odpad, ŠHT, ZNT a Prípad pre Samantu. E!E, MZH a ZNT zde nejsou propojeny s ID kvůli duplicitě nebo chybějícímu ověřenému profilu."
+      "notes": "PUNKGEN uvádí 16. 3. 2007 v 18:00 Banská Bystrica, KD Podlavice a lineup S.P.S., E!E, MZH, Hasiaci prístroj, Odpad, ŠHT, ZNT a Prípad pre Samantu. E!E, MZH a ZNT zde nejsou propojeny s ID kvůli duplicitě nebo chybějícímu ověřenému profilu. Doplněny ověřené profily E!E (b000067E), MZH (b000489M) a Prípad pre Samantu (b000252P). ZNT zůstává bez samostatného ID, dokud nebude ověřena přesná identita a profil."
     },
     {
       "id": "S2",
@@ -90,7 +92,7 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1",
         "S2"
