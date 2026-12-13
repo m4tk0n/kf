@@ -5,14 +5,14 @@
     "punk"
   ],
   "country": "CZ",
-  "city": "Svitavy",
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená na plakátu Brněnecfest XIV (29. 6. 2013) jako „Achtung (punk Svitavy)“. Samostatný kapelní profil ani nezávislou biografii se zatím nepodařilo dohledat; neztotožňovat automaticky s jinými interprety stejného jména.",
+  "description": "Česká punková kapela doložená v programu Brněnecfestu XIV v Brněnci 29. června 2013. Festivalový článek Punk.cz ji řadí mezi 19 českých punkových kapel daného ročníku. V dostupných pramenech zatím nejsou spolehlivě doloženy město původu, rok založení, sestava ani diskografie.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -28,6 +28,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_poster",
       "notes": "Uvádí Achtung jako punkovou kapelu ze Svitav v programu festivalu 29. 6. 2013. Zatím jediný dohledaný zdroj k identitě této kapely."
+    },
+    {
+      "id": "S2",
+      "title": "BRNĚNECFEST 2013 aneb PUNKOVEJ KLYSTÝR po čtrnácté",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=15544",
+      "accessed_at": "2026-12-13",
+      "type": "festival_announcement",
+      "notes": "Článek uvádí 19 českých punkových kapel a v programu Brněnecfestu XIV výslovně jmenuje Achtung."
     }
   ],
   "field_verification": {
@@ -44,20 +53,18 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls": {
       "verified": false,
@@ -66,7 +73,7 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/rok-od": {
@@ -92,6 +99,13 @@
     "/diskografie": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   }
 }
