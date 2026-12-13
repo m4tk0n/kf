@@ -1,0 +1,332 @@
+{
+  "id": "b001256V",
+  "name": "Vychcaný knedlíky!",
+  "genres": [
+    "rock'n'roll",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/vychcanyknedliky",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Pražská rock'n'rollová kapela s punkovým přesahem, založená v roce 2004. Hraje rychlou a přímočarou tvorbu; diskografie zahrnuje dema Sereme na vás (2006) a Surovec a dvě blondýny (2010), živou nahrávku Rock'n'rollovej výkal živě z Ojaie (2007) a alba Balada o nešťastném chlapci (2013) a Máme to pod kontrolou (2015). Oficiální profil Bandzone uvádí účastnický archiv čítající stovky koncertů.",
+  "rok-od": 2004,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2006,
+      "nazev": "Sereme na vás",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Rock'n'rollovej výkal živě z Ojaie",
+      "nosic": "živák"
+    },
+    {
+      "rok": 2010,
+      "nazev": "Surovec a dvě blondýny",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Balada o nešťastném chlapci",
+      "nosic": "album"
+    },
+    {
+      "rok": 2015,
+      "nazev": "Máme to pod kontrolou",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Vychcaný knedlíky! – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/vychcanyknedliky",
+      "accessed_at": "2026-12-13",
+      "type": "official_artist_profile",
+      "notes": "Uvádí pražskou rock'n'rollovou kapelu, vznik v roce 2004 a diskografii."
+    },
+    {
+      "id": "S2",
+      "title": "Vychcaný knedlíky! – biografie a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/vychcanyknedliky?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_artist_biography",
+      "notes": "Uvádí historii kapely, členy, styl, rok vzniku a nahrávky."
+    },
+    {
+      "id": "S3",
+      "title": "Vychcaný knedlíky – profil interpreta",
+      "publisher": "CS MUSIC",
+      "url": "https://www.csmusic.sk/skup-933-vychcany-knedliky",
+      "accessed_at": "2026-12-13",
+      "type": "artist_profile",
+      "notes": "Potvrzuje český původ, rok vzniku 2004, rock'n'rollový žánr a diskografii."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
