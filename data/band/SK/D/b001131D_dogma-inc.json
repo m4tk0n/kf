@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská metalová kapela ze Šale, založená v květnu 2001. Její hudba kombinuje thrash metal, hardcore, grindcore a prvky punku i industrialu. V roce 2003 vydala demo Authority, v roce 2009 album Before and After a v roce 2017 album Blacksun Flowers. Archiv festivalových setlistů uvádí Dogma Inc. v programu Punk Islandu 21.–22. 7. 2006.",
+  "description": "Slovenská metalová kapela ze Šale, založená v květnu 2001. Její hudba kombinuje thrash metal, hardcore, grindcore a prvky punku i industrialu. V roce 2003 vydala demo Authority, v roce 2009 album Before and After a v roce 2017 album Blacksun Flowers. Archiv festivalových setlistů uvádí Dogma Inc. v programu Punk Islandu 21.–22. 7. 2006. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "rok-od": 2001,
   "rok-do": null,
   "prvni koncert": null,
@@ -65,6 +65,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Archiv uvádí Dogma Inc. v sobotním programu Punk Islandu 22. 7. 2006."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -154,7 +163,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -194,7 +204,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2006_PG"
       ]
     },
     "/diskografie/0": {
@@ -339,6 +350,38 @@
     },
     "/sources/2/notes": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
