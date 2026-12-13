@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská ska-punková kapela z města Pécs, založená v roce 2005 jako tribute skupina zaměřená na tvorbu španělské/baskické kapely Ska-P. Vedle ska základů kombinuje latinskoamerické a folklorní prvky s rockem. V roce 2014 nahrála své první dlouhohrající album Magyar Vírus, vydané 20. 11. 2014. Ska-Pécs je doložena na Punk Islandu vol. 6 v roce 2007 a v programu ročníku 2008. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem.",
+  "description": "Maďarská ska-punková kapela z města Pécs, založená v roce 2005 jako tribute skupina zaměřená na tvorbu španělské/baskické kapely Ska-P. Vedle ska základů kombinuje latinskoamerické a folklorní prvky s rockem. V roce 2014 nahrála své první dlouhohrající album Magyar Vírus, vydané 20. 11. 2014. Ska-Pécs je doložena na Punk Islandu vol. 6 v roce 2007 a v programu ročníku 2008. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 6 dne 20. 7. 2007 je doložena časovým programem festivalu.",
   "rok-od": 2005,
   "rok-do": null,
   "prvni koncert": null,
@@ -71,6 +71,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí Ska-Pécs mezi účinkujícími."
+    },
+    {
+      "id": "PI2007_PG",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program uvádí Ska-Pécs (H) v pátek 20. 7. 2007 v Dobrohošti."
     }
   ],
   "field_verification": {
@@ -149,7 +158,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2008"
+        "PI2008",
+        "PI2007_PG"
       ]
     },
     "/rok-od": {
@@ -189,7 +199,8 @@
         "S2",
         "S3",
         "S4",
-        "PI2008"
+        "PI2008",
+        "PI2007_PG"
       ]
     },
     "/diskografie/0": {
