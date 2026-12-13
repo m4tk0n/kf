@@ -81,6 +81,15 @@
       "accessed_at": "2026-12-13",
       "type": "event_and_band_profile",
       "notes": "Potvrzuje spojení Barbar Punk s Brnem a jeho hudební profil; stránka zároveň uvádí společnou akci s N.V.Ú. 23. 5. 2026."
+    },
+    {
+      "id": "S6",
+      "title": "Barbar Punk – seznam kapel CZ & SK",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10373",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography_and_contact",
+      "notes": "Uvádí sestavu, rok založení 2007, styl punk-folk, historii kapely, web a bookingový e-mail Horsetbloom@seznam."
     }
   ],
   "field_verification": {
@@ -247,11 +256,7 @@
     "/email": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3",
-        "S4",
-        "S5"
+        "S6"
       ]
     },
     "/url_logo": {
@@ -401,7 +406,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/sources/0": {
