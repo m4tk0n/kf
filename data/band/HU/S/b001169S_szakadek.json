@@ -1,0 +1,392 @@
+{
+  "id": "b001169S",
+  "name": "Szakadék",
+  "country": "HU",
+  "city": null,
+  "genres": [
+    "punk rock",
+    "grunge",
+    "crossover"
+  ],
+  "rok_od": 1997,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": "http://www.szakadek.hu",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Maďarská punkrocková kapela Szakadék. Podle biografického profilu se skupina dala dohromady přibližně v letech 1997–1998; ustálená trojčlenná sestava začala společně hrát 2. ledna 2000. Hudba propojuje punková témata s metalovějšími riffy a prvky grunge a crossoveru. Členové ustálené sestavy: Bönditz Szabolcs „Bébi“ (baskytara), Piskor Balázs „Baska“ (bicí) a Tóth István „Totya“ (kytara, zpěv). Nahrávky zahrnují Törv. Védve (2000), Hat (2002), Bimetál (promo, 2004), Parabellum reggel, délben, este (2005) a Szív (EP, 2009). Szakadék je uvedena v časovém programu Punk Islandu vol. 6 dne 20. 7. 2007.",
+  "diskografie": [
+    {
+      "title": "Törv. Védve",
+      "year": 2000,
+      "type": "demo"
+    },
+    {
+      "title": "Hat",
+      "year": 2002,
+      "type": "demo"
+    },
+    {
+      "title": "Bimetál",
+      "year": 2004,
+      "type": "promo"
+    },
+    {
+      "title": "Parabellum reggel, délben, este",
+      "year": 2005,
+      "type": "album"
+    },
+    {
+      "title": "Szív",
+      "year": 2009,
+      "type": "EP"
+    }
+  ],
+  "members": [
+    {
+      "name": "Bönditz Szabolcs „Bébi“",
+      "role": "baskytara"
+    },
+    {
+      "name": "Piskor Balázs „Baska“",
+      "role": "bicí"
+    },
+    {
+      "name": "Tóth István „Totya“",
+      "role": "kytara, zpěv"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Szakadék – biografie, sestava a diskografie",
+      "publisher": "Hunderground Magazin",
+      "url": "https://hunderground.hu/zenekar/zenekar_biografia.php?id=1",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí vznik kolem let 1997–1998, ustálenou sestavu od 2. 1. 2000, žánry punk rock/grunge/crossover, členy a nahrávky z let 2000–2009."
+    },
+    {
+      "id": "S2",
+      "title": "Szakadék – profil kapely",
+      "publisher": "Zene.hu",
+      "url": "https://zene.hu/mazeszak/reszletek.php?id=1228",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Potvrzuje sestavu Bönditz Szabolcs, Piskor Balázs a Tóth István a jejich role; popisuje nahrávky a ranou koncertní aktivitu."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island vol. 6 – kompletní program",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/newslong.php?from=1645&id=3537",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Časový program uvádí Szakadék (H) v pátek 20. 7. 2007 v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/4": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/4/title": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/4/year": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/4/type": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
