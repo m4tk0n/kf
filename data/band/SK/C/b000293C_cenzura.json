@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská Oi! punková kapela založená 6. června 2000. První koncert odehrála v roce 2001 v Labyrint Pube v Bratislavě. V červenci 2003 zahajovala festival Punk Island vol. 2 v Dobrohošti; účast na festivalu je doložena také v roce 2008. Punk.cz uvádí historickou sestavu Roman (kytara, zpěv), Neupi (basa), Andrej (bicí), Zelo (harmonika, kytara, zpěv, klávesy) a Pista (zpěv).",
+  "description": "Bratislavská Oi! punková kapela založená 6. června 2000. První koncert odehrála v roce 2001 v Labyrint Pube v Bratislavě. V červenci 2003 zahajovala festival Punk Island vol. 2 v Dobrohošti; účast na festivalu je doložena také v roce 2008. Punk.cz uvádí historickou sestavu Roman (kytara, zpěv), Neupi (basa), Andrej (bicí), Zelo (harmonika, kytara, zpěv, klávesy) a Pista (zpěv). V červenci 2003 kapela podle své biografie zahajovala Punk Island vol. 2 v Dobrohošti.",
   "rok-od": 2000,
   "rok-do": null,
   "prvni koncert": "2001",
@@ -82,6 +82,15 @@
       "accessed_at": "2026-12-13",
       "type": "photo_archive",
       "notes": "Archiv eviduje fotoreportáž PUNK ISLAND II. – Dobrohošť z 25. 7. 2003; sám o sobě však neuvádí kompletní line-up."
+    },
+    {
+      "id": "PI2003_BANDZONE",
+      "title": "Cenzúra – oficiální biografie, historie 2003",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/cenzura?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Kapela výslovně uvádí, že v červenci 2003 zahajovala festival Punk Island vol. 2 v Dobrohošti."
     }
   ],
   "field_verification": {
@@ -144,7 +153,8 @@
         "S2",
         "S3",
         "S4",
-        "S64"
+        "S64",
+        "PI2003_BANDZONE"
       ]
     },
     "/rok-od": {
@@ -180,14 +190,14 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1",
-        "S2",
-        "S3",
-        "S4",
         "S61",
         "S62",
         "S63",
-        "S64"
+        "S2",
+        "S64",
+        "S3",
+        "S4",
+        "PI2003_BANDZONE"
       ]
     },
     "/sources/0": {
