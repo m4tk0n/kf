@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela ze Šternberka. Profil na Bandzone uvádí působení od období 2015/2016 a DIY nahrávání s masteringem ve studiu Blackstone Recording. Mezi zveřejněné skladby z roku 2024 patří Poslední úsměv, Nezradíš, Bez hranic, Pikový král a Legendy. Kapela je uvedena v line-upu Bez Šance Festu 2025.",
+  "description": "Česká punkrocková kapela ze Šternberka. Profil na Bandzone uvádí působení od období 2015/2016 a DIY nahrávání s masteringem ve studiu Blackstone Recording. Mezi zveřejněné skladby z roku 2024 patří Poslední úsměv, Nezradíš, Bez hranic, Pikový král a Legendy. Kapela je uvedena v line-upu Bez Šance Festu 2025. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
   "rok-od": 2015,
   "rok-do": null,
   "prvni koncert": null,
@@ -44,6 +44,15 @@
       "notes": "Uvádí Dobrovolnou Deviaci mezi účinkujícími festivalu 18.–19. 7. 2025.",
       "accessed_at": "2026-12-13",
       "type": "band_profile_or_biography"
+    },
+    {
+      "id": "S3",
+      "title": "Bez Šance Fest XI. – kompletní line-up a rozpis po dnech",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/51843-bez-sance-fest-xi-hospudka-u-pavla-police-nad-metuji",
+      "accessed_at": "2026-12-13",
+      "type": "official_ticketing_event_listing",
+      "notes": "Potvrzuje účast kapely Dobrovolná Deviace v sobotním programu festivalu 19. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
     }
   ],
   "field_verification": {
@@ -135,7 +144,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -211,7 +221,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -324,6 +335,54 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
