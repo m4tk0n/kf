@@ -14,7 +14,7 @@
     "facebook": "https://www.facebook.com/AkelaJungleBook",
     "spotify": null
   },
-  "description": "Maďarská heavy/thrashmetalová kapela z Budapešti, založená v roce 1990 baskytaristou László Pálvölgyim. Zakládající sestavu tvořili zpěvák László Katona, kytarista Gyula Pavelka, baskytarista Pálvölgyi a bubeník József Sobry. Kapela prošla několika obdobími přerušení činnosti a návratů: po první etapě 1990–1998 se vrátila v roce 2002, další přerušení následovalo v roce 2007 a znovu obnovila činnost v roce 2009. Diskografie zahrnuje alba A Fenevad (1992), Farkastörvények (1993), A félelem születése (1994), Fekete Bárány (1995), Fővárosi emberkert a Földi örömök (1996), Fájdalomcsillapító (1997), Fű alatt (1998), Forr a dalom (2004), Fog-a-dalom (2005), Fejetlenség (2006) a Fattyúdal (2007), vedle raného dema a živé nahrávky. PunkGen uvádí Akelu v sobotním programu Punk Islandu IV v Dobrohošti v červenci 2005; tento údaj eviduje plánovaný program, nikoli nezávislé potvrzení odehrání vystoupení. Doplněné prameny dále dokládají album Fejetlenség (2006) a zařazení kapely do maďarské metalové scény. Na Punk Islandu IV v roce 2005 byla uvedena v programu jako maďarská kapela; její hudební profil zůstává metalový, nikoli punkový.",
+  "description": "Maďarská heavy/thrashmetalová kapela z Budapešti, založená v roce 1990 baskytaristou László Pálvölgyim. Zakládající sestavu tvořili zpěvák László Katona, kytarista Gyula Pavelka, baskytarista Pálvölgyi a bubeník József Sobry. Kapela prošla několika obdobími přerušení činnosti a návratů: po první etapě 1990–1998 se vrátila v roce 2002, další přerušení následovalo v roce 2007 a znovu obnovila činnost v roce 2009. Diskografie zahrnuje alba A Fenevad (1992), Farkastörvények (1993), A félelem születése (1994), Fekete Bárány (1995), Fővárosi emberkert a Földi örömök (1996), Fájdalomcsillapító (1997), Fű alatt (1998), Forr a dalom (2004), Fog-a-dalom (2005), Fejetlenség (2006) a Fattyúdal (2007), vedle raného dema a živé nahrávky. PunkGen uvádí Akelu v sobotním programu Punk Islandu IV v Dobrohošti v červenci 2005; tento údaj eviduje plánovaný program, nikoli nezávislé potvrzení odehrání vystoupení. Doplněné prameny dále dokládají album Fejetlenség (2006) a zařazení kapely do maďarské metalové scény. Na Punk Islandu IV v roce 2005 byla uvedena v programu jako maďarská kapela; její hudební profil zůstává metalový, nikoli punkový. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": null,
@@ -155,6 +155,15 @@
       "type": "festival_lineup",
       "notes": "Dobový festivalový přehled uvádí Akela (H) v sobotním line-upu Punk Islandu 23. 7. 2005 v Dobrohošti.",
       "id": "S7"
+    },
+    {
+      "id": "PI2005_PG",
+      "title": "PUNKGEN – Punk Island IV (2005)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový přehled PUNKGEN uvádí kapelu v pátečním nebo sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Přesný den vystoupení je v tomto záznamu znám pouze tam, kde jej uvádí samostatný denní program."
     }
   ],
   "field_verification": {
@@ -252,7 +261,8 @@
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "PI2005_PG"
       ]
     },
     "/rok-od": {
@@ -687,7 +697,8 @@
         "S4",
         "S5",
         "S6",
-        "S7"
+        "S7",
+        "PI2005_PG"
       ]
     },
     "/sources/0": {
@@ -912,6 +923,38 @@
     },
     "/sources/6/id": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/7": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
