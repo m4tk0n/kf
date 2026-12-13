@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká ska-punková kapela z Chrudimi. Bandzone uvádí sestavu s vícehlasým zpěvem, kytarou Honczka, baskytarou Wlcka/Jirky, bicími Radise a pozounem Páji. Vydané skladby na profilu zahrnují nahrávky z let 2017–2021; úplná diskografie zatím nebyla doložena. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
+  "description": "Česká ska-punková kapela z Chrudimi. Bandzone uvádí sestavu s vícehlasým zpěvem, kytarou Honczka, baskytarou Wlcka/Jirky, bicími Radise a pozounem Páji. Vydané skladby na profilu zahrnují nahrávky z let 2017–2021; úplná diskografie zatím nebyla doložena. Kapela vystoupila v sobotu 19. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují. Vystoupil(a) na Punk Festu Chrudim 2022 dne 6. 8. 2022.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_ticketing_event_listing",
       "notes": "Potvrzuje účast kapely Banda v sobotním programu festivalu 19. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Fest Chrudim 2022 – koncertní archiv",
+      "publisher": "Bandzone / Vision Days",
+      "url": "https://bandzone.cz/visiondays?at=gig&gy=2022",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Koncertní archiv Vision Days potvrzuje účast Banda na Punk Festu Chrudim 6. 8. 2022."
     }
   ],
   "field_verification": {
@@ -131,7 +140,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -181,7 +191,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -342,6 +353,54 @@
       "verified": true,
       "source_ids": [
         "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
