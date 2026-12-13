@@ -89,6 +89,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový program uvádí Barackca s označením H mezi účinkujícími Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island IV – 2005",
+      "publisher": "PunkGen",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "PunkGen uvádí maďarskou kapelu Barackca v sobotním programu Punk Islandu IV 23. 7. 2005."
     }
   ],
   "field_verification": {
@@ -172,7 +181,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -209,7 +219,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     }
   }
