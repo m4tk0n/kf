@@ -1,0 +1,188 @@
+{
+  "id": "e000678N",
+  "name": "N.V.Ú. / Vision Days / Volant – Masters of Rock Café",
+  "datum_od": "2010-03-06",
+  "datum_do": "2010-03-06",
+  "country": "CZ",
+  "city": "Zlín",
+  "venue_id": "v000278M",
+  "band_ids": [
+    "b000134N",
+    "b000072V",
+    "b000360V"
+  ],
+  "tour_id": null,
+  "time_start": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Volant – koncertní archiv 2010",
+      "publisher": "Volant",
+      "url": "https://www.volant.cz/konc_main.php?year=2010",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv kapely Volant uvádí 6. 3. 2010 ve Zlíně v Masters of Rock Café společný koncert s N.V.Ú. a Vision Days v rámci 15 let tour."
+    },
+    {
+      "id": "S2",
+      "title": "Volant & N.V.Ú. + Host: Vision Days – koncertní oznámení",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=603&record=10572",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Koncertní oznámení uvádí 6. 3. 2010 v Masters of Rock Café ve Zlíně; účinkující N.V.Ú., Vision Days a Volant."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-03-06",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Oba koncertní archivy potvrzují 6. 3. 2010."
+    }
+  ],
+  "notes": "Společný koncert N.V.Ú., Vision Days a Volant v Masters of Rock Café ve Zlíně v rámci turné Volantu k 15 letům existence. Čas začátku ani pořadí vystoupení nejsou v použitých zdrojích uvedeny.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/time_start": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
