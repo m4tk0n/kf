@@ -1,0 +1,180 @@
+{
+  "id": "b000672L",
+  "name": "Lost Generation",
+  "genres": [
+    "hardcore punk",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Hradec Králové",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká hardcorepunková kapela z Hradce Králové, aktivní nejpozději v letech 2008–2011. Vystupovala na regionálních klubových koncertech a festivalech v okolí Hradce Králové, Ústí nad Orlicí a České Třebové; koncertní archiv Existence Nové Doby ji uvádí na akcích s Plexis, Everyday Hate a dalšími kapelami. Člen kapely Lost Generation později působil také v hradeckých skupinách Krizový štáb a Arogants. Přesný rok založení, kompletní sestava a diskografie nejsou zatím spolehlivě doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Arogants – historie kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/arogants?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Profil uvádí, že členové Arogants předtím působili v hardcorepunkové kapele Lost Generation a že šlo o kapelu z Hradce Králové."
+    },
+    {
+      "id": "S2",
+      "title": "Existence Nové Doby – koncertní archiv",
+      "publisher": "Existence Nové Doby",
+      "url": "https://www.existencenovedoby.com/index.php?page=koncerty",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Lost Generation na akcích v letech 2008–2009, včetně koncertů v České Třebové, Ústí nad Orlicí a Hradci Králové."
+    },
+    {
+      "id": "S3",
+      "title": "Lost Generation – koncertní sestava a scéna",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/sarcastix/video/20360-sarcastix-live-torgau.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_member_history",
+      "notes": "Profil Sarcastix označuje Rajčeho jako bývalého člena Lost Generation a Krizového štábu; kontext potvrzuje hradeckou hardcorepunkovou scénu."
+    },
+    {
+      "id": "S4",
+      "title": "Fest Pod Parou 2009 – lineup",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/fest-pod-parou-2009",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Uvádí Lost Generation mezi účinkujícími ročníku 20.–22. 8. 2009."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
