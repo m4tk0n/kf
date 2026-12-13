@@ -1,0 +1,300 @@
+{
+  "id": "b001168A",
+  "name": "Awariat Nato",
+  "country": "PL",
+  "city": "Nowy Sącz",
+  "genres": [
+    "folk punk",
+    "punk rock",
+    "ska",
+    "reggae"
+  ],
+  "rok_od": 2001,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/awariatnato",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Polská kapela z města Nowy Sącz v Malopolsku, založená v roce 2001. Její hudba kombinuje folk punk a punk rock se ska a reggae; výrazným prvkem je akordeon. Kapela uvádí více než 150 koncertních akcí a vystupování v Polsku, na Slovensku a v Česku. V diskografii jsou doložena CD Chcete byť (2004) a Road to... (2009); v roce 2010 zveřejňovala také jednotlivé skladby. Awariat Nato je uvedena v programu Punk Islandu V v červenci 2006.",
+  "diskografie": [
+    {
+      "title": "Chcete byť",
+      "year": 2004,
+      "type": "album"
+    },
+    {
+      "title": "Road to...",
+      "year": 2009,
+      "type": "album"
+    }
+  ],
+  "members": [
+    {
+      "name": "Sebastian Florek „Floro“",
+      "role": "zpěv, akordeon"
+    },
+    {
+      "name": "Michał Ignacyk „Ignac“",
+      "role": "baskytara"
+    },
+    {
+      "name": "Tomasz Szczepaniak „Tomela“",
+      "role": "kytara"
+    },
+    {
+      "name": "Maciej Nawalaniec",
+      "role": "bicí"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Awariat Nato – profil kapely, biografie a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/awariatnato",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Nowy Sącz, vznik v roce 2001, žánrové propojení folk punku, punk rocku, ska a reggae, akordeon, sestavu a vydání Chcete byť (2004) a Road to... (2009)."
+    },
+    {
+      "id": "S2",
+      "title": "Punk Island V – program a line-up",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program Punk Islandu V v Dobrohošti 21.–22. 7. 2006 uvádí Awariat Nato jako páteční účinkující."
+    },
+    {
+      "id": "S3",
+      "title": "Awariat Nato – koncertní záznamy a působení na Slovensku",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Archiv koncertů PUNKGEN dokládá koncertní činnost kapely na Slovensku v roce 2006, mimo festivalový program."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/0/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/0/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/1/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/2/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/members/3/role": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
