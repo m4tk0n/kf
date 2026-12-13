@@ -1,0 +1,164 @@
+{
+  "id": "b001133T",
+  "name": "Tragic Vision",
+  "genres": [
+    "emo punk",
+    "punk rock"
+  ],
+  "country": "DE",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá emo-punkrocková kapela založená v roce 1996. Dobový profil z roku 2003 uvádí více než 130 koncertů, vystoupení v Německu, Česku, na Slovensku a v Maďarsku a EP Against All Odds (1998), vydané u Unknown Records. Tragic Vision je doložena také v sobotním programu Punk Islandu vol. 5 v Dobrohošti 22. 7. 2006.",
+  "rok-od": 1996,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1998,
+      "nazev": "Against All Odds",
+      "nosic": "EP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tragic Vision – biografie a koncertní historie",
+      "publisher": "Klub Gromka",
+      "url": "https://klubgromka.org/index.php?id=191&mode=program",
+      "accessed_at": "2026-12-13",
+      "type": "venue_artist_profile",
+      "notes": "Dobový profil z listopadu 2003 označuje Tragic Vision za německou emo punk rockovou skupinu založenou v roce 1996; uvádí přes 130 koncertů a EP Against All Odds (1998)."
+    },
+    {
+      "id": "S2",
+      "title": "Punk Island 2006 – setlistový archiv",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/setlists/tragic-vision-4bc38f6e.html",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Archiv eviduje vystoupení Tragic Vision na Punk Islandu 22. 7. 2006 v Dobrohošti."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island vol. 5 – 2006",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1919",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový článek uvádí Tragic Vision mezi zahraničními kapelami programu 21.–22. 7. 2006."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
