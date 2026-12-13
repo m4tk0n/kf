@@ -13,13 +13,29 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská rockabilly a rock’n’rollová kapela z Hatvanu, založená v prosinci 1994. Její repertoár zahrnuje různé podoby rock’n’rollu od hillbilly po tvrdší rockabilly; vedle převzatých skladeb hraje také vlastní tvorbu. Reportáž ATEMPO.sk z koncertu v Dunajské Středě v únoru 2016 potvrzuje aktivní koncertní činnost a uvádí tehdejší sestavu László „Laca“ Takács (zpěv, kontrabas), Péter „Pepax“ Szabó (zpěv, kytara) a Tibor „Teddy“ Vass (bicí). PunkGen uvádí Rockin rockcats v sobotním programu Punk Islandu IV v červenci 2005; tento archivní záznam je programovou stopou, nikoli samostatným důkazem odehraného vystoupení.",
+  "description": "Maďarská rockabilly a rock’n’rollová kapela z Hatvanu, založená v prosinci 1994. Její repertoár zahrnuje různé podoby rock’n’rollu od hillbilly po tvrdší rockabilly; vedle převzatých skladeb hraje také vlastní tvorbu. Reportáž ATEMPO.sk z koncertu v Dunajské Středě v únoru 2016 potvrzuje aktivní koncertní činnost a uvádí tehdejší sestavu László „Laca“ Takács (zpěv, kontrabas), Péter „Pepax“ Szabó (zpěv, kytara) a Tibor „Teddy“ Vass (bicí). PunkGen uvádí Rockin rockcats v sobotním programu Punk Islandu IV v červenci 2005; tento archivní záznam je programovou stopou, nikoli samostatným důkazem odehraného vystoupení. Diskografie zahrnuje alba A rock'n'rollnak mindig menni kell! (2000), Cats Boogie (2007) a Black & Wild (2014).",
   "rok-od": 1994,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2000,
+      "nazev": "A rock'n'rollnak mindig menni kell!",
+      "nosic": "album"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Cats Boogie",
+      "nosic": "album"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Black & Wild",
+      "nosic": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
@@ -47,6 +63,24 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Program Punk Islandu IV v Dobrohošti 22.–23. 7. 2005 uvádí Rockin rockcats v sobotním programu; jde o archivní programovou stopu."
+    },
+    {
+      "title": "Rockin’ RockCats – historie a diskografie",
+      "publisher": "Turai Hírlap",
+      "url": "https://epa.oszk.hu/04400/04428/00257/pdf/EPA04428_turai_hirlap_2017_06.pdf#page=15",
+      "accessed_at": "2026-12-13",
+      "type": "local_press_band_profile",
+      "notes": "Uvádí vznik v Hatvanu v roce 1994, rockabilly žánr, alba A rock'n'rollnak mindig menni kell! (2000), Cats Boogie (2007) a Black & Wild (2014), členy a historii kapely.",
+      "id": "S4"
+    },
+    {
+      "title": "A rock'n'rollnak mindig menni kell! – album",
+      "publisher": "Songbook.hu",
+      "url": "https://songbook.hu/album/2607/a-rock-n-rollnak-mindig-menni-kell",
+      "accessed_at": "2026-12-13",
+      "type": "album_catalog",
+      "notes": "Dokládá album z roku 2000, rockabilly styl a část sestavy.",
+      "id": "S5"
     }
   ],
   "field_verification": {
@@ -70,12 +104,19 @@
       ]
     },
     "/genres/0": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
     },
     "/genres/1": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
     },
     "/country": {
       "verified": true,
@@ -116,7 +157,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -142,15 +185,20 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/sources/0": {
@@ -247,6 +295,146 @@
     },
     "/sources/2/notes": {
       "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": false,
       "source_ids": []
     }
   }
