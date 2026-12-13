@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Prahy, která propojuje melodický a energický punk rock se zvukem skotských dud. Definitivní sestava se ustálila v roce 2011; mezi uváděné členy patří Marek Bláha (kytara, zpěv), Michal Straka (dudy, zpěv), Marek Vít (baskytara) a Lukáš Let (bicí). Kapela vydala album Dobrý den, těší mě... (2012) a EP Zase sme tady (2014), později další singly a nahrávky.",
+  "description": "Česká punkrocková kapela z Prahy, která propojuje melodický a energický punk rock se zvukem skotských dud. Definitivní sestava se ustálila v roce 2011; mezi uváděné členy patří Marek Bláha (kytara, zpěv), Michal Straka (dudy, zpěv), Marek Vít (baskytara) a Lukáš Let (bicí). Kapela vydala album Dobrý den, těší mě... (2012) a EP Zase sme tady (2014), později další singly a nahrávky. Kapela/interpret je uveden v line-upu Punkplugged Acoustic Festu 2025 (13.–14. 6. 2025, Újezd u Přelouče).",
   "rok-od": 2011,
   "rok-do": null,
   "prvni koncert": null,
@@ -50,6 +50,15 @@
       "notes": "Uvádí vznik/ustálení sestavy v roce 2011, členy, demo, EP a album Dobrý den, těší mě... (2012).",
       "accessed_at": "2026-12-13",
       "type": "band_profile_or_biography"
+    },
+    {
+      "id": "S3",
+      "title": "Punkplugged Acoustic Fest 2025 – kompletní line-up",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/punkplugged-acoustic-fest-2025",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Finální festivalový archiv uvádí účast Curlies na Punkplugged Acoustic Festu 13.–14. 6. 2025 v Újezdě u Přelouče."
     }
   ],
   "field_verification": {
@@ -148,7 +157,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -253,7 +263,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -366,6 +377,54 @@
       "source_ids": [
         "S1",
         "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
