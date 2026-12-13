@@ -1,20 +1,26 @@
 {
   "id": "b000528V",
   "name": "!V.V.Ú.",
-  "genres": [],
+  "genres": [
+    "punk",
+    "punk and roll",
+    "ska",
+    "reggae",
+    "hardcore punk"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Pardubice",
   "urls": {
-    "web": null,
-    "bandzone": null,
+    "web": "https://www.veveucka.cz/",
+    "bandzone": "https://bandzone.cz/vvuofficial",
     "facebook": null,
     "spotify": null
   },
-  "description": "Interpret uvedený mezi účinkujícími Staré pušky festivalu 2024 na Hlučínské Štěrkovně. Země původu je převzata z označení v ticketingové stránce; město, žánr, sestava a diskografie nejsou z použitých pramenů ověřeny.",
-  "rok-od": null,
+  "description": "Česká punková kapela z Pardubic, založená na podzim 2019 po odchodu zpěváka Štěpána „Štěpánkáče“ Málka z N.V.Ú. Jde o samostatnou kapelu, nikoli o přejmenování N.V.Ú. Její první repertoár tvořily vybrané skladby N.V.Ú., později přidala vlastní tvorbu. Oficiální web charakterizuje její styl jako melodický punk and roll s prvky ska a reggae i ostřejší hardcore punk. Sestava podle aktuálního oficiálního webu: Štěpán Málek (hlavní zpěv), Liko (baskytara, zpěv), Lukáš „Sandy“ Sandhaus (kytara), Ondřej „Krtek“ Stronček (kytara, zpěv), Jiří „Jyřýček“ Franc (bicí, zpěv) a František „Fanda“ Havránek (alternující kytara). Původní bubeník Ota odešel v říjnu 2021 a nahradil jej Jiří Franc. Kapela vystupuje samostatně na festivalech a klubových koncertech; na Krasfestu 2026 hrála 5. 9. od 22:45 do 23:45.",
+  "rok-od": 2019,
   "rok-do": null,
   "prvni koncert": null,
-  "email": null,
+  "email": "VVU.ORIGINAL@GMAIL.COM",
   "url_logo": null,
   "diskografie": [],
   "sources": [
@@ -35,6 +41,42 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Program Bratislava 18. 12. 2026 uvádí !V.V.Ú. jako účinkující."
+    },
+    {
+      "id": "S4",
+      "title": "!V.V.Ú. – oficiální historie, styl a sestava",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/o_kapele",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_biography",
+      "notes": "Uvádí vznik na podzim 2019 po odchodu Štěpána Málka z N.V.Ú., odchod bubeníka Oty v říjnu 2021, příchod Jiřího France, vývoj repertoáru, žánry a současnou sestavu Štěpán Málek, Liko, Sandy, Krtek, Jiří Franc a František Havránek."
+    },
+    {
+      "id": "S5",
+      "title": "!V.V.Ú. – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/vvuofficial?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Uvádí Pardubice, punk-punk, členy a obsazení; potvrzuje, že Štěpán Málek pokračuje v samostatné skupině !V.V.Ú."
+    },
+    {
+      "id": "S6",
+      "title": "Krasfest 2026 – oficiální program",
+      "publisher": "Krasfest",
+      "url": "https://www.krasfest.cz/program",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_program",
+      "notes": "Uvádí !V.V.Ú. dne 5. 9. 2026 v programu od 22:45 do 23:45; N.V.Ú. v programu není."
+    },
+    {
+      "id": "S7",
+      "title": "Krasfest 2026 – festivalový archiv",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/en/krasfest-2026",
+      "accessed_at": "2026-12-13",
+      "type": "festival_event_listing",
+      "notes": "Archiv Festivaly.eu chybně uvádí N.V.Ú. namísto !V.V.Ú.; rozpor je vyřešen podle oficiálního programu pořadatele a Bandzone."
     }
   ],
   "field_verification": {
@@ -45,36 +87,48 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5"
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S4",
+        "S5"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -87,13 +141,17 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2",
-        "S3"
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -104,8 +162,10 @@
       "source_ids": []
     },
     "/email": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     },
     "/url_logo": {
       "verified": false,
@@ -118,8 +178,35 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
     },
     "/sources/0/id": {
       "verified": true,
@@ -146,6 +233,166 @@
       "source_ids": []
     },
     "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
       "verified": true,
       "source_ids": []
     }
