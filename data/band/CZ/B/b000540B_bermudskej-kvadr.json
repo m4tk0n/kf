@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punková kapela z Velkého Meziříčí, založená v roce 2009. Punk.cz uvádí původní zakládající členy Kamila (kytara) a Mazla (baskytara, zpěv), později se připojil bubeník Malda a kytarista Ondřejous. Kapela byla vedena jako aktivní v době vzniku profilu Punk.cz; novější stav činnosti je nutné ověřovat samostatně.",
+  "description": "Česká punková kapela z Velkého Meziříčí, založená v roce 2009. Punk.cz uvádí původní zakládající členy Kamila (kytara) a Mazla (baskytara, zpěv), později se připojil bubeník Malda a kytarista Ondřejous. Kapela byla vedena jako aktivní v době vzniku profilu Punk.cz; novější stav činnosti je nutné ověřovat samostatně. Kapela vystoupila v pátek 18. 7. 2025 na festivalu Bez Šance Fest XI. v Hospůdce U Pavla v Polici nad Metují.",
   "rok-od": 2009,
   "rok-do": null,
   "prvni koncert": null,
@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_profile",
       "notes": "Profil potvrzuje českou punkovou kapelu z Velkého Meziříčí, vznik v roce 2009 a koncertní aktivitu; uvádí také archivní vystoupení v letech 2018, 2019 a 2024."
+    },
+    {
+      "id": "S4",
+      "title": "Bez Šance Fest XI. – kompletní line-up a rozpis po dnech",
+      "publisher": "SMS Ticket",
+      "url": "https://www.smsticket.cz/vstupenky/51843-bez-sance-fest-xi-hospudka-u-pavla-police-nad-metuji",
+      "accessed_at": "2026-12-13",
+      "type": "official_ticketing_event_listing",
+      "notes": "Potvrzuje účast kapely Bermudskej kvádr v pátečním programu festivalu 18. 7. 2025 v Hospůdce U Pavla, Police nad Metují."
     }
   ],
   "field_verification": {
@@ -105,7 +114,8 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -142,7 +152,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0/id": {
@@ -172,6 +183,54 @@
     "/sources/0/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
     }
   }
 }
