@@ -1,0 +1,153 @@
+{
+  "id": "b001014P",
+  "name": "Prasákův Gauč",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Kolín",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/prasakuvgauc",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Kolínská punkrocková kapela založená v říjnu 2013. Její účast na koncertě !V.V.Ú. v Hradci Králové v červnu 2025 uvádí oficiální koncertní archiv !V.V.Ú.; profil Bandzone popisuje její vznik, sestavu a tvorbu.",
+  "rok-od": 2013,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "!V.V.Ú. – odehrané akce",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/odehrane_akce",
+      "accessed_at": "2026-12-13",
+      "type": "official_concert_archive",
+      "notes": "Oficiální archiv !V.V.Ú. uvádí účinkující na koncertech v letech 2019–2026, včetně společných vystoupení s Wosa, Prasákovým gaučem, Riot Chaos, Rizikovým pracovištěm, Myšlenkovým pochodem a Skassa Punka."
+    },
+    {
+      "id": "S2",
+      "title": "Prasákův Gauč – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/prasakuvgauc",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí Kolín, punkrockové zaměření a vznik v říjnu 2013."
+    },
+    {
+      "id": "S3",
+      "title": "Prasákův Gauč – profil kapely",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=9672",
+      "accessed_at": "2026-12-13",
+      "type": "band_directory",
+      "notes": "Potvrzuje punkrockové zařazení a Kolín."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
