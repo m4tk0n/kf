@@ -1,0 +1,174 @@
+{
+  "id": "e000680N",
+  "name": "N.V.Ú. / Tleskač / Volant – Kulturní dům Městec Králové",
+  "datum_od": "2010-01-30",
+  "datum_do": "2010-01-30",
+  "country": "CZ",
+  "city": "Městec Králové",
+  "venue_id": "v000279K",
+  "tour_id": null,
+  "band_ids": [
+    "b000134N",
+    "b001257T",
+    "b000360V"
+  ],
+  "time_start": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Volant – koncertní archiv 2010",
+      "publisher": "Volant",
+      "url": "https://www.volant.cz/konc_main.php?year=2010",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Volantu uvádí 30. 1. 2010 v Městci Králové – kulturní dům, společný koncert s N.V.Ú. a Tleskačem; Volant potvrzuje vlastní účast."
+    },
+    {
+      "id": "S2",
+      "title": "Kulturní dům – oficiální profil místa",
+      "publisher": "Město Městec Králové",
+      "url": "https://www.mesteckralove.cz/zivot-ve-meste/kultura/kulturni-dum/",
+      "accessed_at": "2026-12-13",
+      "type": "official_municipal_venue_profile",
+      "notes": "Oficiální web města identifikuje jediný městský kulturní dům jako Kulturní dům Na Staré poště na Palackého 117."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-01-30",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum uvedené v oficiálním koncertním archivu Volantu."
+    }
+  ],
+  "notes": "Společný koncert N.V.Ú., Tleskače a Volantu v Kulturním domě v Městci Králové. Čas začátku ani pořadí vystoupení nejsou v použitých zdrojích uvedeny.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/time_start": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
