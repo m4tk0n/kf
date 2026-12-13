@@ -1,0 +1,269 @@
+{
+  "id": "b001182A",
+  "name": "Analohg",
+  "country": "DE",
+  "city": null,
+  "genres": [
+    "Deutschpunk",
+    "punk rock"
+  ],
+  "rok_od": null,
+  "prvni_koncert": null,
+  "rok_do": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Německá melodická Deutschpunková kapela Analohg. Katalog nahrávek ji řadí do německé punkové scény a dokládá alba Hallo wir sind's (2000), Ihr habt es so gewollt (2002) a Nichts als Fragen (2007); v roce 2005 vydala společný split LP Vitalienbrüder s kapelou Hausvabot. V roce 2003 absolvovala turné po Německu, Rakousku a Česku společně s Mururoa Attäck a Suffrakete Punkhorst. Dobový program Punk Islandu IV ji uvádí pod grafickou variantou názvu „AnalOGH“ a s označením (D) v sobotu 23. 7. 2005. Město původu, rok vzniku a sestava zatím nejsou spolehlivě ověřeny.",
+  "diskografie": [
+    {
+      "title": "Hallo wir sind's",
+      "year": 2000,
+      "type": "album"
+    },
+    {
+      "title": "Ihr habt es so gewollt",
+      "year": 2002,
+      "type": "album"
+    },
+    {
+      "title": "Vitalienbrüder",
+      "year": 2005,
+      "type": "split"
+    },
+    {
+      "title": "Nichts als Fragen",
+      "year": 2007,
+      "type": "album"
+    }
+  ],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ANALOHG – katalog nahrávek",
+      "publisher": "Punk-shop.com",
+      "url": "https://punk-shop.com/?lang=Englisch&p=2&rubrik=CD+LP+DVD&sparte=Punk+%26+Hc+Germany",
+      "accessed_at": "2026-12-13",
+      "type": "record_catalog",
+      "notes": "Katalog označuje ANALOHG jako německou Deutschpunkovou kapelu a eviduje alba Hallo wir sind's (2000), Ihr habt es so gewollt (2002) a Nichts als Fragen (2007), včetně souvisejících nahrávek."
+    },
+    {
+      "id": "S2",
+      "title": "Hausvabot / Analohg – Vitalienbrüder",
+      "publisher": "Musik-Sammler",
+      "url": "https://www.musik-sammler.de/release/hausvabot-analohg-vitalienbr%C3%BCder-split-lp-524695/",
+      "accessed_at": "2026-12-13",
+      "type": "split_release",
+      "notes": "Dokládá split LP Vitalienbrüder (2005), německou zemi vydání a skladby kapely Analohg."
+    },
+    {
+      "id": "S3",
+      "title": "Mururoa Attäck – historie a turné s Analohg",
+      "publisher": "Monteparadiso",
+      "url": "https://www.monteparadiso.hr/hr/mururoa-attack_sentence_nailed-in",
+      "accessed_at": "2026-12-13",
+      "type": "tour_history",
+      "notes": "Uvádí, že Analohg absolvovali v roce 2003 turné po Německu, Rakousku a Česku společně s Mururoa Attäck a Suffrakete Punkhorst."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island – 2005 festival programme",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=525",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program uvádí AnalOGH (D) v sobotním line-upu Punk Islandu 23. 7. 2005 v Dobrohošti."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok_od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni_koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/year": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/year": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
