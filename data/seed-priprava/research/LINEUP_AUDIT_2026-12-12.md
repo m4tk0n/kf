@@ -1005,3 +1005,11 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 - `e000693Z`: Znouzectnost + N.V.Ú., Divadelní klub Polička, 10. 3. 2023, 20:30. Dva účinkující propojeni, venue `v000267D` doplněno o koncertní referenci.
 - `e000694Z`: Znouzectnost + N.V.Ú., Melodka Brno, 7. 4. 2023, 20:00. Dva účinkující propojeni, venue `v000136M` doplněno o koncertní referenci.
 - `e000695K`: Konflikt + N.V.Ú. + Hrubý domácí produkt, Cross Club Praha, 6. 10. 2023. Vytvořen profil venue `v000280C` a propojeny všechny tři existující profily účinkujících.
+
+
+### Slánský festival Valník 2024 – kompletní dvoudenní line-up
+- `e000696S` Slánský rockový open air festival Valník 2024 (No. 25), Letní kino Slaný, 16.–17. 8. 2024. Vytvořen event s kompletním archivním line-upem 30 účinkujících.
+- Nově vytvořeny profily Mňága a Žďorp (`b001296M`), Pokáč (`b001297P`), Covers for Lovers (`b001298C`), Wotazník (`b001299W`) a Rozkvěty (`b001300R`). Všech pět profilů je zařazeno do indexů.
+- Všech 25 již existujících profilů účinkujících bylo doplněno o odkaz na festival; event obsahuje 30 `band_ids` s odpovídajícím `field_verification`.
+- Vytvořen profil venue Letní kino Slaný (`v000281L`) s adresou Politických vězňů 1493/9, Slaný.
+- Krucipüsk se objevuje v některých předběžných pozvánkách, ale archiv Darkzin jej označuje jako odpadlou kapelu; není proto v line-upu 30 skutečně uváděných účinkujících. Přesný čas setu N.V.Ú. nebyl v ověřených zdrojích nalezen.
