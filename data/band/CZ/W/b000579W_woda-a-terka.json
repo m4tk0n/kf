@@ -1,0 +1,151 @@
+{
+  "id": "b000579W",
+  "name": "Wóďa a Terka",
+  "genres": [
+    "alternative folk",
+    "folk punk",
+    "acoustic"
+  ],
+  "country": "CZ",
+  "city": "Praha",
+  "urls": {
+    "web": "https://letsbusk.cz/art/woda-a-terka/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "České hudební duo Wóďa a Terka spojuje písničkáře Wóďu, autora písní na pomezí alternativního folku a punku, a houslistku Terezu Stejskalovou. Duo nabízí intimnější akustickou podobu Wóďovy tvorby; Wóďa dříve vystupoval sólově a později s kapelou, se kterou vydal EP Zhasnem. Přesný rok vzniku dua a jeho vlastní diskografie nejsou zatím doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wóďa a Terka – profil dua",
+      "publisher": "Keltská noc",
+      "url": "https://www.keltskanoc.cz/kapely/woda-a-terka",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_profile",
+      "notes": "Uvádí členy dua, hudební styl, návaznost na Wóďovu sólovou tvorbu a EP Zhasnem vydané s kapelou."
+    },
+    {
+      "id": "S2",
+      "title": "Keltská noc 2026 – oficiální program",
+      "publisher": "Keltská noc",
+      "url": "https://www.keltskanoc.cz/program-keltska-noc/program-festivalu-keltska-noc-2026",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_program",
+      "notes": "Uvádí duo Wóďa a Terka v programu 13. 8. 2026."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
