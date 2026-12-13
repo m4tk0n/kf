@@ -1,0 +1,131 @@
+{
+  "id": "b000968A",
+  "name": "Abruptly Dissection",
+  "genres": [
+    "grind"
+  ],
+  "country": "CZ",
+  "city": "Vysoké Mýto",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká grindová kapela z Vysokého Mýta. Dobový koncertní report dokládá její premiérové vystoupení 3. 5. 2003 a další vystoupení na Kravál festu No. 3 dne 8. 8. 2003.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Abruptly Dissection, Liquid Pus, Inkogruence – koncertní report",
+      "publisher": "Czechcore",
+      "url": "https://www.czechcore.cz/Abruptly-Dissection-Liquid-Pus-Inkogruence-BY-XsinnerX-P1077450.html",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_concert_report",
+      "notes": "Report z 3. 5. 2003 popisuje premiérové vystoupení nové grindové kapely Abruptly Dissection z Vysokého Mýta v hospodě U Brežněva. Potvrzuje název, město původu a grindový žánr."
+    },
+    {
+      "id": "S2",
+      "title": "Report z třetího Kunčického Kraválu",
+      "publisher": "Němá barikáda / Czechcore",
+      "url": "https://nemabarikada.czechcore.cz/archiv3.html",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_event_report",
+      "notes": "Dobový report výslovně uvádí Abruptly Dissection mezi 11 kapelami, které skutečně vystoupily na Kravál festu No. 3 dne 8. 8. 2003."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
