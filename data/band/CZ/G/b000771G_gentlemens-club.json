@@ -1,0 +1,173 @@
+{
+  "id": "b000771G",
+  "name": "Gentlemen's Club",
+  "genres": [
+    "ska",
+    "reggae",
+    "soul",
+    "rocksteady",
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Hranice",
+  "urls": {
+    "web": "https://www.gentlemeni.com/",
+    "bandzone": "https://bandzone.cz/gentlemensclub",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká ska kapela z Hranic, založená v roce 2003. Sama se označuje jako ska úderka; vedle ska čerpá z reggae, soulu, rocksteady a punku. Její domovskou základnou je studio Motoshine v Hranicích. Český rozhlas v roce 2026 potvrzuje vznik v roce 2003 a uvádí koncertní aktivitu v Česku i zahraničí. Na festivalu Detonator 7 ve Frýdku-Místku vystoupila 1. července 2006.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Gentlemen's Club – oficiální web",
+      "publisher": "Gentlemen's Club",
+      "url": "https://www.gentlemeni.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Oficiální web uvádí vznik v roce 2003, domovskou základnu v Hranicích a stylové vlivy ska, reggae, soul, rocksteady a punk."
+    },
+    {
+      "id": "S2",
+      "title": "Gentlemen’s Club – rozhovor a profil",
+      "publisher": "Český rozhlas Ostrava",
+      "url": "https://ostrava.rozhlas.cz/gentlemens-club-harendu-live-vzala-utokem-ska-uderka-z-hranic-9608693",
+      "accessed_at": "2026-12-13",
+      "type": "radio_band_profile",
+      "notes": "Článek z 2. 4. 2026 potvrzuje původ v Hranicích, vznik 2003 a žánrové zaměření."
+    },
+    {
+      "id": "S3",
+      "title": "Detonator 7 – dobový festivalový plakát",
+      "publisher": "Město Frýdek-Místek",
+      "url": "https://www.frydekmistek.cz/wp-content/uploads/2022/05/1-6-2006.pdf#page=15",
+      "accessed_at": "2026-12-13",
+      "type": "festival_poster",
+      "notes": "Rozpis sobotního programu 1. 7. 2006 uvádí Gentlemen's Club."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
