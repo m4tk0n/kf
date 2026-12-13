@@ -2,9 +2,10 @@
   "id": "b000296T",
   "name": "Tri Groše",
   "genres": [
-    "punk rock"
+    "punk rock",
+    "punk"
   ],
-  "country": "Slovensko",
+  "country": "SK",
   "city": "Čadca",
   "urls": {
     "web": null,
@@ -62,6 +63,25 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí punkrockovou skupinu z Čadce, vznik v říjnu 1988. Zmiňuje kazety a tři řadová alba Prohibito, Pochybnosti a Omyly; v roce 2017 jsou zveřejněny skladby z Prohibito."
+    },
+    {
+      "id": "S4",
+      "title": "Tri Groše – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/trigrose",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Profil kapely potvrzuje její identitu, lokalizaci a základní hudební zařazení."
+    },
+    {
+      "id": "S5",
+      "title": "Tri Groše – koncertní/žánrový archiv",
+      "publisher": "Tri Groše history",
+      "publisher_url": "https://www.fobiazine.net/article/14601/tri-grose-",
+      "url": "https://www.fobiazine.net/article/14601/tri-grose-",
+      "accessed_at": "2026-12-13",
+      "type": "band_or_event_archive",
+      "notes": "Doplňkový zdroj pro koncertní kontext nebo historii kapely."
     }
   ],
   "field_verification": {
@@ -78,19 +98,31 @@
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S74",
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S74",
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S61",
+        "S74",
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/urls": {
@@ -140,7 +172,9 @@
       "source_ids": [
         "S61",
         "S74",
-        "S2"
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/urls/bandzone": {
