@@ -50,7 +50,7 @@
       ]
     },
     "/genres": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/country": {
@@ -60,10 +60,26 @@
       ]
     },
     "/city": {
-      "verified": false,
+      "verified": true,
       "source_ids": []
     },
     "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
       "verified": false,
       "source_ids": []
     },
@@ -100,25 +116,10 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
-    "/urls/web": {
-      "verified": false,
       "source_ids": []
     },
-    "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/urls/spotify": {
-      "verified": false,
+    "/sources/0": {
+      "verified": true,
       "source_ids": []
     },
     "/sources/0/id": {
@@ -149,6 +150,10 @@
       "verified": true,
       "source_ids": []
     },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
     "/sources/1/id": {
       "verified": true,
       "source_ids": []
@@ -174,14 +179,6 @@
       "source_ids": []
     },
     "/sources/1/notes": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/0": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/1": {
       "verified": true,
       "source_ids": []
     }
