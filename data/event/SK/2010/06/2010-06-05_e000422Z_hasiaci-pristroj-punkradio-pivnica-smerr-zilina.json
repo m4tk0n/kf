@@ -7,7 +7,9 @@
   "city": "Žilina",
   "venue_id": null,
   "band_ids": [
-    "b000164H"
+    "b000164H",
+    "b000326P",
+    "b000368P"
   ],
   "tour_id": null,
   "sources": [
@@ -18,7 +20,7 @@
       "url": "https://punkgen.sk/koncerty.php?year=2010",
       "accessed_at": "2026-12-12",
       "type": "concert_archive",
-      "notes": "Ročníkový přehled uvádí tuto akci, datum, místo a program; kalendářní položka sama o sobě nepotvrzuje uskutečnění akce."
+      "notes": "Ročníkový přehled uvádí tuto akci, datum, místo a program; kalendářní položka sama o sobě nepotvrzuje uskutečnění akce. Doplněny všechny další ověřené účinkující: Punkrádio; u koncertu v Žilině také Pivnica; u Alkohol párty také Vlastný názor a ABBA."
     }
   ],
   "date_claims": [
@@ -71,7 +73,7 @@
       "source_ids": []
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
         "S1"
       ]
