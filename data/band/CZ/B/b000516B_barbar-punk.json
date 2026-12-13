@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punk-folková kapela z Brna, založená 2. 11. 2007 Horstem (Horset) a Mamutem. Její zvuk kombinuje punkrock s irskou píšťalou, dudami, mandolínou a středověkými motivy; členové vystupují v barbarských kostýmech. První koncert odehrála 19. 9. 2009 na Barbarfestu. Historické zdroje uvádějí členy Horset (zpěv, píšťala), Mamut (kytara), Navrtal (baskytara) a Piramida (bicí); sestava se v průběhu let měnila. Vydala demo Juch! (2009), album Vždycky budeme někomu vadit (2010/2011) a Barbaři táhnou do světa! (2019). Dne 23. 5. 2026 vystoupila v Dobré Místo Újezdec společně s druhou kapelou programu N.V.Ú. / Barbar Punk. Oficiální koncertní archiv kapely dále uvádí její program pro rok 2026: Keltské úterý v pražském Vagónu (5. 5.), Beltine na zámku Ptení (8. 5.), koncert s N.V.Ú. v Dobré Místo Újezdec (23. 5.), Nejlepší Punkovej Fest v Ptení (12.–13. 6.), Tam a zase zpátky v Ptení (19. 6.), Keltskou noc v Plumlově (16. 7.), Krásnoleské zámecké slavnosti (17. 7.), Lughnasad u Brna (7.–8. 8.), Barbar Fest (20.–23. 8.) a Samhain v Ptení (23.–24. 10.); archivní plánované termíny samy o sobě nedokládají odehrání jednotlivých koncertů.",
+  "description": "Česká punk-folková kapela z Brna, založená 2. 11. 2007 Horstem (Horset) a Mamutem. Její zvuk kombinuje punkrock s irskou píšťalou, dudami, mandolínou a středověkými motivy; členové vystupují v barbarských kostýmech. První koncert odehrála 19. 9. 2009 na Barbarfestu. Historické zdroje uvádějí členy Horset (zpěv, píšťala), Mamut (kytara), Navrtal (baskytara) a Piramida (bicí); sestava se v průběhu let měnila. Vydala demo Juch! (2009), album Vždycky budeme někomu vadit (2010/2011) a Barbaři táhnou do světa! (2019). Dne 23. 5. 2026 vystoupila v Dobré Místo Újezdec společně s druhou kapelou programu N.V.Ú. / Barbar Punk. Oficiální koncertní archiv kapely dále uvádí její program pro rok 2026: Keltské úterý v pražském Vagónu (5. 5.), Beltine na zámku Ptení (8. 5.), koncert s N.V.Ú. v Dobré Místo Újezdec (23. 5.), Nejlepší Punkovej Fest v Ptení (12.–13. 6.), Tam a zase zpátky v Ptení (19. 6.), Keltskou noc v Plumlově (16. 7.), Krásnoleské zámecké slavnosti (17. 7.), Lughnasad u Brna (7.–8. 8.), Barbar Fest (20.–23. 8.) a Samhain v Ptení (23.–24. 10.); archivní plánované termíny samy o sobě nedokládají odehrání jednotlivých koncertů. Vystoupil(a) na Nejlepším PUNKOVÉM FESTU 2022 ve VZA Bunkru dne 10. 6. 2022, 20:10.",
   "rok-od": 2007,
   "rok-do": null,
   "prvni koncert": "2009-09-19",
@@ -117,6 +117,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní archiv obsahuje plánované termíny kapely pro rok 2026, včetně společného koncertu s N.V.Ú. 23. 5. 2026 v Dobré Místo Újezdec. Seznam je archivem oznámených koncertů, nikoli potvrzením jejich odehrání."
+    },
+    {
+      "id": "S10",
+      "title": "Nejlepší PUNKOVEJ FEST 2022 (vol. 2) – program",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/nejlepsi-punkovej-fest-2022-vol-2-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Program festivalu potvrzuje účast Barbar Punk dne 10. 6. 2022, 20:10 ve VZA Bunkru, Mokrá-Horákov."
     }
   ],
   "field_verification": {
@@ -245,7 +254,8 @@
         "S4",
         "S5",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     },
     "/rok-od": {
@@ -432,7 +442,8 @@
         "S6",
         "S7",
         "S8",
-        "S9"
+        "S9",
+        "S10"
       ]
     },
     "/sources/0": {
@@ -993,6 +1004,54 @@
       "verified": true,
       "source_ids": [
         "S9"
+      ]
+    },
+    "/sources/9": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/id": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/title": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/url": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/type": {
+      "verified": true,
+      "source_ids": [
+        "S10"
+      ]
+    },
+    "/sources/9/notes": {
+      "verified": true,
+      "source_ids": [
+        "S10"
       ]
     }
   }
