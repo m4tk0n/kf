@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punkrocková kapela založená 8. 3. 2016 po odchodu Lumpa-Čupeho ze Zóny A. Podle oficiálního webu hraje punk rock inspirovaný obdobím 1975–1977. Uvedená sestava: Lump-Čupe (basa; ex-Krach, ex-Lord Alex, ex-Zóna A), Roman K (kytara a zpěv; Lord Alex, ex-Heretix) a Mikko (bicí; ex-Barbus, ex-Lord Alex, ex-Zóna A, ex-Heretix). Web uvádí tři alba vydaná v letech 2017, 2020 a 2023, jejich přesné názvy však v textovém obsahu stránky nejsou uvedeny. Jde o současnou kapelu, nikoli o historickou formaci z první poloviny 80. let.",
+  "description": "Bratislavská punkrocková kapela založená 8. 3. 2016 po odchodu Lumpa-Čupeho ze Zóny A. Podle oficiálního webu hraje punk rock inspirovaný obdobím 1975–1977. Uvedená sestava: Lump-Čupe (basa; ex-Krach, ex-Lord Alex, ex-Zóna A), Roman K (kytara a zpěv; Lord Alex, ex-Heretix) a Mikko (bicí; ex-Barbus, ex-Lord Alex, ex-Zóna A, ex-Heretix). Web uvádí tři alba vydaná v letech 2017, 2020 a 2023, jejich přesné názvy však v textovém obsahu stránky nejsou uvedeny. Jde o současnou kapelu, nikoli o historickou formaci z první poloviny 80. let. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 2016,
   "rok-do": null,
   "prvni koncert": null,
@@ -28,6 +28,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_website",
       "notes": "Oficiální web uvádí založení 8. 3. 2016, žánrové vymezení punk rock 75–77, sestavu Lump-Čupe (basa), Roman K (kytara/zpěv), Mikko (bicí) a tři alba z let 2017, 2020 a 2023. Nejde o kapelu z 80. let."
+    },
+    {
+      "id": "S2",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Bratislavské dievčatá na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -84,7 +93,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -118,7 +128,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources/0/id": {
@@ -148,6 +159,54 @@
     "/sources/0/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
   }
 }
