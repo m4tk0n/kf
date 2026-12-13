@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Havlíčkobrodská hardcore-crossoverová skupina založená v březnu 1988 Petrem „Hrabošem“ Hrabalikem, Jiřím „Marthou“ Dvořákem a Josefem „Jouzou“ Bártou. Na podzim 1989 vystoupila na festivalu Punkeden na pražském Žofíně. Kapela sama se nehlásila k punku jako žánrové identitě; její hudba vycházela z hardcore, punku a undergroundu a bývala označována jako pub-core. Mezi další členy a spolupracovníky patřili Tomáš „Ceemek“ Hájek a hostující hráči na dechové a smyčcové nástroje.",
+  "description": "Havlíčkobrodská hardcore-crossoverová skupina založená v březnu 1988 Petrem „Hrabošem“ Hrabalikem, Jiřím „Marthou“ Dvořákem a Josefem „Jouzou“ Bártou. Na podzim 1989 vystoupila na festivalu Punkeden na pražském Žofíně. Kapela sama se nehlásila k punku jako žánrové identitě; její hudba vycházela z hardcore, punku a undergroundu a bývala označována jako pub-core. Mezi další členy a spolupracovníky patřili Tomáš „Ceemek“ Hájek a hostující hráči na dechové a smyčcové nástroje. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -88,6 +88,15 @@
       "accessed_at": "2026-12-09",
       "type": "music_encyclopedia",
       "notes": "Uvádí sestavu a účast na Punkedenu; cituje dobovou recenzi a vyjádření kapely, že se nehlásila k punku."
+    },
+    {
+      "id": "S4",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_reference",
+      "notes": "Archiv festivalu potvrzuje účast Našrot na Valníku ve Slaném 16.–17. 8. 2024."
     }
   ],
   "field_verification": {
@@ -152,7 +161,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -192,7 +202,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/diskografie/0/rok": {
@@ -385,6 +396,54 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
