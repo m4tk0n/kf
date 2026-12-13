@@ -1,0 +1,133 @@
+{
+  "id": "b001035K",
+  "name": "Kapitán",
+  "genres": [
+    "punk"
+  ],
+  "country": "SK",
+  "city": "Čierne pri Čadci",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenský sólový punkový projekt Juraje Plichtíka zvaného Kysucký kapitán, který začal jako one-man band v roce 2013. Včelín Music Bar uvádí účinkujícího Kapitána na koncertě se Stopif a Samotou v Martině 4. 11. 2023; shodu identity je nutné považovat za pravděpodobnou, nikoli definitivní.",
+  "rok-od": 2013,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kohout plaší smrt – Stopif + Samota + Kapitán",
+      "publisher": "Včelín Music Bar",
+      "url": "https://vcelinmusicbar.sk/odohrane",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Kapitána jako účinkujícího se Stopif a Samotou v Martině 4. 11. 2023."
+    },
+    {
+      "id": "S2",
+      "title": "Kapitán – Čierne pri Čadci",
+      "publisher": "Databáza punku",
+      "url": "https://www.databazapunku.sk/kapela/kapitan/",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Popisuje one-man punkový projekt Juraje Plichtíka, aktivní od roku 2013."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
