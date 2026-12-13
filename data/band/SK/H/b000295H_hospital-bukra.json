@@ -13,13 +13,51 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská kapela Hospital Bukra z Leopoldova, hrající punk a hard rock. Bandzone uvádí vydané CD a nahrávky z let 2008 a 2014. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem.",
-  "rok-od": null,
+  "description": "Slovenská punkrocková až punk-hardrocková kapela z Leopoldova. Její vznik se podle kapelní biografie klade přibližně do roku 1995; přesný rok si členové nejsou jisti. Po několika personálních změnách a návratech bývalých členů se ustálila čtyřčlenná sestava. Po koncertování v Leopoldově a okolí nahrála na jaře 2004 demo Zatááál!!!. V roce 2006 vydala album Hospitalizácia; její skladby se objevily také na kompilaci Slovak Underground Punx Attack! Vol. 2 (2006). V roce 2007 vystoupila na Punk Island vol. 6 v Dobrohošti. Bandzone eviduje také nahrávky z alba Polopate (2014).",
+  "rok-od": "cca 1995",
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "title": "Zatááál!!!",
+      "year": "2004",
+      "type": "demo",
+      "notes": "První demo; kapelní biografie uvádí nahrání na jaře 2004.",
+      "source_ids": [
+        "S6"
+      ]
+    },
+    {
+      "title": "Hospitalizácia",
+      "year": "2006",
+      "type": "album",
+      "notes": "Album vydané v roce 2006.",
+      "source_ids": [
+        "S7",
+        "S8"
+      ]
+    },
+    {
+      "title": "Slovak Underground Punx Attack! Vol. 2",
+      "year": "2006",
+      "type": "compilation",
+      "notes": "Kompilace Hirax Records, katalogové číslo HRX 041; obsahuje skladbu Stará pani od Hospital Bukra.",
+      "source_ids": [
+        "S9"
+      ]
+    },
+    {
+      "title": "Polopate",
+      "year": "2014",
+      "type": "album",
+      "notes": "Bandzone uvádí skladby Motorová, O zdraví, Trpaslík a Parlamente s označením POLOPATE (2014).",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
   "sources": [
     {
       "id": "S61",
@@ -65,6 +103,51 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu 20.–21. 7. 2007 v Dobrohošti uvádí Hospital Bukra mezi účinkujícími."
+    },
+    {
+      "id": "S5",
+      "title": "Hospital Bukra – Databáza slovenského punku",
+      "publisher": "Databáza slovenského punku",
+      "url": "https://www.databazapunku.sk/nekontaktovane-kapely/",
+      "accessed_at": "2026-12-13",
+      "type": "punk_database",
+      "notes": "Databáze uvádí Hospital Bukra jako kapelu z Leopoldova."
+    },
+    {
+      "id": "S6",
+      "title": "Hospital Bukra – biografie a diskografie",
+      "publisher": "Babysharks",
+      "url": "https://babysharks.app/artists/hospital-bukra",
+      "accessed_at": "2026-12-13",
+      "type": "artist_biography",
+      "notes": "Biografický text uvádí přibližný vznik kolem roku 1995, personální změny, čtyřčlennou sestavu a demo Zatááál!!! nahrané na jaře 2004."
+    },
+    {
+      "id": "S7",
+      "title": "Hospital Bukra – Stará pani",
+      "publisher": "Mojevideo",
+      "url": "https://www.mojevideo.sk/video/3813/hospital_bukra_stara_pani.html",
+      "accessed_at": "2026-12-13",
+      "type": "music_video_description",
+      "notes": "Popis videa identifikuje kapelu jako leopoldovskou punk-hard-rockovou skupinu a uvádí demo z roku 2004 a album Hospitalizácia z roku 2006."
+    },
+    {
+      "id": "S8",
+      "title": "Hospital Bukra – CS MUSIC",
+      "publisher": "CS MUSIC",
+      "url": "https://csmusic.sk/skup-483-hospital-bukra",
+      "accessed_at": "2026-12-13",
+      "type": "music_database",
+      "notes": "Databáze zařazuje kapelu jako hardcore punk ze Slovenska a uvádí rok 2006."
+    },
+    {
+      "id": "S9",
+      "title": "Slovak Underground Punx Attack! Vol. 2",
+      "publisher": "Hirax Records",
+      "url": "https://www.hiraxshop.sk/slovak-ug-punx-compilation-vol-2-slovak-underground-punx-attack-vol-2",
+      "accessed_at": "2026-12-13",
+      "type": "label_catalog",
+      "notes": "Vydavatelský katalog uvádí kompilaci z roku 2006, katalogové číslo HRX 041 a skladbu Stará pani od Hospital Bukra."
     }
   ],
   "field_verification": {
@@ -75,99 +158,16 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S61"
+        "S1",
+        "S4"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S61",
         "S1",
-        "S2",
-        "S4"
-      ]
-    },
-    "/country": {
-      "verified": true,
-      "source_ids": [
-        "S61",
-        "S1",
-        "S2",
-        "S4"
-      ]
-    },
-    "/city": {
-      "verified": true,
-      "source_ids": [
-        "S61",
-        "S1",
-        "S2",
-        "S4"
-      ]
-    },
-    "/urls": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/description": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S61",
-        "PI2007"
-      ]
-    },
-    "/rok-od": {
-      "verified": false,
-      "source_ids": [
-        "S61"
-      ]
-    },
-    "/rok-do": {
-      "verified": false,
-      "source_ids": [
-        "S61"
-      ]
-    },
-    "/prvni koncert": {
-      "verified": false,
-      "source_ids": [
-        "S61"
-      ]
-    },
-    "/email": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/url_logo": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/diskografie": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/sources": {
-      "verified": true,
-      "source_ids": [
-        "S61",
-        "S1",
-        "S2",
         "S4",
-        "PI2007"
-      ]
-    },
-    "/urls/bandzone": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/urls/web": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
+        "S8"
       ]
     },
     "/genres/0": {
@@ -178,6 +178,38 @@
       "verified": false,
       "source_ids": []
     },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S8"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
     "/urls/facebook": {
       "verified": false,
       "source_ids": []
@@ -186,36 +218,209 @@
       "verified": false,
       "source_ids": []
     },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "PI2007"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S6",
+        "S7",
+        "S9"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/0/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/1/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/1/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/2/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/2/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/year": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/3/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/3/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "PI2007"
+      ]
+    },
     "/sources/0": {
       "verified": true,
       "source_ids": []
     },
     "/sources/0/id": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/0/title": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/0/publisher": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/0/url": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/0/accessed_at": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/0/type": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/0/notes": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/1": {
@@ -223,31 +428,31 @@
       "source_ids": []
     },
     "/sources/1/id": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/1/title": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/1/publisher": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/1/url": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/1/accessed_at": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/1/type": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/1/notes": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/2": {
@@ -255,31 +460,31 @@
       "source_ids": []
     },
     "/sources/2/id": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/2/title": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/2/publisher": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/2/url": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/2/accessed_at": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/2/type": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/2/notes": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/3": {
@@ -287,31 +492,31 @@
       "source_ids": []
     },
     "/sources/3/id": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/3/title": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/3/publisher": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/3/url": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/3/accessed_at": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/3/type": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/3/notes": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/4": {
@@ -319,30 +524,1022 @@
       "source_ids": []
     },
     "/sources/4/id": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/4/title": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/4/publisher": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/4/url": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/4/accessed_at": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/4/type": {
-      "verified": true,
+      "verified": false,
       "source_ids": []
     },
     "/sources/4/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/6": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/6/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/6/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/6/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/6/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/6/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/6/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/6/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/7": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/7/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/7/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/7/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/7/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/7/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/7/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/7/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/8/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/8/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/8/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/8/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/8/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/8/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/9": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/9/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/9/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/9/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/9/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/9/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/9/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//id/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//name": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//name/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//genres/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//country/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//city/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//urls/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//description": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//description/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-do": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//rok-do/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-do/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//rok-do/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//prvni koncert": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//prvni koncert/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//prvni koncert/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//prvni koncert/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//email": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//email/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//email/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//url_logo": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//url_logo/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//url_logo/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//diskografie": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/web": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//urls/web/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/web/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//urls/web/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/web/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//genres/0/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/0/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//genres/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//genres/1/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/1/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//urls/facebook": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//urls/facebook/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/facebook/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//urls/spotify": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//urls/spotify/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/spotify/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/id/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/title/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/publisher/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/url/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/accessed_at/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/type/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/notes/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/id/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/title/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/publisher/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/url/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/accessed_at/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/type/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/notes/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/id/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/title/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/publisher/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/url/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/accessed_at/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/type/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/notes/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/id/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/title/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/publisher/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/url/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/accessed_at/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/type/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/notes/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/id/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/title/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/publisher/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/url/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/accessed_at/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/type/source_ids": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/4/notes/source_ids": {
       "verified": true,
       "source_ids": []
     }
