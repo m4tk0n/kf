@@ -94,6 +94,12 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 - V textové vrstvě těchto tří stránek se řetězce „Šílená“ ani „Rosice“ nenacházejí. Stránky jsou však seznamem naskenovaných stran, nikoli OCR celého obsahu. Priorita: ručně prohlédnout stránky koncertních recenzí a zpráv; rok 1991 odpovídá doloženému roku alba `Podřezávání mladejch žil`.
 - Brněnská vrtule #1 uvádí jako autora Richťa; její stránka má komentář Miša Šticha z 25. 5. 2020 s odkazem na web projektu. To je možná cesta k získání skenů ve vyšší kvalitě, ne důkaz koncertu kapely.
 
+### Brněnské a vydavatelské fanziny 1997
+- `No Heart #1 / 1997` (12 stran, Brno): https://www.punkgen.sk/ziny.php?issue=26. Textový index uvádí Sunshine, Boot Down the Door a další rubriky; název Šílená komtesa se v něm nenachází.
+- `Omnicída #2 + 3 / 1997` (140 stran, punk/HC/eko, Brno-Komín): https://www.punkgen.sk/ziny.php?issue=142. Obsahuje rozsáhlé reporty, fotografie z akcí a články o scéně; v textové vrstvě nebyl nalezen řetězec „Šílená“. Jde o prioritní sken k ručnímu prohlédnutí.
+- `Papagájův hlasatel #14 + 15 / 1997` (56 stran): https://www.punkgen.sk/ziny.php?issue=17 a `#18 / 1997` (48 stran): https://www.punkgen.sk/ziny.php?issue=24. Vydavatelsky zajímavé vzhledem k Papagájovu hlasateli a kompilaci Syrová pravda z roku 1995; v textové vrstvě nebyl nalezen název kapely. Prohlédnout případné inzeráty, recenze a seznamy vydání.
+- Žádný z těchto záznamů sám o sobě nedokládá koncert ani účast Šílené komtesy.
+
 ### Hluboká orba – digitalizované fanziny 1993–1999
 - Přes archiv ziny.info jsou dostupné stránky PunkGenu pro čísla Hluboké orby: #1/1993, #3/1994, #5–6/1995, #7/1995, #10–11/1996, #14/1997, #15–16/1998 a #17–18/1999: https://ziny.info/h/hluboka-orba/
 - V textové vrstvě / seznamu obsahu těchto deseti čísel nebyl nalezen řetězec „Šílená“. Stránky však nejsou OCR celých naskenovaných výtisků; negativní výsledek tedy nevylučuje zmínku uvnitř skenů.
