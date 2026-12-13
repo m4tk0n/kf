@@ -1,0 +1,192 @@
+{
+  "id": "e000684N",
+  "name": "OBSCENE PUNK ROCK FEEST – Sokolovna Živanice",
+  "datum_od": "2010-05-21",
+  "datum_do": "2010-05-21",
+  "country": "CZ",
+  "city": "Živanice",
+  "venue_id": "v000283S",
+  "tour_id": null,
+  "band_ids": [
+    "b000134N",
+    "b001258L",
+    "b000445E"
+  ],
+  "time_start": "20:00",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "OBSCENE PUNK ROCK FEEST – archiv koncertů 2010",
+      "publisher": "Volant",
+      "url": "https://www.volant.cz/konc_main.php?year=2010",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní archiv Volantu uvádí 21. 5. 2010 v Živanicích u Lázní Bohdanče festival OBSCENE PUNK ROCK FEEST, účinkující N.V.Ú., Levák Bob a Existence Nové Doby; začátek ve 20:00. Volant uvádí, že hrál přibližně jako třetí."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2010-05-21",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Datum je uvedeno v oficiálním koncertním archivu kapely Volant."
+    }
+  ],
+  "notes": "OBSCENE PUNK ROCK FEEST v Sokolovně v Živanicích u Lázní Bohdanče. Archiv uvádí N.V.Ú., Levák Bob a Existenci Nové Doby. Volant píše, že hrál přibližně jako třetí; není proto připojen do band_ids, protože není v tomto seznamu účinkujících explicitně uveden jako kapela na programu, ačkoliv formulace „zahrajeme“ potvrzuje účast Volantu. Přesné pořadí dalších kapel není doloženo.",
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/band_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    }
+  }
+}
