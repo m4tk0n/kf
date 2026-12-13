@@ -1,31 +1,73 @@
 {
   "id": "b000665K",
   "name": "Konec konců",
-  "genres": [],
+  "genres": [
+    "punk rock",
+    "skate punk"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Praha",
   "urls": {
     "web": null,
-    "bandzone": null,
+    "bandzone": "https://bandzone.cz/koneckoncu",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2007. Kromě názvu a země uvedené u festivalového záznamu nejsou v použitém zdroji doloženy další identifikační údaje; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Pražská punkrocková a skatepunková kapela založená v listopadu 2003. Původní čtyřčlennou sestavu tvořili Márty (zpěv), Toník (basa a zpěv), Matteo (kytara a zpěv) a Sewa (bicí); po odchodu Mártyho pokračovala kapela v pozměněné sestavě. Vydala čtyři studiové nahrávky: Řekneme Vám až budem snít, co není a co nemá být (2005), EP (2007), D-emo (2009) a Nevzdávej to! (2011). V březnu 2014 oznámila rozpad.",
+  "rok-od": 2003,
+  "rok-do": 2014,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2005,
+      "nazev": "Řekneme Vám až budem snít, co není a co nemá být",
+      "nosic": null
+    },
+    {
+      "rok": 2007,
+      "nazev": "EP",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2009,
+      "nazev": "D-emo",
+      "nosic": null
+    },
+    {
+      "rok": 2011,
+      "nazev": "Nevzdávej to!",
+      "nosic": null
+    }
+  ],
   "sources": [
     {
       "id": "S1",
+      "title": "Konec Konců – profil a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koneckoncu?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Prahu, vznik v roce 2003, punk rock/skate punk, ranou sestavu a čtyři studiové nahrávky."
+    },
+    {
+      "id": "S2",
+      "title": "Konec Konců – oznámení rozpadu",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koneckoncu",
+      "accessed_at": "2026-12-13",
+      "type": "band_news",
+      "notes": "Zpráva z 20. 3. 2014 oznamuje rozpad kapely."
+    },
+    {
+      "id": "S3",
       "title": "Fest Pod Parou 2007 – lineup",
       "publisher": "Festivaly.eu",
       "url": "https://festivaly.eu/fest-pod-parou-2007",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 17.–18. 8. 2007 v areálu Na Liščí stezce, Moravská Třebová."
+      "notes": "Uvádí Konec konců mezi účinkujícími 17.–18. 8. 2007."
     }
   ],
   "field_verification": {
@@ -36,40 +78,66 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/rok-do": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -84,13 +152,19 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls/web": {
@@ -98,8 +172,12 @@
       "source_ids": []
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -108,6 +186,102 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     }
   }
 }
