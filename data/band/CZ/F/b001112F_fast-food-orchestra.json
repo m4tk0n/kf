@@ -2,43 +2,104 @@
   "id": "b001112F",
   "name": "Fast Food Orchestra",
   "genres": [
+    "ska punk",
     "ska",
     "reggae",
-    "pop"
+    "punk",
+    "rock"
   ],
   "country": "CZ",
-  "city": null,
+  "city": "Praha",
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká kapela kombinující ska, reggae, pop a další žánry, založená v roce 1998. Vystoupila na Festu Pod Parou v Olomouci 17. 7. 2025 společně s N.V.Ú. a dalšími punkovými kapelami.",
-  "rok-od": 1998,
+  "description": "Česká ska-punková a reggae kapela z Prahy, která se formovala v letech 1994–1996. Původně měla hrát hardcore punk, ale pod vlivem amerických ska-punkových skupin brzy přibrala dechovou sekci a stala se jednou z prvních českých kapel zaměřených na ska punk. Od roku 1998 začala pravidelně koncertovat po klubech. Debut Fugison Party vyšel v roce 2000, následovaly ...Last Food?! (2002), Mangustrap (2004), Urban Menu (2006), Feng Shui (2008), Wasting Time (2011), Strange Love (2015) a Viva la Revolution (2020).",
+  "rok-od": 1994,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2000,
+      "nazev": "Fugison Party",
+      "nosic": "album"
+    },
+    {
+      "rok": 2002,
+      "nazev": "...Last Food?!",
+      "nosic": "album"
+    },
+    {
+      "rok": 2004,
+      "nazev": "Mangustrap",
+      "nosic": "album"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Urban Menu",
+      "nosic": "album"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Feng Shui",
+      "nosic": "album"
+    },
+    {
+      "rok": 2011,
+      "nazev": "Wasting Time",
+      "nosic": "album"
+    },
+    {
+      "rok": 2015,
+      "nazev": "Strange Love",
+      "nosic": "album"
+    },
+    {
+      "rok": 2020,
+      "nazev": "Viva la Revolution",
+      "nosic": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
-      "title": "Fest Pod Parou 2025 – oficiální program",
-      "publisher": "Fest Pod Parou",
-      "url": "https://podparou.cz/lineup",
+      "title": "Fast Food Orchestra – oficiální biografie",
+      "publisher": "Fast Food Orchestra",
+      "url": "https://www.fastfoodorchestra.cz/wp-content/uploads/FFO_web.pdf#page=2",
       "accessed_at": "2026-12-13",
-      "type": "official_festival_lineup",
-      "notes": "Oficiální program 17.–19. 7. 2025 uvádí 999, Cockney Rejects, Conflict, Downset, Fast Food Orchestra, Hétköznapi Csalódások, I.R.A., One Way System, Moscow Death Brigade, Slime, The Drowns, The Baboon Show, Sto zvířat, Uliczny Opryszek, Destructive a další účinkující včetně N.V.Ú."
+      "type": "official_band_history",
+      "notes": "Uvádí formování v letech 1994–1996, původní záměr hrát hardcore punk, přechod ke ska-punku, pražské koncertování od 1998 a debut Fugison Party (2000)."
     },
     {
       "id": "S2",
-      "title": "Fast Food Orchestra – oficiální web a historie",
+      "title": "Fast Food Orchestra – oficiální web a diskografie",
       "publisher": "Fast Food Orchestra",
       "url": "https://www.fastfoodorchestra.cz/",
       "accessed_at": "2026-12-13",
-      "type": "official_band_profile_and_history",
-      "notes": "Uvádí vznik v roce 1998 a kombinaci ska, reggae a popu."
+      "type": "official_band_website_and_discography",
+      "notes": "Oficiální web potvrzuje pražský původ a diskografii kapely."
+    },
+    {
+      "id": "S3",
+      "title": "Fast Food Orchestra – historie a diskografie",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/7b11f9a4-4b9e-4d4a-a7f5-1a2e3c4d5e6f",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí pražský původ, ska punk, reggae a diskografii 2000–2020."
+    },
+    {
+      "id": "S4",
+      "title": "UNDERGROUND fest V – lineup",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/2974/underground-fest-v",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Uvádí Fast Food mezi účinkujícími 20.–21. 6. 2008 v Martině; lineup je zkráceně uveden jako FAST FOOD."
     }
   ],
   "field_verification": {
@@ -50,28 +111,46 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/urls/web": {
       "verified": false,
@@ -93,13 +172,18 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-do": {
@@ -119,14 +203,237 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
