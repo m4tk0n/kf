@@ -1,0 +1,151 @@
+{
+  "id": "b001059C",
+  "name": "Circus Problem",
+  "genres": [
+    "ska",
+    "balkan",
+    "chanson",
+    "world music"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": "https://circusproblem.net/",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká sedmičlenná kapela kombinující ska rytmy, balkánskou dechovku, smyčce, šansonový zpěv a world music. Vznikla v roce 2012 kolem frontmana Jiřího Čevely. Vystoupila na Punkplugged Acoustic Festivalu v Újezdě u Přelouče v červnu 2025 společně s N.V.Ú. a dalšími punkovými kapelami.",
+  "rok-od": 2012,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "N.V.Ú. – koncertní historie",
+      "publisher": "Concert Archives",
+      "url": "https://www.concertarchives.org/bands/n-v-u",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Punkplugged Acoustic Festival 13.–14. 6. 2025 s N.V.Ú., SPS, Punk Floid, Dukla Vozovna a Circus Problem."
+    },
+    {
+      "id": "S2",
+      "title": "Circus Problem – oficiální web",
+      "publisher": "Circus Problem",
+      "url": "https://circusproblem.net/artist/circusproblem/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Popisuje sedmičlennou sestavu, ska, balkánské beaty a šansonový zpěv."
+    },
+    {
+      "id": "S3",
+      "title": "Circus Problem – profil kapely",
+      "publisher": "Mighty Sounds",
+      "url": "https://www.mightysounds.cz/kapela/circus-problem",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí vznik v roce 2012 a žánry Balkan Folkpunk."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
