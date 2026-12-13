@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková kapela B.S.C. (Bratislavské Sacie Komando), založená Bobem a Rišem v roce 1991. První zkoušky probíhaly s bubeníkem Tiborem; později se sestava rozšířila o kytaristu Paťa a zpěváka Venca. První koncert se uskutečnil v DK Lúky, přesné datum není doloženo. Bandzone uvádí, že od roku 1997 kapela koncertovala a vydala demo Live; jiný retrospektivní zdroj datuje demo Live do roku 1998, proto přesný rok nahrávky ponechávám neuzavřený. B.S.C. je doložena v programu Punk Islandu v Dobrohošti v červenci 2008.",
+  "description": "Bratislavská punková kapela B.S.C. (Bratislavské Sacie Komando), založená Bobem a Rišem v roce 1991. První zkoušky probíhaly s bubeníkem Tiborem; později se sestava rozšířila o kytaristu Paťa a zpěváka Venca. První koncert se uskutečnil v DK Lúky, přesné datum není doloženo. Bandzone uvádí, že od roku 1997 kapela koncertovala a vydala demo Live; jiný retrospektivní zdroj datuje demo Live do roku 1998, proto přesný rok nahrávky ponechávám neuzavřený. B.S.C. je doložena v programu Punk Islandu v Dobrohošti v červenci 2008. Účast na Punk Islandu v roce 2008 je doložena dobovým festivalovým programem.",
   "rok-od": 1991,
   "rok-do": null,
   "prvni koncert": null,
@@ -63,6 +63,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Ročníkový přehled uvádí BSC mezi účinkujícími Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "PI2008",
+      "title": "Punk Island 2008 – line-up",
+      "publisher": "PunkGen",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu 18.–19. 7. 2008 v Dobrohošti uvádí B.S.C. mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -147,7 +156,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2008"
       ]
     },
     "/rok-od": {
@@ -188,7 +198,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "PI2008"
       ]
     },
     "/diskografie/0": {
