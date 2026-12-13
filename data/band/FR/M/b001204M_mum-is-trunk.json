@@ -63,6 +63,24 @@
       "accessed_at": "2026-12-13",
       "type": "compilation_database",
       "notes": "Katalog kompilace PUNK en France z roku 2003 uvádí skladbu Mum Is Trunk."
+    },
+    {
+      "id": "S5",
+      "title": "Rockstore – koncertní archiv 2002",
+      "publisher": "Rockstore Montpellier",
+      "url": "https://rockstore.fr/annee-2002/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Archiv koncertů Rockstore uvádí Mum Is Trunk 12. 10. 2002 na společném koncertě se Scarface, Tokyo Sex Destruction a Tantakular."
+    },
+    {
+      "id": "S6",
+      "title": "Les Femmes – koncertní archiv",
+      "publisher": "Les Femmes",
+      "url": "https://lesfemmes.rocks/concerts/",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Mum Is Trunk 15. 11. 2003 na koncertě s Tommy Guns v Mat'Sa Café, La Ferrière."
     }
   ],
   "field_verification": {
@@ -108,7 +126,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -143,7 +163,9 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/genres/0": {
@@ -302,290 +324,6 @@
       "verified": true,
       "source_ids": []
     },
-    "/field_verification//id/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//name/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//name/source_ids/0": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//name/source_ids/1": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//name/source_ids/2": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//name/source_ids/3": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//genres/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//genres/source_ids/0": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//country/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//country/source_ids/0": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//country/source_ids/1": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//city/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//city/source_ids/0": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//urls/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//description/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//description/source_ids/0": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//description/source_ids/1": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//description/source_ids/2": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//description/source_ids/3": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//rok-od/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//rok-od/source_ids/0": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//rok-do/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//rok-do/source_ids/0": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//prvni koncert/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//diskografie/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//diskografie/source_ids/0": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//members/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/source_ids/0": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/source_ids/1": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/source_ids/2": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/source_ids/3": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//genres/0/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//genres/1/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//urls/web/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//urls/bandzone/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//urls/facebook/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//urls/spotify/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//email/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//url_logo/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//diskografie/0/rok/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//diskografie/0/nazev/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//diskografie/0/nosic/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/0/id/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/0/title/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/0/publisher/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/0/url/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/0/accessed_at/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/0/type/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/0/notes/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/1/id/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/1/title/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/1/publisher/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/1/url/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/1/accessed_at/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/1/type/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/1/notes/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/2/id/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/2/title/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/2/publisher/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/2/url/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/2/accessed_at/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/2/type/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/2/notes/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/3/id/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/3/title/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/3/publisher/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/3/url/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/3/accessed_at/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/3/type/verified": {
-      "verified": false,
-      "source_ids": []
-    },
-    "/field_verification//sources/3/notes/verified": {
-      "verified": false,
-      "source_ids": []
-    },
     "/sources/0": {
       "verified": true,
       "source_ids": []
@@ -600,6 +338,74 @@
     },
     "/sources/3": {
       "verified": true,
+      "source_ids": []
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": false,
       "source_ids": []
     }
   }
