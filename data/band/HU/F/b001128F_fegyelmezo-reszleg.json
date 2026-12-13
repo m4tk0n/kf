@@ -1,0 +1,176 @@
+{
+  "id": "b001128F",
+  "name": "Fegyelmező Részleg",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "HU",
+  "city": "Székesfehérvár",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Maďarská punková kapela ze Székesfehérváru založená v říjnu 2003 z iniciativy Donáta a Kócose; definitivní sestava se ustavila na konci téhož roku. První koncert odehrála v březnu 2004 ve Székesfehérváru před kapelou Picsa. V roce 2004 vydala demo Nem törtök át! a v roce 2005 demo Aludna a város.... Kapela je doložena v programu Punk Islandu v Dobrohošti v červenci 2008.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": "2004-03",
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "title": "Nem törtök át!",
+      "year": 2004,
+      "type": "demo"
+    },
+    {
+      "title": "Aludna a város...",
+      "year": 2005,
+      "type": "demo"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Fegyelmező Részleg – kapelový profil a biografie",
+      "publisher": "MyMusic",
+      "url": "https://mymusic.hu/fegyelmezoreszleg",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_band_profile",
+      "notes": "Kapela uvádí vznik v říjnu 2003, první koncert v březnu 2004 ve Székesfehérváru, demo Nem törtök át! (2004), Aludna a város... (2005), styl punk a město."
+    },
+    {
+      "id": "S2",
+      "title": "Punk Island Festival 2008 – program",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=823",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový program uvádí Fegyelmező Részleg s označením H mezi účinkujícími Punk Islandu v Dobrohošti 18.–19. 7. 2008."
+    },
+    {
+      "id": "S3",
+      "title": "Fegyelmező Részleg – historie a diskografie",
+      "publisher": "Punkológus",
+      "url": "https://punkologus.home.blog/2018/11/23/huvos-estek-es-az-utca-latin-amerika-szamba-avagy-a-fegyelmezo-reszleg-es-a-del-amerikai-vonzalom/",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_article",
+      "notes": "Retrospektivní text potvrzuje založení 31. 12. 2003 v Székesfehérváru a vydání prvního dema v roce 2004."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
