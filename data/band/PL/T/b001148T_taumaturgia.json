@@ -22,19 +22,19 @@
   "url_logo": null,
   "diskografie": [
     {
-      "title": "Tscha",
-      "year": 2001,
-      "type": "album"
+      "rok": 2001,
+      "nazev": "Tscha",
+      "nosic": "album"
     },
     {
-      "title": "Paranoje codzienności",
-      "year": 2008,
-      "type": "album"
+      "rok": 2008,
+      "nazev": "Paranoje codzienności",
+      "nosic": "album"
     },
     {
-      "title": "Homosapiens",
-      "year": 2012,
-      "type": "album"
+      "rok": 2012,
+      "nazev": "Homosapiens",
+      "nosic": "album"
     }
   ],
   "sources": [
@@ -200,67 +200,13 @@
         "S1"
       ]
     },
-    "/diskografie/0/title": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/0/year": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/0/type": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
     "/diskografie/1": {
       "verified": true,
       "source_ids": [
         "S1"
       ]
     },
-    "/diskografie/1/title": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/1/year": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/1/type": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
     "/diskografie/2": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/2/title": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/2/year": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/2/type": {
       "verified": true,
       "source_ids": [
         "S1"
@@ -406,6 +352,60 @@
     "/urls/bandzone": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     }
   }
 }
