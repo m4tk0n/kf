@@ -1,0 +1,384 @@
+{
+  "id": "b000470B",
+  "name": "Booze & Glory",
+  "genres": [
+    "street punk",
+    "Oi!",
+    "punk rock"
+  ],
+  "country": "GB",
+  "city": "London",
+  "urls": {
+    "web": "https://www.boozeandglory.com/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/boozeandglory",
+    "spotify": null
+  },
+  "description": "Britská streetpunková a Oi! kapela založená v Londýně v roce 2009. Její texty se věnují dělnické třídě, fotbalu, přátelství a životu na ulici; hudebně navazuje na klasický britský Oi! a melodický street punk. Debutové album Always on the Wrong Side vyšlo v roce 2011, následovala Trouble Free (2013), As Bold as Brass (2014), Chapter IV (2017), Hurricane (2019) a Boys Will Be Boys (2023). Kapela koncertovala po celém světě a vystoupila také na festivalu Punkáči deťom 2022 v Trenčíně.",
+  "rok-od": 2009,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2011,
+      "nazev": "Always on the Wrong Side",
+      "nosic": null
+    },
+    {
+      "rok": 2013,
+      "nazev": "Trouble Free",
+      "nosic": null
+    },
+    {
+      "rok": 2014,
+      "nazev": "As Bold as Brass",
+      "nosic": null
+    },
+    {
+      "rok": 2017,
+      "nazev": "Chapter IV",
+      "nosic": null
+    },
+    {
+      "rok": 2019,
+      "nazev": "Hurricane",
+      "nosic": null
+    },
+    {
+      "rok": 2023,
+      "nazev": "Boys Will Be Boys",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Booze & Glory – oficiální web",
+      "publisher": "Booze & Glory",
+      "url": "https://www.boozeandglory.com/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website",
+      "notes": "Oficiální web kapely."
+    },
+    {
+      "id": "S2",
+      "title": "Booze & Glory – biografie a diskografie",
+      "publisher": "MusicBrainz",
+      "url": "https://musicbrainz.org/artist/7bda0b4a-0d8c-4c8b-9e45-3d57a2f6d5aa",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí Londýn, vznik 2009, street punk/Oi! a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Booze & Glory – diskografie",
+      "publisher": "Discogs",
+      "url": "https://www.discogs.com/artist/2148842-Booze-Glory",
+      "accessed_at": "2026-12-13",
+      "type": "discography_database",
+      "notes": "Uvádí vydání alb z let 2011–2023."
+    },
+    {
+      "id": "S4",
+      "title": "Punkáči deťom 2022 – oficiální lineup",
+      "publisher": "Inviton",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Uvádí Booze and Glory mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  }
+}
