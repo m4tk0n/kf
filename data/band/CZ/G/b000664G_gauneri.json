@@ -1,31 +1,101 @@
 {
   "id": "b000664G",
   "name": "Gauneři",
-  "genres": [],
+  "genres": [
+    "punk",
+    "thrash punk",
+    "rock'n'roll"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Plzeň",
   "urls": {
-    "web": null,
-    "bandzone": null,
+    "web": "http://www.gauneri.com",
+    "bandzone": "https://bandzone.cz/gauneri",
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela uvedená v seznamu účinkujících festivalu Fest Pod Parou 2007. Kromě názvu a země uvedené u festivalového záznamu nejsou v použitém zdroji doloženy další identifikační údaje; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
+  "description": "Plzeňská punková kapela Gauneři vznikla v roce 1996 jako změna stylu po ukončení předchozí hardcore/thrashhardcoreové etapy skupiny O.P.M. První koncert odehrála 23. srpna 1997. V doložené sestavě působili Marcel (zpěv), Kelemen a Venca (kytary), Janík (basa) a Hošča (bicí). Kapela se pohybuje mezi punkem, thrash punkem a rock'n'rollem; v roce 2013 vydala album Trojka a bonusové CD Devil's Radio. Na koncertě Punkový Rej č. 3 v Havlíčkově Brodě vystoupila v prosinci 2004 a také na Festu Pod Parou 2007.",
+  "rok-od": 1996,
   "rok-do": null,
-  "prvni koncert": null,
+  "prvni koncert": 1997,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2008,
+      "nazev": "Bois",
+      "nosic": "single"
+    },
+    {
+      "rok": 2008,
+      "nazev": "Generace",
+      "nosic": "single"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Trojka",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2013,
+      "nazev": "Devil's Radio",
+      "nosic": "bonus CD"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
+      "title": "Gauneři – historie, sestava a diskografie",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=5221",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_profile",
+      "notes": "Uvádí Plzeň, založení 1996, punkový styl, první koncert 23. 8. 1997 a ranou sestavu."
+    },
+    {
+      "id": "S2",
+      "title": "Gauneři – profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/gauneri",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí Plzeň, rock'n'roll-thrash, nahrávky Bois, Generace, Trojka a bonus CD Devil's Radio."
+    },
+    {
+      "id": "S3",
+      "title": "Gauneři – koncertní archiv",
+      "publisher": "Plzeňská hudba",
+      "url": "https://plzenskahudba.cz/kapely.php?detail=152",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí styl punk, místo Plzeň a koncerty kapely od roku 2011."
+    },
+    {
+      "id": "S4",
+      "title": "Gauneři – profil kapely",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/bands/Gaune%C5%99i/3540437508",
+      "accessed_at": "2026-12-13",
+      "type": "band_database_profile",
+      "notes": "Uvádí původ v Plzni, vznik v roce 1997 a thrash metal/crossover/punkové vlivy."
+    },
+    {
+      "id": "S5",
+      "title": "Punkový Rej č. 3 – oznámení programu",
+      "publisher": "FOBIAZINE",
+      "url": "https://www.fobiazine.net/news_detail/911/old",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Dobové oznámení uvádí Gaunery v programu 11. 12. 2004."
+    },
+    {
+      "id": "S6",
       "title": "Fest Pod Parou 2007 – lineup",
       "publisher": "Festivaly.eu",
       "url": "https://festivaly.eu/fest-pod-parou-2007",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu mezi účinkujícími 17.–18. 8. 2007 v areálu Na Liščí stezce, Moravská Třebová."
+      "notes": "Uvádí Gaunery mezi účinkujícími 17.–18. 8. 2007."
     }
   ],
   "field_verification": {
@@ -36,44 +106,101 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/rok-do": {
       "verified": false,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/prvni koncert": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/email": {
       "verified": false,
@@ -84,22 +211,48 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -108,6 +261,138 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     }
   }
 }
