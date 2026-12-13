@@ -1,0 +1,585 @@
+{
+  "id": "b001193K",
+  "name": "Katéter",
+  "genres": [
+    "punk rock",
+    "Oi!"
+  ],
+  "country": "HU",
+  "city": "Tatabánya",
+  "urls": {
+    "web": "http://www.kateter.hu",
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Maďarská punková kapela z Tatabánye. Dobový text Punk Portálu ji v roce 2005 označuje za pětiletou skupinu z Tatabánye hrající rock'n'roll punk; rozhovor v maďarském punkovém fanzinu Rudetown popisuje tatabányskou kapelu Kateter a uvádí odlišnou dataci jejích počátků, kterou zatím nelze bezpečně sjednotit. V rozhovoru je patrný také vliv Oi! na její hudební pojetí. Katéter vystoupila na Punk Islandu 5 v Dobrohošti v červenci 2006 a její účast na koncertě v Nových Zámcích v prosinci 2008 je v archivu PUNKGEN výslovně označena jako maďarská. Přesný rok vzniku, sestava a diskografie vyžadují další ověření.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "members": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Győr – koncertní oznámení s Katéter",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/editor/news.php?from=6060",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_scene_announcement",
+      "notes": "Dobový text z 5. 5. 2005 označuje Katéter za pětiletou kapelu z Tatabánye hrající rockandroll punk."
+    },
+    {
+      "id": "S2",
+      "title": "Katéter – rozhovor s frontmanem Bogyóem",
+      "publisher": "Rudetown",
+      "url": "https://rudetown.hu/wp-content/uploads/2017/06/RR02.pdf#page=12",
+      "accessed_at": "2026-12-13",
+      "type": "fanzine_interview",
+      "notes": "Rozhovor s frontmanem tatabányské kapely Katéter. Text uvádí historii kapely a její hudební vlivy včetně Oi!; datace počátků se liší od dobového oznámení Punk Portálu."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – koncerty 2008",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2008",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 19. 12. 2008 v Nových Zámcích Katéter (Maďarsko) společně se Zo psa hlava, Prikázaný smer, Odpad a Zákon spoločného osudu."
+    },
+    {
+      "id": "S4",
+      "title": "PUNKGEN – koncerty 2006 / Punk Island 5",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Archiv uvádí Kateter v pátečním programu Punk Islandu 5 v Dobrohošti 21.–22. 7. 2006; přesný den festivalového vystoupení je pátek 21. 7."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/members": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/genres/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/field_verification//id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//name/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//country/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//city/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/web/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/web/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/bandzone/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/facebook/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//urls/spotify/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//description/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-od/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//rok-do/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//prvni koncert/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//email/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//url_logo/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//diskografie/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//members/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/source_ids/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/0/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//genres/1/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/0/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/1/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/2/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/id/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/title/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/publisher/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/url/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/accessed_at/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/type/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/field_verification//sources/3/notes/verified": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
