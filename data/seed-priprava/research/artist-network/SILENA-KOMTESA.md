@@ -80,6 +80,7 @@ S15. Punk.cz – Vaše oblíbené kapely, příspěvek 18. 4. 2007: https://www.
 ### Mysch+Masch gazeta / bojkovičský DIY okruh
 - Muzika–Komunika zveřejnila stopu na Mysch+Masch gazetu č. 4 (pravděpodobně 1993) a č. 5 (pravděpodobně 1994); číslo 4 je popsané jako český punk/alternativní/eko fanzin: https://muzika-komunika.blogspot.com/2011/12/myschmasch-gazeta-no4-1993.html?m=0
 - Původní odkazy na multiupload (QE4YNFF13X, UNHVG5DOGQ) se nepodařilo otevřít ani dohledat v dostupném indexu. Zkusit jiné digitální archivy, fyzické exempláře, sběratele nebo kontakt na vydavatele.
+- Ziny.info samostatně eviduje titul Myš Maš jako kulturní obšťastník z Bojkovic z let 1993–2004, ale u něj zatím nemá veřejnou detailní stránku ani skeny: https://ziny.info/seznam-tiskovin/. Může jít o tentýž titul jako Mysch+Masch, ale totožnost názvu je nutné ověřit.
 - Fanzin je časově a geograficky zajímavý pro hledání, ale jeho existence sama o sobě nedokládá zmínku ani koncert Šílené komtesy.
 
 ### Regionální a žánrové vodítka
