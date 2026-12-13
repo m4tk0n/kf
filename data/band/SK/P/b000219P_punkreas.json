@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punk-metalová kapela z Moldavy nad Bodvou, vzniklá v polovině 90. let a vycházející z punku 77. Bandzone uvádí sestavu Špako (basa, zpěv), Rastík (kytara, zpěv), Dani (kytara, zpěv) a Dávid (bicí). Mezi uváděné nahrávky patří Hnusný štát, Krutá realita a Systemus abortus. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem.",
+  "description": "Punk-metalová kapela z Moldavy nad Bodvou, vzniklá v polovině 90. let a vycházející z punku 77. Bandzone uvádí sestavu Špako (basa, zpěv), Rastík (kytara, zpěv), Dani (kytara, zpěv) a Dávid (bicí). Mezi uváděné nahrávky patří Hnusný štát, Krutá realita a Systemus abortus. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu V v červenci 2006 je doložena dobovým festivalovým programem.",
   "rok-od": 1995,
   "rok-do": null,
   "prvni koncert": null,
@@ -111,6 +111,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Program Bratislava 18. 12. 2026 uvádí Punkreas jako účinkující."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "Punk Island V – program a line-up",
+      "publisher": "PunkGen",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Dobový program Punk Islandu V, 21.–22. 7. 2006 v Dobrohošti, uvádí Punkreas mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -175,7 +184,8 @@
       "source_ids": [
         "S2",
         "S60",
-        "S54"
+        "S54",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -226,7 +236,8 @@
         "S2",
         "S8",
         "S59",
-        "S60"
+        "S60",
+        "PI2006_PG"
       ]
     },
     "/urls/web": {
