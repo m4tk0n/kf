@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punková kapela z Trnavy, která vznikla v roce 1993 po přejmenování skupiny A.Rebel. Vlastní historie kapely uvádí první koncert pod názvem A.Rebel v lednu 1993 a první koncert pod názvem Kundotkov Syndróm v březnu téhož roku v trnavském klubu Káčko. Kapela vydala dema Tvoj život (1998) a Lepšie časy (1999), živou nahrávku Live in Chabařovice (split s Houbou, 1999) a nahrávku Kolotoč (2001). Po původním období činnosti kapela přestala fungovat; retrospektiva zmiňuje pozdější navazující projekty, které nejsou bez dalšího důkazu sloučeny s původním profilem. PunkGen uvádí Kundotkov syndróm v programu Punk Islandu IV v červenci 2005, avšak archivní program sám o sobě nepotvrzuje odehrání vystoupení. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN.",
+  "description": "Slovenská punková kapela z Trnavy, která vznikla v roce 1993 po přejmenování skupiny A.Rebel. Vlastní historie kapely uvádí první koncert pod názvem A.Rebel v lednu 1993 a první koncert pod názvem Kundotkov Syndróm v březnu téhož roku v trnavském klubu Káčko. Kapela vydala dema Tvoj život (1998) a Lepšie časy (1999), živou nahrávku Live in Chabařovice (split s Houbou, 1999) a nahrávku Kolotoč (2001). Po původním období činnosti kapela přestala fungovat; retrospektiva zmiňuje pozdější navazující projekty, které nejsou bez dalšího důkazu sloučeny s původním profilem. PunkGen uvádí Kundotkov syndróm v programu Punk Islandu IV v červenci 2005, avšak archivní program sám o sobě nepotvrzuje odehrání vystoupení. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena ročníkovým archivem PUNKGEN. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy.",
   "rok-od": 1993,
   "rok-do": null,
   "prvni koncert": "1993",
@@ -68,6 +68,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Ročníkový přehled PUNKGEN uvádí kapelu v pátečním nebo sobotním line-upu Punk Islandu IV v Dobrohošti 22.–23. 7. 2005. Přesný den vystoupení je v tomto záznamu znám pouze tam, kde jej uvádí samostatný denní program."
+    },
+    {
+      "id": "PI2005_PP",
+      "title": "Punk Island – dobový program 2005",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=525",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový program uvádí Kundotkov Syndróm (SK) mezi účinkujícími Punk Islandu 22.–23. 7. 2005."
     }
   ],
   "field_verification": {
@@ -134,7 +143,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "PI2005_PG"
+        "PI2005_PG",
+        "PI2005_PP"
       ]
     },
     "/rok-od": {
@@ -236,7 +246,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "PI2005_PG"
+        "PI2005_PG",
+        "PI2005_PP"
       ]
     },
     "/sources/0": {
@@ -332,6 +343,38 @@
       "source_ids": []
     },
     "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
       "verified": true,
       "source_ids": []
     }
