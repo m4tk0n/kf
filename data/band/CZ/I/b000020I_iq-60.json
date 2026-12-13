@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Havířovská punková skupina působící v letech 1981–1984 a znovu 1987–1988. První sestava odehrála jediný koncert v blíže neurčeném sklepním prostoru klubu mladých v Havířově. Obnovená sestava debutovala v prosinci 1982 na akci Létorocky na VŠD v Žilině společně s Krachem a Třírychlostním Pepíčkem; v roce 1983 následovaly koncerty v Ostravě-Radvanicích, Hnojníku a Třanovicích. V létě 1983 vzniklo domácí demo, jehož záznam byl později nabízen v katalogu Rytmické mládeže jako součást kazety RM009.",
+  "description": "Havířovská punková skupina působící v letech 1981–1984 a znovu 1987–1988. První sestava odehrála jediný koncert v blíže neurčeném sklepním prostoru klubu mladých v Havířově. Obnovená sestava debutovala v prosinci 1982 na akci Létorocky na VŠD v Žilině společně s Krachem a Třírychlostním Pepíčkem; v roce 1983 následovaly koncerty v Ostravě-Radvanicích, Hnojníku a Třanovicích. V létě 1983 vzniklo domácí demo, jehož záznam byl později nabízen v katalogu Rytmické mládeže jako součást kazety RM009. Obnovená kapela po návratu na scénu v roce 2015 vystoupila 1. 3. 2024 v ostravském Rock Hill music clubu na Mosh & Pogo Tour společně s N.V.Ú., Streetmachine a Primary Resistance.",
   "rok-od": 1981,
   "rok-do": 1988,
   "prvni koncert": null,
@@ -60,6 +60,15 @@
       "accessed_at": "2026-12-09",
       "type": "band_profile",
       "notes": "Uvádí první sestavu, obnovení s členy P.O.K., žánrové označení punk&roll, repertoár asi třiceti skladeb, premiéru obnovené sestavy na Létorocky v Žilině v prosinci 1982, koncerty v roce 1983 v Ostravě-Radvanicích, Hnojníku a Třanovicích a domácí demo natočené v létě 1983 Jiřím Prokšem. Profil rovněž popisuje pozdější přestávku."
+    },
+    {
+      "id": "S4",
+      "title": "N.V.Ú. + Streetmachine + Primary Resistance + IQ:60 – Mosh & Pogo Tour 2024",
+      "publisher": "Festivaly.eu",
+      "url": "https://festivaly.eu/nvu-streetmachine-primary-resistance-iq60-rock-hill-music-club-ostrava-2024",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Line-up koncertu 1. 3. 2024 v Rock Hill music clubu v Ostravě uvádí N.V.Ú., Streetmachine, Primary Resistance a IQ:60. Identita účinkujícího IQ:60 odpovídá obnovené havířovské kapele: její současná historie je doložena rozhovorem Ostravan.cz a koncertní profil GoOut popisuje comeback v roce 2015."
     }
   ],
   "field_verification": {
@@ -70,13 +79,15 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S4"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S4"
       ]
     },
     "/country": {
@@ -116,7 +127,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -198,6 +210,44 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
