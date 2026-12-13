@@ -46,6 +46,42 @@
       "accessed_at": "2026-12-12",
       "type": "event_listing",
       "notes": "Program festivalu uvádí Aurora(H) mezi účinkujícími; varianta názvu bez diakritiky."
+    },
+    {
+      "id": "S48",
+      "title": "Punk Island vol. 1 – 2002",
+      "publisher": "Zóna A – koncertní archiv",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Oficiální koncertní archiv dokládá účast Aurory na vol. 1 v Dobrohošti 19. 7. 2002."
+    },
+    {
+      "id": "S49",
+      "title": "Punk Island vol. 2 – 2003",
+      "publisher": "Totální nasazení – koncertní archiv",
+      "url": "https://totaci.cz/koncerty",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Archiv dokládá Auroru na Punk Islandu v Dobrohošti 19. 7. 2003."
+    },
+    {
+      "id": "S50",
+      "title": "Punk Island IV – 2005",
+      "publisher": "PunkGen",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Přehled uvádí Auroru (Maďarsko) v programu 22.–23. 7. 2005."
+    },
+    {
+      "id": "S51",
+      "title": "Punk Island vol. 5 – 2006",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1919",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový článek uvádí Auróru mezi účinkujícími 21.–22. 7. 2006."
     }
   ],
   "field_verification": {
@@ -89,7 +125,11 @@
       "verified": true,
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S48",
+        "S49",
+        "S50",
+        "S51"
       ]
     },
     "/rok-od": {
@@ -131,7 +171,11 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S47"
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51"
       ]
     },
     "/urls/web": {
