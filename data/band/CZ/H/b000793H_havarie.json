@@ -1,0 +1,340 @@
+{
+  "id": "b000793H",
+  "name": "Havárie",
+  "genres": [
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Uherské Hradiště",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/havarie",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela Havárie vznikla v roce 2006. Její počátky spadají do Veselí nad Moravou, kde původní sestavu tvořili Viktor (bicí), Kuča (zpěv), Cheero (kytara a zpěv), Johnny (basa) a Jack (saxofon); později se připojil druhý kytarista Jezzy. Kapela se následně přesunula do Mistřic a je spojena s Uherským Hradištěm. V roce 2010 vydala u Cecek Records debutové album Vítá vás...; Bandzone uvádí také singly Blbý kecy, Pohodofka, Punkerka, V hospodě a Když spíš z roku 2012. V dubnu 2007 se objevuje v koncertním programu v Uherském Hradišti po boku Ex Tip, Do Řady!, Aqva Silentia a Žádná špína.",
+  "rok-od": 2006,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2010,
+      "nazev": "Vítá vás...",
+      "nosic": "album"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Blbý kecy",
+      "nosic": "single"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Pohodofka",
+      "nosic": "single"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Punkerka",
+      "nosic": "single"
+    },
+    {
+      "rok": 2012,
+      "nazev": "V hospodě",
+      "nosic": "single"
+    },
+    {
+      "rok": 2012,
+      "nazev": "Když spíš",
+      "nosic": "single"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Havárie – oficiální profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/havarie",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí vznik v roce 2006, punk rock, původní sestavu, přesun do Mistřic, debut Vítá vás... (2010) a singly z roku 2012."
+    },
+    {
+      "id": "S2",
+      "title": "Nová kapela u Cecek Records – Havárie",
+      "publisher": "Cecek Records",
+      "url": "https://www.cecek.com/main.php3?id=1",
+      "accessed_at": "2026-12-13",
+      "type": "label_news",
+      "notes": "Zpráva z 27. 8. 2010 představuje Havárii jako punkovou kapelu z Uherského Hradiště."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – koncerty 2007",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2007",
+      "accessed_at": "2026-12-13",
+      "type": "concert_archive",
+      "notes": "Uvádí Havárii v programu koncertu 21. 4. 2007 v Uherském Hradišti; archivní záznam potvrzuje plánovaný lineup."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
