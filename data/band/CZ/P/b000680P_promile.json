@@ -2,41 +2,134 @@
   "id": "b000680P",
   "name": "Promile",
   "genres": [
-    "punk"
+    "punk",
+    "punk metal",
+    "thrash punk"
   ],
   "country": "CZ",
   "city": "Pardubice",
   "urls": {
-    "web": "https://www.promilemusic.com/",
-    "bandzone": null,
+    "web": "http://www.promilemusic.com/",
+    "bandzone": "https://bandzone.cz/promile",
     "facebook": null,
     "spotify": null
   },
-  "description": "Pardubická punková kapela Promile, doložená jako účinkující na festivalu Fest Pod Parou 2009. Cecek Records ji v roce 2007 představilo jako novou kapelu z Pardubic; nejde o starší skupinu 4 Promile.",
-  "rok-od": 2007,
+  "description": "Pardubická punkmetalová kapela Promile se začala utvářet na podzim roku 2000; první zkouška proběhla 4. září 2000. Zakládající sestavu tvořili Jan „Bart“ Bartoš (basa a zpěv), Petr „Sedmin“ Sedmák (kytara) a Aleš Zeman (bicí). Kapela kombinuje punk, thrash punk a hard rock; prošla řadou personálních změn. První studiové EP Stará Vránová nahrála v roce 2002, debutové album Těhotný chlapi vyšlo v roce 2003, následovalo split CD s Prosekturou (2006), Thrash Ponk Punk (2007), ...a dááávej! (2011) a Období masakru... (2014). Na Festu Pod Parou 2009 vystoupila v Moravské Třebové.",
+  "rok-od": 2000,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2002,
+      "nazev": "Stará Vránová",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2003,
+      "nazev": "Těhotný chlapi",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Prosektura / Promile",
+      "nosic": "split"
+    },
+    {
+      "rok": 2006,
+      "nazev": "Podivnej sen",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2007,
+      "nazev": "Thrash Ponk Punk",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2011,
+      "nazev": "...a dááávej!",
+      "nosic": "CD"
+    },
+    {
+      "rok": 2014,
+      "nazev": "Období masakru...",
+      "nosic": "EP"
+    },
+    {
+      "rok": 2018,
+      "nazev": "Pivní nálet",
+      "nosic": "single"
+    },
+    {
+      "rok": 2018,
+      "nazev": "Vyndanej",
+      "nosic": "single"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
-      "title": "Promile – nová kapela u Cecek Records",
-      "publisher": "Cecek Records",
-      "url": "https://www.cecek.com/main.php3?id=1",
-      "accessed_at": "2026-12-12",
-      "type": "label_announcement",
-      "notes": "Cecek Records 2. 9. 2007 výslovně představuje novou pardubickou kapelu Promile a odkazuje na její web promilemusic.com."
+      "title": "Promile – oficiální profil a historie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/promile?at=info",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_history",
+      "notes": "Uvádí Pardubice, punk-metalový styl, vznik na podzim 2000, první zkoušku 4. 9. 2000, ranou sestavu, nahrávky od roku 2002 a další vývoj."
     },
     {
       "id": "S2",
+      "title": "Promile – profil a diskografie",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/bands/Promile/3540288089",
+      "accessed_at": "2026-12-13",
+      "type": "music_database_profile",
+      "notes": "Uvádí Pardubice, vznik 2000, žánry heavy metal/hard rock/punk a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Promile – Těhotný chlapi",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/801021-tehotny-chlapi",
+      "accessed_at": "2026-12-13",
+      "type": "official_release_listing",
+      "notes": "Potvrzuje album Těhotný chlapi, nahrávání v Pardubicích v září 2003 a první vydání."
+    },
+    {
+      "id": "S4",
+      "title": "Promile – Thrash Ponk Punk",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/albums/Promile/Thrash_Ponk_Punk/246089",
+      "accessed_at": "2026-12-13",
+      "type": "album_database_entry",
+      "notes": "Uvádí album Thrash Ponk Punk, vydané 18. 5. 2007 u Cecek Records."
+    },
+    {
+      "id": "S5",
+      "title": "Promile – ...a dááávej!",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/album/801019-a-daaavej",
+      "accessed_at": "2026-12-13",
+      "type": "official_release_listing",
+      "notes": "Uvádí vydání 4. 4. 2011 a seznam skladeb."
+    },
+    {
+      "id": "S6",
+      "title": "Promile – Období masakru...",
+      "publisher": "Supraphonline",
+      "url": "https://www.supraphonline.cz/umelec/1082594-promile",
+      "accessed_at": "2026-12-13",
+      "type": "official_release_listing",
+      "notes": "Uvádí vydání Období masakru... dne 12. 12. 2014."
+    },
+    {
+      "id": "S7",
       "title": "Fest Pod Parou 2009 – lineup",
       "publisher": "Festivaly.eu",
       "url": "https://festivaly.eu/fest-pod-parou-2009",
-      "accessed_at": "2026-12-12",
+      "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
-      "notes": "Festivalový archiv uvádí kapelu Promile mezi účinkujícími 20.–22. 8. 2009."
+      "notes": "Uvádí Promile mezi účinkujícími 20.–22. 8. 2009."
     }
   ],
   "field_verification": {
@@ -48,44 +141,84 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/urls": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/rok-do": {
@@ -105,25 +238,52 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/urls/web": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
       ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
     },
     "/urls/facebook": {
       "verified": false,
@@ -132,6 +292,330 @@
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/6/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/6/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/6/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/7/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/7/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/7/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/8/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/8/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "/diskografie/8/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
     }
   }
 }
