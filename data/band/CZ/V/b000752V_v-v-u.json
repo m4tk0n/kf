@@ -1,40 +1,98 @@
 {
   "id": "b000752V",
   "name": "V.V.Ú.",
-  "genres": [],
+  "genres": [
+    "punk",
+    "punk rock",
+    "ska",
+    "reggae",
+    "hardcore punk"
+  ],
   "country": "CZ",
-  "city": null,
+  "city": "Pardubice",
   "urls": {
-    "web": null,
-    "bandzone": null,
-    "facebook": null,
+    "web": "https://www.veveucka.cz/",
+    "bandzone": "https://bandzone.cz/vvuofficial",
+    "facebook": "https://www.facebook.com/vvuofficial",
     "spotify": null
   },
-  "description": "Interpret uvedený v programu festivalu Punkáči deťom 2022. Další identifikační údaje nejsou v použitých festivalových zdrojích doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
+  "description": "Česká punkrocková kapela z Pardubicka, založená na podzim 2019 zpěvákem Štěpánem Málkem po jeho odchodu z N.V.Ú. !V.V.Ú. je samostatná kapela a nesmí se slučovat s N.V.Ú.; navazuje na její melodický punk and roll, ale vytváří i vlastní tvorbu s prvky ska, reggae a hardcore punku. Zakládající sestavu tvořili Štěpán Málek (zpěv a harmonika), Lukáš Sandhaus (kytara), Ondřej Stronček (kytara a zpěv), Lukáš Havránek (basa) a Ota Schmit (bicí); od roku 2021 hraje na bicí Jiří Franc. V roce 2020 vydala singly Tequila Death a Dno, debutové album !V.V.Ú. vyšlo v roce 2023.",
+  "rok-od": 2019,
   "rok-do": null,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
-  "diskografie": [],
+  "diskografie": [
+    {
+      "rok": 2020,
+      "nazev": "Tequila Death",
+      "nosic": "single"
+    },
+    {
+      "rok": 2020,
+      "nazev": "Dno",
+      "nosic": "demo/single"
+    },
+    {
+      "rok": 2023,
+      "nazev": "!V.V.Ú.",
+      "nosic": "album"
+    }
+  ],
   "sources": [
     {
       "id": "S1",
-      "title": "Punkáči deťom 2022 – festivalový lineup",
-      "publisher": "Inviton / organizátor festivalu",
-      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
-      "accessed_at": "2026-12-12",
-      "type": "official_festival_lineup",
-      "notes": "Interpret je uveden v publikovaném seznamu účinkujících 11. ročníku festivalu Punkáči deťom, 24.–27. 8. 2022 na letišti v Trenčíně."
+      "title": "!V.V.Ú. – oficiální historie kapely",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/o_kapele",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Uvádí vznik na podzim 2019 po odchodu Štěpána Málka z N.V.Ú., sestavu, vývoj a hudební styl."
     },
     {
       "id": "S2",
-      "title": "Punkáči deťom 2022 – seznam vystupujících",
+      "title": "!V.V.Ú. – oficiální web a diskografie",
+      "publisher": "!V.V.Ú.",
+      "url": "https://www.veveucka.cz/",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_website_and_discography",
+      "notes": "Uvádí debutové album, koncerty a styl punk'n'roll."
+    },
+    {
+      "id": "S3",
+      "title": "!V.V.Ú. – profil a diskografie",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/vvuofficial",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile_and_discography",
+      "notes": "Uvádí Pardubice, punk, sestavu, skladby Tequila Death (2020), Dno (2020) a počet koncertů."
+    },
+    {
+      "id": "S4",
+      "title": "V.V.Ú. – profil a diskografie",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=1802-V-V-U",
+      "accessed_at": "2026-12-13",
+      "type": "band_history_and_discography",
+      "notes": "Uvádí aktivitu od roku 2019, původ na Pardubicku, sestavu a album z roku 2023."
+    },
+    {
+      "id": "S5",
+      "title": "!V.V.Ú. – profil kapely",
       "publisher": "GoOut",
-      "url": "https://goout.net/en/punkaci-detom-2022/ezgrsjf/",
-      "accessed_at": "2026-12-12",
-      "type": "festival_artist_listing",
-      "notes": "Doplňkový festivalový seznam uvádí interpreta mezi vystupujícími ročníku 2022."
+      "url": "https://goout.net/cs/v-v-u/pzclhgg/",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile",
+      "notes": "Potvrzuje vznik na podzim 2019 po odchodu Štěpána Málka z N.V.Ú. a styl melodický punk and roll se ska/reggae prvky."
+    },
+    {
+      "id": "S6",
+      "title": "Punkáči deťom 2022 – oficiální lineup",
+      "publisher": "Inviton",
+      "url": "https://www.inviton.eu/e-11976/festival-punkaci-detom-2022",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Uvádí V.V.Ú. mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
     }
   ],
   "field_verification": {
@@ -46,36 +104,78 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/rok-do": {
       "verified": false,
@@ -94,31 +194,162 @@
       "source_ids": []
     },
     "/diskografie": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/sources": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     },
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
     }
   }
 }
