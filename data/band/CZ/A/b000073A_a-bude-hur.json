@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká underpunková skupina spojená s Hříměždicemi a dobříšským okolím. Kapela uvádí, že vznikla 24. dubna 1992, název přijala 30. dubna, první zkoušku absolvovala 2. května a první koncert odehrála 9. května 1992 v hostinci U Drobečka. V počátcích odehrála přibližně patnáct koncertů do roku 1997 a pořídila tři dema.",
+  "description": "Česká underpunková skupina spojená s Hříměždicemi a dobříšským okolím. Kapela uvádí, že vznikla 24. dubna 1992, název přijala 30. dubna, první zkoušku absolvovala 2. května a první koncert odehrála 9. května 1992 v hostinci U Drobečka. V počátcích odehrála přibližně patnáct koncertů do roku 1997 a pořídila tři dema. Vystoupení na Punk Islandu v Dobrohošti 22.–23. 7. 2005 dokládá dobový festivalový program.",
   "rok-od": 1992,
   "rok-do": null,
   "prvni koncert": "1992-05-09",
@@ -83,6 +83,24 @@
       "accessed_at": "2026-12-09",
       "type": "discography_and_concerts",
       "notes": "Doplňuje diskografii alb a koncertní působení."
+    },
+    {
+      "id": "S_PI2005",
+      "title": "Punk Island 2005 – program a line-up",
+      "publisher": "Punk Portál",
+      "url": "https://www.punkportal.hu/article.php?id=525",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup",
+      "notes": "Program festivalu 22.–23. 7. 2005 v Dobrohošti uvádí A Bude Hůř mezi pátečními účinkujícími."
+    },
+    {
+      "id": "S_HISTORY",
+      "title": "A bude hůř – historie kapely",
+      "publisher": "A bude hůř",
+      "url": "https://abudehur.com/historie.html",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_history",
+      "notes": "Oficiální historie, styl underpunk a historické sestavy."
     }
   ],
   "field_verification": {
@@ -147,7 +165,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S_PI2005",
+        "S_HISTORY"
       ]
     },
     "/rok-od": {
@@ -363,7 +383,9 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S_PI2005",
+        "S_HISTORY"
       ]
     },
     "/field_verification": {
