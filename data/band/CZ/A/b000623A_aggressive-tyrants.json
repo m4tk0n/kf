@@ -1,0 +1,454 @@
+{
+  "id": "b000623A",
+  "name": "Aggressive Tyrants",
+  "genres": [
+    "goregrind",
+    "grindcore",
+    "death metal",
+    "hardcore"
+  ],
+  "country": "CZ",
+  "city": "Světlá nad Sázavou",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/aggressivetyrants",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká extrémní kapela ze Světlé nad Sázavou, založená v létě 1993. V počátcích hrála tvrdý metal, později prošla hardcoreovou etapou a ustálila se na goregrindu a grindcore. V letech 1993–1997 se střídali baskytaristé; od roku 1997 kapela působila v triu Jarda (bicí), Jindřich/Jindra Jasan (kytara a zpěv) a Semínko (basa a zpěv). Vydala několik dem, nulté album Aggressive Tyrants (2002), pozdější nahrávky a album Ve Jménu Sexu (2023). Patří k dlouhodobě aktivním českým grindovým kapelám a odehrála stovky koncertů. Vystoupila na koncertě U Pacienta v Babicích v dubnu 2002.",
+  "rok-od": 1993,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": null,
+      "nazev": "A miminko je na světě",
+      "nosic": "demo"
+    },
+    {
+      "rok": null,
+      "nazev": "Sexuální patologický aggressor",
+      "nosic": "demo"
+    },
+    {
+      "rok": 1997,
+      "nazev": "Demo '97",
+      "nosic": "demo"
+    },
+    {
+      "rok": null,
+      "nazev": "Žužlání klitoristu zdechlé narkomanky",
+      "nosic": "demo"
+    },
+    {
+      "rok": 2002,
+      "nazev": "Aggressive Tyrants",
+      "nosic": "album"
+    },
+    {
+      "rok": 2023,
+      "nazev": "Ve Jménu Sexu",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Aggressive Tyrants – oficiální archiv a historie",
+      "publisher": "Cecek Records",
+      "url": "https://www.cecek.com/tyrants.php3",
+      "accessed_at": "2026-12-13",
+      "type": "label_band_archive",
+      "notes": "Uvádí vznik v létě 1993, ranou sestavu, čtyři dema, album Aggressive Tyrants (2002) a koncertní činnost."
+    },
+    {
+      "id": "S2",
+      "title": "Aggressive Tyrants – profil a historie",
+      "publisher": "Obscene Extreme",
+      "url": "https://obsceneextreme.cz/cs/bands/detail/id/aggressive-tyrants/2022",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_history",
+      "notes": "Uvádí český původ, vývoj od hardcore k grindcore a historii kapely."
+    },
+    {
+      "id": "S3",
+      "title": "Aggressive Tyrants – profil a diskografie",
+      "publisher": "Metal Archives",
+      "url": "https://www.metal-archives.com/bands/Aggressive_Tyrants/47896",
+      "accessed_at": "2026-12-13",
+      "type": "metal_band_database",
+      "notes": "Uvádí Světlou nad Sázavou, vznik 1993, death metal/grindcore a sestavu."
+    },
+    {
+      "id": "S4",
+      "title": "Aggressive Tyrants – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/aggressivetyrants",
+      "accessed_at": "2026-12-13",
+      "type": "official_band_profile",
+      "notes": "Uvádí goregrind/grind-hardcore, Světlou nad Sázavou, historii a sestavu."
+    },
+    {
+      "id": "S5",
+      "title": "Aggressive Tyrants – album Ve Jménu Sexu",
+      "publisher": "Bugrfest",
+      "url": "https://www.bugrfest.com/aggressive-tyrants-bugrfest-2026/",
+      "accessed_at": "2026-12-13",
+      "type": "release_announcement",
+      "notes": "Uvádí vznik v roce 1993, více než 30 let existence a album Ve Jménu Sexu (2023)."
+    },
+    {
+      "id": "S6",
+      "title": "Koncert U Pacienta – program",
+      "publisher": "Cecek Records",
+      "url": "https://cecek.com/main.php3?id=2",
+      "accessed_at": "2026-12-13",
+      "type": "event_announcement",
+      "notes": "Uvádí Aggressive Tyrants v programu 20. 4. 2002 v Babicích u Havlíčkova Brodu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/4/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/diskografie/5/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    }
+  }
+}
