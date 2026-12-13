@@ -17,7 +17,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská crossoverová kapela Digitus In Recto, která kombinovala nu-metal, nu-rock, punk a další metalové i elektronické vlivy. Prameny se rozcházejí v určení domovského města: dobová zpráva Metalopolis z roku 2002 označuje kapelu za martinskou, zatímco pozdější profil Bandzone ji uvádí jako bratislavskou; místo proto zůstává nevyřešené. Kapela se na scéně pohybovala přibližně od let 1994–1997 (Bandzone uvádí vznik 1994, Metalopolis 1996–1997). Vydala album Switch!!! (2003) a nahrávku Fresh Trash; v roce 2002 je doložena také kazeta This Is Mandarincore!!!. Dobový program Punk Islandu V uvádí Digitus In Recto mezi účinkujícími v Dobrohošti v červenci 2006.",
+  "description": "Slovenská crossoverová kapela Digitus In Recto, která kombinovala nu-metal, nu-rock, punk a další metalové i elektronické vlivy. Prameny se rozcházejí v určení domovského města: dobová zpráva Metalopolis z roku 2002 označuje kapelu za martinskou, zatímco pozdější profil Bandzone ji uvádí jako bratislavskou; místo proto zůstává nevyřešené. Kapela se na scéně pohybovala přibližně od let 1994–1997 (Bandzone uvádí vznik 1994, Metalopolis 1996–1997). Vydala album Switch!!! (2003) a nahrávku Fresh Trash; v roce 2002 je doložena také kazeta This Is Mandarincore!!!. Dobový program Punk Islandu V uvádí Digitus In Recto mezi účinkujícími v Dobrohošti v červenci 2006. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "diskografie": [
     {
       "title": "This Is Mandarincore!!!",
@@ -81,6 +81,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu V uvádí Digitus In Recto v pátečním programu 21.–22. 7. 2006 v Dobrohošti."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -157,7 +166,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "PI2006_PG"
       ]
     },
     "/diskografie": {
@@ -198,7 +208,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -207,6 +218,38 @@
         "S1",
         "S2"
       ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
     }
   },
   "rok-od": 1996
