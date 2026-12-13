@@ -26,7 +26,6 @@
     "b000680P",
     "b000679P",
     "b000673Q",
-    "b000674S",
     "b000675S",
     "b000341S",
     "b000021S",
@@ -51,7 +50,7 @@
       "url": "https://festivaly.eu/sk/interpreti/naco-nazov/2426/uskutocnene-akcie",
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
-      "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+      "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty. Line-up includes an act named “SAS”. Its identity could not be tied reliably to the existing S.A.S. profile from Nýřany, so no band_id is assigned until the match is confirmed."
     },
     {
       "id": "S64",
@@ -171,10 +170,14 @@
       ]
     },
     "/band_ids": {
-      "verified": true,
+      "verified": false,
       "source_ids": [
-        "S65",
-        "S64"
+        "S49",
+        "S64",
+        "S50",
+        "S51",
+        "S52",
+        "S65"
       ]
     },
     "/tour_id": {
