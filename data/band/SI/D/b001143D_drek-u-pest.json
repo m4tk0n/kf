@@ -22,9 +22,9 @@
   "url_logo": null,
   "diskografie": [
     {
-      "title": "Umij si roke pred večerjo",
-      "year": 2006,
-      "type": "album"
+      "rok": 2006,
+      "nazev": "Umij si roke pred večerjo",
+      "nosic": "album"
     }
   ],
   "sources": [
@@ -200,27 +200,6 @@
         "S3"
       ]
     },
-    "/diskografie/0/title": {
-      "verified": true,
-      "source_ids": [
-        "S2",
-        "S3"
-      ]
-    },
-    "/diskografie/0/year": {
-      "verified": true,
-      "source_ids": [
-        "S2",
-        "S3"
-      ]
-    },
-    "/diskografie/0/type": {
-      "verified": true,
-      "source_ids": [
-        "S2",
-        "S3"
-      ]
-    },
     "/sources": {
       "verified": true,
       "source_ids": [
@@ -390,6 +369,27 @@
     "/sources/4/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
     }
   }
 }
