@@ -2,39 +2,38 @@
   "id": "b001182A",
   "name": "Analohg",
   "country": "DE",
-  "city": null,
+  "city": "Hameln",
   "genres": [
     "Deutschpunk",
     "punk rock"
   ],
-  "prvni_koncert": null,
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Německá melodická Deutschpunková kapela Analohg. Katalog nahrávek ji řadí do německé punkové scény a dokládá alba Hallo wir sind's (2000), Ihr habt es so gewollt (2002) a Nichts als Fragen (2007); v roce 2005 vydala společný split LP Vitalienbrüder s kapelou Hausvabot. V roce 2003 absolvovala turné po Německu, Rakousku a Česku společně s Mururoa Attäck a Suffrakete Punkhorst. Dobový program Punk Islandu IV ji uvádí pod grafickou variantou názvu „AnalOGH“ a s označením (D) v sobotu 23. 7. 2005. Město původu, rok vzniku a sestava zatím nejsou spolehlivě ověřeny.",
+  "description": "Německá melodická Deutschpunková kapela Analohg. Katalog nahrávek ji řadí do německé punkové scény a dokládá alba Hallo wir sind's (2000), Ihr habt es so gewollt (2002) a Nichts als Fragen (2007); v roce 2005 vydala společný split LP Vitalienbrüder s kapelou Hausvabot. V roce 2003 absolvovala turné po Německu, Rakousku a Česku společně s Mururoa Attäck a Suffrakete Punkhorst. Dobový program Punk Islandu IV ji uvádí pod grafickou variantou názvu „AnalOGH“ a s označením (D) v sobotu 23. 7. 2005. Město původu Hameln dokládá retrospektivní text k německé scéně; rok vzniku a sestava zatím nejsou spolehlivě ověřeny.",
   "diskografie": [
     {
-      "title": "Hallo wir sind's",
-      "year": 2000,
-      "type": "album"
+      "rok": 2000,
+      "nazev": "Hallo wir sind's",
+      "nosic": "album"
     },
     {
-      "title": "Ihr habt es so gewollt",
-      "year": 2002,
-      "type": "album"
+      "rok": 2002,
+      "nazev": "Ihr habt es so gewollt",
+      "nosic": "album"
     },
     {
-      "title": "Vitalienbrüder",
-      "year": 2005,
-      "type": "split"
+      "rok": 2005,
+      "nazev": "Vitalienbrüder",
+      "nosic": "split LP"
     },
     {
-      "title": "Nichts als Fragen",
-      "year": 2007,
-      "type": "album"
+      "rok": 2007,
+      "nazev": "Nichts als Fragen",
+      "nosic": "album"
     }
   ],
   "members": [],
@@ -74,6 +73,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program uvádí AnalOGH (D) v sobotním line-upu Punk Islandu 23. 7. 2005 v Dobrohošti."
+    },
+    {
+      "title": "Hausvabot / Analohg – tour and band origin",
+      "publisher": "Bürgerstimmen im Göttingerland",
+      "url": "https://xn--dddelei-n2a.de/to_2012_buergerstimmen/kultur/konzert_1081.htm",
+      "accessed_at": "2026-12-13",
+      "type": "band_history",
+      "notes": "Retrospektivní text k Hausvabot uvádí Analohg jako kapelu z Hamelnu a zmiňuje společnou split LP Vitalienbrüder z roku 2005.",
+      "id": "S5"
     }
   ],
   "field_verification": {
@@ -97,18 +105,16 @@
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S5"
+      ]
     },
     "/genres": {
       "verified": true,
       "source_ids": [
         "S1"
       ]
-    },
-    "/prvni_koncert": {
-      "verified": false,
-      "source_ids": []
     },
     "/urls": {
       "verified": false,
@@ -165,43 +171,7 @@
         "S1"
       ]
     },
-    "/diskografie/0/title": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/0/year": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/0/type": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
     "/diskografie/1": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/1/title": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/1/year": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/1/type": {
       "verified": true,
       "source_ids": [
         "S1"
@@ -213,43 +183,7 @@
         "S2"
       ]
     },
-    "/diskografie/2/title": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
-    },
-    "/diskografie/2/year": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
-    },
-    "/diskografie/2/type": {
-      "verified": true,
-      "source_ids": [
-        "S2"
-      ]
-    },
     "/diskografie/3": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/3/title": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/3/year": {
-      "verified": true,
-      "source_ids": [
-        "S1"
-      ]
-    },
-    "/diskografie/3/type": {
       "verified": true,
       "source_ids": [
         "S1"
@@ -402,8 +336,117 @@
     "/rok-do": {
       "verified": false,
       "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/2/rok": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/2/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/diskografie/3/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/3/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": false,
+      "source_ids": []
     }
   },
   "rok-od": null,
-  "rok-do": null
+  "rok-do": null,
+  "prvni koncert": null
 }
