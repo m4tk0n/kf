@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Maďarská hardcore/thrashmetalová kapela, která vznikla v létě 2005 po rozpadu skupiny Cadaveres de Tortugas. Novou sestavu založil kytarista Péter Körmöczi; skupina navázala na hudební odkaz předchozí kapely, ale postupně si vytvořila vlastní zvuk. V roce 2006 vydala debutové album Soul of a New Breed, v roce 2007 EP Lost Souls – The Hidden Tracks a v listopadu 2008 druhé album Evilution. Je uvedena v dobovém oznámení Punk Islandu vol. 5 (2006). Nejde o stejnou entitu jako dřívější Cadaveres de Tortugas.",
+  "description": "Maďarská hardcore/thrashmetalová kapela, která vznikla v létě 2005 po rozpadu skupiny Cadaveres de Tortugas. Novou sestavu založil kytarista Péter Körmöczi; skupina navázala na hudební odkaz předchozí kapely, ale postupně si vytvořila vlastní zvuk. V roce 2006 vydala debutové album Soul of a New Breed, v roce 2007 EP Lost Souls – The Hidden Tracks a v listopadu 2008 druhé album Evilution. Je uvedena v dobovém oznámení Punk Islandu vol. 5 (2006). Nejde o stejnou entitu jako dřívější Cadaveres de Tortugas. Účast na Punk Islandu V v Dobrohošti je doložena ročníkovým archivem PUNKGEN; přesné datum festivalu se mezi archivními záznamy rozchází.",
   "rok-od": 2005,
   "rok-do": null,
   "prvni koncert": null,
@@ -73,6 +73,15 @@
       "accessed_at": "2026-12-13",
       "type": "music_database_band_profile",
       "notes": "Dokládá, že Cadaveres de Tortugas působili v letech 1993–2005 a po rozpadu v roce 2005 založil Péter Körmöczi novou kapelu Cadaveres."
+    },
+    {
+      "id": "PI2006_PG",
+      "title": "PUNKGEN – Punk Island 5 (2006)",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2006",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový archiv PUNKGEN uvádí kapelu v line-upu Punk Islandu 5 v Dobrohošti. Pozor na rozpor v dataci festivalu: koncertní archiv uvádí 21.–22. 7. 2006, fotogalerie PUNKGEN označuje Punk Island V jako 14.–15. 7. 2006; přesné datum proto z tohoto zdroje nevyvozujeme."
     }
   ],
   "field_verification": {
@@ -145,7 +154,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2006_PG"
       ]
     },
     "/rok-od": {
@@ -182,7 +192,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "PI2006_PG"
       ]
     },
     "/diskografie/0": {
@@ -359,6 +370,38 @@
     },
     "/sources/2/notes": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
