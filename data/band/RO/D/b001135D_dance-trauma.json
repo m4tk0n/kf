@@ -1,0 +1,363 @@
+{
+  "id": "b001135D",
+  "name": "Dance Trauma",
+  "genres": [
+    "ska-punk"
+  ],
+  "country": "RO",
+  "city": "Cluj-Napoca",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Rumunská ska-punková kapela z Cluj-Napoca. Vznikla v roce 2003 přejmenováním a přesunem projektu Trauma ze Sibiu do Cluj-Napoca. Pod názvem Dance Trauma koncertovala pravidelně přibližně deset let; debutové album Sensimilla vyšlo v roce 2006. Je uvedena v programu Punk Islandu IV v Dobrohošti v červenci 2005 a její účast na Punk Islandu 2006 dokládá setlistový archiv. Předchozí koncertně doložený název Trauma je veden samostatně pod ID b001136T.",
+  "rok-od": 2003,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 2006,
+      "nazev": "Sensimilla",
+      "nosic": "album"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Dance Trauma – historie kapely",
+      "publisher": "Adevărul",
+      "url": "https://adevarul.ro/stiri-locale/oradea/dance-trauma-a-cantat-aseara-pentru-oradenii-punk-1179559.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí ska-punkovou kapelu, vznik projektu Trauma v Sibiu v roce 2001, přestěhování do Cluj-Napoca a přejmenování na Dance Trauma v roce 2003."
+    },
+    {
+      "id": "S2",
+      "title": "Dance Trauma – biografie a diskografie",
+      "publisher": "Atelier LiterNet",
+      "url": "https://atelier.liternet.ro/articol/21389/Dance-Trauma/E-uri-Ska-Punk-Ska.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Uvádí změnu názvu na Dance Trauma v roce 2003 po přesunu do Cluj-Napoca, přibližně desetiletou koncertní aktivitu a debutové album Sensimilla (2006)."
+    },
+    {
+      "id": "S3",
+      "title": "Punk Island IV – 2005",
+      "publisher": "PunkGen",
+      "url": "https://www.punkgen.sk/koncerty.php?year=2005",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Ročníkový přehled uvádí Dance Trauma v pátečním programu Punk Islandu IV 22. 7. 2005."
+    },
+    {
+      "id": "S4",
+      "title": "Punk Island 2006 – setlistový archiv",
+      "publisher": "setlist.fm",
+      "url": "https://www.setlist.fm/festival/2006/punk-island-2006-73d4ba55.html",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Archiv uvádí Dance Trauma v pátečním programu Punk Islandu 21. 7. 2006."
+    },
+    {
+      "id": "S5",
+      "title": "Punk Island vol. 5 – 2006",
+      "publisher": "Punk Portál",
+      "url": "https://punkportal.hu/news.php?from=1919",
+      "accessed_at": "2026-12-13",
+      "type": "festival_lineup_archive",
+      "notes": "Dobový článek k ročníku 21.–22. 7. 2006; seznam festivalových účinkujících doplňuje archiv setlist.fm."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nazev": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": false,
+      "source_ids": []
+    }
+  }
+}
