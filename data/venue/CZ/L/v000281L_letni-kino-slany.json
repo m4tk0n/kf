@@ -1,0 +1,276 @@
+{
+  "id": "v000281L",
+  "name": "Letní kino Slaný",
+  "country": "CZ",
+  "city": "Slaný",
+  "address": {
+    "street": "Politických vězňů",
+    "number": "1493/9",
+    "postal_code": "274 01"
+  },
+  "description": "Venkovní kulturní a koncertní areál ve Slaném, fungující od roku 1959. Nachází se v přírodním prostředí lesoparku Na Hájích. Kapacita činí přibližně 1 700 míst k sezení a až 3 000 osob včetně stojících návštěvníků. Areál hostí mimo jiné dvoudenní Slánský festival Valník.",
+  "urls": {
+    "web": "https://www.kultura.slansko.cz/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Letní kino Slaný – oficiální kontaktní stránka",
+      "publisher": "Kultura Slaný (archiv)",
+      "url": "https://old.kultura.slansko.cz/kino/kontakt",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_profile",
+      "notes": "Uvádí přesnou adresu Politických vězňů 1493/9, 274 01 Slaný, telefon a charakter areálu."
+    },
+    {
+      "id": "S2",
+      "title": "Letní kino Slaný – profil místa",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/letni-kino-slany/vzyop/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_profile",
+      "notes": "Uvádí adresu Politických vězňů 1493, kapacitu 1 700 míst k sezení a až 3 000 osob včetně stojících návštěvníků; popisuje areál v lesoparku Na Hájích."
+    },
+    {
+      "id": "S3",
+      "title": "Slánský rockový open air festival Valník 2024 (No. 25)",
+      "publisher": "Darkzin",
+      "url": "https://collaborate.darkzin.cz/archiv-probehlych-akci/slansky-rockovy-open-air-festival-valnik-2024-no-25-/",
+      "accessed_at": "2026-12-13",
+      "type": "venue_event_reference",
+      "notes": "Potvrzuje, že Letní kino Slaný hostilo festival Valník 16.–17. 8. 2024."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/postal_code": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    }
+  }
+}
