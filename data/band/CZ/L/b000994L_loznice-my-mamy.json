@@ -1,0 +1,129 @@
+{
+  "id": "b000994L",
+  "name": "Ložnice mý mámy",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Začínající punková kapela, kterou pořadatel Benefičáku na číču označil za juniory festivalu. Její vystoupení na Kostlivec festu v Kostelci nad Orlicí 23. 5. 2026 uvádí koncertní archiv P.U.M.; další údaje o původu a historii zatím nejsou ověřeny.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "P.U.M. – koncertní archiv 2026",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/pum?at=gig&gy=2026",
+      "accessed_at": "2026-12-13",
+      "type": "band_concert_archive",
+      "notes": "Uvádí line-up Kostlivec festu 23. 5. 2026 včetně kapel Ložnice mý mámy, !V.V.Ú., Zupper, Bez Šance, Antikorozní základ, Klika vod hajzlu, Takhle Vole a Víčko."
+    },
+    {
+      "id": "S2",
+      "title": "Benefičák na číču – profil a program",
+      "publisher": "Spolek Společně srdcem pro zvířata",
+      "url": "https://festival.sspz.cz/index.html",
+      "accessed_at": "2026-12-13",
+      "type": "official_festival_lineup",
+      "notes": "Pořadatel označuje Ložnici mý mámy za začínající kapelu a juniory festivalu; uvádí ji v line-upu 18. 7. 2026."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
