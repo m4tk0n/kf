@@ -1,0 +1,148 @@
+{
+  "id": "b000966H",
+  "name": "Hibakusha",
+  "genres": [
+    "crust",
+    "hardcore punk"
+  ],
+  "country": "CZ",
+  "city": "Orlová",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Česká crust/hardcore punková kapela z Orlové, založená v listopadu 1996. Rozhovor z roku 2002 popisuje její sestavu a hudební propojení punku, hardcore a crustu. Kapela vystoupila na Kravál festu No. 3 dne 8. 8. 2003.",
+  "rok-od": 1996,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Hibakusha – rozhovor a historie kapely",
+      "publisher": "Czechcore",
+      "url": "https://www.czechcore.cz/Hibakusha-P1077601.html",
+      "accessed_at": "2026-12-13",
+      "type": "band_interview",
+      "notes": "Rozhovor z 9. 12. 2002 uvádí orlovskou kapelu Hibakusha, vznik v listopadu 1996, členy, styl kombinující punk, hardcore a crust a nahrávku Little Boy, 8:15. Údaj o roce vydání této nahrávky se v rozhovoru liší, proto není přebírán do diskografie."
+    },
+    {
+      "id": "S2",
+      "title": "Hibakusha – profil kapely",
+      "publisher": "Obscene Extreme",
+      "url": "https://obsceneextreme.cz/cs/bands/detail/id/hibakusha/2013",
+      "accessed_at": "2026-12-13",
+      "type": "festival_band_biography",
+      "notes": "Profil potvrzuje český původ kapely, Orlovou a crust/grind charakter."
+    },
+    {
+      "id": "S3",
+      "title": "Report z třetího Kunčického Kraválu",
+      "publisher": "Němá barikáda / Czechcore",
+      "url": "https://nemabarikada.czechcore.cz/archiv3.html",
+      "accessed_at": "2026-12-13",
+      "type": "contemporary_event_report",
+      "notes": "Dobový report výslovně uvádí Hibakusha mezi 11 kapelami, které skutečně vystoupily na Kravál festu No. 3 dne 8. 8. 2003."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
