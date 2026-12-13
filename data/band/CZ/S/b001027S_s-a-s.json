@@ -1,0 +1,153 @@
+{
+  "id": "b001027S",
+  "name": "S.A.S.",
+  "genres": [
+    "punk",
+    "punk rock"
+  ],
+  "country": "CZ",
+  "city": "Nýřany",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/sas",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Punkrocková kapela z Nýřan s kořeny v roce 1993. Prošla několika změnami názvu a sestavy; současné trio tvoří Mařena, Láwa a Pegi. Na koncertě Punks and Skins United v Brně 1. 11. 2025 vystoupila společně se Stopif a Pilsner Oiquell.",
+  "rok-od": 1993,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S2",
+      "title": "Punks and Skins United vol. 8 – line-up",
+      "publisher": "SMSticket",
+      "url": "https://www.smsticket.cz/vstupenky/58660-punks-and-skins-united-vol-8-nova-melodka-brno-evil-conduct",
+      "accessed_at": "2026-12-13",
+      "type": "concert_listing",
+      "notes": "Uvádí Evil Conduct, Pilsner Oiquell, S.A.S. a Stopif na koncertě v Brně 1. 11. 2025."
+    },
+    {
+      "id": "S4",
+      "title": "S.A.S. – profil kapely",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/sas",
+      "accessed_at": "2026-12-13",
+      "type": "band_profile_and_history",
+      "notes": "Uvádí Nýřany, punkrockové zaměření a kořeny v roce 1993."
+    },
+    {
+      "id": "S5",
+      "title": "S.A.S. – historie kapely",
+      "publisher": "Badysfest",
+      "url": "https://www.badysfest.cz/kapely/s-a-s",
+      "accessed_at": "2026-12-13",
+      "type": "band_biography",
+      "notes": "Popisuje historii kapely od první sestavy Lahvátor na Domažlicku."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S4",
+        "S5"
+      ]
+    }
+  }
+}
