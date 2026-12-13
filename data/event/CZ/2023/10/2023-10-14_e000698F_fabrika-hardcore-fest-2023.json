@@ -1,0 +1,322 @@
+{
+  "id": "e000698F",
+  "name": "Fabrika Hardcore Fest 2023",
+  "datum_od": "2023-10-14",
+  "datum_do": "2023-10-14",
+  "country": "CZ",
+  "city": "České Budějovice",
+  "venue_id": "v000283M",
+  "band_ids": [
+    "b001306W",
+    "b001242S",
+    "b001307A",
+    "b001308N",
+    "b000536K",
+    "b001309M",
+    "b001310L"
+  ],
+  "tour_id": null,
+  "time_start": "17:00",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Fabrika Hardcore Fest 2023",
+      "publisher": "MC Fabrika",
+      "url": "https://www.mcfabrika.cz/akce/fabrika-hardcore-fest-2023",
+      "accessed_at": "2026-12-13",
+      "type": "official_event_program",
+      "notes": "Oficiální stránka klubu uvádí 14. 10. 2023, sedm kapel WORST (Brazílie), Streetmachine, Abbie Falls, No Face No Case, Konfront, Mad Rabbits a Libido Challenge. Dveře se otevírají v 16:00; první koncert Libido Challenge začíná v 17:00, následují Mad Rabbits 18:00, No Face No Case 19:00, Konfront 20:00, Abbie Falls 21:00, Streetmachine 22:00 a Worst 23:00."
+    },
+    {
+      "id": "S2",
+      "title": "Kalendář akcí na říjen 2023",
+      "publisher": "MC Fabrika",
+      "url": "https://www.mcfabrika.cz/kalendar-akci/2023/10",
+      "accessed_at": "2026-12-13",
+      "type": "official_venue_calendar",
+      "notes": "Potvrzuje termín 14. 10. 2023, začátek otevření klubu v 16:00 a charakter festivalu jako sedm kapel z české i zahraniční hardcore/metalcore/deathcore scény."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2023-10-14",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Oficiální stránka festivalu i kalendář klubu potvrzují datum 14. 10. 2023."
+    }
+  ],
+  "notes": "Oficiální line-up obsahuje sedm kapel. Čas 16:00 je otevření klubu; první koncert začíná v 17:00. Setlist a časy všech vystoupení jsou doloženy na oficiální stránce MC Fabrika.",
+  "field_verification": {
+    "/id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/time_start": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
