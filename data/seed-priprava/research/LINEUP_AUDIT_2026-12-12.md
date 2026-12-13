@@ -978,3 +978,11 @@ Event `e000656M` byl rozšířen z 15 na 36 profilovaných účinkujících:
 ### Doplněný koncert z roku 2023
 - `e000689T` The Casualties / Rumkicks / N.V.Ú. / Ostrov P – První Patro, Brno, 16. 11. 2023 od 19:00. Vytvořen event a index `indexe_CZ_2023-11.json`; propojeny všechny čtyři profily. SMS Ticket potvrzuje kompletní čtveřici, zatímco Festivaly.eu ve svém seznamu účinkujících vynechává Ostrov P. Rozpor je zachován v poznámce eventu.
 - Venue `v000271P` První Patro doplněno o ověřenou adresu Dominikánská 342/19 podle archivu Darkzin a Festivaly.eu.
+
+
+### Další koncert N.V.Ú. v roce 2026 – Podzimní punkování, Lesnice
+- `e000690P` Podzimní punkování – Kulturní dům Lesnice, 7. 11. 2026. Vytvořen event, měsíční index a profil venue `v000279K`.
+- Podrobný program Vikendo uvádí sedm kapel: Punkce (`b001290P`), Do Řady (`b000103D`), Bez Šance (`b000444B`), Punk Floid (`b000371P`), N.V.Ú. (`b000134N`), Volant (`b000360V`) a Doživotní Lekce (`b001291D`). Časy jednotlivých setů jsou zapsány v poznámce eventu; N.V.Ú. má uvedeno 21:35–22:20.
+- Vznikly profily Punkce a Doživotní Lekce; existující profily ostatních pěti kapel byly propojeny s akcí.
+- Vikendo v souhrnu mluví o šesti kapelách, ale jeho podrobný rozpis obsahuje sedm. Rozpor zůstává zaznamenán.
+- Místo je nejednoznačné: Darkzin uvádí Kulturní dům Lesnice, Lesnice 168; Bandsintown uvádí Obecní úřad Lesnice, Lesnice 46; Vikendo uvádí „Punk Floid 370“. Zatím je v eventu propojen Kulturní dům Lesnice podle archivu místa, ostatní varianty jsou zachovány jako rozpor.
