@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková kapela z Mostu založená v roce 2001 po rozpadu Malomocnosti prázdnoty. Založili ji dva bývalí členové Malomocnosti prázdnoty; v dobových profilech se uvádí sestava Filda (zpěv), Palous (basa), Paříž (kytara) a Šípus (bicí). Kapela vydala mimo jiné album Dva v jednom (2010). Na festivalu Barvy léta na pražském Džbánu 21. 5. 2010 hrála podle dobového programu jako první účinkující.",
+  "description": "Punkrocková kapela z Mostu založená v roce 2001 po rozpadu Malomocnosti prázdnoty. Založili ji dva bývalí členové Malomocnosti prázdnoty; v dobových profilech se uvádí sestava Filda (zpěv), Palous (basa), Paříž (kytara) a Šípus (bicí). Kapela vydala mimo jiné album Dva v jednom (2010). Na festivalu Barvy léta na pražském Džbánu 21. 5. 2010 hrála podle dobového programu jako první účinkující. Kapela oznámila ukončení činnosti na začátku září 2013; koncert v M-klubu 8. 11. 2013 byl jednou z posledních příležitostí ji vidět.",
   "rok-od": 2001,
   "rok-do": 2013,
   "prvni koncert": null,
@@ -23,7 +23,7 @@
     {
       "rok": 2004,
       "nazev": "Báječný svět",
-      "nosic": "CD"
+      "nosic": null
     },
     {
       "rok": 2010,
@@ -76,6 +76,15 @@
       "accessed_at": "2026-12-14",
       "type": "band_concert_archive",
       "notes": "Dobový program uvádí Spínací špendlík na Barvách léta 21. 5. 2010 v Praze na Džbánu v čase 13:00–13:30."
+    },
+    {
+      "id": "S6",
+      "title": "Barb Wire Dolls: Objev punkové scény míří do M-klubu",
+      "publisher": "Kulturní zařízení Valašského Meziříčí",
+      "url": "https://www.kino.kzvalmez.dev.cube-studio.cz/tiskovy-servis/barb-wire-dolls-objev-punkove-sceny-miri-do-m-klubu-/",
+      "accessed_at": "2026-12-14",
+      "type": "venue_event_announcement",
+      "notes": "Článek uvádí, že Spínací špendlík na začátku září 2013 oznámil konec působení; koncert 8. 11. 2013 je popisován jako jedna z posledních příležitostí vidět kapelu."
     }
   ],
   "field_verification": {
@@ -160,7 +169,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -173,7 +183,7 @@
     "/rok-do": {
       "verified": true,
       "source_ids": [
-        "S4"
+        "S6"
       ]
     },
     "/prvni koncert": {
@@ -238,7 +248,7 @@
     "/diskografie/1/nosic": {
       "verified": true,
       "source_ids": [
-        "S3"
+        "S6"
       ]
     },
     "/sources": {
@@ -248,7 +258,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/sources/0": {
@@ -410,6 +421,39 @@
     "/sources/4/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
     }
-  }
+  },
+  "rok_do": 2013
 }
