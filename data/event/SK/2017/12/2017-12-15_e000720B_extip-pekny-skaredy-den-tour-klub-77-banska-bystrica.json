@@ -8,6 +8,7 @@
   "venue_id": "v000297K",
   "band_ids": [
     "b000044E",
+    "b001330J",
     "b001329C"
   ],
   "tour_id": null,
@@ -38,7 +39,7 @@
       "url": "https://bbonline.sk/tipy-na-vikend-zasnezena-popoluska-na-amfiku-legenda-punku-v-klube-77-ci-basketbalovy-zapas/",
       "accessed_at": "2026-12-14",
       "type": "local_press_event_announcement",
-      "notes": "Článek z 14. 12. 2017 uvádí 15. 12. 2017 v Klubu 77 koncert Extip, JB a Chudáci. Identita účinkujícího JB není bezpečně sjednocena s pozdějším projektem JB – Kings of Dirty Rock'n'roll; proto není přidělen band_id."
+      "notes": "Článek z 14. 12. 2017 uvádí 15. 12. 2017 v Klubu 77 koncert Extip, JB a Chudáci; potvrzuje kompletní zveřejněný lineup této akce."
     }
   ],
   "date_claims": [
@@ -100,7 +101,7 @@
       ]
     },
     "/band_ids": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
         "S1",
         "S2",
@@ -177,7 +178,6 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2",
         "S3"
       ]
     },
@@ -276,6 +276,12 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     }
   }
 }
