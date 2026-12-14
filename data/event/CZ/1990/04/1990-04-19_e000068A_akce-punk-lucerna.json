@@ -23,6 +23,24 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 19. 4. 1990, Lucerna, Akce Punk; mezi hosty Tři sestry, Šanov, Plexis a Slobodná Európa."
+    },
+    {
+      "id": "S2",
+      "title": "Punk and Oi! Rebellion? Music and commodification of the youth subcultures in Czechoslovakia at the turn of the 1980–90s",
+      "publisher": "Academic article",
+      "url": "https://www.academia.edu/122621159/Punk_and_Oi_Rebellion_Music_and_commodification_of_the_youth_subcultures_in_Czechoslovakia_at_the_turn_of_the_1980_90s",
+      "accessed_at": "2026-12-14",
+      "type": "academic_study",
+      "notes": "Rozlišuje živé účinkující akce od studiových nahrávek na následné LP: Do řady! a Temelín se na sampleru objevují se studiovými nahrávkami, nikoli jako účinkující koncertu."
+    },
+    {
+      "id": "S3",
+      "title": "Akce punk",
+      "publisher": "CzechMusic Database",
+      "url": "https://czechmusic.net/record.php?id=8080-Akce-punk",
+      "accessed_at": "2026-12-14",
+      "type": "record_database",
+      "notes": "Dokládá LP jako živou nahrávku z Lucerny 19. 4. 1990 a uvádí tracklist včetně skladeb Do řady! a Temelín; samotný tracklist proto nelze použít jako line-up."
     }
   ],
   "date_claims": [
@@ -146,6 +164,98 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
       ]
     }
   }
