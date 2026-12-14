@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punková kapela ze Spišské Nové Vsi. Profil Bandzone uvádí sestavu Stephan (bicí, doprovodný zpěv), Ogy (kytara, doprovodný zpěv), Simon (basa, doprovodný zpěv) a Palino (zpěv). V repertoáru jsou skladby z nahrávek Zatnime päsť! a ...a iný nebudem!.",
+  "description": "Punková kapela ze Spišské Nové Vsi. Profil Bandzone uvádí sestavu Stephan (bicí, doprovodný zpěv), Ogy (kytara, doprovodný zpěv), Simon (basa, doprovodný zpěv) a Palino (zpěv). V repertoáru jsou skladby z nahrávek Zatnime päsť! a ...a iný nebudem!. Cliftons byli hosty Extipu na závěrečném koncertu turné v Collosseum Clubu v Košicích 16. 12. 2017.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -37,6 +37,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone označuje Cliftons jako punkovou kapelu ze Spišské Nové Vsi. Uvádí členy Stephan (bicí/doprovodný zpěv), Ogy (kytara/doprovodný zpěv), Simon (basa/doprovodný zpěv) a Palino (zpěv); zveřejněné skladby pocházejí mimo jiné z nahrávek Zatnime päsť! a ...a iný nebudem!."
+    },
+    {
+      "id": "S3",
+      "title": "EXTIP sa po rokoch vracia do Košíc",
+      "publisher": "GREGI.NET",
+      "url": "https://www.gregi.net/clanky/extip-sa-po-rokoch-vracia-do-kosic-so-svojim-punknrollom/",
+      "accessed_at": "2026-12-14",
+      "type": "concert_announcement",
+      "notes": "Předkoncertní článek GREGI.NET z 11. 12. 2017 potvrzuje Cliftons jako hostující kapelu závěrečného koncertu Extipova turné 16. 12. 2017."
     }
   ],
   "field_verification": {
@@ -75,7 +84,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -105,7 +116,9 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S74"
+        "S74",
+        "S2",
+        "S3"
       ]
     },
     "/urls/bandzone": {
@@ -113,6 +126,38 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
