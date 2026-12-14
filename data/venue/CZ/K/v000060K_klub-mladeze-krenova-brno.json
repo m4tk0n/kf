@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání uvedené v oficiálním koncertním archivu Zóny A; přesná adresa není v použitém zdroji uvedena.",
+  "description": "Klub mládeže na Křenové ulici v Brně, jedno z hlavních center místní punkové a hardcore scény konce 80. let. Akademická studie uvádí, že zde punkové a hardcore koncerty probíhaly od přibližně roku 1987 a klub byl uzavřen v roce 1990. Dobová reportáž z Tuřan v květnu 1989 uvádí, že tamní akci pořádal klub Křenová; neznamená to, že se koncert konal v prostorách tohoto klubu.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,24 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí místo Klub mládeže Křenová, Brno."
+    },
+    {
+      "id": "S2",
+      "title": "Include ’em all?: Culture, Politics, and a Local Hardcore/Punk scene in the Czech Republic",
+      "publisher": "Poetics / O. Císař a M. Koubek",
+      "url": "https://is.muni.cz/el/fss/jaro2022/SOCb2023/um/nepovinna/13_Cisar_Koubek.pdf",
+      "accessed_at": "2026-12-14",
+      "type": "academic_study",
+      "notes": "Studie identifikuje mládežnické centrum na Křenové jako ohnisko brněnské hardcore/punkové scény; uvádí koncerty od cca 1987 a uzavření klubu v roce 1990."
+    },
+    {
+      "id": "S3",
+      "title": "Report: Brno – Tuřany – květen 1989",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10960",
+      "accessed_at": "2026-12-14",
+      "type": "contemporary_concert_report",
+      "notes": "Reportáž uvádí, že koncert v Brně-Tuřanech pořádal klub Křenová. Neidentifikuje Křenovou jako místo konání koncertu."
     }
   ],
   "field_verification": {
@@ -63,7 +81,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
@@ -77,6 +97,98 @@
     "/urls/web": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     }
   }
 }
