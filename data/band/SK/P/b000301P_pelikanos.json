@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punková kapela z Košic, jejíž počátky sahají do roku 2009. Podle biografického textu na Bandzone zkušebnu a první sestavu připravili Kajo (kytara) a Mišo (basa); později se přidali Tomi (bicí) a Pali (zpěv). Profil zveřejňuje skladby z roku 2012, mimo jiné Svet v ktorom žijem, Pravda života, Hnev, Druhá strana mince, Vtedy a spolu, Bez tváre a Staraj sa o seba.",
+  "description": "Punková kapela z Košic, jejíž počátky sahají do roku 2009. Podle biografického textu na Bandzone zkušebnu a první sestavu připravili Kajo (kytara) a Mišo (basa); později se přidali Tomi (bicí) a Pali (zpěv). Profil zveřejňuje skladby z roku 2012, mimo jiné Svet v ktorom žijem, Pravda života, Hnev, Druhá strana mince, Vtedy a spolu, Bez tváre a Staraj sa o seba. PUNKGEN uvádí The Pelikanos na koncertu s Extipem a Raptor 04 v bratislavském Randal Clubu 10. 12. 2010.",
   "rok-od": 2009,
   "rok-do": null,
   "prvni koncert": null,
@@ -55,6 +55,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí punkovou kapelu z Košic. Biografický text na koncertní stránce popisuje vznik v roce 2009: Kajo (kytara) a Mišo (basa) připravili zkušebnu, později se přidali Tomi (bicí) a Pali (zpěv). Profil uvádí nahrávky a skladby zveřejněné v roce 2012 a kontakt kapela.pelikanos@gmail.com."
+    },
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí The Pelikanos společně s Extipem a Raptor 04 v Randal Clubu, Bratislava, dne 10. 12. 2010."
     }
   ],
   "field_verification": {
@@ -93,7 +102,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S1"
       ]
     },
     "/rok-od": {
@@ -128,7 +138,10 @@
       "verified": true,
       "source_ids": [
         "S70",
-        "S71"
+        "S71",
+        "S73",
+        "S2",
+        "S1"
       ]
     },
     "/urls/bandzone": {
@@ -136,6 +149,38 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
