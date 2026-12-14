@@ -360,3 +360,10 @@ Zvlášť prověřit, zda je Petr Jurníček, o němž Mikroregion Kahan uvádí
 - V komentářích profilu Bandzone je příspěvek uživatele MrKfak z 30. 7. 2014: „Tady je úplně kompletní kazeta ‘Fetiš’“ a za ním odkaz na YouTube, který se v textovém výpisu zobrazuje pouze zkráceně jako `https://www.youtube.com/watch?v=D-um…`. Jde o konkrétní vodítko k dalšímu kompletnímu uploadu, ale protože cílové video nelze z neúplné URL jednoznačně identifikovat, neuvádím jeho ID ani obsah jako ověřený.
 - Profil Bandzone rovněž uvádí tři videa: `Fetiš` (1997), `Podřezávání mladejch žil` (1991) a `šílená komtesa marketka (psychalgie)`. To potvrzuje, že rok 1991 je na současném profilu výslovně použit pro upload alba, zatímco rok 1996 pochází z odlišného archivního příspěvku PUNKWORLD. Rozpor zůstává otevřený.
 - Ověření nepřineslo nové jméno člena, koncert, místo vystoupení ani podklad pro novou entitu. Do katalogu band/venue/event proto nebyla provedena žádná změna.
+
+
+## Starší komunitní zmínky o kapele (2007–2009) – slabé sekundární stopy
+
+- Ve vlákně Punk.cz „Vaše oblíbené kapely?“ se v příspěvku z 14. 4. 2007 objevuje Šílená komtesa v dlouhém uživatelském výčtu punkových kapel: https://www.punk.cz/index.asp?menu=1017&pgf0=200&tot0=424. Další příspěvek v témže vlákně z 14. 2. 2009 ji uvádí mezi oblíbenými kapelami: https://www.punk.cz/index.asp?menu=1017.
+- Jde o nezávislé doklady, že název kapely obíhal v české punkové komunitě nejpozději v letech 2007–2009. Nejsou to však profily členů, recenze ani koncertní záznamy; nelze z nich vyvozovat aktivitu kapely v těchto letech, účast konkrétních osob ani místo vystoupení.
+- Při hledání kombinací názvu kapely s Rosicemi, Bučovicemi a klubem Brooklyn nebyl nalezen nový dobový program či plakát. Dosavadní koncertní evidence se proto nemění.
