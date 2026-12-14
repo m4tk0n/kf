@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská dívčí novovlnná rocková skupina založená kolem roku 1986 zpěvačkou Evou Volnou po jejím příchodu do Prahy. Vznikla zčásti z hudebnic spojených s rozpadající se skupinou Dybbuk. Česká televize dokládá koncertní a audiovizuální činnost skupiny v letech 1988–1989, včetně záběrů z Rockfestu 1989 a vystoupení na Koncertu pro Arménii. Skupina vydala v roce 1989 singl Bezděz / Vysočany–Libeň a stejnojmenné album, které vyšlo v roce 1991.",
+  "description": "Pražská dívčí novovlnná rocková skupina založená kolem roku 1986 zpěvačkou Evou Volnou po jejím příchodu do Prahy. Vznikla zčásti z hudebnic spojených s rozpadající se skupinou Dybbuk. Česká televize dokládá koncertní a audiovizuální činnost skupiny v letech 1988–1989, včetně záběrů z Rockfestu 1989 a vystoupení na Koncertu pro Arménii. Skupina vydala v roce 1989 singl Bezděz / Vysočany–Libeň a stejnojmenné album, které vyšlo v roce 1991. Panika je v oficiálním archivu Zóny A uvedena na akci Vianoce bez násilia 21. 12. 1989, kde vystoupil také Extip.",
   "rok-od": 1986,
   "rok-do": 1991,
   "prvni koncert": null,
@@ -54,6 +54,15 @@
       "accessed_at": "2026-12-09",
       "type": "band_profile",
       "notes": "Potvrzuje aktivitu od roku 1986, novovlnný charakter, sestavu a diskografii včetně singlu z roku 1989 a alba vydaného v roce 1991. Doplňuje také singl Klidnej spánek / Panika (Supraphon, 1990)."
+    },
+    {
+      "id": "S4",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv uvádí Paniku na akci Vianoce bez násilia v Bratislavě 21. 12. 1989 společně se Zónou A a Extipem.",
+      "accessed_at": "2026-12-14"
     }
   ],
   "field_verification": {
@@ -93,7 +102,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -163,7 +173,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     "/diskografie/2/rok": {
@@ -183,6 +194,38 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
