@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina založená v lednu 1980. Jejími členy byli mimo jiné Peter „Koňýk“ Schredl a Jaroslav „Leďo“ Lederleitner. První veřejné vystoupení odehrála v březnu 1983; po posledním koncertu 3. dubna 1984 v Dome lodníkov se rozpadla a její členové založili Zónu A.",
+  "description": "Bratislavská punková skupina založená v lednu 1980. Jejími členy byli mimo jiné Peter „Koňýk“ Schredl a Jaroslav „Leďo“ Lederleitner. První veřejné vystoupení odehrála v březnu 1983; po posledním koncertu 3. dubna 1984 v Dome lodníkov se rozpadla a její členové založili Zónu A. Oficiální archiv Zóny A uvádí samostatné koncerty Paradoxu s Extipem 28. 9. 1983 v Osvetovej besede Vajnory a 15. 3. 1984 na obvodní soutěži v PKO; Extip není doložen na všech koncertech Paradoxu v letech 1983–1984.",
   "rok-od": 1980,
   "rok-do": 1984,
   "prvni koncert": "1983-03-19",
@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-08",
       "type": "interview",
       "notes": "Potvrzuje založení Paradoxu v lednu 1980 a návaznost vzniku Zóny A na rozpad Paradoxu."
+    },
+    {
+      "id": "S4",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí samostatné koncerty Paradoxu s Extipem 28. 9. 1983 v Osvetovej besede Vajnory a 15. 3. 1984 na obvodní soutěži v PKO; Extip není doložen na všech koncertech Paradoxu v letech 1983–1984."
     }
   ],
   "field_verification": {
@@ -113,7 +122,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -150,6 +160,43 @@
       "source_ids": []
     },
     "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
       "verified": true,
       "source_ids": []
     }
