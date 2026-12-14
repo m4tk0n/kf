@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská undergroundová skupina vzniklá roku 1985 v Trenčíně. V dubnu 1989 vystoupila na Rockfestu v pražském Paláci kultury společně s dalšími představiteli slovenské alternativní scény. Její hudba kombinuje rytmickou a kakofonickou složku a texty s metaforickou, často kritickou výpovědí. Zkratka BLaS se používá pro název Bez ladu a skladu.",
+  "description": "Slovenská undergroundová skupina vzniklá roku 1985 v Trenčíně. V dubnu 1989 vystoupila na Rockfestu v pražském Paláci kultury společně s dalšími představiteli slovenské alternativní scény. Její hudba kombinuje rytmickou a kakofonickou složku a texty s metaforickou, často kritickou výpovědí. Zkratka BLaS se používá pro název Bez ladu a skladu. Oficiální archiv Zóny A uvádí BLaS mezi účinkujícími na akci Vianoce bez násilia v Bratislavě 21. 12. 1989; akademická studie nezávisle potvrzuje Extip na stejné akci.",
   "rok-od": 1985,
   "rok-do": null,
   "prvni koncert": null,
@@ -54,6 +54,15 @@
       "accessed_at": "2026-12-09",
       "type": "music_encyclopedia",
       "notes": "Uvádí vznik v Trenčíně 1985, styl a diskografii."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí BLaS mezi účinkujícími na akci Vianoce bez násilia v Bratislavě 21. 12. 1989; akademická studie nezávisle potvrzuje Extip na stejné akci."
     }
   ],
   "field_verification": {
@@ -113,7 +122,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -150,7 +160,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/diskografie/0/rok": {
@@ -215,6 +226,38 @@
         "S1",
         "S2"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
