@@ -1,0 +1,209 @@
+{
+  "id": "v000287D",
+  "name": "Diwadlo",
+  "country": "SK",
+  "city": "Prievidza",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Punkový a rockový hudební klub v Prievidzi, otevřený v únoru 2007. Podle TASR fungoval v areálu Lesoparku v prostorách bývalé kolkárny; jiný katalog uvádí adresu Matušku 22/7, kterou zatím nelze bezpečně propojit s popisem areálu Lesoparku. Adresa proto zůstává neověřená. PUNKGEN uvádí Extip v Diwadle 26. 11. 2010.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Punkový a rockový klub Diwadlo má svoju vernú klientelu už šesť rokov",
+      "publisher": "TASR / Teraz.sk",
+      "url": "https://www.teraz.sk/kultura/punkovy-a-rockovy-klub-diwadlo-ma-svo/52411-clanok.html",
+      "accessed_at": "2026-12-14",
+      "type": "news_report",
+      "notes": "TASR uvádí, že klub Diwadlo fungoval v areálu Lesoparku v Prievidzi v prostorách bývalé kolkárny; otevřen byl 24. 2. 2007."
+    },
+    {
+      "id": "S2",
+      "title": "Diwadlo music club – Prievidza",
+      "publisher": "ajdnes.sk",
+      "url": "https://www.ajdnes.sk/diwadlo-music-club/prievidza/l11446",
+      "accessed_at": "2026-12-14",
+      "type": "venue_directory",
+      "notes": "Adresář umisťuje Diwadlo do Lesoparku v Prievidzi a uvádí historii akcí."
+    },
+    {
+      "id": "S3",
+      "title": "Diwadlo – předchozí akce",
+      "publisher": "Szene1",
+      "url": "https://www.kronehit.szene1.at/location/diwadlo/events/past",
+      "accessed_at": "2026-12-14",
+      "type": "venue_directory",
+      "notes": "Databáze uvádí adresu Matušku 22/7, Prievidza. Protože se liší od popisu TASR (Lesopark, bývalá kolkáreň), přesná adresa není převzata."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
