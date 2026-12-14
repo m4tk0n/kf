@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská alternativní a experimentální skupina Mikoláše Chadimy, aktivní od roku 1982. V dubnu 1988 vystoupila tajně ve Varšavě s francouzsko-nizozemskou skupinou Encore + Grande; 5. listopadu 1989 hrála na Festivalu nezávislé československé kultury ve Wrocławi společně se Šanovem 1.",
+  "description": "Pražská alternativní a experimentální skupina Mikoláše Chadimy, aktivní od roku 1982. V dubnu 1988 vystoupila tajně ve Varšavě s francouzsko-nizozemskou skupinou Encore + Grande; 5. listopadu 1989 hrála na Festivalu nezávislé československé kultury ve Wrocławi společně se Šanovem 1. Archivní video Sveťa Korbeľa z koncertu Rockquell v PKO JF 26. 8. 1989 uvádí MCH Band mezi účinkujícími.",
   "rok-od": 1982,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_concert_archive",
       "notes": "Oficiální archiv uvádí 5. 11. 1989 festival ve Wrocławi a 2. 12. 1989 festival Permutant v Kodani."
+    },
+    {
+      "id": "S3",
+      "title": "EXTIP – live Praha, PKO JF, 26.8.1989",
+      "publisher": "YouTube – video zveřejněné Sveťom Korbeľem",
+      "url": "https://www.youtube.com/watch?v=A9T4JkkO_P0",
+      "accessed_at": "2026-12-14",
+      "type": "concert_video_and_lineup_description",
+      "notes": "Popis záznamu koncertu Rockquell v PKO JF dne 26. 8. 1989 uvádí MCH Band mezi účinkujícími. Popis dále zmiňuje XIII. století, ale další prameny uvádějí, že tento název skupina přijala až v roce 1991; tato položka proto není bez dalšího připsána profilu XIII. století."
     }
   ],
   "field_verification": {
@@ -94,7 +103,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -122,6 +132,46 @@
     "/diskografie": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     }
   }
 }
