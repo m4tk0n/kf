@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání festivalu TOHC Fest Music 2017, uvedené v koncertním archivu Degradace jako Prašice, Duchonka, malá pláž.",
+  "description": "Místo konání festivalu TOHC Fest Music 2017, uvedené v koncertním archivu Degradace jako Prašice, Duchonka, malá pláž. V červenci 2018 se zde konal TOHC Fest Music 2018, podle Bandzone ve dnech 6.–8. 7.; festivalový archiv PUNKGEN uvádí 6.–7. 7. 2018. Konkrétní adresa v areálu není doložena.",
   "urls": {
     "web": null,
     "facebook": null
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Archiv proběhlých koncertů Degradace za rok 2017 uvádí 17 záznamů. Záznamy obsahují data, místa a další účinkující; u festivalů jsou některé line-upy zkráceny formulací „a další“."
+    },
+    {
+      "id": "S2",
+      "title": "TOHC FEST MUSIC 2018",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz",
+      "accessed_at": "2026-12-14",
+      "type": "festival_event_listing",
+      "notes": "Bandzone potvrzuje festival TOHC Fest Music 2018 v areálu Duchonka, malá pláž, Prašice, v termínu 6.–8. 7. 2018."
     }
   ],
   "field_verification": {
@@ -61,7 +70,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls": {
@@ -78,7 +88,10 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -105,6 +118,38 @@
       "source_ids": []
     },
     "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
       "verified": true,
       "source_ids": []
     }
