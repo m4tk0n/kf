@@ -7,7 +7,7 @@
     "street": "Podtatranská",
     "number": "149/7"
   },
-  "description": "Hudební klub ROCK Fabric v Popradu, fungující nejpozději od roku 2005 a zaměřený na koncerty a klubovou hudbu. V listopadu 2017 zde Extip vystoupil s Bratislavskými Dievčaty v rámci Pekný, škaredý deň Tour.",
+  "description": "Hudební klub ROCK Fabric v Popradu, fungující nejpozději od roku 2005 a zaměřený na koncerty a klubovou hudbu. V listopadu 2017 zde Extip vystoupil s Bratislavskými Dievčaty v rámci Pekný, škaredý deň Tour. Adresa je v jednom ticketingovém katalogu uvedena také jako Podtatranská 147/11; dvě další katalogové stránky uvádějí Podtatranská 149/7. Rozpor je zachován, profil ponechává variantu 149/7.",
   "urls": {
     "web": null,
     "facebook": null
@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-14",
       "type": "local_press_event_announcement",
       "notes": "Městský tisk 8. 11. 2017 oznamuje koncert Extipu v Rock Fabricu 10. 11. 2017 a uvádí Bratislavské dievčatá jako hosta."
+    },
+    {
+      "id": "S4",
+      "title": "Klub Rock Fabric Poprad",
+      "publisher": "smsticket.cz",
+      "url": "https://www.smsticket.cz/mista/4892-klub-rock-fabric-poprad",
+      "accessed_at": "2026-12-14",
+      "type": "venue_profile",
+      "notes": "Ticketingový katalog uvádí adresu Podtatranská 147/11, Poprad; liší se od adresy Podtatranská 149/7 uváděné darkzin.cz a GoOut. Rozpor adresy zůstává otevřený; v profilu zůstává varianta 149/7 podpořená dvěma dalšími zdroji."
     }
   ],
   "field_verification": {
@@ -99,7 +108,7 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S4"
       ]
     },
     "/urls": {
@@ -119,7 +128,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -215,6 +225,38 @@
       "source_ids": []
     },
     "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
       "verified": true,
       "source_ids": []
     }
