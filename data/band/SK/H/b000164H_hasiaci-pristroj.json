@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková skupina z Banské Bystrice, založená v roce 1989 kolem baskytaristy Paľa Lapina. První sestavu tvořili Paľo Lapin (basa), Roman Macko (kytara), Dodo Macák (kytara) a Tomáš Baďura (bicí). V březnu 1990 se sestava změnila; k Lapinovi se připojili Dušan Ivan a Stanislav Berky. Kapela je doložena na veřejném koncertě Containeru v Banské Bystrici v roce 1989 a v roce 1991 vyhrála celoslovenskou soutěž rockových skupin v Liptovském Mikuláši. Dochované nahrávky: Pogoroll (1991), Hej hou pivo roull (1992) a účast na kompilaci Rebelie III – Neopunk (1992). Rozhovor s kytaristou Dušanem uvádí, že kapela hrála již přibližně rok před jeho příchodem a že jejich první společná zkouška proběhla v kozím chlívku v Tajově u babičky baskytaristy Paľa Lapina. Rok založení zůstává rozporný: PHR Records a Punk.cz uvádějí 1989, zatímco rozhovor z roku 2026 v otázce pracuje s rokem 1990. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu v roce 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy.",
+  "description": "Slovenská punkrocková skupina z Banské Bystrice, založená v roce 1989 kolem baskytaristy Paľa Lapina. První sestavu tvořili Paľo Lapin (basa), Roman Macko (kytara), Dodo Macák (kytara) a Tomáš Baďura (bicí). V březnu 1990 se sestava změnila; k Lapinovi se připojili Dušan Ivan a Stanislav Berky. Kapela je doložena na veřejném koncertě Containeru v Banské Bystrici v roce 1989 a v roce 1991 vyhrála celoslovenskou soutěž rockových skupin v Liptovském Mikuláši. Dochované nahrávky: Pogoroll (1991), Hej hou pivo roull (1992) a účast na kompilaci Rebelie III – Neopunk (1992). Rozhovor s kytaristou Dušanem uvádí, že kapela hrála již přibližně rok před jeho příchodem a že jejich první společná zkouška proběhla v kozím chlívku v Tajově u babičky baskytaristy Paľa Lapina. Rok založení zůstává rozporný: PHR Records a Punk.cz uvádějí 1989, zatímco rozhovor z roku 2026 v otázce pracuje s rokem 1990. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu v roce 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy. Oficiální archiv Zóny A uvádí společná vystoupení s Extipem 6. 7. 1991 v Martině a 15. 7. 1992 na Festivalu slovenskej mládeže v Martině.",
   "rok-od": 1989,
   "rok-do": null,
   "prvni koncert": null,
@@ -421,6 +421,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový program uvádí Hasiaci Prístroj (SK) mezi účinkujícími Punk Islandu 22.–23. 7. 2005."
+    },
+    {
+      "id": "S111",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí společná vystoupení s Extipem 6. 7. 1991 v Martině a 15. 7. 1992 na Festivalu slovenskej mládeže v Martině."
     }
   ],
   "field_verification": {
@@ -512,7 +521,8 @@
         "S91",
         "S87",
         "S107",
-        "PI2005_PP"
+        "PI2005_PP",
+        "S111"
       ]
     },
     "/rok-od": {
@@ -687,7 +697,8 @@
         "S108",
         "S109",
         "S110",
-        "PI2005_PP"
+        "PI2005_PP",
+        "S111"
       ]
     },
     "/sources/0": {
@@ -2095,6 +2106,38 @@
       "source_ids": []
     },
     "/sources/39/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/40": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/40/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/40/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/40/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/40/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/40/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/40/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/40/notes": {
       "verified": true,
       "source_ids": []
     }
