@@ -1,0 +1,222 @@
+{
+  "id": "v000296N",
+  "name": "Nová Pekáreň",
+  "country": "SK",
+  "city": "Nitra",
+  "address": {
+    "street": "Rázusova",
+    "number": "2"
+  },
+  "description": "Hudební klub Nová Pekáreň v Nitře na Rázusově ulici. Městský dokument z roku 2018 potvrzuje, že provozovna na Rázusově 2 fungovala od roku 2001 a pořádala kulturní akce a hudební produkci. Extip zde vystoupil 11. 11. 2017 s Bratislavskými Dievčatami.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Oznámenie o výsledku prešetrenia petície č. 25/2018 – Nová Pekáreň",
+      "publisher": "Město Nitra",
+      "url": "https://nitra.sk/wp-content/uploads/2025/07/Oznamenie-o-vysledku-presetrenia-peticie-c.-25-2018-%E2%80%93-ulozenie-povinnosti-podniku-Nova-Pekaren-na-Razusovej-ul.-c.-2-v-Nitre.pdf#page=1",
+      "accessed_at": "2026-12-14",
+      "type": "municipal_venue_record",
+      "notes": "Městský dokument potvrzuje provozovnu Nová Pekáreň na Rázusově 2, Nitra, od roku 2001 a její kulturní a hudební činnost."
+    },
+    {
+      "id": "S2",
+      "title": "Nová Pekáreň",
+      "publisher": "GoOut",
+      "url": "https://goout.net/cs/new-bakery-music-club/vzcqqd/",
+      "accessed_at": "2026-12-14",
+      "type": "venue_profile",
+      "notes": "Uvádí hudební klub Nová Pekáreň na Rázusově ulici 2 v Nitře."
+    },
+    {
+      "id": "S3",
+      "title": "Extip – Pekný, škaredý deň Tour 2017",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/spravy/19-09-2017-kapela-extip-na-turne-oprasi-svoj-kultovy-album-pekny-skaredy-den/",
+      "accessed_at": "2026-12-14",
+      "type": "tour_announcement",
+      "notes": "Uvádí Extip s Bratislavskými Dievčatami v Nové Pekárni v Nitře 11. 11. 2017."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
