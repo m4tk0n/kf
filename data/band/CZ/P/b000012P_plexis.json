@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková skupina založená Petrem Hoškem v roce 1984. První koncert odehrála 11. srpna 1984 na festivalu v Meziříčí; zdroje se rozcházejí, zda šlo o České, nebo Velké Meziříčí, proto místo zůstává v eventu nevyplněné. Po první etapě činnosti došlo k zákazu a rozpadu; skupina se vrátila na pódia v roce 1988. Archivní video Sveťa Korbeľa z koncertu Rockquell v PKO JF 26. 8. 1989 uvádí Plexis mezi účinkujícími.",
+  "description": "Pražská punková skupina založená Petrem Hoškem v roce 1984. První koncert odehrála 11. srpna 1984 na festivalu v Meziříčí; zdroje se rozcházejí, zda šlo o České, nebo Velké Meziříčí, proto místo zůstává v eventu nevyplněné. Po první etapě činnosti došlo k zákazu a rozpadu; skupina se vrátila na pódia v roce 1988. Archivní video Sveťa Korbeľa z koncertu Rockquell v PKO JF 26. 8. 1989 uvádí Plexis mezi účinkujícími. Na Barvách léta Open Air na pražském Džbánu 21. 5. 2010 kapela vystoupila podle dobového programu Hasiacího prístroje.",
   "rok-od": 1984,
   "rok-do": null,
   "prvni koncert": "1984-08-11",
@@ -47,6 +47,15 @@
       "accessed_at": "2026-12-14",
       "type": "concert_video_and_lineup_description",
       "notes": "Popis záznamu koncertu Rockquell v PKO JF dne 26. 8. 1989 uvádí Plexis mezi účinkujícími. Popis dále zmiňuje XIII. století, ale další prameny uvádějí, že tento název skupina přijala až v roce 1991; tato položka proto není bez dalšího připsána profilu XIII. století."
+    },
+    {
+      "id": "S4",
+      "title": "Hasiací prístroj – koncertní program 21. 5. 2010",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10883",
+      "accessed_at": "2026-12-14",
+      "type": "band_concert_archive",
+      "notes": "Program Barvy léta Open Air na pražském Džbánu dne 21. 5. 2010 uvádí Plexis mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -105,7 +114,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -175,8 +185,41 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
