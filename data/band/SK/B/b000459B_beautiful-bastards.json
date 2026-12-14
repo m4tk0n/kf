@@ -13,7 +13,7 @@
     "facebook": "https://www.facebook.com/Beautiful-Ba...",
     "spotify": null
   },
-  "description": "Slovenská punkrocková kapela z Topoľčan, založená v roce 2014 Harwym (Pavol Mečár). Původní název byl Beautiful Beasts; po změně sestavy se kapela přesunula z Nitry do Topoľčan. V sestavě od roku 2017 jsou Harwy, Rasťo, Boro a Mayo. Vlastní profil uvádí účast na TOHC Fest Music 2017 a listopadové vystoupení v Martině s Degradací a The Zsa Zsa Gabor's.",
+  "description": "Slovenská punkrocková kapela z Topoľčan, založená v roce 2014 Harwym (Pavol Mečár). Původní název byl Beautiful Beasts; po změně sestavy se kapela přesunula z Nitry do Topoľčan. V sestavě od roku 2017 jsou Harwy, Rasťo, Boro a Mayo. Vlastní profil uvádí účast na TOHC Fest Music 2017 a listopadové vystoupení v Martině s Degradací a The Zsa Zsa Gabor's. Kapela je uvedena mezi účinkujícími TOHC Fest Music 2018 v areálu Duchonka, malá pláž, Prašice (6.–8. 7. 2018) podle koncertního záznamu Bandzone.",
   "rok-od": 2014,
   "rok-do": null,
   "prvni koncert": null,
@@ -63,6 +63,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_interview_profile",
       "notes": "Rozhovorový profil z 15. 4. 2020 popisuje původ kapely, vznik 2014, členy, vývoj sestavy a vystoupení v Martině v listopadu 2017."
+    },
+    {
+      "id": "S4",
+      "title": "TOHC FEST MUSIC 2018",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz",
+      "accessed_at": "2026-12-14",
+      "type": "festival_event_listing",
+      "notes": "Bandzone uvádí Beautiful Bastards mezi účinkujícími TOHC Fest Music 2018 v Duchonce, malá pláž, Prašice, 6.–8. 7. 2018."
     }
   ],
   "field_verification": {
@@ -111,7 +120,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -141,6 +151,47 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     }
   }
