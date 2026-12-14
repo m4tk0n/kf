@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-14",
       "type": "local_press_event_announcement",
       "notes": "Místní článek uvádí 15. 12. 2017 koncert Extipu, JB a Chudáků v Klubu 77."
+    },
+    {
+      "id": "S4",
+      "title": "Klub 77",
+      "publisher": "darkzin.cz",
+      "url": "https://www.darkzin.cz/kluby-slovensko/klub-77/",
+      "accessed_at": "2026-12-14",
+      "type": "venue_profile",
+      "notes": "Archiv klubu uvádí, že Klub 77 ukončil provoz v dubnu 2025 kvůli nevyhovujícímu technickému stavu prostor; cituje oznámení z Facebooku."
     }
   ],
   "field_verification": {
@@ -99,7 +108,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -119,7 +129,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -215,6 +226,38 @@
       "source_ids": []
     },
     "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
       "verified": true,
       "source_ids": []
     }
