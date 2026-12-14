@@ -1,13 +1,13 @@
 {
   "id": "v000058Z",
-  "name": "Želák",
+  "name": "Žalák",
   "country": "CZ",
   "city": "Ostrava",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Přemyslovců",
+    "number": "503"
   },
-  "description": "Místo konání uvedené v oficiálním koncertním archivu Zóny A; přesná adresa není v použitém zdroji uvedena.",
+  "description": "Historický ostravský rockový klub a sál hostince Žalák v Mariánských Horách, na rohu ulic Přemyslovců a Hudební. Klub fungoval od roku 1986 a hostil významné punkové koncerty. Oficiální koncertní archiv Zóny A používá pro ostravské místo z 10. 6. 1989 zápis „Želák“; ztotožnění tohoto zápisu s klubem Žalák je velmi pravděpodobné, ale konkrétní koncert není v nezávislém prameni potvrzen přímo.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,24 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí místo Želák, Ostrava."
+    },
+    {
+      "id": "S2",
+      "title": "Žalák: Kdysi knajpa rockerů, dnes ji drží mariánskohorští patrioti a štamgasti",
+      "publisher": "Magazín PATRIOT",
+      "url": "https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti",
+      "accessed_at": "2026-12-14",
+      "type": "local_history_article",
+      "notes": "Potvrzuje historický klub Žalák v Mariánských Horách, polohu na rohu ulic Přemyslovců a Hudební, dům č. p. 503 a punkové/rockové koncerty před rokem 1989."
+    },
+    {
+      "id": "S3",
+      "title": "Rozdělení tuzemské punkové scény (druhá polovina 80. let)",
+      "publisher": "Česká televize, Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/punk-hardcore/clanky/195-rozdeleni-tuzemske-punkove-sceny-druha-polovina-80-let/",
+      "accessed_at": "2026-12-14",
+      "type": "music_history_encyclopedia",
+      "notes": "Uvádí ostravský punkový klub Žalák mezi hlavními koncertními místy druhé poloviny 80. let."
     }
   ],
   "field_verification": {
@@ -33,7 +51,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2",
+        "S3"
       ]
     },
     "/country": {
@@ -49,21 +68,29 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
@@ -77,6 +104,98 @@
     "/urls/web": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     }
   }
 }
