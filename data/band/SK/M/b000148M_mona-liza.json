@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími obvodní soutěže amatérských skupin v Bratislavě, PKO, dne 15. 3. 1984. Archivní záznam potvrzuje pouze účast na této akci; neprokazuje, že kapela pocházela z Bratislavy. Sestava, žánr, období činnosti a diskografie zůstávají neověřené. Nelze ji bez dalších důkazů ztotožňovat s jinými skupinami stejného názvu.",
+  "description": "Hudební skupina uvedená v oficiálním koncertním archivu Zóny A mezi účinkujícími obvodní soutěže amatérských skupin v Bratislavě, PKO, dne 15. 3. 1984. Archivní záznam potvrzuje pouze účast na této akci; neprokazuje, že kapela pocházela z Bratislavy. Sestava, žánr, období činnosti a diskografie zůstávají neověřené. Nelze ji bez dalších důkazů ztotožňovat s jinými skupinami stejného názvu. Oficiální archiv Zóny A uvádí Mona Lízu na obvodní soutěži amatérských skupin v PKO 15. 3. 1984, kde byl uveden také Ex Tip.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +35,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Záznam uvádí Ex Tip, Brutus, Acylpirin a Mona Líza na obvodní soutěži amatérských skupin v PKO dne 15. 3. 1984; výpustka značí další neuvedené účinkující. Neuvádí původ ani identitu Mona Lízy."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí Mona Lízu na obvodní soutěži amatérských skupin v PKO 15. 3. 1984, kde byl uveden také Ex Tip."
     }
   ],
   "field_verification": {
@@ -68,7 +77,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -99,7 +109,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/field_verification": {
@@ -122,6 +133,38 @@
     },
     "/urls/spotify": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
