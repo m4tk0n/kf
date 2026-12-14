@@ -1,0 +1,335 @@
+{
+  "id": "b001316P",
+  "name": "Priatelia Padajúceho Lístia (PPL)",
+  "genres": [
+    "punk rock'n'roll",
+    "grunge punk"
+  ],
+  "country": "SK",
+  "city": "Žilina",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/ppl",
+    "facebook": "https://www.facebook.com/priateliapl",
+    "spotify": null
+  },
+  "description": "Slovenská kapela z Žiliny, vystupující pod zkratkou PPL. Bandzone ji označuje jako punk-rock'n'roll a uvádí repertoár z alba Porezaný. PUNKGEN a koncertní oznámení Extipova turné potvrzují její vystoupení jako předkapely Extipu a Disidentu v Klubu Kolečko v Žilině 22. 9. 2017.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": null,
+      "nazev": "Porezaný",
+      "nosic": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ppl – Priatelia padajuceho listia",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/ppl",
+      "accessed_at": "2026-12-14",
+      "type": "band_profile",
+      "notes": "Profil uvádí plný název PPL – Priatelia padajuceho listia, punk-rock'n'roll a město Žilina; uvádí skladby z alba Porezaný."
+    },
+    {
+      "id": "S2",
+      "title": "EXTIP – Pekný, škaredý deň Tour 2017",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=20343",
+      "accessed_at": "2026-12-14",
+      "type": "tour_announcement",
+      "notes": "Oznámení uvádí PPL – Priatelia Padajúceho Lístia jako support Extipu na koncertu v Klubu Kolečko v Žilině 22. 9. 2017."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – koncerty 2017",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2017",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 22. 9. 2017 v Žilině, Klubu Kolečko, sestavu Extip, PPL a Disident."
+    },
+    {
+      "id": "S4",
+      "title": "FFUD FEST vol.VI",
+      "publisher": "Czechcore",
+      "url": "https://www.czechcore.cz/FFUD-FEST-vol.VI-P7025676.html",
+      "accessed_at": "2026-12-14",
+      "type": "festival_lineup_archive",
+      "notes": "Festivalový přehled uvádí Priatelia Padajúceho Lístia jako slovenskou grunge-punkovou kapelu, potvrzuje alternativní žánrové zařazení."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
