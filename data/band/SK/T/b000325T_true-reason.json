@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská hardcore kapela z Topoľčan, založená na začátku roku 2010. Vznikla kolem hudebníků, kteří odešli z Godnoise. Bandzone dokumentuje personální změny v letech 2010–2021 a uvádí sestavu Lukas (zpěv), Emil a Fuxo (kytary), Shibri (basa) a Palo (bicí).",
+  "description": "Slovenská hardcore kapela z Topoľčan, založená na začátku roku 2010. Vznikla kolem hudebníků, kteří odešli z Godnoise. Bandzone dokumentuje personální změny v letech 2010–2021 a uvádí sestavu Lukas (zpěv), Emil a Fuxo (kytary), Shibri (basa) a Palo (bicí). Kapela je uvedena mezi účinkujícími TOHC Fest Music 2018 v areálu Duchonka, malá pláž, Prašice (6.–8. 7. 2018) podle koncertního záznamu Bandzone.",
   "rok-od": 2010,
   "rok-do": null,
   "prvni koncert": null,
@@ -53,6 +53,24 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_profile",
       "notes": "Bandzone uvádí slovenskou hardcore kapelu z Topoľčan, založenou na začátku roku 2010. Zaznamenává sestavy a změny 2010–2021, debut Talk to My Hand! (2013), album Bez strachu (2018) a třetí studiové album Z moci nám danej (2021). Sestava v profilu: Lukas (zpěv), Emil a Fuxo (kytary), Shibri (basa), Palo (bicí)."
+    },
+    {
+      "id": "S77",
+      "title": "TOHC FEST MUSIC 2018",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz",
+      "accessed_at": "2026-12-14",
+      "type": "festival_event_listing",
+      "notes": "Bandzone uvádí True Reason mezi účinkujícími TOHC Fest Music 2018 v Duchonce, malá pláž, Prašice, 6.–8. 7. 2018."
+    },
+    {
+      "id": "S78",
+      "title": "PUNKGEN – koncerty 2018",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí True Reason v programu TOHC Fest Music na Duchonce 6.–7. 7. 2018."
     }
   ],
   "field_verification": {
@@ -91,7 +109,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S77",
+        "S78"
       ]
     },
     "/rok-od": {
@@ -125,7 +145,10 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S76"
+        "S76",
+        "S2",
+        "S77",
+        "S78"
       ]
     },
     "/urls/bandzone": {
@@ -133,6 +156,70 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
