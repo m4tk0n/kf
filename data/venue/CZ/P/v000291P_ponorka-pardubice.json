@@ -1,0 +1,220 @@
+{
+  "id": "v000291P",
+  "name": "Ponorka",
+  "country": "CZ",
+  "city": "Pardubice",
+  "address": {
+    "street": "Jiráskova",
+    "number": "29"
+  },
+  "description": "Rockový klub Ponorka v Pardubicích, sídlící v suterénu budovy sokolovny na adrese Jiráskova 29. Klub zahájil činnost v listopadu 1999. Provozní historie zahrnuje koncertní program nejméně od počátku 21. století; v únoru 2013 zde byl podle regionálního turistického archivu uveden Rock'n'rollový večer by Demo. Klub prošel rekonstrukcí v letech 2013–2015 a znovu otevřel v roce 2015.",
+  "urls": {
+    "facebook": null,
+    "web": "https://rcponorka.cz/"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "RC Ponorka Pardubice – kontakt",
+      "publisher": "RC Ponorka (official website)",
+      "url": "https://rcponorka.cz/",
+      "accessed_at": "2026-12-14",
+      "type": "official_venue_website",
+      "notes": "Oficiální web uvádí název Rock Club Ponorka a adresu Jiráskova 29, 530 02 Pardubice I."
+    },
+    {
+      "id": "S2",
+      "title": "Ponorka – hudební klub – Pardubice",
+      "publisher": "Východní-Čechy.info – oficiální turistický portál Pardubického kraje",
+      "url": "https://www.vychodni-cechy.info/pardubice/9_1236_ponorka-hudebni-klub/",
+      "accessed_at": "2026-12-14",
+      "type": "regional_tourism_venue_archive",
+      "notes": "Profil klubu uvádí Ponorku v Pardubicích a historický program včetně Rock'n'rollového večera by Demo 16. 2. 2013."
+    },
+    {
+      "id": "S3",
+      "title": "Koncerty – Existence Nové Doby",
+      "publisher": "Existence Nové Doby (official band website)",
+      "url": "https://www.existencenovedoby.com/index.php?page=koncerty",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální koncertní archiv uvádí Extip tour v Ponorce v Pardubicích."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
