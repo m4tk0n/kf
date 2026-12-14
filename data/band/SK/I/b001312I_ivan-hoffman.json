@@ -1,0 +1,234 @@
+{
+  "id": "b001312I",
+  "name": "Ivan Hoffman",
+  "genres": [
+    "folk",
+    "singer-songwriter"
+  ],
+  "country": "SK",
+  "city": "Martin",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Slovenský pesničkár, fotograf a novinár narozený v Martině v roce 1952. Jako písničkář vystupuje od roku 1977, byl spoluzakladatelem sdružení Slnovrat a od roku 1980 vystupoval jako sólista. Je autorem písně Sľúbili sme si lásku, která se stala jedním ze symbolů listopadových událostí roku 1989. Archivní video Sveťa Korbeľa uvádí Ivana Hoffmana mezi účinkujícími na koncertu Rockquell v PKO JF v Praze 26. 8. 1989.",
+  "rok-od": 1977,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [
+    {
+      "rok": 1989,
+      "nazev": "Sľúbili sme si lásku / Nech mi nehovoria",
+      "nosic": "SP"
+    },
+    {
+      "rok": 1990,
+      "nazev": "Verím, že sa to dá...",
+      "nosic": "LP"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ivan Hoffman – osobnost",
+      "publisher": "Hudobné centrum",
+      "url": "https://hc.sk/o-slovenskej-hudbe/osobnost-detail/1477-hoffman-ivan",
+      "accessed_at": "2026-12-14",
+      "type": "official_music_biography",
+      "notes": "Biografie uvádí, že Ivan Hoffman vystupoval jako písničkář od roku 1977, od roku 1980 jako sólista, v roce 1989 se účastnil Bratislavské lýry a protestních mítinků."
+    },
+    {
+      "id": "S2",
+      "title": "Hoffman, Ivan",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=1639-Hoffman-Ivan",
+      "accessed_at": "2026-12-14",
+      "type": "music_research_database",
+      "notes": "Identifikuje Ivana Hoffmana jako slovenského písničkáře, fotografa a novináře, aktivního od roku 1980; uvádí nahrávky z let 1989 a 1990."
+    },
+    {
+      "id": "S3",
+      "title": "EXTIP – live Praha, PKO JF, 26.8.1989",
+      "publisher": "YouTube – video zveřejněné Sveťom Korbeľem",
+      "url": "https://www.youtube.com/watch?v=A9T4JkkO_P0",
+      "accessed_at": "2026-12-14",
+      "type": "concert_video_and_lineup_description",
+      "notes": "Popis videa z koncertu Rockquell dne 26. 8. 1989 uvádí v sestavě večera Zónu A, Ivana Hoffmana, Plexis, Ex Tip, Šanov, XIII. století a MCH Band. Potvrzuje Hoffmanovo uvedení v programu, nikoli samostatný audiovizuální záznam jeho setu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/0/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/rok": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nazev": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/diskografie/1/nosic": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
