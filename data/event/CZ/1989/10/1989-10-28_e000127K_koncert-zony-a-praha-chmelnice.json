@@ -20,6 +20,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1989-10-28, Praha, Chmelnice. Oficiální archiv uvádí hosty Ex Tip."
+    },
+    {
+      "id": "S2",
+      "title": "Program Junior klubu – 28. října 1989: Zóna A + Extip",
+      "publisher": "Palác Akropolis (archiv Junior klubu)",
+      "url": "https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98",
+      "accessed_at": "2026-12-14",
+      "type": "venue_program_archive",
+      "notes": "Archiv programu Junior klubu uvádí 28.10.1989 dvě vystoupení Zóny A + Extip, v 17:00 a 20:30, jako dvojkoncert. Nezávisle potvrzuje datum, obě kapely a identifikaci pražského klubu Na Chmelnici."
     }
   ],
   "date_claims": [
@@ -42,19 +51,22 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
@@ -66,19 +78,22 @@
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -124,7 +139,47 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
