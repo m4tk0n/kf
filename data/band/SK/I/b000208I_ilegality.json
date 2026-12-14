@@ -14,7 +14,7 @@
     "facebook": "https://www.facebook.com/Ilegality/",
     "spotify": null
   },
-  "description": "Slovenská punková kapela z Topoľčan, založená v roce 1998. Vznikla kolem zpěváka Boženy, který navázal na působení ve skupině Ostrov P a oslovil bývalé členy hardcoreové formace L.S. Kapela hraje rychlý melodický punk rock se slovenskými, společensky kritickými texty. Debutový materiál Všetci berú nahrála v roce 2000, album Kto je kto vyšlo v dubnu 2003 a In Money We Trust v roce 2015 u PHR Records. V programu Festu Pod Parou 2007 vystoupila v Moravské Třebové; Bandzone uvádí Bratislavu jako lokaci profilu, zatímco historické zdroje a aktuální pořadatelské materiály spojují kapelu s Topoľčany. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu V v červenci 2006 je doložena dobovým festivalovým programem.",
+  "description": "Slovenská punková kapela z Topoľčan, založená v roce 1998. Vznikla kolem zpěváka Boženy, který navázal na působení ve skupině Ostrov P a oslovil bývalé členy hardcoreové formace L.S. Kapela hraje rychlý melodický punk rock se slovenskými, společensky kritickými texty. Debutový materiál Všetci berú nahrála v roce 2000, album Kto je kto vyšlo v dubnu 2003 a In Money We Trust v roce 2015 u PHR Records. V programu Festu Pod Parou 2007 vystoupila v Moravské Třebové; Bandzone uvádí Bratislavu jako lokaci profilu, zatímco historické zdroje a aktuální pořadatelské materiály spojují kapelu s Topoľčany. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu V v červenci 2006 je doložena dobovým festivalovým programem. Kapela je uvedena mezi účinkujícími TOHC Fest Music 2018 v areálu Duchonka, malá pláž, Prašice (6.–8. 7. 2018) podle koncertního záznamu Bandzone.",
   "rok-od": 1998,
   "rok-do": null,
   "prvni koncert": null,
@@ -136,6 +136,24 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup",
       "notes": "Dobový program Punk Islandu V, 21.–22. 7. 2006 v Dobrohošti, uvádí Ilegality mezi účinkujícími."
+    },
+    {
+      "id": "S10",
+      "title": "TOHC FEST MUSIC 2018",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz",
+      "accessed_at": "2026-12-14",
+      "type": "festival_event_listing",
+      "notes": "Bandzone uvádí Ilegality mezi účinkujícími TOHC Fest Music 2018 v Duchonce, malá pláž, Prašice, 6.–8. 7. 2018."
+    },
+    {
+      "id": "S11",
+      "title": "PUNKGEN – koncerty 2018",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí Ilegality v programu TOHC Fest Music na Duchonce 6.–7. 7. 2018."
     }
   ],
   "field_verification": {
@@ -237,7 +255,9 @@
         "S8",
         "S9",
         "PI2007",
-        "PI2006_PG"
+        "PI2006_PG",
+        "S10",
+        "S11"
       ]
     },
     "/rok-od": {
@@ -360,7 +380,9 @@
         "S8",
         "S9",
         "PI2007",
-        "PI2006_PG"
+        "PI2006_PG",
+        "S10",
+        "S11"
       ]
     },
     "/genres/0": {
@@ -704,6 +726,70 @@
       "source_ids": []
     },
     "/sources/9/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/notes": {
       "verified": true,
       "source_ids": []
     }
