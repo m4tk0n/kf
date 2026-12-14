@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková skupina založená v roce 1989 v Bratislavě čtyřmi hudebníky, z nichž tři – Braňo Alex, Peter „Ozi“ Hurtig a Sveťo Korbeľ – předtím působili v Zóně A; zpěvákem se stal Miloslav „Whisky“ Láber. Koncertně začala fungovat od února 1990. Její vystoupení z pražské Akce Punk 90 v Lucerně 19. dubna 1990 dokládá stejnojmenná LP kompilace se čtyřmi skladbami skupiny. Debutové album Pakáreň vyšlo u Opusu v roce 1991. Po albu Unavení a zničení (1994) kapela na konci roku 1995 přerušila činnost a obnovila ji začátkem roku 2002. Oficiální diskografie dále uvádí alba Trojka (2003), Bestofka (2006), Štvorka (2014) a Výberofka (2022). Dobový fanzin In Flagranti č. 13 (březen 1990) obsahoval text o rozdělení Zóny A a vzniku Slobodné Európy; přesný průběh a datum vzniku je třeba ověřit v samotném čísle. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti.",
+  "description": "Slovenská punkrocková skupina založená v roce 1989 v Bratislavě čtyřmi hudebníky, z nichž tři – Braňo Alex, Peter „Ozi“ Hurtig a Sveťo Korbeľ – předtím působili v Zóně A; zpěvákem se stal Miloslav „Whisky“ Láber. Koncertně začala fungovat od února 1990. Její vystoupení z pražské Akce Punk 90 v Lucerně 19. dubna 1990 dokládá stejnojmenná LP kompilace se čtyřmi skladbami skupiny. Debutové album Pakáreň vyšlo u Opusu v roce 1991. Po albu Unavení a zničení (1994) kapela na konci roku 1995 přerušila činnost a obnovila ji začátkem roku 2002. Oficiální diskografie dále uvádí alba Trojka (2003), Bestofka (2006), Štvorka (2014) a Výberofka (2022). Dobový fanzin In Flagranti č. 13 (březen 1990) obsahoval text o rozdělení Zóny A a vzniku Slobodné Európy; přesný průběh a datum vzniku je třeba ověřit v samotném čísle. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu vol. 3 v Dobrohošti v červenci 2004 potvrzuje dobová festivalová reportáž. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti. Oficiální archiv Zóny A uvádí společná vystoupení se Zónou A a Extipem 23.–24. 2. 1990, 15. 7. 1992 v Martině a 18. 9. 1992 v Děčíně.",
   "rok-od": 1989,
   "rok-do": null,
   "prvni koncert": null,
@@ -163,6 +163,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_preview",
       "notes": "Předfestivalový článek z 16. 7. 2004 uvádí Slobodná Európa."
+    },
+    {
+      "id": "S14",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí společná vystoupení se Zónou A a Extipem 23.–24. 2. 1990, 15. 7. 1992 v Martině a 18. 9. 1992 v Děčíně."
     }
   ],
   "field_verification": {
@@ -229,7 +238,8 @@
         "S12",
         "PI2008",
         "S13",
-        "PI2004_VASARNAP"
+        "PI2004_VASARNAP",
+        "S14"
       ]
     },
     "/rok-od": {
@@ -409,7 +419,8 @@
         "S12",
         "PI2008",
         "S13",
-        "PI2004_VASARNAP"
+        "PI2004_VASARNAP",
+        "S14"
       ]
     },
     "/genres/0": {
@@ -825,6 +836,38 @@
       "source_ids": []
     },
     "/sources/11/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/notes": {
       "verified": true,
       "source_ids": []
     }
