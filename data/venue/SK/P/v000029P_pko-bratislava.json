@@ -1,13 +1,13 @@
 {
   "id": "v000029P",
-  "name": "PKO",
+  "name": "Park kultúry a oddychu (PKO)",
   "country": "SK",
   "city": "Bratislava",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Nábrežie L. Svobodu",
+    "number": "3"
   },
-  "description": "Místo koncertu Zóny A doložené oficiálním koncertním archivem. Přesná adresa není v použitém zdroji uvedena.",
+  "description": "Historický areál Parku kultúry a oddychu (PKO) v Bratislavě, bývalý komplex Dunajských veľtrhov. Koncertní databáze evidují vystoupení The Exploited dne 7. 6. 1991; oficiální archiv Zóny A dokládá další koncerty v PKO. Areál byl později asanován.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,33 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální koncertní archiv Zóny A uvádí vystoupení v PKO, Bratislava."
+    },
+    {
+      "id": "S2",
+      "title": "PKO / býv. Dunajské veľtrhy",
+      "publisher": "Register modernej architektúry – Historický ústav SAV",
+      "url": "https://register-architektury.sk/index.php/sk/objekt/112-pko-byv-dunajske-velrhy",
+      "accessed_at": "2026-12-14",
+      "type": "architectural_register",
+      "notes": "Odborný registr uvádí plný název Park kultúry a oddychu, adresu Nábrežie L. Svobodu 3, Bratislava, původní funkci kulturního areálu a stav asanované."
+    },
+    {
+      "id": "S3",
+      "title": "Park Kultúry a Oddychu – koncertní historie",
+      "publisher": "ShowSpace",
+      "url": "https://www.showspace.org/venue/park-kultury-a-oddychu",
+      "accessed_at": "2026-12-14",
+      "type": "concert_database",
+      "notes": "Koncertní databáze uvádí The Exploited v Parku kultúry a oddychu v Bratislavě 7. 6. 1991."
+    },
+    {
+      "id": "S4",
+      "title": "Concert History of Park Kultúry a Oddychu",
+      "publisher": "Concert Archives",
+      "url": "https://cdn-2.concertarchives.org/venues/park-kultury-a-oddychu",
+      "accessed_at": "2026-12-14",
+      "type": "concert_database",
+      "notes": "Nezávislá koncertní databáze uvádí The Exploited v PKO Bratislava dne 7. 6. 1991."
     }
   ],
   "field_verification": {
@@ -33,7 +60,10 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
@@ -49,21 +79,30 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -76,6 +115,111 @@
     },
     "/urls/web": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
