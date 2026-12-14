@@ -7,7 +7,7 @@
     "street": "Komenského",
     "number": "2743/6"
   },
-  "description": "Hudebně-divadelní klub v centru Žiliny, který hostí koncerty a další kulturní akce včetně punkových a metalových vystoupení. PUNKGEN a oficiální oznámení Extipova turné uvádějí koncert Extipu, PPL a Disidentu dne 22. 9. 2017.",
+  "description": "Hudebně-divadelní klub v centru Žiliny, který hostí koncerty a další kulturní akce včetně punkových a metalových vystoupení. PUNKGEN a oficiální oznámení Extipova turné uvádějí koncert Extipu, PPL a Disidentu dne 22. 9. 2017. PUNKGEN uvádí koncert Extipu, PPL a Disidentu v Klubu Kolečko 22. 9. 2017.",
   "urls": {
     "web": "https://www.musicexport.sk/en/club/klub-kolecko/",
     "facebook": null
@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-14",
       "type": "official_venue_profile",
       "notes": "Popisuje Klub Kolečko jako hudební a divadelní klub v centru Žiliny, podporující subkultury a undergroundovou kulturu."
+    },
+    {
+      "id": "S4",
+      "title": "PUNKGEN – koncerty 2017",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2017",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Extip, PPL a Disident v Klubu Kolečko v Žilině dne 22. 9. 2017."
     }
   ],
   "field_verification": {
@@ -95,7 +104,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -119,7 +129,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -215,6 +226,38 @@
       "source_ids": []
     },
     "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
       "verified": true,
       "source_ids": []
     }
