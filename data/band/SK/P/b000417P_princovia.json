@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská kapela Princovia, založená začátkem roku 2002 Jaroslavem „Leďem“ Lederleitnerem (Prinz von Sternberk) a Martinem „Revem“ Revickým po Leďově odchodu ze Zóny A. Kapela spojovala melodický punk rock s power popem; sestava se v průběhu let měnila a činnost několikrát přerušila a obnovila. První demo Nechceme ísť do Disneylandu! vyšlo v roce 2003, debutové album Čo takto otvoriť hubu?! v roce 2005 a druhé album Na zámku sa opäť spieva a tancuje bylo nahráno v roce 2011. V závěrečné etapě tvořili jádro Leďo a baskytarista Tomáš „Faky“ Faktor. Album Márna snaha vyšlo 11. 4. 2020 u rakouského labelu Mai Lei Bel a bylo oznámeno jako poslední album a rozloučení kapely. Princovia jsou současná kapela z let 2002–2020 a nesmějí být zaměňováni s případnými staršími skupinami stejného jména. Podrobnější průběžná personální chronologie a úplný seznam hostujících hudebníků zatím nejsou ověřeny.",
+  "description": "Bratislavská kapela Princovia, založená začátkem roku 2002 Jaroslavem „Leďem“ Lederleitnerem (Prinz von Sternberk) a Martinem „Revem“ Revickým po Leďově odchodu ze Zóny A. Kapela spojovala melodický punk rock s power popem; sestava se v průběhu let měnila a činnost několikrát přerušila a obnovila. První demo Nechceme ísť do Disneylandu! vyšlo v roce 2003, debutové album Čo takto otvoriť hubu?! v roce 2005 a druhé album Na zámku sa opäť spieva a tancuje bylo nahráno v roce 2011. V závěrečné etapě tvořili jádro Leďo a baskytarista Tomáš „Faky“ Faktor. Album Márna snaha vyšlo 11. 4. 2020 u rakouského labelu Mai Lei Bel a bylo oznámeno jako poslední album a rozloučení kapely. Princovia jsou současná kapela z let 2002–2020 a nesmějí být zaměňováni s případnými staršími skupinami stejného jména. Podrobnější průběžná personální chronologie a úplný seznam hostujících hudebníků zatím nejsou ověřeny. Na Barvách léta Open Air na pražském Džbánu 21. 5. 2010 kapela vystoupila podle dobového programu Hasiacího prístroje.",
   "rok-od": 2002,
   "rok-do": 2020,
   "prvni koncert": null,
@@ -92,6 +92,15 @@
       "accessed_at": "2026-12-12",
       "type": "music_interview_press_release",
       "notes": "Článek z 21. 3. 2020 potvrzuje založení v roce 2002, personální proměny a opakovaná přerušení/obnovy činnosti, setrvání Faktora po boku Leďa a rozlučkový charakter alba Márna snaha."
+    },
+    {
+      "id": "S9",
+      "title": "Hasiací prístroj – koncertní program 21. 5. 2010",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10883",
+      "accessed_at": "2026-12-14",
+      "type": "band_concert_archive",
+      "notes": "Program Barvy léta Open Air na pražském Džbánu dne 21. 5. 2010 uvádí Princovia mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -158,7 +167,8 @@
         "S5",
         "S6",
         "S7",
-        "S8"
+        "S8",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -203,7 +213,17 @@
     },
     "/sources": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
     },
     "/sources/0/id": {
       "verified": true,
@@ -266,6 +286,38 @@
       "source_ids": [
         "S6"
       ]
+    },
+    "/sources/8": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/8/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
