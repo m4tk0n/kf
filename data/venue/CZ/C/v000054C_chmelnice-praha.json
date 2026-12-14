@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání uvedené v oficiálním koncertním archivu Zóny A; přesná adresa není v použitém zdroji uvedena.",
+  "description": "Místo konání uvedené v oficiálním koncertním archivu Zóny A jako Chmelnice; programový archiv Paláce Akropolis identifikuje koncert Zóny A + Extipu dne 28.10.1989 jako dvojkoncert v Junior klubu Na Chmelnici. Přesná historická adresa místa zatím není v použitých pramenech ověřena.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí místo Chmelnice, Praha."
+    },
+    {
+      "id": "S2",
+      "title": "Program Junior klubu – 28. října 1989",
+      "publisher": "Palác Akropolis (archiv Junior klubu)",
+      "url": "https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98",
+      "accessed_at": "2026-12-14",
+      "type": "venue_program_archive",
+      "notes": "Program uvádí dvojkoncert Zóny A + Extipu v Junior klubu dne 28.10.1989. Potvrzuje, že archivní označení Chmelnice odpovídá Junior klubu Na Chmelnici."
     }
   ],
   "field_verification": {
@@ -33,7 +42,8 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
@@ -63,7 +73,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls": {
@@ -77,6 +88,45 @@
     "/urls/web": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   }
 }
