@@ -1,0 +1,264 @@
+{
+  "id": "v000292D",
+  "name": "Divadelní klub",
+  "country": "CZ",
+  "city": "Polička",
+  "address": {
+    "street": "Vrchlického",
+    "number": "53"
+  },
+  "description": "Hudební a divadelní klub provozovaný Divadelním spolkem Tyl v budově Tylova domu v Poličce; vstup do klubu je v zadní části objektu. Stavební práce začaly v lednu 2003, kolaudace proběhla 12. 2. 2004 a slavnostní otevření o týden později. Klub slouží mimo jiné koncertům a alternativní kultuře. Městský kulturní kalendář potvrzuje koncertní akci Číratý Vánoce 22. 12. 2012; jiný koncertní archiv uvádí pro stejný den také Extip tour, ale toto druhé tvrzení je v rozporu s městským kalendářem a není zatím nezávisle potvrzeno.",
+  "urls": {
+    "facebook": null,
+    "web": "https://www.divadelniklub.cz/"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kontakt – Divadelní klub Polička",
+      "publisher": "Divadelní spolek Tyl Polička (official website)",
+      "url": "https://www.divadelniklub.cz/kontakt/",
+      "accessed_at": "2026-12-14",
+      "type": "official_venue_contact",
+      "notes": "Uvádí Divadelní klub na adrese Vrchlického 53 v Poličce; klub se nachází v zadní části Tylova domu."
+    },
+    {
+      "id": "S2",
+      "title": "O klubu – Divadelní klub Polička",
+      "publisher": "Divadelní spolek Tyl Polička (official website)",
+      "url": "https://www.divadelniklub.cz/o-klubu/",
+      "accessed_at": "2026-12-14",
+      "type": "official_venue_history",
+      "notes": "Historie uvádí zahájení stavebních prací v lednu 2003, kolaudaci 12. 2. 2004 a slavnostní otevření o týden později; popisuje koncertní a kulturní využití."
+    },
+    {
+      "id": "S3",
+      "title": "Jitřenka – prosinec 2012, kulturní kalendář Poličky",
+      "publisher": "Město Polička",
+      "url": "https://policka.org/jitrenka/Jitrenka-2012-12.pdf#page=9",
+      "accessed_at": "2026-12-14",
+      "type": "municipal_cultural_calendar",
+      "notes": "Městský kulturní kalendář uvádí 22. 12. 2012 v 19:00 akci Číratý Vánoce v Divadelním klubu; na následující stránce je line-up Spots, Vision Days, Zatrest, E.N.D., Echo Echo a Inseminační stanice."
+    },
+    {
+      "id": "S4",
+      "title": "Koncerty – Existence Nové Doby",
+      "publisher": "Existence Nové Doby (official band website)",
+      "url": "https://www.existencenovedoby.com/index.php?page=koncerty",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí jinou akci označenou Rock and Rollovy vecer by Demo – Extip tour v Divadelním klubu v Poličce 22. 12. 2012, s Extipem, Princovia, Vyčurat a spát, Mletý standard, Sour Bitch a Existence Nové Doby. Toto tvrzení je v rozporu s městským kalendářem, který ve stejný den a čas uvádí Číratý Vánoce s odlišným lineupem."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
