@@ -402,3 +402,21 @@ Tato sekce odděluje údaje, které uživatel nově dohledal, od těch, které s
 - Ověření současného webu Music Park: https://www.music-park.cz/o-firme uvádí, že obchod s hudebními nástroji ve Vyškově vznikl v roce 1996; od roku 2000 firma působila také jako velkoobchod a distributor. Oficiální stránka neuvádí masteringové ani nahrávací studio. Samotná shoda názvu „Music Park“ a města Vyškov proto zatím nestačí k potvrzení, že mastering Fetiše proběhl u dnešní firmy či v jejím provozu. Údaj o masteringu zůstává uživatelskou stopou čekající na primární doklad.
 - Vyhledávání kombinací `Šílená komtesa`, `Psychalgie`, `Déoadanoe Agency`, `Robert Jančík` a `Johnie Walker` nepřineslo v tomto bloku nezávislý nový zdroj, který by potvrdil vydavatele Psychalgie, přesný název studia nebo vazbu Roberta Jančíka na nahrávání alba. Tyto údaje ponechat jako neověřené; nezakládat na nich entity.
 - Praktický závěr: nejhodnotnější další digitální cíl je získat samotné skeny čísel Papagájova Hlasatele #10, #14–15 a #18 (nikoli pouze index recenzí), případně další obsah fanzinů z Brna a jižní Moravy z let 1991–1998. Současný průzkum indexu zatím nepřidal nový koncert, člena ani potvrzenou účast na kompilaci Syrová pravda.
+
+
+## Další přímá kontrola Bandzone a kontext studia Johnie Walker (2026-12-14)
+
+### Bandzone – metadata všech 12 digitálních skladeb
+- Přímé otevření profilu Bandzone potvrdilo, že všech 12 skladeb je v katalogu označeno rokem 2013 a že samostatné album `Fetiš` je vedeno jako album z roku 1997 s nulou dostupných skladeb. Zdroj: https://bandzone.cz/silenakomtesa.
+- Profil uvádí délky následujících digitálních položek: `Dvě těla` 2:03; `Na náměstí` 1:37; `Barová děvka` 2:17; `Vidím` 3:07; `Letní bouřka` 4:37; `Relikviem` 2:40; `Srpnový den` 2:46; `Z.P.P.` 2:52; `Vrány` 3:43; `Málem` 1:52; `Co všechno...` 3:00; `Maminkám` 3:23. Jde o metadata digitálních položek z roku 2013, nikoli o důkaz, že původní nahrávky vznikly v roce 2013.
+- Samostatné video `šílená komtesa marketka (psychalgie)` je na profilu zveřejněno pod tímto názvem a bylo přidáno 27. 2. (profilová stránka jej uvádí v seznamu videí); zdroj: https://bandzone.cz/silenakomtesa/video/eDvA4fEFXJQRj3Zi. Název podporuje existenci skladby či nahrávky související s `Psychalgie`, ale neposkytuje její kompletní tracklist.
+- Profilové video `Fetiš` obsahuje úplný 16skladbový seznam; samostatná stránka alba na Bandzone však nemá žádnou skladbu. Tyto dvě odlišné vrstvy katalogu je třeba v datech nadále rozlišovat.
+
+### Johnie Walker Studio – nezávislý kontext, nikoli přímý důkaz k Šílené komtesě
+- Časopis Metal Breath 3–4/1995 (č. 33), str. 18, uvádí demo rosické kapely Monastery `Don't Trust Words` nahrané v `Johnie Walker Studio, Brno`; v kontaktu je uvedena adresa kapely v Rosicích: https://metalbreath.cz/PDF/MB%2033.pdf#page=19.
+- Metal Breath č. 31 uvádí, že demo Forgotten Silence `The Nameless Forever... The Last Remembrance` (1994) vzniklo rovněž v Johnie Walker Studio, Brno: https://metalbreath.cz/PDF/MB%2031.pdf#page=22. Databázový záznam pozdějšího vydání Forgotten Silence navíc připisuje technické/engineerské kredity Robertu Jančíkovi a uvádí Johnie Walker Studio jako místo nahrávání a mixu: https://readdork.com/album/forgotten-silence-the-nameless-forever-the-last-remembrance/pressing/1185057.
+- Tyto nezávislé prameny potvrzují, že Johnie Walker Studio bylo aktivní brněnské studio používané moravskými undergroundovými kapelami nejpozději v letech 1994–1995, a že Robert Jančík je s tímto studiem spojen v jiném nahrávacím kreditu. Nepotvrzují ale, že Šílená komtesa nahrála `Podřezávání mladejch žil` právě tam, ani že nahrávka vznikla v roce 1991. Propojení zůstává plausibilní, ale neověřené.
+
+### Negativní výsledek dalšího hledání
+- Kombinace názvů `Šílená komtesa`, `Psychalgie`, `Déoadanoe Agency`, `Holohlavej Strejda`, `Motýl Ota`, `Straš man` a `Radek Grňa Hrubý` nepřinesly v tomto rešeršním bloku nový nezávislý veřejný doklad k identitě členů nebo vydavateli. Nepřidávat nové person/band/entity vazby.
+- PUNKWORLD příspěvek `Syrová pravda Blanky Kudeříkové 1995` je nyní opět dohledatelný ve vyhledávacím indexu s tagem Šílená komtesa, ale stále bez čitelného tracklistu: https://mirapu-punkworld.blogspot.com/2013/12/. Znovu potvrzuje jen archivní tag, nikoli konkrétní účast na kazetě.
