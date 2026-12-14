@@ -1,0 +1,222 @@
+{
+  "id": "v000297K",
+  "name": "Klub 77",
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "address": {
+    "street": "Horná",
+    "number": "54"
+  },
+  "description": "Hudební klub v Banské Bystrici, otevřený v roce 2007, s kapacitou přibližně 200 osob. V dubnu 2025 ukončil provoz kvůli nevyhovujícímu technickému stavu prostor. V prosinci 2017 zde vystoupil Extip v rámci Pekný, škaredý deň Tour; dobový místní program vedle něj uvádí JB a Chudáky.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Klub 77",
+      "publisher": "Žijem v BB",
+      "url": "https://zijemvbb.sk/prevadzka/klub-77/",
+      "accessed_at": "2026-12-14",
+      "type": "venue_profile",
+      "notes": "Uvádí otevření klubu v roce 2007, kapacitu přibližně 200 osob a adresu Horná 54, Banská Bystrica."
+    },
+    {
+      "id": "S2",
+      "title": "Klub 77",
+      "publisher": "TicketLIVE",
+      "url": "https://www.ticketlive.sk/sk/venue/klub-77-banska-bystrica",
+      "accessed_at": "2026-12-14",
+      "type": "venue_profile",
+      "notes": "Uvádí adresu Horná 54 v Banské Bystrici."
+    },
+    {
+      "id": "S3",
+      "title": "Tipy na víkend: Zasnežená Popoluška na amfiku, legenda punku v Klube 77 či basketbalový zápas",
+      "publisher": "BBonline.sk",
+      "url": "https://bbonline.sk/tipy-na-vikend-zasnezena-popoluska-na-amfiku-legenda-punku-v-klube-77-ci-basketbalovy-zapas/",
+      "accessed_at": "2026-12-14",
+      "type": "local_press_event_announcement",
+      "notes": "Místní článek uvádí 15. 12. 2017 koncert Extipu, JB a Chudáků v Klubu 77."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
