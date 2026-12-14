@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Brněnská punková skupina založená roku 1988. První koncert odehrála v lednu 1989 v klubu Křenová; na jaře téhož roku nahrála demo Zběsilý sen / Násilí plodí násilí. V květnu 1989 vystoupila v Brně-Tuřanech se skupinami Nicota, Velký problém, S.R.K., Zóna A a Zeměžluč. Po emigraci části členů v létě 1989 kapela ještě na podzim odehrála dva koncerty v pozměněné sestavě.",
+  "description": "Brněnská punková skupina založená roku 1988. První koncert odehrála v lednu 1989 v klubu Křenová; na jaře téhož roku nahrála demo Zběsilý sen / Násilí plodí násilí. V květnu 1989 vystoupila v Brně-Tuřanech se skupinami Nicota, Velký problém, S.R.K., Zóna A a Zeměžluč. Po emigraci části členů v létě 1989 kapela ještě na podzim odehrála dva koncerty v pozměněné sestavě. Na začátku dubna 1989 vystoupila v klubu Křenová společně se Zónou A, Zeměžlučí a S.R.K.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -52,6 +52,15 @@
       "accessed_at": "2026-12-09",
       "type": "contemporary_concert_report",
       "notes": "Uvádí Vzor 60 mezi účinkujícími."
+    },
+    {
+      "id": "S4",
+      "title": "Klub Křenová, komunistická totalita live",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=9896",
+      "accessed_at": "2026-12-14",
+      "type": "contemporary_scene_report",
+      "notes": "Vzpomínková reportáž uvádí společný koncert v klubu Křenová na začátku dubna 1989 a pořadí Zóna A, Zeměžluč, S.R.K. a Vzor 60. Shoda s archivním záznamem 4. 4. 1989 silně ukazuje na stejnou akci; reportáž neuvádí přesný den."
     }
   ],
   "field_verification": {
@@ -116,7 +125,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -156,7 +166,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/diskografie/0/rok": {
@@ -181,6 +192,48 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
