@@ -4,10 +4,10 @@
   "country": "SK",
   "city": "Trenčín",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Kniežaťa Pribinu",
+    "number": "3"
   },
-  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny.",
+  "description": "Místo konání uvedené v archivních programech koncertů Načo Názov. Přesná identita a další údaje o prostoru nejsou nad rámec citovaných koncertních dokladů potvrzeny. Klub Lúč se nachází na adrese Kniežaťa Pribinu 3, Trenčín.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-09",
       "type": "concert_archive",
       "notes": "Sekundární archiv uvádí 18 uskutečněných akcí v letech 2007–2026. U vícedenních festivalů je v koncertním záznamu datum zahájení intervalu a celý interval je výslovně uveden v poznámce. Údaje vyžadují postupné ověření primárními programy a plakáty."
+    },
+    {
+      "id": "S3",
+      "title": "Mapa klubov",
+      "publisher": "Womusk",
+      "url": "https://womusk.com/mapa-klubov/",
+      "accessed_at": "2026-12-14",
+      "type": "venue_directory",
+      "notes": "Adresář hudebních klubů uvádí Klub Lúč – otevřený kultúrny priestor, Kniežaťa Pribinu 3, Trenčín."
     }
   ],
   "field_verification": {
@@ -47,15 +56,15 @@
       ]
     },
     "/address": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S3"
       ]
     },
     "/description": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S3"
       ]
     },
     "/urls": {
@@ -65,15 +74,15 @@
       ]
     },
     "/address/street": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S3"
       ]
     },
     "/address/number": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S49"
+        "S3"
       ]
     },
     "/urls/facebook": {
@@ -86,6 +95,45 @@
       "verified": false,
       "source_ids": [
         "S49"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S49",
+        "S3"
       ]
     }
   }
