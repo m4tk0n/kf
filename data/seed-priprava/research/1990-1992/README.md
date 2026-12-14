@@ -347,7 +347,7 @@ Tisková zpráva zveřejněná Punk.cz 20. 9. 2017 a článek Hudba.sk z 19. 9. 
 
 Event e000711T byl založen pro TOHC Fest Music v areálu Duchonka, malá pláž, Prašice. Bandzone uvádí termín 6.–8. 7. 2018; PUNKGEN v kalendáři uvádí 6.–7. 7. 2018. Obě tvrzení jsou zachována v date_claims. Venue je existující v000189D, jeho profil byl doplněn o zdroj Bandzone a festivalovou stopu.
 
-Bandzone uvádí 16 identifikovaných kapel: Extip, True Reason, Beautiful Bastards, Ilegality, Začiatok Konca, Head2Down, TPS CREW, Coldblooded, Marked As An Enemy, Flashback, Meresiew, Happy Cocks, Editor, Barricade, Mr.Dynaboom a From Our Hands. PUNKGEN uvádí deset kapel a za seznamem elipsu; Bandzone uvádí navíc šest dalších nejmenovaných účinkujících. Do eventu jsou zapsány pouze identifikované kapely, root pole band_ids je označeno jako neúplné a šest neznámých jmen se nedoplňuje odhadem.
+Bandzone uvádí 16 pojmenovaných kapel: Extip, True Reason, Beautiful Bastards, Ilegality, Začiatok Konca, Head2Down, TPS CREW, Coldblooded, Marked As An Enemy, Flashback, Meresiew, Happy Cocks, Editor, Barricade, Mr.Dynaboom a From Our Hands. Samostatný archiv odehraných koncertů Kazostroje uvádí TOHC Fest Music 6. 7. 2018, čímž potvrzuje ještě sedmnáctou kapelu Kazostroj. PUNKGEN uvádí deset jmen a elipsu; Bandzone uvádí šest dalších nejmenovaných účinkujících. Do eventu je zapsáno 17 identifikovaných kapel a pět dalších jmen zůstává neznámých; root pole band_ids je proto označeno jako neúplné.
 
 Nové profily vytvořené pro identifikované kapely:
 - TPS CREW b001319T – Topoľčany; datum 20. 5. 2017 u videa „Vznik“ není považováno za prokázaný rok založení kapely.
@@ -358,6 +358,7 @@ Nové profily vytvořené pro identifikované kapely:
 - Happy Cocks b001324H – Nitra; Bandzone uvádí vznik v srpnu 1999.
 - Mr.Dynaboom b001325M – Žabčice; Bandzone uvádí vznik kolem roku 2000.
 - From Our Hands b001326F – Bratislava; Bandzone uvádí vznik v lednu 2007.
+- Kazostroj b000757K – Bánovce nad Bebravou; Bandzone uvádí vznik v létě 2017 a v archivu odehraných koncertů potvrzuje účast na TOHC Fest Music 6. 7. 2018.
 
 Další zdroje:
 - Punk.cz – turné Extipu: https://www.punk.cz/index.asp?menu=3&record=20343
@@ -365,5 +366,6 @@ Další zdroje:
 - PUNKGEN – koncerty 2017: https://punkgen.sk/koncerty.php?year=2017
 - ZPH Music – report Košice 16. 12. 2017: https://zphmusic.sk/articles/reports/pekny-skaredy-extip
 - TOHC Fest Music 2018 – Bandzone: https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz
+- Kazostroj – archiv odehraných koncertů: https://bandzone.cz/kazostroj?at=info
 - PUNKGEN – koncerty 2018: https://punkgen.sk/koncerty.php?year=2018
 - Emefka – festivalový přehled 2018: https://emefka.sk/chronologicky-zoznam-vacsich-aj-mensich-hudobnych-festivalov-na-slovensku/
