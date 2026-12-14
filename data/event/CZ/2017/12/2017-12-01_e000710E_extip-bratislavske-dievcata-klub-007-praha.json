@@ -1,0 +1,229 @@
+{
+  "id": "e000710E",
+  "name": "Extip + Bratislavské Dievčatá – Klub 007 Strahov, Praha",
+  "datum_od": "2017-12-01",
+  "datum_do": "2017-12-01",
+  "country": "CZ",
+  "city": "Praha",
+  "venue_id": "v000006K",
+  "band_ids": [
+    "b000044E",
+    "b000527B"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "History – Klub 007 Strahov",
+      "publisher": "Ladrogang",
+      "url": "https://ladrogang.cz/history/",
+      "accessed_at": "2026-12-14",
+      "type": "venue_concert_history",
+      "notes": "Retrospektivní historie pořadatele uvádí 1. 12. 2017 v Klubu 007 Strahov kapely Extip (SK) a Bratislavské Dievčatá (SK)."
+    },
+    {
+      "id": "S2",
+      "title": "EXTIP (sk) 1.12.2017 & GBH (uk) 14.12.2017 – Klub 007 Strahov",
+      "publisher": "Fobia Zine",
+      "url": "https://www.fobiazine.net/news_detail/14031/extip-sk-1-12-2017-gbh-uk-14-12-2017-klub-007-strahov",
+      "accessed_at": "2026-12-14",
+      "type": "concert_announcement",
+      "notes": "Článek publikovaný 28. 11. 2017 potvrzuje 1. 12. 2017, Klub 007 Strahov, adresu Chaloupeckého 1903/6, Extip a special guest Bratislavské Dievčatá."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2017-12-01",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "notes": "Koncert Extipu a Bratislavských Dievčat v Klubu 007 Strahov v Praze 1. 12. 2017. Retrospektivní historie pořadatele potvrzuje konání a oba účinkující; Fobia Zine potvrzuje datum, místo, adresu a hostující kapelu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
