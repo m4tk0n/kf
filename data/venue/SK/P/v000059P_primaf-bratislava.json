@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Místo konání uvedené v oficiálním koncertním archivu Zóny A; přesná adresa není v použitém zdroji uvedena.",
+  "description": "Primaf byl bratislavský vysokoškolský klub a významné místo nezávislé a undergroundové scény. Zdroje jej popisují jako klub v prostoru pod Bratislavským hradem, poblíž Rybárskeho cechu; hrávaly zde mimo jiné CHVM a MCH Band. Zóna A zde uspořádala výroční koncert 5 let kapely v červnu 1989 s hosty Extip a Davová psychóza. Přesná historická adresa zatím není ověřena.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,42 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí místo Primaf, Bratislava."
+    },
+    {
+      "id": "S2",
+      "title": "Sprievodné slovo – CHVM a Fukkavica Records",
+      "publisher": "CHVM (official website)",
+      "url": "https://www.chvm.sk/fukkavica-records/sprievodne-slovo/",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_history",
+      "notes": "Vzpomínka Ľuboše Dzúrika uvádí koncertování CHVM a MCH Bandu v bratislavském klubu Primaf v polovině 80. let."
+    },
+    {
+      "id": "S3",
+      "title": "Hudba v sivej zóne",
+      "publisher": ".týždeň",
+      "url": "https://www.tyzden.sk/casopis/5710/hudba-v-sivej-zone/",
+      "accessed_at": "2026-12-14",
+      "type": "historical_article",
+      "notes": "Článek popisuje Primaf jako původně vinný sklep, kde se konaly koncerty nezávislé hudby; uvádí vystoupení Oldřicha Janoty, Jakuba Nohy, Jaromíra Nohavici, MCH Bandu a CHVM."
+    },
+    {
+      "id": "S4",
+      "title": "Chór vážskych muzikantov – 40 rokov nezávislej tvorby",
+      "publisher": "Populár.sk",
+      "url": "https://www.popular.sk/chor-vazskych-muzikantov-40-rokov-nezavislej-tvorby",
+      "accessed_at": "2026-12-14",
+      "type": "oral_history_interview",
+      "notes": "Rozhovor s členem CHVM popisuje Primaf jako klub pod Bratislavským hradem, poblíž Rybárskeho cechu, a vzpomíná na koncerty CHVM v klubu."
+    },
+    {
+      "id": "S5",
+      "title": "Chór vážskych muzikantov",
+      "publisher": "CzechMusic Database",
+      "url": "https://www.czechmusic.net/band.php?id=942-Chor-vazskych-muzikantov",
+      "accessed_at": "2026-12-14",
+      "type": "music_research_database",
+      "notes": "Databáze identifikuje Primaf jako bratislavský vysokoškolský klub, kde se formovala raná koncertní činnost CHVM."
     }
   ],
   "field_verification": {
@@ -33,7 +69,11 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/country": {
@@ -63,7 +103,11 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     },
     "/urls": {
@@ -76,6 +120,144 @@
     },
     "/urls/web": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
