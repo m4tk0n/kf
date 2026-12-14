@@ -347,3 +347,7 @@ Zvlášť prověřit, zda je Petr Jurníček, o němž Mikroregion Kahan uvádí
   4. `Šílená komtesa "Fetiš" (1997)` – 16. 12. 2012. Příspěvek obsahuje vložené video a odkaz na tehdejší diskografický archiv.
 - Důležitá metodická korekce: příspěvek `Syrová pravda` dokládá, že blogový autor zařadil Šílenou komtesu mezi tagy příspěvku ke kompilaci; protože v textové podobě není vidět tracklist, nelze z něj vyvozovat konkrétní skladbu ani pořadí. Naproti tomu `Punkový svinčík` má vypsaný tracklist a pozici skladby č. 19 lze bezpečně citovat.
 - Stránka štítku je užitečným rozcestníkem: propojuje kompilaci Syrová pravda, online upload Punkový svinčík a dva archivní uploady alb. Nepřináší však nový koncertní doklad ani identifikaci dalších členů.
+
+
+### Identifikátor vloženého videa kompilace Syrová pravda
+- HTML archivního příspěvku PUNKWORLD z 24. 12. 2013 odkazuje na vložené video YouTube s ID `WrXCuf7BQsQ` (embed: https://www.youtube.com/embed/WrXCuf7BQsQ). Přímé načtení videa v dostupném webovém rozhraní selhalo; jeho zvukový obsah ani obraz obalu proto nebylo možné nezávisle zkontrolovat. Identifikátor je uložen jako konkrétní další archivní vodítko pro získání tracklistu nebo snímků kazety.
