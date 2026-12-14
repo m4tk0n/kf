@@ -1,0 +1,209 @@
+{
+  "id": "b001322F",
+  "name": "Flashback",
+  "genres": [
+    "hardcore"
+  ],
+  "country": "CZ",
+  "city": "Hradec Králové",
+  "urls": {
+    "web": null,
+    "bandzone": "https://bandzone.cz/flashbackhkhc",
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hardcoreová kapela z Hradce Králové. Historie projektu se začala psát v roce 2015; Bandzone uvádí sestavu Mathes (zpěv), Pavel (kytara), Kory (basa) a BB (bicí), s poznámkou Since 2017. V roce 2018 byla uvedena mezi účinkujícími TOHC Fest Music na Duchonce.",
+  "rok-od": 2015,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Flashback",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/flashbackhkhc",
+      "accessed_at": "2026-12-14",
+      "type": "band_profile",
+      "notes": "Profil uvádí žánr, geografický původ a dostupné historické údaje o kapele."
+    },
+    {
+      "id": "S2",
+      "title": "TOHC FEST MUSIC 2018",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz",
+      "accessed_at": "2026-12-14",
+      "type": "festival_event_listing",
+      "notes": "Koncertní stránka TOHC Fest Music 2018 uvádí Flashback mezi účinkujícími v Duchonce, malá pláž, Prašice, 6.–8. 7. 2018."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
