@@ -1,0 +1,146 @@
+{
+  "id": "b001311V",
+  "name": "Velký problém",
+  "genres": [
+    "punk"
+  ],
+  "country": "CZ",
+  "city": "Znojmo",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Znojemská punková skupina, z jejíchž trosek vznikla Nicota. Dobová reportáž z koncertu v Brně-Tuřanech v květnu 1989 uvádí Velký problém jako samostatného účinkujícího; reportáž jej popisuje jako závěrečnou kapelu večera. Přesná data vzniku a ukončení činnosti, sestava a další koncerty zatím nejsou doloženy.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Report: Brno – Tuřany – květen 1989",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10960",
+      "accessed_at": "2026-12-14",
+      "type": "contemporary_concert_report",
+      "notes": "Dobová reportáž uvádí Velký Problém jako samostatného účinkujícího a popisuje jej jako závěrečnou kapelu večera."
+    },
+    {
+      "id": "S2",
+      "title": "Českomoravská Vysočina (moravská část)",
+      "publisher": "Česká televize, Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/clanky/224-ceskomoravska-vysocina-moravska-cast/",
+      "accessed_at": "2026-12-14",
+      "type": "music_encyclopedia",
+      "notes": "Uvádí, že ve Znojmě na konci 80. let působily dva soubory: Velký problém a Nicota."
+    },
+    {
+      "id": "S3",
+      "title": "Nicota",
+      "publisher": "Česká televize, Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2681-nicota/",
+      "accessed_at": "2026-12-14",
+      "type": "music_encyclopedia",
+      "notes": "Uvádí, že Nicota vznikla na troskách znojemské skupiny Velký problém."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  }
+}
