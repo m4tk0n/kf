@@ -30,6 +30,15 @@
       "accessed_at": "2026-12-14",
       "type": "tour_announcement",
       "notes": "Článek z 19. 9. 2017, jehož redakci informoval manažer Extipu Roman Fecko, uvádí deset koncertů turné a seznam hostů."
+    },
+    {
+      "id": "S3",
+      "title": "EXTIP (sk) 1.12.2017 – Klub 007 Strahov",
+      "publisher": "Fobia Zine",
+      "url": "https://www.fobiazine.net/news_detail/14031/extip-sk-1-12-2017-gbh-uk-14-12-2017-klub-007-strahov",
+      "accessed_at": "2026-12-14",
+      "type": "concert_report",
+      "notes": "Report z koncertu Extipu v Klubu 007 Strahov dne 1. 12. 2017; profil Bratislavských Dievčat jej uvádí jako společné vystoupení."
     }
   ],
   "date_claims": [
@@ -38,9 +47,10 @@
       "precision": "day",
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ],
-      "notes": "Předkoncertní oznámení turné uvádí Extip a hosty b000527B dne 2017-12-01 v místě v000006K. Záznam je založen na předkoncertním oznámení; nezávislý post-event report nebyl v této fázi nalezen."
+      "notes": "Line-up: Extip a Bratislavské Dievčatá. Fobia Zine uvádí samostatný koncert Extipu s Bratislavskými Dievčaty v Klubu 007 Strahov 1. 12. 2017; jde o další doklad vedle předkoncertního oznámení turné."
     }
   ],
   "field_verification": {
@@ -112,21 +122,24 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims/0": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims/0/date": {
@@ -147,14 +160,16 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/0": {
@@ -232,6 +247,38 @@
       "source_ids": []
     },
     "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
       "verified": true,
       "source_ids": []
     }
