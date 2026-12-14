@@ -7,7 +7,7 @@
     "street": "Radlinského",
     "number": "6"
   },
-  "description": "Herňa-bar Brooklyn v Hlohovci na Radlinského 6. Městský dokument jej uvádí mezi provozovnami v Hlohovci; PUNKGEN uvádí koncert Extipu v Brooklyn 27. 11. 2010.",
+  "description": "Herňa-bar Brooklyn v Hlohovci na Radlinského 6. Městský dokument jej uvádí mezi provozovnami v Hlohovci; PUNKGEN uvádí koncert Extipu v Brooklyn 27. 11. 2010. PUNKGEN uvádí koncert Extipu v Brooklynu v Hlohovci 27. 11. 2010.",
   "urls": {
     "web": null,
     "facebook": null
@@ -21,6 +21,15 @@
       "accessed_at": "2026-12-14",
       "type": "official_city_document",
       "notes": "Městský dokument uvádí Herňu bar Brooklyn na Radlinského 6 v Hlohovci."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí koncert Extipu v Brooklynu v Hlohovci 27. 11. 2010."
     }
   ],
   "field_verification": {
@@ -67,7 +76,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/urls": {
@@ -85,7 +95,8 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/sources/0": {
@@ -117,6 +128,38 @@
       "source_ids": []
     },
     "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
       "verified": true,
       "source_ids": []
     }
