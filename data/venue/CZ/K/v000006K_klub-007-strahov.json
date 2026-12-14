@@ -7,7 +7,7 @@
     "street": "Chaloupeckého",
     "number": "1903/6"
   },
-  "description": "Pražský klub na Strahově, kde Visací zámek odehrál svůj první koncert v prosinci 1982. Klub 007 Strahov se nachází na adrese Chaloupeckého 1903/6, Praha 6. Předkoncertní oznámení Fobia Zine z 28. 11. 2017 avizovalo Extip s Bratislavskými Dievčaty na 1. 12. 2017; samo o sobě však nepotvrzuje, že se koncert uskutečnil.",
+  "description": "Pražský klub na Strahově, kde Visací zámek odehrál svůj první koncert v prosinci 1982. Klub 007 Strahov se nachází na adrese Chaloupeckého 1903/6, Praha 6. Předkoncertní oznámení Fobia Zine z 28. 11. 2017 avizovalo Extip s Bratislavskými Dievčaty na 1. 12. 2017; samo o sobě však nepotvrzuje, že se koncert uskutečnil. Klub 007 Strahov hostil také oznámené poslední pražské vystoupení Aqva Silentia 17. 9. 2010 s hosty Spínací špendlík a Družba.",
   "urls": {
     "facebook": null,
     "web": null
@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-14",
       "type": "concert_announcement",
       "notes": "Předkoncertní oznámení potvrzuje adresu Chaloupeckého 1903/6, Prahu 6 a avizuje Extip s Bratislavskými Dievčaty na 1. 12. 2017; nejde o post-event report."
+    },
+    {
+      "id": "S4",
+      "title": "AQVA SILENTIA NAPOSLEDY V PRAZE!",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=11930",
+      "accessed_at": "2026-12-14",
+      "type": "event_announcement",
+      "notes": "Oznámení z 4. 9. 2010 uvádí poslední pražské vystoupení Aqva Silentia v klubu 007 Strahov 17. 9. 2010, s hosty Spínací špendlík a Družba."
     }
   ],
   "field_verification": {
@@ -91,7 +100,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -177,8 +187,41 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
