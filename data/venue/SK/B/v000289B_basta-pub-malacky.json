@@ -7,7 +7,7 @@
     "street": "Mierové námestie",
     "number": "1"
   },
-  "description": "Caffe music bar Bašta Pub v Malackách na Mierovém náměstí 1. Koncertní adresář uvádí jeho využití pro živou hudbu; PUNKGEN eviduje koncert Extipu 4. 12. 2010.",
+  "description": "Caffe music bar Bašta Pub v Malackách na Mierovém náměstí 1. Koncertní adresář uvádí jeho využití pro živou hudbu; PUNKGEN eviduje koncert Extipu 4. 12. 2010. PUNKGEN uvádí koncert Extipu v Bašta Pubu v Malackách 4. 12. 2010.",
   "urls": {
     "web": null,
     "facebook": null
@@ -30,6 +30,15 @@
       "accessed_at": "2026-12-14",
       "type": "venue_event_archive",
       "notes": "Archiv potvrzuje koncertní využití Bašta Pubu, například koncert Slobodné Európy v září 2009."
+    },
+    {
+      "id": "S3",
+      "title": "PUNKGEN – koncerty 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí koncert Extipu v Bašta Pubu v Malackách 4. 12. 2010."
     }
   ],
   "field_verification": {
@@ -78,7 +87,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
@@ -97,7 +107,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/sources/0": {
@@ -161,6 +172,38 @@
       "source_ids": []
     },
     "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
       "verified": true,
       "source_ids": []
     }
