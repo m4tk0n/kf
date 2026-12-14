@@ -1,0 +1,109 @@
+{
+  "id": "v000285K",
+  "name": "Kultúrny dom Kopánka",
+  "country": "SK",
+  "city": "Trnava",
+  "address": {
+    "street": "Ľudová",
+    "number": null
+  },
+  "description": "Kultúrny dom v trnavskej mestskej časti Kopánka, otvorený v 70. rokoch 20. století. Historicky známý také jako Kultúrny dom Augustína Kubána (KDAK), Kubáň či Argentína. Oficiální městský zdroj potvrzuje jeho polohu na Ľudovej ulici. Archiv Zóny A uvádí 23. 2. 1990 koncert v lokalitě Trnava – Kopánka; toto místní určení samo o sobě zatím nedokládá, že se koncert konal přímo v tomto objektu, proto event zůstává bez venue_id.",
+  "urls": {
+    "facebook": null,
+    "web": "https://kultura.trnava.sk/kalendar/kopanka"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kultúrny dom Kopánka ožíva v novom šate",
+      "publisher": "Mesto Trnava",
+      "url": "https://www.trnava.sk/aktualita/13153/kulturny-dom-kopanka-oziva-v-novom-sate",
+      "accessed_at": "2026-12-14",
+      "type": "official_city_article",
+      "notes": "Potvrzuje existenci a umístění Kultúrního domu Kopánka na Ľudovej ulici a jeho historii od 70. let; uvádí alternativní názvy Kubáň a Argentína."
+    },
+    {
+      "id": "S2",
+      "title": "Získajte do prenájmu vynovenú sálu v Kultúrnom dome Kopánka",
+      "publisher": "Zaži v Trnave – Mestské kultúrne stredisko",
+      "url": "https://kultura.trnava.sk/novinky/ziskajte-do-prenajmu-vynovenu-salu-v-kulturnom-dome-kopanka",
+      "accessed_at": "2026-12-14",
+      "type": "official_venue_history",
+      "notes": "Doplňuje historii objektu a jeho využití; zmiňuje působení pobočky knihovny v roce 1989."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Uvádí 23. 2. 1990 Trnava, Kopánka; zdroj neurčuje konkrétní budovu ani adresu, proto není použit jako důkaz totožnosti tohoto venue s daným koncertem."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    }
+  }
+}
