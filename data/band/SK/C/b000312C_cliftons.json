@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punková kapela ze Spišské Nové Vsi. Profil Bandzone uvádí sestavu Stephan (bicí, doprovodný zpěv), Ogy (kytara, doprovodný zpěv), Simon (basa, doprovodný zpěv) a Palino (zpěv). V repertoáru jsou skladby z nahrávek Zatnime päsť! a ...a iný nebudem!. Cliftons byli hosty Extipu na závěrečném koncertu turné v Collosseum Clubu v Košicích 16. 12. 2017.",
+  "description": "Punková kapela ze Spišské Nové Vsi. Profil Bandzone uvádí sestavu Stephan (bicí, doprovodný zpěv), Ogy (kytara, doprovodný zpěv), Simon (basa, doprovodný zpěv) a Palino (zpěv). V repertoáru jsou skladby z nahrávek Zatnime päsť! a ...a iný nebudem!. Cliftons byli hosty Extipu na závěrečném koncertu turné v Collosseum Clubu v Košicích 16. 12. 2017. ZPH Music v reportu z 20. 12. 2017 potvrzuje vystoupení Cliftons s Extipem v Collosseu v Košicích 16. 12. 2017.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -55,6 +55,15 @@
       "accessed_at": "2026-12-14",
       "type": "concert_archive",
       "notes": "Archiv uvádí Cliftons jako hosty Extipu v Collosseum Clubu v Košicích 16. 12. 2017."
+    },
+    {
+      "id": "S1",
+      "title": "Pekný, škaredý Extip",
+      "publisher": "ZPH Music",
+      "url": "https://zphmusic.sk/articles/reports/pekny-skaredy-extip",
+      "accessed_at": "2026-12-14",
+      "type": "concert_report",
+      "notes": "Report z 20. 12. 2017 potvrzuje Cliftons jako hosty Extipu na závěrečném koncertu Pekný, škaredý deň Tour 2017 v Collosseu v Košicích 16. 12. 2017."
     }
   ],
   "field_verification": {
@@ -97,7 +106,8 @@
         "S2",
         "S3",
         "S3",
-        "S75"
+        "S75",
+        "S1"
       ]
     },
     "/rok-od": {
@@ -130,7 +140,8 @@
         "S74",
         "S2",
         "S3",
-        "S75"
+        "S75",
+        "S1"
       ]
     },
     "/urls/bandzone": {
@@ -200,6 +211,38 @@
       "source_ids": []
     },
     "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
       "verified": true,
       "source_ids": []
     }
