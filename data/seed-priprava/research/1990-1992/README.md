@@ -340,6 +340,7 @@ Tisková zpráva zveřejněná Punk.cz 20. 9. 2017 a článek Hudba.sk z 19. 9. 
 - JB: nový pracovní profil b001330J pro doložený název JB z Banské Bystrice. Zdroje z let 2015 a 2018 užívají plnější označení JB – Kings of Dirty Rock'n'roll, ale spojení s JB z roku 2017 není zatím prokázáno.
 - Nové venue profily: Klub Kolečko v000293K, City Club Trnava v000294C, Rock Fabric v000295R, Nová Pekáreň v000296N a Klub 77 v000297K.
 - Aktualizované existující venue profily: Klub Lúč v000097K (adresa Kniežaťa Pribinu 3), Eleven Club v000188E (Dominikánská 347/11), Collosseum v000105C (hlavní vchod Dominikánske námestie 35) a Randal Club v000089R.
+- ROCK Fabric v000295R: dvě katalogové stránky uvádějí Podtatranská 149/7, zatímco ticketingový katalog uvádí Podtatranská 147/11. Rozpor je uložen v samostatném zdroji S4; profil ponechává variantu 149/7 podpořenou dvěma zdroji.
 - Extip profil b000044E doplněn o přehled desetizastávkového turné a následný report z Košic. Lord Alex b000045L a Cliftons b000312C mají doplněny příslušné zdroje.
 
 #### TOHC Fest Music 2018 – Duchonka, malá pláž
