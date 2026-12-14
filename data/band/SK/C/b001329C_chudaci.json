@@ -1,0 +1,263 @@
+{
+  "id": "b001329C",
+  "name": "Chudáci",
+  "genres": [
+    "punk"
+  ],
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "urls": {
+    "web": "https://chudaci.bandcamp.com/",
+    "bandzone": null,
+    "facebook": "https://www.facebook.com/Chudáci-920590394637686/",
+    "spotify": null
+  },
+  "description": "Punková kapela z Banské Bystrice, která je podle vlastního Bandcamp profilu na scéně s přestávkami od roku 2010. Vlastní charakteristiku pojímá ironicky a zmiňuje undergroundové působení, koncerty a nominaci na cenu ZAI v kategorii Objev roku. BBonline v prosinci 2017 uvádí Chudáky vedle Extipu a JB na koncertě v Klubu 77; v roce 2024 je potvrzuje jako místní punkovou kapelu.",
+  "rok-od": 2010,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Chudáci",
+      "publisher": "Bandcamp",
+      "url": "https://chudaci.bandcamp.com/community",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_profile",
+      "notes": "Uvádí Banskou Bystrici, působení s přestávkami od roku 2010 a vlastní vydání Nad vecou /demo/."
+    },
+    {
+      "id": "S2",
+      "title": "Tipy na víkend: Zasnežená Popoluška na amfiku, legenda punku v Klube 77 či basketbalový zápas",
+      "publisher": "BBonline.sk",
+      "url": "https://bbonline.sk/tipy-na-vikend-zasnezena-popoluska-na-amfiku-legenda-punku-v-klube-77-ci-basketbalovy-zapas/",
+      "accessed_at": "2026-12-14",
+      "type": "concert_announcement",
+      "notes": "Článek z prosince 2017 uvádí koncert Extip, JB a Chudáci v Klubu 77 v Banské Bystrici 15. 12. 2017."
+    },
+    {
+      "id": "S3",
+      "title": "Punk v Záhrade! – Znouzectnost + Hasiaci Prístroj + Chudáci + Fajront",
+      "publisher": "BBonline.sk",
+      "url": "https://bbonline.sk/podujatia/punk-v-zahrade-znouzectnost-hasiaci-pristroj-chudaci-fajront/",
+      "accessed_at": "2026-12-14",
+      "type": "concert_listing",
+      "notes": "Program z roku 2024 popisuje Chudáky jako domácí kapelu s vlastními texty a potvrzuje jejich působení v Banské Bystrici."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
