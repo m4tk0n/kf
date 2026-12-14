@@ -13,7 +13,7 @@
     "facebook": "https://www.facebook.com/davovapsychozaofficial",
     "spotify": null
   },
-  "description": "Bratislavská punková skupina založená na podzim 1987 hudebníky z kapel Kota 22 a Ditruvit. V původní sestavě působili Martin Šebeň, Marcel Duchoň, Roman „Klinec“ Hlobeň a od roku 1988 zpěvák Ján Kassa. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladými rozlety. V říjnu 1989 nahrála v Opus studiu své první demo, které nikdy oficiálně nevyšlo. V roce 1991 vydala debutové album Antropofóbia. U druhého alba Svet žaluje se zdroje rozcházejí: CS MUSIC uvádí prosinec 1992, CzechMusic Database rok 1993; rozpor zatím není vyřešen. Později vydala alba Kríza vedomia (1998), Nakŕmte prežratých (2004) a Emancipácia (2019). V oficiálním koncertním archivu Totálního nasazení je uvedeno vystoupení Davové psychózy na Punk Islandu v Dobrohošti v červenci 2003. Dobová předfestivalová zpráva z července 2003 uvádí kapelu mezi účinkujícími Punk Islandu II v Dobrohošti. Koncertní archiv Totálního nasazení rovněž uvádí vystoupení kapely na Punk Islandu v Dobrohošti 19. 7. 2003.",
+  "description": "Bratislavská punková skupina založená na podzim 1987 hudebníky z kapel Kota 22 a Ditruvit. V původní sestavě působili Martin Šebeň, Marcel Duchoň, Roman „Klinec“ Hlobeň a od roku 1988 zpěvák Ján Kassa. První koncert odehrála v létě 1988 v bratislavském klubu Muko společně s Lord Alex a Mladými rozlety. V říjnu 1989 nahrála v Opus studiu své první demo, které nikdy oficiálně nevyšlo. V roce 1991 vydala debutové album Antropofóbia. U druhého alba Svet žaluje se zdroje rozcházejí: CS MUSIC uvádí prosinec 1992, CzechMusic Database rok 1993; rozpor zatím není vyřešen. Později vydala alba Kríza vedomia (1998), Nakŕmte prežratých (2004) a Emancipácia (2019). V oficiálním koncertním archivu Totálního nasazení je uvedeno vystoupení Davové psychózy na Punk Islandu v Dobrohošti v červenci 2003. Dobová předfestivalová zpráva z července 2003 uvádí kapelu mezi účinkujícími Punk Islandu II v Dobrohošti. Koncertní archiv Totálního nasazení rovněž uvádí vystoupení kapely na Punk Islandu v Dobrohošti 19. 7. 2003. Oficiální archiv Zóny A a její retrospektivní chronologie uvádějí Davovou psychózu jako hosta na výročním koncertu Zóny A s Extipem v bratislavském Primafe 2. 6. 1989.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": "1988-xx-xx",
@@ -127,6 +127,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_preview",
       "notes": "Dobová zpráva z 4. 7. 2003 uvádí Davovou psychózu mezi kapelami programu Punk Islandu 18.–19. 7. 2003 v Doborgazu."
+    },
+    {
+      "id": "S9",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A a její retrospektivní chronologie uvádějí Davovou psychózu jako hosta na výročním koncertu Zóny A s Extipem v bratislavském Primafe 2. 6. 1989."
     }
   ],
   "field_verification": {
@@ -219,7 +228,8 @@
         "S5",
         "S7",
         "S8",
-        "PI2003_VASARNAP"
+        "PI2003_VASARNAP",
+        "S9"
       ]
     },
     "/rok-od": {
@@ -268,7 +278,8 @@
         "S6",
         "S7",
         "S8",
-        "PI2003_VASARNAP"
+        "PI2003_VASARNAP",
+        "S9"
       ]
     },
     "/diskografie/1/rok": {
@@ -671,6 +682,38 @@
       "source_ids": []
     },
     "/sources/8/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/9/notes": {
       "verified": true,
       "source_ids": []
     }
