@@ -1,0 +1,222 @@
+{
+  "id": "v000292K",
+  "name": "Klub Kolečko",
+  "country": "SK",
+  "city": "Žilina",
+  "address": {
+    "street": "Komenského",
+    "number": "2743/6"
+  },
+  "description": "Hudebně-divadelní klub v centru Žiliny, který hostí koncerty a další kulturní akce včetně punkových a metalových vystoupení. PUNKGEN a oficiální oznámení Extipova turné uvádějí koncert Extipu, PPL a Disidentu dne 22. 9. 2017.",
+  "urls": {
+    "web": "https://www.musicexport.sk/en/club/klub-kolecko/",
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Klub Kolečko",
+      "publisher": "Slovago",
+      "url": "https://www.slovago.sk/klub-kolecko",
+      "accessed_at": "2026-12-14",
+      "type": "venue_directory",
+      "notes": "Uvádí Klub Kolečko jako hudebně-divadelní klub v Žilině na adrese Komenského 2743/6."
+    },
+    {
+      "id": "S2",
+      "title": "Klub Kolečko – história podujatí",
+      "publisher": "ajdnes.sk",
+      "url": "https://www.ajdnes.sk/klub-kolecko/zilina/l2360",
+      "accessed_at": "2026-12-14",
+      "type": "venue_event_archive",
+      "notes": "Uvádí adresu Komenského 2743/6 a historii akcí v Klubu Kolečko."
+    },
+    {
+      "id": "S3",
+      "title": "Klub Kolečko",
+      "publisher": "LALA / Slovak Music Export",
+      "url": "https://www.musicexport.sk/en/club/klub-kolecko/",
+      "accessed_at": "2026-12-14",
+      "type": "official_venue_profile",
+      "notes": "Popisuje Klub Kolečko jako hudební a divadelní klub v centru Žiliny, podporující subkultury a undergroundovou kulturu."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
