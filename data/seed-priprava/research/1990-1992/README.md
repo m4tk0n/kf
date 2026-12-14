@@ -60,3 +60,41 @@ Zdroje:
 - Vytvořen venue profil `v000285K` a doplněn do `index/indexv_SK_K.json`.
 - Opraveno ověření `/venue_id` u eventu `e000116K`: konkrétní budova není zatím doložena.
 - Již existující eventy nebyly duplikovány.
+
+
+## Nový nález – Brno-Tuřany, květen 1989: Velký problém
+
+Dobová reportáž Punk.cz „Report: Brno – Tuřany – květen 1989“ uvádí šest kapel: Nicota, Velký Problém, Vzor 60, S.R.K., Zóna A a Zeměžluč. Text výslovně popisuje Nicotu jako první a Velký problém jako závěrečnou kapelu večera. Česká televize – Bigbít nezávisle uvádí, že na znojemské scéně konce 80. let působily dva soubory: Velký problém a Nicota; profil Nicoty navíc říká, že vznikla na troskách Velkého problému.
+
+### Změny v katalogu
+- Založen samostatný profil Velký problém: `b001311V`, cesta `data/band/CZ/V/b001311V_velky-problem.json`.
+- Doplněn `index/indexb_CZ_V.json`.
+- Aktualizován event `e000135K` – Brno-Tuřany, 19. 5. 1989; doplněn účinkující `b001311V` a druhý zdroj.
+- Datum zůstává doloženo přesným dnem archivem Zóny A; reportáž Punk.cz uvádí pouze květen 1989. Shoda místa, měsíce a ostatních účinkujících podporuje identifikaci stejné akce, ale datum reportáže samo o sobě přesný den nepotvrzuje.
+- Venue zůstává `null`: reportáž říká, že akci pořádal klub Křenová, nikoli že se konala v prostorách Křenové. Nepřevádět pořadatele automaticky na místo konání.
+
+Zdroje:
+- https://www.punk.cz/index.asp?menu=3&record=10960
+- https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/80-leta/clanky/224-ceskomoravska-vysocina-moravska-cast/
+- https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/kapely/2681-nicota/
+- https://www.zonaa.sk/koncerty.html
+
+## Kontrola dalších eventů Zóny A z roku 1991
+Při kontrole již existujících eventů 17.–21. 4. 1991 byly nalezeny tři samostatné koncerty:
+- `e000107K` – 17. 4. 1991, České Budějovice; archiv Zóny A uvádí pouze Zónu A.
+- `e000106K` – 18. 4. 1991, Třebíč; archiv Zóny A uvádí pouze Zónu A.
+- `e000105K` – 21. 4. 1991, Brno; archiv Zóny A uvádí pouze Zónu A.
+
+Všechny tři záznamy mají přesné datum a město, ale `venue_id: null`. Cílené hledání dalších veřejných dokladů zatím nepřineslo spolehlivou identifikaci konkrétních prostorů ani dalších účinkujících. Venue ani spoluúčinkující proto nebyli domýšleni. Pokračovat přes lokální dobový tisk, plakáty, fanziny a klubové archivy.
+
+## Otevřená venue stopa – Ostrava 1989
+Event `e000133K` uvádí místo „Želák“, Ostrava; profil `v000058Z` zatím zachovává přesně tuto podobu podle archivu Zóny A. Česká televize ve svém historickém přehledu zmiňuje ostravský punkový klub „Žalák“. Možná jde o stejný název s odlišným zápisem, ale bez přímého důkazu není normalizace provedena. Je nutné ověřit, zda „Želák“ a „Žalák“ označují stejné místo.
+
+Zdroj k historickému klubu:
+https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/punk-hardcore/clanky/195-rozdeleni-tuzemske-punkove-sceny-druha-polovina-80-let/
+
+## Další úkoly
+1. Ověřit identitu ostravského „Želák“ / „Žalák“ a případně doplnit alternativní název, nikoli přepisovat zdrojovou podobu.
+2. Dohledat konkrétní venue pro tři dubnové koncerty Zóny A 1991.
+3. Prověřit úplné koncertní sestavy Zóny A v roce 1990 a 1991, zvláště tam, kde archiv uvádí pouze hlavní kapelu.
+4. Pokračovat ve vyhledávání koncertů dalších českých a slovenských kapel 1988–1992 mimo archiv Zóny A.
