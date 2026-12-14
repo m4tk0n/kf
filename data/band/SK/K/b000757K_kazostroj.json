@@ -1,18 +1,21 @@
 {
   "id": "b000757K",
   "name": "Kazostroj",
-  "genres": [],
+  "genres": [
+    "dark punk",
+    "electrohardcore"
+  ],
   "country": "SK",
-  "city": null,
+  "city": "Bánovce nad Bebravou",
   "urls": {
-    "web": null,
-    "bandzone": null,
-    "facebook": null,
+    "web": "https://kazostroj.bandcamp.com/",
+    "bandzone": "https://bandzone.cz/kazostroj",
+    "facebook": "https://facebook.com/xkzstrjx",
     "spotify": null
   },
-  "description": "Interpret uvedený v programu festivalu Punkáči deťom 2022. Další identifikační údaje nejsou v použitém festivalovém zdroji doloženy; žánr, město, sestava a diskografie zůstávají neověřené.",
-  "rok-od": null,
-  "rok-do": null,
+  "description": "Slovenský temnopunkový projekt z Bánoviec nad Bebravou, založený v létě 2017 na troskách kapely Galiba jako jednočlenný electrohardcore projekt. Na jaře 2018 se sestava rozšířila o baskytaru a později o bicí; v roce 2018 vydal několik nahrávek včetně EP a alba Priemyselná skaza. Bandzone uvádí Kazostroj mezi účinkujícími TOHC Fest Music 2018 na Duchonce dne 6. 7. 2018. Kapela v roce 2019 nahrála promo materiál a split s SLØN, v roce 2020 vydala EP Malomestská mizéria a v roce 2021 se vrátila ke koncertování. Bandzone v novější aktualizaci popisuje uzavření kapelní dráhy po posledních koncertech v roce 2025.",
+  "rok-od": 2017,
+  "rok-do": 2025,
   "prvni koncert": null,
   "email": null,
   "url_logo": null,
@@ -26,6 +29,24 @@
       "accessed_at": "2026-12-12",
       "type": "official_festival_lineup",
       "notes": "Interpret je uveden v publikovaném seznamu účinkujících 11. ročníku festivalu Punkáči deťom, 24.–27. 8. 2022 na letišti v Trenčíně."
+    },
+    {
+      "id": "S2",
+      "title": "Kazostroj",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kazostroj",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_profile",
+      "notes": "Profil uvádí Bánovce nad Bebravou, dark-punk/temnopunk charakter, vznik projektu v létě 2017 na troskách Galiby a vývoj sestavy. Uvádí i uzavření kapelní dráhy po posledních koncertech v roce 2025."
+    },
+    {
+      "id": "S3",
+      "title": "Kazostroj – odohraté shows",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kazostroj?at=info",
+      "accessed_at": "2026-12-14",
+      "type": "band_concert_archive",
+      "notes": "Archiv odehraných koncertů uvádí 6. 7. 2018 Duchonka, Malá Pláž – TOHC FEST MUSIC 2018; jde o přímý doklad účasti Kazostroje na festivalu."
     }
   ],
   "field_verification": {
@@ -36,40 +57,54 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/genres": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/country": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S2"
       ]
     },
     "/city": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/rok-do": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/prvni koncert": {
       "verified": false,
@@ -90,24 +125,108 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls/web": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/bandzone": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/facebook": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     },
     "/urls/spotify": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
     }
   }
 }
