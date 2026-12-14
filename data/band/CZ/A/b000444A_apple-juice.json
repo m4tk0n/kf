@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková skupina spojená s Dušanem Léblem a dalšími bývalými členy Plexis. Punk.cz uvádí založení v roce 1999, zatímco Bandzone a Český rozhlas datují vznik do roku 2001; rok založení proto zůstává sporný a není nastaven jako jediná ověřená hodnota. Český rozhlas uvádí původní zakladatelské spojení Dušana Lébla a bubeníka Martina Švece a alba Apple Juice (2003) a Tenhlesong (2004).",
+  "description": "Pražská punková skupina spojená s Dušanem Léblem a dalšími bývalými členy Plexis. Punk.cz uvádí založení v roce 1999, zatímco Bandzone a Český rozhlas datují vznik do roku 2001; rok založení proto zůstává sporný a není nastaven jako jediná ověřená hodnota. Český rozhlas uvádí původní zakladatelské spojení Dušana Lébla a bubeníka Martina Švece a alba Apple Juice (2003) a Tenhlesong (2004). Na Barvách léta Open Air na pražském Džbánu 21. 5. 2010 kapela vystoupila podle dobového programu Hasiacího prístroje.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -67,6 +67,15 @@
       "accessed_at": "2026-12-12",
       "type": "festival_schedule",
       "notes": "Program festivalu uvádí Apple Juice mezi účinkujícími 28. 7. 2023. Tím je doložena účast pražské kapely Apple Juice; samostatný záznam b000517A byl duplicitní."
+    },
+    {
+      "id": "S5",
+      "title": "Hasiací prístroj – koncertní program 21. 5. 2010",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10883",
+      "accessed_at": "2026-12-14",
+      "type": "band_concert_archive",
+      "notes": "Program Barvy léta Open Air na pražském Džbánu dne 21. 5. 2010 uvádí Apple Juice mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -115,7 +124,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -182,6 +192,48 @@
       "verified": true,
       "source_ids": [
         "S3"
+      ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
       ]
     }
   }
