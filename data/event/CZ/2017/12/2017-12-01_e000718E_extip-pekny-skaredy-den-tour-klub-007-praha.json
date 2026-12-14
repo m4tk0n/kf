@@ -37,8 +37,8 @@
       "publisher": "Fobia Zine",
       "url": "https://www.fobiazine.net/news_detail/14031/extip-sk-1-12-2017-gbh-uk-14-12-2017-klub-007-strahov",
       "accessed_at": "2026-12-14",
-      "type": "concert_report",
-      "notes": "Report z koncertu Extipu v Klubu 007 Strahov dne 1. 12. 2017; profil Bratislavských Dievčat jej uvádí jako společné vystoupení."
+      "type": "concert_announcement",
+      "notes": "Předkoncertní oznámení z 28. 11. 2017 uvádí Extip a Bratislavské Dievčatá jako special guest v Klubu 007 Strahov 1. 12. 2017; nejde o post-event report."
     }
   ],
   "date_claims": [
@@ -50,7 +50,7 @@
         "S2",
         "S3"
       ],
-      "notes": "Line-up: Extip a Bratislavské Dievčatá. Fobia Zine uvádí samostatný koncert Extipu s Bratislavskými Dievčaty v Klubu 007 Strahov 1. 12. 2017; jde o další doklad vedle předkoncertního oznámení turné."
+      "notes": "Line-up: Extip a Bratislavské Dievčatá. Fobia Zine zveřejnil 28. 11. 2017 předkoncertní oznámení pro Klub 007 Strahov dne 1. 12. 2017; samotné oznámení nepotvrzuje, že se koncert skutečně uskutečnil. Nezávislý post-event report zatím nebyl nalezen."
     }
   ],
   "field_verification": {
@@ -276,11 +276,15 @@
     },
     "/sources/2/type": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S3"
+      ]
     },
     "/sources/2/notes": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S3"
+      ]
     }
   }
 }
