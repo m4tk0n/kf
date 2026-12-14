@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punková a hardcoreová kapela Začiatok konca, založená v roce 1990. Dochovaný přehled historie uvádí rané sestavy, první koncerty a demo Kričím o pomoc! z roku 1994. PUNKGEN ji zachycuje také na koncertních programech v letech 2010 a 2015. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu v roce 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu V v červenci 2006 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy.",
+  "description": "Slovenská punková a hardcoreová kapela Začiatok konca, založená v roce 1990. Dochovaný přehled historie uvádí rané sestavy, první koncerty a demo Kričím o pomoc! z roku 1994. PUNKGEN ji zachycuje také na koncertních programech v letech 2010 a 2015. Účast na Punk Islandu vol. 6 v červenci 2007 je doložena dobovým festivalovým programem. Účast na Punk Islandu v roce 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu V v červenci 2006 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy. Kapela je uvedena mezi účinkujícími TOHC Fest Music 2018 v areálu Duchonka, malá pláž, Prašice (6.–8. 7. 2018) podle koncertního záznamu Bandzone.",
   "rok-od": 1990,
   "rok-do": null,
   "prvni koncert": null,
@@ -109,6 +109,24 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Dobový program uvádí Začiatok Konca (SK) mezi účinkujícími Punk Islandu 22.–23. 7. 2005."
+    },
+    {
+      "id": "S79",
+      "title": "TOHC FEST MUSIC 2018",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz",
+      "accessed_at": "2026-12-14",
+      "type": "festival_event_listing",
+      "notes": "Bandzone uvádí Začiatok Konca mezi účinkujícími TOHC Fest Music 2018 v Duchonce, malá pláž, Prašice, 6.–8. 7. 2018."
+    },
+    {
+      "id": "S80",
+      "title": "PUNKGEN – koncerty 2018",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí Začiatok Konca v programu TOHC Fest Music na Duchonce 6.–7. 7. 2018."
     }
   ],
   "field_verification": {
@@ -159,7 +177,9 @@
         "PI2007",
         "PI2006_PG",
         "PI2005_PP",
-        "S77"
+        "S77",
+        "S79",
+        "S80"
       ]
     },
     "/rok-od": {
@@ -211,7 +231,9 @@
         "S78",
         "PI2007",
         "PI2006_PG",
-        "PI2005_PP"
+        "PI2005_PP",
+        "S79",
+        "S80"
       ]
     },
     "/urls/web": {
@@ -551,6 +573,70 @@
       "source_ids": []
     },
     "/sources/8/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/10/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/notes": {
       "verified": true,
       "source_ids": []
     }
