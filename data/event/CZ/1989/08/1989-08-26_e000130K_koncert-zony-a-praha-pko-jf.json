@@ -11,7 +11,8 @@
     "b000009M",
     "b000012P",
     "b000022Z",
-    "b000044E"
+    "b000044E",
+    "b001312I"
   ],
   "tour_id": null,
   "sources": [
@@ -23,6 +24,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1989-08-26, Praha, PKO JF. Akce Rockquell; hosté Plexis, Ex Tip, Šanov a XIII. století, MCH Band. Zdroj zároveň uvádí XIII. století, ale další nezávislé prameny kladou vznik stejnojmenné jihlavské skupiny až do roku 1990; totožnost účinkujícího z roku 1989 proto zůstává neověřená a kapela zatím není propojena profilem."
+    },
+    {
+      "id": "S2",
+      "title": "EXTIP – live Praha, PKO JF, 26.8.1989",
+      "publisher": "YouTube – video zveřejněné Sveťom Korbeľem",
+      "url": "https://www.youtube.com/watch?v=A9T4JkkO_P0",
+      "accessed_at": "2026-12-14",
+      "type": "concert_video_and_lineup_description",
+      "notes": "Popis raritního záznamu koncertu Rockquell na podporu Charty 77 dne 26. 8. 1989 uvádí v sestavě večera Zónu A, Ivana Hoffmana, Plexis, Ex Tip, Šanov, XIII. století a MCH Band. XIII. století se však podle dalších pramenů jako název ustálilo až v roce 1991; jeho uvedení v popisu z roku 2017 může být retrospektivní záměnou za HNF, a proto mu zatím není přiřazeno band_id."
     }
   ],
   "date_claims": [
@@ -30,7 +40,8 @@
       "date": "1989-08-26",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
       "notes": "Přesné datum uvedené v oficiálním koncertním archivu Zóny A."
     }
@@ -45,19 +56,22 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
@@ -81,7 +95,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -115,7 +130,8 @@
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0/notes": {
@@ -151,7 +167,46 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
