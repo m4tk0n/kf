@@ -1,0 +1,215 @@
+{
+  "id": "v000290K",
+  "name": "Koupaliště Džbán",
+  "country": "CZ",
+  "city": "Praha",
+  "address": {
+    "street": "Nad Lávkou",
+    "number": null
+  },
+  "description": "Přírodní koupaliště a venkovní areál u vodní nádrže Džbán ve Vokovicích, Praha 6. V květnu 2010 se zde konal festival Barvy léta Open Air; koncertní program 21. 5. 2010 probíhal na otevřeném koupališti. Přesná část areálu využitá pro pódium není určena.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "VD Džbán",
+      "publisher": "Pražská příroda – Magistrát hl. m. Prahy",
+      "url": "https://www.praha-priroda.cz/vodni-plochy-a-potoky/vodni-plochy-dle-katastru/liboc/vd-dzban/",
+      "accessed_at": "2026-12-14",
+      "type": "official_city_venue_history",
+      "notes": "Oficiální městský zdroj popisuje přírodní koupaliště na pravém břehu nádrže Džbán a jeho historii i rekreační využití."
+    },
+    {
+      "id": "S2",
+      "title": "Koupaliště Džbán – hygienický profil",
+      "publisher": "Hygienická stanice hl. m. Prahy",
+      "url": "https://temp.hygp.gappex.cz/koupaliste-dzban/",
+      "accessed_at": "2026-12-14",
+      "type": "official_public_health_venue_profile",
+      "notes": "Oficiální hygienický profil identifikuje koupaliště Džbán ve Vokovicích a přístup od tramvajové zastávky Nad Džbánem."
+    },
+    {
+      "id": "S3",
+      "title": "Hasiací prístroj – koncertní program 2010",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10883",
+      "accessed_at": "2026-12-14",
+      "type": "band_concert_archive",
+      "notes": "Program uvádí 21. 5. 2010 Praha, Koupaliště Džbán, s účinkujícími Spínací špendlík, Apple Juice, Extip, Princovia, Slobodná Európa, Hasiaci prístroj, Plexis, Zóna A a Visací zámek."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
