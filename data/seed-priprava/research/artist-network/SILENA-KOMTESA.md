@@ -351,3 +351,12 @@ Zvlášť prověřit, zda je Petr Jurníček, o němž Mikroregion Kahan uvádí
 
 ### Identifikátor vloženého videa kompilace Syrová pravda
 - HTML archivního příspěvku PUNKWORLD z 24. 12. 2013 odkazuje na vložené video YouTube s ID `WrXCuf7BQsQ` (embed: https://www.youtube.com/embed/WrXCuf7BQsQ). Přímé načtení videa v dostupném webovém rozhraní selhalo; jeho zvukový obsah ani obraz obalu proto nebylo možné nezávisle zkontrolovat. Identifikátor je uložen jako konkrétní další archivní vodítko pro získání tracklistu nebo snímků kazety.
+
+
+## Revize metadat Bandzone a nová stopa k úplné kazetě Fetiš (2026-12-14)
+
+- Při přímém otevření profilu Bandzone byly ověřeny sekce Hudba a Diskografie: https://bandzone.cz/silenakomtesa. Profil uvádí 12 samostatných skladeb, z nichž čtyři jsou přiřazeny k albu `Podřezávání mladejch žil`, čtyři k `Fetiš` a čtyři k `Psychalgie`. Všech 12 položek je v katalogu vedeno jako singly z roku 2013; tento rok proto označuje přidání digitálních položek na Bandzone, nikoli datum původních nahrávek.
+- Stejná stránka uvádí samostatnou položku `Fetiš` jako album z roku 1997, ale bez dostupných skladeb (0 skladeb v katalogu Bandzone). Úplný šestnáctipoložkový tracklist je proto nutné dokládat samostatným archivním uploadem a stránkou Hudebniskupiny.cz, nikoli záznamem alba v Bandzone.
+- V komentářích profilu Bandzone je příspěvek uživatele MrKfak z 30. 7. 2014: „Tady je úplně kompletní kazeta ‘Fetiš’“ a za ním odkaz na YouTube, který se v textovém výpisu zobrazuje pouze zkráceně jako `https://www.youtube.com/watch?v=D-um…`. Jde o konkrétní vodítko k dalšímu kompletnímu uploadu, ale protože cílové video nelze z neúplné URL jednoznačně identifikovat, neuvádím jeho ID ani obsah jako ověřený.
+- Profil Bandzone rovněž uvádí tři videa: `Fetiš` (1997), `Podřezávání mladejch žil` (1991) a `šílená komtesa marketka (psychalgie)`. To potvrzuje, že rok 1991 je na současném profilu výslovně použit pro upload alba, zatímco rok 1996 pochází z odlišného archivního příspěvku PUNKWORLD. Rozpor zůstává otevřený.
+- Ověření nepřineslo nové jméno člena, koncert, místo vystoupení ani podklad pro novou entitu. Do katalogu band/venue/event proto nebyla provedena žádná změna.
