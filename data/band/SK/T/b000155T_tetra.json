@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina doložená v oficiálním koncertním archivu Zóny A na obvodní soutěži politické písně v PKO, Bratislava, dne 6. 10. 1983. Archivní záznam potvrzuje účast na této akci, nikoli původ kapely. Sestava, žánr, období činnosti a diskografie nejsou zatím ověřeny; nelze ji bez dalších důkazů ztotožňovat s jinými skupinami stejného názvu.",
+  "description": "Hudební skupina doložená v oficiálním koncertním archivu Zóny A na obvodní soutěži politické písně v PKO, Bratislava, dne 6. 10. 1983. Archivní záznam potvrzuje účast na této akci, nikoli původ kapely. Sestava, žánr, období činnosti a diskografie nejsou zatím ověřeny; nelze ji bez dalších důkazů ztotožňovat s jinými skupinami stejného názvu. Oficiální archiv Zóny A uvádí Tetra na koncertu Paradoxu v PKO 6. 10. 1983; tato akce je odlišná od ostatních koncertů Paradoxu, kde je Ex Tip uveden jen tam, kde to archiv výslovně potvrzuje.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +35,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Archiv uvádí Ex Tip, Brutus, Ján Kuric a Tetra na obvodní soutěži politické písně v PKO dne 6. 10. 1983; výpustka značí další účinkující."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí Tetra na koncertu Paradoxu v PKO 6. 10. 1983; tato akce je odlišná od ostatních koncertů Paradoxu, kde je Ex Tip uveden jen tam, kde to archiv výslovně potvrzuje."
     }
   ],
   "field_verification": {
@@ -68,7 +77,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -99,7 +109,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/field_verification": {
@@ -120,6 +131,38 @@
     },
     "/urls/spotify": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
