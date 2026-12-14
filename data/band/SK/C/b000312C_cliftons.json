@@ -46,6 +46,15 @@
       "accessed_at": "2026-12-14",
       "type": "concert_announcement",
       "notes": "Předkoncertní článek GREGI.NET z 11. 12. 2017 potvrzuje Cliftons jako hostující kapelu závěrečného koncertu Extipova turné 16. 12. 2017."
+    },
+    {
+      "id": "S75",
+      "title": "PUNKGEN – koncerty 2017",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2017",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Cliftons jako hosty Extipu v Collosseum Clubu v Košicích 16. 12. 2017."
     }
   ],
   "field_verification": {
@@ -86,7 +95,9 @@
       "source_ids": [
         "S2",
         "S2",
-        "S3"
+        "S3",
+        "S3",
+        "S75"
       ]
     },
     "/rok-od": {
@@ -118,7 +129,8 @@
       "source_ids": [
         "S74",
         "S2",
-        "S3"
+        "S3",
+        "S75"
       ]
     },
     "/urls/bandzone": {
@@ -156,6 +168,38 @@
       "source_ids": []
     },
     "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
       "verified": true,
       "source_ids": []
     }
