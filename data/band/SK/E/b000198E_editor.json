@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská metalová kapela z Martina, založená v roce 1988 a patřící mezi průkopníky thrash metalu na Slovensku. Později se její tvorba posunula k hardcoru a crossoveru. Hudba.sk uvádí sestavu Doctor (zpěv), Emil (kytara), Stanley (basa) a Prochy (bicí); během existence kapela prošla řadou personálních změn. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. V červenci 2004 vystoupila také na Punk Islandu vol. 3 v Dobrohošti. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti. Kapela je uvedena mezi účinkujícími TOHC Fest Music 2018 v areálu Duchonka, malá pláž, Prašice (6.–8. 7. 2018) podle koncertního záznamu Bandzone.",
+  "description": "Slovenská metalová kapela z Martina, založená v roce 1988 a patřící mezi průkopníky thrash metalu na Slovensku. Později se její tvorba posunula k hardcoru a crossoveru. Hudba.sk uvádí sestavu Doctor (zpěv), Emil (kytara), Stanley (basa) a Prochy (bicí); během existence kapela prošla řadou personálních změn. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. V červenci 2004 vystoupila také na Punk Islandu vol. 3 v Dobrohošti. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti. Kapela je uvedena mezi účinkujícími TOHC Fest Music 2018 v areálu Duchonka, malá pláž, Prašice (6.–8. 7. 2018) podle koncertního záznamu Bandzone. Kapela je uvedena mezi účinkujícími TOHC Fest Music 2018 v areálu Duchonka, malá pláž, Prašice (6.–8. 7. 2018) podle koncertního záznamu Bandzone.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -200,6 +200,15 @@
       "accessed_at": "2026-12-14",
       "type": "concert_archive",
       "notes": "PUNKGEN uvádí Editor v programu TOHC Fest Music na Duchonce 6.–7. 7. 2018."
+    },
+    {
+      "id": "S63",
+      "title": "TOHC FEST MUSIC 2018",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz",
+      "accessed_at": "2026-12-14",
+      "type": "festival_event_listing",
+      "notes": "Bandzone uvádí Editor mezi účinkujícími TOHC Fest Music 2018 v Duchonce, malá pláž, Prašice, 6.–8. 7. 2018."
     }
   ],
   "field_verification": {
@@ -260,7 +269,8 @@
         "PI2004_METALOPOLIS",
         "PI2004_VASARNAP",
         "S61",
-        "S62"
+        "S62",
+        "S63"
       ]
     },
     "/rok-od": {
@@ -314,7 +324,8 @@
         "PI2004_METALOPOLIS",
         "PI2004_VASARNAP",
         "S61",
-        "S62"
+        "S62",
+        "S63"
       ]
     },
     "/urls/web": {
@@ -926,6 +937,38 @@
       "source_ids": []
     },
     "/sources/12/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/notes": {
       "verified": true,
       "source_ids": []
     }
