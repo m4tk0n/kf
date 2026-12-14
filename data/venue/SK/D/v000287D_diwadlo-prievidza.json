@@ -7,7 +7,7 @@
     "street": null,
     "number": null
   },
-  "description": "Punkový a rockový hudební klub v Prievidzi, otevřený v únoru 2007. Podle TASR fungoval v areálu Lesoparku v prostorách bývalé kolkárny; jiný katalog uvádí adresu Matušku 22/7, kterou zatím nelze bezpečně propojit s popisem areálu Lesoparku. Adresa proto zůstává neověřená. PUNKGEN uvádí Extip v Diwadle 26. 11. 2010.",
+  "description": "Punkový a rockový hudební klub v Prievidzi, otevřený v únoru 2007. Podle TASR fungoval v areálu Lesoparku v prostorách bývalé kolkárny; jiný katalog uvádí adresu Matušku 22/7, kterou zatím nelze bezpečně propojit s popisem areálu Lesoparku. Adresa proto zůstává neověřená. PUNKGEN uvádí Extip v Diwadle 26. 11. 2010. PUNKGEN uvádí koncert Extipu v Diwadle v Prievidzi 26. 11. 2010.",
   "urls": {
     "web": null,
     "facebook": null
@@ -39,6 +39,15 @@
       "accessed_at": "2026-12-14",
       "type": "venue_directory",
       "notes": "Databáze uvádí adresu Matušku 22/7, Prievidza. Protože se liší od popisu TASR (Lesopark, bývalá kolkáreň), přesná adresa není převzata."
+    },
+    {
+      "id": "S4",
+      "title": "PUNKGEN – koncerty 2010",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2010",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí koncert Extipu v Diwadle v Prievidzi 26. 11. 2010."
     }
   ],
   "field_verification": {
@@ -86,7 +95,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -106,7 +116,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/sources/0": {
@@ -202,6 +213,38 @@
       "source_ids": []
     },
     "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
       "verified": true,
       "source_ids": []
     }
