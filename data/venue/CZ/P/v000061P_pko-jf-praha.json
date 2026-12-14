@@ -1,13 +1,13 @@
 {
   "id": "v000061P",
-  "name": "PKO JF",
+  "name": "Park kultury a oddechu Julia Fučíka (PKO JF)",
   "country": "CZ",
   "city": "Praha",
   "address": {
     "street": null,
     "number": null
   },
-  "description": "Místo konání uvedené v oficiálním koncertním archivu Zóny A jako PKO JF; přesná adresa není v použitém zdroji uvedena.",
+  "description": "Historický název pražského výstaviště v Bubenči v letech 1953–1990. Archiv Zóny A a dobový koncertní záznam Sveťa Korbeľa dokládají akci Rockquell 26. 8. 1989 na podporu Charty 77. Přesná budova nebo sál v areálu, kde koncert proběhl, zatím není určena; PKO JF označuje celý areál dnešního Výstaviště Praha.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,33 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí koncert Zóny A v PKO JF, Praha, dne 26.08.1989."
+    },
+    {
+      "id": "S2",
+      "title": "Výstaviště Praha – historie",
+      "publisher": "Prague City Tourism",
+      "url": "https://prague.eu/cs/objevujte/vystaviste-praha",
+      "accessed_at": "2026-12-14",
+      "type": "official_city_history",
+      "notes": "Pražská turistická organizace uvádí, že areál Výstaviště nesl v době socialismu název Park kultury a oddechu Julia Fučíka (PKOJF)."
+    },
+    {
+      "id": "S3",
+      "title": "PKOJF – historie názvů Výstaviště",
+      "publisher": "Bubeneč.eu",
+      "url": "https://www.bubenec.eu/vystaviste/",
+      "accessed_at": "2026-12-14",
+      "type": "local_history",
+      "notes": "Místopisný přehled uvádí, že areál Výstaviště nesl název Park kultury a oddechu Julia Fučíka v letech 1953–1990."
+    },
+    {
+      "id": "S4",
+      "title": "EXTIP – live Praha, PKO JF, 26.8.1989",
+      "publisher": "YouTube – video zveřejněné Sveťom Korbeľem",
+      "url": "https://www.youtube.com/watch?v=A9T4JkkO_P0",
+      "accessed_at": "2026-12-14",
+      "type": "concert_video_and_lineup_description",
+      "notes": "Popis koncertního záznamu identifikuje místo jako PKO JF a datum 26. 8. 1989."
     }
   ],
   "field_verification": {
@@ -33,7 +60,10 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/country": {
@@ -63,7 +93,10 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/urls": {
@@ -77,6 +110,111 @@
     "/urls/web": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
   }
 }
