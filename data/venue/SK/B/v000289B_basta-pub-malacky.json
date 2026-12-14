@@ -1,0 +1,168 @@
+{
+  "id": "v000289B",
+  "name": "Bašta Pub",
+  "country": "SK",
+  "city": "Malacky",
+  "address": {
+    "street": "Mierové námestie",
+    "number": "1"
+  },
+  "description": "Bratislavský? Ne – historický caffe music bar Bašta Pub v Malackách, doložený v dobových koncertních seznamech; Szene1 uvádí adresu Mierové námestie 1. PUNKGEN eviduje koncert Extipu 4. 12. 2010.",
+  "urls": {
+    "web": null,
+    "facebook": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bašta Pub – venue profile",
+      "publisher": "Szene1",
+      "url": "https://www.kronehit.szene1.at/location/basta_pub",
+      "accessed_at": "2026-12-14",
+      "type": "venue_directory",
+      "notes": "Adresář uvádí Bašta Pub jako caffe music bar na Mierovém náměstí 1 v Malackách."
+    },
+    {
+      "id": "S2",
+      "title": "Bašta Pub – předchozí akce",
+      "publisher": "Szene1",
+      "url": "https://www.kronehit.szene1.at/location/basta_pub/events/past",
+      "accessed_at": "2026-12-14",
+      "type": "venue_event_archive",
+      "notes": "Archiv potvrzuje koncertní využití Bašta Pubu, například koncert Slobodné Európy v září 2009."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
