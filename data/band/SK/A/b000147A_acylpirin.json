@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská ska skupina, která patřila k první vlně místní ska scény počátku 80. let. Vznik se v pozdějším rozhovoru klade přibližně do roku 1983; její repertoár byl podle pamětnického rozhovoru výrazně orientovaný na 2 Tone ska. Oficiální koncertní archiv Zóny A dokládá vystoupení v Bratislavě 15. 3. a 3. 4. 1984. V roce 1985 se skupina dostala na vinyl v souvislosti s účastí na Festivalu politickej piesne v Martine; přesný titul nahrávky zde zatím není ověřen.",
+  "description": "Bratislavská ska skupina, která patřila k první vlně místní ska scény počátku 80. let. Vznik se v pozdějším rozhovoru klade přibližně do roku 1983; její repertoár byl podle pamětnického rozhovoru výrazně orientovaný na 2 Tone ska. Oficiální koncertní archiv Zóny A dokládá vystoupení v Bratislavě 15. 3. a 3. 4. 1984. V roce 1985 se skupina dostala na vinyl v souvislosti s účastí na Festivalu politickej piesne v Martine; přesný titul nahrávky zde zatím není ověřen. Oficiální archiv Zóny A uvádí Acylpirin na obvodní soutěži amatérských skupin v PKO 15. 3. 1984, kde byl uveden také Ex Tip.",
   "rok-od": 1983,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-09",
       "type": "oral_history_interview",
       "notes": "Pamětnický rozhovor uvádí vznik Acylpirínu přibližně v roce 1983, jeho výraznou orientaci na 2 Tone ska a účast na Festivalu politickej piesne v roce 1985, kde se skupina dostala na vinyl."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí Acylpirin na obvodní soutěži amatérských skupin v PKO 15. 3. 1984, kde byl uveden také Ex Tip."
     }
   ],
   "field_verification": {
@@ -78,7 +87,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -112,7 +122,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/field_verification": {
@@ -136,6 +147,38 @@
     },
     "/urls/spotify": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
