@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební skupina doložená v oficiálním koncertním archivu Zóny A na dvou bratislavských akcích v roce 1983: 28. 9. 1983 v Osvetovej besede Vajnory a v srpnu 1983 v Amfiteátru Rača v rámci Kultúrneho leta. Archiv potvrzuje pouze účast na těchto akcích, nikoli původ kapely. Sestava, žánr, přesné období činnosti a diskografie nejsou ověřeny; nelze ji bez důkazu spojovat s jinými skupinami stejného názvu.",
+  "description": "Hudební skupina doložená v oficiálním koncertním archivu Zóny A na dvou bratislavských akcích v roce 1983: 28. 9. 1983 v Osvetovej besede Vajnory a v srpnu 1983 v Amfiteátru Rača v rámci Kultúrneho leta. Archiv potvrzuje pouze účast na těchto akcích, nikoli původ kapely. Sestava, žánr, přesné období činnosti a diskografie nejsou ověřeny; nelze ji bez důkazu spojovat s jinými skupinami stejného názvu. Oficiální archiv Zóny A uvádí Agenda na koncertu Paradoxu ve Vajnorech 28. 9. 1983 a v amfiteátru Rača v srpnu 1983; na obou akcích se v programu objevuje také Ex Tip.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +35,15 @@
       "accessed_at": "2026-12-12",
       "type": "official_band_concert_archive",
       "notes": "Archiv uvádí Agenda na akci v Amfiteátru Rača v srpnu 1983 (přesný den neznámý) a 28. 9. 1983 v Osvetovej besede Vajnory, v obou případech s Ex Tipem."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí Agenda na koncertu Paradoxu ve Vajnorech 28. 9. 1983 a v amfiteátru Rača v srpnu 1983; na obou akcích se v programu objevuje také Ex Tip."
     }
   ],
   "field_verification": {
@@ -68,7 +77,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -99,7 +109,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/field_verification": {
@@ -120,6 +131,38 @@
     },
     "/urls/spotify": {
       "verified": false,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
       "source_ids": []
     }
   }
