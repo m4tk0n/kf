@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská rocková skupina vzniklá roku 1987 jako pokračování skupiny Ventil RG. V dubnu 1989 vystoupila na Rockfestu v pražském Paláci kultury jako jeden z představitelů slovenské scény. V roce 1988 vydala album Nechajte si ju.",
+  "description": "Slovenská rocková skupina vzniklá roku 1987 jako pokračování skupiny Ventil RG. V dubnu 1989 vystoupila na Rockfestu v pražském Paláci kultury jako jeden z představitelů slovenské scény. V roce 1988 vydala album Nechajte si ju. Oficiální archiv Zóny A uvádí Vidiek mezi účinkujícími na akci Vianoce bez násilia v Bratislavě 21. 12. 1989; akademická studie nezávisle potvrzuje Extip na stejné akci.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -44,6 +44,15 @@
       "accessed_at": "2026-12-09",
       "type": "local_press",
       "notes": "Uvádí vznik skupiny v roce 1987 a album Nechajte si ju z roku 1988."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí Vidiek mezi účinkujícími na akci Vianoce bez násilia v Bratislavě 21. 12. 1989; akademická studie nezávisle potvrzuje Extip na stejné akci."
     }
   ],
   "field_verification": {
@@ -100,7 +109,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -137,7 +147,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/diskografie/0/rok": {
@@ -160,6 +171,38 @@
         "S1",
         "S2"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
