@@ -160,3 +160,18 @@ Zdroje:
 - https://www.academia.edu/122621159/Punk_and_Oi_Rebellion_Music_and_commodification_of_the_youth_subcultures_in_Czechoslovakia_at_the_turn_of_the_1980_90s
 - https://czechmusic.net/record.php?id=8080-Akce-punk
 - https://www.zonaa.sk/koncerty.html
+
+
+## Brno: Křenová jako pořadatel, Tuřany jako místo koncertu – nezaměňovat
+
+Akademická studie o brněnské hardcore/punkové scéně potvrzuje, že mládežnické centrum na Křenové bylo hlavním lokálním centrem scény, koncerty se zde konaly od přibližně roku 1987 a klub byl uzavřen v roce 1990. Profil `v000060K` byl doplněn o tento kontext.
+
+Dobová reportáž k akci v Brně-Tuřanech v květnu 1989 výslovně říká, že akci pořádal klub Křenová. To však není důkaz, že se koncert konal v klubu Křenová. Event `e000135K` proto zůstává bez potvrzeného `venue_id`.
+
+Další dobové vzpomínky na koncerty v Tuřanech zmiňují kulturní dům Tuřany; historická encyklopedie Brna identifikuje tuřanskou sokolovnu na adrese Hanácká 38/448, dříve Kino Zora. Zatím ale chybí pramen, který by přímo spojil punkový koncert Zóny A z 19. 5. 1989 nebo koncert z 20. 2. 1990 právě s touto budovou. Sokolovna / Kino Zora je tedy pouze kandidátní stopa, nikoli potvrzené venue. Nebyl založen ani propojen nový profil místa.
+
+Zdroje:
+- https://is.muni.cz/el/fss/jaro2022/SOCb2023/um/nepovinna/13_Cisar_Koubek.pdf
+- https://www.punk.cz/index.asp?menu=3&record=10960
+- https://www.metal-line.cz/articles/koncert-argemy-v-brn-tuanech-zatkem-roku-1989-542
+- https://encyklopedie.brna.cz/home-mmb/?acc=profil-domu&load=733
