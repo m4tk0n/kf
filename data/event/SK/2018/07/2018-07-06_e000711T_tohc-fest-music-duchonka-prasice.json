@@ -22,7 +22,8 @@
     "b000198E",
     "b000075B",
     "b001325M",
-    "b001326F"
+    "b001326F",
+    "b000757K"
   ],
   "tour_id": null,
   "url_plakat": "https://punkgen.sk/plagaty/tohc2018.jpg",
@@ -53,6 +54,15 @@
       "accessed_at": "2026-12-14",
       "type": "festival_guide",
       "notes": "Článek uvádí TOHC Fest Music 2018 na Duchonce 6.–8. 7. a mezi příklady účinkujících Extip, From Our Hands, Head2Down a Začiatok Konca."
+    },
+    {
+      "id": "S4",
+      "title": "Kazostroj – odohraté shows",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/kazostroj?at=info",
+      "accessed_at": "2026-12-14",
+      "type": "band_concert_archive",
+      "notes": "Archiv odehraných koncertů Kazostroje uvádí 6. 7. 2018 Duchonka, Malá Pláž – TOHC FEST MUSIC 2018; tímto nezávislým kapelním archivem je doložen další účinkující festivalu."
     }
   ],
   "date_claims": [
@@ -62,9 +72,10 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ],
-      "notes": "Začátek festivalu. Bandzone a Emefka uvádějí rozsah 6.–8. 7.; PUNKGEN uvádí 6.–7. 7."
+      "notes": "17 identifikovaných kapel: Extip, True Reason, Beautiful Bastards, Ilegality, Začiatok Konca, Head2Down, TPS CREW, Coldblooded, Marked As An Enemy, Flashback, Meresiew, Happy Cocks, Editor, Barricade, Mr.Dynaboom, From Our Hands a Kazostroj. Bandzone event page uvádí 16 jmen a šest dalších; Bandzone archiv Kazostroje nezávisle potvrzuje jeho vystoupení 6. 7. 2018, takže zůstává pět dosud neidentifikovaných kapel."
     },
     {
       "date": "2018-07-08",
@@ -127,7 +138,8 @@
       "verified": false,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     "/tour_id": {
@@ -145,7 +157,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/date_claims": {
@@ -153,7 +166,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/date_claims/0": {
@@ -161,7 +175,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/date_claims/0/date": {
@@ -185,7 +200,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/date_claims/0/notes": {
@@ -193,7 +209,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/date_claims/1": {
@@ -417,6 +434,54 @@
     "/sources/2/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/band_ids/16": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
-  }
+  },
+  "description": "TOHC Fest Music 2018 probíhal podle Bandzone 6.–8. 7. 2018 v areálu Duchonka, malá pláž, Prašice. Bandzone uvádí 16 pojmenovaných kapel a dalších šest nejmenovaných; archiv Kazostroje nezávisle potvrzuje Kazostroj jako dalšího účinkujícího. Do katalogu je zapsáno 17 identifikovaných kapel; pět dalších jmen zůstává neznámých a pole band_ids je proto neúplné. PUNKGEN uvádí termín 6.–7. 7. 2018, zatímco Bandzone a Emefka uvádějí 6.–8. 7.; rozdíl je zachován v date_claims."
 }
