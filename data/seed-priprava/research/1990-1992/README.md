@@ -187,3 +187,24 @@ Vzpomínková reportáž Punk.cz popisuje společný koncert v klubu Křenová n
 
 Zdroj:
 https://www.punk.cz/index.asp?menu=3&record=9896
+
+
+## Deduplikace profilu Zeměžluč
+
+Při aktualizaci dubnového koncertu Křenová byla zjištěna duplicitní identita kapely Zeměžluč:
+- Kanonický profil `b000111Z` již pokrývá dlouhodobou historii, diskografii a většinu koncertních vazeb.
+- Novější profil `b001251Z` měl stejný název, město Brno a žánry, ale používal jej pouze event Fest Pod Parou 2024.
+- Zachováno kanonické ID `b000111Z`; do něj byly sloučeny zdroje České televize a CSMUSIC a doplněny prameny ke koncertům Křenová (duben 1989) a Tuřany (květen 1989).
+- Event `e000665F` byl převeden z duplicitního ID na `b000111Z`.
+- Duplicitní profil `b001251Z` byl odstraněn z indexu a repozitáře.
+
+Tato deduplikace nemění identitu kapely ani její historické koncertní vazby; zachovává jedno kanonické ID napříč katalogem.
+
+## Aktualizace všech profilů – Křenová 4. 4. 1989
+Po doplnění Vzoru 60 do eventu `e000138K` byly aktualizovány profily všech čtyř doložených účinkujících:
+- Zóna A – `b000022Z`
+- Zeměžluč – `b000111Z`
+- S.R.K. – `b000112S`
+- Vzor 60 – `b000114V`
+
+U každého profilu je doplněna koncertní stopa nebo zdroj, který dokládá společný koncert v klubu Křenová na začátku dubna 1989. Přesný den 4. 4. zůstává doložen oficiálním archivem Zóny A; reportáž Punk.cz uvádí pouze začátek dubna.
