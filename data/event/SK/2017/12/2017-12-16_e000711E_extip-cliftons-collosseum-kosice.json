@@ -8,7 +8,7 @@
   "venue_id": "v000105C",
   "band_ids": [
     "b000044E",
-    "b000301C"
+    "b000312C"
   ],
   "tour_id": null,
   "url_plakat": null,
@@ -154,13 +154,6 @@
         "S2"
       ]
     },
-    "/band_ids/1": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
     "/sources/0": {
       "verified": true,
       "source_ids": []
@@ -224,6 +217,13 @@
     "/sources/1/notes": {
       "verified": true,
       "source_ids": []
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   }
 }
