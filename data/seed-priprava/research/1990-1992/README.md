@@ -325,7 +325,7 @@ Tisková zpráva zveřejněná Punk.cz 20. 9. 2017 a článek Hudba.sk z 19. 9. 
 4. 7. 10. 2017 – Bratislava, Randal Club: Extip, Lord Alex. Event e000715E; venue v000089R; Lord Alex b000045L.
 5. 10. 11. 2017 – Poprad, Rock Fabric: Extip, Bratislavské Dievčatá. Event e000716E; venue v000295R. Místní noviny Poprad z 8. 11. 2017 koncert předem oznamují a potvrzují hostující kapelu.
 6. 11. 11. 2017 – Nitra, Nová Pekáreň: Extip, Bratislavské Dievčatá. Event e000717E; venue v000296N, Rázusova 2.
-7. 1. 12. 2017 – Praha, Klub 007 Strahov: Extip, Bratislavské Dievčatá. Event e000718E; venue v000006K, Chaloupeckého 1903/6. Fobia Zine a historie klubu potvrzují konkrétní koncert.
+7. 1. 12. 2017 – Praha, Klub 007 Strahov: Extip, Bratislavské Dievčatá. Event e000718E; venue v000006K, Chaloupeckého 1903/6. Fobia Zine zveřejnil předkoncertní oznámení z 28. 11. 2017; nejde o post-event report, takže uskutečnění koncertu zatím není nezávisle potvrzeno.
 8. 2. 12. 2017 – Brno, Eleven Club: Extip, Bratislavské Dievčatá. Event e000719E; venue v000188E, Dominikánská 347/11. Klub ukončil provoz v únoru 2022.
 9. 15. 12. 2017 – Banská Bystrica, Klub 77: Extip, JB, Chudáci. Event e000720E; venue v000297K, Horná 54; Chudáci b001329C, JB b001330J. Místní článek BBonline z 14. 12. 2017 výslovně uvádí všechny tři kapely. JB je vedeno jako samostatný pracovní profil podle dobového názvu; případná totožnost s pozdějším označením JB – Kings of Dirty Rock'n'roll není potvrzena a není sloučena.
 10. 16. 12. 2017 – Košice, Collosseum Club: Extip, Cliftons. Event e000721E; venue v000105C, hlavní vchod Dominikánske námestie 35; Cliftons b000312C. Report ZPH Music z 20. 12. 2017 potvrzuje, že se závěrečný koncert uskutečnil.
