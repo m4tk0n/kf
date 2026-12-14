@@ -1,0 +1,285 @@
+{
+  "id": "e000709K",
+  "name": "Křest split CD Už nás nič nedelí – Rakwa, Levice",
+  "datum_od": "2011-04-30",
+  "datum_do": "2011-04-30",
+  "country": "SK",
+  "city": "Levice",
+  "venue_id": null,
+  "band_ids": [
+    "b001316S",
+    "b001317F",
+    "b000044E",
+    "b001318N",
+    "b000543U"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "PUNKGEN – koncerty 2011",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2011",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí sobotu 30. 4. 2011 v 18:00, Levice @ Rakwa, kapely Šoková terapia, Flaška visočini, Extip, Na smiech a Uhol dopadu; poznámka: křest split CD Šoková terapia a Flaška visočini."
+    },
+    {
+      "id": "S2",
+      "title": "Flaška visočini a Šoková Terapia vydali split CD",
+      "publisher": "Fobiazine",
+      "url": "https://www.fobiazine.net/news_detail/5087/flaska-visocini-a-sokova-terapia-vydali-split-cd",
+      "accessed_at": "2026-12-14",
+      "type": "split_release_announcement",
+      "notes": "Článek z 2. 5. 2011 potvrzuje vydání společného split CD Už nás nič nedelí; nedokládá sám o sobě datum ani line-up koncertu."
+    },
+    {
+      "id": "S3",
+      "title": "Už nás nič nedelí, split CD",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=623record&pgf0=1260&tot0=1909",
+      "accessed_at": "2026-12-14",
+      "type": "split_release_announcement",
+      "notes": "Oznámení z 2. 5. 2011 potvrzuje společné vydání split CD kapel Flaška visočini a Šoková terapia."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2011-04-30",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "PUNKGEN uvádí koncert/křest split CD v Levicích na místě zapsaném jako Rakwa, 30. 4. 2011 v 18:00, s pěti kapelami: Šoková terapia, Flaška visočini, Extip, Na smiech a Uhol dopadu. Dobová oznámení z 2. 5. 2011 potvrzují vydání split CD Už nás nič nedelí. Konkrétní identita a adresa prostoru Rakwa nebyla nezávisle potvrzena; venue_id proto zůstává null."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/venue_id": {
+      "verified": false,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
