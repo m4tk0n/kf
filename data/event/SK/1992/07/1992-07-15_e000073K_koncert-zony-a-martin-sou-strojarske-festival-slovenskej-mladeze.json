@@ -5,7 +5,7 @@
   "datum_do": "1992-07-15",
   "country": "SK",
   "city": "Martin",
-  "venue_id": null,
+  "venue_id": "v000286S",
   "band_ids": [
     "b000022Z",
     "b000044E",
@@ -81,8 +81,10 @@
       ]
     },
     "/venue_id": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
     },
     "/band_ids": {
       "verified": true,
