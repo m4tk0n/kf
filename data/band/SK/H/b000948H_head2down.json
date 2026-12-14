@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská alternativní nu-metalová kapela původem z Bošan (část členů pochází z Nitry), založená v roce 2003 pod názvem Structural Defect. Vydala alba Word 1.0, NUM3eRS, 3|orion a F.O.U.R.",
+  "description": "Slovenská alternativní nu-metalová kapela původem z Bošan (část členů pochází z Nitry), založená v roce 2003 pod názvem Structural Defect. Vydala alba Word 1.0, NUM3eRS, 3|orion a F.O.U.R. Kapela je uvedena mezi účinkujícími TOHC Fest Music 2018 v areálu Duchonka, malá pláž, Prašice (6.–8. 7. 2018) podle koncertního záznamu Bandzone.",
   "rok-od": 2003,
   "rok-do": null,
   "prvni koncert": null,
@@ -38,6 +38,24 @@
       "accessed_at": "2026-12-12",
       "type": "concert_announcement",
       "notes": "Potvrzuje Head2down v line-upu festivalu, jehož program zahrnoval punk, hardcore a další žánry."
+    },
+    {
+      "id": "S3",
+      "title": "TOHC FEST MUSIC 2018",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz",
+      "accessed_at": "2026-12-14",
+      "type": "festival_event_listing",
+      "notes": "Bandzone uvádí Head2Down mezi účinkujícími TOHC Fest Music 2018 v Duchonce, malá pláž, Prašice, 6.–8. 7. 2018."
+    },
+    {
+      "id": "S4",
+      "title": "PUNKGEN – koncerty 2018",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí Head2Down v programu TOHC Fest Music na Duchonce 6.–7. 7. 2018."
     }
   ],
   "field_verification": {
@@ -78,7 +96,9 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -112,8 +132,74 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3",
+        "S4"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
