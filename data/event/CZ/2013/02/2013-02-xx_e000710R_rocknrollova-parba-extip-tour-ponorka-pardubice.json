@@ -1,0 +1,315 @@
+{
+  "id": "e000710R",
+  "name": "Rock'n'rollová párty – Extip tour, Ponorka, Pardubice",
+  "datum_od": "2013-02-xx",
+  "datum_do": "2013-02-xx",
+  "country": "CZ",
+  "city": "Pardubice",
+  "venue_id": "v000291P",
+  "band_ids": [
+    "b000044E",
+    "b000417P",
+    "b000445E"
+  ],
+  "tour_id": null,
+  "url_plakat": null,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Koncerty – Existence Nové Doby",
+      "publisher": "Existence Nové Doby (official band website)",
+      "url": "https://www.existencenovedoby.com/index.php?page=koncerty",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí Rocknerolovou Parbu – Extip tour, kapely Extip, Princovia a Existence Nové Doby, 15. 2. 2013 v Pardubicích – Ponorka, začátek 20:00."
+    },
+    {
+      "id": "S2",
+      "title": "Ponorka – hudební klub – Pardubice",
+      "publisher": "Východní-Čechy.info – oficiální turistický portál Pardubického kraje",
+      "url": "https://www.vychodni-cechy.info/pardubice/9_1236_ponorka-hudebni-klub/",
+      "accessed_at": "2026-12-14",
+      "type": "regional_tourism_venue_event_archive",
+      "notes": "Archiv klubu uvádí 16. 2. 2013 Rock'n'rollový večer by Demo v Ponorce, Pardubice. Datum se liší od koncertního archivu Existence Nové Doby; rozpor je zachován."
+    },
+    {
+      "id": "S3",
+      "title": "RC Ponorka Pardubice – kontakt a historie",
+      "publisher": "RC Ponorka (official website)",
+      "url": "https://rcponorka.cz/",
+      "accessed_at": "2026-12-14",
+      "type": "official_venue_website",
+      "notes": "Potvrzuje identitu klubu Ponorka a adresu Jiráskova 29, Pardubice."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2013-02-15",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Oficiální archiv Existence Nové Doby uvádí začátek 20:00."
+    },
+    {
+      "date": "2013-02-16",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Archiv regionálního turistického portálu u klubu Ponorka uvádí Rock'n'rollový večer by Demo."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_do": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/band_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
