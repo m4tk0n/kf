@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Teplická punková skupina založená v roce 1987. První koncert odehrála v listopadu 1987 na Strahovských kolejích. ČT Bigbít dokládá také koncerty v polském Zhořelci a Berlíně a účast na festivalu nezávislé československé kultury ve Wrocławi v listopadu 1989.",
+  "description": "Teplická punková skupina založená v roce 1987. První koncert odehrála v listopadu 1987 na Strahovských kolejích. ČT Bigbít dokládá také koncerty v polském Zhořelci a Berlíně a účast na festivalu nezávislé československé kultury ve Wrocławi v listopadu 1989. Archivní video Sveťa Korbeľa z koncertu Rockquell v PKO JF 26. 8. 1989 uvádí Šanov 1 mezi účinkujícími.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": "1987-11",
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_profile",
       "notes": "Uvádí založení v roce 1987, styl punk a město Teplice."
+    },
+    {
+      "id": "S3",
+      "title": "EXTIP – live Praha, PKO JF, 26.8.1989",
+      "publisher": "YouTube – video zveřejněné Sveťom Korbeľem",
+      "url": "https://www.youtube.com/watch?v=A9T4JkkO_P0",
+      "accessed_at": "2026-12-14",
+      "type": "concert_video_and_lineup_description",
+      "notes": "Popis záznamu koncertu Rockquell v PKO JF dne 26. 8. 1989 uvádí Šanov 1 mezi účinkujícími. Popis dále zmiňuje XIII. století, ale další prameny uvádějí, že tento název skupina přijala až v roce 1991; tato položka proto není bez dalšího připsána profilu XIII. století."
     }
   ],
   "field_verification": {
@@ -95,7 +104,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -126,6 +136,46 @@
     "/diskografie": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     }
   }
 }
