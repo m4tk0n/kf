@@ -367,3 +367,29 @@ Zvlášť prověřit, zda je Petr Jurníček, o němž Mikroregion Kahan uvádí
 - Ve vlákně Punk.cz „Vaše oblíbené kapely?“ se v příspěvku z 14. 4. 2007 objevuje Šílená komtesa v dlouhém uživatelském výčtu punkových kapel: https://www.punk.cz/index.asp?menu=1017&pgf0=200&tot0=424. Další příspěvek v témže vlákně z 14. 2. 2009 ji uvádí mezi oblíbenými kapelami: https://www.punk.cz/index.asp?menu=1017.
 - Jde o nezávislé doklady, že název kapely obíhal v české punkové komunitě nejpozději v letech 2007–2009. Nejsou to však profily členů, recenze ani koncertní záznamy; nelze z nich vyvozovat aktivitu kapely v těchto letech, účast konkrétních osob ani místo vystoupení.
 - Při hledání kombinací názvu kapely s Rosicemi, Bučovicemi a klubem Brooklyn nebyl nalezen nový dobový program či plakát. Dosavadní koncertní evidence se proto nemění.
+
+
+## Nové podklady dodané uživatelem – revize sestav, vydavatelských údajů a diskografie (2026-12-14)
+
+Tato sekce odděluje údaje, které uživatel nově dohledal, od těch, které se podařilo nezávisle potvrdit v dostupných veřejných zdrojích. U tvrzení bez přiloženého přesného odkazu zůstává stav „uživatelská rešeršní stopa – čeká na ověření“.
+
+### Syrová pravda Blanky Kudeříkové / Papagájův Hlasatel
+- Uživatel doplnil, že Pavel Friml v rozhovoru z roku 2012 popsal první vydavatelský počin Papagájova Hlasatele jako doma kopírovanou kazetu s xeroxovým obalem, kterou předal kapele If v Bojkovicích. Rozhovor Fobiazine skutečně existuje a potvrzuje kazetový charakter vydání i předání kapele If; jeho text uvádí vznik časopisu v roce 1994 a 20 vydaných čísel. Zdroj: https://www.fobiazine.net/article/5518/papagajuv-hlasatel-records--nejsme-zaopatrovaci-ustav-pro-slechticny/.
+- Samostatný přehled Fanzinária uvádí Papagájův Hlasatel č. 6 až č. 20 v letech 1994–2000 a spojuje jej s Pavlem ze stejnojmenného vydavatelství: https://grfrecords.estranky.cz/clanky/fanzinarium/dil-patnacty___aneb-ceskomoravska-rise.html. To podporuje prioritu prohledání dochovaných čísel, ale zatím nebyl nalezen obsah, který by přímo zmiňoval Šílenou komtesu.
+- Archiv DIY fanzinů eviduje dochované záznamy čísel Papagájova Hlasatele č. 10 (1996), 14–15 (1997) a 18 (1997): https://ziny-archiv.blogspot.com/2016/08/archiv_24.html. Jde o konkrétní kandidátní čísla k prohledání; žádný výskyt Šílené komtesy v nich zatím potvrzen není.
+- Uživatel upozorňuje, že Močový Khameni mají kazetu ve své diskografii. To potvrzuje existenci titulu v jejich diskografickém přehledu, nikoli samo o sobě kompletní sestavu kompilace. Šílená komtesa jako účastník zůstává nepotvrzená; starší tag PUNKWORLD není tracklist.
+
+### Sestavy podle dvou nahrávek – nová pracovní rekonstrukce
+- `Fetiš` (1997), podle nově dodaných údajů uživatele: Crazy – zpěv; Mara – baskytara; Klukáš – kytara; Ota – bicí; Straš man – saxofon; host Radek „Grňa“ Hrubý. Starší zápis „Staš Man“ je třeba považovat za variantu/nejistý přepis, dokud nebude ověřen obrazem bookletu či jiným primárním pramenem. Uživatel uvádí, že Bandzone píše „Straš man“. Dosud nezávisle potvrzený veřejný přehled Kali Music uvádí Crazy, Staš Man, Klukáš, Mara a Motýl Ota; hosta Radka Hrubého v něm uvedeného nemáme. Zdroj: https://kali-music.cz/silena-komtesa-fetis-1997/.
+- `Podřezávání mladejch žil`, podle nově dodaných údajů uživatele: Crazy – zpěv; Holohlavej Strejda – kytara a zpěv; Poupě – baskytara; Motýl Ota – bicí. Tato sestava se liší od sestavy Fetiše; společnými prvky jsou zatím pouze přezdívky Crazy a Ota/Motýl Ota. Přesná identita osob není doložena a nesmí se odvozovat jen z přezdívek.
+- Jména členů a role výše jsou prozatím vedeny jako uživatelská rešeršní stopa. Bez dohledaného bookletu, dobového rozhovoru nebo jiného primárního zdroje nezakládat samostatné person entities ani nepropojovat s jinými kapelami.
+
+### Diskografie – doplnění a rozpory
+- `Podřezávání mladejch žil`: uživatel uvádí Discogs jako zdroj roku 1991 a nahrávání ve studiu „Johnie Walker“ Roberta Jančíka v Brně. Hudebniskupiny.cz rovněž uvádí rok 1991 a kompletní 19skladbový tracklist: https://text.hudebniskupiny.cz/kamos-161313. PUNKWORLD má archivní příspěvek s rokem 1996. Bez přímého ověření záznamu Discogs a primárních materiálů zůstává datování 1991/1996 rozporné; údaj o studiu a Robertu Jančíkovi je zatím uživatelská stopa.
+- `Fetiš`: uživatel uvádí datum nahrávání 20. 12. 1997, vydavatele zkráceně „D.A.“, mastering Music Park Vyškov a obal Petra Jurníčka a Medvěda. Dosud ověřený 16skladbový tracklist je zveřejněn na Bandzone: https://bandzone.cz/silenakomtesa/video/Nsjddox7XvCQT9nH a Hudebniskupiny.cz: https://text.hudebniskupiny.cz/panenka-marie-118563. Údaje o masteringovém studiu a výtvarných kreditech je nutné potvrdit fotografií obalu nebo nezávislým zdrojem.
+- `Psychalgie` (1998): uživatel uvádí kazetové vydání u Déoadanoe Agency a třináctiskladbový tracklist podle Discogs; Last.fm má pouze pět položek. Bandzone potvrzuje nejméně čtyři skladby přiřazené k albu (`Maminkám`, `Vrány`, `Málem`, `Co všechno...`): https://bandzone.cz/silenakomtesa. Úplný tracklist a přesná podoba názvu vydavatele zůstávají k ověření. Ztotožnění „D.A.“ s „Déoadanoe Agency“ je výslovně jen hypotéza.
+
+### Koncertní a archivní výzkum – další priorita
+- Uživatel nepotvrdil žádné nové koncerty ani pamětníky. Koncertní evidence zůstává beze změny.
+- Nová konkrétní archivní priorita: prohledat Papagájův Hlasatel č. 10 (1996), 14–15 (1997) a 18 (1997), protože jsou evidovány jako dochované exempláře a časově pokrývají vydání alb i možnou koncertní aktivitu. Zatím žádný z těchto zinů nebyl obsahově prohlédnut.
+- Uživatel nemůže kontaktovat Pavla Frimla, Hurňase ani členy If a nezná osobně pamětníky. Výzkum proto pokračuje pouze přes veřejné digitální archivy a dohledatelné katalogy; žádný kontakt nebude vydáván za uskutečněný.
