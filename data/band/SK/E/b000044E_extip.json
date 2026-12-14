@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina navazující na formaci Tip, jejíž počátky sahají do roku 1979. Pod názvem Ex-Tip začala v roce 1981 koncertovat s vlastním repertoárem a patřila k prvním koncertně aktivním punkovým kapelám na Slovensku. Projekt Punk uvádí období činnosti 1981–1985 a obnovení v roce 1988. Mezi významné členy patřili Miki Mikuška, Sveťo Korbeľ a Ozi; Korbeľ a Ozi později působili v Zóně A. Fanzin In Flagranti č. 15 (březen 1991) obsahoval rodokmen Ex-Tipu; digitalizovaný sken je dostupný v archivu Muzika-Komunika. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Dobová předfestivalová zpráva z července 2003 uvádí Ex-Tip v programu Punk Islandu 18.–19. července v Doborgazu.",
+  "description": "Bratislavská punková skupina navazující na formaci Tip, jejíž počátky sahají do roku 1979. Pod názvem Ex-Tip začala v roce 1981 koncertovat s vlastním repertoárem a patřila k prvním koncertně aktivním punkovým kapelám na Slovensku. Projekt Punk uvádí období činnosti 1981–1985 a obnovení v roce 1988. Mezi významné členy patřili Miki Mikuška, Sveťo Korbeľ a Ozi; Korbeľ a Ozi později působili v Zóně A. Fanzin In Flagranti č. 15 (březen 1991) obsahoval rodokmen Ex-Tipu; digitalizovaný sken je dostupný v archivu Muzika-Komunika. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Dobová předfestivalová zpráva z července 2003 uvádí Ex-Tip v programu Punk Islandu 18.–19. července v Doborgazu. Nezávislé prameny dále potvrzují vystoupení s Zónou A v Junior klubu Na Chmelnici 28.10.1989 a účast na Vianociach bez násilia v Bratislavě 21.12.1989. Oficiální chronologie Zóny A uvádí, že v únoru 1990 dočasně nastoupili členové Extipu Miki Mikuška a Tibor Čech do sestavy Zóny A pro její první turné (Brno, Žďár, Trnava, Bratislava); katalogové označení Ex Tip u jednotlivých koncertů proto zachováváme podle koncertního archivu, ale rozlišujeme je od samostatného vystoupení plné sestavy Extipu.",
   "rok-od": 1981,
   "rok-do": null,
   "prvni koncert": null,
@@ -205,6 +205,33 @@
       "accessed_at": "2026-12-13",
       "type": "festival_preview",
       "notes": "Dobová zpráva z 4. 7. 2003 oznamuje Ex-Tip mezi účinkujícími Punk Islandu 18.–19. 7. 2003 v Doborgazu."
+    },
+    {
+      "id": "S15",
+      "title": "Britva mistra lazebníka – chronologie Zóny A",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/CLANKY/IMG/CL021/clanok21.pdf",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_history",
+      "notes": "Retrospektivní chronologie uvádí Extip jako hosta výročního koncertu Zóny A v bratislavském Primafe v červnu 1989. Dále popisuje dočasné angažmá Mikiho Mikušky a Tibora Čecha v Zóně A od února 1990 a jejich poslední koncert s ní v únoru 1991."
+    },
+    {
+      "id": "S16",
+      "title": "Program Junior klubu – 28. října 1989: Zóna A + Extip",
+      "publisher": "Palác Akropolis (archiv Junior klubu)",
+      "url": "https://www.palacakropolis.cz/work/29698?event=31542&hc_index=6&no=98",
+      "accessed_at": "2026-12-14",
+      "type": "venue_program_archive",
+      "notes": "Programový archiv uvádí dvojkoncert Zóny A + Extipu v Junior klubu Na Chmelnici dne 28.10.1989 ve dvou časech, 17:00 a 20:30."
+    },
+    {
+      "id": "S17",
+      "title": "Punk and Oi! Rebellion? Music and commodification of the youth subcultures in Czechoslovakia at the turn of the 1980–90s",
+      "publisher": "Hudební věda / Academia.edu",
+      "url": "https://www.academia.edu/122621159/Punk_and_Oi_Rebellion_Music_and_commodification_of_the_youth_subcultures_in_Czechoslovakia_at_the_turn_of_the_1980_90s",
+      "accessed_at": "2026-12-14",
+      "type": "academic_study",
+      "notes": "Studie uvádí Extip mezi vystupujícími na akci Vianoce bez násilia v Bratislavě 21.12.1989."
     }
   ],
   "field_verification": {
@@ -294,8 +321,9 @@
         "S6",
         "S7",
         "S8",
-        "PI2007",
-        "PI2003_VASARNAP"
+        "S15",
+        "S16",
+        "S17"
       ]
     },
     "/rok-od": {
@@ -449,7 +477,10 @@
         "S13",
         "S14",
         "PI2007",
-        "PI2003_VASARNAP"
+        "PI2003_VASARNAP",
+        "S15",
+        "S16",
+        "S17"
       ]
     },
     "/diskografie/4/rok": {
@@ -1042,6 +1073,102 @@
       "source_ids": []
     },
     "/sources/14/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/16/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/16/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/16/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/16/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/16/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/16/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/16/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/16": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/17/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/17/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/17/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/17/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/17/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/17/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/17/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/17": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/18/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/18/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/18/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/18/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/18/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/18/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/18/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/18": {
       "verified": true,
       "source_ids": []
     }
