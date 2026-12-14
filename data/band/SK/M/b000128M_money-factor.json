@@ -14,7 +14,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská skupina z Vojnic působící v letech 1986–1994 na pomezí heavy metalu, hard rocku a pop-rocku. V září 1992 vystoupila jako host na koncertě Zóny A v Děčíně. V sestavě působili Jozef „Dodo“ Dubán, Karol Radvanszky, Zsolt Csókás a Tibor Fazekas. Debutové album Svadba čertov vyšlo v roce 1992.",
+  "description": "Slovenská skupina z Vojnic působící v letech 1986–1994 na pomezí heavy metalu, hard rocku a pop-rocku. V září 1992 vystoupila jako host na koncertě Zóny A v Děčíně. V sestavě působili Jozef „Dodo“ Dubán, Karol Radvanszky, Zsolt Csókás a Tibor Fazekas. Debutové album Svadba čertov vyšlo v roce 1992. Oficiální archiv Zóny A uvádí Money Factor mezi hosty koncertu Zóny A, Slobodné Európy a Extipu v Děčíně 18. 9. 1992.",
   "rok-od": 1986,
   "rok-do": null,
   "prvni koncert": null,
@@ -55,6 +55,15 @@
       "accessed_at": "2026-12-09",
       "type": "official_band_concert_archive",
       "notes": "Uvádí Money Factor mezi hosty koncertu v Děčíně 18. 9. 1992."
+    },
+    {
+      "id": "S3",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí Money Factor mezi hosty koncertu Zóny A, Slobodné Európy a Extipu v Děčíně 18. 9. 1992."
     }
   ],
   "field_verification": {
@@ -114,7 +123,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -151,7 +161,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/diskografie/0/rok": {
@@ -216,6 +227,38 @@
         "S1",
         "S2"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
