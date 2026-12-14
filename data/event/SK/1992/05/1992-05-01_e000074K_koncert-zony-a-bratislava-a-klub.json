@@ -8,8 +8,7 @@
   "venue_id": "v000035A",
   "band_ids": [
     "b000022Z",
-    "b000044E",
-    "b000640G"
+    "b000044E"
   ],
   "tour_id": null,
   "sources": [
@@ -20,7 +19,7 @@
       "url": "https://www.zonaa.sk/koncerty.html",
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
-      "notes": "Oficiální archiv uvádí 1992-05-01, Bratislava, A-klub; Zóna A, hosté: Ex Tip, Garden, Sides."
+      "notes": "Oficiální archiv uvádí 1992-05-01, Bratislava, A-klub; Zóna A, hosté: Ex Tip, Garden a Sides. V katalogu je potvrzena identita Zóny A a Extipu. Dosavadní ID b000640G nemá odpovídající profil ani indexovou položku; Garden a Sides proto zůstávají v poznámce pramene bez band_id, dokud nebude ověřena jejich identita a založeny platné profily."
     },
     {
       "id": "S2",
@@ -88,8 +87,7 @@
     "/band_ids": {
       "verified": false,
       "source_ids": [
-        "S1",
-        "S2"
+        "S1"
       ]
     },
     "/band_ids/0": {
