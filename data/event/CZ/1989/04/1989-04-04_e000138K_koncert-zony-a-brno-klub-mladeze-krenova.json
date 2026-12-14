@@ -41,6 +41,14 @@
         "S1"
       ],
       "notes": "Přesné datum uvedené v oficiálním koncertním archivu Zóny A."
+    },
+    {
+      "date": "1989-04",
+      "precision": "month",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "Vzpomínková reportáž datuje společný koncert pouze na začátek dubna 1989; přesný den 4. 4. uvádí archiv Zóny A."
     }
   ],
   "field_verification": {
@@ -106,7 +114,8 @@
     "/date_claims": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0/date": {
@@ -240,6 +249,36 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S2"
       ]
     }
   }
