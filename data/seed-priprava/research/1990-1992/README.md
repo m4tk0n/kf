@@ -317,7 +317,7 @@ Venue Divadelní klub má samostatný profil v000292D, adresa Vrchlického 53, P
 
 #### Pekný, škaredý deň Tour 2017 – deset zastávek
 
-Tisková zpráva zveřejněná Punk.cz 20. 9. 2017 a článek Hudba.sk z 19. 9. 2017 (informace od manažera Extipu Romana Fecka) uvádějí deset plánovaných koncertů turné. Jednotlivé eventy byly založeny v katalogu s původními ID a line-upy hostů:
+Tisková zpráva zveřejněná Punk.cz 20. 9. 2017 a článek Hudba.sk z 19. 9. 2017 (informace od manažera Extipu Romana Fecka) uvádějí deset plánovaných koncertů turné. Turné má ID t000004P v indexu indext_2017.json a všech deset eventů na něj odkazuje v poli tour_id. Jednotlivé eventy jsou založeny v katalogu s ID a line-upy hostů:
 
 1. 22. 9. 2017 – Žilina, Klub Kolečko: Extip, Disident, PPL – Priatelia Padajúceho Lístia. Event e000712E; venue v000293K; PPL b001327P; Disident b000359D. PUNKGEN archiv potvrzuje datum, místo a všechny tři kapely.
 2. 23. 9. 2017 – Trnava, City Club: Extip, Bratislavské Dievčatá. Event e000713E; venue v000294C; kapela b000527B.
