@@ -146,3 +146,17 @@ Zdroje:
 2. Zjistit, zda existuje úplný itinerář všech 15 zastávek.
 3. Pro každou doloženou zastávku ověřit přesné datum, město, venue a lokální předkapely.
 4. Nepřidávat žádnou z dalších jedenácti zastávek bez samostatného eventového důkazu.
+
+
+## Akce Punk – Lucerna, 19. 4. 1990: oprava interpretace sampleru
+
+Při ověřování line-upu akce `e000068A` bylo dohledáno, že stejnojmenné LP obsahuje kromě živých záznamů také studiové nahrávky. Tracklist uvádí skladby Do řady! a Temelín, ale akademická studie výslovně upozorňuje, že tyto dvě kapely na koncertě nevystoupily; na LP byly zařazeny jejich studiové nahrávky. Samotný tracklist proto není kompletním ani spolehlivým seznamem živých účinkujících.
+
+- V eventu `e000068A` zůstává živá sestava beze změny: Zóna A, Tři sestry, Šanov 1, Plexis a Slobodná Európa.
+- Do řady! ani Temelín nebyly do `band_ids` doplněny.
+- K eventu byly přidány akademická studie a databázový záznam LP s vysvětlením rozdílu mezi živými a studiovými stopami.
+
+Zdroje:
+- https://www.academia.edu/122621159/Punk_and_Oi_Rebellion_Music_and_commodification_of_the_youth_subcultures_in_Czechoslovakia_at_the_turn_of_the_1980_90s
+- https://czechmusic.net/record.php?id=8080-Akce-punk
+- https://www.zonaa.sk/koncerty.html
