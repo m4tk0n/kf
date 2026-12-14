@@ -288,7 +288,7 @@ Každou stopu ukládat s přesným rozlišením, co skutečně potvrzuje. Není-
 
 Oficiální koncertní archiv Existence Nové Doby uvádí 22. 12. 2012 v 19:00 v Divadelním klubu v Poličce akci Rock and Rollovy vecer by Demo – Extip tour s Extipem, Princovia, Vyčurat a spát, Mletý standard, Sour Bitch a Existence Nové Doby. Naproti tomu městský kulturní kalendář Poličky (Jitřenka, prosinec 2012) uvádí na stejný den a čas Číratý Vánoce v Divadelním klubu s line-upem Spots, Vision Days, Zatrest, E.N.D., Echo Echo a Inseminační stanice. Bandzone archivy Zatrest a Vision Days potvrzují tento druhý line-up. Zdroje tedy popisují dvě různé akce na stejném místě a ve stejný den/čas; nelze bezpečně sloučit lineupy ani automaticky přidat Extip do eventu Číratý Vánoce. Dokud nebude nalezen plakát, další dobový tisk, klubový záznam nebo vysvětlení pořadatele, Extip event pro Poličku nezakládat.
 
-Venue Divadelní klub má samostatný profil v000292D, adresa Vrchlického 53, Polička. Oficiální web Divadelního klubu uvádí zahájení stavebních prací v lednu 2003, kolaudaci 12. 2. 2004 a slavnostní otevření o týden později; městský kalendář potvrzuje program Číraté Vánoce 22. 12. 2012, nikoli Extip tour.
+Divadelní klub je veden pod existujícím profilem v000267D, adresa Vrchlického 53, Polička; nově dohledaná historie a rozpor koncertního programu 22. 12. 2012 byly sloučeny do tohoto záznamu. Oficiální web Divadelního klubu uvádí zahájení stavebních prací v lednu 2003, kolaudaci 12. 2. 2004 a slavnostní otevření o týden později; městský kalendář potvrzuje program Číraté Vánoce 22. 12. 2012, nikoli Extip tour.
 
 #### Zdroje k novým stopám
 
@@ -319,7 +319,7 @@ Venue Divadelní klub má samostatný profil v000292D, adresa Vrchlického 53, P
 
 Tisková zpráva zveřejněná Punk.cz 20. 9. 2017 a článek Hudba.sk z 19. 9. 2017 (informace od manažera Extipu Romana Fecka) uvádějí deset plánovaných koncertů turné. Turné má ID t000004P v indexu indext_2017.json a všech deset eventů na něj odkazuje v poli tour_id. Jednotlivé eventy jsou založeny v katalogu s ID a line-upy hostů:
 
-1. 22. 9. 2017 – Žilina, Klub Kolečko: Extip, Disident, PPL – Priatelia Padajúceho Lístia. Event e000712E; venue v000293K; PPL b001327P; Disident b000359D. PUNKGEN archiv potvrzuje datum, místo a všechny tři kapely.
+1. 22. 9. 2017 – Žilina, Klub Kolečko: Extip, Disident, PPL – Priatelia Padajúceho Lístia. Event e000709E; venue v000292K; PPL b001316P; Disident b000359D. PUNKGEN archiv potvrzuje datum, místo a všechny tři kapely.
 2. 23. 9. 2017 – Trnava, City Club: Extip, Bratislavské Dievčatá. Event e000713E; venue v000294C; kapela b000527B.
 3. 30. 9. 2017 – Trenčín, Klub Lúč: Extip, Bratia Hrčkovci. Event e000714E; venue v000097K; projekt Bratia Hrčkovci b001328B. Klub Lúč má doplněnou adresu Kniežaťa Pribinu 3.
 4. 7. 10. 2017 – Bratislava, Randal Club: Extip, Lord Alex. Event e000715E; venue v000089R; Lord Alex b000045L.
@@ -334,11 +334,11 @@ Tisková zpráva zveřejněná Punk.cz 20. 9. 2017 a článek Hudba.sk z 19. 9. 
 
 #### Profily a místa doplněné v souvislosti s turné 2017
 
-- PPL – Priatelia padajúceho Lístia: nový profil b001327P, Bandzone uvádí punk-rock'n'roll a Žilinu.
+- PPL – Priatelia padajúceho Lístia: existující profil b001316P doplněn o koncertní zdroje pro zastávku Extip tour v Žilině.
 - Bratia Hrčkovci: nový profil b001328B, samostatný akustický projekt bratrů Jána a Jakuba Hrčkových. Nesmí se zaměnit s pozdějším Parketovým Levem, který vznikl na jeho základech.
 - Chudáci: nový profil b001329C, Banská Bystrica, působení s přestávkami od roku 2010 podle Bandcampu.
 - JB: nový pracovní profil b001330J pro doložený název JB z Banské Bystrice. Zdroje z let 2015 a 2018 užívají plnější označení JB – Kings of Dirty Rock'n'roll, ale spojení s JB z roku 2017 není zatím prokázáno.
-- Nové venue profily: Klub Kolečko v000293K, City Club Trnava v000294C, Rock Fabric v000295R, Nová Pekáreň v000296N a Klub 77 v000297K.
+- Klub Kolečko byl sloučen do již existujícího profilu v000292K; nové venue profily: City Club Trnava v000294C, Rock Fabric v000295R, Nová Pekáreň v000296N a Klub 77 v000297K.
 - Aktualizované existující venue profily: Klub Lúč v000097K (adresa Kniežaťa Pribinu 3), Eleven Club v000188E (Dominikánská 347/11), Collosseum v000105C (hlavní vchod Dominikánske námestie 35) a Randal Club v000089R.
 - ROCK Fabric v000295R: dvě katalogové stránky uvádějí Podtatranská 149/7, zatímco ticketingový katalog uvádí Podtatranská 147/11. Rozpor je uložen v samostatném zdroji S4; profil ponechává variantu 149/7 podpořenou dvěma zdroji.
 - Extip profil b000044E doplněn o přehled desetizastávkového turné a následný report z Košic. Lord Alex b000045L a Cliftons b000312C mají doplněny příslušné zdroje.
