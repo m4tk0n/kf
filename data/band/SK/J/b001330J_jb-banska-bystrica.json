@@ -1,0 +1,323 @@
+{
+  "id": "b001330J",
+  "name": "JB",
+  "genres": [],
+  "country": "SK",
+  "city": "Banská Bystrica",
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Hudební formace označovaná jako JB, doložená v Banské Bystrici nejméně v roce 2010. V prosinci 2017 je JB uvedena jako host Extipu v Klubu 77. Zdroje z let 2015 a 2018 uvádějí také plnější název JB – Kings of Dirty Rock'n'roll z Banské Bystrice; toto označení není bez dalšího přímého dokladu sjednoceno s profilem JB a zůstává otevřenou identifikační otázkou.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "EXTIP – PEKNÝ, ŠKAREDÝ DEŇ Tour 2017",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=20343",
+      "accessed_at": "2026-12-14",
+      "type": "tour_announcement",
+      "notes": "Oznámení turné uvádí kapelu JB jako hosta Extipu v Klubu 77 v Banské Bystrici 15. 12. 2017."
+    },
+    {
+      "id": "S2",
+      "title": "Tipy na víkend: Zasnežená Popoluška na amfiku, legenda punku v Klube 77 či basketbalový zápas",
+      "publisher": "BBonline.sk",
+      "url": "https://bbonline.sk/tipy-na-vikend-zasnezena-popoluska-na-amfiku-legenda-punku-v-klube-77-ci-basketbalovy-zapas/",
+      "accessed_at": "2026-12-14",
+      "type": "local_press_event_announcement",
+      "notes": "Článek z prosince 2017 uvádí Extip, JB a Chudáky na koncertě v Klubu 77 dne 15. 12. 2017."
+    },
+    {
+      "id": "S3",
+      "title": "Fanúšikov punku poteší festival Chochmes",
+      "publisher": "SITA",
+      "url": "https://sita.sk/fanusikov-punku-potesi-festival-chochmes/",
+      "accessed_at": "2026-12-14",
+      "type": "news_report",
+      "notes": "Zpráva z listopadu 2010 uvádí místní formaci JB z Banské Bystrice v programu festivalu Chochmes."
+    },
+    {
+      "id": "S4",
+      "title": "Led Sezelim – koncerty odehrané",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/lsz?at=news&np=36",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "Archiv koncertů z roku 2015 uvádí JB – Kings Of Dirty Rock'n'roll ze Slovenska, Banská Bystrica. Není prokázáno, že jde o totožnou kapelu jako JB z oznámení Extip tour."
+    },
+    {
+      "id": "S5",
+      "title": "Vianoce sú tu. Najbližší týždeň však v Bystrici nemusíte presedieť len doma",
+      "publisher": "Bystrica.dnes24.sk",
+      "url": "https://bystrica.dnes24.sk/vianoce-su-tu-najblizsi-tyzden-vsak-v-bystrici-nemusite-presediet-len-doma-317812",
+      "accessed_at": "2026-12-14",
+      "type": "local_press_event_announcement",
+      "notes": "Článek z prosince 2018 uvádí JB – Kings of Dirty Rock n Roll mezi kapelami koncertu v Klubu 77. Toto plné označení není bez dalšího dokladu sjednoceno s profilem JB."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    "/urls": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
