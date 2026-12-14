@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Brněnská punková kapela Zeměžluč, jejíž počátky sahají do roku 1986. První koncert odehrála 17. června 1988 v brněnském klubu Křenka společně se S.R.K. a Insanií. První demo Zeměžluč nahrála v březnu 1989, v listopadu 1990 vydala první samostatné LP Fajn, bezva, prima. Následovaly desky Z extrému do extrému (1997), Systém kanibal (2003), Hledání (2011), Kolik a komu? (2019), MMXX (2021) a Všeho do času (2026), vedle řady EP, splitů a živých nahrávek. Kapela zůstává aktivní a pravidelně koncertuje v Česku i zahraničí. Na Festu Pod Parou 2009 vystoupila v Moravské Třebové. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 dokládají archiv PUNKGEN a dobový program Punk Portálu. Vystoupil(a) na Nejlepším PUNKOVÉM FESTU 2022 ve VZA Bunkru dne 11. 6. 2022, 17:30.",
+  "description": "Brněnská punková kapela Zeměžluč, jejíž počátky sahají do roku 1986. První koncert odehrála 17. června 1988 v brněnském klubu Křenka společně se S.R.K. a Insanií. První demo Zeměžluč nahrála v březnu 1989, v listopadu 1990 vydala první samostatné LP Fajn, bezva, prima. Následovaly desky Z extrému do extrému (1997), Systém kanibal (2003), Hledání (2011), Kolik a komu? (2019), MMXX (2021) a Všeho do času (2026), vedle řady EP, splitů a živých nahrávek. Kapela zůstává aktivní a pravidelně koncertuje v Česku i zahraničí. Na Festu Pod Parou 2009 vystoupila v Moravské Třebové. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 dokládají archiv PUNKGEN a dobový program Punk Portálu. Vystoupil(a) na Nejlepším PUNKOVÉM FESTU 2022 ve VZA Bunkru dne 11. 6. 2022, 17:30. V dubnu 1989 vystoupila v klubu Křenová společně se Zónou A, S.R.K. a Vzorem 60; v květnu 1989 následoval koncert v Brně-Tuřanech s Nicotou, Velkým problémem, Vzorem 60, S.R.K. a Zónou A.",
   "rok-od": 1986,
   "rok-do": null,
   "prvni koncert": null,
@@ -230,6 +230,42 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_reference",
       "notes": "Program festivalu potvrzuje účast Zeměžluč dne 11. 6. 2022, 17:30 ve VZA Bunkru, Mokrá-Horákov."
+    },
+    {
+      "id": "S12",
+      "title": "Zeměžluč – historie kapely",
+      "publisher": "Česká televize – Bigbít",
+      "url": "https://www.ceskatelevize.cz/specialy/bigbit/kapely/2679-zemezluc/",
+      "accessed_at": "2026-12-14",
+      "type": "band_profile_and_biography",
+      "notes": "Potvrzuje vznik 1986, zakladatele, první koncert v červnu 1988, vývoj stylu a koncertní působení v Brně a okolí."
+    },
+    {
+      "id": "S13",
+      "title": "Zeměžluč – diskografie a historie",
+      "publisher": "CSMUSIC",
+      "url": "https://www.csmusic.cz/interpret_modern.php?s_id=554",
+      "accessed_at": "2026-12-14",
+      "type": "band_profile_and_biography",
+      "notes": "Potvrzuje vznik 1986, první koncert 17. 6. 1988, demo 1989 a album Fajn, bezva, prima (1990)."
+    },
+    {
+      "id": "S14",
+      "title": "Klub Křenová, komunistická totalita live",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=9896",
+      "accessed_at": "2026-12-14",
+      "type": "contemporary_scene_report",
+      "notes": "Vzpomínková reportáž popisuje společný koncert v klubu Křenová na začátku dubna 1989: Zóna A, Zeměžluč, S.R.K. a Vzor 60. Shoda s archivním záznamem 4. 4. 1989 silně ukazuje na tutéž akci; reportáž neuvádí přesný den."
+    },
+    {
+      "id": "S15",
+      "title": "Report: Brno – Tuřany – květen 1989",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10960",
+      "accessed_at": "2026-12-14",
+      "type": "contemporary_concert_report",
+      "notes": "Uvádí Zeměžluč mezi účinkujícími v Brně-Tuřanech v květnu 1989 spolu s Nicotou, Velkým problémem, Vzorem 60, S.R.K. a Zónou A."
     }
   ],
   "field_verification": {
@@ -321,14 +357,10 @@
         "S1",
         "S2",
         "S3",
-        "S4",
-        "S5",
-        "S6",
-        "S7",
-        "PI2008",
-        "PI2005_PG",
-        "PI2005_PP",
-        "S11"
+        "S12",
+        "S13",
+        "S14",
+        "S15"
       ]
     },
     "/rok-od": {
@@ -382,7 +414,11 @@
         "PI2008",
         "PI2005_PG",
         "PI2005_PP",
-        "S11"
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15"
       ]
     },
     "/diskografie/0/rok": {
@@ -1573,6 +1609,174 @@
       "verified": true,
       "source_ids": [
         "S11"
+      ]
+    },
+    "/sources/11/id": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/title": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/url": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/type": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/11/notes": {
+      "verified": true,
+      "source_ids": [
+        "S12"
+      ]
+    },
+    "/sources/12/id": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/title": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/url": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/type": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/12/notes": {
+      "verified": true,
+      "source_ids": [
+        "S13"
+      ]
+    },
+    "/sources/13/id": {
+      "verified": true,
+      "source_ids": [
+        "S14"
+      ]
+    },
+    "/sources/13/title": {
+      "verified": true,
+      "source_ids": [
+        "S14"
+      ]
+    },
+    "/sources/13/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S14"
+      ]
+    },
+    "/sources/13/url": {
+      "verified": true,
+      "source_ids": [
+        "S14"
+      ]
+    },
+    "/sources/13/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S14"
+      ]
+    },
+    "/sources/13/type": {
+      "verified": true,
+      "source_ids": [
+        "S14"
+      ]
+    },
+    "/sources/13/notes": {
+      "verified": true,
+      "source_ids": [
+        "S14"
+      ]
+    },
+    "/sources/14/id": {
+      "verified": true,
+      "source_ids": [
+        "S15"
+      ]
+    },
+    "/sources/14/title": {
+      "verified": true,
+      "source_ids": [
+        "S15"
+      ]
+    },
+    "/sources/14/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S15"
+      ]
+    },
+    "/sources/14/url": {
+      "verified": true,
+      "source_ids": [
+        "S15"
+      ]
+    },
+    "/sources/14/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S15"
+      ]
+    },
+    "/sources/14/type": {
+      "verified": true,
+      "source_ids": [
+        "S15"
+      ]
+    },
+    "/sources/14/notes": {
+      "verified": true,
+      "source_ids": [
+        "S15"
       ]
     }
   }
