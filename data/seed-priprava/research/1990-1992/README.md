@@ -208,3 +208,15 @@ Po doplnění Vzoru 60 do eventu `e000138K` byly aktualizovány profily všech �
 - Vzor 60 – `b000114V`
 
 U každého profilu je doplněna koncertní stopa nebo zdroj, který dokládá společný koncert v klubu Křenová na začátku dubna 1989. Přesný den 4. 4. zůstává doložen oficiálním archivem Zóny A; reportáž Punk.cz uvádí pouze začátek dubna.
+
+
+## Anhrefn – doložení živých nahrávek ze Zvolena a Bratislavy (září 1990)
+
+LP `Live! Rhedeg I Bohemia` od Anhrefn uvádí, že nahrávky byly pořízeny 24. 9. 1990 ve Zvolenu a 25. 9. 1990 v Bratislavě. Tím se nezávisle potvrzují obě zářijové zastávky Zóny A s Anhrefn a Šanovem 1:
+- `e000110K` – 24. 9. 1990, Zvolen, Dom kultúry.
+- `e000109K` – 25. 9. 1990, Bratislava, PKO.
+
+Do obou eventů a profilu Anhrefn `b000644A` byl přidán zdroj k živému albu. Nahrávka potvrzuje datum, město a účast Anhrefn; neidentifikuje sama o sobě přesné venue ani úplný line-up. Místa a další účinkující proto nadále dokládá oficiální archiv Zóny A.
+
+Zdroj:
+https://www.musik-sammler.de/release/anhrefn-live-rhedeg-i-bohemia-lp-1308573/
