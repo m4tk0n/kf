@@ -336,3 +336,14 @@ Zvlášť prověřit, zda je Petr Jurníček, o němž Mikroregion Kahan uvádí
 - Článek Mikroregionu Kahan znovu potvrzuje, že Petr Jurníček během mládí stráveného v Rosicích zpíval v Šílené komtesě. Formulace článku neposkytuje přezdívku, období působení ani další členy; propojení Petra Jurníčka s přezdívkou Crazy proto zůstává neprokázané. Zdroj: https://www.mikroregionkahan.cz/aktuality-a-akce/12-ostatni-aktuality/126-hrncir-napadity-a-manualne-zrucny-chemik.
 - Opakované hledání přes přesný název kapely, Rosice, Bučovice, MC Koňas, přezdívky členů a MišMaš party nepřineslo nový dobový plakát, program, nezávislé svědectví ani reprodukci obalu kompilace `Syrová pravda Blanky Kudeříkové`. Koncertní evidence proto zůstává beze změny: dva pamětnicky doložené eventy (Bučovice a Brooklyn v Brně), bez přesného dne a s alternativními roky.
 - Nebyly nalezeny podklady, které by opravňovaly zakládat další band, venue nebo event. Neověřené přezdívky ani pouhé tagy kompilace nejsou dostatečným důvodem pro nové entity.
+
+
+## Přímé ověření štítku PUNKWORLD – čtyři archivní příspěvky (2026-12-14)
+
+- Otevřena přímo archivní stránka štítku `ŠÍLENÁ KOMTESA`: https://mirapu-punkworld.blogspot.com/search/label/%C5%A0%C3%8DLEN%C3%81%20KOMTESA. Stránka vrací čtyři příspěvky, nikoli pouze vyhledávací úryvek:
+  1. `VA Syrová pravda Blanky Kudeříkové 1995` – 24. 12. 2013. Příspěvek obsahuje vložené video a štítky účinkujících včetně Šílené komtesy, ale v dostupném textovém výpisu není tracklist.
+  2. `PUNKOVÝ SVINČÍK` – 30. 8. 2013. Zde je naopak kompletní seznam 23 položek a položka č. 19 je výslovně `ŠÍLENÁ KOMTESA – BAROVÁ DĚVKA`. To je přímý a konkrétní doklad zařazení skladby do této online kompilace. Zdroj: https://mirapu-punkworld.blogspot.com/search/label/%C5%A0%C3%8DLEN%C3%81%20KOMTESA.
+  3. `Šílená komtesa "Podřezávání mladejch žil" (1996)` – 16. 12. 2012. Příspěvek nese rok 1996 a odkaz na tehdejší archivní stažení; jde o původ staršího alternativního datování alba, nikoli o důkaz, že rok 1991 je chybný. Rozpor s rokem 1991 zachovat.
+  4. `Šílená komtesa "Fetiš" (1997)` – 16. 12. 2012. Příspěvek obsahuje vložené video a odkaz na tehdejší diskografický archiv.
+- Důležitá metodická korekce: příspěvek `Syrová pravda` dokládá, že blogový autor zařadil Šílenou komtesu mezi tagy příspěvku ke kompilaci; protože v textové podobě není vidět tracklist, nelze z něj vyvozovat konkrétní skladbu ani pořadí. Naproti tomu `Punkový svinčík` má vypsaný tracklist a pozici skladby č. 19 lze bezpečně citovat.
+- Stránka štítku je užitečným rozcestníkem: propojuje kompilaci Syrová pravda, online upload Punkový svinčík a dva archivní uploady alb. Nepřináší však nový koncertní doklad ani identifikaci dalších členů.
