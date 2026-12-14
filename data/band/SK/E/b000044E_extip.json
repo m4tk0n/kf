@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punková skupina navazující na formaci Tip, jejíž počátky sahají do roku 1979. Pod názvem Ex-Tip začala v roce 1981 koncertovat s vlastním repertoárem a patřila k prvním koncertně aktivním punkovým kapelám na Slovensku. Projekt Punk uvádí období činnosti 1981–1985 a obnovení v roce 1988. Mezi významné členy patřili Miki Mikuška, Sveťo Korbeľ a Ozi; Korbeľ a Ozi později působili v Zóně A. Fanzin In Flagranti č. 15 (březen 1991) obsahoval rodokmen Ex-Tipu; digitalizovaný sken je dostupný v archivu Muzika-Komunika. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Dobová předfestivalová zpráva z července 2003 uvádí Ex-Tip v programu Punk Islandu 18.–19. července v Doborgazu. Nezávislé prameny dále potvrzují vystoupení s Zónou A v Junior klubu Na Chmelnici 28.10.1989 a účast na Vianociach bez násilia v Bratislavě 21.12.1989. Oficiální chronologie Zóny A uvádí, že v únoru 1990 dočasně nastoupili členové Extipu Miki Mikuška a Tibor Čech do sestavy Zóny A pro její první turné (Brno, Žďár, Trnava, Bratislava); katalogové označení Ex Tip u jednotlivých koncertů proto zachováváme podle koncertního archivu, ale rozlišujeme je od samostatného vystoupení plné sestavy Extipu.",
+  "description": "Bratislavská punková skupina navazující na formaci Tip, jejíž počátky sahají do roku 1979. Pod názvem Ex-Tip začala v roce 1981 koncertovat s vlastním repertoárem a patřila k prvním koncertně aktivním punkovým kapelám na Slovensku. Projekt Punk uvádí období činnosti 1981–1985 a obnovení v roce 1988. Mezi významné členy patřili Miki Mikuška, Sveťo Korbeľ a Ozi; Korbeľ a Ozi později působili v Zóně A. Fanzin In Flagranti č. 15 (březen 1991) obsahoval rodokmen Ex-Tipu; digitalizovaný sken je dostupný v archivu Muzika-Komunika. Účast na Punk Islandu v roce 2007 je doložena dobovým festivalovým programem. Dobová předfestivalová zpráva z července 2003 uvádí Ex-Tip v programu Punk Islandu 18.–19. července v Doborgazu. Nezávislé prameny dále potvrzují vystoupení s Zónou A v Junior klubu Na Chmelnici 28.10.1989 a účast na Vianociach bez násilia v Bratislavě 21.12.1989. Oficiální chronologie Zóny A uvádí, že v únoru 1990 dočasně nastoupili členové Extipu Miki Mikuška a Tibor Čech do sestavy Zóny A pro její první turné (Brno, Žďár, Trnava, Bratislava); katalogové označení Ex Tip u jednotlivých koncertů proto zachováváme podle koncertního archivu, ale rozlišujeme je od samostatného vystoupení plné sestavy Extipu. Nezávislé a oficiální prameny doplňují koncertní historii: 7. 6. 1991 PKO Bratislava s The Exploited; 6. 7. 1991 Martin; 1. 5. a 15. 7. 1992 Bratislava a Martin; 18. 9. 1992 Děčín; 4. 6. 2011 Púchov.",
   "rok-od": 1981,
   "rok-do": null,
   "prvni koncert": null,
@@ -232,6 +232,33 @@
       "accessed_at": "2026-12-14",
       "type": "academic_study",
       "notes": "Studie uvádí Extip mezi vystupujícími na akci Vianoce bez násilia v Bratislavě 21.12.1989."
+    },
+    {
+      "id": "S18",
+      "title": "História punku – Sk Punk 1",
+      "publisher": "Punknotdead",
+      "url": "https://punknotdead.estranky.sk/clanky/historia-punku/sk-punk1.html",
+      "type": "secondary_historical_account",
+      "notes": "Uvádí, že obnovený Ex Tip v roce 1991 předskakoval The Exploited při koncertu v bratislavském PKO; záznam e000183T proto eviduje Extip jako účinkujícího.",
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "S19",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí Extip jako hosta Zóny A 6. 7. 1991 v Martině; 15. 7. 1992 v Martině; 18. 9. 1992 v Děčíně; a 1. 5. 1992 v bratislavském A-klubu. U 1. 5. 1992 archiv dále uvádí Garden a Sides, jejichž profily zatím nejsou jednoznačně identifikovány.",
+      "accessed_at": "2026-12-14"
+    },
+    {
+      "id": "S20",
+      "title": "PUNKGEN – koncerty 2011",
+      "publisher": "Punkgen",
+      "url": "https://punkgen.sk/koncerty.php?year=2011",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí koncert Extipu a Načo názov v Queens pubu v Púchově 4. 6. 2011.",
+      "accessed_at": "2026-12-14"
     }
   ],
   "field_verification": {
@@ -323,7 +350,10 @@
         "S8",
         "S15",
         "S16",
-        "S17"
+        "S17",
+        "S18",
+        "S19",
+        "S20"
       ]
     },
     "/rok-od": {
@@ -480,7 +510,10 @@
         "PI2003_VASARNAP",
         "S15",
         "S16",
-        "S17"
+        "S17",
+        "S18",
+        "S19",
+        "S20"
       ]
     },
     "/diskografie/4/rok": {
@@ -1169,6 +1202,102 @@
       "source_ids": []
     },
     "/sources/18": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/19": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/19/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/19/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/19/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/19/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/19/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/19/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/19/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/20": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/20/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/20/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/20/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/20/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/20/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/20/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/20/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/21/accessed_at": {
       "verified": true,
       "source_ids": []
     }
