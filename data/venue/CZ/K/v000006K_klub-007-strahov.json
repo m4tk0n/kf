@@ -4,10 +4,10 @@
   "country": "CZ",
   "city": "Praha",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Chaloupeckého",
+    "number": "1903/6"
   },
-  "description": "Pražský klub na Strahově, kde Visací zámek odehrál svůj první koncert v prosinci 1982.",
+  "description": "Pražský klub na Strahově, kde Visací zámek odehrál svůj první koncert v prosinci 1982. Klub 007 Strahov se nachází na adrese Chaloupeckého 1903/6, Praha 6. Retrospektivní historie pořadatele a Fobia Zine potvrzují koncert Extipu s Bratislavskými Dievčaty 1. 12. 2017.",
   "urls": {
     "facebook": null,
     "web": null
@@ -21,6 +21,24 @@
       "accessed_at": "2026-12-08",
       "type": "band_profile",
       "notes": "Profil uvádí první koncert Visacího zámku v prosinci 1982 v klubu 007 na Strahově."
+    },
+    {
+      "id": "S2",
+      "title": "History – Klub 007 Strahov",
+      "publisher": "Ladrogang",
+      "url": "https://ladrogang.cz/history/",
+      "accessed_at": "2026-12-14",
+      "type": "venue_concert_history",
+      "notes": "Retrospektivní historie pořadatele uvádí Extip a Bratislavské Dievčatá v Klubu 007 Strahov 1. 12. 2017."
+    },
+    {
+      "id": "S3",
+      "title": "EXTIP (sk) 1.12.2017 – Klub 007 Strahov",
+      "publisher": "Fobia Zine",
+      "url": "https://www.fobiazine.net/news_detail/14031/extip-sk-1-12-2017-gbh-uk-14-12-2017-klub-007-strahov",
+      "accessed_at": "2026-12-14",
+      "type": "concert_announcement",
+      "notes": "Předkoncertní oznámení potvrzuje adresu Chaloupeckého 1903/6, Prahu 6 a koncert Extipu s Bratislavskými Dievčaty 1. 12. 2017."
     }
   ],
   "field_verification": {
@@ -33,7 +51,9 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/country": {
@@ -49,21 +69,29 @@
       ]
     },
     "/address": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/address/street": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/address/number": {
-      "verified": false,
-      "source_ids": []
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/urls": {
@@ -77,6 +105,78 @@
     "/urls/web": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     }
   }
 }
