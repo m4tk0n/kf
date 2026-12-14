@@ -7,7 +7,7 @@
     "street": "Chaloupeckého",
     "number": "1903/6"
   },
-  "description": "Pražský klub na Strahově, kde Visací zámek odehrál svůj první koncert v prosinci 1982. Klub 007 Strahov se nachází na adrese Chaloupeckého 1903/6, Praha 6. Retrospektivní historie pořadatele a Fobia Zine potvrzují koncert Extipu s Bratislavskými Dievčaty 1. 12. 2017.",
+  "description": "Pražský klub na Strahově, kde Visací zámek odehrál svůj první koncert v prosinci 1982. Klub 007 Strahov se nachází na adrese Chaloupeckého 1903/6, Praha 6. Předkoncertní oznámení Fobia Zine z 28. 11. 2017 avizovalo Extip s Bratislavskými Dievčaty na 1. 12. 2017; samo o sobě však nepotvrzuje, že se koncert uskutečnil.",
   "urls": {
     "facebook": null,
     "web": null
@@ -38,7 +38,7 @@
       "url": "https://www.fobiazine.net/news_detail/14031/extip-sk-1-12-2017-gbh-uk-14-12-2017-klub-007-strahov",
       "accessed_at": "2026-12-14",
       "type": "concert_announcement",
-      "notes": "Předkoncertní oznámení potvrzuje adresu Chaloupeckého 1903/6, Prahu 6 a koncert Extipu s Bratislavskými Dievčaty 1. 12. 2017."
+      "notes": "Předkoncertní oznámení potvrzuje adresu Chaloupeckého 1903/6, Prahu 6 a avizuje Extip s Bratislavskými Dievčaty na 1. 12. 2017; nejde o post-event report."
     }
   ],
   "field_verification": {
@@ -168,7 +168,9 @@
     },
     "/sources/2/notes": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S3"
+      ]
     },
     "/sources": {
       "verified": true,
