@@ -4,10 +4,10 @@
   "country": "SK",
   "city": "Košice",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Dominikánske námestie",
+    "number": "35"
   },
-  "description": "Klub uvedený v koncertním archivu PUNKGEN pro koncert Los Fastidios a Načo Názov 14. 9. 2005. Report PUNKGEN dokládá koncert Hasiaci prístroj, Ramonettes a S.P.S. v Collosseu také 30. 4. 2006.",
+  "description": "Klub uvedený v koncertním archivu PUNKGEN pro koncert Los Fastidios a Načo Názov 14. 9. 2005. Report PUNKGEN dokládá koncert Hasiaci prístroj, Ramonettes a S.P.S. v Collosseu také 30. 4. 2006. Hlavní vchod klubu je na Dominikánském náměstí 35; vedlejší služební vstup je z Vrátnej 70.",
   "urls": {
     "facebook": null,
     "web": null
@@ -30,6 +30,15 @@
       "accessed_at": "2026-12-12",
       "type": "concert_report",
       "notes": "Report z uskutečněného koncertu 30. 4. 2006 potvrzuje použití názvu Collosseum pro klub v Košicích."
+    },
+    {
+      "id": "S2",
+      "title": "Colloseum Club",
+      "publisher": "Visit Košice",
+      "url": "https://visitkosice.org/vidiet-a-zazit/colloseum-club",
+      "accessed_at": "2026-12-14",
+      "type": "official_city_venue_profile",
+      "notes": "Městský turistický portál uvádí hlavní vchod do Collosseum Clubu na Dominikánském náměstí 35 a adresu Vrátna 639/70."
     }
   ],
   "field_verification": {
@@ -56,16 +65,15 @@
       ]
     },
     "/address": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/description": {
       "verified": true,
       "source_ids": [
-        "S56",
-        "S57"
+        "S2"
       ]
     },
     "/urls": {
@@ -75,15 +83,15 @@
       ]
     },
     "/address/street": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/address/number": {
-      "verified": false,
+      "verified": true,
       "source_ids": [
-        "S56"
+        "S2"
       ]
     },
     "/urls/facebook": {
@@ -102,8 +110,41 @@
       "verified": true,
       "source_ids": [
         "S56",
-        "S57"
+        "S57",
+        "S2"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
