@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková skupina založená v roce 1982. První koncert odehrála v prosinci 1982 v klubu 007 na Strahově. V roce 1984 část členů nastoupila na vojnu a skupina vystupovala také pod názvem Traktor; v říjnu 1985 vznikla sestava V.Z. (V zastoupení). Původní Visací zámek se znovu sešel v roce 1987.",
+  "description": "Pražská punková skupina založená v roce 1982. První koncert odehrála v prosinci 1982 v klubu 007 na Strahově. V roce 1984 část členů nastoupila na vojnu a skupina vystupovala také pod názvem Traktor; v říjnu 1985 vznikla sestava V.Z. (V zastoupení). Původní Visací zámek se znovu sešel v roce 1987. Na Barvách léta Open Air na pražském Džbánu 21. 5. 2010 kapela vystoupila podle dobového programu Hasiacího prístroje.",
   "rok-od": 1982,
   "rok-do": null,
   "prvni koncert": "1982-12",
@@ -29,6 +29,15 @@
       "accessed_at": "2026-12-08",
       "type": "band_profile",
       "notes": "Profil uvádí založení v roce 1982, Prahu, první koncert v prosinci 1982 v klubu 007 na Strahově, koncerty na Chmelnici a změny názvu v letech 1984–1987."
+    },
+    {
+      "id": "S2",
+      "title": "Hasiací prístroj – koncertní program 21. 5. 2010",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10883",
+      "accessed_at": "2026-12-14",
+      "type": "band_concert_archive",
+      "notes": "Program Barvy léta Open Air na pražském Džbánu dne 21. 5. 2010 uvádí Visací zámek mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -83,7 +92,8 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/rok-od": {
@@ -113,6 +123,45 @@
     "/diskografie": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
     }
   }
 }
