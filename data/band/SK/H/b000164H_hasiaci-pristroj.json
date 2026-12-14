@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská punkrocková skupina z Banské Bystrice, založená v roce 1989 kolem baskytaristy Paľa Lapina. První sestavu tvořili Paľo Lapin (basa), Roman Macko (kytara), Dodo Macák (kytara) a Tomáš Baďura (bicí). V březnu 1990 se sestava změnila; k Lapinovi se připojili Dušan Ivan a Stanislav Berky. Kapela je doložena na veřejném koncertě Containeru v Banské Bystrici v roce 1989 a v roce 1991 vyhrála celoslovenskou soutěž rockových skupin v Liptovském Mikuláši. Dochované nahrávky: Pogoroll (1991), Hej hou pivo roull (1992) a účast na kompilaci Rebelie III – Neopunk (1992). Rozhovor s kytaristou Dušanem uvádí, že kapela hrála již přibližně rok před jeho příchodem a že jejich první společná zkouška proběhla v kozím chlívku v Tajově u babičky baskytaristy Paľa Lapina. Rok založení zůstává rozporný: PHR Records a Punk.cz uvádějí 1989, zatímco rozhovor z roku 2026 v otázce pracuje s rokem 1990. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu v roce 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy. Oficiální archiv Zóny A uvádí společná vystoupení s Extipem 6. 7. 1991 v Martině a 15. 7. 1992 na Festivalu slovenskej mládeže v Martině.",
+  "description": "Slovenská punkrocková skupina z Banské Bystrice, založená v roce 1989 kolem baskytaristy Paľa Lapina. První sestavu tvořili Paľo Lapin (basa), Roman Macko (kytara), Dodo Macák (kytara) a Tomáš Baďura (bicí). V březnu 1990 se sestava změnila; k Lapinovi se připojili Dušan Ivan a Stanislav Berky. Kapela je doložena na veřejném koncertě Containeru v Banské Bystrici v roce 1989 a v roce 1991 vyhrála celoslovenskou soutěž rockových skupin v Liptovském Mikuláši. Dochované nahrávky: Pogoroll (1991), Hej hou pivo roull (1992) a účast na kompilaci Rebelie III – Neopunk (1992). Rozhovor s kytaristou Dušanem uvádí, že kapela hrála již přibližně rok před jeho příchodem a že jejich první společná zkouška proběhla v kozím chlívku v Tajově u babičky baskytaristy Paľa Lapina. Rok založení zůstává rozporný: PHR Records a Punk.cz uvádějí 1989, zatímco rozhovor z roku 2026 v otázce pracuje s rokem 1990. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. Účast na Punk Islandu v roce 2005 je doložena dobovým festivalovým programem. Účast na Punk Islandu IV v Dobrohošti v červenci 2005 je doložena dobovými festivalovými programy. Oficiální archiv Zóny A uvádí společná vystoupení s Extipem 6. 7. 1991 v Martině a 15. 7. 1992 na Festivalu slovenskej mládeže v Martině. Na Barvách léta Open Air na pražském Džbánu 21. 5. 2010 kapela vystoupila podle dobového programu Hasiacího prístroje.",
   "rok-od": 1989,
   "rok-do": null,
   "prvni koncert": null,
@@ -430,6 +430,15 @@
       "accessed_at": "2026-12-14",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí společná vystoupení s Extipem 6. 7. 1991 v Martině a 15. 7. 1992 na Festivalu slovenskej mládeže v Martině."
+    },
+    {
+      "id": "S112",
+      "title": "Hasiací prístroj – koncertní program 21. 5. 2010",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10883",
+      "accessed_at": "2026-12-14",
+      "type": "band_concert_archive",
+      "notes": "Program Barvy léta Open Air na pražském Džbánu dne 21. 5. 2010 uvádí Hasiaci prístroj mezi účinkujícími."
     }
   ],
   "field_verification": {
@@ -522,7 +531,8 @@
         "S87",
         "S107",
         "PI2005_PP",
-        "S111"
+        "S111",
+        "S112"
       ]
     },
     "/rok-od": {
@@ -698,7 +708,8 @@
         "S109",
         "S110",
         "PI2005_PP",
-        "S111"
+        "S111",
+        "S112"
       ]
     },
     "/sources/0": {
@@ -2138,6 +2149,38 @@
       "source_ids": []
     },
     "/sources/40/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/41": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/41/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/41/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/41/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/41/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/41/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/41/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/41/notes": {
       "verified": true,
       "source_ids": []
     }
