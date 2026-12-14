@@ -1,0 +1,262 @@
+{
+  "id": "b001328B",
+  "name": "Bratia Hrčkovci",
+  "genres": [
+    "punk",
+    "acoustic rock"
+  ],
+  "country": "SK",
+  "city": null,
+  "urls": {
+    "web": null,
+    "bandzone": null,
+    "facebook": null,
+    "spotify": null
+  },
+  "description": "Akustický hudební projekt bratrů Jána a Jakuba Hrčkových, známých také z kapel Kaktus, Ramones Bratislava, Sveťo Korbeľ & Personál a Pink Panther. Citylife uvádí, že projekt představuje akustický playlist s vlastními skladbami i repertoárem Ramones, The Boys, Billy Idol, Rolling Stones, Blondie a The Animals. Parketový Lev byl později založen na základech tohoto projektu; nejde o totožnou kapelu. Bratia Hrčkovci jsou uvedeni jako support Extipu v Trenčíně 30. 9. 2017.",
+  "rok-od": null,
+  "rok-do": null,
+  "prvni koncert": null,
+  "email": null,
+  "url_logo": null,
+  "diskografie": [],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Bratia Hrčkovci",
+      "publisher": "CITYLIFE",
+      "url": "https://www.citylife.sk/koncert/bratia-hrckovci",
+      "accessed_at": "2026-12-14",
+      "type": "band_profile",
+      "notes": "Popisuje akustický projekt bratrů Jána a Jakuba Hrčkových a jejich hudební repertoár."
+    },
+    {
+      "id": "S2",
+      "title": "Parketový Lev",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/parketovylev",
+      "accessed_at": "2026-12-14",
+      "type": "band_profile",
+      "notes": "Uvádí, že Parketový Lev vznikl v roce 2018 na základech akustického projektu Bratia Hrčkovci; dokládá vazbu, nikoli totožnost projektů."
+    },
+    {
+      "id": "S3",
+      "title": "Extip – Pekný, škaredý deň Tour 2017",
+      "publisher": "Hudba.sk",
+      "url": "https://hudba.zoznam.sk/spravy/19-09-2017-kapela-extip-na-turne-oprasi-svoj-kultovy-album-pekny-skaredy-den/",
+      "accessed_at": "2026-12-14",
+      "type": "tour_announcement",
+      "notes": "Tisková zpráva uvádí Bratia Hrčkovci jako support Extipu v Klubu Lúč v Trenčíně 30. 9. 2017."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/city": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/urls/web": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/bandzone": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/spotify": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/rok-od": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/rok-do": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/prvni koncert": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/email": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/url_logo": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/diskografie": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/genres/1": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
