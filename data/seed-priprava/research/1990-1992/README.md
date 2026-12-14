@@ -112,3 +112,37 @@ Zdroje:
 - https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti
 - https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/punk-hardcore/clanky/195-rozdeleni-tuzemske-punkove-sceny-druha-polovina-80-let/
 - https://www.zonaa.sk/koncerty.html
+
+
+## Zásadní oprava identity – Pidżama Porno (Polsko), turné 1990
+
+Při prověřování účinkujících únorových koncertů Zóny A bylo zjištěno, že katalogový profil `b000126P` byl chybně veden jako česká kapela „Pydžama Porno“. Jde o polskou skupinu **Pidżama Porno** z Poznaně; zápis „Pydžama Porno“ v archivu Zóny A je pravopisná varianta / fonetický přepis, nikoli jiná kapela.
+
+Oficiální web kapely potvrzuje vznik v prosinci 1987, první materiál z roku 1989, album Futurista nahrané v roce 1990 a turné po Československu. Cyfrowa Biblioteka Polskiej Piosenki potvrzuje punkrockový žánr a původ v Poznani. Hudební portál CGM uvádí, že československé turné v roce 1990 mělo 15 koncertů.
+
+### Změny v katalogu
+- Zachováno stabilní ID `b000126P`, ale profil přesunut do správné země a skupiny: `data/band/PL/P/b000126P_pidzama-porno.json`.
+- Opraven název na „Pidżama Porno“, země na `PL`, město na Poznań, žánry na punk / punk rock a rok vzniku na 1987.
+- Doplněny čtyři zdroje včetně oficiálního webu kapely, polské hudební encyklopedie a zprávy o patnáctikoncertním turné.
+- Profil odstraněn z `index/indexb_CZ_P.json` a vložen do `index/indexb_PL_P.json`.
+- Všechny eventy nadále používají stejné ID `b000126P`; vazby proto zůstávají stabilní. Původní zápis „Pydžama Porno“ je vysvětlen v popisu profilu.
+
+### Zatím doložené československé zastávky z února 1990
+- 20. 2. – Brno-Tuřany (`e000118K`).
+- 22. 2. – Žďár nad Sázavou (`e000117K`).
+- 23. 2. – Trnava, Kopánka (`e000116K`).
+- 24. 2. – Bratislava, DK Vajnorská (`e000115K`).
+
+Tyto čtyři zastávky jsou v archivu Zóny A uvedeny jako vystoupení Pydžama Porno. Dalších jedenáct koncertů z patnáctizastávkového československého turné zatím není identifikováno. Nebyly vytvářeny žádné odhadované eventy ani domýšlené trasy.
+
+Zdroje:
+- https://pidzamaporno.pl/press/
+- https://bibliotekapiosenki.pl/zespoly/Pidzama_Porno
+- https://cgm.pl/news/pidzama-porno-w-jarocinie/
+- https://www.zonaa.sk/koncerty.html
+
+## Další úkol – turné Pidżama Porno 1990
+1. Vyhledat polské dobové koncertní recenze, plakáty a fanziny z československého turné.
+2. Zjistit, zda existuje úplný itinerář všech 15 zastávek.
+3. Pro každou doloženou zastávku ověřit přesné datum, město, venue a lokální předkapely.
+4. Nepřidávat žádnou z dalších jedenácti zastávek bez samostatného eventového důkazu.
