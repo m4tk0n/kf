@@ -10,7 +10,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Kapela Disident doložená v koncertním archivu. Databáza slovenského punku ji lokalizuje do obce Stránske. Další biografické údaje, sestava a diskografie zatím nejsou ověřeny.",
+  "description": "Kapela Disident doložená v koncertním archivu. Databáza slovenského punku ji lokalizuje do obce Stránske. Další biografické údaje, sestava a diskografie zatím nejsou ověřeny. Disident vystoupil s Extipem a PPL v Klubu Kolečko v Žilině 22. 9. 2017 podle archivu PUNKGEN.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -35,6 +35,24 @@
       "accessed_at": "2026-12-12",
       "type": "band_index",
       "notes": "Abecední přehled Databáze slovenského punku uvádí kapelu „Disident“ a její lokalizaci. Jde o katalogový údaj; nepředstavuje samostatný důkaz sestavy, diskografie ani podrobné biografie."
+    },
+    {
+      "id": "S4",
+      "title": "PUNKGEN – koncerty 2017",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2017",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí Disident na koncertu Extipu a PPL v Klubu Kolečko v Žilině 22. 9. 2017."
+    },
+    {
+      "id": "S5",
+      "title": "EXTIP – Pekný, škaredý deň Tour 2017",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=20343",
+      "accessed_at": "2026-12-14",
+      "type": "concert_announcement",
+      "notes": "Oznámení uvádí Disident jako support Extipu v Žilině 22. 9. 2017."
     }
   ],
   "field_verification": {
@@ -75,7 +93,9 @@
     "/description": {
       "verified": true,
       "source_ids": [
-        "S2"
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -117,7 +137,10 @@
     "/sources": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S4",
+        "S5"
       ]
     },
     "/urls/web": {
@@ -143,6 +166,70 @@
       "source_ids": [
         "S1"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
