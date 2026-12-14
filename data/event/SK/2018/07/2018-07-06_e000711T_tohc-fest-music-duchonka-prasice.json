@@ -1,0 +1,460 @@
+{
+  "id": "e000711T",
+  "name": "TOHC Fest Music 2018 – Duchonka, malá pláž",
+  "datum_od": "2018-07-06",
+  "datum_do": "2018-07-08",
+  "country": "SK",
+  "city": "Prašice",
+  "venue_id": "v000189D",
+  "band_ids": [
+    "b000044E",
+    "b000325T",
+    "b000459B",
+    "b000208I",
+    "b000230Z",
+    "b000948H",
+    "b001319T",
+    "b001320C",
+    "b001321M",
+    "b001322F",
+    "b001323M",
+    "b001324H",
+    "b000198E",
+    "b000075B",
+    "b001325M",
+    "b001326F"
+  ],
+  "tour_id": null,
+  "url_plakat": "https://punkgen.sk/plagaty/tohc2018.jpg",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "TOHC FEST MUSIC 2018",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz",
+      "accessed_at": "2026-12-14",
+      "type": "festival_event_listing",
+      "notes": "Bandzone uvádí festival 6.–8. 7. 2018 v Duchonce, malá pláž, Prašice. V seznamu vystupujících jmenuje True Reason, Beautiful Bastards, Ilegality, Začiatok Konca, Head2Down, TPS Crew, Coldblooded, Marked As An Enemy, Flashback, Meresiew, Happy Cocks, Editor, Barricade, Mr.Dynaboom, From Our Hands a Extip."
+    },
+    {
+      "id": "S2",
+      "title": "PUNKGEN – koncerty 2018",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "Archiv uvádí 6.–7. 7. 2018 v Duchonce na malé pláži Extip, From Our Hands, Editor, Ilegality, Začiatok Konca, Barricade, Meresiew, True Reason, Head2Down a Happy Cocks, za seznamem následuje elipsa."
+    },
+    {
+      "id": "S3",
+      "title": "Chronologický zoznam väčších aj menších hudobných festivalov tohoto leta",
+      "publisher": "Emefka.sk",
+      "url": "https://emefka.sk/chronologicky-zoznam-vacsich-aj-mensich-hudobnych-festivalov-na-slovensku/",
+      "accessed_at": "2026-12-14",
+      "type": "festival_guide",
+      "notes": "Článek uvádí TOHC Fest Music 2018 na Duchonce 6.–8. 7. a mezi příklady účinkujících Extip, From Our Hands, Head2Down a Začiatok Konca."
+    }
+  ],
+  "date_claims": [
+    {
+      "date": "2018-07-06",
+      "precision": "day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "notes": "Všechny tři zdroje potvrzují začátek festivalu 6. 7. 2018."
+    },
+    {
+      "date": "2018-07-08",
+      "precision": "day",
+      "source_ids": [
+        "S1"
+      ],
+      "notes": "Bandzone uvádí konec festivalu 8. 7. 2018."
+    },
+    {
+      "date": "2018-07-07",
+      "precision": "day",
+      "source_ids": [
+        "S2"
+      ],
+      "notes": "PUNKGEN v koncertním archivu uvádí festival jako 6.–7. 7. 2018; Bandzone uvádí 6.–8. 7."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/datum_od": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/datum_do": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/venue_id": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/band_ids": {
+      "verified": false,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/tour_id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/url_plakat": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/date": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/0/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/date_claims/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/date": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/precision": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/1/notes": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/date_claims/2": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/2/date": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/2/precision": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/2/source_ids": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/date_claims/2/notes": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/1": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/2": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/3": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/4": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/6": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/7": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/8": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/9": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/10": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/11": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/12": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/13": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/14": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/band_ids/15": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
