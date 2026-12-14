@@ -259,3 +259,54 @@ U každé akce s neurčitým místem se musí souběžně prověřit:
 3. publikace a dobové prameny – fanziny, regionální tisk, plakáty, knihy, akademické studie, rozhovory a koncertní databáze.
 
 Každou stopu ukládat s přesným rozlišením, co skutečně potvrzuje. Není-li venue pro konkrétní event doloženo, ponechat `venue_id: null` nebo neověřenou vazbu; nikdy nepřenášet venue z jiného koncertu jen proto, že kapela hrála ve stejném městě. U každé nalezené akce prověřit a aktualizovat profily všech účinkujících a venue, nikoli pouze Extip.
+
+
+
+### Extip – rozšíření koncertní stopy 2010–2013 (doplnění 14. 12. 2026)
+
+#### Nové koncertní záznamy a doplnění profilů
+
+- 26. 11. 2010 – Prievidza, Diwadlo (e000702E): PUNKGEN uvádí Extip v Diwadle. Záznam je v katalogu zapsán jako archivní koncertní položka; samostatný report z uskutečněné akce nebyl nalezen. Venue v000287D.
+- 27. 11. 2010 – Hlohovec, Brooklyn (e000703E): PUNKGEN uvádí Extip v Brooklynu. Samostatný post-event report nebyl nalezen. Venue v000288B.
+- 4. 12. 2010 – Malacky, Bašta Pub (e000704E): PUNKGEN uvádí Extip v Bašta Pubu. Samostatný post-event report nebyl nalezen. Venue v000289B.
+- 10. 12. 2010 – Bratislava, Randal Club (e000705E): PUNKGEN uvádí Extip, Raptor 04 a The Pelikanos. Raptor 04 má profil b001313R; The Pelikanos b000301P. Záznam není označen jako zrušený, ale samostatný post-event report zatím nebyl nalezen. Venue v000089R.
+- 30. 4. 2011 – Levice, Rakwa (e000709K): PUNKGEN uvádí koncert/křest split CD Už nás nič nedelí v 18:00 a line-up Šoková Terapia (b001316S), Flaška visočini (b001317F), Extip (b000044E), Na Smiech (b001318N) a Uhol Dopadu (b000543U). Oznámení Fobiazine a Punk.cz z 2. 5. 2011 potvrzují vydání splitu, nikoli samostatně uskutečnění koncertu. PUNKGEN je zdrojem data, místa a line-upu. Rakwa zatím nemá venue ID: dohledané fotografie a další archivní zmínky potvrzují užívání názvu Rakwa v Levicích, ale nepodařilo se určit přesnou adresu ani spolehlivě spojit dobový prostor s jiným pozdějším podnikem stejného či podobného názvu. Proto venue_id zůstává null.
+- 4. 6. 2011 – Púchov, Queens pub (e000288K): existující event Extip + Načo Názov (b000069N) podle PUNKGEN. Nepřidávat duplicitní event.
+- 2. 7. 2011 – Praha, Vagon (e000707E): Extip + The Unholy Preachers (b001315T) podle Bandzone a předkoncertní pozvánky Punk.cz. Vagon v000153V, adresa Národní 961/25. Pozvánka sama o sobě nedokládá, že akce skutečně proběhla; katalogový záznam zachovává typ pramene.
+- 28. 10. 2011 – Bratislava, Randal Club (e000708E): PUNKGEN uvádí oslavu 30 let Extipu. Záznam není označen jako zrušený, samostatný report nebyl nalezen.
+- 15./16. 2. 2013 – Pardubice, Ponorka (e000710R): archiv Existence Nové Doby uvádí Rocknerolovou Parbu – Extip tour, Extip + Princovia + Existence Nové Doby dne 15. 2. 2013 od 20:00. Regionální archiv Ponorky uvádí 16. 2. 2013 Rock'n'rollový večer by Demo. Datum zůstává rozporné; v eventu jsou zachována obě tvrzení a datum v hlavních polích zůstává na přesnosti měsíce. Venue v000291P, adresa Jiráskova 29, Pardubice.
+
+#### Kapely a publikace z levického křtu 30. 4. 2011
+
+- Šoková Terapia: Bandzone uvádí vznik v roce 2005 pod názvem Eternity, přejmenování na Šokovou Terapiu v roce 2007, původ v Levicích a ukončení činnosti v roce 2012. Split Už nás nič nedelí potvrzuje Fobiazine (2. 5. 2011). Profil b001316S.
+- Flaška visočini: Bandzone a Bandcamp uvádějí Temelín; Bandzone uvádí vznik na přelomu let 2007/2008 a sestavu Klobouk, Luigi a Finč. Split s Šokovou terapií potvrzuje Fobiazine. Profil b001317F.
+- Na Smiech: Bandzone uvádí Revúcu a vznik v roce 2003. Rozhovor PUNKGEN z 14. 1. 2013 uvádí vznik kolem června 2003, Wrba a Vajca a bubeníka Faluse; Bandzone uvádí bubeníka Joža. Rozpor v osobním jménu bubeníka se nesjednocuje. Profil b001318N.
+- Uhol Dopadu: existující profil b000543U, původ Dubnica nad Váhom; GREGI.NET v březnu 2012 popisuje sestavu a vznik na jaře 2008. U levického koncertu je aktualizován zdroj PUNKGEN.
+- Extip: profil b000044E doplněn o levický koncert a další stopy z let 2010–2013.
+
+#### Polička 22. 12. 2012 – neuzavřený rozpor, nevytvářet zatím Extip event
+
+Oficiální koncertní archiv Existence Nové Doby uvádí 22. 12. 2012 v 19:00 v Divadelním klubu v Poličce akci Rock and Rollovy vecer by Demo – Extip tour s Extipem, Princovia, Vyčurat a spát, Mletý standard, Sour Bitch a Existence Nové Doby. Naproti tomu městský kulturní kalendář Poličky (Jitřenka, prosinec 2012) uvádí na stejný den a čas Číratý Vánoce v Divadelním klubu s line-upem Spots, Vision Days, Zatrest, E.N.D., Echo Echo a Inseminační stanice. Bandzone archivy Zatrest a Vision Days potvrzují tento druhý line-up. Zdroje tedy popisují dvě různé akce na stejném místě a ve stejný den/čas; nelze bezpečně sloučit lineupy ani automaticky přidat Extip do eventu Číratý Vánoce. Dokud nebude nalezen plakát, další dobový tisk, klubový záznam nebo vysvětlení pořadatele, Extip event pro Poličku nezakládat.
+
+Venue Divadelní klub má samostatný profil v000292D, adresa Vrchlického 53, Polička. Oficiální web Divadelního klubu uvádí zahájení stavebních prací v lednu 2003, kolaudaci 12. 2. 2004 a slavnostní otevření o týden později; městský kalendář potvrzuje program Číraté Vánoce 22. 12. 2012, nikoli Extip tour.
+
+#### Zdroje k novým stopám
+
+- PUNKGEN – koncerty 2010: https://punkgen.sk/koncerty.php?year=2010
+- PUNKGEN – koncerty 2011: https://punkgen.sk/koncerty.php?year=2011
+- Bandzone – Šoková Terapia: https://bandzone.cz/sokovaterapia
+- Bandzone – Flaška visočini: https://bandzone.cz/flaskavisocini
+- Bandcamp – Flaška Visočini: https://flaskavisocini.bandcamp.com/
+- Bandzone – Na Smiech: https://bandzone.cz/nasmiech
+- PUNKGEN – rozhovor Na Smiech: https://punkgen.sk/interview.php?with=nasmiech
+- Fobiazine – split Flaška visočini / Šoková Terapia: https://www.fobiazine.net/news_detail/5087/flaska-visocini-a-sokova-terapia-vydali-split-cd
+- Punk.cz – Už nás nič nedelí: https://www.punk.cz/index.asp?menu=623record&pgf0=1260&tot0=1909
+- GREGI.NET – Uhol Dopadu: https://www.gregi.net/clanky/profil-tyzdna-uhol-dopadu/
+- Bandzone – Extip + The Unholy Preachers: https://bandzone.cz/koncert/19275-praha-vagon-extip-a-the-unholy-preachers
+- Punk.cz – pozvánka Extip / Vagon: https://www.punk.cz/index.asp?menu=3&record=13592
+- Existence Nové Doby – koncertní archiv: https://www.existencenovedoby.com/index.php?page=koncerty
+- Ponorka – oficiální web: https://rcponorka.cz/
+- Divadelní klub Polička – historie a kontakt: https://www.divadelniklub.cz/o-klubu/ ; https://www.divadelniklub.cz/kontakt/
+- Město Polička – Jitřenka, prosinec 2012: https://policka.org/jitrenka/Jitrenka-2012-12.pdf#page=9
+- Východní-Čechy.info – Divadelní klub Polička: https://www.vychodni-cechy.info/policka/9_1202_divadelni-klub/
+
