@@ -1,0 +1,167 @@
+{
+  "id": "v000286S",
+  "name": "SOU strojárske – Martin",
+  "country": "SK",
+  "city": "Martin",
+  "address": {
+    "street": null,
+    "number": null
+  },
+  "description": "Historické Stredné odborné učilište strojárske v Martine, uvedené v koncertním archivu Zóny A jako místo festivalu Slovenskej mládeže dne 15. 7. 1992. Školní historie uvádí přejmenování na SOU strojárske v roce 1978 a dokončení školního komplexu v prosinci 1985; přesná část areálu využitá pro koncert není doložena.",
+  "urls": {
+    "facebook": null,
+    "web": "https://www.sospmt.sk/a/historia-skoly"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí koncert Zóny A a hostů v Martině, SOU Strojárske, dne 15. 7. 1992."
+    },
+    {
+      "id": "S2",
+      "title": "História školy",
+      "publisher": "Stredná odborná škola polytechnická Martin",
+      "url": "https://www.sospmt.sk/a/historia-skoly",
+      "accessed_at": "2026-12-14",
+      "type": "official_institution_history",
+      "notes": "Oficiální historie školy uvádí změnu názvu na Stredné odborné učilište strojárske v roce 1978 a dokončení školního komplexu v prosinci 1985. Současný právní subjekt vznikl přejmenováním v roce 2025."
+    }
+  ],
+  "field_verification": {
+    "/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/name": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/country": {
+      "verified": true,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    "/city": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/address": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/street": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/address/number": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/urls": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/urls/facebook": {
+      "verified": false,
+      "source_ids": []
+    },
+    "/urls/web": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    "/sources/0": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/0/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    }
+  }
+}
