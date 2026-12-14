@@ -4,10 +4,10 @@
   "country": "CZ",
   "city": "Praha",
   "address": {
-    "street": null,
-    "number": null
+    "street": "Národní",
+    "number": "961/25"
   },
-  "description": "Hudební klub Vagon ve sklepě Paláce Metro na Národní třídě v Praze. Jeho existenci a umístění před rokem 2002 dokládá článek MF DNES z prosince 2000; koncert Aqva Silentia a Zeměžluč dne 13. 12. 2002 uvádí archiv Totálního nasazení. Přesné číslo popisné nebylo ověřeno.",
+  "description": "Hudební klub Vagon ve sklepě Paláce Metro na Národní třídě v Praze. Jeho existenci a umístění před rokem 2002 dokládá článek MF DNES z prosince 2000; koncert Aqva Silentia a Zeměžluč dne 13. 12. 2002 uvádí archiv Totálního nasazení. Přesné číslo popisné nebylo ověřeno. Koncertní záznam Bandzone potvrzuje adresu Národní 961/25 a koncert Extipu s The Unholy Preachers 2. 7. 2011.",
   "urls": {
     "facebook": null,
     "web": null
@@ -30,6 +30,15 @@
       "accessed_at": "2026-12-12",
       "type": "venue_history",
       "notes": "Článek z 12. 12. 2000 umisťuje Vagon do sklepa Paláce Metro na Národní třídě v Praze a popisuje jeho tehdejší koncertní provoz. Přesnou adresu/číslo domu zde nepřebírám."
+    },
+    {
+      "id": "S3",
+      "title": "Extip a The Unholy Preachers",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/19275-praha-vagon-extip-a-the-unholy-preachers",
+      "accessed_at": "2026-12-14",
+      "type": "concert_listing",
+      "notes": "Koncertní záznam uvádí Vagon na Národní 961/25 v Praze a koncert Extipu s The Unholy Preachers dne 2. 7. 2011."
     }
   ],
   "field_verification": {
@@ -48,8 +57,71 @@
       ]
     },
     "/address": {
-      "verified": false,
+      "verified": true,
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    "/sources/2": {
+      "verified": true,
       "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    "/address/street": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/address/number": {
+      "verified": true,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    "/description": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     }
   }
 }
