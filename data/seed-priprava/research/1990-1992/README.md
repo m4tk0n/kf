@@ -220,3 +220,42 @@ Do obou eventů a profilu Anhrefn `b000644A` byl přidán zdroj k živému albu.
 
 Zdroj:
 https://www.musik-sammler.de/release/anhrefn-live-rhedeg-i-bohemia-lp-1308573/
+
+
+## Samostatná rešeršní větev – Extip / Ex-Tip: koncerty, kapely a místa
+
+Výchozí profil kapely: `b000044E`, `data/band/SK/E/b000044E_extip.json`. Při rešerši se zachovávají varianty názvu Extip, Ex-Tip a Ex Tip; jejich výskyt se nesmí automaticky považovat za jinou kapelu. Současně je nutné oddělovat potvrzené koncerty od pouhých diskografických a historických zmínek.
+
+### Zásadní ověřené historické a publikační stopy
+- Projekt Punk / Encyklopedie československé alternativní scény uvádí Extip v Bratislavě, období 1981–1985 a od 1988 dále, a eviduje dochované nahrávky Demo (1983), Praha Live (1989), Punk's Not Dead (1990), album Extip (1991) a Demo (1992). Zdroj: https://www.projektpunk.cz/online/Extip
+- Musicbase popisuje sestavu a personální změny: v roce 1982 Miki Mikuška, Sveťo Korbeľ, Horňák a Peter „Ozi“ Hurtig; Korbeľ a Hurtig odešli do Zóny A v dubnu 1984; obnovení Extipu v únoru 1988. Dále potvrzuje kazetu Praha Live z koncertu Na Chmelnici 28. 10. 1989. Zdroj: https://musicbase.net/extip
+- Rozhovor se Sveťom Korbeľem v Denníku N potvrzuje, že v roce 1991 zažil koncert The Exploited v bratislavském PKO. Neuvádí však Extip jako účinkujícího; potvrzuje pouze jeho osobní vzpomínku na koncert. Zdroj: https://dennikn.sk/947016/sveto-korbel-keby-som-dnes-nemal-spievat-o-vsetkom-cim-uz-nezijem-nespievam-takmer-nic/
+- Fanzin In Flagranti č. 15 (březen 1991) obsahoval rodokmen Extipu; digitalizovaný archiv čísel 11 a 15: https://muzika-komunika.blogspot.com/2010/09/
+- Fobia Zine potvrzuje historii kapely a sestavu spojenou s debutem: Miki Mikuška, Sveťo Korbeľ a Tibor Čech; debut vyšel původně v roce 1991. Zdroj: https://www.fobiazine.net/article/10520/extip-extip
+- Akademická studie o punku v Československu výslovně zmiňuje účast Extipu na bratislavské akci Vianoce bez násilia 21. 12. 1989 a cituje jeho vystoupení. Zdroj: https://www.academia.edu/122621159/Punk_and_Oi_Rebellion_Music_and_commodification_of_the_youth_subcultures_in_Czechoslovakia_at_the_turn_of_the_1980_90s
+- Rozhovor v týdeníku .týždeň popisuje bratislavské koncertní podmínky a ranou punkovou scénu; je podpůrným kontextovým pramenem, nikoli seznamem konkrétních akcí Extipu. Zdroj: https://www.tyzden.sk/casopis/4439/trvame-na-buducnosti/
+
+### Ověřené a již existující eventy s Extipem v katalogu
+Následující eventy byly nalezeny vyhledáním vazby `b000044E`; před založením nových akcí se musí vždy kontrolovat, zda už v katalogu existují:
+
+- `e000183T` – 7. 6. 1991, Bratislava, The Exploited + Extip, PKO. Profil The Exploited je `b000027T`, venue PKO `v000029P`. Dobový/retrospektivní rozhovor se Sveťom Korbeľem potvrzuje, že na koncertě The Exploited v PKO byl; ShowSpace a Concert Archives nezávisle katalogizují The Exploited v PKO dne 7. 6. 1991. Zdroje: https://dennikn.sk/947016/sveto-korbel-keby-som-dnes-nemal-spievat-o-vsetkom-cim-uz-nezijem-nespievam-takmer-nic/ ; https://www.showspace.org/venue/park-kultury-a-oddychu ; https://cdn-2.concertarchives.org/venues/park-kultury-a-oddychu . Úplný line-up The Exploited + Extip je veden v existujícím eventu, ale dostupné nezávislé databáze potvrzují přímo pouze The Exploited.
+- `e000104K` – 6. 7. 1991, Martin, Amfiteáter; Zóna A, Extip a Hasiaci prístroj. Oficiální archiv Zóny A uvádí datum, město, amfiteátr i oba hosty. Venue profil `v000043A` a band profily `b000022Z`, `b000044E`, `b000164H` již existují. Zdroj: https://www.zonaa.sk/koncerty.html
+- `e000072K` – 18. 9. 1992, Děčín, Amfiteáter; Zóna A, Slobodná Európa, Extip a Money Factor. Zdroj: https://www.zonaa.sk/koncerty.html
+- `e000074K` – 1. 5. 1992, Bratislava, A-klub; Zóna A, Extip, Garden a Sides. Zdroj: https://www.zonaa.sk/koncerty.html
+- `e000110K` a `e000109K` (Zvolen a Bratislava, září 1990) nejsou ve stávajících line-upech Extipu; nepřidávat bez důkazu. Podobně samotné dočasné personální propojení členů Extipu se Zónou A v únoru 1990 neznamená automaticky, že Extip na těchto koncertech vystoupil.
+- V katalogu jsou další starší a novější eventy s ID `b000044E`, včetně akcí Zóny A z let 1989–1990, koncertů Paradoxu z let 1983–1984 a akcí z let 2007, 2008 a 2011. U těchto záznamů je třeba individuálně ověřit, zda jde o skutečnou koncertní účast Extipu, historickou sestavu, nebo chybné propojení ID. Zejména vazby Extipu na eventy Paradoxu z roku 1983 vyžadují kontrolu podle dobových pramenů a sestav; nesmějí být bez dalšího považovány za potvrzené.
+
+### Prověření místa PKO, Bratislava
+- ShowSpace eviduje Park kultúry a oddychu v Bratislavě, adresu Nábrežie arm. gen. L. Svobodu 3 a koncert The Exploited 7. 6. 1991: https://www.showspace.org/venue/park-kultury-a-oddychu
+- Concert Archives uvádí stejný koncert The Exploited v PKO 7. 6. 1991: https://cdn-2.concertarchives.org/venues/park-kultury-a-oddychu
+- Slovenský Register modernej architektúry uvádí PKO na adrese Nábrežie L. Svobodu 3 a popisuje komplex bývalých pavilonů Dunajských veletrhů: https://register-architektury.sk/index.php/sk/objekt/112-pko-byv-dunajske-velrhy
+- Odborná studie Geographia Slovaca popisuje PKO jako kulturní areál u Dunaje, užívaný pro kulturní akce do roku 2010: https://www.sav.sk/journals/uploads/03081307Suska_Geographia_Slovaca.pdf
+- Závěr: venue `v000029P` je možné dále zpřesnit plným názvem Park kultúry a oddychu a adresou; samotný koncert The Exploited v areálu 7. 6. 1991 je potvrzen více prameny. Je však nutné zachovat rozdíl mezi potvrzením The Exploited a úplným line-upem eventu včetně Extipu.
+
+### Zásada pro další dohledávání Extipu
+U každé akce s neurčitým místem se musí souběžně prověřit:
+1. všechny účinkující kapely – jejich vlastní koncertní archivy, diskografie (pozor na záměnu živých a studiových stop), profily, rozhovory a další akce ve stejném městě/období;
+2. místo konání – varianty názvu, dobové názvy budov, adresy, historie objektu, lokální kroniky a kulturní instituce;
+3. publikace a dobové prameny – fanziny, regionální tisk, plakáty, knihy, akademické studie, rozhovory a koncertní databáze.
+
+Každou stopu ukládat s přesným rozlišením, co skutečně potvrzuje. Není-li venue pro konkrétní event doloženo, ponechat `venue_id: null` nebo neověřenou vazbu; nikdy nepřenášet venue z jiného koncertu jen proto, že kapela hrála ve stejném městě. U každé nalezené akce prověřit a aktualizovat profily všech účinkujících a venue, nikoli pouze Extip.
