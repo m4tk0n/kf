@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Pražská punková skupina založená Petrem Hoškem v roce 1984. První koncert odehrála 11. srpna 1984 na festivalu v Meziříčí; zdroje se rozcházejí, zda šlo o České, nebo Velké Meziříčí, proto místo zůstává v eventu nevyplněné. Po první etapě činnosti došlo k zákazu a rozpadu; skupina se vrátila na pódia v roce 1988.",
+  "description": "Pražská punková skupina založená Petrem Hoškem v roce 1984. První koncert odehrála 11. srpna 1984 na festivalu v Meziříčí; zdroje se rozcházejí, zda šlo o České, nebo Velké Meziříčí, proto místo zůstává v eventu nevyplněné. Po první etapě činnosti došlo k zákazu a rozpadu; skupina se vrátila na pódia v roce 1988. Archivní video Sveťa Korbeľa z koncertu Rockquell v PKO JF 26. 8. 1989 uvádí Plexis mezi účinkujícími.",
   "rok-od": 1984,
   "rok-do": null,
   "prvni koncert": "1984-08-11",
@@ -38,6 +38,15 @@
       "accessed_at": "2026-12-08",
       "type": "article",
       "notes": "Uvádí datum prvního koncertu 11. srpna 1984 a místo České Meziříčí; zároveň popisuje přerušení činnosti a návrat v roce 1988."
+    },
+    {
+      "id": "S3",
+      "title": "EXTIP – live Praha, PKO JF, 26.8.1989",
+      "publisher": "YouTube – video zveřejněné Sveťom Korbeľem",
+      "url": "https://www.youtube.com/watch?v=A9T4JkkO_P0",
+      "accessed_at": "2026-12-14",
+      "type": "concert_video_and_lineup_description",
+      "notes": "Popis záznamu koncertu Rockquell v PKO JF dne 26. 8. 1989 uvádí Plexis mezi účinkujícími. Popis dále zmiňuje XIII. století, ale další prameny uvádějí, že tento název skupina přijala až v roce 1991; tato položka proto není bez dalšího připsána profilu XIII. století."
     }
   ],
   "field_verification": {
@@ -95,7 +104,8 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/rok-od": {
@@ -127,6 +137,46 @@
     "/diskografie": {
       "verified": false,
       "source_ids": []
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
     }
   }
 }
