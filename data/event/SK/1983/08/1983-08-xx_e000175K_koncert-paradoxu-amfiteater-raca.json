@@ -8,7 +8,6 @@
   "venue_id": "v000051A",
   "band_ids": [
     "b000043P",
-    "b000044E",
     "b000160H",
     "b000154A"
   ],
@@ -107,13 +106,6 @@
         "S3"
       ]
     },
-    "/band_ids/0": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2"
-      ]
-    },
     "/tour_id": {
       "verified": true,
       "source_ids": []
@@ -168,21 +160,27 @@
         "S2"
       ]
     },
+    "/band_ids/0": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/2": {
       "verified": true,
       "source_ids": [
-        "S3"
-      ]
-    },
-    "/band_ids/3": {
-      "verified": true,
-      "source_ids": [
+        "S1",
+        "S2",
         "S3"
       ]
     }
