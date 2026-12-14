@@ -14,7 +14,7 @@
     "facebook": "https://www.facebook.com/uholdopadu",
     "spotify": null
   },
-  "description": "Slovenská punková kapela z Dubnice nad Váhom, založená na jaře roku 2008. Původní sestavu tvořili Kajo Pavlík (bicí), Ján Goga (basa), Ivan Slaný (kytara) a Peter Stračár (zpěv a druhá kytara). Kapela hraje punk s prvky ska a hardcoru; sama svůj styl označuje jako punk-alternative. V roce 2009 nahrála debutové demo/CD No a čo! s patnácti skladbami, v roce 2011 vydala EP Nezabudnem, následovalo album Spoločne (2014), singlové nahrávky (2016), Dokedy (2017) a album Syndróm vyhorenia. Na festivalu Punkáči deťom 2022 vystoupila v Trenčíně.",
+  "description": "Slovenská punková kapela z Dubnice nad Váhom, založená na jaře roku 2008. Původní sestavu tvořili Kajo Pavlík (bicí), Ján Goga (basa), Ivan Slaný (kytara) a Peter Stračár (zpěv a druhá kytara). Kapela hraje punk s prvky ska a hardcoru; sama svůj styl označuje jako punk-alternative. V roce 2009 nahrála debutové demo/CD No a čo! s patnácti skladbami, v roce 2011 vydala EP Nezabudnem, následovalo album Spoločne (2014), singlové nahrávky (2016), Dokedy (2017) a album Syndróm vyhorenia. Na festivalu Punkáči deťom 2022 vystoupila v Trenčíně. PUNKGEN uvádí kapelu v line-upu koncertu/křtu split CD Už nás nič nedelí v Levicích (Rakwa) 30. 4. 2011.",
   "rok-od": 2008,
   "rok-do": null,
   "prvni koncert": null,
@@ -97,6 +97,15 @@
       "accessed_at": "2026-12-13",
       "type": "official_festival_lineup",
       "notes": "Uvádí Uhol Dopadu mezi účinkujícími 24.–27. 8. 2022 v Trenčíně."
+    },
+    {
+      "id": "S6",
+      "title": "PUNKGEN – koncerty 2011",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2011",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "Uvádí Uhol Dopadu v line-upu koncertu/křtu split CD v Levicích, Rakwa, 30. 4. 2011."
     }
   ],
   "field_verification": {
@@ -192,7 +201,8 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -420,8 +430,41 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6"
       ]
+    },
+    "/sources/5": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/5/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
