@@ -15,7 +15,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Slovenská metalová kapela z Martina, založená v roce 1988 a patřící mezi průkopníky thrash metalu na Slovensku. Později se její tvorba posunula k hardcoru a crossoveru. Hudba.sk uvádí sestavu Doctor (zpěv), Emil (kytara), Stanley (basa) a Prochy (bicí); během existence kapela prošla řadou personálních změn. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. V červenci 2004 vystoupila také na Punk Islandu vol. 3 v Dobrohošti. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti.",
+  "description": "Slovenská metalová kapela z Martina, založená v roce 1988 a patřící mezi průkopníky thrash metalu na Slovensku. Později se její tvorba posunula k hardcoru a crossoveru. Hudba.sk uvádí sestavu Doctor (zpěv), Emil (kytara), Stanley (basa) a Prochy (bicí); během existence kapela prošla řadou personálních změn. Účast na Punk Islandu v červenci 2008 je doložena dobovým festivalovým programem. V červenci 2004 vystoupila také na Punk Islandu vol. 3 v Dobrohošti. Reportáž Metalopolis z 21. 8. 2004 zmiňuje kapelu mezi vystupujícími na Punk Islandu vol. 3 v Dobrohošti. Kapela je uvedena mezi účinkujícími TOHC Fest Music 2018 v areálu Duchonka, malá pláž, Prašice (6.–8. 7. 2018) podle koncertního záznamu Bandzone.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -182,6 +182,24 @@
       "accessed_at": "2026-12-13",
       "type": "festival_preview",
       "notes": "Předfestivalový článek z 16. 7. 2004 uvádí Editor (v textu uvedený název)  v plánovaném line-upu Punk Islandu 16.–17. 7. 2004; sám o sobě nepotvrzuje, že se vystoupení uskutečnilo."
+    },
+    {
+      "id": "S61",
+      "title": "TOHC FEST MUSIC 2018",
+      "publisher": "Bandzone",
+      "url": "https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz",
+      "accessed_at": "2026-12-14",
+      "type": "festival_event_listing",
+      "notes": "Bandzone uvádí Editor mezi účinkujícími TOHC Fest Music 2018 v Duchonce, malá pláž, Prašice, 6.–8. 7. 2018."
+    },
+    {
+      "id": "S62",
+      "title": "PUNKGEN – koncerty 2018",
+      "publisher": "PUNKGEN",
+      "url": "https://punkgen.sk/koncerty.php?year=2018",
+      "accessed_at": "2026-12-14",
+      "type": "concert_archive",
+      "notes": "PUNKGEN uvádí Editor v programu TOHC Fest Music na Duchonce 6.–7. 7. 2018."
     }
   ],
   "field_verification": {
@@ -240,7 +258,9 @@
         "S60",
         "PI2008",
         "PI2004_METALOPOLIS",
-        "PI2004_VASARNAP"
+        "PI2004_VASARNAP",
+        "S61",
+        "S62"
       ]
     },
     "/rok-od": {
@@ -292,7 +312,9 @@
         "S60",
         "PI2008",
         "PI2004_METALOPOLIS",
-        "PI2004_VASARNAP"
+        "PI2004_VASARNAP",
+        "S61",
+        "S62"
       ]
     },
     "/urls/web": {
@@ -840,6 +862,70 @@
       "source_ids": []
     },
     "/sources/10/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/11/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/12/notes": {
       "verified": true,
       "source_ids": []
     }
