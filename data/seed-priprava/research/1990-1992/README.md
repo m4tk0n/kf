@@ -175,3 +175,15 @@ Zdroje:
 - https://www.punk.cz/index.asp?menu=3&record=10960
 - https://www.metal-line.cz/articles/koncert-argemy-v-brn-tuanech-zatkem-roku-1989-542
 - https://encyklopedie.brna.cz/home-mmb/?acc=profil-domu&load=733
+
+
+## Brno, Klub mládeže Křenová – doplnění line-upu 4. 4. 1989
+
+Vzpomínková reportáž Punk.cz popisuje společný koncert v klubu Křenová na začátku dubna 1989 a uvádí pořadí Zóna A, Zeměžluč, S.R.K. a Vzor 60. Oficiální archiv Zóny A eviduje 4. 4. 1989 v klubu Křenová koncert Zóny A se Zeměžlučí a S.R.K. Shoda místa, období a prvních tří kapel silně ukazuje na stejnou akci.
+
+- Do eventu `e000138K` doplněn `b000114V` – Vzor 60.
+- Přidán druhý zdroj Punk.cz; reportáž neuvádí přesný den, proto přesné datum zůstává podloženo archivem Zóny A.
+- Profil venue `v000060K` již obsahuje akademickou historii klubu a vysvětlení, že Křenová byla pořadatelem jiné akce v Tuřanech, nikoli nutně jejím místem.
+
+Zdroj:
+https://www.punk.cz/index.asp?menu=3&record=9896
