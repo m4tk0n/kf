@@ -38,7 +38,7 @@
       "url": "https://zphmusic.sk/articles/reports/pekny-skaredy-extip",
       "accessed_at": "2026-12-14",
       "type": "concert_report",
-      "notes": "Report z 20. 12. 2017 potvrzuje odehraný koncert Extipu a Cliftons v Collosseu v Košicích 16. 12. 2017."
+      "notes": "Report z 20. 12. 2017 potvrzuje, že se koncert Extipu a Cliftons v Collosseu v Košicích dne 16. 12. 2017 uskutečnil."
     }
   ],
   "date_claims": [
@@ -47,9 +47,10 @@
       "precision": "day",
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ],
-      "notes": "Předkoncertní oznámení turné uvádí Extip a hosty b000312C dne 2017-12-16 v místě v000105C. Uskutečnění potvrzuje také následný koncertní report."
+      "notes": "Line-up: Extip a Cliftons. Následný report ZPH Music z 20. 12. 2017 potvrzuje uskutečnění koncertu Extipu s Cliftons v Collosseu v Košicích 16. 12. 2017."
     }
   ],
   "field_verification": {
@@ -130,14 +131,16 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims/0": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims/0/date": {
@@ -158,14 +161,16 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/date_claims/0/notes": {
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S3"
       ]
     },
     "/band_ids/0": {
