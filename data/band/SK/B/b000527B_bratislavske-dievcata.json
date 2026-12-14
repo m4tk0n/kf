@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Bratislavská punkrocková kapela založená 8. 3. 2016 po odchodu Lumpa-Čupeho ze Zóny A. Podle oficiálního webu hraje punk rock inspirovaný obdobím 1975–1977. Uvedená sestava: Lump-Čupe (basa; ex-Krach, ex-Lord Alex, ex-Zóna A), Roman K (kytara a zpěv; Lord Alex, ex-Heretix) a Mikko (bicí; ex-Barbus, ex-Lord Alex, ex-Zóna A, ex-Heretix). Web uvádí tři alba vydaná v letech 2017, 2020 a 2023, jejich přesné názvy však v textovém obsahu stránky nejsou uvedeny. Jde o současnou kapelu, nikoli o historickou formaci z první poloviny 80. let. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024.",
+  "description": "Bratislavská punkrocková kapela založená 8. 3. 2016 po odchodu Lumpa-Čupeho ze Zóny A. Podle oficiálního webu hraje punk rock inspirovaný obdobím 1975–1977. Uvedená sestava: Lump-Čupe (basa; ex-Krach, ex-Lord Alex, ex-Zóna A), Roman K (kytara a zpěv; Lord Alex, ex-Heretix) a Mikko (bicí; ex-Barbus, ex-Lord Alex, ex-Zóna A, ex-Heretix). Web uvádí tři alba vydaná v letech 2017, 2020 a 2023, jejich přesné názvy však v textovém obsahu stránky nejsou uvedeny. Jde o současnou kapelu, nikoli o historickou formaci z první poloviny 80. let. Vystoupil(a) na Slánském festivalu Valník 2024 ve dnech 16.–17. 8. 2024. Bratislavské Dievčatá vystoupily jako hosté Extipu v Klubu 007 Strahov v Praze 1. 12. 2017. Oznámení turné uvádí také další plánované společné zastávky, jejich uskutečnění však musí být ověřeno samostatně.",
   "rok-od": 2016,
   "rok-do": null,
   "prvni koncert": null,
@@ -37,6 +37,33 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_reference",
       "notes": "Archiv festivalu potvrzuje účast Bratislavské dievčatá na Valníku ve Slaném 16.–17. 8. 2024."
+    },
+    {
+      "id": "S4",
+      "title": "History – Klub 007 Strahov",
+      "publisher": "Ladrogang",
+      "url": "https://ladrogang.cz/history/",
+      "accessed_at": "2026-12-14",
+      "type": "venue_concert_history",
+      "notes": "Retrospektivní historie pořadatele uvádí Bratislavské Dievčatá jako hosty Extipu v Klubu 007 Strahov 1. 12. 2017."
+    },
+    {
+      "id": "S5",
+      "title": "EXTIP (sk) 1.12.2017 – Klub 007 Strahov",
+      "publisher": "Fobia Zine",
+      "url": "https://www.fobiazine.net/news_detail/14031/extip-sk-1-12-2017-gbh-uk-14-12-2017-klub-007-strahov",
+      "accessed_at": "2026-12-14",
+      "type": "concert_announcement",
+      "notes": "Předkoncertní oznámení uvádí Bratislavské Dievčatá jako special guest Extipu 1. 12. 2017."
+    },
+    {
+      "id": "S6",
+      "title": "Extip – Pekný, škaredý deň Tour 2017",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=20343",
+      "accessed_at": "2026-12-14",
+      "type": "concert_announcement",
+      "notes": "Turné oznámení uvádí Bratislavské Dievčatá jako support na zastávkách 23. 9., 10. 11., 11. 11., 1. 12. a 2. 12. 2017; plánované zastávky nejsou samy o sobě potvrzením konání."
     }
   ],
   "field_verification": {
@@ -94,7 +121,10 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/rok-od": {
@@ -129,7 +159,10 @@
       "verified": true,
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     "/sources/0/id": {
@@ -207,6 +240,102 @@
       "source_ids": [
         "S2"
       ]
+    },
+    "/sources/2": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/2/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
