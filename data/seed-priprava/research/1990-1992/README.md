@@ -310,3 +310,59 @@ Venue Divadelní klub má samostatný profil v000292D, adresa Vrchlického 53, P
 - Město Polička – Jitřenka, prosinec 2012: https://policka.org/jitrenka/Jitrenka-2012-12.pdf#page=9
 - Východní-Čechy.info – Divadelní klub Polička: https://www.vychodni-cechy.info/policka/9_1202_divadelni-klub/
 
+
+
+
+### Extip – Pekný, škaredý deň Tour 2017 a TOHC Fest 2018 (doplnění 14. 12. 2026)
+
+#### Pekný, škaredý deň Tour 2017 – deset zastávek
+
+Tisková zpráva zveřejněná Punk.cz 20. 9. 2017 a článek Hudba.sk z 19. 9. 2017 (informace od manažera Extipu Romana Fecka) uvádějí deset plánovaných koncertů turné. Jednotlivé eventy byly založeny v katalogu s původními ID a line-upy hostů:
+
+1. 22. 9. 2017 – Žilina, Klub Kolečko: Extip, Disident, PPL – Priatelia Padajúceho Lístia. Event e000712Z; venue v000293K; PPL b001327P; Disident b000359D. PUNKGEN archiv potvrzuje datum, místo a všechny tři kapely.
+2. 23. 9. 2017 – Trnava, City Club: Extip, Bratislavské Dievčatá. Event e000713T; venue v000294C; kapela b000527B.
+3. 30. 9. 2017 – Trenčín, Klub Lúč: Extip, Bratia Hrčkovci. Event e000714T; venue v000097K; projekt Bratia Hrčkovci b001328B. Klub Lúč má doplněnou adresu Kniežaťa Pribinu 3.
+4. 7. 10. 2017 – Bratislava, Randal Club: Extip, Lord Alex. Event e000715B; venue v000089R; Lord Alex b000045L.
+5. 10. 11. 2017 – Poprad, Rock Fabric: Extip, Bratislavské Dievčatá. Event e000716P; venue v000295R. Místní noviny Poprad z 8. 11. 2017 koncert předem oznamují a potvrzují hostující kapelu.
+6. 11. 11. 2017 – Nitra, Nová Pekáreň: Extip, Bratislavské Dievčatá. Event e000717N; venue v000296N, Rázusova 2.
+7. 1. 12. 2017 – Praha, Klub 007 Strahov: Extip, Bratislavské Dievčatá. Event e000718P; venue v000006K, Chaloupeckého 1903/6. Fobia Zine a historie klubu potvrzují konkrétní koncert.
+8. 2. 12. 2017 – Brno, Eleven Club: Extip, Bratislavské Dievčatá. Event e000719B; venue v000188E, Dominikánská 347/11. Klub ukončil provoz v únoru 2022.
+9. 15. 12. 2017 – Banská Bystrica, Klub 77: Extip, JB, Chudáci. Event e000720B; venue v000297K, Horná 54; Chudáci b001329C, JB b001330J. Místní článek BBonline z 14. 12. 2017 výslovně uvádí všechny tři kapely. JB je vedeno jako samostatný pracovní profil podle dobového názvu; případná totožnost s pozdějším označením JB – Kings of Dirty Rock'n'roll není potvrzena a není sloučena.
+10. 16. 12. 2017 – Košice, Collosseum Club: Extip, Cliftons. Event e000721K; venue v000105C, hlavní vchod Dominikánske námestie 35; Cliftons b000312C. Report ZPH Music z 20. 12. 2017 potvrzuje, že se závěrečný koncert uskutečnil.
+
+**Rozlišení síly pramenů:** Punk.cz a Hudba.sk jsou předkoncertní oznámení turné, nikoli důkaz uskutečnění každé jednotlivé zastávky. U Popradu je navíc lokální předkoncertní zpráva, u Banské Bystrice lokální program a u Košic následný report. U ostatních zastávek se nadále hledají nezávislé post-event reporty, fotografie, plakáty a archivní záznamy. V katalogu jsou proto zachovány typy pramenů a nelze z pouhého oznámení vyvozovat, že koncert určitě proběhl.
+
+#### Profily a místa doplněné v souvislosti s turné 2017
+
+- PPL – Priatelia padajúceho Lístia: nový profil b001327P, Bandzone uvádí punk-rock'n'roll a Žilinu.
+- Bratia Hrčkovci: nový profil b001328B, samostatný akustický projekt bratrů Jána a Jakuba Hrčkových. Nesmí se zaměnit s pozdějším Parketovým Levem, který vznikl na jeho základech.
+- Chudáci: nový profil b001329C, Banská Bystrica, působení s přestávkami od roku 2010 podle Bandcampu.
+- JB: nový pracovní profil b001330J pro doložený název JB z Banské Bystrice. Zdroje z let 2015 a 2018 užívají plnější označení JB – Kings of Dirty Rock'n'roll, ale spojení s JB z roku 2017 není zatím prokázáno.
+- Nové venue profily: Klub Kolečko v000293K, City Club Trnava v000294C, Rock Fabric v000295R, Nová Pekáreň v000296N a Klub 77 v000297K.
+- Aktualizované existující venue profily: Klub Lúč v000097K (adresa Kniežaťa Pribinu 3), Eleven Club v000188E (Dominikánská 347/11), Collosseum v000105C (hlavní vchod Dominikánske námestie 35) a Randal Club v000089R.
+- Extip profil b000044E doplněn o přehled desetizastávkového turné a následný report z Košic. Lord Alex b000045L a Cliftons b000312C mají doplněny příslušné zdroje.
+
+#### TOHC Fest Music 2018 – Duchonka, malá pláž
+
+Event e000711T byl založen pro TOHC Fest Music v areálu Duchonka, malá pláž, Prašice. Bandzone uvádí termín 6.–8. 7. 2018; PUNKGEN v kalendáři uvádí 6.–7. 7. 2018. Obě tvrzení jsou zachována v date_claims. Venue je existující v000189D, jeho profil byl doplněn o zdroj Bandzone a festivalovou stopu.
+
+Bandzone uvádí 16 identifikovaných kapel: Extip, True Reason, Beautiful Bastards, Ilegality, Začiatok Konca, Head2Down, TPS CREW, Coldblooded, Marked As An Enemy, Flashback, Meresiew, Happy Cocks, Editor, Barricade, Mr.Dynaboom a From Our Hands. PUNKGEN uvádí deset kapel a za seznamem elipsu; Bandzone uvádí navíc šest dalších nejmenovaných účinkujících. Do eventu jsou zapsány pouze identifikované kapely, root pole band_ids je označeno jako neúplné a šest neznámých jmen se nedoplňuje odhadem.
+
+Nové profily vytvořené pro identifikované kapely:
+- TPS CREW b001319T – Topoľčany; datum 20. 5. 2017 u videa „Vznik“ není považováno za prokázaný rok založení kapely.
+- Coldblooded b001320C – Bánovce nad Bebravou; Bandzone uvádí vznik na konci roku 2007 a debut Noise in Your Head (2015).
+- Marked As An Enemy b001321M – profil Bandzone lokalizuje do Prahy.
+- Flashback b001322F – Hradec Králové; profil uvádí vznik v roce 2015.
+- Meresiew b001323M – Tábor; Bandzone uvádí vznik v roce 2007.
+- Happy Cocks b001324H – Nitra; Bandzone uvádí vznik v srpnu 1999.
+- Mr.Dynaboom b001325M – Žabčice; Bandzone uvádí vznik kolem roku 2000.
+- From Our Hands b001326F – Bratislava; Bandzone uvádí vznik v lednu 2007.
+
+Další zdroje:
+- Punk.cz – turné Extipu: https://www.punk.cz/index.asp?menu=3&record=20343
+- Hudba.sk – turné Extipu: https://hudba.zoznam.sk/spravy/19-09-2017-kapela-extip-na-turne-oprasi-svoj-kultovy-album-pekny-skaredy-den/
+- PUNKGEN – koncerty 2017: https://punkgen.sk/koncerty.php?year=2017
+- ZPH Music – report Košice 16. 12. 2017: https://zphmusic.sk/articles/reports/pekny-skaredy-extip
+- TOHC Fest Music 2018 – Bandzone: https://bandzone.cz/koncert/454245-2018-07-06-truereason-duchonka-mala-plaz
+- PUNKGEN – koncerty 2018: https://punkgen.sk/koncerty.php?year=2018
+- Emefka – festivalový přehled 2018: https://emefka.sk/chronologicky-zoznam-vacsich-aj-mensich-hudobnych-festivalov-na-slovensku/
