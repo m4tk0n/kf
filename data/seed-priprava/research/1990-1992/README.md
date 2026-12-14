@@ -98,3 +98,17 @@ https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/punk-hardcore/clanky
 2. Dohledat konkrétní venue pro tři dubnové koncerty Zóny A 1991.
 3. Prověřit úplné koncertní sestavy Zóny A v roce 1990 a 1991, zvláště tam, kde archiv uvádí pouze hlavní kapelu.
 4. Pokračovat ve vyhledávání koncertů dalších českých a slovenských kapel 1988–1992 mimo archiv Zóny A.
+
+
+## Zpřesnění ostravského venue – Želák / Žalák
+
+Další prověření ukázalo, že ostravský punkový klub se správně nazýval **Žalák** a nacházel se v Mariánských Horách na rohu ulic Přemyslovců a Hudební, dům č. p. 503. Historický článek Magazínu PATRIOT potvrzuje jeho rockovou a punkovou koncertní historii; Česká televize jej uvádí mezi hlavními ostravskými punkovými místy druhé poloviny 80. let.
+
+- Aktualizován profil `v000058Z`: kanonický název Žalák, adresa Přemyslovců 503 a nové historické zdroje.
+- Event `e000133K` z 10. 6. 1989 nadále zachovává v názvu a původním zdroji doslovný zápis „Želák“.
+- Vazba eventu na kanonický klub Žalák zůstává v katalogu jako pracovní identifikace, ale `field_verification /venue_id` je záměrně `false`: zatím nebyl nalezen nezávislý pramen, který by přímo spojil právě koncert Zóny A z 10. 6. 1989 s adresou Přemyslovců 503.
+
+Zdroje:
+- https://www.patriotmagazin.cz/zalak-kdysi-knajpa-ockeru-dnes-ji-drzi-marianskohorsti-patrioti-a-stamgasti
+- https://www.ceskatelevize.cz/specialy/bigbit/ceskoslovensko/punk-hardcore/clanky/195-rozdeleni-tuzemske-punkove-sceny-druha-polovina-80-let/
+- https://www.zonaa.sk/koncerty.html
