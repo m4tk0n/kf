@@ -11,7 +11,8 @@
     "b000111Z",
     "b000112S",
     "b000114V",
-    "b000115N"
+    "b000115N",
+    "b001311V"
   ],
   "tour_id": null,
   "sources": [
@@ -23,6 +24,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv Zóny A uvádí 1989-05-19, Brno – Tuřany. Hosté Zeměžluč, S.R.K., Vzor 60 a Nicota."
+    },
+    {
+      "id": "S2",
+      "title": "Report: Brno – Tuřany – květen 1989",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=10960",
+      "accessed_at": "2026-12-14",
+      "type": "contemporary_concert_report",
+      "notes": "Dobová reportáž uvádí Nicotu, Velký Problém, Vzor 60, S.R.K., Zónu A a Zeměžluč. Shoda města, měsíce a ostatních účinkujících s archivním záznamem Zóny A silně ukazuje na stejnou akci; reportáž sama přesný den neuvádí."
     }
   ],
   "date_claims": [
@@ -79,7 +89,8 @@
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -144,6 +155,19 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/band_ids/5": {
+      "verified": true,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
