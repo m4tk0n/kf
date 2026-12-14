@@ -2,15 +2,15 @@
   "id": "b001330J",
   "name": "JB",
   "genres": [],
-  "country": "SK",
-  "city": "Banská Bystrica",
+  "country": null,
+  "city": null,
   "urls": {
     "web": null,
     "bandzone": null,
     "facebook": null,
     "spotify": null
   },
-  "description": "Hudební formace označovaná jako JB, doložená v Banské Bystrici nejméně v roce 2010. V prosinci 2017 je JB uvedena jako host Extipu v Klubu 77. Zdroje z let 2015 a 2018 uvádějí také plnější název JB – Kings of Dirty Rock'n'roll z Banské Bystrice; toto označení není bez dalšího přímého dokladu sjednoceno s profilem JB a zůstává otevřenou identifikační otázkou.",
+  "description": "Účinkující označený jako JB v předkoncertním oznámení Extip tour a v místním programu BBonline pro koncert v Klubu 77 v Banské Bystrici 15. 12. 2017. Profil zachycuje pouze koncertně uvedený název JB; původ kapely, členové ani přesná identita nejsou zatím doloženy. Starší zpráva z roku 2010 o místní formaci JB a pozdější zmínky o JB – Kings of Dirty Rock'n'roll z let 2015 a 2018 jsou evidovány jako možné stejnojmenné stopy, ale není prokázáno, že jde o totožnou kapelu.",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -43,7 +43,7 @@
       "url": "https://sita.sk/fanusikov-punku-potesi-festival-chochmes/",
       "accessed_at": "2026-12-14",
       "type": "news_report",
-      "notes": "Zpráva z listopadu 2010 uvádí místní formaci JB z Banské Bystrice v programu festivalu Chochmes."
+      "notes": "Zpráva z roku 2010 uvádí místní formaci JB z Banské Bystrice na festivalu Chochmes. Není prokázáno, že jde o stejnou kapelu jako JB uvedená v roce 2017."
     },
     {
       "id": "S4",
@@ -52,7 +52,7 @@
       "url": "https://bandzone.cz/lsz?at=news&np=36",
       "accessed_at": "2026-12-14",
       "type": "concert_archive",
-      "notes": "Archiv koncertů z roku 2015 uvádí JB – Kings Of Dirty Rock'n'roll ze Slovenska, Banská Bystrica. Není prokázáno, že jde o totožnou kapelu jako JB z oznámení Extip tour."
+      "notes": "Archiv koncertů z roku 2015 uvádí JB – Kings Of Dirty Rock'n'roll ze Slovenska, Banská Bystrica. Toto plnější označení není bez dalšího dokladu sjednoceno s JB z roku 2017."
     },
     {
       "id": "S5",
@@ -61,7 +61,7 @@
       "url": "https://bystrica.dnes24.sk/vianoce-su-tu-najblizsi-tyzden-vsak-v-bystrici-nemusite-presediet-len-doma-317812",
       "accessed_at": "2026-12-14",
       "type": "local_press_event_announcement",
-      "notes": "Článek z prosince 2018 uvádí JB – Kings of Dirty Rock n Roll mezi kapelami koncertu v Klubu 77. Toto plné označení není bez dalšího dokladu sjednoceno s profilem JB."
+      "notes": "Článek z prosince 2018 uvádí JB – Kings of Dirty Rock n Roll mezi kapelami koncertu v Klubu 77. Není prokázáno, že jde o stejnou kapelu jako JB uvedená v roce 2017."
     }
   ],
   "field_verification": {
@@ -82,18 +82,12 @@
       "source_ids": []
     },
     "/country": {
-      "verified": true,
-      "source_ids": [
-        "S3",
-        "S4"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/city": {
-      "verified": true,
-      "source_ids": [
-        "S3",
-        "S4"
-      ]
+      "verified": false,
+      "source_ids": []
     },
     "/urls": {
       "verified": false,
@@ -253,7 +247,9 @@
     },
     "/sources/2/notes": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S3"
+      ]
     },
     "/sources/3": {
       "verified": true,
@@ -285,7 +281,9 @@
     },
     "/sources/3/notes": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S4"
+      ]
     },
     "/sources/4": {
       "verified": true,
@@ -317,7 +315,9 @@
     },
     "/sources/4/notes": {
       "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S5"
+      ]
     }
   }
 }
