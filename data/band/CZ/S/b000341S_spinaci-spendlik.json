@@ -12,7 +12,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Punkrocková kapela z Mostu, kterou v roce 2001 založili zpěvák Filda a kytarista Zvířák po rozpadu mostecké Malomocnosti prázdnoty. Zvířák z projektu brzy odešel a vznikla samostatná kapela Spínací špendlík. Kapela prošla několika sestavami; v letech 2001–2005 se na hudbě podíleli zejména kytaristé Kari a Pepr, později hráli mimo jiné Palous, Paříž, Šípus a Mišák. Bandzone uvádí pozdější sestavu Filda (zpěv), Paříž a Mamut (kytary), Mišák (basa) a Wlasti (bicí). Filda v rozhovoru uvedl, že kapelu definitivně ukončil v roce 2015; později se uskutečnila krátká příležitostná reunionová vystoupení. Sestavy se proto vztahují k různým obdobím a nejsou zaměnitelné. Koncertní archiv Totálního nasazení dokládá další vystoupení v letech 2002–2011, mimo jiné v Mostě-Vtelně, Brně, Žatci, Trutnově, Teplicích, Havlíčkově Brodě, Skrýchově, Ústí nad Labem, Litoměřicích a Vrchlabí.",
+  "description": "Punkrocková kapela z Mostu, kterou v roce 2001 založili zpěvák Filda a kytarista Zvířák po rozpadu mostecké Malomocnosti prázdnoty. Zvířák z projektu brzy odešel a vznikla samostatná kapela Spínací špendlík. Kapela prošla několika sestavami; v letech 2001–2005 se na hudbě podíleli zejména kytaristé Kari a Pepr, později hráli mimo jiné Palous, Paříž, Šípus a Mišák. Bandzone uvádí pozdější sestavu Filda (zpěv), Paříž a Mamut (kytary), Mišák (basa) a Wlasti (bicí). Filda v rozhovoru uvedl, že kapelu definitivně ukončil v roce 2015; později se uskutečnila krátká příležitostná reunionová vystoupení. Sestavy se proto vztahují k různým obdobím a nejsou zaměnitelné. Koncertní archiv Totálního nasazení dokládá další vystoupení v letech 2002–2011, mimo jiné v Mostě-Vtelně, Brně, Žatci, Trutnově, Teplicích, Havlíčkově Brodě, Skrýchově, Ústí nad Labem, Litoměřicích a Vrchlabí. Dobový program Hasiacího prístroje uvádí Spínací špendlík mezi účinkujícími Barvy léta Open Air na pražském Džbánu 21. 5. 2010; samostatný post-event report potvrzující vystoupení nebyl nalezen.",
   "rok-od": 2001,
   "rok-do": 2015,
   "prvni koncert": null,
@@ -167,6 +167,15 @@
       "accessed_at": "2026-12-12",
       "type": "band_concert_archive",
       "notes": "Archiv Výstrahy uvádí 5. 10. 2013 v Novém Meste nad Váhom na Happy Punk kapely Karpina, Barb Wire Dolls, Spínací špendlík, Ilegality, Barbar Punk, Nekultura, The Wilderness a Analical destroy."
+    },
+    {
+      "id": "S14",
+      "title": "Hasiací prístroj – koncertní program 21. 5. 2010",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=602&record=10883",
+      "accessed_at": "2026-12-14",
+      "type": "band_concert_archive",
+      "notes": "Program Barvy léta Open Air na pražském Džbánu 21. 5. 2010 uvádí Spínací špendlík mezi účinkujícími; samostatný post-event report potvrzující vystoupení nebyl nalezen."
     }
   ],
   "field_verification": {
@@ -226,7 +235,8 @@
         "S10",
         "S11",
         "S12",
-        "S13"
+        "S13",
+        "S14"
       ]
     },
     "/rok-od": {
@@ -266,7 +276,8 @@
         "S10",
         "S11",
         "S12",
-        "S13"
+        "S13",
+        "S14"
       ]
     },
     "/urls/web": {
@@ -460,6 +471,38 @@
         "S3",
         "S5"
       ]
+    },
+    "/sources/13": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/13/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
