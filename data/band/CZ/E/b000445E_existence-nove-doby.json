@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Česká punkrocková kapela z Ústí nad Orlicí. V místní koncertní scéně je doložena nejpozději od roku 2006; v letech 2008–2010 pravidelně vystupovala na klubových koncertech a festivalech v Pardubickém a Královéhradeckém kraji, později pokračovala v činnosti po celé republice. Současnou sestavu Bandzone uvádí jako Tonda (zpěv), Eláč (basa a zpěv), Tom (bicí), Tríba a Martin (kytary). Mezi nahrávky patří Továrna (2006), Pro nic, za nic, z ničeho nic (2009), Tak si užívej (2010), Good bye Fíďa (2012) a Je to v nás! (2018). Na Festu Pod Parou 2009 vystoupila v Moravské Třebové.",
+  "description": "Česká punkrocková kapela z Ústí nad Orlicí. V místní koncertní scéně je doložena nejpozději od roku 2006; v letech 2008–2010 pravidelně vystupovala na klubových koncertech a festivalech v Pardubickém a Královéhradeckém kraji, později pokračovala v činnosti po celé republice. Současnou sestavu Bandzone uvádí jako Tonda (zpěv), Eláč (basa a zpěv), Tom (bicí), Tríba a Martin (kytary). Mezi nahrávky patří Továrna (2006), Pro nic, za nic, z ničeho nic (2009), Tak si užívej (2010), Good bye Fíďa (2012) a Je to v nás! (2018). Na Festu Pod Parou 2009 vystoupila v Moravské Třebové. Koncertní archiv Existence Nové Doby uvádí účast na Extip tour v Ponorce v Pardubicích v únoru 2013; přesný den je rozporný (15. nebo 16. 2.).",
   "rok-od": null,
   "rok-do": null,
   "prvni koncert": null,
@@ -73,6 +73,15 @@
       "accessed_at": "2026-12-13",
       "type": "festival_lineup_archive",
       "notes": "Uvádí Existence Nové Doby mezi 34 účinkujícími ročníku 20.–22. 8. 2009."
+    },
+    {
+      "id": "S4",
+      "title": "Koncerty – Existence Nové Doby",
+      "publisher": "Existence Nové Doby (official band website)",
+      "url": "https://www.existencenovedoby.com/index.php?page=koncerty",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Archiv uvádí Existence Nové Doby v sestavě Rocknerolové Parby – Extip tour, Ponorka, Pardubice, s rozporným datem 15./16. 2. 2013."
     }
   ],
   "field_verification": {
@@ -149,7 +158,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -309,8 +319,41 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
+    },
+    "/sources/3": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
