@@ -351,15 +351,6 @@
       "notes": "PUNKGEN uvádí Extip v programu TOHC Fest Music na Duchonce 6.–7. 7. 2018."
     },
     {
-      "id": "S31",
-      "title": "EXTIP – PEKNÝ, ŠKAREDÝ DEŇ Tour 2017",
-      "publisher": "Punk.cz",
-      "url": "https://www.punk.cz/index.asp?menu=3&record=20343",
-      "accessed_at": "2026-12-14",
-      "type": "tour_announcement",
-      "notes": "Oznámení uvádí deset plánovaných koncertů turné v termínech 22. 9.–16. 12. 2017 včetně míst a hostů."
-    },
-    {
       "id": "S32",
       "title": "Kapela Extip na turné opráši svoj kultový album Pekný, škaredý deň",
       "publisher": "Hudba.sk",
@@ -489,7 +480,6 @@
         "S28",
         "S29",
         "S30",
-        "S31",
         "S32",
         "S33"
       ]
@@ -625,46 +615,6 @@
         "S11",
         "S13",
         "S14"
-      ]
-    },
-    "/sources": {
-      "verified": true,
-      "source_ids": [
-        "S1",
-        "S2",
-        "S3",
-        "S4",
-        "S5",
-        "S6",
-        "S7",
-        "S8",
-        "S9",
-        "S10",
-        "S11",
-        "S12",
-        "S13",
-        "S14",
-        "PI2007",
-        "PI2003_VASARNAP",
-        "S15",
-        "S16",
-        "S17",
-        "S18",
-        "S19",
-        "S20",
-        "S21",
-        "S22",
-        "S23",
-        "S24",
-        "S25",
-        "S26",
-        "S27",
-        "S28",
-        "S29",
-        "S30",
-        "S31",
-        "S32",
-        "S33"
       ]
     },
     "/diskografie/4/rok": {
@@ -1260,6 +1210,42 @@
       "verified": true,
       "source_ids": []
     },
+    "/sources/15": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/15/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/15/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/15/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/15/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/15/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/15/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/15/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/16": {
+      "verified": true,
+      "source_ids": []
+    },
     "/sources/16/id": {
       "verified": true,
       "source_ids": []
@@ -1288,7 +1274,7 @@
       "verified": true,
       "source_ids": []
     },
-    "/sources/16": {
+    "/sources/17": {
       "verified": true,
       "source_ids": []
     },
@@ -1320,7 +1306,7 @@
       "verified": true,
       "source_ids": []
     },
-    "/sources/17": {
+    "/sources/18": {
       "verified": true,
       "source_ids": []
     },
@@ -1349,10 +1335,6 @@
       "source_ids": []
     },
     "/sources/18/notes": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/18": {
       "verified": true,
       "source_ids": []
     },
@@ -1836,37 +1818,44 @@
       "verified": true,
       "source_ids": []
     },
-    "/sources/34": {
+    "/sources": {
       "verified": true,
-      "source_ids": []
-    },
-    "/sources/34/id": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/34/title": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/34/publisher": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/34/url": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/34/accessed_at": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/34/type": {
-      "verified": true,
-      "source_ids": []
-    },
-    "/sources/34/notes": {
-      "verified": true,
-      "source_ids": []
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "PI2007",
+        "PI2003_VASARNAP",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30",
+        "S32",
+        "S33"
+      ]
     }
   }
 }
