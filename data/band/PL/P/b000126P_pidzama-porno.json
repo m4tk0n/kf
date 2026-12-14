@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Polská punkrocková kapela založená v prosinci 1987 v Poznani Krzysztofem Grabowským a Andrzejem Kozakiewiczem. V roce 1989 nahrála první materiál Ulice jak stygmaty a zahrála také v Praze. V roce 1990 nahrála album Futurista a absolvovala koncertní turné po Československu; podle hudebního portálu CGM mělo 15 koncertů. Poté se skupina rozpadla a v lednu 1995 se obnovila. Oficiální archiv Zóny A používá u čtyř československých koncertů v únoru 1990 zápis „Pydžama Porno“; jde o pravopisnou variantu názvu téže polské kapely, nikoli samostatnou skupinu.",
+  "description": "Polská punkrocková kapela založená v prosinci 1987 v Poznani Krzysztofem Grabowským a Andrzejem Kozakiewiczem. V roce 1989 nahrála první materiál Ulice jak stygmaty a zahrála také v Praze. V roce 1990 nahrála album Futurista a absolvovala koncertní turné po Československu; podle hudebního portálu CGM mělo 15 koncertů. Poté se skupina rozpadla a v lednu 1995 se obnovila. Oficiální archiv Zóny A používá u čtyř československých koncertů v únoru 1990 zápis „Pydžama Porno“; jde o pravopisnou variantu názvu téže polské kapely, nikoli samostatnou skupinu. Oficiální archiv Zóny A uvádí Pidżama Porno (v dobovém zápisu Pydžama Porno) na turné v únoru 1990: Brno-Tuřany 20. 2., Žďár nad Sázavou 22. 2., Trnava 23. 2. a Bratislava 24. 2. 1990.",
   "rok-od": 1987,
   "rok-do": null,
   "prvni koncert": null,
@@ -56,6 +56,15 @@
       "accessed_at": "2026-12-14",
       "type": "music_press_article",
       "notes": "Uvádí, že v roce 1990 kapela absolvovala patnáctikoncertní turné po Československu a následně se rozpadla."
+    },
+    {
+      "id": "S5",
+      "title": "Zóna A – koncerty",
+      "publisher": "Zóna A (official website)",
+      "url": "https://www.zonaa.sk/koncerty.html",
+      "accessed_at": "2026-12-14",
+      "type": "official_band_concert_archive",
+      "notes": "Oficiální archiv Zóny A uvádí Pidżama Porno (v dobovém zápisu Pydžama Porno) na turné v únoru 1990: Brno-Tuřany 20. 2., Žďár nad Sázavou 22. 2., Trnava 23. 2. a Bratislava 24. 2. 1990."
     }
   ],
   "field_verification": {
@@ -120,7 +129,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/rok-od": {
@@ -156,7 +166,8 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     "/sources/0/id": {
@@ -326,6 +337,38 @@
       "source_ids": [
         "S4"
       ]
+    },
+    "/sources/4": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/4/notes": {
+      "verified": true,
+      "source_ids": []
     }
   }
 }
