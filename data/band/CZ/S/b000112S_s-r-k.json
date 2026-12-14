@@ -13,7 +13,7 @@
     "facebook": null,
     "spotify": null
   },
-  "description": "Brněnská hardcoreová skupina založená roku 1988 jako S.R.K. – Skupina Radka Kypsoně. V roce 1990 přijala název Czechcore S.R.K. V původní sestavě působili Radek Kypsoň, Karel Florián, Jiří Suchý a Jiří Krpál; později se sestava proměnila. V květnu 1989 vystoupila v Brně-Tuřanech společně s Nicotou, Vzorem 60, Zónou A a Zeměžlučí.",
+  "description": "Brněnská hardcoreová skupina založená roku 1988 jako S.R.K. – Skupina Radka Kypsoně. V roce 1990 přijala název Czechcore S.R.K. V původní sestavě působili Radek Kypsoň, Karel Florián, Jiří Suchý a Jiří Krpál; později se sestava proměnila. V květnu 1989 vystoupila v Brně-Tuřanech společně s Nicotou, Vzorem 60, Zónou A a Zeměžlučí. Na začátku dubna 1989 vystoupila v klubu Křenová společně se Zónou A, Zeměžlučí a Vzorem 60.",
   "rok-od": 1988,
   "rok-do": null,
   "prvni koncert": null,
@@ -68,6 +68,15 @@
       "accessed_at": "2026-12-09",
       "type": "fanzine",
       "notes": "Dobový fanzinový profil S.R.K. popisuje sestavu, vznik a rané koncerty."
+    },
+    {
+      "id": "S4",
+      "title": "Klub Křenová, komunistická totalita live",
+      "publisher": "Punk.cz",
+      "url": "https://www.punk.cz/index.asp?menu=3&record=9896",
+      "accessed_at": "2026-12-14",
+      "type": "contemporary_scene_report",
+      "notes": "Vzpomínková reportáž uvádí společný koncert v klubu Křenová na začátku dubna 1989 a pořadí Zóna A, Zeměžluč, S.R.K. a Vzor 60. Shoda s archivním záznamem 4. 4. 1989 silně ukazuje na stejnou akci; reportáž neuvádí přesný den."
     }
   ],
   "field_verification": {
@@ -132,7 +141,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/rok-od": {
@@ -172,7 +182,8 @@
       "source_ids": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     "/diskografie/0/rok": {
@@ -269,6 +280,48 @@
         "S1",
         "S2",
         "S3"
+      ]
+    },
+    "/sources/3/id": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/title": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/publisher": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/url": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/accessed_at": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/type": {
+      "verified": true,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    "/sources/3/notes": {
+      "verified": true,
+      "source_ids": [
+        "S4"
       ]
     }
   }
