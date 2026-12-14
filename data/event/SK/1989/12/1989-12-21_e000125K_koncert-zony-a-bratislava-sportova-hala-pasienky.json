@@ -24,6 +24,15 @@
       "accessed_at": "2026-12-08",
       "type": "official_band_concert_archive",
       "notes": "Oficiální archiv uvádí 1989-12-21, Bratislava, Športová hala Pasienky. Akce Vianoce bez násilia; hosté Vidiek, BLaS, Ex Tip, Problém 5 a Panika."
+    },
+    {
+      "id": "S2",
+      "title": "Punk and Oi! Rebellion? Music and commodification of the youth subcultures in Czechoslovakia at the turn of the 1980–90s",
+      "publisher": "Hudební věda / Academia.edu",
+      "url": "https://www.academia.edu/122621159/Punk_and_Oi_Rebellion_Music_and_commodification_of_the_youth_subcultures_in_Czechoslovakia_at_the_turn_of_the_1980_90s",
+      "accessed_at": "2026-12-14",
+      "type": "academic_study",
+      "notes": "Studie výslovně uvádí, že na akci Vianoce bez násilia v Bratislavě 21.12.1989 vystoupily Zóna A, Problém 5 a Extip. Nezávisle potvrzuje datum, akci a účast Extipu; kompletní širší lineup dokládá archiv Zóny A."
     }
   ],
   "date_claims": [
@@ -31,7 +40,8 @@
       "date": "1989-12-21",
       "precision": "day",
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ],
       "notes": "Přesné datum uvedené v oficiálním koncertním archivu Zóny A."
     }
@@ -46,19 +56,22 @@
     "/name": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_od": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/datum_do": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/country": {
@@ -70,19 +83,22 @@
     "/city": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/venue_id": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/0": {
@@ -116,7 +132,8 @@
     "/date_claims/0/source_ids": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/date_claims/0/notes": {
@@ -128,7 +145,8 @@
     "/band_ids/1": {
       "verified": true,
       "source_ids": [
-        "S1"
+        "S1",
+        "S2"
       ]
     },
     "/band_ids/2": {
@@ -153,6 +171,45 @@
       "verified": true,
       "source_ids": [
         "S1"
+      ]
+    },
+    "/sources/1/id": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/title": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/publisher": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/url": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/accessed_at": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/type": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1/notes": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources/1": {
+      "verified": true,
+      "source_ids": []
+    },
+    "/sources": {
+      "verified": true,
+      "source_ids": [
+        "S1",
+        "S2"
       ]
     }
   }
