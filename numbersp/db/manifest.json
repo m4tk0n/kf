@@ -1,0 +1,37 @@
+{
+  "format": "jsonl",
+  "encoding": "utf-8",
+  "partition": "ISO 3166-1 alpha-2 / first national digit / second national digit",
+  "max_shard_bytes": 1000000,
+  "records": 10,
+  "shards": [
+    {
+      "file": "CZ/4/1/phones-00001.jsonl",
+      "bytes": 56
+    },
+    {
+      "file": "CZ/6/0/phones-00001.jsonl",
+      "bytes": 112
+    },
+    {
+      "file": "CZ/7/2/phones-00001.jsonl",
+      "bytes": 197
+    },
+    {
+      "file": "CZ/7/3/phones-00001.jsonl",
+      "bytes": 56
+    },
+    {
+      "file": "CZ/7/7/phones-00001.jsonl",
+      "bytes": 112
+    },
+    {
+      "file": "SI/5/1/phones-00001.jsonl",
+      "bytes": 55
+    },
+    {
+      "file": "US/7/8/phones-00001.jsonl",
+      "bytes": 55
+    }
+  ]
+}
