@@ -439,5 +439,85 @@
     ],
     "first_seen": null,
     "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420703462037",
+    "country": "CZ",
+    "company": null,
+    "company_status": "unknown",
+    "reported_as": [
+      "703 462 037"
+    ],
+    "categories": [
+      "spam"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "low",
+      "summary": "Jedno negativní hlášení popisuje hovor, při němž se po zvednutí nikdo neozval."
+    },
+    "reports": [
+      {
+        "date": "2025-10-30",
+        "rating": "negative",
+        "summary": "Po zvednutí hovoru se nikdo neozýval."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/703462037",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420736534652",
+    "country": "CZ",
+    "company": null,
+    "company_status": "unknown",
+    "reported_as": [
+      "736 534 652"
+    ],
+    "categories": [
+      "spam",
+      "scam"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "high",
+      "summary": "Více hlášení označuje hovor za pokus o podvod; komentáře popisují falešné investiční a doručovací záminky. Jde o komunitní tvrzení, nikoli nezávisle potvrzený incident."
+    },
+    "reports": [
+      {
+        "date": "2026-12-09",
+        "rating": "bothersome",
+        "summary": "Hlášení pokusu o podvodný obtěžující hovor."
+      },
+      {
+        "date": "2026-12-08",
+        "rating": "negative",
+        "summary": "Hlášení podvodu s údajnou strženou etiketou na doručované zásilce."
+      },
+      {
+        "date": "2026-12-08",
+        "rating": "negative",
+        "summary": "Hlášení hovoru o údajném investičním účtu."
+      },
+      {
+        "date": "2026-12-07",
+        "rating": "negative",
+        "summary": "Hlášení podvodu s nevyzvednutým balíčkem."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/736534652",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
   }
 ]
