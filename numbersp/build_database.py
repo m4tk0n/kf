@@ -68,7 +68,13 @@ def build(root: Path, limit: int):
         safe INTEGER DEFAULT 0, neutral INTEGER DEFAULT 0,
         unknown INTEGER DEFAULT 0
     )""")
-    db.execute("""CREATE TABLE votes (\n        number TEXT, source TEXT, category TEXT,\n        PRIMARY KEY(number,source,category)\n    )""")\n    files = sorted(p for p in root.glob("*.jsonl") if p.is_file())
+    db.execute("""
+        CREATE TABLE votes (
+            number TEXT, source TEXT, category TEXT,
+            PRIMARY KEY(number, source, category)
+        )
+    """)
+    files = sorted(p for p in root.glob("*.jsonl") if p.is_file())
     for path in files:
         with path.open("r", encoding="utf-8", errors="replace") as fh:
             for line_no, line in enumerate(fh, 1):
@@ -92,9 +98,6 @@ def build(root: Path, limit: int):
                     (number, row.get("country") or "", row.get("company") or ""))
                 # Count at most one vote per number, source and category.
                 source = str(row.get("source") or path.stem)
-                db.execute("""CREATE TABLE IF NOT EXISTS votes (
-                    number TEXT, source TEXT, category TEXT,
-                    PRIMARY KEY(number,source,category))""")
                 db.execute("INSERT OR IGNORE INTO votes VALUES(?,?,?)",
                            (number, source, category))
         db.commit()
