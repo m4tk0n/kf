@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a compact, deduplicated JSONL database from per-source observations."""
 import argparse
+import hashlib
 import json
 import os
 import sqlite3
@@ -12,6 +13,8 @@ CATEGORIES = ("scam", "spam", "safe", "neutral", "unknown")
 
 
 def build(root: Path, limit: int):
+    if limit < 1:
+        raise ValueError("Shard limit must be positive")
     db_path = root / ".build.sqlite"
     if db_path.exists():
         db_path.unlink()
@@ -57,15 +60,15 @@ def build(root: Path, limit: int):
     if staging.exists():
         shutil.rmtree(staging)
     staging.mkdir(parents=True)
-    part = 1
-    size = 0
+    handles = {}
+    parts = {}
+    sizes = {}
     count = 0
     total_bytes = 0
-    fh = None
     try:
-        cursor = db.execute("""SELECT number,country,company,scam,spam,safe,neutral,unknown,sources
+        cursor = db.execute("""SELECT number,country,company,scam,spam,safe,neutral,unknown
                                FROM phones ORDER BY number""")
-        for number, country, company, scam, spam, safe, neutral, unknown, sources in cursor:
+        for number, country, company, scam, spam, safe, neutral, unknown in cursor:
             risk = scam + spam
             if risk > safe:
                 kind = "scam" if scam > spam else "spam"
@@ -82,36 +85,41 @@ def build(root: Path, limit: int):
                 record["country"] = country
             if company:
                 record["company"] = company
-            line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
-            if fh is None or (size and size + len(line) > limit):
-                if fh:
-                    fh.flush()
-                    os.fsync(fh.fileno())
-                    fh.close()
-                path = staging / f"phones-{part:05d}.jsonl"
-                fh = path.open("wb")
-                part += 1
-                size = 0
-            fh.write(line)
-            size += len(line)
+            line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\\n").encode("utf-8")
+            bucket = hashlib.sha256(number.encode("utf-8")).hexdigest()[:2]
+            if bucket not in handles or (sizes[bucket] and sizes[bucket] + len(line) > limit):
+                if bucket in handles:
+                    handles[bucket].flush()
+                    os.fsync(handles[bucket].fileno())
+                    handles[bucket].close()
+                parts[bucket] = parts.get(bucket, 0) + 1
+                directory = staging / bucket
+                directory.mkdir(exist_ok=True)
+                shard = directory / f"phones-{parts[bucket]:05d}.jsonl"
+                handles[bucket] = shard.open("wb")
+                sizes[bucket] = 0
+            handles[bucket].write(line)
+            sizes[bucket] += len(line)
             total_bytes += len(line)
             count += 1
     finally:
-        if fh:
-            fh.flush()
-            os.fsync(fh.fileno())
-            fh.close()
+        for handle in handles.values():
+            handle.flush()
+            os.fsync(handle.fileno())
+            handle.close()
         db.close()
         db_path.unlink(missing_ok=True)
 
-    shards = sorted(staging.glob("phones-*.jsonl"))
-    manifest = {"format": "jsonl", "encoding": "utf-8", "max_shard_bytes": limit,
-                "records": count, "shards": [{"file": p.name, "bytes": p.stat().st_size}
-                                             for p in shards]}
+    shards = sorted(staging.glob("[0-9a-f][0-9a-f]/phones-*.jsonl"))
+    manifest = {"format": "jsonl", "encoding": "utf-8",
+                "partition": "first two hexadecimal characters of SHA-256(number)",
+                "max_shard_bytes": limit, "records": count,
+                "shards": [{"file": p.relative_to(staging).as_posix(), "bytes": p.stat().st_size}
+                           for p in shards]}
     tmp = staging / "manifest.json.tmp"
     with tmp.open("w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+        f.write("\\n")
         f.flush()
         os.fsync(f.fileno())
     os.replace(tmp, staging / "manifest.json")
