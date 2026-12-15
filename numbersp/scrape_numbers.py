@@ -20,6 +20,7 @@ import json
 import os
 import random
 import re
+import subprocess
 import time
 from datetime import datetime, timezone
 from collections import deque
@@ -265,6 +266,15 @@ def load_done(path):
             if isinstance(r, dict) and r.get("number")}
 
 
+def commit_checkpoint(path):
+    """Publikuje právě dopsaný JSONL soubor do GitHubu."""
+    subprocess.run(["git", "add", "--", str(path)], check=True)
+    if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+        return
+    subprocess.run(["git", "commit", "-m", f"Checkpoint scraped data: {path.name}"], check=True)
+    subprocess.run(["git", "push"], check=True)
+
+
 def scrape_site(name, cfg, out_dir, max_n, delay):
     """Refreshuje staré záznamy a současně objevuje nová čísla."""
     f = Fetcher(cfg["base"], delay)
@@ -290,8 +300,10 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
     refresh_items = sorted(latest.items(), key=age_key)
     refreshed = 0
     saved = 0
+    pending = 0
 
     def fetch_and_append(url, hint, expected_number=None):
+        nonlocal pending
         html = f.get(url)
         if not html:
             return None
@@ -311,6 +323,10 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
         with path.open("a", encoding="utf-8") as fh:
             fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
             fh.flush()
+        pending += 1
+        if pending >= 25:
+            commit_checkpoint(path)
+            pending = 0
         return html, rec
 
     # Každé spuštění obnoví až max_n nejstarších známých detailů tohoto zdroje.
@@ -362,6 +378,9 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
         if saved % 25 == 0:
             print(f"[{name}] nově uloženo {saved}, fronta {len(queue)}")
 
+    if pending:
+        commit_checkpoint(path)
+        pending = 0
     print(f"[{name}] hotovo: aktualizováno {refreshed}, nově nalezeno {saved}")
 
 def lookup_site(name, cfg, out_dir, max_n, delay):
