@@ -39,16 +39,26 @@ def plain(s):
 # ---------- stažení ----------
 
 def find_csv_url(sess):
-    html = sess.get(PAGE, timeout=30).text
+    response = sess.get(PAGE, timeout=30)
+    response.raise_for_status()
+    html = response.text
     resources = re.findall(
         r'href="((?:https://data\.ctu\.gov\.cz)?/dataset/pridelena-cisla-kody/resource/[0-9a-f-]+)"', html)
     for r in dict.fromkeys(resources):
         r = urljoin(PAGE, r)
-        h = sess.get(r, timeout=30).text
+        response = sess.get(r, timeout=30)
+        response.raise_for_status()
+        h = response.text
         m = re.search(r'href="([^"]+\.csv[^"]*)"', h)
         if m:
             return urljoin(r, m.group(1))
     return None
+
+
+def validate_headers(headers, source):
+    normalized = [plain(h) for h in (headers or [])]
+    if not any("cislo" in h for h in normalized) or not any("podnikatel" in h for h in normalized):
+        raise ValueError(f"{source}: neplatná hlavička dat ČTÚ: {headers!r}")
 
 
 def read_rows_csv(raw):
@@ -58,17 +68,35 @@ def read_rows_csv(raw):
             break
         except UnicodeDecodeError:
             continue
+    else:
+        raise ValueError("ČTÚ CSV nemá podporované kódování")
+    if text.lstrip().lower().startswith(("<!doctype html", "<html")):
+        raise ValueError("ČTÚ místo CSV vrátilo HTML stránku")
     delim = ";" if text.count(";") > text.count(",") else ","
-    return list(csv.DictReader(io.StringIO(text), delimiter=delim))
+    reader = csv.DictReader(io.StringIO(text), delimiter=delim)
+    validate_headers(reader.fieldnames, "CSV")
+    rows = list(reader)
+    if not rows:
+        raise ValueError("ČTÚ CSV neobsahuje žádné datové řádky")
+    return rows
 
 
 def read_rows_xlsx(raw):
     import openpyxl  # pip install openpyxl
+    if not raw.startswith(b"PK"):
+        raise ValueError("ČTÚ místo XLSX vrátilo neplatný obsah")
     wb = openpyxl.load_workbook(io.BytesIO(raw), read_only=True, data_only=True)
     ws = wb.active
     it = ws.iter_rows(values_only=True)
-    headers = [str(h or "") for h in next(it)]
-    return [dict(zip(headers, ["" if v is None else str(v) for v in row])) for row in it]
+    try:
+        headers = [str(h or "") for h in next(it)]
+    except StopIteration:
+        raise ValueError("ČTÚ XLSX je prázdný")
+    validate_headers(headers, "XLSX")
+    rows = [dict(zip(headers, ["" if v is None else str(v) for v in row])) for row in it]
+    if not rows:
+        raise ValueError("ČTÚ XLSX neobsahuje žádné datové řádky")
+    return rows
 
 
 def get_rows(file=None):
@@ -80,9 +108,16 @@ def get_rows(file=None):
     url = find_csv_url(sess)
     if url:
         print("Stahuji CSV:", url)
-        return read_rows_csv(sess.get(url, timeout=120).content)
-    print("CSV odkaz nenalezen, stahuji XLSX:", XLSX)
-    return read_rows_xlsx(sess.get(XLSX, timeout=120).content)
+        response = sess.get(url, timeout=120)
+        response.raise_for_status()
+        try:
+            return read_rows_csv(response.content)
+        except (ValueError, UnicodeDecodeError) as exc:
+            print(f"CSV ČTÚ není použitelné ({exc}); zkouším XLSX.")
+    print("Stahuji XLSX:", XLSX)
+    response = sess.get(XLSX, timeout=120)
+    response.raise_for_status()
+    return read_rows_xlsx(response.content)
 
 
 # ---------- zpracování ----------
