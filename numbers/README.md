@@ -4,7 +4,7 @@ Databáze veřejně uživatelsky hlášených telefonních čísel, původně za
 
 ## Stav importu
 
-**Import zdrojových čísel zatím nebyl proveden.** V tomto commitu se zakládá datová struktura; prázdné soubory nejsou tvrzením, že byla získána nebo zpracována úplná databáze webu.
+**Databáze obsahuje ručně ověřené jednotlivé záznamy z veřejných detailních stránek a komunitních indexů.** Nejde o úplný import žádného zdroje; počty v `index.json` vyjadřují pouze aktuálně uložené unikátní záznamy.
 
 ## Kategorie
 
