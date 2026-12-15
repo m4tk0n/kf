@@ -28,25 +28,25 @@ SITES = {
     "kdomivolal": {
         "base": "https://www.kdomivolal.eu",
         "seeds": ["/", "/home/lastsearched", "/home/mostcommented", "/home/mostsearched"],
-        "num_re": r"^/(\\+?\\d{6,}|00\\d{6,})$",
+        "num_re": r"^/(\+?\d{6,}|00\d{6,})$",
     },
     "vyhledatcislo": {
         "base": "https://www.vyhledatcislo.cz", "seeds": ["/"],
-        "num_re": r"^/cislo/(\\+?\\d{6,})$",
+        "num_re": r"^/cislo/(\+?\d{6,})$",
     },
     "kdovolal": {
         "base": "https://kdo-volal.eu",
         "seeds": ["/", "/numbers/last", "/numbers/", "/numbers/comments"],
-        "num_re": r"^/numbers/detail/(\\+?\\d{6,})$",
+        "num_re": r"^/numbers/detail/(\+?\d{6,})$",
     },
-    "cisloinfo": {"base": "https://cislo.info", "seeds": ["/"], "num_re": r"^/(\\d{9})/?$"},
+    "cisloinfo": {"base": "https://cislo.info", "seeds": ["/"], "num_re": r"^/(\d{9})/?$"},
     "kdovolal_hledam": {
         "base": "https://kdovolal.hledam.info", "seeds": ["/"],
-        "num_re": r"^/(\\d{9})(?:-\\d+)?/?$",
+        "num_re": r"^/(\d{9})(?:-\d+)?/?$",
     },
     "muzutozvednout": {
         "base": "https://www.muzutozvednout.cz", "seeds": ["/"],
-        "num_re": r"^/telefonni-cislo/(\\d{6,})/?$",
+        "num_re": r"^/telefonni-cislo/(\d{6,})/?$",
         "lookup": "https://www.muzutozvednout.cz/telefonni-cislo/{national}",
         "lookup_country": "CZ",
     },
@@ -61,7 +61,7 @@ PREFIX_COUNTRY = {
 def normalize(raw):
     raw = raw.strip()
     plus = raw.startswith("+")
-    digits = re.sub(r"\\D", "", raw)
+    digits = re.sub(r"\D", "", raw)
     if len(digits) < 6:
         return None, None
     if digits.startswith("00"):
@@ -139,14 +139,14 @@ def repair_jsonl_tail(path):
         return
     with path.open("r+b") as fh:
         fh.seek(-1, os.SEEK_END)
-        if fh.read(1) == b"\\n":
+        if fh.read(1) == b"\n":
             return
         pos = path.stat().st_size
         while pos > 0:
             step = min(65536, pos)
             pos -= step
             fh.seek(pos)
-            idx = fh.read(step).rfind(b"\\n")
+            idx = fh.read(step).rfind(b"\n")
             if idx >= 0:
                 fh.truncate(pos + idx + 1)
                 return
@@ -183,12 +183,12 @@ def append_observation(out_dir, name, record):
     directory = out_dir / "source-data" / name / iso / first / second
     directory.mkdir(parents=True, exist_ok=True)
     shards = sorted(directory.glob("observations-*.jsonl"))
-    line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\\n").encode("utf-8")
+    line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
     target = shards[-1] if shards and shards[-1].stat().st_size + len(line) <= 1_000_000 else None
     if target is None:
         index = 1
         if shards:
-            match = re.search(r"-(\\d+)\\.jsonl$", shards[-1].name)
+            match = re.search(r"-(\d+)\.jsonl$", shards[-1].name)
             index = int(match.group(1)) + 1 if match else len(shards) + 1
         target = directory / f"observations-{index:05d}.jsonl"
     with target.open("ab") as fh:
@@ -356,12 +356,12 @@ def main():
         merge(out_dir, args.ctu)
         return
     for name in args.sites:
-        print(f"\\n=== PARSER {name}: start ===", flush=True)
+        print(f"\n=== PARSER {name}: start ===", flush=True)
         scrape_site(name, SITES[name], out_dir, args.max, args.delay)
         if args.lookup and "lookup" in SITES[name]:
             lookup_site(name, SITES[name], out_dir, args.max, args.delay)
         merge(out_dir, args.ctu)
-        print(f"=== PARSER {name}: databáze aktualizována ===\\n", flush=True)
+        print(f"=== PARSER {name}: databáze aktualizována ===\n", flush=True)
 
 
 if __name__ == "__main__":
