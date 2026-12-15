@@ -17,8 +17,8 @@ EXPLICIT_LABELS = {
 # Company extraction is intentionally limited to a standalone, explicitly
 # labelled line. A sentence or comment mentioning a company is not evidence.
 COMPANY_LINE_RE = re.compile(
-    r"^\\s*(?:firma|společnost|operátor|banka)\\s*[:\\-–]\\s*"
-    r"([A-ZÁ-Ž0-9][^\\r\\n]{1,59})\\s*$",
+    r"^\s*(?:firma|společnost|operátor|banka)\s*[:\-–]\s*"
+    r"([A-ZÁ-Ž0-9][^\r\n]{1,59})\s*$",
     re.I,
 )
 COMPANY_BAD_WORDS = {
@@ -66,7 +66,7 @@ def detail(html, label_selectors=(), hint=None):
             if candidate in EXPLICIT_LABELS:
                 label = candidate
                 break
-    text = soup.get_text("\\n", strip=True)
+    text = soup.get_text("\n", strip=True)
     category = EXPLICIT_LABELS.get(label, "unknown")
     return {"title": title, "text": text, "company": extract_company(text),
             "category": category, "category_source": "explicit_label" if label else "none"}
