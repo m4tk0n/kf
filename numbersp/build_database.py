@@ -80,7 +80,6 @@ def build(root: Path, limit: int):
                 record["country"] = country
             if company:
                 record["company"] = company
-            record["sources"] = sources.split(",") if sources else []
             line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
             if fh is None or (size and size + len(line) > limit):
                 if fh:
