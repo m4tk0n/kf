@@ -9,7 +9,7 @@ Tento soubor je pracovní registr zdrojů pro získávání a ověřování veř
 | Můžu to zvednout | https://www.muzutozvednout.cz/ | Vyhledávání čísel, firemních identifikací, komentářů a hodnocení | Zatím neověřeno, zda existuje veřejné API nebo povolený export. Neprovádět plošné stahování bez ověření podmínek. |
 | Vyhledat číslo | https://www.vyhledatcislo.cz/ | Uživatelská hlášení a komentáře; doplňkový zdroj pro křížovou kontrolu | FAQ uvádí, že API neposkytují. Komentáře vkládají uživatelé a za jejich obsah odpovídají autoři. Respektovat žádosti o odstranění a skrytí obsahu. |
 | KdoMiVolal.eu | https://www.kdomivolal.eu/ | Vyhledávání detailů čísel, komentářů, hodnocení a údajů o operátorovi | Rozlišovat identitu volající firmy od operátora/číselného rozsahu. Ověřit podmínky a limity před automatizací. |
-| Kdo-volal.eu | https://kdo-volal.eu/ | Kandidátní doplňkový zdroj pro vyhledávání a křížovou kontrolu | Přístup, provozovatele, podmínky a případné vazby na jiné databáze je třeba ověřit. Nezaměňovat s podobně pojmenovanými službami. |
+| Kdo-volal.eu | https://kdo-volal.eu/ | Komunitní databáze pro ruční vyhledání a případnou žádost o licenci/export | Podmínky zakazují automatizované stahování databáze a kopírování obsahu bez povolení. **Nescrapovat a neimportovat hromadně bez výslovného souhlasu provozovatele.** Zdroj: https://kto-vola.eu/terms-of-use (ověřit doménovou variantu a aktuální podmínky před použitím). |
 
 ## Další užitečné zdroje objevené při rešerši
 
@@ -44,3 +44,7 @@ Tento soubor je pracovní registr zdrojů pro získávání a ověřování veř
 - `numbers/` – kategoriální JSON soubory; jedno číslo může být v několika kategoriích. Při duplicitách musí být záznamy obsahově konzistentní.
 
 Indexy vytvářet až z reálně importovaných záznamů a aktualizovat je při každém importu; nesmí obsahovat domyšlená čísla.
+
+## Cíl 300 000 záznamů
+
+Projekt má cílový rozsah 300 000 unikátních čísel. Postup a datový model pro tento objem jsou popsány v [scale-plan.md](scale-plan.md). Cíle nelze dosahovat generováním čísel ani neoprávněným kopírováním komunitních databází; je nutný licencovaný export, výslovné svolení nebo API s povoleným hromadným užitím.
