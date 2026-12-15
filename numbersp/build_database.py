@@ -64,7 +64,7 @@ def build(root: Path, limit: int):
         db_path.unlink()
     db = sqlite3.connect(db_path)
     db.execute("""CREATE TABLE phones (
-        number TEXT PRIMARY KEY, country TEXT, company TEXT,
+        number TEXT PRIMARY KEY, country TEXT, company TEXT, updated_at TEXT,
         scam INTEGER DEFAULT 0, spam INTEGER DEFAULT 0,
         safe INTEGER DEFAULT 0, neutral INTEGER DEFAULT 0,
         unknown INTEGER DEFAULT 0
@@ -92,11 +92,20 @@ def build(root: Path, limit: int):
                 category = row.get("category", "unknown")
                 if category not in CATEGORIES:
                     category = "unknown"
-                db.execute("""INSERT INTO phones(number,country,company)
-                    VALUES(?,?,?) ON CONFLICT(number) DO UPDATE SET
+                db.execute("""INSERT INTO phones(number,country,company,updated_at)
+                    VALUES(?,?,?,?) ON CONFLICT(number) DO UPDATE SET
                     country=COALESCE(NULLIF(phones.country,''), excluded.country),
-                    company=COALESCE(NULLIF(phones.company,''), excluded.company)""",
-                    (number, row.get("country") or "", row.get("company") or ""))
+                    company=COALESCE(NULLIF(phones.company,''), excluded.company),
+                    updated_at=CASE
+                        WHEN excluded.updated_at IS NULL OR excluded.updated_at=''
+                            THEN phones.updated_at
+                        WHEN phones.updated_at IS NULL OR phones.updated_at=''
+                            THEN excluded.updated_at
+                        WHEN excluded.updated_at > phones.updated_at
+                            THEN excluded.updated_at
+                        ELSE phones.updated_at END""",
+                    (number, row.get("country") or "", row.get("company") or "",
+                     row.get("fetched_at") or ""))
                 # Jeden zdroj má pro číslo pouze jeden aktuální hlas.
                 # Novější snapshot přepíše starou kategorii, aby historický scam
                 # z téhož zdroje nezůstával navždy započítaný.
@@ -121,9 +130,9 @@ def build(root: Path, limit: int):
     handles, sizes, parts = {}, {}, {}
     count = total_bytes = 0
     try:
-        cursor = db.execute("""SELECT number,country,company,scam,spam,safe,neutral,unknown
+        cursor = db.execute("""SELECT number,country,company,updated_at,scam,spam,safe,neutral,unknown
                                FROM phones ORDER BY number""")
-        for number, country, company, scam, spam, safe, neutral, unknown in cursor:
+        for number, country, company, updated_at, scam, spam, safe, neutral, unknown in cursor:
             risk = scam + spam
             if risk > safe:
                 kind = "scam" if scam > spam else "spam"
@@ -140,6 +149,8 @@ def build(root: Path, limit: int):
                 record["country"] = country
             if company:
                 record["company"] = company
+            if updated_at:
+                record["updated_at"] = updated_at
             line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
             iso, first, second = partition(number, country)
             key = (iso, first, second)
