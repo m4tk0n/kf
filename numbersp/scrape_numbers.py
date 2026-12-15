@@ -362,11 +362,17 @@ def merge(out_dir, ctu_path=None):
             if not isinstance(r, dict) or not r.get("number") or not r.get("source"):
                 continue
             cur = rows.setdefault(r["number"], {
-                "number": r["number"], "country": r.get("country"), "category": "unknown",
-                "company": None, "sources": set()})
+                "number": r["number"], "country": r.get("country"), "company": None,
+                "sources": set(), "observations": 0, "spam_reports": 0,
+                "scam_reports": 0, "safe_reports": 0, "neutral_reports": 0,
+                "unknown_reports": 0})
             cur["sources"].add(r["source"])
-            if cur["category"] == "unknown" and r.get("category") != "unknown":
-                cur["category"] = r["category"]
+            cur["observations"] += 1
+            category = r.get("category", "unknown")
+            if category in ("spam", "scam", "safe", "neutral"):
+                cur[category + "_reports"] += 1
+            else:
+                cur["unknown_reports"] += 1
             cur["company"] = cur["company"] or r.get("company")
             cur["country"] = cur["country"] or r.get("country")
     # Výstupy zapisujeme do .tmp a po dokončení atomicky přejmenujeme.
@@ -375,11 +381,29 @@ def merge(out_dir, ctu_path=None):
     csv_tmp = out_dir / "all.csv.tmp"
     with csv_tmp.open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, lineterminator="\n")
-        w.writerow(["number", "country", "category", "company", "operator", "sources"])
+        w.writerow(["number", "country", "rating", "spam_score", "confidence",
+                    "observations", "spam_reports", "scam_reports", "safe_reports",
+                    "neutral_reports", "company", "operator", "sources"])
         for number in sorted(rows):
             r = rows[number]
+            risk = r["spam_reports"] + r["scam_reports"]
+            safe = r["safe_reports"]
+            classified = risk + safe
+            spam_score = round(100 * risk / classified) if classified else ""
+            if not classified:
+                rating, confidence = "unknown", "none"
+            elif risk > safe:
+                rating = "scam" if r["scam_reports"] > r["spam_reports"] else "spam"
+                confidence = "high" if classified >= 5 and len(r["sources"]) >= 2 else ("medium" if classified >= 2 else "low")
+            elif safe > risk:
+                rating = "safe"
+                confidence = "high" if classified >= 5 and len(r["sources"]) >= 2 else ("medium" if classified >= 2 else "low")
+            else:
+                rating, confidence = "mixed", "low"
             op = ctu.find(number) if ctu else ""
-            w.writerow([number, r["country"], r["category"], r["company"] or "",
+            w.writerow([number, r["country"] or "", rating, spam_score, confidence,
+                        r["observations"], r["spam_reports"], r["scam_reports"],
+                        r["safe_reports"], r["neutral_reports"], r["company"] or "",
                         op or "", ",".join(sorted(r["sources"]))])
         fh.flush()
         os.fsync(fh.fileno())
