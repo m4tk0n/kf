@@ -16,6 +16,7 @@ Použití:
 import argparse
 import csv
 import json
+import os
 import random
 import re
 import time
@@ -222,15 +223,44 @@ def parse_detail(html):
 
 # ---------- zápis ----------
 
-def load_done(path):
-    done = set()
-    if path.exists():
-        for line in path.read_text(encoding="utf-8").splitlines():
+def repair_jsonl_tail(path):
+    """Odstraní neúplný poslední řádek po přerušeném zápisu."""
+    if not path.exists() or path.stat().st_size == 0:
+        return
+    with path.open("r+b") as fh:
+        fh.seek(-1, os.SEEK_END)
+        if fh.read(1) == b"\n":
+            return
+        pos = path.stat().st_size
+        while pos > 0:
+            step = min(65536, pos)
+            pos -= step
+            fh.seek(pos)
+            idx = fh.read(step).rfind(b"\n")
+            if idx >= 0:
+                fh.truncate(pos + idx + 1)
+                return
+        fh.truncate(0)
+
+
+def iter_jsonl(path):
+    """Čte JSONL po řádcích; poškozený záznam přeskočí."""
+    if not path.exists():
+        return
+    with path.open("r", encoding="utf-8", errors="replace") as fh:
+        for lineno, line in enumerate(fh, 1):
+            if not line.strip():
+                continue
             try:
-                done.add(json.loads(line)["number"])
-            except Exception:
-                pass
-    return done
+                yield json.loads(line)
+            except (json.JSONDecodeError, TypeError):
+                print(f"[WARN] {path}:{lineno}: neplatný JSONL řádek, přeskočeno")
+
+
+def load_done(path):
+    repair_jsonl_tail(path)
+    return {r["number"] for r in iter_jsonl(path)
+            if isinstance(r, dict) and r.get("number")}
 
 
 def scrape_site(name, cfg, out_dir, max_n, delay):
@@ -341,20 +371,45 @@ def merge(out_dir, ctu_path=None):
                 cur["category"] = r["category"]
             cur["company"] = cur["company"] or r.get("company")
             cur["country"] = cur["country"] or r.get("country")
-    with (out_dir / "all.csv").open("w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh)
+    # Výstupy zapisujeme do .tmp a po dokončení atomicky přejmenujeme.
+    # Čtenář tak nikdy neuvidí napůl zapsaný all.csv nebo all.txt.
+    csv_path = out_dir / "all.csv"
+    csv_tmp = out_dir / "all.csv.tmp"
+    with csv_tmp.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh, lineterminator="\n")
         w.writerow(["number", "country", "category", "company", "operator", "sources"])
-        for r in rows.values():
-            op = ctu.find(r["number"]) if ctu else ""
-            w.writerow([r["number"], r["country"], r["category"], r["company"] or "",
+        for number in sorted(rows):
+            r = rows[number]
+            op = ctu.find(number) if ctu else ""
+            w.writerow([number, r["country"], r["category"], r["company"] or "",
                         op or "", ",".join(sorted(r["sources"]))])
-    # Jednoduchý textový seznam: jedno normalizované číslo na řádek.
-    # Soubor je vhodný pro další importy i rychlé vyhledávání.
+        fh.flush()
+        os.fsync(fh.fileno())
+    os.replace(csv_tmp, csv_path)
+
+    # TXT: UTF-8, LF, jedno unikátní E.164 číslo na řádek; zápis po řádcích.
     txt_path = out_dir / "all.txt"
-    with txt_path.open("w", encoding="utf-8") as fh:
+    txt_tmp = out_dir / "all.txt.tmp"
+    with txt_tmp.open("w", encoding="utf-8", newline="\n") as fh:
         for number in sorted(rows):
             fh.write(number + "\n")
-    print(f"Sloučeno {len(rows)} unikátních čísel do {out_dir / 'all.csv'} a {txt_path}")
+        fh.flush()
+        os.fsync(fh.fileno())
+    os.replace(txt_tmp, txt_path)
+
+    # Kontrola po zápisu probíhá streamově, bez načítání celého TXT do paměti.
+    count = 0
+    previous = None
+    with txt_path.open("r", encoding="utf-8", newline="") as fh:
+        for line in fh:
+            number = line.rstrip("\r\n")
+            if not number or not number.startswith("+") or number <= (previous or ""):
+                raise RuntimeError(f"Kontrola {txt_path} selhala na řádku {count + 1}")
+            previous = number
+            count += 1
+    if count != len(rows):
+        raise RuntimeError(f"Kontrola počtu selhala: očekáváno {len(rows)}, zapsáno {count}")
+    print(f"Sloučeno a ověřeno {count} unikátních čísel; all.txt má {txt_path.stat().st_size} B")
 
 
 def main():
