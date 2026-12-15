@@ -13,14 +13,14 @@ def parse_detail(html, hint=None):
     result = detail(html, (), hint)
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html or "", "html.parser")
-    text = soup.get_text("\\n", strip=True)
+    text = soup.get_text("\n", strip=True)
 
     # A page explicitly reporting zero ratings / "Nehodnoceno" must stay
     # unknown even if generic comment/navigation text contains verdict words.
     no_ratings = (
-        re.search(r"Počet\\s+hodnocení\\s*:\\s*0\\b", text, re.I)
-        or re.search(r"Poslední\\s+hodnocení\\s*:\\s*Nehodnoceno\\b", text, re.I)
-        or re.search(r"\\b(?:zatím\\s+)?bez\\s+hodnocení\\b", text, re.I)
+        re.search(r"Počet\s+hodnocení\s*:\s*0\b", text, re.I)
+        or re.search(r"Poslední\s+hodnocení\s*:\s*Nehodnoceno\b", text, re.I)
+        or re.search(r"\b(?:zatím\s+)?bez\s+hodnocení\b", text, re.I)
     )
     if no_ratings:
         result["category"] = "unknown"
