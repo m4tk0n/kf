@@ -75,7 +75,12 @@ def build(root: Path, limit: int):
             PRIMARY KEY(number, source)
         )
     """)
-    files = sorted(p for p in root.glob("*.jsonl") if p.is_file())
+    # Legacy root-level JSONL files remain readable; new observations are sharded
+    # by source and phone prefix to avoid unbounded monolithic files.
+    files = sorted(
+        [p for p in root.glob("*.jsonl") if p.is_file()]
+        + [p for p in (root / "source-data").glob("**/*.jsonl") if p.is_file()]
+    )
     for path in files:
         with path.open("r", encoding="utf-8", errors="replace") as fh:
             for line_no, line in enumerate(fh, 1):
