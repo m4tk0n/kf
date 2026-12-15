@@ -30,6 +30,7 @@ from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
+from parsers import get as get_parser
 
 try:
     import phonenumbers
@@ -317,6 +318,7 @@ def commit_checkpoint(paths):
 def scrape_site(name, cfg, out_dir, max_n, delay):
     """Refreshuje staré záznamy a současně objevuje nová čísla."""
     f = Fetcher(cfg["base"], delay)
+    parser = get_parser(name)
     paths = source_files(out_dir, name)
     for source_path in paths:
         repair_jsonl_tail(source_path)
@@ -353,12 +355,12 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
         e164, country = normalize(raw or "")
         if not e164:
             return None
-        title, text, company = parse_detail(html)
-        category, cat_src = classify(hint, text)
+        parsed = parser.parse_detail(html, hint)
+        text = parsed["text"]
         rec = {
-            "number": e164, "country": country, "category": category,
-            "category_source": cat_src, "company": company,
-            "source": name, "url": url, "title": title, "sample": text[:400],
+            "number": e164, "country": country, "category": parsed["category"],
+            "category_source": parsed["category_source"], "company": parsed["company"],
+            "source": name, "url": url, "title": parsed["title"], "sample": text[:400],
             "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         }
         written_path = append_observation(out_dir, name, rec)
@@ -393,7 +395,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
         if not html:
             print(f"[{name}] seed nedostupný: {url}")
             continue
-        for found_url, (num, hint) in extract_links(html, url, cfg["num_re"]).items():
+        for found_url, (num, hint) in parser.extract_links(html, url, cfg["num_re"]).items():
             if found_url not in seen:
                 seen.add(found_url)
                 queue.append(found_url)
@@ -428,6 +430,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
 def lookup_site(name, cfg, out_dir, max_n, delay):
     """Dohledá čísla nasbíraná z jiných webů na webu s URL šablonou 'lookup'."""
     f = Fetcher(cfg["base"], delay)
+    parser = get_parser(name)
     done = set()
     for source_path in source_files(out_dir, name):
         done |= load_done(source_path)
@@ -447,13 +450,13 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
         html = f.get(url)
         if not html:
             continue
-        title, text, company = parse_detail(html)
-        category, cat_src = classify(None, text)
+        parsed = parser.parse_detail(html)
+        text = parsed["text"]
         _, country = normalize(e164)
         record = {
-            "number": e164, "country": country, "category": category,
-            "category_source": cat_src, "company": company, "source": name,
-            "url": url, "title": title, "sample": text[:400],
+            "number": e164, "country": country, "category": parsed["category"],
+            "category_source": parsed["category_source"], "company": parsed["company"], "source": name,
+            "url": url, "title": parsed["title"], "sample": text[:400],
             "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         }
         pending_paths.add(append_observation(out_dir, name, record))
