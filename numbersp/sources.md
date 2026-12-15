@@ -27,11 +27,15 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 
 1. Respektovat `robots.txt`, podmínky použití, limity a odpovědi serveru. Při 403/429/503 sběr zastavit; ochrany neobcházet.
 2. Upřednostňovat oficiální otevřená data, exporty a API před procházením uživatelských stránek.
-3. U každého záznamu uchovávat původní URL, identifikátor zdroje, čas získání a typ zdroje.
-4. Komunitní hodnocení ukládat jako neověřené hlášení, nikoli jako prokázaný fakt nebo potvrzenou identitu osoby.
-5. Nesnažit se odvozovat ani zveřejňovat identitu soukromých osob z neveřejných údajů. Evidovat pouze veřejně dostupné firemní kontakty a agregované signály.
-6. Stejné číslo z více zdrojů sloučit až v agregované vrstvě; jednotlivé zdrojové záznamy zachovat odděleně.
-7. Nový zdroj označit jako aktivní až po ověření URL detailů, robots.txt, podmínek a úspěšném testu malého počtu požadavků.
+3. U každého záznamu uchovávat původní URL, identifikátor zdroje, čas získání (\`fetched_at\`) a typ zdroje.
+4. Zdrojové JSONL soubory jsou append-only historie snapshotů. Při každém běhu se obnovuje až 500 nejstarších známých detailů daného zdroje; nové zjištění se připojí, starší snapshot se nemaže.
+5. Agregace používá pouze poslední snapshot každého zdroje pro dané číslo. Nová kategorie z téhož zdroje nahrazuje jeho předchozí hlas, takže staré hodnocení nezůstává trvale započítané.
+6. Výsledný záznam v \`db/\` obsahuje \`updated_at\`, tedy nejnovější čas úspěšného ověření některým zdrojem. Neznamená to, že byly ve stejný okamžik obnoveny všechny zdroje.
+7. Komunitní hodnocení je orientační signál, nikoli důkaz podvodu nebo identity volajícího.
+8. Komunitní hodnocení ukládat jako neověřené hlášení, nikoli jako prokázaný fakt nebo potvrzenou identitu osoby.
+9. Nesnažit se odvozovat ani zveřejňovat identitu soukromých osob z neveřejných údajů. Evidovat pouze veřejně dostupné firemní kontakty a agregované signály.
+10. Stejné číslo z více zdrojů sloučit až v agregované vrstvě; jednotlivé zdrojové záznamy zachovat odděleně.
+11. Nový zdroj označit jako aktivní až po ověření URL detailů, robots.txt, podmínek a úspěšném testu malého počtu požadavků.
 
 ## Ověření
 
