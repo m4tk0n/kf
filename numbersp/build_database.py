@@ -177,7 +177,7 @@ def build(root: Path, limit: int):
             for row in reader:
                 start = (row.get("start") or "").strip()
                 end = (row.get("end") or "").strip()
-                if not (re.fullmatch(r"\\d{9}", start) and re.fullmatch(r"\\d{9}", end) and start <= end):
+                if not (re.fullmatch(r"\d{9}", start) and re.fullmatch(r"\d{9}", end) and start <= end):
                     continue
                 for prefix_num in range(int(start[:2]), int(end[:2]) + 1):
                     prefix = f"{prefix_num:02d}"
@@ -196,7 +196,7 @@ def build(root: Path, limit: int):
                         "country": "CZ"
                     }
                     with target.open("a", encoding="utf-8") as out_fh:
-                        out_fh.write(json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\\n")
+                        out_fh.write(json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n")
                     ctu_count += 1
                     ctu_files.add(target.relative_to(staging).as_posix())
 
