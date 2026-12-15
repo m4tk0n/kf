@@ -28,25 +28,25 @@ SITES = {
     "kdomivolal": {
         "base": "https://www.kdomivolal.eu",
         "seeds": ["/", "/home/lastsearched", "/home/mostcommented", "/home/mostsearched"],
-        "num_re": r"^/(\+?\d{6,}|00\d{6,})$",
+        "num_re": r"^/(\\+?\\d{6,}|00\\d{6,})$",
     },
     "vyhledatcislo": {
         "base": "https://www.vyhledatcislo.cz", "seeds": ["/"],
-        "num_re": r"^/cislo/(\+?\d{6,})$",
+        "num_re": r"^/cislo/(\\+?\\d{6,})$",
     },
     "kdovolal": {
         "base": "https://kdo-volal.eu",
         "seeds": ["/", "/numbers/last", "/numbers/", "/numbers/comments"],
-        "num_re": r"^/numbers/detail/(\+?\d{6,})$",
+        "num_re": r"^/numbers/detail/(\\+?\\d{6,})$",
     },
-    "cisloinfo": {"base": "https://cislo.info", "seeds": ["/"], "num_re": r"^/(\d{9})/?$"},
+    "cisloinfo": {"base": "https://cislo.info", "seeds": ["/"], "num_re": r"^/(\\d{9})/?$"},
     "kdovolal_hledam": {
         "base": "https://kdovolal.hledam.info", "seeds": ["/"],
-        "num_re": r"^/(\d{9})(?:-\d+)?/?$",
+        "num_re": r"^/(\\d{9})(?:-\\d+)?/?$",
     },
     "muzutozvednout": {
         "base": "https://www.muzutozvednout.cz", "seeds": ["/"],
-        "num_re": r"^/telefonni-cislo/(\d{6,})/?$",
+        "num_re": r"^/telefonni-cislo/(\\d{6,})/?$",
         "lookup": "https://www.muzutozvednout.cz/telefonni-cislo/{national}",
         "lookup_country": "CZ",
     },
@@ -56,13 +56,12 @@ PREFIX_COUNTRY = {
     "33": "FR", "34": "ES", "36": "HU", "380": "UA", "389": "MK", "30": "GR", "1": "US",
     "7": "RU", "31": "NL", "32": "BE", "41": "CH", "40": "RO", "359": "BG",
 }
-COMPANY_RE = re.compile(r"(?:firma|společnost|spol\.|operátor|banka)\s*[:\-–]\s*([A-ZÁ-Ž0-9][^\n.,;|]{2,60})", re.I)
 
 
 def normalize(raw):
     raw = raw.strip()
     plus = raw.startswith("+")
-    digits = re.sub(r"\D", "", raw)
+    digits = re.sub(r"\\D", "", raw)
     if len(digits) < 6:
         return None, None
     if digits.startswith("00"):
@@ -91,31 +90,47 @@ class Fetcher:
         self.session = requests.Session()
         self.session.headers.update({"User-Agent": UA, "Accept-Language": "cs,en;q=0.8"})
         self.rp = robotparser.RobotFileParser()
+        self.robots_status = "not_checked"
         try:
-            self.rp.set_url(base + "/robots.txt")
-            self.rp.read()
-        except Exception:
+            response = self.session.get(base + "/robots.txt", timeout=10)
+            if response.status_code == 200:
+                self.rp.set_url(base + "/robots.txt")
+                self.rp.parse(response.text.splitlines())
+                self.robots_status = "loaded"
+            else:
+                self.rp = None
+                self.robots_status = f"http_{response.status_code}"
+                print(f"[FETCH] robots.txt {self.robots_status}: {base}", flush=True)
+        except requests.RequestException as exc:
             self.rp = None
+            self.robots_status = "request_error"
+            print(f"[FETCH] robots.txt request_error ({type(exc).__name__}): {base}", flush=True)
         self.blocked = 0
 
     def get(self, url):
         if self.rp is not None and not self.rp.can_fetch(UA, url):
+            print(f"[FETCH] robots_disallowed: {url}", flush=True)
             return None
+        last_error = None
         for attempt in range(3):
             time.sleep(self.delay + random.random())
             try:
                 response = self.session.get(url, timeout=20)
-            except requests.RequestException:
+            except requests.RequestException as exc:
+                last_error = f"request_error:{type(exc).__name__}"
                 time.sleep(3 * (attempt + 1))
                 continue
             if response.status_code == 200:
                 self.blocked = 0
                 return response.text
+            last_error = f"http_{response.status_code}"
             if response.status_code in (403, 429, 503):
                 self.blocked += 1
                 time.sleep(15 * (attempt + 1))
                 continue
+            print(f"[FETCH] {last_error}: {url}", flush=True)
             return None
+        print(f"[FETCH] {last_error or 'request_failed'} after retries: {url}", flush=True)
         return None
 
 
@@ -124,14 +139,14 @@ def repair_jsonl_tail(path):
         return
     with path.open("r+b") as fh:
         fh.seek(-1, os.SEEK_END)
-        if fh.read(1) == b"\n":
+        if fh.read(1) == b"\\n":
             return
         pos = path.stat().st_size
         while pos > 0:
             step = min(65536, pos)
             pos -= step
             fh.seek(pos)
-            idx = fh.read(step).rfind(b"\n")
+            idx = fh.read(step).rfind(b"\\n")
             if idx >= 0:
                 fh.truncate(pos + idx + 1)
                 return
@@ -168,12 +183,12 @@ def append_observation(out_dir, name, record):
     directory = out_dir / "source-data" / name / iso / first / second
     directory.mkdir(parents=True, exist_ok=True)
     shards = sorted(directory.glob("observations-*.jsonl"))
-    line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+    line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\\n").encode("utf-8")
     target = shards[-1] if shards and shards[-1].stat().st_size + len(line) <= 1_000_000 else None
     if target is None:
         index = 1
         if shards:
-            match = re.search(r"-(\d+)\.jsonl$", shards[-1].name)
+            match = re.search(r"-(\\d+)\\.jsonl$", shards[-1].name)
             index = int(match.group(1)) + 1 if match else len(shards) + 1
         target = directory / f"observations-{index:05d}.jsonl"
     with target.open("ab") as fh:
@@ -248,7 +263,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
         url = cfg["base"] + seed
         html = fetcher.get(url)
         if not html:
-            print(f"[{name}] seed nedostupný: {url}")
+            print(f"[{name}] seed nedostupný: {url}", flush=True)
             continue
         for found_url, (_, hint) in parser.extract_links(html, url, cfg["num_re"]).items():
             if found_url not in seen:
@@ -260,8 +275,6 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
         url = queue.popleft()
         match = re.match(cfg["num_re"], urlparse(url).path)
         number, _ = normalize(match.group(1) if match else "")
-        # Deduplikace je v rámci zdroje. Číslo známé z jiného webu se zde
-        # stále zpracuje, aby dostalo vlastní nezávislé hodnocení tohoto zdroje.
         if not number or number in done:
             continue
         html = fetch_and_append(url, hints.get(url))
@@ -343,14 +356,12 @@ def main():
         merge(out_dir, args.ctu)
         return
     for name in args.sites:
-        print(f"\n=== PARSER {name}: start ===", flush=True)
+        print(f"\\n=== PARSER {name}: start ===", flush=True)
         scrape_site(name, SITES[name], out_dir, args.max, args.delay)
         if args.lookup and "lookup" in SITES[name]:
             lookup_site(name, SITES[name], out_dir, args.max, args.delay)
-        # Po každém parseru znovu sestav kompletní DB ze všech dosavadních zdrojů.
-        # Telefon je v DB jen jednou, ale jeho mapování sources uchová typ každého webu.
         merge(out_dir, args.ctu)
-        print(f"=== PARSER {name}: databáze aktualizována ===\n", flush=True)
+        print(f"=== PARSER {name}: databáze aktualizována ===\\n", flush=True)
 
 
 if __name__ == "__main__":
