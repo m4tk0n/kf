@@ -7,11 +7,26 @@ LABELS = {
     "nebezpečné": "scam", "obtěžující": "spam",
     "bezpečné": "safe", "užitečné": "safe", "neutrální": "neutral",
 }
+
+
 def parse_detail(html, hint=None):
     result = detail(html, (), hint)
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html or "", "html.parser")
-    text = soup.get_text("\n", strip=True)
+    text = soup.get_text("\\n", strip=True)
+
+    # A page explicitly reporting zero ratings / "Nehodnoceno" must stay
+    # unknown even if generic comment/navigation text contains verdict words.
+    no_ratings = (
+        re.search(r"Počet\\s+hodnocení\\s*:\\s*0\\b", text, re.I)
+        or re.search(r"Poslední\\s+hodnocení\\s*:\\s*Nehodnoceno\\b", text, re.I)
+        or re.search(r"\\b(?:zatím\\s+)?bez\\s+hodnocení\\b", text, re.I)
+    )
+    if no_ratings:
+        result["category"] = "unknown"
+        result["category_source"] = "no_ratings"
+        return result
+
     match = re.search(r"Komentáře k číslu.*?(?=Tipy na články|Další čísla|Menu|$)", text, re.I | re.S)
     if match:
         votes = Counter()
@@ -28,5 +43,7 @@ def parse_detail(html, hint=None):
                 result["category"] = "unknown"
                 result["category_source"] = "comment_verdict_tie"
     return result
+
+
 def extract_links(html, page_url, num_re):
     return links(html, page_url, num_re)
