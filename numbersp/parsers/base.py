@@ -19,7 +19,6 @@ EXPLICIT_LABELS = {
 COMPANY_LINE_RE = re.compile(
     r"^\s*(?:firma|společnost|operátor|banka)\s*[:\-–]\s*"
     r"([A-ZÁ-Ž0-9][^\r\n]{1,59})\s*$",
-    re.I,
 )
 COMPANY_BAD_WORDS = {
     "máte", "máš", "založen", "založený", "účet", "finanční",
