@@ -61,7 +61,7 @@ jobs:
           previous = None
           with p.open("r", encoding="utf-8") as f:
               for line in f:
-                  number = line.rstrip("\\r\\n")
+                  number = line.rstrip("\r\n")
                   if not number.startswith("+") or number <= (previous or ""):
                       raise SystemExit(f"Neplatný/nesetříděný řádek {count + 1}")
                   previous = number
