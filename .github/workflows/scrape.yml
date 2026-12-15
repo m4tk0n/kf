@@ -29,7 +29,7 @@ jobs:
 
       - run: pip install requests beautifulsoup4 phonenumbers openpyxl
       - name: Syntax check
-        run: python -m py_compile numbersp/scrape_numbers.py numbersp/ctu_download.py
+        run: python -m py_compile numbersp/scrape_numbers.py numbersp/ctu_download.py numbersp/build_database.py
 
       # Navázání: stáhne data z minulého běhu do numbersp/
       - name: Obnovit předchozí výsledky
@@ -51,31 +51,36 @@ jobs:
             --delay "${{ inputs.delay }}" \
             ${{ inputs.sites != '' && format('--sites {0}', inputs.sites) || '' }}
 
-      # Před commitem ověříme velký TXT export streamově.
-      - name: Ověřit a uložit čísla do GitHubu
+      - name: Ověřit a uložit databázi do GitHubu
         if: success()
         run: |
-          test -s numbersp/all.txt
+          test -s numbersp/db/manifest.json
           python - <<'PY'
+          import json
           from pathlib import Path
-          p = Path("numbersp/all.txt")
-          count = 0
-          previous = None
-          with p.open("r", encoding="utf-8") as f:
-              for line in f:
-                  number = line.rstrip("\r\n")
-                  if not number.startswith("+") or number <= (previous or ""):
-                      raise SystemExit(f"Neplatný/nesetříděný řádek {count + 1}")
-                  previous = number
-                  count += 1
-          print(f"Kontrola OK: {count} čísel, {p.stat().st_size} bajtů")
+          root = Path("numbersp/db")
+          manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+          total = 0
+          for shard in manifest["shards"]:
+              path = root / shard["file"]
+              if path.stat().st_size > manifest["max_shard_bytes"]:
+                  raise SystemExit(f"Soubor překračuje limit: {path}")
+              with path.open(encoding="utf-8") as f:
+                  for line_no, line in enumerate(f, 1):
+                      row = json.loads(line)
+                      if not row.get("number", "").startswith("+"):
+                          raise SystemExit(f"Neplatné číslo: {path}:{line_no}")
+                      total += 1
+          if total != manifest["records"]:
+              raise SystemExit(f"Nesouhlasí počet: {total} != {manifest['records']}")
+          print(f"Kontrola OK: {total} čísel v {len(manifest['shards'])} souborech")
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- numbersp/*.jsonl numbersp/all.csv numbersp/all.txt
+          git add -A -- numbersp/*.jsonl numbersp/db numbersp/ctu_ranges.csv
           git diff --cached --check
           if ! git diff --cached --quiet; then
-            git commit -m "Update phone number dataset"
+            git commit -m "Update phone number database"
             git push
           else
             echo "Žádná nová data k uložení."
