@@ -116,6 +116,10 @@ class Fetcher:
             time.sleep(self.delay + random.random())
             try:
                 response = self.session.get(url, timeout=20)
+            except requests.Timeout:
+                last_error = "timeout"
+                time.sleep(3 * (attempt + 1))
+                continue
             except requests.RequestException as exc:
                 last_error = f"request_error:{type(exc).__name__}"
                 time.sleep(3 * (attempt + 1))
