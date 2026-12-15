@@ -17,9 +17,9 @@
 | `type` | `scam`, `spam`, `safe`, `neutral`, `mixed` nebo `unknown` |
 | `country` | ISO 3166-1 alpha-2, např. `CZ`, `SK` |
 | `company` | Název veřejně identifikované firmy, pokud je doložen |
-| `sources` | Krátké identifikátory zdrojů, které číslo uvádějí |
 
-Neznámé údaje se nevyplňují odhadem. Chybějící pole se v JSONL vynechá.
+
+Neznámé údaje se nevyplňují odhadem. Chybějící pole se v JSONL vynechá. Ve výsledné databázi jsou pouze čtyři jednoduchá pole: number, type, country a company. Zdrojové URL a důkazy zůstávají v oddělených zdrojových souborech.
 
 ## Automatický sběr a bezpečný zápis
 
