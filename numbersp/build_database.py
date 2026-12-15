@@ -133,7 +133,7 @@ def build(root: Path, limit: int):
                 record["country"] = country
             if company:
                 record["company"] = company
-            line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\\n").encode("utf-8")
+            line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
             iso, first, second = partition(number, country)
             key = (iso, first, second)
             if key not in handles or (sizes[key] and sizes[key] + len(line) > limit):
@@ -170,7 +170,7 @@ def build(root: Path, limit: int):
     tmp = staging / "manifest.json.tmp"
     with tmp.open("w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
-        f.write("\\n")
+        f.write("\n")
         f.flush()
         os.fsync(f.fileno())
     os.replace(tmp, staging / "manifest.json")
