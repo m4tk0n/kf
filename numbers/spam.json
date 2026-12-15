@@ -1,1 +1,39 @@
-[]
+[
+  {
+    "phone": "+420226211600",
+    "country": "CZ",
+    "company": null,
+    "company_status": "unknown",
+    "reported_as": [
+      "226 211 600"
+    ],
+    "categories": [
+      "spam"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "medium",
+      "summary": "Dvě negativní hlášení popisují automatizovaný obtěžující hovor s naléhavou zprávou o vypadávání vlasů."
+    },
+    "reports": [
+      {
+        "date": "2026-12-14",
+        "rating": "negative",
+        "summary": "Obtěžující automat s naléhavou zprávou o vypadávání vlasů."
+      },
+      {
+        "date": "2026-12-11",
+        "rating": "negative",
+        "summary": "Automatická zpráva a prozvánění."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/226211600",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  }
+]
