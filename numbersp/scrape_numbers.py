@@ -358,16 +358,14 @@ def merge(out_dir, ctu_path=None):
             print("ČTÚ tabulku se nepodařilo načíst:", e)
     rows = {}
     for p in sorted(out_dir.glob("*.jsonl")):
-        for line in p.read_text(encoding="utf-8").splitlines():
-            try:
-                r = json.loads(line)
-            except Exception:
+        for r in iter_jsonl(p):
+            if not isinstance(r, dict) or not r.get("number") or not r.get("source"):
                 continue
             cur = rows.setdefault(r["number"], {
-                "number": r["number"], "country": r["country"], "category": "unknown",
+                "number": r["number"], "country": r.get("country"), "category": "unknown",
                 "company": None, "sources": set()})
             cur["sources"].add(r["source"])
-            if cur["category"] == "unknown" and r["category"] != "unknown":
+            if cur["category"] == "unknown" and r.get("category") != "unknown":
                 cur["category"] = r["category"]
             cur["company"] = cur["company"] or r.get("company")
             cur["country"] = cur["country"] or r.get("country")
