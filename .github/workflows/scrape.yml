@@ -49,13 +49,29 @@ jobs:
             --delay "${{ inputs.delay }}" \
             ${{ inputs.sites != '' && format('--sites {0}', inputs.sites) || '' }}
 
-      # Trvalé uložení textových dat přímo do repozitáře.
-      - name: Uložit čísla do GitHubu
+      # Před commitem ověříme velký TXT export streamově.
+      - name: Ověřit a uložit čísla do GitHubu
         if: success()
         run: |
+          test -s numbersp/all.txt
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("numbersp/all.txt")
+          count = 0
+          previous = None
+          with p.open("r", encoding="utf-8") as f:
+              for line in f:
+                  number = line.rstrip("\\r\\n")
+                  if not number.startswith("+") or number <= (previous or ""):
+                      raise SystemExit(f"Neplatný/nesetříděný řádek {count + 1}")
+                  previous = number
+                  count += 1
+          print(f"Kontrola OK: {count} čísel, {p.stat().st_size} bajtů")
+          PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add numbersp/*.jsonl numbersp/all.csv numbersp/all.txt
+          git add -- numbersp/*.jsonl numbersp/all.csv numbersp/all.txt
+          git diff --cached --check
           if ! git diff --cached --quiet; then
             git commit -m "Update phone number dataset"
             git push
