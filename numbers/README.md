@@ -24,7 +24,7 @@ Jedno číslo může mít více štítků. Kategorie jsou pracovní klasifikace,
 
 ## Struktura záznamu
 
-Každá položka obsahuje normalizované telefonní číslo, zeměpisný kontext, štítky, souhrn uživatelských hlášení, důvěryhodnost klasifikace a zdroje. Telefonní čísla se ukládají jako řetězce, nikdy jako čísla.
+Každá položka obsahuje normalizované telefonní číslo, kód země volacího čísla, případný název firmy/operátora, původ tohoto přiřazení, štítky, souhrn uživatelských hlášení, důvěryhodnost klasifikace a zdroje. `company_status` rozlišuje `directory_label` (označení operátora uvedené v detailu čísla), `user_reported` (firmu uvedl komentující uživatel), `verified` (nezávisle ověřeno) a `unknown`. Označení operátora nesmí být zaměňováno za identitu skutečného volajícího. Telefonní čísla se ukládají jako řetězce, nikdy jako čísla.
 
 Přesné osobní identifikační údaje volajících se nezaznamenávají. Uživatelské komentáře se mají ukládat jen v rozsahu nezbytném pro doložení klasifikace; přednost má stručné shrnutí.
 
@@ -49,6 +49,8 @@ Každý kategoriální soubor je JSON pole záznamů. Záznam může být např�
 {
   "phone": "+420123456789",
   "country": "CZ",
+  "company": null,
+  "company_status": "unknown",
   "reported_as": ["123 456 789"],
   "categories": ["spam", "telemarketing"],
   "classification": {
