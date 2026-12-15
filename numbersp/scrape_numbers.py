@@ -4,7 +4,7 @@ Sběr telefonních čísel z testovacích zdrojů do adresáře numbersp/.
 
 Výstup:
   numbersp/<web>.jsonl   jeden řádek = jedno číslo (průběžně se dopisuje, skript umí navázat)
-  numbersp/db/phones-*.jsonl  deduplikovaná databáze, jeden telefon na řádek, max. 1 MB na soubor
+  numbersp/db/ISO2/první_číslice/druhá_číslice/phones-*.jsonl  deduplikovaná databáze
   numbersp/db/manifest.json   index souborů a počtu záznamů
 
 Použití:
