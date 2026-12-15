@@ -28,6 +28,8 @@ jobs:
           python-version: "3.12"
 
       - run: pip install requests beautifulsoup4 phonenumbers openpyxl
+      - name: Syntax check
+        run: python -m py_compile numbersp/scrape_numbers.py numbersp/ctu_download.py
 
       # Navázání: stáhne data z minulého běhu do numbersp/
       - name: Obnovit předchozí výsledky
