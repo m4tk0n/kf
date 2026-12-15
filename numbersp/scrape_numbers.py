@@ -329,6 +329,8 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
     # Objevování nových čísel z veřejných přehledů a odkazů.
     queue, seen, hints = deque(), set(), {}
     for seed in cfg["seeds"]:
+        if f.blocked >= 3:
+            break
         url = cfg["base"] + seed
         html = f.get(url)
         if not html:
