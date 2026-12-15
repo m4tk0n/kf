@@ -34,7 +34,7 @@ jobs:
 
       - run: pip install requests beautifulsoup4 phonenumbers openpyxl
       - name: Syntax check
-        run: python -m py_compile numbersp/scrape_numbers.py numbersp/ctu_download.py numbersp/build_database.py
+        run: python -m py_compile numbersp/scrape_numbers.py numbersp/ctu_download.py numbersp/build_database.py numbersp/parsers/*.py
 
       - name: ČTÚ rozsahy
         run: |
