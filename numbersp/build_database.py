@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a compact, deduplicated JSONL database partitioned by country and phone prefix."""
 import argparse
+import csv
 import json
 import os
 import re
@@ -162,11 +163,50 @@ def build(root: Path, limit: int):
         db.close()
         db_path.unlink(missing_ok=True)
 
+    # Keep CTU allocation ranges beside phone records in separate files.
+    # Split ranges at every two-digit national-prefix boundary for correct lookup.
+    ctu_count = 0
+    ctu_files = set()
+    ctu_path = root / "ctu_ranges.csv"
+    if ctu_path.is_file():
+        with ctu_path.open("r", encoding="utf-8-sig", newline="") as fh:
+            reader = csv.DictReader(fh)
+            required = {"start", "end", "operator", "valid_from", "valid_to"}
+            if not reader.fieldnames or not required.issubset(reader.fieldnames):
+                raise ValueError(f"Invalid CTU range CSV headers: {reader.fieldnames}")
+            for row in reader:
+                start = (row.get("start") or "").strip()
+                end = (row.get("end") or "").strip()
+                if not (re.fullmatch(r"\\d{9}", start) and re.fullmatch(r"\\d{9}", end) and start <= end):
+                    continue
+                for prefix_num in range(int(start[:2]), int(end[:2]) + 1):
+                    prefix = f"{prefix_num:02d}"
+                    seg_start = max(start, prefix + "0000000")
+                    seg_end = min(end, prefix + "9999999")
+                    if seg_start > seg_end:
+                        continue
+                    directory = staging / "CZ" / prefix[0] / prefix[1]
+                    directory.mkdir(parents=True, exist_ok=True)
+                    target = directory / "ctu-ranges.jsonl"
+                    record = {
+                        "start": seg_start, "end": seg_end,
+                        "operator": (row.get("operator") or "").strip(),
+                        "valid_from": (row.get("valid_from") or "").strip(),
+                        "valid_to": (row.get("valid_to") or "").strip(),
+                        "country": "CZ"
+                    }
+                    with target.open("a", encoding="utf-8") as out_fh:
+                        out_fh.write(json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\\n")
+                    ctu_count += 1
+                    ctu_files.add(target.relative_to(staging).as_posix())
+
     shards = sorted(staging.glob("[A-Z]*/[0-9]/[0-9]/phones-*.jsonl"))
     manifest = {
         "format": "jsonl", "encoding": "utf-8",
         "partition": "ISO 3166-1 alpha-2 / first national digit / second national digit",
         "max_shard_bytes": limit, "records": count,
+        "ctu_range_segments": ctu_count,
+        "ctu_files": sorted(ctu_files),
         "shards": [{"file": p.relative_to(staging).as_posix(), "bytes": p.stat().st_size}
                    for p in shards],
     }
