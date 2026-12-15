@@ -1,38 +1,51 @@
-# Datová sada telefonních čísel
+# Databáze telefonních čísel
 
-## Formát `all.txt`
+## Struktura databáze
 
-- UTF-8 bez BOM, konce řádků LF.
-- Jedno normalizované číslo ve formátu E.164 na řádek (např. `+420...`).
-- Bez hlavičky, bez duplicit, lexikograficky seřazeno.
-- Soubor se vytváří dočasně jako `all.txt.tmp`, po úplném zápisu a `fsync` se atomicky přejmenuje na `all.txt`.
-- Po vytvoření se streamově kontroluje počet řádků, formát a řazení.
+- Zdrojová pozorování: `<zdroj>.jsonl` v adresáři `numbersp/`; jeden řádek = jedno pozorování ze zdroje.
+- Výsledná deduplikovaná databáze: `numbersp/db/phones-00001.jsonl`, `phones-00002.jsonl` atd.
+- Každý záznam je přesně jeden JSON objekt na jednom řádku.
+- Každý telefon se v hlavní databázi vyskytuje pouze jednou.
+- Výchozí limit jednoho datového souboru je 1 000 000 bajtů (1 MB). Soubor se uzavře před překročením limitu.
+- `numbersp/db/manifest.json` obsahuje počet záznamů, seznam souborů a jejich velikosti.
 
-## Bezpečné čtení
+## Pole záznamu
 
-U větších souborů (5 MB a více) čti po řádcích, nikoli metodou `read_text()` / `read()` do paměti:
+| Pole | Význam |
+|---|---|
+| `number` | Telefonní číslo v normalizovaném formátu E.164 |
+| `type` | `scam`, `spam`, `safe`, `neutral`, `mixed` nebo `unknown` |
+| `country` | ISO 3166-1 alpha-2, např. `CZ`, `SK` |
+| `company` | Název veřejně identifikované firmy, pokud je doložen |
+| `sources` | Krátké identifikátory zdrojů, které číslo uvádějí |
+
+Neznámé údaje se nevyplňují odhadem. Chybějící pole se v JSONL vynechá.
+
+## Automatický sběr a bezpečný zápis
+
+Workflow `.github/workflows/scrape.yml` spouští sběr ručně přes GitHub Actions. Skript respektuje robots.txt a při blokaci 403/429/503 sběr ukončuje. Zdrojová pozorování se zachovávají odděleně; databázový builder je slučuje přes dočasnou SQLite databázi, takže nemusí držet všechny záznamy v paměti.
+
+Datové soubory se vytvářejí po řádcích. Manifest se zapisuje do dočasného souboru a atomicky přejmenuje. Při čtení používej streamování po řádcích, nikoli načtení celého souboru do paměti.
+
+## Čtení
 
 ```python
+import json
 from pathlib import Path
 
-with Path("numbersp/all.txt").open("r", encoding="utf-8") as f:
-    for line in f:
-        number = line.rstrip("\r\n")
-        # zpracuj jedno číslo
+for path in sorted(Path("numbersp/db").glob("phones-*.jsonl")):
+    with path.open("r", encoding="utf-8") as fh:
+        for line in fh:
+            record = json.loads(line)
+            # zpracuj jeden telefon
 ```
 
-Při stažení z GitHubu používej raw soubor nebo `git clone`; nezobrazuj celý obsah přes GitHub Contents API ani do logů Actions. Zápis do repozitáře provádí workflow přes Git a ne přes Contents API, takže se celý 5MB soubor neposílá jako jeden obsahový požadavek.
-
-## Obnova a kontrola
-
-- Zdrojové JSONL soubory se čtou streamově.
-- Při navázání se případný neúplný poslední JSONL řádek po přerušeném zápisu odstraní; úplné řádky zůstanou zachovány.
-- `all.csv` i `all.txt` se nahrazují atomicky, takže čtenář neuvidí částečně zapsaný výstup.
-- Workflow před commitem ověřuje, že TXT existuje, je správně seřazený a má platný formát.
-- `.gitattributes` sjednocuje konce řádků na LF.
-
-Příklad stažení bez načítání přes API:
+## Spuštění lokálně
 
 ```bash
-curl -L https://raw.githubusercontent.com/m4tk0n/kf/main/numbersp/all.txt -o all.txt
-```
+pip install requests beautifulsoup4 phonenumbers openpyxl
+python numbersp/ctu_download.py
+python numbersp/scrape_numbers.py --max 500 --delay 2
+``
+
+Velikost shardů lze změnit parametrem `--max-bytes` u `build_database.py`. Výchozí limit je 1 MB.
