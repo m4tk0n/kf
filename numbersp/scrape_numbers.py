@@ -352,7 +352,7 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
 def merge(out_dir, ctu_path=None):
     """Build the compact deduplicated database in bounded JSONL shards."""
     from build_database import build
-    build(out_dir)
+    build(out_dir, 1_000_000)
 
 
 
