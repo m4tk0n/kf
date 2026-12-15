@@ -9,7 +9,7 @@ def parse_detail(html, hint=None):
     soup = BeautifulSoup(html or "", "html.parser")
     text = soup.get_text("\n", strip=True)
     # This source publishes explicit positive/neutral/negative vote totals.
-    match = re.search(r"##?\s*Hodnocení(?:\s+\d+)?(.*?)(?=Kategorie|Recenze|O čísle|Jak vzniká verdikt|$)", text, re.I | re.S)
+    match = re.search(r"Hodnocení(?:\s+\d+)?(.*?)(?=Kategorie|Recenze|O čísle|Jak vzniká verdikt|$)", text, re.I | re.S)
     if match:
         votes = Counter()
         for line in match.group(1).splitlines():
