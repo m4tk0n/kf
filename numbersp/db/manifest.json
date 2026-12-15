@@ -3,7 +3,7 @@
   "encoding": "utf-8",
   "partition": "ISO 3166-1 alpha-2 / first national digit / second national digit",
   "max_shard_bytes": 1000000,
-  "records": 1062,
+  "records": 1323,
   "ctu_range_segments": 13215,
   "ctu_files": [
     "CZ/2/1/ctu-ranges.jsonl",
@@ -49,12 +49,28 @@
   ],
   "shards": [
     {
+      "file": "AT/6/7/phones-00001.jsonl",
+      "bytes": 97
+    },
+    {
+      "file": "AT/6/8/phones-00001.jsonl",
+      "bytes": 98
+    },
+    {
       "file": "AT/7/0/phones-00001.jsonl",
       "bytes": 97
     },
     {
       "file": "BA/6/0/phones-00001.jsonl",
       "bytes": 97
+    },
+    {
+      "file": "BD/1/8/phones-00001.jsonl",
+      "bytes": 98
+    },
+    {
+      "file": "BE/8/8/phones-00001.jsonl",
+      "bytes": 95
     },
     {
       "file": "BF/5/1/phones-00001.jsonl",
@@ -77,8 +93,20 @@
       "bytes": 96
     },
     {
+      "file": "CD/8/2/phones-00001.jsonl",
+      "bytes": 97
+    },
+    {
+      "file": "CI/1/7/phones-00001.jsonl",
+      "bytes": 183
+    },
+    {
       "file": "CI/7/0/phones-00001.jsonl",
       "bytes": 98
+    },
+    {
+      "file": "CM/6/9/phones-00001.jsonl",
+      "bytes": 97
     },
     {
       "file": "CZ/1/8/phones-00001.jsonl",
@@ -90,11 +118,11 @@
     },
     {
       "file": "CZ/2/2/phones-00001.jsonl",
-      "bytes": 2692
+      "bytes": 3323
     },
     {
       "file": "CZ/2/3/phones-00001.jsonl",
-      "bytes": 946
+      "bytes": 1298
     },
     {
       "file": "CZ/2/4/phones-00001.jsonl",
@@ -102,11 +130,11 @@
     },
     {
       "file": "CZ/2/5/phones-00001.jsonl",
-      "bytes": 485
+      "bytes": 860
     },
     {
       "file": "CZ/2/6/phones-00001.jsonl",
-      "bytes": 291
+      "bytes": 388
     },
     {
       "file": "CZ/2/7/phones-00001.jsonl",
@@ -114,19 +142,19 @@
     },
     {
       "file": "CZ/2/8/phones-00001.jsonl",
-      "bytes": 485
+      "bytes": 582
     },
     {
       "file": "CZ/2/9/phones-00001.jsonl",
-      "bytes": 388
+      "bytes": 485
     },
     {
       "file": "CZ/3/1/phones-00001.jsonl",
-      "bytes": 388
+      "bytes": 680
     },
     {
       "file": "CZ/3/2/phones-00001.jsonl",
-      "bytes": 194
+      "bytes": 291
     },
     {
       "file": "CZ/3/5/phones-00001.jsonl",
@@ -134,7 +162,7 @@
     },
     {
       "file": "CZ/3/7/phones-00001.jsonl",
-      "bytes": 1528
+      "bytes": 1698
     },
     {
       "file": "CZ/3/8/phones-00001.jsonl",
@@ -142,11 +170,11 @@
     },
     {
       "file": "CZ/4/1/phones-00001.jsonl",
-      "bytes": 1152
+      "bytes": 1334
     },
     {
       "file": "CZ/4/2/phones-00001.jsonl",
-      "bytes": 97
+      "bytes": 194
     },
     {
       "file": "CZ/4/5/phones-00001.jsonl",
@@ -154,7 +182,7 @@
     },
     {
       "file": "CZ/4/6/phones-00001.jsonl",
-      "bytes": 388
+      "bytes": 485
     },
     {
       "file": "CZ/4/7/phones-00001.jsonl",
@@ -162,15 +190,15 @@
     },
     {
       "file": "CZ/4/8/phones-00001.jsonl",
-      "bytes": 779
+      "bytes": 961
     },
     {
       "file": "CZ/4/9/phones-00001.jsonl",
-      "bytes": 473
+      "bytes": 570
     },
     {
       "file": "CZ/5/1/phones-00001.jsonl",
-      "bytes": 582
+      "bytes": 679
     },
     {
       "file": "CZ/5/2/phones-00001.jsonl",
@@ -178,35 +206,35 @@
     },
     {
       "file": "CZ/5/3/phones-00001.jsonl",
-      "bytes": 486
+      "bytes": 583
     },
     {
       "file": "CZ/5/4/phones-00001.jsonl",
-      "bytes": 1067
+      "bytes": 1249
     },
     {
       "file": "CZ/5/5/phones-00001.jsonl",
-      "bytes": 776
+      "bytes": 1055
     },
     {
       "file": "CZ/5/6/phones-00001.jsonl",
-      "bytes": 97
+      "bytes": 194
     },
     {
       "file": "CZ/5/7/phones-00001.jsonl",
-      "bytes": 776
+      "bytes": 873
     },
     {
       "file": "CZ/5/8/phones-00001.jsonl",
-      "bytes": 485
+      "bytes": 582
     },
     {
       "file": "CZ/5/9/phones-00001.jsonl",
-      "bytes": 291
+      "bytes": 376
     },
     {
       "file": "CZ/6/0/phones-00001.jsonl",
-      "bytes": 20143
+      "bytes": 26341
     },
     {
       "file": "CZ/6/6/phones-00001.jsonl",
@@ -218,7 +246,7 @@
     },
     {
       "file": "CZ/7/0/phones-00001.jsonl",
-      "bytes": 3189
+      "bytes": 4426
     },
     {
       "file": "CZ/7/1/phones-00001.jsonl",
@@ -226,15 +254,15 @@
     },
     {
       "file": "CZ/7/2/phones-00001.jsonl",
-      "bytes": 15020
+      "bytes": 20587
     },
     {
       "file": "CZ/7/3/phones-00001.jsonl",
-      "bytes": 17354
+      "bytes": 23286
     },
     {
       "file": "CZ/7/4/phones-00001.jsonl",
-      "bytes": 97
+      "bytes": 194
     },
     {
       "file": "CZ/7/5/phones-00001.jsonl",
@@ -242,31 +270,35 @@
     },
     {
       "file": "CZ/7/7/phones-00001.jsonl",
-      "bytes": 19305
+      "bytes": 23817
     },
     {
       "file": "CZ/7/9/phones-00001.jsonl",
-      "bytes": 2509
+      "bytes": 3188
+    },
+    {
+      "file": "CZ/8/0/phones-00001.jsonl",
+      "bytes": 97
     },
     {
       "file": "CZ/8/4/phones-00001.jsonl",
-      "bytes": 97
+      "bytes": 194
     },
     {
       "file": "CZ/9/0/phones-00001.jsonl",
-      "bytes": 279
+      "bytes": 461
     },
     {
       "file": "CZ/9/1/phones-00001.jsonl",
-      "bytes": 97
+      "bytes": 291
     },
     {
       "file": "CZ/9/4/phones-00001.jsonl",
-      "bytes": 97
+      "bytes": 291
     },
     {
       "file": "CZ/9/5/phones-00001.jsonl",
-      "bytes": 570
+      "bytes": 1054
     },
     {
       "file": "CZ/9/6/phones-00001.jsonl",
@@ -281,6 +313,10 @@
       "bytes": 97
     },
     {
+      "file": "DE/1/5/phones-00001.jsonl",
+      "bytes": 98
+    },
+    {
       "file": "DE/1/7/phones-00001.jsonl",
       "bytes": 98
     },
@@ -293,6 +329,10 @@
       "bytes": 97
     },
     {
+      "file": "DK/1/6/phones-00001.jsonl",
+      "bytes": 97
+    },
+    {
       "file": "EG/1/0/phones-00001.jsonl",
       "bytes": 97
     },
@@ -302,7 +342,7 @@
     },
     {
       "file": "EG/6/0/phones-00001.jsonl",
-      "bytes": 96
+      "bytes": 181
     },
     {
       "file": "ES/9/6/phones-00001.jsonl",
@@ -326,7 +366,11 @@
     },
     {
       "file": "FR/7/5/phones-00001.jsonl",
-      "bytes": 96
+      "bytes": 181
+    },
+    {
+      "file": "GB/1/4/phones-00001.jsonl",
+      "bytes": 97
     },
     {
       "file": "GB/2/0/phones-00001.jsonl",
@@ -361,12 +405,16 @@
       "bytes": 96
     },
     {
+      "file": "ID/8/7/phones-00001.jsonl",
+      "bytes": 99
+    },
+    {
       "file": "IR/9/1/phones-00001.jsonl",
       "bytes": 97
     },
     {
       "file": "IT/3/1/phones-00001.jsonl",
-      "bytes": 655
+      "bytes": 837
     },
     {
       "file": "IT/3/3/phones-00001.jsonl",
@@ -401,6 +449,14 @@
       "bytes": 95
     },
     {
+      "file": "MY/5/6/phones-00001.jsonl",
+      "bytes": 95
+    },
+    {
+      "file": "MY/8/1/phones-00001.jsonl",
+      "bytes": 103
+    },
+    {
       "file": "NL/9/7/phones-00001.jsonl",
       "bytes": 98
     },
@@ -426,6 +482,10 @@
     },
     {
       "file": "PL/5/1/phones-00001.jsonl",
+      "bytes": 96
+    },
+    {
+      "file": "PL/6/9/phones-00001.jsonl",
       "bytes": 96
     },
     {
@@ -478,11 +538,11 @@
     },
     {
       "file": "SK/9/0/phones-00001.jsonl",
-      "bytes": 1334
+      "bytes": 1722
     },
     {
       "file": "SK/9/1/phones-00001.jsonl",
-      "bytes": 1055
+      "bytes": 1152
     },
     {
       "file": "SK/9/2/phones-00001.jsonl",
@@ -490,11 +550,19 @@
     },
     {
       "file": "SK/9/4/phones-00001.jsonl",
-      "bytes": 582
+      "bytes": 776
     },
     {
       "file": "SK/9/5/phones-00001.jsonl",
-      "bytes": 386
+      "bytes": 483
+    },
+    {
+      "file": "TN/9/8/phones-00001.jsonl",
+      "bytes": 95
+    },
+    {
+      "file": "TV/6/6/phones-00001.jsonl",
+      "bytes": 91
     },
     {
       "file": "UA/6/4/phones-00001.jsonl",
@@ -514,11 +582,19 @@
     },
     {
       "file": "UNKNOWN/0/4/phones-00001.jsonl",
-      "bytes": 165
+      "bytes": 331
+    },
+    {
+      "file": "UNKNOWN/0/7/phones-00001.jsonl",
+      "bytes": 83
     },
     {
       "file": "UNKNOWN/0/9/phones-00001.jsonl",
-      "bytes": 160
+      "bytes": 240
+    },
+    {
+      "file": "UNKNOWN/2/0/phones-00001.jsonl",
+      "bytes": 92
     },
     {
       "file": "UNKNOWN/4/2/phones-00001.jsonl",
@@ -531,6 +607,10 @@
     {
       "file": "US/3/3/phones-00001.jsonl",
       "bytes": 181
+    },
+    {
+      "file": "US/3/4/phones-00001.jsonl",
+      "bytes": 96
     },
     {
       "file": "US/7/8/phones-00001.jsonl",
