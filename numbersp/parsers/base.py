@@ -17,7 +17,7 @@ EXPLICIT_LABELS = {
 # Company extraction is intentionally limited to a standalone, explicitly
 # labelled line. A sentence or comment mentioning a company is not evidence.
 COMPANY_LINE_RE = re.compile(
-    r"^\s*(?:firma|společnost|operátor|banka)\s*[:\-–]\s*"
+    r"^\s*(?i:firma|společnost|operátor|banka)\s*[:\-–]\s*"
     r"([A-ZÁ-Ž0-9][^\r\n]{1,59})\s*$",
 )
 COMPANY_BAD_WORDS = {
