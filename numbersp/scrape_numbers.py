@@ -3,8 +3,8 @@
 Sběr telefonních čísel z testovacích zdrojů do adresáře numbersp/.
 
 Výstup:
-  numbersp/<web>.jsonl   jeden řádek = jedno číslo (průběžně se dopisuje, skript umí navázat)
-  numbersp/db/ISO2/první_číslice/druhá_číslice/phones-*.jsonl  deduplikovaná databáze
+  numbersp/source-data/<zdroj>/<ISO2>/<první>/<druhá>/observations-*.jsonl
+  numbersp/db/<ISO2>/<první>/<druhá>/phones-*.jsonl  deduplikovaná databáze
   numbersp/db/manifest.json   index souborů a počtu záznamů
 
 Použití:
@@ -266,32 +266,72 @@ def load_done(path):
             if isinstance(r, dict) and r.get("number")}
 
 
-def commit_checkpoint(path):
-    """Publikuje právě dopsaný JSONL soubor do GitHubu."""
-    subprocess.run(["git", "add", "--", str(path)], check=True)
+SOURCE_SHARD_MAX_BYTES = 1_000_000
+
+
+def source_files(out_dir, name):
+    """Vrátí starý monolitický soubor (kvůli zpětné kompatibilitě) i nové shardy."""
+    legacy = out_dir / f"{name}.jsonl"
+    files = [legacy] if legacy.is_file() else []
+    files.extend(sorted((out_dir / "source-data" / name).glob("*/*/*/observations-*.jsonl")))
+    return files
+
+
+def append_observation(out_dir, name, record):
+    """Zapíše pozorování do zdrojového shardu <= 1 MB."""
+    from build_database import partition
+
+    iso, first, second = partition(record["number"], record.get("country"))
+    directory = out_dir / "source-data" / name / iso / first / second
+    directory.mkdir(parents=True, exist_ok=True)
+    shards = sorted(directory.glob("observations-*.jsonl"))
+    line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+    target = shards[-1] if shards else None
+    if target is not None and target.stat().st_size + len(line) > SOURCE_SHARD_MAX_BYTES:
+        target = None
+    if target is None:
+        index = 1
+        if shards:
+            match = re.search(r"-(\d+)\.jsonl$", shards[-1].name)
+            index = int(match.group(1)) + 1 if match else len(shards) + 1
+        target = directory / f"observations-{index:05d}.jsonl"
+    with target.open("ab") as fh:
+        fh.write(line)
+        fh.flush()
+        os.fsync(fh.fileno())
+    return target
+
+
+def commit_checkpoint(paths):
+    """Publikuje všechny změněné shardy; chyba při add/commit/push ukončí běh."""
+    paths = sorted({str(path) for path in paths})
+    if not paths:
+        return
+    subprocess.run(["git", "add", "--", *paths], check=True)
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         return
-    subprocess.run(["git", "commit", "-m", f"Checkpoint scraped data: {path.name}"], check=True)
+    subprocess.run(["git", "commit", "-m", "Checkpoint sharded source observations"], check=True)
     subprocess.run(["git", "push"], check=True)
 
 
 def scrape_site(name, cfg, out_dir, max_n, delay):
     """Refreshuje staré záznamy a současně objevuje nová čísla."""
     f = Fetcher(cfg["base"], delay)
-    path = out_dir / f"{name}.jsonl"
-    repair_jsonl_tail(path)
+    paths = source_files(out_dir, name)
+    for source_path in paths:
+        repair_jsonl_tail(source_path)
 
-    # Načti poslední známý stav každé URL. Staré záznamy bez fetched_at
-    # mají přednost při obnově, aby se postupně aktualizovala i původní databáze.
+    # Načti historii ze starého souboru i ze všech nových shardů.
     latest = {}
     done = set()
-    for row in iter_jsonl(path):
-        if not isinstance(row, dict) or not row.get("number"):
-            continue
-        done.add(row["number"])
-        url = row.get("url")
-        if url:
-            latest[url] = row
+    for source_path in paths:
+        for row in iter_jsonl(source_path):
+            if not isinstance(row, dict) or not row.get("number"):
+                continue
+            done.add(row["number"])
+            url = row.get("url")
+            if url:
+                latest[url] = row
 
     def age_key(item):
         row = item[1]
@@ -301,6 +341,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
     refreshed = 0
     saved = 0
     pending = 0
+    pending_paths = set()
 
     def fetch_and_append(url, hint, expected_number=None):
         nonlocal pending
@@ -320,12 +361,12 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
             "source": name, "url": url, "title": title, "sample": text[:400],
             "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         }
-        with path.open("a", encoding="utf-8") as fh:
-            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
-            fh.flush()
+        written_path = append_observation(out_dir, name, rec)
+        pending_paths.add(written_path)
         pending += 1
         if pending >= 25:
-            commit_checkpoint(path)
+            commit_checkpoint(pending_paths)
+            pending_paths.clear()
             pending = 0
         return html, rec
 
@@ -379,39 +420,49 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
             print(f"[{name}] nově uloženo {saved}, fronta {len(queue)}")
 
     if pending:
-        commit_checkpoint(path)
+        commit_checkpoint(pending_paths)
+        pending_paths.clear()
         pending = 0
     print(f"[{name}] hotovo: aktualizováno {refreshed}, nově nalezeno {saved}")
 
 def lookup_site(name, cfg, out_dir, max_n, delay):
     """Dohledá čísla nasbíraná z jiných webů na webu s URL šablonou 'lookup'."""
     f = Fetcher(cfg["base"], delay)
-    path = out_dir / f"{name}.jsonl"
-    done = load_done(path)
+    done = set()
+    for source_path in source_files(out_dir, name):
+        done |= load_done(source_path)
     known = set()
-    for p in out_dir.glob("*.jsonl"):
-        if p.stem != name:
-            known |= load_done(p)
+    for other in SITES:
+        if other == name:
+            continue
+        for source_path in source_files(out_dir, other):
+            known |= load_done(source_path)
     saved = 0
-    with path.open("a", encoding="utf-8") as fh:
-        for e164 in sorted(known - done):
-            if saved >= max_n or f.blocked >= 3:
-                break
-            national = e164[4:] if e164.startswith("+420") else e164[1:]
-            url = cfg["lookup"].format(national=national)
-            html = f.get(url)
-            if not html:
-                continue
-            title, text, company = parse_detail(html)
-            category, cat_src = classify(None, text)
-            _, country = normalize(e164)
-            fh.write(json.dumps({
-                "number": e164, "country": country, "category": category,
-                "category_source": cat_src, "company": company, "source": name,
-                "url": url, "title": title, "sample": text[:400],
-            }, ensure_ascii=False) + "\n")
-            fh.flush()
-            saved += 1
+    pending_paths = set()
+    for e164 in sorted(known - done):
+        if saved >= max_n or f.blocked >= 3:
+            break
+        national = e164[4:] if e164.startswith("+420") else e164[1:]
+        url = cfg["lookup"].format(national=national)
+        html = f.get(url)
+        if not html:
+            continue
+        title, text, company = parse_detail(html)
+        category, cat_src = classify(None, text)
+        _, country = normalize(e164)
+        record = {
+            "number": e164, "country": country, "category": category,
+            "category_source": cat_src, "company": company, "source": name,
+            "url": url, "title": title, "sample": text[:400],
+            "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        }
+        pending_paths.add(append_observation(out_dir, name, record))
+        saved += 1
+        if saved % 25 == 0:
+            commit_checkpoint(pending_paths)
+            pending_paths.clear()
+    if pending_paths:
+        commit_checkpoint(pending_paths)
     print(f"[{name}] lookup hotovo, uloženo {saved}")
 
 
