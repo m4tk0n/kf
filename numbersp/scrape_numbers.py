@@ -351,7 +351,7 @@ def merge(out_dir, ctu_path=None):
     # Jednoduchý textový seznam: jedno normalizované číslo na řádek.
     # Soubor je vhodný pro další importy i rychlé vyhledávání.
     txt_path = out_dir / "all.txt"
-    with txt_path.open("w", encoding="utf-8", newline="\\n") as fh:
+    with txt_path.open("w", encoding="utf-8") as fh:
         for number in sorted(rows):
             fh.write(number + "\\n")
     print(f"Sloučeno {len(rows)} unikátních čísel do {out_dir / 'all.csv'} a {txt_path}")
