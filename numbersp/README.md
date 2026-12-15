@@ -3,11 +3,11 @@
 ## Struktura databáze
 
 - Zdrojová pozorování: `<zdroj>.jsonl` v adresáři `numbersp/`; jeden řádek = jedno pozorování ze zdroje.
-- Výsledná deduplikovaná databáze: `numbersp/db/phones-00001.jsonl`, `phones-00002.jsonl` atd.
+- Výsledná deduplikovaná databáze je rozdělena do 256 adresářů `numbersp/db/00/` až `numbersp/db/ff/` podle prvních dvou hex znaků SHA-256 telefonního čísla. Každé číslo proto vždy patří do stejného adresáře.
 - Každý záznam je přesně jeden JSON objekt na jednom řádku.
 - Každý telefon se v hlavní databázi vyskytuje pouze jednou.
 - Výchozí limit jednoho datového souboru je 1 000 000 bajtů (1 MB). Soubor se uzavře před překročením limitu.
-- `numbersp/db/manifest.json` obsahuje počet záznamů, seznam souborů a jejich velikosti.
+- `numbersp/db/manifest.json` obsahuje počet záznamů, relativní cesty k souborům, jejich velikosti a pravidlo rozdělení.
 
 ## Pole záznamu
 
@@ -23,7 +23,7 @@ Neznámé údaje se nevyplňují odhadem. Chybějící pole se v JSONL vynechá.
 
 ## Automatický sběr a bezpečný zápis
 
-Workflow `.github/workflows/scrape.yml` spouští sběr ručně přes GitHub Actions. Skript respektuje robots.txt a při blokaci 403/429/503 sběr ukončuje. Zdrojová pozorování se zachovávají odděleně; databázový builder je slučuje přes dočasnou SQLite databázi, takže nemusí držet všechny záznamy v paměti.
+Workflow `.github/workflows/scrape.yml` lze spustit ručně přes GitHub Actions; navíc je nastavený denní plán. Skript respektuje robots.txt a při blokaci 403/429/503 sběr ukončuje. Zdrojová pozorování se zachovávají odděleně; databázový builder je slučuje přes dočasnou SQLite databázi, takže nemusí držet všechny záznamy v paměti.
 
 Datové soubory se vytvářejí po řádcích. Manifest se zapisuje do dočasného souboru a atomicky přejmenuje. Při čtení používej streamování po řádcích, nikoli načtení celého souboru do paměti.
 
@@ -33,7 +33,7 @@ Datové soubory se vytvářejí po řádcích. Manifest se zapisuje do dočasné
 import json
 from pathlib import Path
 
-for path in sorted(Path("numbersp/db").glob("phones-*.jsonl")):
+for path in sorted(Path("numbersp/db").glob("[0-9a-f][0-9a-f]/phones-*.jsonl")):
     with path.open("r", encoding="utf-8") as fh:
         for line in fh:
             record = json.loads(line)
