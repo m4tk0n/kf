@@ -4,6 +4,7 @@ import argparse
 import json
 import os
 import sqlite3
+import shutil
 from pathlib import Path
 
 MAX_BYTES = 1_000_000
@@ -52,9 +53,10 @@ def build(root: Path, limit: int):
         db.commit()
 
     out = root / "db"
-    out.mkdir(exist_ok=True)
-    for old in out.glob("phones-*.jsonl"):
-        old.unlink()
+    staging = root / ".db-next"
+    if staging.exists():
+        shutil.rmtree(staging)
+    staging.mkdir(parents=True)
     part = 1
     size = 0
     count = 0
@@ -86,7 +88,7 @@ def build(root: Path, limit: int):
                     fh.flush()
                     os.fsync(fh.fileno())
                     fh.close()
-                path = out / f"phones-{part:05d}.jsonl"
+                path = staging / f"phones-{part:05d}.jsonl"
                 fh = path.open("wb")
                 part += 1
                 size = 0
@@ -102,17 +104,25 @@ def build(root: Path, limit: int):
         db.close()
         db_path.unlink(missing_ok=True)
 
-    shards = sorted(out.glob("phones-*.jsonl"))
+    shards = sorted(staging.glob("phones-*.jsonl"))
     manifest = {"format": "jsonl", "encoding": "utf-8", "max_shard_bytes": limit,
                 "records": count, "shards": [{"file": p.name, "bytes": p.stat().st_size}
                                              for p in shards]}
-    tmp = out / "manifest.json.tmp"
+    tmp = staging / "manifest.json.tmp"
     with tmp.open("w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
         f.write("\n")
         f.flush()
         os.fsync(f.fileno())
-    os.replace(tmp, out / "manifest.json")
+    os.replace(tmp, staging / "manifest.json")
+    previous = root / ".db-previous"
+    if previous.exists():
+        shutil.rmtree(previous)
+    if out.exists():
+        os.replace(out, previous)
+    os.replace(staging, out)
+    if previous.exists():
+        shutil.rmtree(previous)
     print(f"Database: {count} unique numbers, {len(shards)} shards, {total_bytes} bytes")
 
 
