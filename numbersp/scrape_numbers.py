@@ -53,6 +53,18 @@ SITES = {
         # /numbers/detail/+420738034458
         "num_re": r"^/numbers/detail/(\+?\d{6,})$",
     },
+    "cisloinfo": {
+        "base": "https://cislo.info",
+        "seeds": ["/"],
+        # Detail pages use the number as the root-level path: /352629697
+        "num_re": r"^/(\\d{9})/?$",
+    },
+    "kdovolal_hledam": {
+        "base": "https://kdovolal.hledam.info",
+        "seeds": ["/"],
+        # Detail pages use /277207321-2/ (suffix is a page identifier).
+        "num_re": r"^/(\\d{9})(?:-\\d+)?/?$",
+    },
     "muzutozvednout": {
         "base": "https://www.muzutozvednout.cz",
         "seeds": ["/"],
