@@ -75,8 +75,9 @@ SITES = {
         "seeds": ["/"],
         # Úvodní strana žádné odkazy na čísla nemá. Tvar URL je NEOVĚŘENÝ,
         # ověř ho v prohlížeči (vyhledej číslo a podívej se do adresního řádku).
-        "num_re": r"^/(?:number|cislo)/(\+?\d{6,})$",
-        "lookup": "https://www.muzutozvednout.cz/number/{national}",
+        "num_re": r"^/telefonni-cislo/(\d{6,})/?$",
+        "lookup": "https://www.muzutozvednout.cz/telefonni-cislo/{national}",
+        "lookup_country": "CZ",
     },
 }
 
@@ -445,7 +446,9 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
     for e164 in sorted(known - done):
         if saved >= max_n or f.blocked >= 3:
             break
-        national = e164[4:] if e164.startswith("+420") else e164[1:]
+        if cfg.get("lookup_country") == "CZ" and not e164.startswith("+420"):
+            continue
+        national = e164[4:] if e164.startswith("+420") else e164.lstrip("+")
         url = cfg["lookup"].format(national=national)
         html = f.get(url)
         if not html:
