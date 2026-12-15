@@ -1,1 +1,166 @@
-[]
+[
+  {
+    "phone": "+420724463857",
+    "country": "CZ",
+    "company": "Telefónica O2",
+    "company_status": "directory_label",
+    "reported_as": [
+      "724 463 857"
+    ],
+    "categories": [
+      "scam",
+      "bank"
+    ],
+    "classification": {
+      "status": "directory_metadata",
+      "confidence": "medium",
+      "summary": "Detail KdoMiVolal uvádí Telefónica O2 jako označení operátora čísla; nejde o potvrzení identity volajícího."
+    },
+    "reports": [
+      {
+        "date": "2026-12-14",
+        "rating": "negative",
+        "summary": "Uživatelské hlášení o údajném bankovním podvodu."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/724463857",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420777077033",
+    "country": "CZ",
+    "company": "Vodafone",
+    "company_status": "directory_label",
+    "reported_as": [
+      "777 077 033"
+    ],
+    "categories": [
+      "scam",
+      "bank"
+    ],
+    "classification": {
+      "status": "directory_metadata",
+      "confidence": "medium",
+      "summary": "Detail KdoMiVolal uvádí Vodafone jako označení operátora čísla; nejde o potvrzení identity volajícího."
+    },
+    "reports": [
+      {
+        "date": "2026-12-14",
+        "rating": "negative",
+        "summary": "Uživatelská hlášení o podvodném hovoru."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/777077033",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420720720702",
+    "country": "CZ",
+    "company": "O2",
+    "company_status": "user_reported",
+    "reported_as": [
+      "720 720 702"
+    ],
+    "categories": [
+      "telemarketing",
+      "operator"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "medium",
+      "summary": "Uživatel identifikuje hlasovou asistentku jako O2."
+    },
+    "reports": [
+      {
+        "date": "2026-08-12",
+        "rating": "bothersome",
+        "summary": "O2 virtuální asistentka s nabídkou služeb."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/720720702",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420608096231",
+    "country": "CZ",
+    "company": "Vodafone",
+    "company_status": "directory_label",
+    "reported_as": [
+      "608 096 231"
+    ],
+    "categories": [
+      "scam"
+    ],
+    "classification": {
+      "status": "directory_metadata",
+      "confidence": "medium",
+      "summary": "Detail uvádí Vodafone jako označení operátora čísla, nikoliv volajícího."
+    },
+    "reports": [
+      {
+        "date": "2026-12-14",
+        "rating": "negative",
+        "summary": "Uživatelské hlášení o investičním podvodu."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/608096231",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420770384526",
+    "country": "CZ",
+    "company": "Vodafone",
+    "company_status": "directory_label",
+    "reported_as": [
+      "770 384 526"
+    ],
+    "categories": [
+      "telemarketing",
+      "business"
+    ],
+    "classification": {
+      "status": "directory_metadata",
+      "confidence": "medium",
+      "summary": "Detail uvádí Vodafone jako označení operátora čísla; nabízející firmu neidentifikuje."
+    },
+    "reports": [
+      {
+        "date": "2026-12-14",
+        "rating": "negative",
+        "summary": "Uživatel hlásí nabídku kominických prací."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/770384526",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  }
+]
