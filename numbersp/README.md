@@ -2,7 +2,7 @@
 
 ## Struktura databáze
 
-- Zdrojová pozorování: `<zdroj>.jsonl` v adresáři `numbersp/`; jeden řádek = jedno pozorování ze zdroje.
+- Zdrojová pozorování: `source-data/<zdroj>/<ISO2>/<první>/<druhá>/observations-*.jsonl`; jeden řádek = jedno pozorování ze zdroje. Starší soubory `<zdroj>.jsonl` zůstávají kvůli zpětné kompatibilitě čitelné.
 - Výsledná deduplikovaná databáze je rozdělena podle `ISO2 / první národní číslice / druhá národní číslice`, například `numbersp/db/CZ/2/3/`. Mezinárodní předvolba se při určení národních číslic odečte. Neznámá země patří do `UNKNOWN/0/0/` nebo do odpovídající číslicové větve, pokud jsou číslice dostupné.
 - Každý záznam je přesně jeden JSON objekt na jednom řádku.
 - Každý telefon se v hlavní databázi vyskytuje pouze jednou.
@@ -53,3 +53,16 @@ Velikost shardů lze změnit parametrem `--max-bytes` u `build_database.py`. Vý
 ## Škálování na 100 milionů+
 
 Pro cílovou architekturu a důležité omezení GitHub úložiště viz [SCALE_ARCHITECTURE.md](SCALE_ARCHITECTURE.md). GitHub slouží pro kód a schéma, nikoli jako databázové úložiště desítek GB. Současný JSONL builder je pouze počáteční prototyp; není zatím 100M-ready produkční databáze. Pro ostrý provoz je nutné připojit trvalé objektové úložiště, canonical databázi a vyhledávací index. Do té doby se nesmí považovat 30denní Actions artifact za trvalé uložení.
+
+## Parsování jednotlivých zdrojů
+
+Každý web má vlastní modul v `numbersp/parsers/`:
+`kdomivolal.py`, `vyhledatcislo.py`, `kdovolal.py`, `cisloinfo.py`,
+`kdovolal_hledam.py` a `muzutozvednout.py`. Společné bezpečné HTML
+pomocné funkce jsou v `base.py`; scraper vybírá parser podle názvu zdroje.
+Parser vrací zvlášť titulek, text, firmu a kategorii.
+
+Kategorie se nesmí odvozovat z volných slov v textu stránky. Bez explicitního
+hodnocení zdroje je výsledek `unknown`. Dosavadní parsery jsou konzervativní
+základ: selektory pro hodnocení konkrétních webů se doplní až po ověření jejich
+skutečného HTML, aby nedocházelo k falešným označením spam/scam.
