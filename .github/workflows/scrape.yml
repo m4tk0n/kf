@@ -47,6 +47,11 @@ jobs:
             fi
           fi
 
+      - name: Nastavit Git pro průběžné ukládání
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
       - name: Scraping všech zdrojů
         run: |
           python numbersp/scrape_numbers.py \
