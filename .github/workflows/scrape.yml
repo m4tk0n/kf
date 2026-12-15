@@ -42,14 +42,15 @@ jobs:
           if_no_artifact_found: ignore
 
       - name: ČTÚ rozsahy
-        run: python numbersp/ctu_download.py || {
-  echo "::warning::ČTÚ se nepodařilo aktualizovat; ponechávám případnou předchozí platnou tabulku."
-  if [ -s numbersp/ctu_ranges.csv ]; then
-    echo "Použije se dříve stažená numbersp/ctu_ranges.csv."
-  else
-    echo "Tabulka ČTÚ není dostupná; scraping pokračuje bez ní."
-  fi
-}
+        run: |
+          if ! python numbersp/ctu_download.py; then
+            echo "::warning::ČTÚ se nepodařilo aktualizovat; ponechávám případnou předchozí platnou tabulku."
+            if [ -s numbersp/ctu_ranges.csv ]; then
+              echo "Použije se dříve stažená numbersp/ctu_ranges.csv."
+            else
+              echo "Tabulka ČTÚ není dostupná; scraping pokračuje bez ní."
+            fi
+          fi
 
       - name: Scraping
         run: |
@@ -86,7 +87,7 @@ jobs:
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-                    # Přidáváme celý datový adresář; nepovinná tabulka ČTÚ nemusí existovat.
+          # Přidáváme celý datový adresář; nepovinná tabulka ČTÚ nemusí existovat.
           git add -A -- numbersp/
           git diff --cached --check
           if ! git diff --cached --quiet; then
