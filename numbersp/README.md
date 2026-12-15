@@ -3,11 +3,11 @@
 ## Struktura databáze
 
 - Zdrojová pozorování: `<zdroj>.jsonl` v adresáři `numbersp/`; jeden řádek = jedno pozorování ze zdroje.
-- Výsledná deduplikovaná databáze je rozdělena do 256 adresářů `numbersp/db/00/` až `numbersp/db/ff/` podle prvních dvou hex znaků SHA-256 telefonního čísla. Každé číslo proto vždy patří do stejného adresáře.
+- Výsledná deduplikovaná databáze je rozdělena podle `ISO2 / první národní číslice / druhá národní číslice`, například `numbersp/db/CZ/2/3/`. Mezinárodní předvolba se při určení národních číslic odečte. Neznámá země patří do `UNKNOWN/0/0/` nebo do odpovídající číslicové větve, pokud jsou číslice dostupné.
 - Každý záznam je přesně jeden JSON objekt na jednom řádku.
 - Každý telefon se v hlavní databázi vyskytuje pouze jednou.
 - Výchozí limit jednoho datového souboru je 1 000 000 bajtů (1 MB). Soubor se uzavře před překročením limitu.
-- `numbersp/db/manifest.json` obsahuje počet záznamů, relativní cesty k souborům, jejich velikosti a pravidlo rozdělení.
+- `numbersp/db/manifest.json` obsahuje počet záznamů, relativní cesty k souborům, jejich velikosti a pravidlo rozdělení. Každá větev může obsahovat více souborů `phones-00001.jsonl`, každý nejvýše 1 MB.
 
 ## Pole záznamu
 
@@ -33,7 +33,7 @@ Datové soubory se vytvářejí po řádcích. Manifest se zapisuje do dočasné
 import json
 from pathlib import Path
 
-for path in sorted(Path("numbersp/db").glob("[0-9a-f][0-9a-f]/phones-*.jsonl")):
+for path in sorted(Path("numbersp/db").glob("[A-Z]*/*/*/phones-*.jsonl")):
     with path.open("r", encoding="utf-8") as fh:
         for line in fh:
             record = json.loads(line)
