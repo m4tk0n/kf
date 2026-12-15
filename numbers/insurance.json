@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "phone": "+420790401146",
+    "country": "CZ",
+    "region": null,
+    "company": null,
+    "company_status": "unknown",
+    "reported_as": [
+      "790 401 146"
+    ],
+    "categories": [
+      "insurance",
+      "telemarketing"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "high",
+      "summary": "Více komentářů popisuje nevyžádané nabídky kontroly pojistných smluv; konkrétní firmu detail neuvádí."
+    },
+    "reports": [
+      {
+        "date": "2026-12-14",
+        "rating": "bothersome",
+        "summary": "Nabídka služeb kontroly pojistných smluv."
+      },
+      {
+        "date": "2026-12-11",
+        "rating": "bothersome",
+        "summary": "Obtěžující hovor na téma pojistných smluv."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/790401146",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  }
+]
