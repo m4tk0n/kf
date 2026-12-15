@@ -17,10 +17,10 @@ def parse_detail(html, hint=None):
     if match:
         votes = Counter()
         for line in match.group(1).splitlines():
-            found = re.search(r"\b\d+\s*[-:]\s*(Užitečné|Neutrální|Obtěžující|Nebezpečné)\b", line, re.I)
+            found = re.search(r"\b(\d+)\s*[-:]\s*(Užitečné|Neutrální|Obtěžující|Nebezpečné)\b", line, re.I)
             if found:
-                label = found.group(1).lower()
-                votes[RATING[label]] += int(found.group(0).split('-', 1)[0].strip())
+                label = found.group(2).lower()
+                votes[RATING[label]] += int(found.group(1))
         if votes:
             top = votes.most_common()
             if len(top) == 1 or top[0][1] > top[1][1]:
