@@ -1,1 +1,73 @@
-[]
+[
+  {
+    "phone": "+420774280118",
+    "country": "CZ",
+    "region": null,
+    "company": "Vodafone",
+    "company_status": "directory_label",
+    "reported_as": [
+      "774 280 118"
+    ],
+    "categories": [
+      "unknown"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "low",
+      "summary": "Dvě stručná hlášení „nebrat“, bez popisu důvodu. Detail uvádí Vodafone jako operátora."
+    },
+    "reports": [
+      {
+        "date": "2026-12-14",
+        "rating": "negative",
+        "summary": "nebrat"
+      },
+      {
+        "date": "2026-12-14",
+        "rating": "neutral",
+        "summary": "nebrat"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/774280118",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420974801801",
+    "country": "CZ",
+    "region": null,
+    "company": null,
+    "company_status": "unknown",
+    "reported_as": [
+      "974 801 801"
+    ],
+    "categories": [
+      "scam"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "medium",
+      "summary": "Starší varování uživatelů před údajnými podvodníky vydávajícími se za policisty a pracovníky Ministerstva vnitra; tvrzení není nezávisle ověřeno."
+    },
+    "reports": [
+      {
+        "date": "2023-01-20",
+        "rating": "negative",
+        "summary": "Uživatel varuje před údajným napodobováním telefonního čísla Ministerstva vnitra a vydáváním se za policisty/pracovníky MV."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/974801801",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  }
+]
