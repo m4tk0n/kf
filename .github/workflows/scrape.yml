@@ -23,31 +23,35 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
 
-      - run: pip install -r requirements.txt
+      - run: pip install requests beautifulsoup4 phonenumbers openpyxl
 
-      # Navázání: stáhne data z minulého běhu
+      # Navázání: stáhne data z minulého běhu do numbersp/
       - name: Obnovit předchozí výsledky
         uses: dawidd6/action-download-artifact@v6
         with:
-          name: numbersp
+          name: numbersp-data
           path: numbersp
           if_no_artifact_found: ignore
 
       - name: ČTÚ rozsahy
-        run: python ctu_download.py || echo "ČTÚ se nepodařilo stáhnout"
+        run: python numbersp/ctu_download.py || echo "ČTÚ se nepodařilo stáhnout"
 
       - name: Scraping
         run: |
-          python scrape_numbers.py \
+          python numbersp/scrape_numbers.py \
+            --out numbersp \
+            --ctu numbersp/ctu_ranges.csv \
             --max "${{ inputs.max }}" \
             --delay "${{ inputs.delay }}" \
             ${{ inputs.sites != '' && format('--sites {0}', inputs.sites) || '' }}
 
+      # Ukládají se jen data, ne .py soubory
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: numbersp
-          path: numbersp/
+          name: numbersp-data
+          path: |
+            numbersp/*.jsonl
+            numbersp/*.csv
           retention-days: 30
