@@ -99,6 +99,12 @@ def read_rows_xlsx(raw):
     return rows
 
 
+def save_source(raw, extension):
+    path = Path("numbersp/source") / f"ctu_original.{extension}"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(raw)
+    print(f"Originální data ČTÚ uložena do {path} ({len(raw)} bajtů)")
+
 def get_rows(file=None):
     if file:
         raw = Path(file).read_bytes()
@@ -111,13 +117,17 @@ def get_rows(file=None):
         response = sess.get(url, timeout=120)
         response.raise_for_status()
         try:
-            return read_rows_csv(response.content)
+            rows = read_rows_csv(response.content)
+            save_source(response.content, "csv")
+            return rows
         except (ValueError, UnicodeDecodeError) as exc:
             print(f"CSV ČTÚ není použitelné ({exc}); zkouším XLSX.")
     print("Stahuji XLSX:", XLSX)
     response = sess.get(XLSX, timeout=120)
     response.raise_for_status()
-    return read_rows_xlsx(response.content)
+    rows = read_rows_xlsx(response.content)
+    save_source(response.content, "xlsx")
+    return rows
 
 
 # ---------- zpracování ----------
