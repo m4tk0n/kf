@@ -9,14 +9,17 @@ on:
   workflow_dispatch:
     inputs:
       max:
-        description: "Maximální počet nových čísel (test: 10)"
-        default: "10"
+        description: "Maximální počet nových čísel na každý zdroj"
+        default: "500"
+        required: true
       sites:
-        description: "Weby (testovací výchozí zdroj)"
-        default: "vyhledatcislo"
+        description: "Zdroje (prázdné = všechny nakonfigurované zdroje)"
+        default: "kdomivolal vyhledatcislo kdovolal cisloinfo kdovolal_hledam muzutozvednout"
+        required: true
       delay:
-        description: "Prodleva mezi požadavky (s)"
+        description: "Prodleva mezi požadavky v sekundách"
         default: "2"
+        required: true
 
 jobs:
   run:
@@ -44,7 +47,7 @@ jobs:
             fi
           fi
 
-      - name: Scraping
+      - name: Scraping všech zdrojů
         run: |
           python numbersp/scrape_numbers.py \
             --out numbersp \
@@ -102,9 +105,7 @@ jobs:
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Bytecode z py_compile není součást databáze.
           rm -rf numbersp/__pycache__
-          # Přidáváme celý datový adresář; nepovinná tabulka ČTÚ nemusí existovat.
           git add -A -- numbersp/
           git diff --cached --check
           if ! git diff --cached --quiet; then
@@ -114,7 +115,6 @@ jobs:
             echo "Žádná nová data k uložení."
           fi
 
-      # Artefakt ponecháváme jako dočasnou záložní kopii.
       - uses: actions/upload-artifact@v4
         if: always()
         with:
