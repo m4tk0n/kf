@@ -1,5 +1,8 @@
 name: scrape-numbers
 
+permissions:
+  contents: write
+
 on:
   workflow_dispatch:
     inputs:
@@ -46,7 +49,21 @@ jobs:
             --delay "${{ inputs.delay }}" \
             ${{ inputs.sites != '' && format('--sites {0}', inputs.sites) || '' }}
 
-      # Ukládají se jen data, ne .py soubory
+      # Trvalé uložení textových dat přímo do repozitáře.
+      - name: Uložit čísla do GitHubu
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add numbersp/*.jsonl numbersp/all.csv numbersp/all.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Update phone number dataset"
+            git push
+          else
+            echo "Žádná nová data k uložení."
+          fi
+
+      # Artefakt ponecháváme jako dočasnou záložní kopii.
       - uses: actions/upload-artifact@v4
         if: always()
         with:
