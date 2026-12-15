@@ -14,7 +14,7 @@
 | Pole | Význam |
 |---|---|
 | `number` | Telefonní číslo v normalizovaném formátu E.164 |
-| `type` | `scam`, `spam`, `safe`, `neutral`, `mixed` nebo `unknown` |
+| `type` | `scam`, `spam`, `safe`, `neutral` nebo `unknown` |
 | `country` | ISO 3166-1 alpha-2, např. `CZ`, `SK` |
 | `company` | Název veřejně identifikované firmy, pokud je doložen |
 
@@ -46,7 +46,7 @@ for path in sorted(Path("numbersp/db").glob("[A-Z]*/*/*/phones-*.jsonl")):
 pip install requests beautifulsoup4 phonenumbers openpyxl
 python numbersp/ctu_download.py
 python numbersp/scrape_numbers.py --max 500 --delay 2
-``
+```
 
 Velikost shardů lze změnit parametrem `--max-bytes` u `build_database.py`. Výchozí limit je 1 MB.
 
