@@ -60,9 +60,18 @@ Každý web má vlastní modul v `numbersp/parsers/`:
 `kdomivolal.py`, `vyhledatcislo.py`, `kdovolal.py`, `cisloinfo.py`,
 `kdovolal_hledam.py` a `muzutozvednout.py`. Společné bezpečné HTML
 pomocné funkce jsou v `base.py`; scraper vybírá parser podle názvu zdroje.
-Parser vrací zvlášť titulek, text, firmu a kategorii.
+
+Ověřené zdrojové formáty:
+- `kdomivolal.eu`: explicitní blok „Hodnocení“ a hlasovací řádky.
+- `kdo-volal.eu`: explicitní „Celkové hodnocení“.
+- `muzutozvednout.cz`: součty pozitivních, neutrálních a negativních hlasů;
+  lookup používá `/telefonni-cislo/<národní číslo>` a omezuje se na CZ čísla.
+- `vyhledatcislo.cz`: samostatné verdikty v sekci komentářů.
+- `cislo.info`: explicitní součty hlasů komunity.
+- `kdovolal.hledam.info`: explicitní kategorie příspěvku.
 
 Kategorie se nesmí odvozovat z volných slov v textu stránky. Bez explicitního
-hodnocení zdroje je výsledek `unknown`. Dosavadní parsery jsou konzervativní
-základ: selektory pro hodnocení konkrétních webů se doplní až po ověření jejich
-skutečného HTML, aby nedocházelo k falešným označením spam/scam.
+hodnocení zdroje je výsledek `unknown`; při nerozhodném hlasování zůstává
+`unknown`. Offline regresní testy jsou v `numbersp/test_parsers.py` a
+samostatný workflow `.github/workflows/numbersp-parser-tests.yml` je spouští
+při změně `numbersp/**`.
