@@ -24,10 +24,12 @@ def clean_soup(html):
         node.decompose()
     return soup
 
-def detail(html, label_selectors=()):
+def detail(html, label_selectors=(), hint=None):
     soup = clean_soup(html)
     title = soup.title.get_text(" ", strip=True) if soup.title else ""
-    label = None
+    label = " ".join((hint or "").lower().split()) or None
+    if label not in EXPLICIT_LABELS:
+        label = None
     # Site adapter supplies only selectors verified for that site's markup.
     for selector in label_selectors:
         node = soup.select_one(selector)
