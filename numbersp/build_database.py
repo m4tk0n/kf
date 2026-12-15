@@ -1,15 +1,58 @@
 #!/usr/bin/env python3
-"""Build a compact, deduplicated JSONL database from per-source observations."""
+"""Build a compact, deduplicated JSONL database partitioned by country and phone prefix."""
 import argparse
-import hashlib
 import json
 import os
+import re
 import sqlite3
 import shutil
 from pathlib import Path
 
 MAX_BYTES = 1_000_000
 CATEGORIES = ("scam", "spam", "safe", "neutral", "unknown")
+try:
+    import phonenumbers
+except ImportError:
+    phonenumbers = None
+
+# Fallback for environments where the optional phonenumbers package is absent.
+CALLING_CODES = {
+    "420": "CZ", "421": "SK", "48": "PL", "49": "DE", "43": "AT",
+    "44": "GB", "39": "IT", "33": "FR", "34": "ES", "36": "HU",
+    "380": "UA", "389": "MK", "30": "GR", "1": "US", "7": "RU",
+    "31": "NL", "32": "BE", "41": "CH", "40": "RO", "359": "BG",
+}
+
+
+def partition(number, country):
+    """Return ISO2 / first national digit / second national digit."""
+    iso = str(country or "").upper()
+    national = ""
+    if phonenumbers:
+        try:
+            parsed = phonenumbers.parse(number, None)
+            region = phonenumbers.region_code_for_number(parsed)
+            if region and re.fullmatch(r"[A-Z]{2}", region):
+                iso = region
+            national = str(parsed.national_number)
+        except Exception:
+            pass
+    if not national:
+        digits = number.lstrip("+")
+        calling = None
+        for code in sorted(CALLING_CODES, key=len, reverse=True):
+            if digits.startswith(code) and (not iso or CALLING_CODES[code] == iso):
+                calling = code
+                break
+        if calling:
+            national = digits[len(calling):]
+        else:
+            national = digits
+    if not re.fullmatch(r"[A-Z]{2}", iso):
+        iso = "UNKNOWN"
+    first = national[0] if national and national[0].isdigit() else "0"
+    second = national[1] if len(national) > 1 and national[1].isdigit() else "0"
+    return iso, first, second
 
 
 def build(root: Path, limit: int):
@@ -23,7 +66,7 @@ def build(root: Path, limit: int):
         number TEXT PRIMARY KEY, country TEXT, company TEXT,
         scam INTEGER DEFAULT 0, spam INTEGER DEFAULT 0,
         safe INTEGER DEFAULT 0, neutral INTEGER DEFAULT 0,
-        unknown INTEGER DEFAULT 0, sources TEXT DEFAULT ''
+        unknown INTEGER DEFAULT 0
     )""")
     files = sorted(p for p in root.glob("*.jsonl") if p.is_file())
     for path in files:
@@ -42,29 +85,34 @@ def build(root: Path, limit: int):
                 category = row.get("category", "unknown")
                 if category not in CATEGORIES:
                     category = "unknown"
-                source = str(row.get("source") or path.stem)
-                db.execute("""INSERT INTO phones(number,country,company,sources)
-                    VALUES(?,?,?,?) ON CONFLICT(number) DO UPDATE SET
+                db.execute("""INSERT INTO phones(number,country,company)
+                    VALUES(?,?,?) ON CONFLICT(number) DO UPDATE SET
                     country=COALESCE(NULLIF(phones.country,''), excluded.country),
-                    company=COALESCE(NULLIF(phones.company,''), excluded.company),
-                    sources=CASE WHEN instr(','||phones.sources||',', ','||?||',')=0
-                      THEN CASE WHEN phones.sources='' THEN ? ELSE phones.sources||','||? END
-                      ELSE phones.sources END""",
-                    (number, row.get("country") or "", row.get("company") or "",
-                     source, source, source, source))
-                db.execute(f"UPDATE phones SET {category}={category}+1 WHERE number=?", (number,))
+                    company=COALESCE(NULLIF(phones.company,''), excluded.company)""",
+                    (number, row.get("country") or "", row.get("company") or ""))
+                # Count at most one vote per number, source and category.
+                source = str(row.get("source") or path.stem)
+                db.execute("""CREATE TABLE IF NOT EXISTS votes (
+                    number TEXT, source TEXT, category TEXT,
+                    PRIMARY KEY(number,source,category))""")
+                db.execute("INSERT OR IGNORE INTO votes VALUES(?,?,?)",
+                           (number, source, category))
         db.commit()
+
+    for category in CATEGORIES:
+        db.execute(f"""UPDATE phones SET {category} = (
+            SELECT COUNT(*) FROM votes
+            WHERE votes.number=phones.number AND votes.category=?
+        )""", (category,))
+    db.commit()
 
     out = root / "db"
     staging = root / ".db-next"
     if staging.exists():
         shutil.rmtree(staging)
     staging.mkdir(parents=True)
-    handles = {}
-    parts = {}
-    sizes = {}
-    count = 0
-    total_bytes = 0
+    handles, sizes, parts = {}, {}, {}
+    count = total_bytes = 0
     try:
         cursor = db.execute("""SELECT number,country,company,scam,spam,safe,neutral,unknown
                                FROM phones ORDER BY number""")
@@ -75,7 +123,7 @@ def build(root: Path, limit: int):
             elif safe > risk:
                 kind = "safe"
             elif risk == safe and risk:
-                kind = "mixed"
+                kind = "unknown"
             elif neutral:
                 kind = "neutral"
             else:
@@ -86,20 +134,21 @@ def build(root: Path, limit: int):
             if company:
                 record["company"] = company
             line = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\\n").encode("utf-8")
-            bucket = hashlib.sha256(number.encode("utf-8")).hexdigest()[:2]
-            if bucket not in handles or (sizes[bucket] and sizes[bucket] + len(line) > limit):
-                if bucket in handles:
-                    handles[bucket].flush()
-                    os.fsync(handles[bucket].fileno())
-                    handles[bucket].close()
-                parts[bucket] = parts.get(bucket, 0) + 1
-                directory = staging / bucket
-                directory.mkdir(exist_ok=True)
-                shard = directory / f"phones-{parts[bucket]:05d}.jsonl"
-                handles[bucket] = shard.open("wb")
-                sizes[bucket] = 0
-            handles[bucket].write(line)
-            sizes[bucket] += len(line)
+            iso, first, second = partition(number, country)
+            key = (iso, first, second)
+            if key not in handles or (sizes[key] and sizes[key] + len(line) > limit):
+                if key in handles:
+                    handles[key].flush()
+                    os.fsync(handles[key].fileno())
+                    handles[key].close()
+                parts[key] = parts.get(key, 0) + 1
+                directory = staging / iso / first / second
+                directory.mkdir(parents=True, exist_ok=True)
+                shard = directory / f"phones-{parts[key]:05d}.jsonl"
+                handles[key] = shard.open("wb")
+                sizes[key] = 0
+            handles[key].write(line)
+            sizes[key] += len(line)
             total_bytes += len(line)
             count += 1
     finally:
@@ -110,12 +159,14 @@ def build(root: Path, limit: int):
         db.close()
         db_path.unlink(missing_ok=True)
 
-    shards = sorted(staging.glob("[0-9a-f][0-9a-f]/phones-*.jsonl"))
-    manifest = {"format": "jsonl", "encoding": "utf-8",
-                "partition": "first two hexadecimal characters of SHA-256(number)",
-                "max_shard_bytes": limit, "records": count,
-                "shards": [{"file": p.relative_to(staging).as_posix(), "bytes": p.stat().st_size}
-                           for p in shards]}
+    shards = sorted(staging.glob("[A-Z]*/[0-9]/[0-9]/phones-*.jsonl"))
+    manifest = {
+        "format": "jsonl", "encoding": "utf-8",
+        "partition": "ISO 3166-1 alpha-2 / first national digit / second national digit",
+        "max_shard_bytes": limit, "records": count,
+        "shards": [{"file": p.relative_to(staging).as_posix(), "bytes": p.stat().st_size}
+                   for p in shards],
+    }
     tmp = staging / "manifest.json.tmp"
     with tmp.open("w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
