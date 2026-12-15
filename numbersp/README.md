@@ -17,7 +17,7 @@ from pathlib import Path
 
 with Path("numbersp/all.txt").open("r", encoding="utf-8") as f:
     for line in f:
-        number = line.rstrip("\\r\\n")
+        number = line.rstrip("\r\n")
         # zpracuj jedno číslo
 ```
 
