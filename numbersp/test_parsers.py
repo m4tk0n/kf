@@ -2,6 +2,7 @@
 import unittest
 
 from numbersp.parsers import get
+from numbersp.parsers.base import extract_company
 
 
 class ParserTests(unittest.TestCase):
@@ -43,6 +44,28 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(result["category"], "unknown")
         self.assertEqual(result["category_source"], "site_rating_vote_tie")
 
+    def test_vyhledatcislo_zero_ratings_is_unknown(self):
+        html = """
+        <html><body>
+        <p>Míra nebezpečnosti: 0 %</p>
+        <p>Počet hodnocení: 0</p>
+        <p>Poslední hodnocení: Nehodnoceno</p>
+        <section>Komentáře k číslu</section>
+        <p>Neutrální</p>
+        </body></html>"""
+        result = get("vyhledatcislo").parse_detail(html)
+        self.assertEqual(result["category"], "unknown")
+        self.assertEqual(result["category_source"], "no_ratings")
+
+    def test_vyhledatcislo_explicit_comment_majority(self):
+        html = """
+        <html><body><section>Komentáře k číslu</section>
+        <p>Neutrální</p><p>Neutrální</p><p>Bezpečné</p>
+        <p>Tipy na články</p></body></html>"""
+        result = get("vyhledatcislo").parse_detail(html)
+        self.assertEqual(result["category"], "neutral")
+        self.assertEqual(result["category_source"], "comment_verdict_majority")
+
     def test_no_rating_is_unknown_for_every_source(self):
         html = "<html><title>Neznámé číslo</title><body>Zatím bez hodnocení.</body></html>"
         for name in ("kdomivolal", "vyhledatcislo", "kdovolal",
@@ -54,6 +77,11 @@ class ParserTests(unittest.TestCase):
         html = "<html><body>Stránka obsahuje slovo podvod, ale není zde hlasování.</body></html>"
         result = get("kdomivolal").parse_detail(html, "podvod")
         self.assertEqual(result["category"], "unknown")
+
+    def test_company_requires_explicit_standalone_label(self):
+        self.assertEqual(extract_company("Firma: Vodafone Czech Republic a.s."), "Vodafone Czech Republic a.s.")
+        self.assertIsNone(extract_company("s tím že máte založen investiční účet na kterém máte finanční…"))
+        self.assertIsNone(extract_company("Komentář: volal mi operátor: nabídka půjčky"))
 
 
 if __name__ == "__main__":
