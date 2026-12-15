@@ -59,6 +59,7 @@ jobs:
             --ctu numbersp/ctu_ranges.csv \
             --max "${{ inputs.max || '500' }}" \
             --delay "${{ inputs.delay || '2' }}" \
+            --lookup \
             --sites ${{ inputs.sites || 'kdomivolal vyhledatcislo kdovolal cisloinfo kdovolal_hledam muzutozvednout' }}
 
       - name: Ověřit a uložit databázi do GitHubu
