@@ -21,6 +21,7 @@ import os
 import random
 import re
 import time
+from datetime import datetime, timezone
 from collections import deque
 from pathlib import Path
 from urllib import robotparser
@@ -265,57 +266,102 @@ def load_done(path):
 
 
 def scrape_site(name, cfg, out_dir, max_n, delay):
+    """Refreshuje staré záznamy a současně objevuje nová čísla."""
     f = Fetcher(cfg["base"], delay)
     path = out_dir / f"{name}.jsonl"
-    done = load_done(path)
-    queue, seen, hints = deque(), set(), {}
+    repair_jsonl_tail(path)
 
-    for s in cfg["seeds"]:
-        url = cfg["base"] + s
+    # Načti poslední známý stav každé URL. Staré záznamy bez fetched_at
+    # mají přednost při obnově, aby se postupně aktualizovala i původní databáze.
+    latest = {}
+    done = set()
+    for row in iter_jsonl(path):
+        if not isinstance(row, dict) or not row.get("number"):
+            continue
+        done.add(row["number"])
+        url = row.get("url")
+        if url:
+            latest[url] = row
+
+    def age_key(item):
+        row = item[1]
+        return (row.get("fetched_at") or "", item[0])
+
+    refresh_items = sorted(latest.items(), key=age_key)
+    refreshed = 0
+    saved = 0
+
+    def fetch_and_append(url, hint, expected_number=None):
+        html = f.get(url)
+        if not html:
+            return None
+        match = re.match(cfg["num_re"], urlparse(url).path)
+        raw = match.group(1) if match else expected_number
+        e164, country = normalize(raw or "")
+        if not e164:
+            return None
+        title, text, company = parse_detail(html)
+        category, cat_src = classify(hint, text)
+        rec = {
+            "number": e164, "country": country, "category": category,
+            "category_source": cat_src, "company": company,
+            "source": name, "url": url, "title": title, "sample": text[:400],
+            "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        }
+        with path.open("a", encoding="utf-8") as fh:
+            fh.write(json.dumps(rec, ensure_ascii=False) + "\\n")
+            fh.flush()
+        return html, rec
+
+    # Každé spuštění obnoví až max_n nejstarších známých detailů tohoto zdroje.
+    # Historické řádky se nemažou; nová verze se připojí jako nový snapshot.
+    for url, old in refresh_items:
+        if refreshed >= max_n or f.blocked >= 3:
+            break
+        result = fetch_and_append(url, None, old.get("number"))
+        if result:
+            refreshed += 1
+            if refreshed % 25 == 0:
+                print(f"[{name}] aktualizováno {refreshed}/{max_n}")
+    if f.blocked >= 3:
+        print(f"[{name}] web nás blokuje (403/429/503), obnovování zastaveno.")
+
+    # Objevování nových čísel z veřejných přehledů a odkazů.
+    queue, seen, hints = deque(), set(), {}
+    for seed in cfg["seeds"]:
+        url = cfg["base"] + seed
         html = f.get(url)
         if not html:
             print(f"[{name}] seed nedostupný: {url}")
             continue
-        for u, (num, hint) in extract_links(html, url, cfg["num_re"]).items():
-            if u not in seen:
-                seen.add(u)
-                queue.append(u)
-                hints[u] = hint
-    print(f"[{name}] nalezeno {len(queue)} odkazů na čísla, hotovo již {len(done)}")
+        for found_url, (num, hint) in extract_links(html, url, cfg["num_re"]).items():
+            if found_url not in seen:
+                seen.add(found_url)
+                queue.append(found_url)
+                hints[found_url] = hint
 
-    saved = 0
     with path.open("a", encoding="utf-8") as fh:
         while queue and saved < max_n and f.blocked < 3:
             url = queue.popleft()
-            e164, country = normalize(re.match(cfg["num_re"], urlparse(url).path).group(1))
+            match = re.match(cfg["num_re"], urlparse(url).path)
+            e164, country = normalize(match.group(1) if match else "")
             if not e164 or e164 in done:
                 continue
-            html = f.get(url)
-            if not html:
+            result = fetch_and_append(url, hints.get(url))
+            if not result:
                 continue
-            title, text, company = parse_detail(html)
-            category, cat_src = classify(hints.get(url), text)
-            rec = {
-                "number": e164, "country": country, "category": category,
-                "category_source": cat_src, "company": company,
-                "source": name, "url": url, "title": title, "sample": text[:400],
-            }
-            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
-            fh.flush()
+            html, rec = result
             done.add(e164)
             saved += 1
-            # snowball: další čísla odkazovaná ze stránky
-            for u, (num, hint) in extract_links(html, url, cfg["num_re"]).items():
-                if u not in seen:
-                    seen.add(u)
-                    queue.append(u)
-                    hints[u] = hint
+            for found_url, (num, hint) in extract_links(html, url, cfg["num_re"]).items():
+                if found_url not in seen:
+                    seen.add(found_url)
+                    queue.append(found_url)
+                    hints[found_url] = hint
             if saved % 25 == 0:
-                print(f"[{name}] uloženo {saved}, fronta {len(queue)}")
-    if f.blocked >= 3:
-        print(f"[{name}] web nás blokuje (403/429), končím. Zkus větší --delay nebo spustit lokálně.")
-    print(f"[{name}] hotovo, nově uloženo {saved}")
+                print(f"[{name}] nově uloženo {saved}, fronta {len(queue)}")
 
+    print(f"[{name}] hotovo: aktualizováno {refreshed}, nově nalezeno {saved}")
 
 def lookup_site(name, cfg, out_dir, max_n, delay):
     """Dohledá čísla nasbíraná z jiných webů na webu s URL šablonou 'lookup'."""
