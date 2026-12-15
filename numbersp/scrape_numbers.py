@@ -309,7 +309,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
             "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         }
         with path.open("a", encoding="utf-8") as fh:
-            fh.write(json.dumps(rec, ensure_ascii=False) + "\\n")
+            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
             fh.flush()
         return html, rec
 
@@ -340,26 +340,25 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
                 queue.append(found_url)
                 hints[found_url] = hint
 
-    with path.open("a", encoding="utf-8") as fh:
-        while queue and saved < max_n and f.blocked < 3:
-            url = queue.popleft()
-            match = re.match(cfg["num_re"], urlparse(url).path)
-            e164, country = normalize(match.group(1) if match else "")
-            if not e164 or e164 in done:
-                continue
-            result = fetch_and_append(url, hints.get(url))
-            if not result:
-                continue
-            html, rec = result
-            done.add(e164)
-            saved += 1
-            for found_url, (num, hint) in extract_links(html, url, cfg["num_re"]).items():
-                if found_url not in seen:
-                    seen.add(found_url)
-                    queue.append(found_url)
-                    hints[found_url] = hint
-            if saved % 25 == 0:
-                print(f"[{name}] nově uloženo {saved}, fronta {len(queue)}")
+    while queue and saved < max_n and f.blocked < 3:
+        url = queue.popleft()
+        match = re.match(cfg["num_re"], urlparse(url).path)
+        e164, country = normalize(match.group(1) if match else "")
+        if not e164 or e164 in done:
+            continue
+        result = fetch_and_append(url, hints.get(url))
+        if not result:
+            continue
+        html, rec = result
+        done.add(e164)
+        saved += 1
+        for found_url, (num, hint) in extract_links(html, url, cfg["num_re"]).items():
+            if found_url not in seen:
+                seen.add(found_url)
+                queue.append(found_url)
+                hints[found_url] = hint
+        if saved % 25 == 0:
+            print(f"[{name}] nově uloženo {saved}, fronta {len(queue)}")
 
     print(f"[{name}] hotovo: aktualizováno {refreshed}, nově nalezeno {saved}")
 
