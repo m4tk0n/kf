@@ -87,6 +87,8 @@ jobs:
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Bytecode z py_compile není součást databáze.
+          rm -rf numbersp/__pycache__
           # Přidáváme celý datový adresář; nepovinná tabulka ČTÚ nemusí existovat.
           git add -A -- numbersp/
           git diff --cached --check
