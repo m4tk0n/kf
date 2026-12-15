@@ -48,3 +48,8 @@ Indexy vytvářet až z reálně importovaných záznamů a aktualizovat je při
 ## Cíl 300 000 záznamů
 
 Projekt má cílový rozsah 300 000 unikátních čísel. Postup a datový model pro tento objem jsou popsány v [scale-plan.md](scale-plan.md). Cíle nelze dosahovat generováním čísel ani neoprávněným kopírováním komunitních databází; je nutný licencovaný export, výslovné svolení nebo API s povoleným hromadným užitím.
+
+
+## Ručně ověřené záznamy – 2026-12-15
+
+Při omezené ruční rešerši byly otevřeny a zkontrolovány jednotlivé detailní stránky KdoMiVolal.eu. Do databáze byly doplněny nebo znovu potvrzeny záznamy pro čísla +420 790 401 131, +420 770 156 063, +420 703 462 037 a +420 736 534 652. Uložené popisy jsou stručná shrnutí komunitních hlášení; nejsou důkazem identity volajícího ani nezávislým potvrzením podvodu. Označení operátora v hlavičce detailu nebylo převáděno na identitu firmy. Zdroje: https://www.kdomivolal.eu/790401131, https://www.kdomivolal.eu/770156063, https://www.kdomivolal.eu/703462037, https://www.kdomivolal.eu/736534652.
