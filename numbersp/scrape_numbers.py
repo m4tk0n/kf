@@ -4,13 +4,14 @@ Sběr telefonních čísel z testovacích zdrojů do adresáře numbersp/.
 
 Výstup:
   numbersp/<web>.jsonl   jeden řádek = jedno číslo (průběžně se dopisuje, skript umí navázat)
-  numbersp/all.csv       sloučený unikátní seznam: number,country,category,company,operator,sources
+  numbersp/db/phones-*.jsonl  deduplikovaná databáze, jeden telefon na řádek, max. 1 MB na soubor
+  numbersp/db/manifest.json   index souborů a počtu záznamů
 
 Použití:
   pip install requests beautifulsoup4 phonenumbers
   python scrape_numbers.py                       # všechny weby, max 200 čísel na web
   python scrape_numbers.py --sites kdomivolal vyhledatcislo --max 2000 --delay 2
-  python scrape_numbers.py --merge-only          # jen znovu sloučí all.csv
+  python scrape_numbers.py --merge-only          # jen znovu sestaví databázové soubory
   python scrape_numbers.py --lookup              # dohledá čísla z ostatních webů i na muzutozvednout
 """
 import argparse
