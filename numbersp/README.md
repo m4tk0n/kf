@@ -49,3 +49,7 @@ python numbersp/scrape_numbers.py --max 500 --delay 2
 ``
 
 Velikost shardů lze změnit parametrem `--max-bytes` u `build_database.py`. Výchozí limit je 1 MB.
+
+## Škálování na 100 milionů+
+
+Pro cílovou architekturu a důležité omezení GitHub úložiště viz [SCALE_ARCHITECTURE.md](SCALE_ARCHITECTURE.md). GitHub slouží pro kód a schéma, nikoli jako databázové úložiště desítek GB. Současný JSONL builder je pouze počáteční prototyp; není zatím 100M-ready produkční databáze. Pro ostrý provoz je nutné připojit trvalé objektové úložiště, canonical databázi a vyhledávací index. Do té doby se nesmí považovat 30denní Actions artifact za trvalé uložení.
