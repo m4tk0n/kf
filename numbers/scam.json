@@ -101,5 +101,115 @@
     ],
     "first_seen": null,
     "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420221345065",
+    "country": "CZ",
+    "region": "Praha",
+    "company": null,
+    "company_status": "unknown",
+    "reported_as": [
+      "221 345 065"
+    ],
+    "categories": [
+      "scam",
+      "telemarketing"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "medium",
+      "summary": "Uživatelé popisují nabídku investování do akcií a cenných papírů a snahu přimět volaného k hovoru se specialistou; další komentář zmiňuje call centrum."
+    },
+    "reports": [
+      {
+        "date": "2026-12-05",
+        "rating": "bothersome",
+        "summary": "Nabídka zhodnocení prostředků v akciích a cenných papírech, snaha sjednat hovor se specialistou."
+      },
+      {
+        "date": "2026-12-05",
+        "rating": "negative",
+        "summary": "Uživatel uvádí ukrajinsky mluvícího pracovníka call centra."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/221345065",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420292331672",
+    "country": "CZ",
+    "region": "Praha",
+    "company": null,
+    "company_status": "unknown",
+    "reported_as": [
+      "292 331 672"
+    ],
+    "categories": [
+      "scam"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "medium",
+      "summary": "Jedno negativní hlášení popisuje podvodné tvrzení o penězích na účtu s cílem je vylákat."
+    },
+    "reports": [
+      {
+        "date": "2026-07-06",
+        "rating": "negative",
+        "summary": "Podvodné tvrzení, že na účtu jsou peníze, s cílem okrást volaného."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/292331672",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420736534652",
+    "country": "CZ",
+    "region": null,
+    "company": "T-Mobile",
+    "company_status": "directory_label",
+    "reported_as": [
+      "736 534 652"
+    ],
+    "categories": [
+      "scam"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "high",
+      "summary": "Více negativních hlášení popisuje pokusy o podvod s údajnou zásilkou a strženou etiketou; operátor T-Mobile je údaj z detailu čísla."
+    },
+    "reports": [
+      {
+        "date": "2026-12-09",
+        "rating": "negative",
+        "summary": "Pokus o podvod, obtěžující telefonát."
+      },
+      {
+        "date": "2026-12-08",
+        "rating": "negative",
+        "summary": "Volající tvrdil, že byla stržena etiketa s přesnou adresou na doručované zásilce."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/736534652",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
   }
 ]
