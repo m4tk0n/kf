@@ -1,1 +1,40 @@
-[]
+[
+  {
+    "phone": "+420731421597",
+    "country": "CZ",
+    "company": "DPD",
+    "company_status": "user_reported",
+    "reported_as": [
+      "731 421 597"
+    ],
+    "categories": [
+      "delivery",
+      "positive"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "high",
+      "summary": "Dvě komentářová hlášení identifikují DPD; jedno výslovně hodnotí kurýra jako ochotného."
+    },
+    "reports": [
+      {
+        "date": "2023-12-28",
+        "rating": "neutral",
+        "summary": "DPD, ochotný kurýr."
+      },
+      {
+        "date": "2021-08-12",
+        "rating": "neutral",
+        "summary": "DPD."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/731421597",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  }
+]
