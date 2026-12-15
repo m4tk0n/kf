@@ -349,89 +349,10 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
 
 
 def merge(out_dir, ctu_path=None):
-    ctu = None
-    if ctu_path and Path(ctu_path).exists():
-        try:
-            from ctu_download import CtuLookup
-            ctu = CtuLookup(ctu_path)
-        except Exception as e:
-            print("ČTÚ tabulku se nepodařilo načíst:", e)
-    rows = {}
-    for p in sorted(out_dir.glob("*.jsonl")):
-        for r in iter_jsonl(p):
-            if not isinstance(r, dict) or not r.get("number") or not r.get("source"):
-                continue
-            cur = rows.setdefault(r["number"], {
-                "number": r["number"], "country": r.get("country"), "company": None,
-                "sources": set(), "observations": 0, "spam_reports": 0,
-                "scam_reports": 0, "safe_reports": 0, "neutral_reports": 0,
-                "unknown_reports": 0})
-            cur["sources"].add(r["source"])
-            cur["observations"] += 1
-            category = r.get("category", "unknown")
-            if category in ("spam", "scam", "safe", "neutral"):
-                cur[category + "_reports"] += 1
-            else:
-                cur["unknown_reports"] += 1
-            cur["company"] = cur["company"] or r.get("company")
-            cur["country"] = cur["country"] or r.get("country")
-    # Výstupy zapisujeme do .tmp a po dokončení atomicky přejmenujeme.
-    # Čtenář tak nikdy neuvidí napůl zapsaný all.csv nebo all.txt.
-    csv_path = out_dir / "all.csv"
-    csv_tmp = out_dir / "all.csv.tmp"
-    with csv_tmp.open("w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh, lineterminator="\n")
-        w.writerow(["number", "country", "rating", "spam_score", "confidence",
-                    "observations", "spam_reports", "scam_reports", "safe_reports",
-                    "neutral_reports", "company", "operator", "sources"])
-        for number in sorted(rows):
-            r = rows[number]
-            risk = r["spam_reports"] + r["scam_reports"]
-            safe = r["safe_reports"]
-            classified = risk + safe
-            spam_score = round(100 * risk / classified) if classified else ""
-            if not classified:
-                rating, confidence = "unknown", "none"
-            elif risk > safe:
-                rating = "scam" if r["scam_reports"] > r["spam_reports"] else "spam"
-                confidence = "high" if classified >= 5 and len(r["sources"]) >= 2 else ("medium" if classified >= 2 else "low")
-            elif safe > risk:
-                rating = "safe"
-                confidence = "high" if classified >= 5 and len(r["sources"]) >= 2 else ("medium" if classified >= 2 else "low")
-            else:
-                rating, confidence = "mixed", "low"
-            op = ctu.find(number) if ctu else ""
-            w.writerow([number, r["country"] or "", rating, spam_score, confidence,
-                        r["observations"], r["spam_reports"], r["scam_reports"],
-                        r["safe_reports"], r["neutral_reports"], r["company"] or "",
-                        op or "", ",".join(sorted(r["sources"]))])
-        fh.flush()
-        os.fsync(fh.fileno())
-    os.replace(csv_tmp, csv_path)
+    """Build the compact deduplicated database in bounded JSONL shards."""
+    from build_database import build
+    build(out_dir)
 
-    # TXT: UTF-8, LF, jedno unikátní E.164 číslo na řádek; zápis po řádcích.
-    txt_path = out_dir / "all.txt"
-    txt_tmp = out_dir / "all.txt.tmp"
-    with txt_tmp.open("w", encoding="utf-8", newline="\n") as fh:
-        for number in sorted(rows):
-            fh.write(number + "\n")
-        fh.flush()
-        os.fsync(fh.fileno())
-    os.replace(txt_tmp, txt_path)
-
-    # Kontrola po zápisu probíhá streamově, bez načítání celého TXT do paměti.
-    count = 0
-    previous = None
-    with txt_path.open("r", encoding="utf-8", newline="") as fh:
-        for line in fh:
-            number = line.rstrip("\r\n")
-            if not number or not number.startswith("+") or number <= (previous or ""):
-                raise RuntimeError(f"Kontrola {txt_path} selhala na řádku {count + 1}")
-            previous = number
-            count += 1
-    if count != len(rows):
-        raise RuntimeError(f"Kontrola počtu selhala: očekáváno {len(rows)}, zapsáno {count}")
-    print(f"Sloučeno a ověřeno {count} unikátních čísel; all.txt má {txt_path.stat().st_size} B")
 
 
 def main():
