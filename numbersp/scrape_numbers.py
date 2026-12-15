@@ -413,7 +413,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
         html, rec = result
         done.add(e164)
         saved += 1
-        for found_url, (num, hint) in extract_links(html, url, cfg["num_re"]).items():
+        for found_url, (num, hint) in parser.extract_links(html, url, cfg["num_re"]).items():
             if found_url not in seen:
                 seen.add(found_url)
                 queue.append(found_url)
