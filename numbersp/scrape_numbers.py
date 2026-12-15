@@ -353,7 +353,7 @@ def merge(out_dir, ctu_path=None):
     txt_path = out_dir / "all.txt"
     with txt_path.open("w", encoding="utf-8") as fh:
         for number in sorted(rows):
-            fh.write(number + "\\n")
+            fh.write(number + "\n")
     print(f"Sloučeno {len(rows)} unikátních čísel do {out_dir / 'all.csv'} a {txt_path}")
 
 
