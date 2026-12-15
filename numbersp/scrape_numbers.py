@@ -73,8 +73,7 @@ SITES = {
     "muzutozvednout": {
         "base": "https://www.muzutozvednout.cz",
         "seeds": ["/"],
-        # Úvodní strana žádné odkazy na čísla nemá. Tvar URL je NEOVĚŘENÝ,
-        # ověř ho v prohlížeči (vyhledej číslo a podívej se do adresního řádku).
+        # Detailní stránky používají ověřenou cestu /telefonni-cislo/<národní číslo>.
         "num_re": r"^/telefonni-cislo/(\d{6,})/?$",
         "lookup": "https://www.muzutozvednout.cz/telefonni-cislo/{national}",
         "lookup_country": "CZ",
