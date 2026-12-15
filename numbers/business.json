@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "phone": "+420770384526",
+    "country": "CZ",
+    "company": null,
+    "company_status": "unknown",
+    "reported_as": [
+      "770 384 526"
+    ],
+    "categories": [
+      "telemarketing",
+      "business"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "low",
+      "summary": "Uživatel uvádí nabídku kominických prací; název firmy není znám."
+    },
+    "reports": [
+      {
+        "date": "2026-12-14",
+        "rating": "negative",
+        "summary": "Nabídka kominických prací."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/770384526",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  }
+]
