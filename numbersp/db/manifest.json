@@ -3,7 +3,7 @@
   "encoding": "utf-8",
   "partition": "ISO 3166-1 alpha-2 / first national digit / second national digit",
   "max_shard_bytes": 1000000,
-  "records": 1323,
+  "records": 1343,
   "ctu_range_segments": 13215,
   "ctu_files": [
     "CZ/2/1/ctu-ranges.jsonl",
@@ -194,7 +194,7 @@
     },
     {
       "file": "CZ/4/9/phones-00001.jsonl",
-      "bytes": 570
+      "bytes": 667
     },
     {
       "file": "CZ/5/1/phones-00001.jsonl",
@@ -234,7 +234,7 @@
     },
     {
       "file": "CZ/6/0/phones-00001.jsonl",
-      "bytes": 26341
+      "bytes": 26438
     },
     {
       "file": "CZ/6/6/phones-00001.jsonl",
@@ -254,11 +254,11 @@
     },
     {
       "file": "CZ/7/2/phones-00001.jsonl",
-      "bytes": 20587
+      "bytes": 20975
     },
     {
       "file": "CZ/7/3/phones-00001.jsonl",
-      "bytes": 23286
+      "bytes": 23480
     },
     {
       "file": "CZ/7/4/phones-00001.jsonl",
@@ -274,7 +274,7 @@
     },
     {
       "file": "CZ/7/9/phones-00001.jsonl",
-      "bytes": 3188
+      "bytes": 3285
     },
     {
       "file": "CZ/8/0/phones-00001.jsonl",
@@ -425,6 +425,10 @@
       "bytes": 290
     },
     {
+      "file": "IT/3/5/phones-00001.jsonl",
+      "bytes": 97
+    },
+    {
       "file": "KZ/7/0/phones-00001.jsonl",
       "bytes": 95
     },
@@ -466,6 +470,10 @@
     },
     {
       "file": "NZ/2/1/phones-00001.jsonl",
+      "bytes": 97
+    },
+    {
+      "file": "PH/9/4/phones-00001.jsonl",
       "bytes": 97
     },
     {
@@ -538,11 +546,11 @@
     },
     {
       "file": "SK/9/0/phones-00001.jsonl",
-      "bytes": 1722
+      "bytes": 2304
     },
     {
       "file": "SK/9/1/phones-00001.jsonl",
-      "bytes": 1152
+      "bytes": 1346
     },
     {
       "file": "SK/9/2/phones-00001.jsonl",
@@ -550,7 +558,7 @@
     },
     {
       "file": "SK/9/4/phones-00001.jsonl",
-      "bytes": 776
+      "bytes": 873
     },
     {
       "file": "SK/9/5/phones-00001.jsonl",
