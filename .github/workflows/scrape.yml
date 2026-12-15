@@ -4,6 +4,8 @@ permissions:
   contents: write
 
 on:
+  schedule:
+    - cron: "23 2 * * *"
   workflow_dispatch:
     inputs:
       max:
@@ -47,8 +49,8 @@ jobs:
           python numbersp/scrape_numbers.py \
             --out numbersp \
             --ctu numbersp/ctu_ranges.csv \
-            --max "${{ inputs.max }}" \
-            --delay "${{ inputs.delay }}" \
+            --max "${{ inputs.max || '500' }}" \
+            --delay "${{ inputs.delay || '2' }}" \
             ${{ inputs.sites != '' && format('--sites {0}', inputs.sites) || '' }}
 
       - name: Ověřit a uložit databázi do GitHubu
