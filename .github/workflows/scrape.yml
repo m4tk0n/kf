@@ -42,7 +42,14 @@ jobs:
           if_no_artifact_found: ignore
 
       - name: ČTÚ rozsahy
-        run: python numbersp/ctu_download.py || echo "ČTÚ se nepodařilo stáhnout"
+        run: python numbersp/ctu_download.py || {
+  echo "::warning::ČTÚ se nepodařilo aktualizovat; ponechávám případnou předchozí platnou tabulku."
+  if [ -s numbersp/ctu_ranges.csv ]; then
+    echo "Použije se dříve stažená numbersp/ctu_ranges.csv."
+  else
+    echo "Tabulka ČTÚ není dostupná; scraping pokračuje bez ní."
+  fi
+}
 
       - name: Scraping
         run: |
@@ -79,7 +86,8 @@ jobs:
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- numbersp/*.jsonl numbersp/db numbersp/ctu_ranges.csv
+                    # Přidáváme celý datový adresář; nepovinná tabulka ČTÚ nemusí existovat.
+          git add -A -- numbersp/
           git diff --cached --check
           if ! git diff --cached --quiet; then
             git commit -m "Update phone number database"
@@ -96,4 +104,6 @@ jobs:
           path: |
             numbersp/*.jsonl
             numbersp/*.csv
+            numbersp/db/
+          if-no-files-found: warn
           retention-days: 30
