@@ -13,16 +13,44 @@ EXPLICIT_LABELS = {
     "neznámé": "unknown", "nehodnoceno": "unknown",
     "zatím bez hodnocení": "unknown",
 }
-COMPANY_RE = re.compile(
-    r"(?:firma|společnost|spol\.|operátor|banka)\s*[:\-–]\s*([A-ZÁ-Ž0-9][^\n.,;|]{2,60})",
+
+# Company extraction is intentionally limited to a standalone, explicitly
+# labelled line. A sentence or comment mentioning a company is not evidence.
+COMPANY_LINE_RE = re.compile(
+    r"^\\s*(?:firma|společnost|operátor|banka)\\s*[:\\-–]\\s*"
+    r"([A-ZÁ-Ž0-9][^\\r\\n]{1,59})\\s*$",
     re.I,
 )
+COMPANY_BAD_WORDS = {
+    "máte", "máš", "založen", "založený", "účet", "finanční",
+    "nabídka", "volání", "s tím", "ověření", "údajně",
+}
+
 
 def clean_soup(html):
     soup = BeautifulSoup(html or "", "html.parser")
     for node in soup(["script", "style", "nav", "footer", "header", "noscript"]):
         node.decompose()
     return soup
+
+
+def extract_company(text):
+    for line in (text or "").splitlines():
+        match = COMPANY_LINE_RE.fullmatch(line.strip())
+        if not match:
+            continue
+        value = " ".join(match.group(1).strip().split())
+        words = re.findall(r"[A-Za-zÁ-ž]+", value.lower())
+        if not value or len(value) > 60 or len(words) > 6:
+            continue
+        if any(word in COMPANY_BAD_WORDS for word in words):
+            continue
+        # Reject sentence-like values; retain common legal suffix punctuation.
+        if any(mark in value for mark in (";", "!", "?", ",")):
+            continue
+        return value
+    return None
+
 
 def detail(html, label_selectors=(), hint=None):
     soup = clean_soup(html)
@@ -38,11 +66,11 @@ def detail(html, label_selectors=(), hint=None):
             if candidate in EXPLICIT_LABELS:
                 label = candidate
                 break
-    text = soup.get_text(" ", strip=True)
-    match = COMPANY_RE.search(text)
+    text = soup.get_text("\\n", strip=True)
     category = EXPLICIT_LABELS.get(label, "unknown")
-    return {"title": title, "text": text, "company": match.group(1).strip() if match else None,
+    return {"title": title, "text": text, "company": extract_company(text),
             "category": category, "category_source": "explicit_label" if label else "none"}
+
 
 def links(html, page_url, num_re, hint_selectors=()):
     soup = BeautifulSoup(html or "", "html.parser")
