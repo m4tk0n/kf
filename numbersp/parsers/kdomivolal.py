@@ -20,7 +20,7 @@ def parse_detail(html, hint=None):
             found = re.search(r"\b\d+\s*[-:]\s*(Užitečné|Neutrální|Obtěžující|Nebezpečné)\b", line, re.I)
             if found:
                 label = found.group(1).lower()
-                votes[RATING[label]] += 1
+                votes[RATING[label]] += int(found.group(0).split('-', 1)[0].strip())
         if votes:
             top = votes.most_common()
             if len(top) == 1 or top[0][1] > top[1][1]:
