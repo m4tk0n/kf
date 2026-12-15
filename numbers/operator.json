@@ -162,5 +162,105 @@
     ],
     "first_seen": null,
     "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420800737373",
+    "country": "CZ",
+    "region": null,
+    "company": "T-Mobile",
+    "company_status": "user_reported",
+    "reported_as": [
+      "800737373"
+    ],
+    "categories": [
+      "operator"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "medium",
+      "summary": "Uživatel identifikuje hovor jako pracovníka T-Mobile; není potvrzeno, zda jde o oficiální číslo operátora."
+    },
+    "reports": [
+      {
+        "date": "2026-09-04",
+        "rating": "negative",
+        "summary": "Uživatel identifikuje hovor jako pracovníka T-Mobile; není potvrzeno, zda jde o oficiální číslo operátora."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/800737373",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420603604605",
+    "country": "CZ",
+    "region": null,
+    "company": "T-Mobile",
+    "company_status": "user_reported",
+    "reported_as": [
+      "603604605"
+    ],
+    "categories": [
+      "operator",
+      "positive"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "medium",
+      "summary": "Uživatel uvádí pracovnici T-Mobile, která pomohla vyřídit SIM."
+    },
+    "reports": [
+      {
+        "date": "2026-11-24",
+        "rating": "negative",
+        "summary": "Uživatel uvádí pracovnici T-Mobile, která pomohla vyřídit SIM."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/603604605",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
+  },
+  {
+    "phone": "+420720720156",
+    "country": "CZ",
+    "region": null,
+    "company": "O2",
+    "company_status": "user_reported",
+    "reported_as": [
+      "720720156"
+    ],
+    "categories": [
+      "operator"
+    ],
+    "classification": {
+      "status": "user_reported",
+      "confidence": "medium",
+      "summary": "Uživatel identifikuje volajícího jako O2; konkrétní důvod hovoru se v komentáři liší."
+    },
+    "reports": [
+      {
+        "date": "2026-10-22",
+        "rating": "negative",
+        "summary": "Uživatel identifikuje volajícího jako O2; konkrétní důvod hovoru se v komentáři liší."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kdomivolal.eu/720720156",
+        "retrieved": "2026-12-15"
+      }
+    ],
+    "first_seen": null,
+    "last_checked": "2026-12-15"
   }
 ]
