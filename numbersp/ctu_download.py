@@ -168,8 +168,8 @@ def build(rows, keep_expired=False):
     print("Sloupce v souboru:", headers)
     c_num = pick(headers, "cislo", exclude=("jednaci", "reference", "pocet"))
     c_op = pick(headers, "podnikatel")
-    c_from = pick(headers, "od")
-    c_to = pick(headers, "do")
+    c_from = pick(headers, "prideleno", "od")
+    c_to = pick(headers, "prideleno", "do")
     if not (c_num and c_op):
         sys.exit("Nepoznal jsem sloupce, uprav pick() podle výpisu výše.")
     today = dt.date.today()
