@@ -1,5 +1,32 @@
-"""Parser for vyhledatcislo.cz."""
+"""Parser for vyhledatcislo.cz: derive verdict only from explicit comment labels."""
+import re
+from collections import Counter
 from .base import detail, links
-LABEL_SELECTORS = ()  # Avoid interpreting page title/keywords as a rating.
-def parse_detail(html, hint=None): return detail(html, LABEL_SELECTORS, hint)
-def extract_links(html, page_url, num_re): return links(html, page_url, num_re)
+
+LABELS = {
+    "nebezpečné": "scam", "obtěžující": "spam",
+    "bezpečné": "safe", "užitečné": "safe", "neutrální": "neutral",
+}
+def parse_detail(html, hint=None):
+    result = detail(html, (), hint)
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html or "", "html.parser")
+    text = soup.get_text("\n", strip=True)
+    match = re.search(r"Komentáře k číslu.*?(?=Tipy na články|Další čísla|Menu|$)", text, re.I | re.S)
+    if match:
+        votes = Counter()
+        for line in match.group(0).splitlines():
+            label = " ".join(line.strip().lower().split())
+            if label in LABELS:
+                votes[LABELS[label]] += 1
+        if votes:
+            top = votes.most_common()
+            if len(top) == 1 or top[0][1] > top[1][1]:
+                result["category"] = top[0][0]
+                result["category_source"] = "comment_verdict_majority"
+            else:
+                result["category"] = "unknown"
+                result["category_source"] = "comment_verdict_tie"
+    return result
+def extract_links(html, page_url, num_re):
+    return links(html, page_url, num_re)
