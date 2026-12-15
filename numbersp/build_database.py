@@ -72,7 +72,7 @@ def build(root: Path, limit: int):
     db.execute("""
         CREATE TABLE votes (
             number TEXT, source TEXT, category TEXT,
-            PRIMARY KEY(number, source, category)
+            PRIMARY KEY(number, source)
         )
     """)
     files = sorted(p for p in root.glob("*.jsonl") if p.is_file())
@@ -97,10 +97,13 @@ def build(root: Path, limit: int):
                     country=COALESCE(NULLIF(phones.country,''), excluded.country),
                     company=COALESCE(NULLIF(phones.company,''), excluded.company)""",
                     (number, row.get("country") or "", row.get("company") or ""))
-                # Count at most one vote per number, source and category.
+                # Jeden zdroj má pro číslo pouze jeden aktuální hlas.
+                # Novější snapshot přepíše starou kategorii, aby historický scam
+                # z téhož zdroje nezůstával navždy započítaný.
                 source = str(row.get("source") or path.stem)
-                db.execute("INSERT OR IGNORE INTO votes VALUES(?,?,?)",
-                           (number, source, category))
+                db.execute("""INSERT INTO votes VALUES(?,?,?)
+                    ON CONFLICT(number, source) DO UPDATE SET
+                    category=excluded.category""", (number, source, category))
         db.commit()
 
     for category in CATEGORIES:
