@@ -1,8 +1,10 @@
 """Offline regression tests for the six source-specific phone parsers."""
 import unittest
 from unittest.mock import Mock, patch
+from types import SimpleNamespace
+from pathlib import Path
 
-from numbersp.scrape_numbers import Fetcher
+from numbersp.scrape_numbers import Fetcher, commit_checkpoint
 
 from numbersp.parsers import get
 from numbersp.parsers.base import extract_company
@@ -127,6 +129,22 @@ class ParserTests(unittest.TestCase):
         with patch("numbersp.scrape_numbers.time.sleep"):
             self.assertEqual(fetcher.get("https://example.test/transient"), "<html>ok</html>")
         self.assertEqual(fetcher.session.get.call_count, 2)
+
+
+    def test_checkpoint_rebases_before_push(self):
+        calls = []
+        def fake_run(args, **kwargs):
+            calls.append(args)
+            if args == ["git", "diff", "--cached", "--quiet"]:
+                return SimpleNamespace(returncode=1)
+            return SimpleNamespace(returncode=0)
+        with patch("numbersp.scrape_numbers.subprocess.run", side_effect=fake_run):
+            commit_checkpoint([Path("numbersp/source-data/test/CZ/1/2/observations-00001.jsonl")])
+        self.assertIn(["git", "pull", "--rebase", "origin", "main"], calls)
+        self.assertLess(
+            calls.index(["git", "pull", "--rebase", "origin", "main"]),
+            calls.index(["git", "push"]),
+        )
 
 if __name__ == "__main__":
     unittest.main()
