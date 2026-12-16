@@ -3,7 +3,7 @@
   "encoding": "utf-8",
   "partition": "ISO 3166-1 alpha-2 / first national digit / second national digit",
   "max_shard_bytes": 1000000,
-  "records": 3242,
+  "records": 3243,
   "ctu_range_segments": 13215,
   "ctu_files": [
     "CZ/2/1/ctu-ranges.jsonl",
@@ -126,7 +126,7 @@
     },
     {
       "file": "CZ/2/2/phones-00001.jsonl",
-      "bytes": 12930
+      "bytes": 13064
     },
     {
       "file": "CZ/2/3/phones-00001.jsonl",
