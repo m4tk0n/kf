@@ -16,7 +16,10 @@ from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
-from parsers import get as get_parser
+if __package__:
+    from .parsers import get as get_parser
+else:
+    from parsers import get as get_parser
 
 try:
     import phonenumbers
