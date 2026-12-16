@@ -252,6 +252,9 @@ def commit_checkpoint(paths):
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         return
     subprocess.run(["git", "commit", "-m", "Checkpoint sharded source observations"], check=True)
+    # Other repository changes may land while this long-running scrape is active.
+    # Rebase the checkpoint before pushing instead of failing on a non-fast-forward.
+    subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=True)
     subprocess.run(["git", "push"], check=True)
 
 
