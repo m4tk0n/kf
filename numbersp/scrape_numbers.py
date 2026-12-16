@@ -134,36 +134,47 @@ class Fetcher:
             print(f"[FETCH] robots_disallowed: {url}", flush=True)
             return None
         last_error = None
-        was_blocked = False
-        for attempt in range(3):
+        for attempt in range(2):
             time.sleep(self.delay + random.random())
             try:
                 response = self.session.get(url, timeout=20)
             except Exception as exc:
                 last_error = f"request_error:{type(exc).__name__}"
-                time.sleep(3 * (attempt + 1))
-                continue
+                if attempt == 0:
+                    time.sleep(3)
+                    continue
+                break
             if response.status_code == 200:
                 self.blocked = 0
                 return response.text
             last_error = f"http_{response.status_code}"
-            if response.status_code in (403, 429, 503):
-                was_blocked = True
-                if attempt == 0:
-                    # Diagnostika: kdo blokuje (Cloudflare apod.)
-                    h = response.headers
-                    print(
-                        f"[FETCH] {last_error} server={h.get('server')} "
-                        f"cf-ray={h.get('cf-ray')} body={response.text[:150]!r}",
-                        flush=True,
-                    )
-                time.sleep(15 * (attempt + 1))
+            if response.status_code == 403:
+                # Forbidden is an access decision, not a transient network error.
+                self.blocked += 1
+                print(f"[FETCH] {last_error}; URL skipped: {url}", flush=True)
+                return None
+            if response.status_code == 429:
+                # Stop the source on rate limiting; do not keep sending requests.
+                self.blocked = 3
+                retry_after = response.headers.get("Retry-After")
+                print(
+                    f"[FETCH] {last_error}; source paused"
+                    + (f", Retry-After={retry_after}" if retry_after else "")
+                    + f": {url}",
+                    flush=True,
+                )
+                return None
+            if response.status_code == 503 and attempt == 0:
+                retry_after = response.headers.get("Retry-After")
+                try:
+                    wait = min(30, max(0, int(retry_after))) if retry_after else 5
+                except ValueError:
+                    wait = 5
+                time.sleep(wait)
                 continue
             print(f"[FETCH] {last_error}: {url}", flush=True)
             return None
-        if was_blocked:
-            self.blocked += 1  # jednou za URL, ne za každý pokus
-        print(f"[FETCH] {last_error or 'request_failed'} after retries: {url}", flush=True)
+        print(f"[FETCH] {last_error or 'request_failed'} after retry: {url}", flush=True)
         return None
 
 def repair_jsonl_tail(path):
@@ -337,10 +348,11 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
         if other != name:
             for path in source_files(out_dir, other):
                 known |= load_done(path)
-    saved, pending_paths = 0, set()
+    saved, attempted, pending_paths = 0, 0, set()
     for number in sorted(known - done):
-        if saved >= max_n or fetcher.blocked >= 3:
+        if attempted >= max_n or fetcher.blocked >= 3:
             break
+        attempted += 1
         if cfg.get("lookup_country") == "CZ" and not number.startswith("+420"):
             continue
         national = number[4:] if number.startswith("+420") else number.lstrip("+")
@@ -363,7 +375,7 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
             pending_paths.clear()
     if pending_paths:
         commit_checkpoint(pending_paths)
-    print(f"[{name}] lookup hotovo, uloženo {saved}")
+    print(f"[{name}] lookup hotovo: požadavků {attempted}, uloženo {saved}")
 
 
 def merge(out_dir, ctu_path=None):
