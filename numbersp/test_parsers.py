@@ -1,5 +1,8 @@
 """Offline regression tests for the six source-specific phone parsers."""
 import unittest
+from unittest.mock import Mock, patch
+
+from numbersp.scrape_numbers import Fetcher
 
 from numbersp.parsers import get
 from numbersp.parsers.base import extract_company
@@ -83,6 +86,47 @@ class ParserTests(unittest.TestCase):
         self.assertIsNone(extract_company("s tím že máte založen investiční účet na kterém máte finanční…"))
         self.assertIsNone(extract_company("Komentář: volal mi operátor: nabídka půjčky"))
 
+
+
+    def test_fetcher_does_not_retry_forbidden_url(self):
+        fetcher = Fetcher.__new__(Fetcher)
+        fetcher.delay = 0
+        fetcher.rp = None
+        fetcher.blocked = 0
+        fetcher.session = Mock()
+        fetcher.session.get.return_value = Mock(status_code=403, headers={"server": "nginx"}, text="Forbidden")
+        with patch("numbersp.scrape_numbers.time.sleep") as sleep:
+            self.assertIsNone(fetcher.get("https://example.test/blocked"))
+        fetcher.session.get.assert_called_once()
+        sleep.assert_called_once()
+        self.assertEqual(fetcher.blocked, 1)
+
+    def test_fetcher_stops_source_on_rate_limit(self):
+        fetcher = Fetcher.__new__(Fetcher)
+        fetcher.delay = 0
+        fetcher.rp = None
+        fetcher.blocked = 0
+        fetcher.session = Mock()
+        fetcher.session.get.return_value = Mock(status_code=429, headers={"Retry-After": "120"}, text="Too many requests")
+        with patch("numbersp.scrape_numbers.time.sleep") as sleep:
+            self.assertIsNone(fetcher.get("https://example.test/limited"))
+        fetcher.session.get.assert_called_once()
+        sleep.assert_called_once()
+        self.assertEqual(fetcher.blocked, 3)
+
+    def test_fetcher_retries_transient_server_error_once(self):
+        fetcher = Fetcher.__new__(Fetcher)
+        fetcher.delay = 0
+        fetcher.rp = None
+        fetcher.blocked = 0
+        fetcher.session = Mock()
+        fetcher.session.get.side_effect = [
+            Mock(status_code=503, headers={}, text="Unavailable"),
+            Mock(status_code=200, headers={}, text="<html>ok</html>"),
+        ]
+        with patch("numbersp.scrape_numbers.time.sleep"):
+            self.assertEqual(fetcher.get("https://example.test/transient"), "<html>ok</html>")
+        self.assertEqual(fetcher.session.get.call_count, 2)
 
 if __name__ == "__main__":
     unittest.main()
