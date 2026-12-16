@@ -3,6 +3,11 @@ name: scrape-numbers
 permissions:
   contents: write
 
+# Only one scraper may write incremental checkpoints to main at a time.
+concurrency:
+  group: numbersp-scrape
+  cancel-in-progress: false
+
 on:
   schedule:
     - cron: "23 2 * * *"
