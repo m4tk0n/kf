@@ -245,17 +245,36 @@ def append_observation(out_dir, name, record):
 
 
 def commit_checkpoint(paths):
-    paths = sorted({str(p) for p in paths})
+    """Persist the complete scraper state and safely synchronize it with main.
+
+    Stage the whole worktree, not only the observation shards: the scraper may
+    already have changed CTU files or the generated database. Leaving those
+    changes unstaged makes any subsequent rebase fail with 'unstaged changes'.
+    """
     if not paths:
         return
-    subprocess.run(["git", "add", "--", *paths], check=True)
+    subprocess.run(["git", "add", "-A"], check=True)
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         return
-    subprocess.run(["git", "commit", "-m", "Checkpoint sharded source observations"], check=True)
-    # Other repository changes may land while this long-running scrape is active.
-    # Rebase the checkpoint before pushing instead of failing on a non-fast-forward.
-    subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=True)
-    subprocess.run(["git", "push"], check=True)
+    subprocess.run(["git", "commit", "-m", "Checkpoint phone number scraper data"], check=True)
+
+    # A concurrent workflow may update main between our checkout and push.
+    # The worktree is clean after the commit, so fetch + rebase is safe. Retry
+    # a rejected push after refreshing the remote; never force-push data.
+    for attempt in range(3):
+        subprocess.run(["git", "fetch", "origin", "main"], check=True)
+        try:
+            subprocess.run(["git", "rebase", "origin/main"], check=True)
+        except subprocess.CalledProcessError:
+            subprocess.run(["git", "rebase", "--abort"], check=False)
+            raise
+        try:
+            subprocess.run(["git", "push", "origin", "HEAD:main"], check=True)
+            return
+        except subprocess.CalledProcessError:
+            if attempt == 2:
+                raise
+            print(f"[GIT] push odmítnut; opakuji synchronizaci ({attempt + 2}/3)", flush=True)
 
 
 def scrape_site(name, cfg, out_dir, max_n, delay):
