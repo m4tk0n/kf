@@ -23,7 +23,19 @@ try:
 except ImportError:
     phonenumbers = None
 
-UA = "Mozilla/5.0 (compatible; number-test-scraper/1.0)"
+try:
+    # Napodobuje TLS otisk prohlížeče; obyčejné requests dostává od webů za ochranou často 403.
+    from curl_cffi import requests as cffi_requests
+except ImportError:
+    cffi_requests = None
+
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+HEADERS = {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "cs-CZ,cs;q=0.9,en;q=0.7",
+    "Upgrade-Insecure-Requests": "1",
+}
 SITES = {
     "kdomivolal": {
         "base": "https://www.kdomivolal.eu",
@@ -87,8 +99,17 @@ def normalize(raw):
 class Fetcher:
     def __init__(self, base, delay):
         self.delay = delay
-        self.session = requests.Session()
-        self.session.headers.update({"User-Agent": UA, "Accept-Language": "cs,en;q=0.8"})
+        self.base = base
+        if cffi_requests:
+            # User-Agent a TLS otisk nastaví impersonate="chrome"
+            self.session = cffi_requests.Session(impersonate="chrome")
+            self.session.headers.update(HEADERS)
+            self.engine = "curl_cffi"
+        else:
+            self.session = requests.Session()
+            self.session.headers.update({"User-Agent": UA, **HEADERS})
+            self.engine = "requests"
+        print(f"[FETCH] engine={self.engine}: {base}", flush=True)
         self.rp = robotparser.RobotFileParser()
         self.robots_status = "not_checked"
         try:
@@ -101,10 +122,11 @@ class Fetcher:
                 self.rp = None
                 self.robots_status = f"http_{response.status_code}"
                 print(f"[FETCH] robots.txt {self.robots_status}: {base}", flush=True)
-        except requests.RequestException as exc:
+        except Exception as exc:
             self.rp = None
             self.robots_status = "request_error"
             print(f"[FETCH] robots.txt request_error ({type(exc).__name__}): {base}", flush=True)
+        # Počet URL v řadě, které selhaly kvůli blokaci (403/429/503) i po všech pokusech.
         self.blocked = 0
 
     def get(self, url):
@@ -112,15 +134,12 @@ class Fetcher:
             print(f"[FETCH] robots_disallowed: {url}", flush=True)
             return None
         last_error = None
+        was_blocked = False
         for attempt in range(3):
             time.sleep(self.delay + random.random())
             try:
                 response = self.session.get(url, timeout=20)
-            except requests.Timeout:
-                last_error = "timeout"
-                time.sleep(3 * (attempt + 1))
-                continue
-            except requests.RequestException as exc:
+            except Exception as exc:
                 last_error = f"request_error:{type(exc).__name__}"
                 time.sleep(3 * (attempt + 1))
                 continue
@@ -129,14 +148,23 @@ class Fetcher:
                 return response.text
             last_error = f"http_{response.status_code}"
             if response.status_code in (403, 429, 503):
-                self.blocked += 1
+                was_blocked = True
+                if attempt == 0:
+                    # Diagnostika: kdo blokuje (Cloudflare apod.)
+                    h = response.headers
+                    print(
+                        f"[FETCH] {last_error} server={h.get('server')} "
+                        f"cf-ray={h.get('cf-ray')} body={response.text[:150]!r}",
+                        flush=True,
+                    )
                 time.sleep(15 * (attempt + 1))
                 continue
             print(f"[FETCH] {last_error}: {url}", flush=True)
             return None
+        if was_blocked:
+            self.blocked += 1  # jednou za URL, ne za každý pokus
         print(f"[FETCH] {last_error or 'request_failed'} after retries: {url}", flush=True)
         return None
-
 
 def repair_jsonl_tail(path):
     if not path.exists() or path.stat().st_size == 0:
@@ -294,6 +322,8 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
 
     if pending:
         commit_checkpoint(pending_paths)
+    if fetcher.blocked >= 3:
+        print(f"[{name}] přerušeno: web opakovaně blokuje požadavky (403/429/503)", flush=True)
     print(f"[{name}] hotovo: aktualizováno {refreshed}, nově nalezeno {saved}")
 
 
