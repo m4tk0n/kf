@@ -14,7 +14,7 @@ on:
         required: true
       sites:
         description: "Zdroje (prázdné = všechny nakonfigurované zdroje)"
-        default: "kdomivolal vyhledatcislo kdovolal cisloinfo kdovolal_hledam muzutozvednout"
+        default: "vyhledatcislo kdovolal cisloinfo kdovolal_hledam muzutozvednout"
         required: true
       delay:
         description: "Prodleva mezi požadavky v sekundách"
@@ -62,7 +62,7 @@ jobs:
             --max "${{ inputs.max || '500' }}" \
             --delay "${{ inputs.delay || '2' }}" \
             --lookup \
-            --sites ${{ inputs.sites || 'kdomivolal vyhledatcislo kdovolal cisloinfo kdovolal_hledam muzutozvednout' }}
+            --sites ${{ inputs.sites || 'vyhledatcislo kdovolal cisloinfo kdovolal_hledam muzutozvednout' }}
 
       - name: Ověřit a uložit databázi do GitHubu
         if: success()
