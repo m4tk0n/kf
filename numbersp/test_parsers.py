@@ -131,20 +131,31 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(fetcher.session.get.call_count, 2)
 
 
-    def test_checkpoint_rebases_before_push(self):
+    def test_checkpoint_stages_all_changes_and_retries_rejected_push(self):
         calls = []
+        push_attempts = 0
+
         def fake_run(args, **kwargs):
+            nonlocal push_attempts
             calls.append(args)
             if args == ["git", "diff", "--cached", "--quiet"]:
                 return SimpleNamespace(returncode=1)
+            if args == ["git", "push", "origin", "HEAD:main"]:
+                push_attempts += 1
+                if push_attempts == 1:
+                    raise __import__("subprocess").CalledProcessError(1, args)
             return SimpleNamespace(returncode=0)
+
         with patch("numbersp.scrape_numbers.subprocess.run", side_effect=fake_run):
             commit_checkpoint([Path("numbersp/source-data/test/CZ/1/2/observations-00001.jsonl")])
-        self.assertIn(["git", "pull", "--rebase", "origin", "main"], calls)
-        self.assertLess(
-            calls.index(["git", "pull", "--rebase", "origin", "main"]),
-            calls.index(["git", "push"]),
-        )
+
+        self.assertIn(["git", "add", "-A"], calls)
+        self.assertEqual(calls.count(["git", "fetch", "origin", "main"]), 2)
+        self.assertEqual(calls.count(["git", "rebase", "origin/main"]), 2)
+        self.assertEqual(push_attempts, 2)
+        self.assertNotIn(["git", "pull", "--rebase", "origin", "main"], calls)
+        self.assertLess(calls.index(["git", "fetch", "origin", "main"]),
+                        calls.index(["git", "push", "origin", "HEAD:main"]))
 
 if __name__ == "__main__":
     unittest.main()
