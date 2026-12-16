@@ -37,11 +37,11 @@ HEADERS = {
     "Upgrade-Insecure-Requests": "1",
 }
 SITES = {
-    "kdomivolal": {
-        "base": "https://www.kdomivolal.eu",
-        "seeds": ["/", "/home/lastsearched", "/home/mostcommented", "/home/mostsearched"],
-        "num_re": r"^/(\+?\d{6,}|00\d{6,})$",
-    },
+    #     "kdomivolal": {
+    #         "base": "https://www.kdomivolal.eu",
+    #         "seeds": ["/", "/home/lastsearched", "/home/mostcommented", "/home/mostsearched"],
+    #         "num_re": r"^/(\+?\d{6,}|00\d{6,})$",
+    #     },
     "vyhledatcislo": {
         "base": "https://www.vyhledatcislo.cz", "seeds": ["/"],
         "num_re": r"^/cislo/(\+?\d{6,})$",
