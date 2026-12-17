@@ -292,6 +292,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
     refresh_items = sorted(latest.items(), key=lambda item: (item[1].get("fetched_at") or "", item[0]))
     refreshed = saved = pending = 0
     pending_paths = set()
+    print(f"[{name}] nové záznamy: 0 z {max_n}", flush=True)
 
     def fetch_and_append(url, hint=None, expected_number=None):
         nonlocal pending
@@ -350,6 +351,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
             continue
         done.add(number)
         saved += 1
+        print(f"[{saved}/{max_n}] {number}", flush=True)
         for found_url, (_, hint) in parser.extract_links(html, url, cfg["num_re"]).items():
             if found_url not in seen:
                 seen.add(found_url)
@@ -374,6 +376,7 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
             for path in source_files(out_dir, other):
                 known |= load_done(path)
     saved, attempted, pending_paths = 0, 0, set()
+    print(f"[{name}] nové záznamy přes lookup: 0 z {max_n}", flush=True)
     for number in sorted(known - done):
         if attempted >= max_n or fetcher.blocked >= 3:
             break
@@ -395,6 +398,7 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
         }
         pending_paths.add(append_observation(out_dir, name, record))
         saved += 1
+        print(f"[lookup {saved}/{max_n}] {number}", flush=True)
         if saved % 25 == 0:
             commit_checkpoint(pending_paths)
             pending_paths.clear()
