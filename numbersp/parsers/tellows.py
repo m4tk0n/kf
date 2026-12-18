@@ -77,6 +77,11 @@ def _extract_score(soup):
     return None
 
 
+def _number_from_title(title):
+    match = re.search(r"\\b(\\d{6,16})\\s*(?:\\||-|$)", title or "")
+    return match.group(1) if match else ""
+
+
 def _extract_company(title, number, labelled_company=None):
     if labelled_company:
         value = _clean(labelled_company)
@@ -131,8 +136,9 @@ def parse_detail(html, hint=None):
     soup = BeautifulSoup(html or "", "html.parser")
     title = _clean(soup.title.get_text(" ", strip=True) if soup.title else "")
     number = _number_from_url(hint if isinstance(hint, str) and hint.startswith("http") else "")
-    # The scraper passes the page URL as the optional third-party hint only in
-    # some workflows; parse it from canonical/og:url when available otherwise.
+    if not number:
+        number = _number_from_title(title)
+    # Prefer the page's canonical URL when it is available.
     if not number:
         canonical = soup.select_one('link[rel="canonical"][href], meta[property="og:url"][content]')
         if canonical:
