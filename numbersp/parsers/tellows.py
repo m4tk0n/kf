@@ -169,7 +169,15 @@ def parse_detail(html, hint=None):
     # Do not infer the NUMBERSP risk category from Tellows' separate 1-9 score.
     # The source's score and narrative assessment are retained as source evidence.
     page_text = soup.get_text("\n", strip=True)
+    # Tellows explicitly states when the current number has no user reviews.
+    # In that case score 5 / "neutrální" is only a default, not useful evidence.
+    no_reviews = bool(re.search(
+        r"dosud nebyly přidány žádné hodnocení",
+        page_text,
+        re.I,
+    ))
     source_data = {
+        "tellows_no_reviews": no_reviews,
         "tellows_score": score,
         "tellows_searches": searches,
         "tellows_assessment": labelled.get("assessment"),
@@ -187,6 +195,7 @@ def parse_detail(html, hint=None):
         "category": "unknown",
         "category_source": "none",
         "source_data": source_data,
+        "skip": no_reviews,
     }
 
 
