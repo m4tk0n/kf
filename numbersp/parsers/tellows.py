@@ -154,11 +154,11 @@ def parse_detail(html, hint=None):
     company = _extract_company(title, number, labelled.get("company"))
     location = labelled.get("location")
     if location:
-        location = re.sub(r"\\s*-\\s*Česká Republika\\s*$", "", location, flags=re.I)
+        location = re.sub(r"\s*-\s*Česká Republika\s*$", "", location, flags=re.I)
     region = None
     if number:
         region_match = re.search(
-            rf"\\bz\\s+(.+?)\\s+s\\s+{re.escape(number)}(?:\\s*\\||$)",
+            rf"\bz\s+(.+?)\s+s\s+{re.escape(number)}(?:\s*\||$)",
             title,
             re.I,
         )
