@@ -10,7 +10,7 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 | `kdovolal_hledam` | Kdovolal.hledám.info | https://kdovolal.hledam.info/ | Detailní odkaz má tvar `/<9 číslic>-<ID>/`; domovská stránka obsahuje poslední vložená čísla. | Komunitní komentáře. Text může obsahovat osobní názory a neověřená tvrzení. |
 | `vyhledatcislo` | Vyhledat číslo | https://www.vyhledatcislo.cz/ | `/cislo/<číslo>` | Již implementováno ve skriptu. |
 | `kdovolal` | Kdo-volal.eu | https://kdo-volal.eu/ | `/numbers/detail/<číslo>` | Již implementováno ve skriptu. |
-| `kdomivolal` | Kdo mi volal | https://www.kdomivolal.eu/ | Odkazy na čísla na domovských a přehledových stránkách. | Aktuálně vrací 403/429; respektovat blokování a nezvyšovat agresivitu požadavků. |
+
 | `muzutozvednout` | Můžu to zvednout | https://www.muzutozvednout.cz/ | Detail `/telefonni-cislo/<číslo>`; web nemá seznam čísel na domovské stránce. | Čísla se dohledávají podle záznamů z ostatních zdrojů (lookup); tvar URL ověřit pomocí `check_sources.py`. |
 
 ## Kandidáti k technickému ověření – zatím bez automatického scrapingu
@@ -22,6 +22,7 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 | Najdičíslo.cz | https://najdicislo.cz/ | Detail `/telefon/<číslo>/`; žebříček `/nejnebezpecnejsi-telefonni-cisla/`; parser `najdicislo` připraven. | `robots.txt` a malý živý test ještě ověřit. Zdroj je konfigurován pro ruční test, ale není ve výchozím automatickém seznamu. |
 | ČísloInfo.cz | https://cisloinfo.cz/ | Komunitní hlášení a hodnocení. | Samostatná doména; před zařazením ověřit, zda nejde o duplicitní či přesměrovaný obsah a jaká je struktura detailů. |
 | Kdovolal.cz | https://kdovolal.cz/ | Starší česká databáze uváděná v přehledech zdrojů. | Aktuální dostupnost a technická struktura nebyly ověřeny. |
+| Kdo mi volal (kdomivolal) | https://www.kdomivolal.eu/ | Odkazy na čísla na domovských a přehledových stránkách. | Aktuálně vrací 403/429; zdroj zůstává mimo výchozí automatický seznam. Respektovat blokování. |
 | Neznámé čísla.cz | https://neznamecisla.cz/ | Oficiální REST API `/api/v1/cislo/<číslo>`; JSON obsahuje typ čísla, veřejné firemní údaje, rizikovost a poslední komentáře. | API token vydává provozovatel na žádost; limit 1 000 dotazů denně. Integrovat až po získání tokenu a ověření podmínek. |
 
 ## Pravidla pro sběr
@@ -45,4 +46,4 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 - Zmeškané.cz: stránka uvádí, že vyhledávání vyžaduje JavaScript a omezuje počet dotazů.
 - Prověř číslo: veřejně popisuje oddělení údajů z ČTÚ, uživatelských zkušeností a statistik vyhledávání.
 
-Poslední revize: 2026-12-15.
+Poslední revize: 2026-12-18.
