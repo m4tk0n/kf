@@ -154,7 +154,17 @@ def parse_detail(html, hint=None):
     company = _extract_company(title, number, labelled.get("company"))
     location = labelled.get("location")
     if location:
-        location = re.sub(r"\s*-\s*Česká Republika\s*$", "", location, flags=re.I)
+        location = re.sub(r"\\s*-\\s*Česká Republika\\s*$", "", location, flags=re.I)
+    region = None
+    if number:
+        region_match = re.search(
+            rf"\\bz\\s+(.+?)\\s+s\\s+{re.escape(number)}(?:\\s*\\||$)",
+            title,
+            re.I,
+        )
+        if region_match:
+            region = _clean(region_match.group(1))
+
 
     # Do not infer the NUMBERSP risk category from Tellows' separate 1-9 score.
     # The source's score and narrative assessment are retained as source evidence.
@@ -165,6 +175,7 @@ def parse_detail(html, hint=None):
         "tellows_assessment": labelled.get("assessment"),
         "tellows_activity": labelled.get("activity"),
         "tellows_location": location,
+        "tellows_region": region,
         "tellows_review_count": _extract_reviews_for_current_number(soup, number),
         "tellows_comments": [],
         "tellows_comments_status": "not_extracted_unverified_markup",
