@@ -85,7 +85,7 @@ SITES = {
     "najdicislo": {
         "base": "https://najdicislo.cz",
         "seeds": ["/", "/nejnebezpecnejsi-telefonni-cisla/"],
-        "num_re": r"^/telefon/(\\+?\\d{6,16})/?$",
+        "num_re": r"^/telefon/(\+?\d{6,16})/?$",
     },
 }
 
