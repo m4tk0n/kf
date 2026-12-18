@@ -1,0 +1,153 @@
+name: Import complete numbersp directory from FTP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: numbersp-ftp-import
+  cancel-in-progress: false
+
+jobs:
+  import-numbersp:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Download complete numbersp directory from FTP
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_PORT: ${{ secrets.FTP_PORT }}
+          FTP_REMOTE_DIR: ${{ secrets.FTP_REMOTE_DIR }}
+        run: |
+          set -euo pipefail
+          : "${FTP_SERVER:?Missing GitHub Secret FTP_SERVER}"
+          : "${FTP_USERNAME:?Missing GitHub Secret FTP_USERNAME}"
+          : "${FTP_PASSWORD:?Missing GitHub Secret FTP_PASSWORD}"
+          : "${FTP_REMOTE_DIR:?Missing GitHub Secret FTP_REMOTE_DIR}"
+
+          python3 - <<'PY'
+          import ftplib
+          import os
+          import posixpath
+          import shutil
+
+          host = os.environ["FTP_SERVER"]
+          username = os.environ["FTP_USERNAME"]
+          password = os.environ["FTP_PASSWORD"]
+          port = int(os.environ.get("FTP_PORT") or "21")
+          remote_root = os.environ["FTP_REMOTE_DIR"].strip("/")
+          remote_folder = "numbersp"
+          local_root = os.path.abspath("numbersp")
+
+          # Never publish credentials or private key material to the repository.
+          def is_sensitive(name):
+              lower = name.lower()
+              return (
+                  lower == ".env"
+                  or lower.startswith(".env.")
+                  or lower in {"id_rsa", "id_ed25519", "credentials", "secrets"}
+                  or lower.endswith((".pem", ".key", ".p12", ".pfx"))
+              )
+
+          ftp = ftplib.FTP()
+          ftp.connect(host, port, timeout=60)
+          ftp.login(username, password)
+          ftp.set_pasv(True)
+
+          try:
+              if remote_root:
+                  ftp.cwd("/" + remote_root)
+              ftp.cwd(remote_folder)
+
+              if os.path.exists(local_root):
+                  shutil.rmtree(local_root)
+              os.makedirs(local_root, exist_ok=True)
+
+              files = []
+              directories = []
+
+              def walk(remote_dir="", local_dir=""):
+                  entries = list(ftp.mlsd(remote_dir or "."))
+                  for name, facts in entries:
+                      if name in (".", "..") or "/" in name or "\\\\" in name:
+                          continue
+                      if is_sensitive(name):
+                          print("SKIPPED sensitive file:", posixpath.join(remote_dir, name))
+                          continue
+
+                      remote_path = posixpath.join(remote_dir, name) if remote_dir else name
+                      local_path = os.path.join(local_dir, name) if local_dir else name
+                      kind = facts.get("type", "")
+
+                      if kind == "dir":
+                          directories.append(local_path)
+                          os.makedirs(os.path.join(local_root, local_path), exist_ok=True)
+                          walk(remote_path, local_path)
+                      elif kind == "file":
+                          files.append((remote_path, local_path))
+
+              walk()
+
+              for remote_path, local_path in files:
+                  destination = os.path.join(local_root, local_path)
+                  os.makedirs(os.path.dirname(destination), exist_ok=True)
+                  with open(destination, "wb") as output:
+                      ftp.retrbinary("RETR " + remote_path, output.write)
+                  print("Downloaded:", local_path)
+
+              print("FTP directory: " + ("/" + remote_root + "/" if remote_root else "/") + remote_folder)
+              print("Downloaded files:", len(files))
+              print("Directories:", len(directories))
+              if not files:
+                  raise RuntimeError("The FTP numbersp directory is empty or could not be listed; refusing to replace repository contents.")
+          finally:
+              try:
+                  ftp.quit()
+              except ftplib.all_errors:
+                  ftp.close()
+          PY
+
+      - name: Show imported content
+        run: |
+          set -euo pipefail
+          test -d numbersp
+          echo "Imported files:"
+          find numbersp -type f | sort
+          echo "Total files: $(find numbersp -type f | wc -l)"
+          du -sh numbersp
+
+      - name: Commit and push numbersp
+        run: |
+          set -euo pipefail
+          git add -A -- numbersp
+          if git diff --cached --quiet; then
+            echo "numbersp is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git status --short -- numbersp
+          git commit -m "Import complete numbersp directory from FTP"
+
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              echo "numbersp imported successfully."
+              exit 0
+            fi
+            sleep "$attempt"
+          done
+
+          echo "::error::Could not push numbersp after five attempts."
+          exit 1
