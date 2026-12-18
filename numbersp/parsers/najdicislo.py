@@ -6,7 +6,7 @@ from .base import detail, links
 # The site publishes a sentence summarizing the most common user rating.
 # Do not infer a verdict from free-form comments or "reported as" reason tags.
 SUMMARY_RE = re.compile(
-    r"uživatelé\s+.*?nejčastěji\s+označují\s+jako\s+"
+    r"(?:uživatelé|návštěvníci)\s+.*?nejčastěji\s+označují\s+jako\s+"
     r"(bezpečné|užitečné|důvěryhodné|neutrální|obtěžující|otravné|nebezpečné)",
     re.I | re.S,
 )
