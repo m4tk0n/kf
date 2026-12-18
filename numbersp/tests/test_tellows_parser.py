@@ -45,6 +45,7 @@ class TellowsParserTests(unittest.TestCase):
         self.assertEqual(parsed["company"], "Oblastní nemocnice Kladno, a.s., nemocnice Středočeského kraje")
         self.assertEqual(data["tellows_score"], 2)
         self.assertEqual(data["tellows_searches"], 3073)
+        self.assertEqual(data["tellows_region"], "Středočeský kraj")
         self.assertIsNone(data["tellows_review_count"])
         self.assertEqual(data["tellows_comments"], [])
         self.assertEqual(data["tellows_comments_status"], "not_extracted_unverified_markup")
