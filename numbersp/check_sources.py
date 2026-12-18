@@ -8,13 +8,15 @@ a vypíše, co by se uložilo. NIC nezapisuje do databáze.
 import argparse
 import re
 import sys
+import tempfile
+from pathlib import Path
 from collections import Counter
 from urllib.parse import urlparse, urljoin, unquote
 
 from bs4 import BeautifulSoup
 
-from scrape_numbers import SITES
-from scrape_sqlite import SiteFetcher, extract_number, listing_links
+from scrape_numbers import SITES, DEFAULT_SITES
+from scrape_sqlite import SiteFetcher, extract_number, listing_links, open_db
 from parsers import get as get_parser
 
 HINT_RE = re.compile(r"hodnocen|komunit|zkušenost|nebezpe|obtěž|bezpeč|užite|neutr|pozitiv|negativ|verdikt", re.I)
@@ -75,12 +77,12 @@ def show_structure(html, seed, base):
         print(f"       {n:3d}× {pat}")
 
 
-def check(name, delay, details, dump):
+def check(name, delay, details, dump, db):
     cfg = SITES[name]
     problems = []
     print(f"\n=== {name} ({cfg['base']}) ===")
 
-    fetcher = SiteFetcher(cfg["base"], delay)
+    fetcher = SiteFetcher(cfg["base"], delay, db, name)
     if fetcher.robots is False:
         return [f"robots.txt nelze ověřit ({fetcher.robots_status}) - scraper tento zdroj přeskočí"]
 
@@ -140,20 +142,25 @@ def check(name, delay, details, dump):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dump", help="složka, kam uložit HTML detailů (pro ladění parserů)")
-    ap.add_argument("--sites", nargs="*", default=list(SITES))
+    ap.add_argument("--sites", nargs="*", default=list(DEFAULT_SITES))
     ap.add_argument("--details", type=int, default=2)
     ap.add_argument("--delay", type=float, default=2.0)
     args = ap.parse_args()
 
     bad = 0
-    for name in args.sites:
-        issues = check(name, args.delay, args.details, args.dump)
-        if issues:
-            bad += 1
-            for issue in issues:
-                print("  [PROBLÉM]", issue)
-        else:
-            print("  [OK] bez chyb")
+    with tempfile.TemporaryDirectory(prefix="numbersp-source-check-") as tmp:
+        db = open_db(Path(tmp) / "check.sqlite")
+        try:
+            for name in args.sites:
+                issues = check(name, args.delay, args.details, args.dump, db)
+                if issues:
+                    bad += 1
+                    for issue in issues:
+                        print("  [PROBLÉM]", issue)
+                else:
+                    print("  [OK] bez chyb")
+        finally:
+            db.close()
     print(f"\nHotovo: {len(args.sites) - bad} OK, {bad} s problémem")
     sys.exit(1 if bad else 0)
 
