@@ -37,7 +37,7 @@ Zdrojová pozorování se appendují do shardů do 1 MB. Builder používá doč
 
 ## Parsování jednotlivých zdrojů
 
-Každý web má vlastní modul v `numbersp/parsers/`: `kdomivolal.py`, `vyhledatcislo.py`, `kdovolal.py`, `cisloinfo.py`, `kdovolal_hledam.py` a `muzutozvednout.py`. Bez explicitního hodnocení zdroje je výsledek `unknown`; při nerozhodném hlasování zůstává `unknown`. `vyhledatcislo` navíc respektuje stav `Počet hodnocení: 0` / `Nehodnoceno` a v takovém případě nepřebírá verdikt z obecných textů stránky. Firma se ukládá jen z jednoznačného samostatného řádku s explicitním štítkem (např. `Firma:`); volné komentáře se za firmu nepovažují. Offline regresní testy jsou v `numbersp/test_parsers.py`.
+Každý web má vlastní modul v `numbersp/parsers/`: `kdomivolal.py`, `vyhledatcislo.py`, `kdovolal.py`, `cisloinfo.py`, `kdovolal_hledam.py`, `muzutozvednout.py` a `najdicislo.py`. `najdicislo` je zatím dostupný pro ruční test a není ve výchozím automatickém seznamu, dokud se neověří `robots.txt` a živý test. Bez explicitního hodnocení zdroje je výsledek `unknown`; při nerozhodném hlasování zůstává `unknown`. `vyhledatcislo` navíc respektuje stav `Počet hodnocení: 0` / `Nehodnoceno` a v takovém případě nepřebírá verdikt z obecných textů stránky. Firma se ukládá jen z jednoznačného samostatného řádku s explicitním štítkem (např. `Firma:`); volné komentáře se za firmu nepovažují. Offline regresní testy jsou v `numbersp/test_parsers.py`.
 
 Fetcher vypisuje důvod nedostupnosti: `robots_disallowed`, `robots.txt` HTTP/request chybu, HTTP status, `timeout` nebo jinou `request_error`. Chyba načtení `robots.txt` se nezaměňuje za zákaz přístupu; pokud se pravidla nepodaří načíst, scraper pokračuje bez jejich lokálního vyhodnocení a zaznamená důvod.
 
