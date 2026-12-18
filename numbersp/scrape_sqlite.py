@@ -692,6 +692,8 @@ def build_record(name, cfg, parser, url, html, hint=None):
     if not number:
         return None
     parsed = parser.parse_detail(html, hint)
+    if name == "tellows" and parsed.get("skip"):
+        return {"_skip": True}
     return {
         "number": number, "country": country or "",
         "company": parsed.get("company") or "",
@@ -741,6 +743,12 @@ def latest_pass(db, name, fetcher, parser, limit=80):
         try:
             record = build_record(name, cfg, parser, url, html)
             if not record:
+                continue
+            if record.get("_skip"):
+                retry_locked(db.execute, """
+                    UPDATE scrape_queue
+                    SET status='skipped',last_error='tellows_no_reviews',finished_at=?
+                    WHERE source=? AND url=?""", (now(), name, url))
                 continue
             is_new = retry_locked(save_record, db, record)
         except sqlite3.Error:
@@ -949,6 +957,16 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             if number:
                 details += 1
                 parsed = parser.parse_detail(html, hint)
+                if name == "tellows" and parsed.get("skip"):
+                    # Explicit "no reviews" page: do not create phones, votes,
+                    # or source_records for this Tellows lookup.
+                    retry_locked(db.execute, """
+                        UPDATE scrape_queue
+                        SET status='skipped',last_error='tellows_no_reviews',finished_at=?
+                        WHERE id=?""", (now(), item["id"]))
+                    print(f"[{name}] přeskočeno {number}: bez hodnocení a komentářů",
+                          flush=True)
+                    continue
                 record = {
                     "number": number,
                     "country": country or "",
