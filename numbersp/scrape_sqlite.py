@@ -708,6 +708,9 @@ def build_record(name, cfg, parser, url, html, hint=None):
 
 def latest_pass(db, name, fetcher, parser, limit=80):
     """Znovu zkontroluje čísla s nejnovějším příspěvkem/komentářem a opraví kategorii."""
+    if not LATEST.get(name, ["/"]):
+        print(f"[{name}] NEJNOVĚJŠÍ: přeskočeno (zdroj je lookup-only)", flush=True)
+        return {"checked": 0, "new": 0, "same": 0, "changed": 0, "failed": 0, "seen": 0}
     cfg = SITES[name]
     base = cfg["base"].rstrip("/")
     stats = {"checked": 0, "new": 0, "same": 0, "changed": 0, "failed": 0, "seen": 0}
