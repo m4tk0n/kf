@@ -34,7 +34,7 @@ try:
 except ImportError:
     cffi_requests = None
 
-from scrape_numbers import SITES, normalize, UA, HEADERS
+from scrape_numbers import SITES, DEFAULT_SITES, normalize, UA, HEADERS
 from parsers import get as get_parser
 
 DEFAULT_DB = "~/numbersp/numbers.db"
@@ -1038,7 +1038,7 @@ def main():
     ap.add_argument("--max", type=int, default=0,
                     help="Cíl nových čísel na každý zdroj (0 = bez omezení, výchozí)")
     ap.add_argument("--delay", type=float, default=3.0)
-    ap.add_argument("--sites", nargs="*", default=list(SITES))
+    ap.add_argument("--sites", nargs="*", default=list(DEFAULT_SITES))
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--latest-every", type=float, default=60,
                     help="Každých N minut znovu zkontrolovat čísla s nejnovějším komentářem "
