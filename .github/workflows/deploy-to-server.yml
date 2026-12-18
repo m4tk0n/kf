@@ -4,8 +4,8 @@ on:
   push:
     branches:
       - main
-    paths-ignore:
-      - "README.md"
+    paths:
+      - "numbersp/**"
 
 permissions:
   contents: read
@@ -23,7 +23,7 @@ jobs:
 
   deploy:
     needs: integration-tests
-    name: Reconcile live server with GitHub main
+    name: Deploy only changed numbersp files to FTP
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository with complete history
@@ -43,7 +43,7 @@ jobs:
           }
           echo "Deploying $(git rev-parse HEAD)"
 
-      - name: Deploy differences against last successful server sync
+      - name: Deploy numbersp differences against last successful FTP sync
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
@@ -70,22 +70,17 @@ jobs:
           username = os.environ["FTP_USERNAME"]
           password = os.environ["FTP_PASSWORD"]
           port = int(os.environ.get("FTP_PORT") or "21")
-          root = os.environ["FTP_REMOTE_DIR"].strip("/")
+          ftp_root = os.environ["FTP_REMOTE_DIR"].strip("/")
           target = subprocess.check_output(
               ["git", "rev-parse", "HEAD"], text=True
           ).strip()
-          marker = ".kf-deploy-state.txt"
+          local_prefix = "numbersp/"
+          remote_prefix = "numbersp"
+          marker = ".kf-numbersp-deploy-state.txt"
 
-          excluded = (
-              ".git", ".github", ".env", "tests", "cache",
-              "claude/worker", "claude/seed_worker",
-              "img", "uploads", "logs", "tmp", "ai-backups",
-              ".ftp-deploy-sync-state.json", marker,
-          )
-
+          # This workflow is deliberately confined to FTP/numbersp.
           def is_excluded(path):
-              return any(path == item or path.startswith(item + "/")
-                         for item in excluded)
+              return path == ".env" or path.startswith(".env/")
 
           def git(*args):
               return subprocess.check_output(["git", *args])
@@ -97,8 +92,13 @@ jobs:
           ftp.connect(host, port, timeout=40)
           ftp.login(username, password)
           ftp.set_pasv(True)
-          if root:
-              ftp.cwd("/" + root)
+          ftp_base = "/" + ftp_root if ftp_root else "/"
+          ftp.cwd(ftp_base)
+          try:
+              ftp.cwd(remote_prefix)
+          except ftplib.error_perm:
+              ftp.mkd(remote_prefix)
+              ftp.cwd(remote_prefix)
 
           def read_remote(path):
               chunks = []
@@ -108,8 +108,7 @@ jobs:
           def ensure_dir(path):
               if not path or path == ".":
                   return
-              root_dir = "/" + root if root else "/"
-              ftp.cwd(root_dir)
+              ftp.cwd(ftp_base + "/" + remote_prefix)
               current = ""
               for part in path.split("/"):
                   if not part:
@@ -122,7 +121,7 @@ jobs:
                       try:
                           ftp.cwd(part)
                       except ftplib.all_errors:
-                          ftp.cwd(root_dir)
+                          ftp.cwd(ftp_base + "/" + remote_prefix)
                           raise RuntimeError(
                               f"Cannot create/access remote directory {current}: {exc}"
                           )
@@ -132,7 +131,7 @@ jobs:
 
           def parse_changes(base, head):
               raw = git("diff", "--name-status", "-z", "--find-renames",
-                        base, head)
+                        base, head, "--", "numbersp")
               fields = raw.decode("utf-8", "surrogateescape").split("\0")
               uploads, deletions = set(), set()
               i = 0
@@ -142,14 +141,21 @@ jobs:
                   if status.startswith(("R", "C")):
                       old_path, new_path = fields[i], fields[i + 1]
                       i += 2
-                      if status.startswith("R") and not is_excluded(old_path):
+                      if old_path.startswith(local_prefix):
+                          old_path = old_path[len(local_prefix):]
+                      if new_path.startswith(local_prefix):
+                          new_path = new_path[len(local_prefix):]
+                      if status.startswith("R") and old_path and not is_excluded(old_path):
                           deletions.add(old_path)
-                      if not is_excluded(new_path):
+                      if new_path and not is_excluded(new_path):
                           uploads.add(new_path)
                   else:
                       path = fields[i]
                       i += 1
-                      if is_excluded(path):
+                      if not path.startswith(local_prefix):
+                          continue
+                      path = path[len(local_prefix):]
+                      if not path or is_excluded(path):
                           continue
                       if status == "D":
                           deletions.add(path)
@@ -166,11 +172,16 @@ jobs:
               if not deployed:
                   # One-time baseline: the old workflow had no durable deploy
                   # checkpoint, so a delta alone could never repair older misses.
-                  print("No server checkpoint: performing one full safe baseline sync.")
-                  all_paths = git("ls-files", "-z").decode(
+                  print("No numbersp checkpoint: performing one-time baseline of numbersp only.")
+                  all_paths = git("ls-files", "-z", "--", "numbersp").decode(
                       "utf-8", "surrogateescape"
                   ).split("\0")
-                  uploads = sorted(p for p in all_paths if p and not is_excluded(p))
+                  uploads = sorted(
+                      p[len(local_prefix):] for p in all_paths
+                      if p.startswith(local_prefix)
+                      and p[len(local_prefix):]
+                      and not is_excluded(p[len(local_prefix):])
+                  )
                   deletions = []
               else:
                   if not subprocess.run(
@@ -216,7 +227,7 @@ jobs:
               for path in uploads:
                   if path.startswith("/") or ".." in path.split("/"):
                       raise RuntimeError(f"Unsafe repository path: {path}")
-                  local = open(path, "rb")
+                  local = open(local_prefix + path, "rb")
                   try:
                       data = local.read()
                   finally:
