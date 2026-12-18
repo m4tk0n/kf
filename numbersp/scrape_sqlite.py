@@ -531,16 +531,20 @@ def enqueue_lookup(db, name):
     before, after = template.split("{national}", 1)
     czech = SITES[name].get("lookup_country") == "CZ"
     prefix, cut = ("+420", 5) if czech else ("+", 2)
+    # Tellows lookup_country=CZ must receive only canonical Czech numbers:
+    # +420 followed by exactly nine national digits. Keep the original number
+    # as the queue hint because the URL contains only the national part.
+    number_glob = "+420" + "[0-9]" * 9 if czech else prefix + "%"
     rows = db.execute("""
         SELECT p.number FROM phones p
-        WHERE p.number LIKE ?
+        WHERE p.number GLOB ?
           AND NOT EXISTS (SELECT 1 FROM source_records r
                           WHERE r.source=? AND r.number=p.number)
           AND NOT EXISTS (SELECT 1 FROM scrape_queue q
                           WHERE q.source=? AND q.url=?||substr(p.number,?)||?)
         ORDER BY p.number LIMIT ?
-    """, (prefix + "%", name, name, before, cut, after, LOOKUP_BATCH)).fetchall()
-    items = [(before + r[0][cut - 1:] + after, None) for r in rows]
+    """, (number_glob, name, name, before, cut, after, LOOKUP_BATCH)).fetchall()
+    items = [(before + r[0][cut - 1:] + after, r[0]) for r in rows]
     return add_urls(db, name, items)
 
 
@@ -577,6 +581,22 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
     cfg = SITES[name]
     base = cfg["base"].rstrip("/")
     pattern = cfg["num_re"]
+
+    if cfg.get("lookup_only"):
+        # Discard stale crawl/sitemap URLs from older versions. Lookup queues
+        # are rebuilt exclusively from eligible existing database numbers.
+        with write_tx(db):
+            db.execute("DELETE FROM scrape_queue WHERE source=?", (name,))
+            db.execute("DELETE FROM votes WHERE source=? AND number NOT GLOB ?",
+                       (name, "+420" + "[0-9]" * 9))
+            db.execute("DELETE FROM source_records WHERE source=? AND number NOT GLOB ?",
+                       (name, "+420" + "[0-9]" * 9))
+            db.execute("""
+                DELETE FROM phones
+                WHERE number NOT GLOB ?
+                  AND NOT EXISTS (SELECT 1 FROM source_records r WHERE r.number=phones.number)
+                  AND NOT EXISTS (SELECT 1 FROM votes v WHERE v.number=phones.number)
+            """, ("+420" + "[0-9]" * 9,))
 
     seeds = [base + (p if p.startswith("/") else "/" + p) for p in cfg.get("seeds", ["/"])]
     retry_locked(add_urls, db, name, [(u, None) for u in seeds])
@@ -913,6 +933,18 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
 
         try:
             number, country = extract_number(url, cfg["num_re"])
+            if cfg.get("lookup_only"):
+                hinted_number = item["hint"] or ""
+                national = hinted_number[4:] if hinted_number.startswith("+420") else ""
+                url_number = re.match(cfg["num_re"], unquote(urlparse(url).path))
+                if (len(national) != 9 or not national.isdigit()
+                        or not url_number or url_number.group(1).lstrip("+") != national):
+                    retry_locked(db.execute, """
+                        UPDATE scrape_queue SET status='skipped',
+                            last_error='invalid_lookup_number',finished_at=?
+                        WHERE id=?""", (now(), item["id"]))
+                    continue
+                number, country = hinted_number, "CZ"
             if not number:
                 list_pages += 1
                 if list_pages % 25 == 0:
