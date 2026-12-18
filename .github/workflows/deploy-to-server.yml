@@ -127,7 +127,7 @@ jobs:
                           )
                   else:
                       ftp.cwd(part)
-              ftp.cwd(root_dir)
+              ftp.cwd(ftp_base + "/" + remote_prefix)
 
           def parse_changes(base, head):
               raw = git("diff", "--name-status", "-z", "--find-renames",
