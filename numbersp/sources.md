@@ -10,7 +10,6 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 | `kdovolal_hledam` | Kdovolal.hledám.info | https://kdovolal.hledam.info/ | Detailní odkaz má tvar `/<9 číslic>-<ID>/`; domovská stránka obsahuje poslední vložená čísla. | Komunitní komentáře. Text může obsahovat osobní názory a neověřená tvrzení. |
 | `vyhledatcislo` | Vyhledat číslo | https://www.vyhledatcislo.cz/ | `/cislo/<číslo>` | Již implementováno ve skriptu. |
 | `kdovolal` | Kdo-volal.eu | https://kdo-volal.eu/ | `/numbers/detail/<číslo>` | Již implementováno ve skriptu. |
-
 | `muzutozvednout` | Můžu to zvednout | https://www.muzutozvednout.cz/ | Detail `/telefonni-cislo/<číslo>`; web nemá seznam čísel na domovské stránce. | Čísla se dohledávají podle záznamů z ostatních zdrojů (lookup); tvar URL ověřit pomocí `check_sources.py`. |
 
 ## Kandidáti k technickému ověření – zatím bez automatického scrapingu
@@ -42,7 +41,8 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 ## Ověření
 
 - Cislo.info: domovská stránka obsahuje seznam posledních hlášených čísel; odkaz na detail byl ověřen ve tvaru `/352629697`.
-- Kdovolal.hledám.info: domovská stránka obsahuje poslední vložená čísla; odkaz na detail byl ověřen ve tvaru `/277207321-2/`.\n- Najdičíslo.cz: veřejně indexované detaily mají tvar `/telefon/773634575/`; parser čte pouze výslovný souhrnný verdikt, nikoli volné komentáře ani důvody typu „Podvod“/„Automat“. Živá kontrola `robots.txt` a malý test jsou před aktivací povinné.
+- Kdovolal.hledám.info: domovská stránka obsahuje poslední vložená čísla; odkaz na detail byl ověřen ve tvaru `/277207321-2/`.
+- Najdičíslo.cz: veřejně indexované detaily mají tvar `/telefon/773634575/`; parser čte pouze výslovný souhrnný verdikt, nikoli volné komentáře ani důvody typu „Podvod“/„Automat“. Živá kontrola `robots.txt` a malý test jsou před aktivací povinné.
 - Zmeškané.cz: stránka uvádí, že vyhledávání vyžaduje JavaScript a omezuje počet dotazů.
 - Prověř číslo: veřejně popisuje oddělení údajů z ČTÚ, uživatelských zkušeností a statistik vyhledávání.
 
