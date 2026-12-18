@@ -534,7 +534,7 @@ def enqueue_lookup(db, name):
     # Tellows lookup_country=CZ must receive only canonical Czech numbers:
     # +420 followed by exactly nine national digits. Keep the original number
     # as the queue hint because the URL contains only the national part.
-    number_glob = "+420" + "[0-9]" * 9 if czech else prefix + "%"
+    number_glob = "+420" + "[0-9]" * 9 if czech else prefix + "*"
     rows = db.execute("""
         SELECT p.number FROM phones p
         WHERE p.number GLOB ?
@@ -591,12 +591,7 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
                        (name, "+420" + "[0-9]" * 9))
             db.execute("DELETE FROM source_records WHERE source=? AND number NOT GLOB ?",
                        (name, "+420" + "[0-9]" * 9))
-            db.execute("""
-                DELETE FROM phones
-                WHERE number NOT GLOB ?
-                  AND NOT EXISTS (SELECT 1 FROM source_records r WHERE r.number=phones.number)
-                  AND NOT EXISTS (SELECT 1 FROM votes v WHERE v.number=phones.number)
-            """, ("+420" + "[0-9]" * 9,))
+            # Keep phone master rows intact; other imports may legitimately own them.
 
     seeds = [base + (p if p.startswith("/") else "/" + p) for p in cfg.get("seeds", ["/"])]
     retry_locked(add_urls, db, name, [(u, None) for u in seeds])
