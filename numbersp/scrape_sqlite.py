@@ -848,7 +848,10 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
     next_latest = 0.0           # první průchod nejnovějších hned na začátku
     latest_total = {"checked": 0, "new": 0, "changed": 0, "runs": 0}
 
-    while new_here < target:
+    # Lookup-only sources (e.g. Tellows) enrich existing numbers. For them,
+    # --max must cap checked details, not only newly inserted source records;
+    # otherwise skipped/no-review pages can make one test run process thousands.
+    while new_here < target and (not cfg.get("lookup_only") or details < target):
         if latest_every and time.time() >= next_latest:
             res = latest_pass(db, name, fetcher, parser, latest_limit)
             new_here += res["new"]
