@@ -680,7 +680,9 @@ def build_record(name, cfg, parser, url, html, hint=None):
         "category": parsed.get("category") or "unknown",
         "category_source": parsed.get("category_source") or "",
         "source": name, "url": url, "title": parsed.get("title") or "",
-        "sample": (parsed.get("text") or "")[:400], "fetched_at": now(),
+        "sample": (parsed.get("text") or "")[:400],
+        "source_data": parsed.get("source_data") or {},
+        "fetched_at": now(),
     }
 
 
@@ -927,6 +929,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                     "url": url,
                     "title": parsed.get("title") or "",
                     "sample": (parsed.get("text") or "")[:400],
+                    "source_data": parsed.get("source_data") or {},
                     "fetched_at": now(),
                 }
                 is_new = retry_locked(save_record, db, record)
