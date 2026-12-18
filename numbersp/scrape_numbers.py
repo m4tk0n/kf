@@ -93,6 +93,7 @@ SITES = {
         "num_re": r"^/num/(\+?\d{6,16})/?$",
         "lookup": "https://www.tellows.cz/num/{national}",
         "lookup_country": "CZ",
+        "lookup_only": True,
     },
 }
 
