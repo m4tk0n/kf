@@ -100,6 +100,14 @@ class ParserTests(unittest.TestCase):
         result = get("najdicislo").parse_detail(html)
         self.assertEqual(result["category"], "neutral")
 
+    def test_najdicislo_visitors_summary(self):
+        html = """
+        <html><body>
+        <p>Návštěvníci toto číslo nejčastěji označují jako otravné.</p>
+        </body></html>"""
+        result = get("najdicislo").parse_detail(html)
+        self.assertEqual(result["category"], "spam")
+
     def test_najdicislo_does_not_infer_from_free_text(self):
         html = """
         <html><body>
