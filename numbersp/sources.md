@@ -22,6 +22,7 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 | Najdičíslo.cz | https://najdicislo.cz/ | Detail `/telefon/<číslo>/`; žebříček `/nejnebezpecnejsi-telefonni-cisla/`; parser `najdicislo` připraven. | `robots.txt` a malý živý test ještě ověřit. Zdroj je konfigurován pro ruční test, ale není ve výchozím automatickém seznamu. |
 | ČísloInfo.cz | https://cisloinfo.cz/ | Komunitní hlášení a hodnocení. | Samostatná doména; před zařazením ověřit, zda nejde o duplicitní či přesměrovaný obsah a jaká je struktura detailů. |
 | Kdovolal.cz | https://kdovolal.cz/ | Starší česká databáze uváděná v přehledech zdrojů. | Aktuální dostupnost a technická struktura nebyly ověřeny. |
+| Neznámé čísla.cz | https://neznamecisla.cz/ | Oficiální REST API `/api/v1/cislo/<číslo>`; JSON obsahuje typ čísla, veřejné firemní údaje, rizikovost a poslední komentáře. | API token vydává provozovatel na žádost; limit 1 000 dotazů denně. Integrovat až po získání tokenu a ověření podmínek. |
 
 ## Pravidla pro sběr
 
