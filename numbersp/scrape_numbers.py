@@ -87,10 +87,18 @@ SITES = {
         "seeds": ["/", "/nejnebezpecnejsi-telefonni-cisla/"],
         "num_re": r"^/telefon/(\+?\d{6,16})/?$",
     },
+    "tellows": {
+        "base": "https://www.tellows.cz",
+        "seeds": [],
+        "num_re": r"^/num/(\+?\d{6,16})/?$",
+        "lookup": "https://www.tellows.cz/num/{national}",
+        "lookup_country": "CZ",
+    },
 }
 
-# Candidate source is deliberately excluded from unattended defaults until its
-# robots.txt and a small live test have been verified.
+# Candidate sources are deliberately excluded from unattended defaults until
+# robots.txt, terms, and a small live test have been verified. Tellows is
+# lookup-only and can be run explicitly with --sites tellows.
 DEFAULT_SITES = (
     "vyhledatcislo", "kdovolal", "cisloinfo",
     "kdovolal_hledam", "muzutozvednout",
