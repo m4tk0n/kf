@@ -604,7 +604,7 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
             ):
                 url = row["url"]
                 middle = url[len(before):-len(after) if after else None] if url.startswith(before) and (not after or url.endswith(after)) else ""
-                if not re.fullmatch(r"\\d{9}" if cfg.get("lookup_country") == "CZ" else r"\\d+", middle):
+                if not re.fullmatch(r"\d{9}" if cfg.get("lookup_country") == "CZ" else r"\d+", middle):
                     stale.append(row["id"])
             if stale:
                 with write_tx(db):
