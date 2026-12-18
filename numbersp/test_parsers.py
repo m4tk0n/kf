@@ -1,4 +1,4 @@
-"""Offline regression tests for the six source-specific phone parsers."""
+"""Offline regression tests for the source-specific phone parsers."""
 import unittest
 from unittest.mock import Mock, patch
 
@@ -80,6 +80,42 @@ class ParserTests(unittest.TestCase):
         html = "<html><body>Stránka obsahuje slovo podvod, ale není zde hlasování.</body></html>"
         result = get("kdomivolal").parse_detail(html, "podvod")
         self.assertEqual(result["category"], "unknown")
+
+
+    def test_najdicislo_explicit_community_summary(self):
+        html = """
+        <html><body>
+        <p>Uživatelé toto číslo nejčastěji označují jako nebezpečné.</p>
+        <p>Podvodníci se vydávají za banku.</p>
+        </body></html>"""
+        result = get("najdicislo").parse_detail(html)
+        self.assertEqual(result["category"], "scam")
+        self.assertEqual(result["category_source"], "community_summary")
+
+    def test_najdicislo_neutral_summary(self):
+        html = """
+        <html><body>
+        <p>Uživatelé toto číslo nejčastěji označují jako neutrální.</p>
+        </body></html>"""
+        result = get("najdicislo").parse_detail(html)
+        self.assertEqual(result["category"], "neutral")
+
+    def test_najdicislo_does_not_infer_from_free_text(self):
+        html = """
+        <html><body>
+        <p>Komentář obsahuje slovo podvod, ale není zde souhrn hodnocení.</p>
+        <p>Hlášeno jako: Podvod (2×)</p>
+        </body></html>"""
+        result = get("najdicislo").parse_detail(html)
+        self.assertEqual(result["category"], "unknown")
+        self.assertEqual(result["category_source"], "none")
+
+    def test_najdicislo_extracts_detail_links(self):
+        html = '<a href="/telefon/773634575/">Detail čísla</a>'
+        found = get("najdicislo").extract_links(
+            html, "https://najdicislo.cz/", r"^/telefon/(\+?\d{6,16})/?$"
+        )
+        self.assertIn("https://najdicislo.cz/telefon/773634575/", found)
 
     def test_company_requires_explicit_standalone_label(self):
         self.assertEqual(extract_company("Firma: Vodafone Czech Republic a.s."), "Vodafone Czech Republic a.s.")
