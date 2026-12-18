@@ -1,0 +1,47 @@
+# Zdroje telefonních čísel a hlášení
+
+Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji vhodnými pouze pro ruční/řízené ověřování a kandidáty čekajícími na technické ověření. Samotná existence vyhledávacího formuláře neznamená, že je povoleno nebo technicky možné hromadné stahování.
+
+## Aktivní automatické zdroje
+
+| ID ve skriptu | Zdroj | Základní URL | Ověřená struktura | Poznámka |
+|---|---|---|---|---|
+| `cisloinfo` | Cislo.info | https://cislo.info/ | Detail čísla má cestu `/<9 číslic>`; domovská stránka obsahuje odkazy na nedávno hlášená čísla. | Komunitní hodnocení a komentáře. Výsledky jsou zkušenosti uživatelů, nikoli ověřená identita volajícího. |
+| `kdovolal_hledam` | Kdovolal.hledám.info | https://kdovolal.hledam.info/ | Detailní odkaz má tvar `/<9 číslic>-<ID>/`; domovská stránka obsahuje poslední vložená čísla. | Komunitní komentáře. Text může obsahovat osobní názory a neověřená tvrzení. |
+| `vyhledatcislo` | Vyhledat číslo | https://www.vyhledatcislo.cz/ | `/cislo/<číslo>` | Již implementováno ve skriptu. |
+| `kdovolal` | Kdo-volal.eu | https://kdo-volal.eu/ | `/numbers/detail/<číslo>` | Již implementováno ve skriptu. |
+| `kdomivolal` | Kdo mi volal | https://www.kdomivolal.eu/ | Odkazy na čísla na domovských a přehledových stránkách. | Aktuálně vrací 403/429; respektovat blokování a nezvyšovat agresivitu požadavků. |
+| `muzutozvednout` | Můžu to zvednout | https://www.muzutozvednout.cz/ | Detail `/telefonni-cislo/<číslo>`; web nemá seznam čísel na domovské stránce. | Čísla se dohledávají podle záznamů z ostatních zdrojů (lookup); tvar URL ověřit pomocí `check_sources.py`. |
+
+## Kandidáti k technickému ověření – zatím bez automatického scrapingu
+
+| Zdroj | URL | Zjištěné možnosti | Proč zatím není aktivní |
+|---|---|---|---|
+| Prověř číslo | https://provericislo.cz/ | Komunitní hodnocení, moderované zkušenosti a informace o číslovacích řadách. | Je nutné ověřit veřejné seznamy/detailní URL, robots.txt a podmínky použití. Neprovádět automatické vyhledávání jednotlivých čísel bez ověřené a povolené cesty. |
+| Zmeškané.cz | https://zmeskane.cz/ | Veřejný firemní/živnostenský telefonní seznam z otevřených rejstříků. | Vyhledávání vyžaduje JavaScript a web uvádí limit 50 hledání za hodinu. Neobcházet limit ani ochrany; před integrací zjistit oficiální export/API nebo licenční podmínky. |
+| Najdičíslo.cz | https://najdicislo.cz/ | Komunitní databáze zkušeností s neznámými volajícími. | Detailní URL, veřejné indexy, robots.txt a podmínky použití dosud nebyly ověřeny. |
+| ČísloInfo.cz | https://cisloinfo.cz/ | Komunitní hlášení a hodnocení. | Samostatná doména; před zařazením ověřit, zda nejde o duplicitní či přesměrovaný obsah a jaká je struktura detailů. |
+| Kdovolal.cz | https://kdovolal.cz/ | Starší česká databáze uváděná v přehledech zdrojů. | Aktuální dostupnost a technická struktura nebyly ověřeny. |
+
+## Pravidla pro sběr
+
+1. Respektovat `robots.txt`, podmínky použití, limity a odpovědi serveru. Při 403/429/503 sběr pozastavit (scraper to dělá sám). Klient se identifikuje jako prohlížeč Chrome (`curl_cffi`, `impersonate="chrome"`); to je záměr projektu.
+2. Upřednostňovat oficiální otevřená data, exporty a API před procházením uživatelských stránek.
+3. U každého záznamu uchovávat původní URL, identifikátor zdroje, čas získání (\`fetched_at\`) a typ zdroje.
+4. Zdrojové JSONL soubory jsou append-only historie snapshotů. Při každém běhu se obnovuje až 500 nejstarších známých detailů daného zdroje; nové zjištění se připojí, starší snapshot se nemaže.
+5. Agregace používá pouze poslední snapshot každého zdroje pro dané číslo. Nová kategorie z téhož zdroje nahrazuje jeho předchozí hlas, takže staré hodnocení nezůstává trvale započítané.
+6. Výsledný záznam v \`db/\` obsahuje \`updated_at\`, tedy nejnovější čas úspěšného ověření některým zdrojem. Neznamená to, že byly ve stejný okamžik obnoveny všechny zdroje.
+7. Komunitní hodnocení je orientační signál, nikoli důkaz podvodu nebo identity volajícího.
+8. Komunitní hodnocení ukládat jako neověřené hlášení, nikoli jako prokázaný fakt nebo potvrzenou identitu osoby.
+9. Nesnažit se odvozovat ani zveřejňovat identitu soukromých osob z neveřejných údajů. Evidovat pouze veřejně dostupné firemní kontakty a agregované signály.
+10. Stejné číslo z více zdrojů sloučit až v agregované vrstvě; jednotlivé zdrojové záznamy zachovat odděleně.
+11. Nový zdroj označit jako aktivní až po ověření URL detailů, robots.txt, podmínek a úspěšném testu malého počtu požadavků.
+
+## Ověření
+
+- Cislo.info: domovská stránka obsahuje seznam posledních hlášených čísel; odkaz na detail byl ověřen ve tvaru `/352629697`.
+- Kdovolal.hledám.info: domovská stránka obsahuje poslední vložená čísla; odkaz na detail byl ověřen ve tvaru `/277207321-2/`.
+- Zmeškané.cz: stránka uvádí, že vyhledávání vyžaduje JavaScript a omezuje počet dotazů.
+- Prověř číslo: veřejně popisuje oddělení údajů z ČTÚ, uživatelských zkušeností a statistik vyhledávání.
+
+Poslední revize: 2026-12-15.
