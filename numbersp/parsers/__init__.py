@@ -1,5 +1,5 @@
 """Site-specific parsers for phone-number sources."""
-from . import kdomivolal, vyhledatcislo, kdovolal, cisloinfo, kdovolal_hledam, muzutozvednout
+from . import kdomivolal, vyhledatcislo, kdovolal, cisloinfo, kdovolal_hledam, muzutozvednout, najdicislo
 
 PARSERS = {
     "kdomivolal": kdomivolal,
@@ -8,6 +8,7 @@ PARSERS = {
     "cisloinfo": cisloinfo,
     "kdovolal_hledam": kdovolal_hledam,
     "muzutozvednout": muzutozvednout,
+    "najdicislo": najdicislo,
 }
 
 def get(name):
