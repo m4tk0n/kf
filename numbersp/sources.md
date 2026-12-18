@@ -19,7 +19,7 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 |---|---|---|---|
 | Prověř číslo | https://provericislo.cz/ | Komunitní hodnocení, moderované zkušenosti a informace o číslovacích řadách. | Je nutné ověřit veřejné seznamy/detailní URL, robots.txt a podmínky použití. Neprovádět automatické vyhledávání jednotlivých čísel bez ověřené a povolené cesty. |
 | Zmeškané.cz | https://zmeskane.cz/ | Veřejný firemní/živnostenský telefonní seznam z otevřených rejstříků. | Vyhledávání vyžaduje JavaScript a web uvádí limit 50 hledání za hodinu. Neobcházet limit ani ochrany; před integrací zjistit oficiální export/API nebo licenční podmínky. |
-| Najdičíslo.cz | https://najdicislo.cz/ | Komunitní databáze zkušeností s neznámými volajícími. | Detailní URL, veřejné indexy, robots.txt a podmínky použití dosud nebyly ověřeny. |
+| Najdičíslo.cz | https://najdicislo.cz/ | Detail `/telefon/<číslo>/`; žebříček `/nejnebezpecnejsi-telefonni-cisla/`; parser `najdicislo` připraven. | `robots.txt` a malý živý test ještě ověřit. Zdroj je konfigurován pro ruční test, ale není ve výchozím automatickém seznamu. |
 | ČísloInfo.cz | https://cisloinfo.cz/ | Komunitní hlášení a hodnocení. | Samostatná doména; před zařazením ověřit, zda nejde o duplicitní či přesměrovaný obsah a jaká je struktura detailů. |
 | Kdovolal.cz | https://kdovolal.cz/ | Starší česká databáze uváděná v přehledech zdrojů. | Aktuální dostupnost a technická struktura nebyly ověřeny. |
 
@@ -40,7 +40,7 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 ## Ověření
 
 - Cislo.info: domovská stránka obsahuje seznam posledních hlášených čísel; odkaz na detail byl ověřen ve tvaru `/352629697`.
-- Kdovolal.hledám.info: domovská stránka obsahuje poslední vložená čísla; odkaz na detail byl ověřen ve tvaru `/277207321-2/`.
+- Kdovolal.hledám.info: domovská stránka obsahuje poslední vložená čísla; odkaz na detail byl ověřen ve tvaru `/277207321-2/`.\n- Najdičíslo.cz: veřejně indexované detaily mají tvar `/telefon/773634575/`; parser čte pouze výslovný souhrnný verdikt, nikoli volné komentáře ani důvody typu „Podvod“/„Automat“. Živá kontrola `robots.txt` a malý test jsou před aktivací povinné.
 - Zmeškané.cz: stránka uvádí, že vyhledávání vyžaduje JavaScript a omezuje počet dotazů.
 - Prověř číslo: veřejně popisuje oddělení údajů z ČTÚ, uživatelských zkušeností a statistik vyhledávání.
 
