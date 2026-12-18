@@ -299,9 +299,9 @@ def refresh_known_urls(db, source, pattern, max_age_days=7):
     ).isoformat(timespec="seconds")
 
     rows = db.execute(
-        """SELECT id, url, finished_at
+        """SELECT id, url, finished_at, status, last_error
            FROM scrape_queue
-           WHERE source=? AND status='done'
+           WHERE source=? AND status IN ('done','skipped')
            ORDER BY id""",
         (source,),
     ).fetchall()
@@ -310,7 +310,16 @@ def refresh_known_urls(db, source, pattern, max_age_days=7):
     for row in rows:
         number = extract_number(row["url"], pattern)[0]
         finished = row["finished_at"] or ""
-        if not number or not finished or finished <= cutoff:
+        old_enough = not finished or finished <= cutoff
+        # Tellows no-review pages are deliberately not stored as source_records.
+        # Keep their queue row and retry it only after max_age_days, instead of
+        # selecting the same first phones again on every invocation.
+        retry_empty_tellows = (
+            source == "tellows"
+            and row["status"] == "skipped"
+            and row["last_error"] == "tellows_no_reviews"
+        )
+        if old_enough and (row["status"] == "done" or retry_empty_tellows):
             ids.append(row["id"])
 
     refreshed = 0
@@ -321,7 +330,7 @@ def refresh_known_urls(db, source, pattern, max_age_days=7):
             cur = db.execute(
                 f"""UPDATE scrape_queue
                     SET status='pending', attempts=0, last_error='', finished_at=''
-                    WHERE source=? AND status='done' AND id IN ({marks})""",
+                    WHERE source=? AND status IN ('done','skipped') AND id IN ({marks})""",
                 [source] + chunk,
             )
             refreshed += cur.rowcount
@@ -583,10 +592,25 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
     pattern = cfg["num_re"]
 
     if cfg.get("lookup_only"):
-        # Discard stale crawl/sitemap URLs from older versions. Lookup queues
-        # are rebuilt exclusively from eligible existing database numbers.
+        # Preserve lookup queue history. In particular, a Tellows number with
+        # no reviews remains marked skipped and is not re-enqueued on every run.
+        # Old no-review entries are selectively requeued by refresh_known_urls().
+        template = cfg.get("lookup")
+        if template and "{national}" in template:
+            before, after = template.split("{national}", 1)
+            stale = []
+            for row in db.execute(
+                "SELECT id,url FROM scrape_queue WHERE source=?", (name,)
+            ):
+                url = row["url"]
+                middle = url[len(before):-len(after) if after else None] if url.startswith(before) and (not after or url.endswith(after)) else ""
+                if not re.fullmatch(r"\\d{9}" if cfg.get("lookup_country") == "CZ" else r"\\d+", middle):
+                    stale.append(row["id"])
+            if stale:
+                with write_tx(db):
+                    db.executemany("DELETE FROM scrape_queue WHERE id=?",
+                                   [(item_id,) for item_id in stale])
         with write_tx(db):
-            db.execute("DELETE FROM scrape_queue WHERE source=?", (name,))
             db.execute("DELETE FROM votes WHERE source=? AND number NOT GLOB ?",
                        (name, "+420" + "[0-9]" * 9))
             db.execute("DELETE FROM source_records WHERE source=? AND number NOT GLOB ?",
