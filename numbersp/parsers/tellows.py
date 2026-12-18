@@ -78,7 +78,7 @@ def _extract_score(soup):
 
 
 def _number_from_title(title):
-    match = re.search(r"\\b(\\d{6,16})\\s*(?:\\||-|$)", title or "")
+    match = re.search(r"\b(\d{6,16})\s*(?:\||-|$)", title or "")
     return match.group(1) if match else ""
 
 
@@ -112,23 +112,20 @@ def _extract_reviews_for_current_number(soup, number):
     if not number:
         return None
     for node in soup.find_all(string=REVIEW_COUNT_RE):
-        parent = node.parent
-        for ancestor in [parent, *parent.parents]:
-            if ancestor.name in ("form",):
-                break
-            links = ancestor.find_all("a", href=True)
-            linked_numbers = {
-                re.sub(r"\D", "", urlparse(a["href"]).path.rsplit("/", 1)[-1])
-                for a in links
-                if "/num/" in urlparse(a["href"]).path
-            }
-            if number in linked_numbers:
-                match = REVIEW_COUNT_RE.match(_clean(str(node)))
-                if match:
-                    return _integer(match.group(1))
-            # Do not let an unrelated outer page container join multiple cards.
-            if ancestor.name in ("body", "html"):
-                break
+        # Only trust the nearest explicit number-card container. Never inspect
+        # broad parents such as #details/body that may contain neighbouring cards.
+        card = node.find_parent(class_="numberlink")
+        if not card:
+            continue
+        linked_numbers = {
+            re.sub(r"\\D", "", urlparse(a["href"]).path.rsplit("/", 1)[-1])
+            for a in card.find_all("a", href=True)
+            if "/num/" in urlparse(a["href"]).path
+        }
+        if number in linked_numbers:
+            match = REVIEW_COUNT_RE.match(_clean(str(node)))
+            if match:
+                return _integer(match.group(1))
     return None
 
 
