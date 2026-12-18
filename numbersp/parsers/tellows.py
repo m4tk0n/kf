@@ -118,7 +118,7 @@ def _extract_reviews_for_current_number(soup, number):
         if not card:
             continue
         linked_numbers = {
-            re.sub(r"\\D", "", urlparse(a["href"]).path.rsplit("/", 1)[-1])
+            re.sub(r"\D", "", urlparse(a["href"]).path.rsplit("/", 1)[-1])
             for a in card.find_all("a", href=True)
             if "/num/" in urlparse(a["href"]).path
         }
