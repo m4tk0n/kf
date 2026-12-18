@@ -588,8 +588,10 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
         )
 
     refreshed = retry_locked(refresh_known_urls, db, name, pattern, max_age_days)
-    maps = [(base + p, 0) for p in ("/sitemap.xml", "/sitemap_index.xml",
-                                    "/sitemap-index.xml", "/wp-sitemap.xml")]
+    maps = [] if cfg.get("lookup_only") else [
+        (base + p, 0) for p in ("/sitemap.xml", "/sitemap_index.xml",
+                                "/sitemap-index.xml", "/wp-sitemap.xml")
+    ]
     seen_maps, found = set(), []
     rate_limit_hits = 0
 
@@ -644,6 +646,7 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
 # Stránky, kde web ukazuje čísla s nejnovějším příspěvkem/komentářem (nejnovější první).
 # Chybějící stránka (404) nevadí, přeskočí se. Neověřené položky jsou označeny "?".
 LATEST = {
+    "tellows": [],  # lookup-only: never crawl homepage or related-number cards
     "kdovolal_hledam": ["/", "/comments/feed/"],   # úvodní strana + komentáře (? feed)
     "kdomivolal": ["/", "/rss"],                   # "Naposledy komentovaná čísla" + RSS (? obsah)
     "kdovolal": ["/numbers/last", "/numbers/comments"],
