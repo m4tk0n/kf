@@ -82,7 +82,19 @@ SITES = {
         "lookup": "https://www.muzutozvednout.cz/telefonni-cislo/{national}",
         "lookup_country": "CZ",
     },
+    "najdicislo": {
+        "base": "https://najdicislo.cz",
+        "seeds": ["/", "/nejnebezpecnejsi-telefonni-cisla/"],
+        "num_re": r"^/telefon/(\\+?\\d{6,16})/?$",
+    },
 }
+
+# Candidate source is deliberately excluded from unattended defaults until its
+# robots.txt and a small live test have been verified.
+DEFAULT_SITES = (
+    "vyhledatcislo", "kdovolal", "cisloinfo",
+    "kdovolal_hledam", "muzutozvednout",
+)
 
 PREFIX_COUNTRY = {
     "420": "CZ", "421": "SK", "48": "PL",
@@ -735,7 +747,7 @@ def main():
     ap.add_argument(
         "--sites",
         nargs="*",
-        default=list(SITES),
+        default=list(DEFAULT_SITES),
     )
 
     ap.add_argument(
