@@ -81,6 +81,38 @@ class TellowsParserTests(unittest.TestCase):
         self.assertEqual(report["review_count"], 1)
         self.assertEqual(reports["553617752"][0]["text"], "Káča z Energetického centra")
 
+    def test_extracts_full_profile_review_history(self):
+        html = """
+        <html><head><title>773770845 z Vodafone | Tellows</title></head>
+        <body>
+          <div id="details">Hodnocení: 2</div>
+          <h3>Kdo volá s 773770845?</h3>
+          <div class="review">
+            danx hlásil číslo ‎773770845 jako neznámé
+            07.04.14 20:33
+            Každou chvíli mi tohle číslo volá a po zvednutí hned zavěsí.
+            Odpovědět
+          </div>
+          <div class="review">
+            emilio hlásil neznámé s číslem ‎+420773770845 jako Horká linka prodejce
+            13.05.15 10:02
+            Pánovi nabízeli investice typu FOREX.
+            Odpovědět
+          </div>
+          <h4>Nové hodnocení pro 773770845</h4>
+        </body></html>
+        """
+        parsed = parse_detail(html, "https://www.tellows.cz/num/773770845")
+        data = parsed["source_data"]
+        self.assertEqual(data["tellows_review_count"], 2)
+        self.assertEqual(data["tellows_comments_status"], "extracted")
+        self.assertEqual(len(data["tellows_comments"]), 2)
+        self.assertEqual(data["tellows_comments"][0]["author"], "danx")
+        self.assertEqual(data["tellows_comments"][0]["date"], "07.04.14 20:33")
+        self.assertIn("zvednutí hned zavěsí", data["tellows_comments"][0]["text"])
+        self.assertEqual(data["tellows_comments"][1]["company"], "neznámé")
+        self.assertEqual(data["tellows_comments"][1]["call_type"], "Horká linka prodejce")
+
     def test_extracts_only_current_number_evidence(self):
         parsed = parse_detail(SAMPLE)
         data = parsed["source_data"]
