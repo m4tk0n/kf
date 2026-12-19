@@ -29,7 +29,7 @@ def parse_detail(html, hint=None):
     if start is None:
         return result
 
-    votes, seen = {}, set()
+    votes, raw_votes, seen = {}, {}, set()
     block = []
     for line in lines[start + 1:start + 31]:
         if END_RE.match(line):
@@ -54,8 +54,14 @@ def parse_detail(html, hint=None):
             seen.add(label)
             category = LABELS[label]
             votes[category] = votes.get(category, 0) + count
+            raw_votes[label] = count
         i += 1
 
+    if raw_votes:
+        result["source_data"]["community_vote_totals"] = raw_votes
+        result["source_label"] = "; ".join(
+            f"{label}: {count}" for label, count in raw_votes.items()
+        )
     if sum(votes.values()):
         ordered = sorted(votes.items(), key=lambda item: item[1], reverse=True)
         if len(ordered) == 1 or ordered[0][1] > ordered[1][1]:
