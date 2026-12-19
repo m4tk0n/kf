@@ -6,7 +6,8 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from scrape_sqlite import open_db, save_record, refresh_known_urls, add_urls, skip_invalid_detail_queue
+from scrape_sqlite import (open_db, save_record, refresh_known_urls, add_urls,
+                           skip_invalid_detail_queue, should_store_record)
 from scrape_numbers import SITES, normalize
 from build_database import build
 
@@ -36,6 +37,36 @@ class SourceRecordStorageTests(unittest.TestCase):
             "source_data": source_data or {"tellows_score": 2, "tellows_searches": 17},
             "fetched_at": "2026-12-19T00:00:00+00:00",
         }
+
+    def test_category_filter_saves_selected_new_categories_only(self):
+        selected = {"scam", "spam", "safe", "unknown"}
+        for category in ("scam", "spam", "safe"):
+            record = self.record(category=category)
+            record["number"] = {
+                "scam": "+420111111111",
+                "spam": "+420222222222",
+                "safe": "+420333333333",
+            }[category]
+            self.assertTrue(should_store_record(self.db, record, selected))
+
+        unknown = self.record(category="unknown")
+        unknown["number"] = "+420444444444"
+        self.assertFalse(should_store_record(self.db, unknown, selected))
+
+    def test_unknown_filter_only_enriches_existing_phone(self):
+        selected = {"scam", "spam", "safe", "unknown"}
+        unknown = self.record(category="unknown")
+        unknown["number"] = "+420555555555"
+        self.assertFalse(should_store_record(self.db, unknown, selected))
+
+        existing = self.record(category="scam")
+        existing["number"] = unknown["number"]
+        save_record(self.db, existing)
+        self.assertTrue(should_store_record(self.db, unknown, selected))
+
+    def test_category_filter_can_be_omitted_for_legacy_behavior(self):
+        unknown = self.record(category="unknown")
+        self.assertTrue(should_store_record(self.db, unknown, None))
 
     def test_source_metadata_is_queryable_and_raw_json_is_preserved(self):
         record = self.record()
