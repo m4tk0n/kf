@@ -1,6 +1,6 @@
 import unittest
 
-from parsers.tellows import parse_detail
+from numbersp.parsers.tellows import parse_detail
 
 
 SAMPLE = """
