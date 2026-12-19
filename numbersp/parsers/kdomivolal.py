@@ -16,11 +16,18 @@ def parse_detail(html, hint=None):
     match = re.search(r"Hodnocení\s*:(.*?)(?=Počet komentářů|Všechny komentáře|Další podobná|$)", text, re.I | re.S)
     if match:
         votes = Counter()
+        raw_votes = Counter()
         for line in match.group(1).splitlines():
             found = re.search(r"\b(\d+)\s*[-:]\s*(Užitečné|Neutrální|Obtěžující|Nebezpečné)\b", line, re.I)
             if found:
                 label = found.group(2).lower()
                 votes[RATING[label]] += int(found.group(1))
+                raw_votes[label] += int(found.group(1))
+        if raw_votes:
+            result["source_data"]["rating_votes"] = dict(raw_votes)
+            result["source_label"] = "; ".join(
+                f"{label}: {count}" for label, count in raw_votes.items()
+            )
         if votes:
             top = votes.most_common()
             if len(top) == 1 or top[0][1] > top[1][1]:
