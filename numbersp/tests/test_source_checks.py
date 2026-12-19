@@ -33,7 +33,7 @@ class NajdicisloSourceTests(unittest.TestCase):
         self.assertIn("najdicislo", LATEST)
         self.assertTrue(LATEST["najdicislo"])
         self.assertTrue(
-            all(url.startswith(SITES["najdicislo"]["base"])
+            all(url.startswith("/")
                 for url in LATEST["najdicislo"])
         )
 
