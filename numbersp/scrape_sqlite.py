@@ -11,6 +11,7 @@ try:
     from .scraper_latest import *
     from .scraper_runner import *
     from .scraper_cli import main
+    from . import scraper_http as _http_module
 except ImportError:
     from scraper_core import *
     from scraper_http import *
@@ -18,6 +19,15 @@ except ImportError:
     from scraper_latest import *
     from scraper_runner import *
     from scraper_cli import main
+    import scraper_http as _http_module
+
+
+class SiteFetcher(_http_module.SiteFetcher):
+    """Compatibility adapter for callers that patch scraper_sqlite.cffi_requests."""
+
+    def __init__(self, *args, **kwargs):
+        _http_module.cffi_requests = globals().get("cffi_requests")
+        super().__init__(*args, **kwargs)
 
 
 if __name__ == "__main__":
