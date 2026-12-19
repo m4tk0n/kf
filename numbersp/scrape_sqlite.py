@@ -305,7 +305,7 @@ def migrate_neutral_records(db):
                    company,source_data_json
             FROM source_records
             WHERE source_category='neutral'
-               OR presentation_label<>'Nelze určit'
+               OR (presentation_status<>'classified' AND presentation_label<>'Nelze určit')
         """).fetchall()
         for row in rows:
             try:
@@ -323,7 +323,7 @@ def migrate_neutral_records(db):
                     presentation_status=?, presentation_label=?, presentation_json=?
                 WHERE source=? AND number=?
             """, (
-                presentation["status"], "Nelze určit",
+                presentation["status"], presentation["label"],
                 json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
                 row["source"], row["number"],
             ))
@@ -419,7 +419,7 @@ def save_record(db, record):
                 presentation_json=excluded.presentation_json,
                 raw_json=excluded.raw_json
         """, (
-            source, number, fetched, record.get("source_category") or category,
+            source, number, fetched, category,
             record.get("source_label") or "",
             record.get("category_source") or "",
             record.get("company") or "", record.get("url") or "",
