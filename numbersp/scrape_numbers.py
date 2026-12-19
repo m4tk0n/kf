@@ -19,10 +19,10 @@ from bs4 import BeautifulSoup
 
 if __package__:
     from .parsers import get as get_parser
-    from .parsers.presentation import build_presentation
+    from .parsers.presentation import build_presentation, update_unknown_streak, UNKNOWN_STREAK_LIMIT
 else:
     from parsers import get as get_parser
-    from parsers.presentation import build_presentation
+    from parsers.presentation import build_presentation, update_unknown_streak, UNKNOWN_STREAK_LIMIT
 
 try:
     import phonenumbers
@@ -444,6 +444,8 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
     saved = 0
     pending = 0
     pending_paths = set()
+    unknown_streak = 0
+    last_presentation = None
 
     found_numbers = set()
 
@@ -478,7 +480,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
         expected_number=None,
     ):
 
-        nonlocal pending
+        nonlocal pending, last_presentation
 
         html = fetcher.get(url)
 
@@ -507,6 +509,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
             parsed.get("category"), parsed.get("company"), parsed.get("source_label"),
             parsed.get("category_source"), source_data,
         )
+        last_presentation = presentation
 
         record = {
             "number": number,
@@ -622,6 +625,10 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
 
         done.add(number)
         saved += 1
+        unknown_streak = update_unknown_streak(unknown_streak, last_presentation)
+        if unknown_streak >= UNKNOWN_STREAK_LIMIT:
+            progress(f"[{name}] STOP: {UNKNOWN_STREAK_LIMIT} po sobě jdoucích čísel bez použitelných údajů; pokračuji dalším zdrojem.")
+            break
 
         links = parser.extract_links(
             html,
@@ -677,6 +684,7 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
     saved = 0
     attempted = 0
     pending_paths = set()
+    unknown_streak = 0
 
     for number in sorted(known - done):
 
@@ -724,7 +732,8 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
             "url": url,
             "title": parsed["title"],
             "sample": parsed["text"][:400],
-            "source_data": parsed.get("source_data") or {},
+            "source_data": source_data,
+            "presentation": presentation,
             "fetched_at": datetime.now(
                 timezone.utc
             ).isoformat(timespec="seconds"),
@@ -739,6 +748,10 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
         )
 
         saved += 1
+        unknown_streak = update_unknown_streak(unknown_streak, presentation)
+        if unknown_streak >= UNKNOWN_STREAK_LIMIT:
+            progress(f"[{name}] STOP: {UNKNOWN_STREAK_LIMIT} po sobě jdoucích čísel bez použitelných údajů.")
+            break
 
         if saved % 25 == 0:
             commit_checkpoint(pending_paths)
