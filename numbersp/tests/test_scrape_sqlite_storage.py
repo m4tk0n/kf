@@ -144,7 +144,12 @@ class SourceRecordStorageTests(unittest.TestCase):
             );
             INSERT INTO phones(number) VALUES('+420987654321');
             INSERT INTO source_records(source,number,fetched_at,raw_json)
-            VALUES('legacy','+420987654321','2026-01-01','{"kept":true}');
+            VALUES(
+                'legacy','+420987654321','2026-01-01',
+                '{"kept":true,"category":"scam","source_label":"legacy label",'
+                '"category_source":"explicit","company":"Old Co",'
+                '"url":"https://example.test/number","source_data":{"score":2}}'
+            );
         """)
         legacy.close()
 
@@ -157,7 +162,17 @@ class SourceRecordStorageTests(unittest.TestCase):
         raw = self.db.execute(
             "SELECT raw_json FROM source_records WHERE source='legacy'"
         ).fetchone()[0]
-        self.assertEqual(json.loads(raw), {"kept": True})
+        self.assertEqual(json.loads(raw)["kept"], True)
+        migrated = self.db.execute("""
+            SELECT source_category,source_label,category_source,company,source_url,source_data_json
+            FROM source_records WHERE source='legacy'
+        """).fetchone()
+        self.assertEqual(migrated["source_category"], "scam")
+        self.assertEqual(migrated["source_label"], "legacy label")
+        self.assertEqual(migrated["category_source"], "explicit")
+        self.assertEqual(migrated["company"], "Old Co")
+        self.assertEqual(migrated["source_url"], "https://example.test/number")
+        self.assertEqual(json.loads(migrated["source_data_json"]), {"score": 2})
 
 
 if __name__ == "__main__":
