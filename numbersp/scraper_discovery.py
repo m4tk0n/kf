@@ -105,12 +105,6 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
                        (name, "+420" + "[0-9]" * 9))
             # Keep phone master rows intact; other imports may legitimately own them.
 
-    print(f"[{name}] PŘÍPRAVA FRONTY: kontroluji uložené URL.", flush=True)
-    quarantined = skip_invalid_detail_queue(db, name)
-    if quarantined:
-        print(f"[{name}] Vyřazeno neplatných URL detailů z fronty: {quarantined}",
-              flush=True)
-
     seeds = [base + (p if p.startswith("/") else "/" + p) for p in cfg.get("seeds", ["/"])]
     print(f"[{name}] PŘÍPRAVA FRONTY: ukládám {len(seeds)} výchozích stránek.", flush=True)
     retry_locked(add_urls, db, name, [(u, None) for u in seeds])
