@@ -105,12 +105,14 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
                        (name, "+420" + "[0-9]" * 9))
             # Keep phone master rows intact; other imports may legitimately own them.
 
+    print(f"[{name}] PŘÍPRAVA FRONTY: kontroluji uložené URL.", flush=True)
     quarantined = skip_invalid_detail_queue(db, name)
     if quarantined:
         print(f"[{name}] Vyřazeno neplatných URL detailů z fronty: {quarantined}",
               flush=True)
 
     seeds = [base + (p if p.startswith("/") else "/" + p) for p in cfg.get("seeds", ["/"])]
+    print(f"[{name}] PŘÍPRAVA FRONTY: ukládám {len(seeds)} výchozích stránek.", flush=True)
     retry_locked(add_urls, db, name, [(u, None) for u in seeds])
     with write_tx(db):
         db.executemany(
@@ -137,7 +139,9 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
             print(f"[{name}] ÚPLNÁ OBNOVA: do fronty doplněno "
                   f"{len(known_urls)} uložených profilů.", flush=True)
 
+    print(f"[{name}] PŘÍPRAVA FRONTY: kontroluji stáří uložených záznamů.", flush=True)
     refreshed = retry_locked(refresh_known_urls, db, name, pattern, max_age_days)
+    print(f"[{name}] PŘÍPRAVA FRONTY: znovu zařazeno {refreshed} URL.", flush=True)
     maps = [] if cfg.get("lookup_only") else [
         (base + p, 0) for p in ("/sitemap.xml", "/sitemap_index.xml",
                                 "/sitemap-index.xml", "/wp-sitemap.xml")
@@ -233,7 +237,12 @@ def latest_urls(name, html, page_url):
     for url in cands:
         url = url.split("#")[0]
         parsed = urlparse(url)
-        if parsed.netloc == host and re.match(cfg["num_re"], unquote(parsed.path)):
+        match = re.match(cfg["num_re"], unquote(parsed.path))
+        # Do not request malformed detail URLs (for example a Czech number
+        # with the country prefix duplicated as +420420...). The queue insert
+        # already rejects these; filter them here too so latest-pass counts
+        # represent only valid phone numbers.
+        if parsed.netloc == host and match and normalize(match.group(1))[0]:
             out.setdefault(url, None)
     return list(out)
 
