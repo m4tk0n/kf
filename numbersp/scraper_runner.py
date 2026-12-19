@@ -129,6 +129,19 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             f"pokus {item['attempts'] + 1}, stránka {pages + 1}: {url}",
             flush=True,
         )
+        # Legacy queue entries may contain impossible phone-number URLs.
+        # Validate only the single item selected for processing; never scan
+        # the entire pending queue before starting the scraper.
+        match = re.match(cfg["num_re"], unquote(urlparse(url).path))
+        if match and not normalize(match.group(1))[0]:
+            retry_locked(db.execute, """
+                UPDATE scrape_queue SET status='skipped',
+                    last_error='invalid_phone_number',finished_at=?
+                WHERE id=? AND source=? AND status='pending'""",
+                (now(), item["id"], name))
+            print(f"[{name}] Vynechána neplatná URL detailu: {url}", flush=True)
+            continue
+
         html, status, retry, error = fetcher.get(url)
 
         if status in (429, 503):
