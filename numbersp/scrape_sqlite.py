@@ -980,7 +980,12 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
         page = base + path
         html, status, retry, error = fetcher.get(page)
         if status in (429, 503):
-            print(f"[{name}] NEJNOVĚJŠÍ: {page} HTTP {status}, průchod odložen", flush=True)
+            wait = retry_delay(retry, 1)
+            pause_source(db, name, timestamp() + wait, status,
+                         f"nejnovější stránka HTTP {status}")
+            print(f"[{name}] NEJNOVĚJŠÍ: {page} HTTP {status}, cooldown {wait} s",
+                  flush=True)
+            wait_for_source_resume(db, name, fetcher)
             return stats
         if not html:
             print(f"[{name}] NEJNOVĚJŠÍ: {page} nedostupné ({error or status})", flush=True)
@@ -1103,12 +1108,13 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
     cfg = SITES[name]
     parser = get_parser(name)
 
-    # Pokud předchozí běh skončil během cooldownu, tento běh počká a pokračuje.
+    # Vytvoříme HTTP session před čekáním, aby šlo i po restartu každých
+    # 120 sekund aktivně ověřovat dostupnost zdroje.
+    fetcher = SiteFetcher(cfg["base"], delay, db, name)
     state = db.execute("SELECT * FROM scrape_state WHERE source=?", (name,)).fetchone()
     if state and state["paused_until"] > timestamp():
-        wait_for_source_resume(db, name)
+        wait_for_source_resume(db, name, fetcher)
 
-    fetcher = SiteFetcher(cfg["base"], delay, db, name)
     if fetcher.robots is False:
         msg = f"Robots.txt nelze bezpečně ověřit ({fetcher.robots_status})"
         retry_locked(set_state, db, name, last_error=msg)
