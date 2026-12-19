@@ -36,7 +36,7 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 - `presentation_status` je společný stav informační hodnoty: `classified` = určená kategorie, `evidence` = zdroj poskytl použitelné údaje, ale neurčil kategorii, `uncertain` = nejsou dostupné použitelné údaje.
 - Firma, zdrojový štítek, skóre, hodnocení, počet vyhledávání, lokalita nebo komentáře znamenají `evidence`, pokud mají skutečnou hodnotu. Technické příznaky typu `tellows_no_reviews` a `*_status` samy o sobě nejsou důkazem.
 - Vyhledávání se přepne na další zdroj po 20 po sobě jdoucích záznamech se stavem `uncertain`. Záznamy se ukládají do dosažení limitu; další čekající URL daného zdroje se přeskočí. `evidence` a `classified` sérii vynulují.
-- Tento kontrakt i limit jsou definovány pouze v `parsers/presentation.py` a používají je oba scrapery i importéry. Nepřidává se další riziková kategorie.
+- Kontrakt `classified|evidence|uncertain` definují `parsers/presentation.py` a používají jej oba scrapery i importéry. Limit 20 a počítání série používají oba scrapery; importéry pouze znovu vypočítají a uloží společný stav. Nepřidává se další riziková kategorie.
 
 ## Ukládání zdrojových údajů
 
