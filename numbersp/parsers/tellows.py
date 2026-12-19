@@ -113,6 +113,10 @@ def _extract_reviews_for_current_number(soup, number):
     """
     if not number:
         return None
+    for node in soup.find_all(string=REVIEW_FOR_NUMBER_RE):
+        match = REVIEW_FOR_NUMBER_RE.match(_clean(str(node)))
+        if match and re.sub(r"\\D", "", match.group(2)) == number:
+            return _integer(match.group(1))
     for node in soup.find_all(string=REVIEW_COUNT_RE):
         # Only trust the nearest explicit number-card container. Never inspect
         # broad parents such as #details/body that may contain neighbouring cards.
