@@ -17,6 +17,8 @@ def parse_detail(html, hint=None):
         for key, category in VERDICTS.items():
             if label.startswith(key):
                 result["category"] = category
+                result["source_label"] = label
+                result["source_data"]["overall_community_verdict"] = label
                 result["category_source"] = "overall_community_verdict"
                 break
     return result
