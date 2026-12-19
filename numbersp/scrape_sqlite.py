@@ -726,7 +726,7 @@ def wait_for_source_resume(db, name, fetcher=None):
               f"(ověření dostupnosti za {interval} s).", flush=True)
         time.sleep(interval)
 
-        if fetcher is None or timestamp() >= state["paused_until"]:
+        if timestamp() >= state["paused_until"]:
             continue
 
         # Test dostupnosti jde přímo přes stejnou HTTP session. Nezapisuje
