@@ -212,7 +212,7 @@ class ParserTests(unittest.TestCase):
         url = "https://www.tellows.cz/num/477100111"
         record = build_record(
             "tellows",
-            {"num_re": r"^/num/(\\+?\\d{6,16})/?$"},
+            {"num_re": r"^/num/(\+?\d{6,16})/?$"},
             parser,
             url,
             "<html><title>477100111 volá! 7 Hodnocení</title></html>",
