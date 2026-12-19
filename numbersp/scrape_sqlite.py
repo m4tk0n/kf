@@ -36,6 +36,7 @@ except ImportError:
 
 from scrape_numbers import SITES, DEFAULT_SITES, normalize, UA, HEADERS
 from parsers import get as get_parser
+from parsers.presentation import build_presentation
 
 DEFAULT_DB = "~/numbersp/numbers.db"
 BUSY_TIMEOUT = 60
@@ -134,6 +135,9 @@ CREATE TABLE IF NOT EXISTS source_records (
     company TEXT NOT NULL DEFAULT '',
     source_url TEXT NOT NULL DEFAULT '',
     source_data_json TEXT NOT NULL DEFAULT '{}',
+    presentation_status TEXT NOT NULL DEFAULT 'uncertain',
+    presentation_label TEXT NOT NULL DEFAULT 'Nelze spolehlivě určit',
+    presentation_json TEXT NOT NULL DEFAULT '{}',
     raw_json TEXT NOT NULL,
     PRIMARY KEY(source,number)
 ) WITHOUT ROWID;
@@ -225,6 +229,9 @@ def ensure_source_record_columns(db):
         "company": "TEXT NOT NULL DEFAULT ''",
         "source_url": "TEXT NOT NULL DEFAULT ''",
         "source_data_json": "TEXT NOT NULL DEFAULT '{}'",
+        "presentation_status": "TEXT NOT NULL DEFAULT 'uncertain'",
+        "presentation_label": "TEXT NOT NULL DEFAULT 'Nelze spolehlivě určit'",
+        "presentation_json": "TEXT NOT NULL DEFAULT '{}'",
     }
     added_columns = []
     for column, declaration in additions.items():
@@ -249,6 +256,12 @@ def ensure_source_record_columns(db):
                 source_data = record.get("source_data")
                 if not isinstance(source_data, dict):
                     source_data = {}
+                presentation = record.get("presentation")
+                if not isinstance(presentation, dict):
+                    presentation = build_presentation(
+                        record.get("category"), record.get("company"),
+                        record.get("source_label"), record.get("category_source"), source_data,
+                    )
                 db.execute("""
                     UPDATE source_records SET
                         source_category=?,
@@ -256,7 +269,8 @@ def ensure_source_record_columns(db):
                         category_source=?,
                         company=CASE WHEN ?<>'' THEN ? ELSE company END,
                         source_url=?,
-                        source_data_json=?
+                        source_data_json=?,
+                        presentation_status=?, presentation_label=?, presentation_json=?
                     WHERE source=? AND number=?
                 """, (
                     record.get("category") or "unknown",
@@ -266,6 +280,8 @@ def ensure_source_record_columns(db):
                     record.get("company") or "",
                     record.get("url") or record.get("source_url") or "",
                     json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
+                    presentation.get("status", "uncertain"), presentation.get("label", "Nelze spolehlivě určit"),
+                    json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
                     row["source"], row["number"],
                 ))
 
@@ -300,6 +316,16 @@ def save_record(db, record):
     if category not in CATEGORIES:
         category = "unknown"
     record["category"] = category
+    source_data = record.get("source_data")
+    if not isinstance(source_data, dict):
+        source_data = {}
+    presentation = record.get("presentation")
+    if not isinstance(presentation, dict):
+        presentation = build_presentation(
+            category, record.get("company"), record.get("source_label"),
+            record.get("category_source"), source_data,
+        )
+    record["presentation"] = presentation
 
     with write_tx(db):
         known = db.execute(
@@ -340,9 +366,10 @@ def save_record(db, record):
         db.execute("""
             INSERT INTO source_records(
                 source,number,fetched_at,source_category,source_label,category_source,
-                company,source_url,source_data_json,raw_json
+                company,source_url,source_data_json,presentation_status,
+                presentation_label,presentation_json,raw_json
             )
-            VALUES(?,?,?,?,?,?,?,?,?,?)
+            VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)
             ON CONFLICT(source,number) DO UPDATE SET
                 fetched_at=excluded.fetched_at,
                 source_category=excluded.source_category,
@@ -352,6 +379,9 @@ def save_record(db, record):
                              ELSE source_records.company END,
                 source_url=excluded.source_url,
                 source_data_json=excluded.source_data_json,
+                presentation_status=excluded.presentation_status,
+                presentation_label=excluded.presentation_label,
+                presentation_json=excluded.presentation_json,
                 raw_json=excluded.raw_json
         """, (
             source, number, fetched, category,
@@ -359,6 +389,9 @@ def save_record(db, record):
             record.get("category_source") or "",
             record.get("company") or "", record.get("url") or "",
             json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
+            presentation.get("status", "uncertain"),
+            presentation.get("label", "Nelze spolehlivě určit"),
+            json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
             json.dumps(stored_record, ensure_ascii=False, separators=(",", ":")),
         ))
 
@@ -810,6 +843,11 @@ def build_record(name, cfg, parser, url, html, hint=None):
     # even when the page title/canonical metadata is absent or changed.
     parse_hint = url if name == "tellows" else hint
     parsed = parser.parse_detail(html, parse_hint)
+    source_data = parsed.get("source_data") or {}
+    presentation = build_presentation(
+        parsed.get("category"), parsed.get("company"), parsed.get("source_label"),
+        parsed.get("category_source"), source_data,
+    )
     return {
         "number": number, "country": country or "",
         "company": parsed.get("company") or "",
@@ -818,7 +856,8 @@ def build_record(name, cfg, parser, url, html, hint=None):
         "category_source": parsed.get("category_source") or "",
         "source": name, "url": url, "title": parsed.get("title") or "",
         "sample": (parsed.get("text") or "")[:400],
-        "source_data": parsed.get("source_data") or {},
+        "source_data": source_data,
+        "presentation": presentation,
         "fetched_at": now(),
     }
 
