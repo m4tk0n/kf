@@ -46,7 +46,7 @@ CREATE TABLE IF NOT EXISTS source_records (
     source_url TEXT NOT NULL DEFAULT '',
     source_data_json TEXT NOT NULL DEFAULT '{}',
     presentation_status TEXT NOT NULL DEFAULT 'uncertain',
-    presentation_label TEXT NOT NULL DEFAULT 'Nelze spolehlivě určit',
+    presentation_label TEXT NOT NULL DEFAULT 'Nelze určit',
     presentation_json TEXT NOT NULL DEFAULT '{}',
     raw_json TEXT NOT NULL,
     PRIMARY KEY(source, number)
@@ -126,7 +126,7 @@ def ensure_source_record_columns(db):
         "source_url": "TEXT NOT NULL DEFAULT ''",
         "source_data_json": "TEXT NOT NULL DEFAULT '{}'",
         "presentation_status": "TEXT NOT NULL DEFAULT 'uncertain'",
-        "presentation_label": "TEXT NOT NULL DEFAULT 'Nelze spolehlivě určit'",
+        "presentation_label": "TEXT NOT NULL DEFAULT 'Nelze určit'",
         "presentation_json": "TEXT NOT NULL DEFAULT '{}'",
     }
     added_columns = []
@@ -172,7 +172,7 @@ def ensure_source_record_columns(db):
                 record.get("url") or record.get("source_url") or "",
                 json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
                 presentation.get("status", "uncertain"),
-                presentation.get("label", "Nelze spolehlivě určit"),
+                presentation.get("label", "Nelze určit"),
                 json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
                 source, number,
             ))
@@ -267,7 +267,7 @@ def import_jsonl(db, path, root):
                 company, str(row.get("url") or row.get("source_url") or ""),
                 json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
                 presentation.get("status", "uncertain"),
-                presentation.get("label", "Nelze spolehlivě určit"),
+                presentation.get("label", "Nelze určit"),
                 json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
                 raw,
             ))
