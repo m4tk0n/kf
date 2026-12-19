@@ -768,6 +768,24 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
             [(name, u) for u in seeds],
         )
 
+    # During an explicit full Tellows refresh, rebuild missing queue entries
+    # from the source URLs already stored in source_records. This guarantees
+    # that every known Tellows profile is refreshed even if an older run left
+    # its queue row missing.
+    if name == "tellows" and max_age_days <= 0:
+        known_urls = []
+        for row in db.execute(
+            "SELECT number,source_url FROM source_records "
+            "WHERE source='tellows' AND source_url<>''"
+        ):
+            number, country = extract_number(row["source_url"], pattern)
+            if number and country == cfg.get("lookup_country"):
+                known_urls.append((row["source_url"], row["number"]))
+        if known_urls:
+            retry_locked(add_urls, db, name, known_urls)
+            print(f"[{name}] ÚPLNÁ OBNOVA: do fronty doplněno "
+                  f"{len(known_urls)} uložených profilů.", flush=True)
+
     refreshed = retry_locked(refresh_known_urls, db, name, pattern, max_age_days)
     maps = [] if cfg.get("lookup_only") else [
         (base + p, 0) for p in ("/sitemap.xml", "/sitemap_index.xml",
