@@ -619,12 +619,25 @@ EXTRA = {
 }
 
 
+def parse_document(html):
+    """Použije XML parser pro RSS/feed/sitemap, HTML parser pro běžné stránky."""
+    source = html or ""
+    if re.search(r"<\?xml|<(?:rss|feed|rdf:RDF|urlset|sitemapindex)\b",
+                 source[:2000], re.I):
+        try:
+            return BeautifulSoup(source, "xml")
+        except Exception:
+            # Záložní režim pro instalace bez lxml.
+            return BeautifulSoup(source, "html.parser")
+    return BeautifulSoup(source, "html.parser")
+
+
 def listing_links(html, page_url, name, limit=60):
     host = urlparse(SITES[name]["base"]).netloc
     extra = EXTRA.get(name, {}).get("list_re")
     num_re = SITES[name]["num_re"]
     found = []
-    soup = BeautifulSoup(html or "", "html.parser")
+    soup = parse_document(html)
     for tag in soup.find_all(["a", "link"], href=True):
         url = urljoin(page_url, tag["href"]).split("#")[0]
         parsed = urlparse(url)
@@ -822,7 +835,7 @@ def latest_urls(name, html, page_url):
     cfg = SITES[name]
     host = urlparse(cfg["base"]).netloc
     cands = []
-    soup = BeautifulSoup(html or "", "html.parser")
+    soup = parse_document(html)
     for a in soup.find_all("a", href=True):
         cands.append(urljoin(page_url, a["href"]))
     cands += [html_lib.unescape(u).rstrip(".,;") for u in URL_RE.findall(html or "")]
@@ -1029,15 +1042,16 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
     # Lookup-only sources (e.g. Tellows) enrich existing numbers. For them,
     # --max must cap checked details, not only newly inserted source records;
     # otherwise skipped/no-review pages can make one test run process thousands.
-    while new_here < target and (not cfg.get("lookup_only") or details < target):
+    # --max je bezpečnostní limit stažených detailů, nikoli jen nových řádků.
+    # Díky tomu je i testovací běh předvídatelně krátký, když zdroj vrací známá čísla.
+    while details < target:
         if latest_every and time.time() >= next_latest:
             latest_cap = latest_limit
-            if cfg.get("lookup_only") and target != float("inf"):
+            if target != float("inf"):
                 latest_cap = min(latest_cap, max(0, int(target - details)))
             res = latest_pass(db, name, fetcher, parser, latest_cap)
             new_here += res["new"]
-            if cfg.get("lookup_only"):
-                details += res["checked"]
+            details += res["checked"]
             latest_total["runs"] += 1
             for k in ("checked", "new", "changed"):
                 latest_total[k] += res[k]
@@ -1046,7 +1060,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
         # The latest-number pass runs inside the loop body. Re-check the
         # lookup-only detail cap before dequeuing another detail URL; otherwise
         # --max 10 can fetch 10 latest numbers plus one queued number.
-        if cfg.get("lookup_only") and target != float("inf") and details >= target:
+        if details >= target:
             reason = "dosažen limit zkontrolovaných detailů (--max)"
             break
 
@@ -1305,7 +1319,7 @@ def main():
     ap = argparse.ArgumentParser(description="NUMBERSP SQLite scraper")
     ap.add_argument("--db", default=DEFAULT_DB)
     ap.add_argument("--max", type=int, default=0,
-                    help="Cíl nových čísel na každý zdroj (0 = bez omezení, výchozí)")
+                    help="Max. počet stažených detailů čísel na zdroj (0 = bez omezení)")
     ap.add_argument("--delay", type=float, default=3.0)
     ap.add_argument("--sites", nargs="*", default=list(DEFAULT_SITES))
     ap.add_argument("--status", action="store_true")
@@ -1333,9 +1347,8 @@ def main():
 
     if args.max < 0 or args.delay < 0:
         ap.error("Neplatná hodnota --max nebo --delay")
-    if not args.watch and not args.no_watch and not args.latest_only \
-            and len(args.sites) == 1 and args.latest_every > 0:
-        args.watch = True      # jeden zdroj = nonstop běh s hodinovou kontrolou nejnovějších
+    # Nonstop režim se zapíná výhradně explicitním --watch.
+    # Jednorázový test ani běžné spuštění nesmí samovolně čekat další hodinu.
     if args.watch and (len(args.sites) != 1 or args.latest_every <= 0):
         ap.error("--watch vyžaduje právě jeden zdroj v --sites a --latest-every > 0")
     unknown = set(args.sites) - set(SITES)
@@ -1372,9 +1385,7 @@ def main():
         print("Databáze:", db_path)
         print("Výchozí počet:", count_numbers(db))
         print(
-            "Cíl zkontrolovaných detailů na lookup zdroj:"
-            if any(SITES[n].get("lookup_only") for n in args.sites)
-            else "Cíl nových čísel na zdroj:",
+            "Max. počet detailů na zdroj:",
             args.max or "bez omezení",
         )
         print("Nonstop (--watch):", "ano" if args.watch else "ne",
