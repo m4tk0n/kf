@@ -15,6 +15,7 @@
 | `number` | Telefon v normalizovaném formátu E.164; jedinečný klíč |
 | `type` | Souhrnný typ vypočtený z aktuálních hodnocení zdrojů |
 | `sources` | Objekt `{zdroj: typ}`, samostatné aktuální hodnocení každého webu |
+| `source_details` | Poslední zdrojové podklady: původní štítek, způsob klasifikace, firma, URL a zdrojová metadata |
 | `country` | ISO 3166-1 alpha-2 |
 | `company` | Doložená firma, pokud je dostupná |
 | `updated_at` | Čas poslední aktualizace záznamu |
