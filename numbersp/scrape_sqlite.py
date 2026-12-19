@@ -589,7 +589,7 @@ class SiteFetcher:
         self.db = db
         self.name = name
         if cffi_requests:
-            self.session = cffi_requests.Session(impersonate="chrome")
+            self.session = cffi_requests.Session(impersonate="chrome131")
             self.session.headers.update(HEADERS)
             self.engine = "curl_cffi (Chrome)"
         else:
