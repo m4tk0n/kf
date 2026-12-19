@@ -10,7 +10,7 @@ from .base import detail, links
 
 
 VERDICT_RE = re.compile(
-    r"Uživatelé\\b.*?nejčastěji\\s+označují\\s+jako\\s+"
+    r"Uživatelé\b.*?nejčastěji\s+označují\s+jako\s+"
     r"(bezpečné|užitečné|důvěryhodné|neutrální|obtěžující|otravné|nebezpečné)",
     re.I | re.S,
 )
@@ -31,12 +31,12 @@ VERDICT_LABELS = {
     "nebezpečné": "scam",
 }
 COMMENT_HEADER_RE = re.compile(
-    r"^(Užitečné|Důvěryhodné|Neutrální|Otravné|Nebezpečné)\\s*·\\s*"
-    r"(.*?)\\s*·\\s*(\\d{1,2}\\.\\s*\\d{1,2}\\.\\s*\\d{4}"
-    r"(?:\\s+\\d{1,2}:\\d{2})?)$",
+    r"^(Užitečné|Důvěryhodné|Neutrální|Otravné|Nebezpečné)\s*·\s*"
+    r"(.*?)\s*·\s*(\d{1,2}\.\s*\d{1,2}\.\s*\d{4}"
+    r"(?:\s+\d{1,2}:\d{2})?)$",
     re.I,
 )
-DATE_RE = re.compile(r"^\\d{1,2}\\.\\s*\\d{1,2}\\.\\s*\\d{4}$")
+DATE_RE = re.compile(r"^\d{1,2}\.\s*\d{1,2}\.\s*\d{4}$")
 STOP_COMMENT_RE = re.compile(
     r"^(?:Vaše zkušenosti|Právě přidaná čísla|Nejrizikovější čísla|"
     r"Přidejte|Přidat telefonní číslo|Copyright)",
@@ -86,8 +86,8 @@ def _extract_comments(lines):
             continue
         if current is None:
             continue
-        if re.match(r"^(?:Souhlasím|Nesouhlasím)\\s*\\(", line, re.I):
-            counts = re.findall(r"(?:Souhlasím|Nesouhlasím)\\s*\\((\\d+)\\)", line, re.I)
+        if re.match(r"^(?:Souhlasím|Nesouhlasím)\s*\(", line, re.I):
+            counts = re.findall(r"(?:Souhlasím|Nesouhlasím)\s*\((\d+)\)", line, re.I)
             if counts:
                 current["agree"] = int(counts[0])
             if len(counts) > 1:
@@ -108,29 +108,29 @@ def parse_detail(html, hint=None):
     soup = BeautifulSoup(html or "", "html.parser")
     for node in soup(["script", "style", "noscript"]):
         node.decompose()
-    text = soup.get_text("\\n", strip=True)
+    text = soup.get_text("\n", strip=True)
     lines = [line.strip() for line in text.splitlines() if line.strip()]
 
     source_data = result.setdefault("source_data", {})
 
     risk = _first_match(
-        re.compile(r"Úroveň\\s+rizika\\s*:\\s*(\\d{1,3})\\s*%", re.I),
+        re.compile(r"Úroveň\s+rizika\s*:\s*(\d{1,3})\s*%", re.I),
         text, int,
     )
     rating_count = _first_match(
-        re.compile(r"Počet\\s+hodnocení\\s*:\\s*(\\d+)\\s*(?:×|x)?", re.I),
+        re.compile(r"Počet\s+hodnocení\s*:\s*(\d+)\s*(?:×|x)?", re.I),
         text, int,
     )
     views = _first_match(
-        re.compile(r"Počet\\s+zobrazení\\s*:\\s*(\\d+)\\s*(?:×|x)?", re.I),
+        re.compile(r"Počet\s+zobrazení\s*:\s*(\d+)\s*(?:×|x)?", re.I),
         text, int,
     )
     last_added = _first_match(
-        re.compile(r"Naposledy\\s+přidáno\\s*:\\s*(\\d{1,2}\\.\\s*\\d{1,2}\\.\\s*\\d{4})", re.I),
+        re.compile(r"Naposledy\s+přidáno\s*:\s*(\d{1,2}\.\s*\d{1,2}\.\s*\d{4})", re.I),
         text,
     )
     reported = _first_match(
-        re.compile(r"Hlášeno\\s+jako\\s*:\\s*(.+)", re.I),
+        re.compile(r"Hlášeno\s+jako\s*:\s*(.+)", re.I),
         text,
     )
     if risk is not None:
@@ -143,15 +143,15 @@ def parse_detail(html, hint=None):
         source_data["last_added"] = last_added
     if reported:
         source_data["reported_as"] = reported
-        reason_counts = re.findall(r"([^,;()]+?)\\s*\\((\\d+)\\s*(?:×|x)\\)", reported, re.I)
+        reason_counts = re.findall(r"([^,;()]+?)\s*\((\d+)\s*(?:×|x)\)", reported, re.I)
         if reason_counts:
             source_data["reported_reason_counts"] = {
                 label.strip(" ⚠️"): int(count) for label, count in reason_counts
             }
 
     editorial = re.search(
-        r"Zkušenost\\s+redakce\\s*:\\s*(.*?)(?=Shrnutí\\s+uživatelských\\s+zkušeností|"
-        r"Přidejte\\s+vaši\\s+zkušenost|$)",
+        r"Zkušenost\s+redakce\s*:\s*(.*?)(?=Shrnutí\s+uživatelských\s+zkušeností|"
+        r"Přidejte\s+vaši\s+zkušenost|$)",
         text, re.I | re.S,
     )
     if editorial:
@@ -160,8 +160,8 @@ def parse_detail(html, hint=None):
             source_data["editorial_experience"] = value
 
     summary = re.search(
-        r"Shrnutí\\s+uživatelských\\s+zkušeností\\s*(.*?)(?=Přidejte\\s+vaši\\s+zkušenost|"
-        r"Vaše\\s+zkušenosti\\s+s\\s+číslem|$)",
+        r"Shrnutí\s+uživatelských\s+zkušeností\s*(.*?)(?=Přidejte\s+vaši\s+zkušenost|"
+        r"Vaše\s+zkušenosti\s+s\s+číslem|$)",
         text, re.I | re.S,
     )
     if summary:
