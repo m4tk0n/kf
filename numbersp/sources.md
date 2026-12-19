@@ -30,6 +30,14 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 | Kdo mi volal (kdomivolal) | https://www.kdomivolal.eu/ | Odkazy na čísla na domovských a přehledových stránkách. | Aktuálně vrací 403/429; zdroj zůstává mimo výchozí automatický seznam. Respektovat blokování. |
 | Neznámé čísla.cz | https://neznamecisla.cz/ | Oficiální REST API `/api/v1/cislo/<číslo>`; JSON obsahuje typ čísla, veřejné firemní údaje, rizikovost a poslední komentáře. | API token vydává provozovatel na žádost; limit 1 000 dotazů denně. Integrovat až po získání tokenu a ověření podmínek. |
 
+## Ukládání zdrojových údajů
+
+- `source_records` uchovává poslední snapshot každého zdroje a čísla; úplný původní záznam zůstává v `raw_json`.
+- Pro rychlé filtrování jsou navíc samostatně uloženy `source_category`, `category_source`, `company`, `source_url` a `source_data_json`. Tellows skóre, vyhledávání, lokalita a další jeho vlastní metriky patří do `source_data_json`, nikoli do společné NUMBERSP kategorie.
+- `votes` obsahuje aktuální klasifikaci daného zdroje. Nový snapshot nahrazuje předchozí klasifikaci i tehdy, když je nová hodnota `unknown`; tím se nezachovává zastaralé hodnocení, které zdroj už nepotvrzuje.
+- Stránky Tellows bez uživatelských hodnocení se také ukládají, pokud obsahují údaje o čísle. Jsou označeny `tellows_no_reviews=true` a jejich společná kategorie zůstává `unknown`.
+- Komentáře Tellows zatím nejsou extrahovány: jejich HTML struktura nebyla dostatečně ověřena. Pole `tellows_comments_status` tuto skutečnost výslovně zaznamenává. Nejsou nahrazovány domyšleným obsahem.
+
 ## Pravidla pro sběr
 
 1. Respektovat `robots.txt`, podmínky použití, limity a odpovědi serveru. Při 403/429/503 sběr pozastavit (scraper to dělá sám). Klient se identifikuje jako prohlížeč Chrome (`curl_cffi`, `impersonate="chrome"`); to je záměr projektu.
