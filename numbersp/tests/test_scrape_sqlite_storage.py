@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 
 from scrape_sqlite import open_db, save_record
+from build_database import build
 
 
 class SourceRecordStorageTests(unittest.TestCase):
@@ -70,6 +71,38 @@ class SourceRecordStorageTests(unittest.TestCase):
             (record["number"],),
         ).fetchone()
         self.assertEqual(vote["category"], "unknown")
+
+    def test_exported_phone_record_keeps_per_source_details(self):
+        root = Path(self.temp.name) / "export"
+        source_dir = root / "source-data" / "tellows" / "CZ" / "1" / "2"
+        source_dir.mkdir(parents=True)
+        observation = {
+            "number": "+420123456789",
+            "country": "CZ",
+            "company": "Test company",
+            "category": "unknown",
+            "source_label": "komerční telefonní číslo",
+            "category_source": "none",
+            "source": "tellows",
+            "url": "https://www.tellows.cz/num/123456789",
+            "source_data": {"tellows_score": 2, "tellows_searches": 17},
+            "fetched_at": "2026-12-19T00:00:00+00:00",
+        }
+        (source_dir / "observations-00001.jsonl").write_text(
+            json.dumps(observation, ensure_ascii=False) + "\\n",
+            encoding="utf-8",
+        )
+
+        build(root, 1_000_000)
+
+        shards = list((root / "db").rglob("phones-*.jsonl"))
+        self.assertEqual(len(shards), 1)
+        exported = json.loads(shards[0].read_text(encoding="utf-8").splitlines()[0])
+        tellows = exported["source_details"]["tellows"]
+        self.assertEqual(tellows["category"], "unknown")
+        self.assertEqual(tellows["label"], "komerční telefonní číslo")
+        self.assertEqual(tellows["data"]["tellows_score"], 2)
+        self.assertEqual(tellows["data"]["tellows_searches"], 17)
 
     def test_old_database_is_migrated_without_losing_raw_json(self):
         self.db.close()
