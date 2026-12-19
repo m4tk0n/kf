@@ -343,26 +343,7 @@ def count_numbers(db):
     return db.execute("SELECT COUNT(*) FROM phones").fetchone()[0]
 
 
-def should_store_record(db, record, selected_categories=None):
-    """Apply optional category filters only to database writes.
-
-    Unknown observations may enrich an existing phone, but must never create
-    a new phone row. With no category flags, preserve the legacy behavior.
-    """
-    if selected_categories is None:
-        return True
-    category = normalize_category(record.get("category") or "unknown")
-    if category not in selected_categories:
-        return False
-    if category == "unknown":
-        exists = db.execute(
-            "SELECT 1 FROM phones WHERE number=?", (record["number"],)
-        ).fetchone()
-        return exists is not None
-    return True
-
-
-def save_record(db, record):
+def save_record(db, record, selected_categories=None):
     """Atomicky uloží jedno pozorování. Vrací True, pokud je (source,number) nové."""
     number = record["number"]
     source = record["source"]
@@ -382,6 +363,16 @@ def save_record(db, record):
     record["presentation"] = presentation
 
     with write_tx(db):
+        # Apply the category filter inside the write transaction so concurrent
+        # scraper sessions cannot create a new phone from an unknown result.
+        if selected_categories is not None:
+            if category not in selected_categories:
+                return None
+            if category == "unknown" and not db.execute(
+                "SELECT 1 FROM phones WHERE number=?", (number,)
+            ).fetchone():
+                return None
+
         known = db.execute(
             "SELECT 1 FROM source_records WHERE source=? AND number=?",
             (source, number),
@@ -1292,9 +1283,8 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
                     source_data["tellows_review_count"] = max(
                         [source_data.get("tellows_review_count") or 0] + counts
                     )
-            should_save = should_store_record(db, record, selected_categories)
-            is_new = retry_locked(save_record, db, record) if should_save else False
-            if not should_save:
+            is_new = retry_locked(save_record, db, record, selected_categories)
+            if is_new is None:
                 stats.setdefault("filtered", 0)
                 stats["filtered"] += 1
         except sqlite3.Error:
@@ -1317,7 +1307,8 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
         retry_locked(db.execute,
                      "UPDATE scrape_queue SET status='done',finished_at=?,last_error='' "
                      "WHERE source=? AND url=?", (now(), name, url))
-        retry_locked(bump_state, db, name)
+        if is_new is not None:
+            retry_locked(bump_state, db, name)
         unknown_streak = update_unknown_streak(unknown_streak, record.get("presentation"))
         stats["unknown_streak"] = unknown_streak
         try:
@@ -1559,8 +1550,8 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                     record.get("source_label"), record.get("category_source"),
                     record.get("source_data"),
                 )
-                should_save = should_store_record(db, record, selected_categories)
-                is_new = retry_locked(save_record, db, record) if should_save else False
+                is_new = retry_locked(save_record, db, record, selected_categories)
+                should_save = is_new is not None
                 unknown_streak = update_unknown_streak(unknown_streak, record.get("presentation"))
                 old_cat, new_cat = record.pop("_old_category", None), record["category"]
                 if not should_save:
@@ -1584,7 +1575,8 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                     print(f"[{name}] zkontrolováno detailů {details} (nových {new_here}, "
                           f"známých {updated_here}, změn kategorie {len(changed)})", flush=True)
 
-                retry_locked(bump_state, db, name)
+                if should_save:
+                    retry_locked(bump_state, db, name)
         except sqlite3.Error:
             raise
         except Exception as exc:
