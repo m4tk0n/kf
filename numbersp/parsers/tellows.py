@@ -193,6 +193,7 @@ def parse_detail(html, hint=None):
         "text": page_text,
         "company": company,
         "category": "unknown",
+        "source_label": labelled.get("assessment") or "",
         "category_source": "none",
         "source_data": source_data,
     }
