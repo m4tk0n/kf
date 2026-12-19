@@ -36,7 +36,7 @@ except ImportError:
 
 from scrape_numbers import SITES, DEFAULT_SITES, normalize, UA, HEADERS
 from parsers import get as get_parser
-from parsers.presentation import build_presentation, update_unknown_streak
+from parsers.presentation import build_presentation, normalize_category, update_unknown_streak
 
 DEFAULT_DB = "~/numbersp/numbers.db"
 DEFAULT_DELAY = 3.0  # společná prodleva pro každý HTTP požadavek všech zdrojů
@@ -315,9 +315,9 @@ def save_record(db, record):
     source = record["source"]
     fetched = record["fetched_at"]
 
-    category = record.get("category") or "unknown"
-    if category not in CATEGORIES:
-        category = "unknown"
+    source_category = record.get("source_category") or record.get("category") or "unknown"
+    category = normalize_category(source_category)
+    record["source_category"] = source_category
     record["category"] = category
     source_data = record.get("source_data")
     if not isinstance(source_data, dict):
@@ -385,7 +385,7 @@ def save_record(db, record):
                 presentation_json=excluded.presentation_json,
                 raw_json=excluded.raw_json
         """, (
-            source, number, fetched, category,
+            source, number, fetched, record.get("source_category") or category,
             record.get("source_label") or "",
             record.get("category_source") or "",
             record.get("company") or "", record.get("url") or "",
@@ -1125,7 +1125,8 @@ def build_record(name, cfg, parser, url, html, hint=None):
     return {
         "number": number, "country": country or "",
         "company": parsed.get("company") or "",
-        "category": parsed.get("category") or "unknown",
+        "category": normalize_category(parsed.get("category")),
+        "source_category": parsed.get("category") or "unknown",
         "source_label": parsed.get("source_label") or "",
         "category_source": parsed.get("category_source") or "",
         "source": name, "url": url, "title": parsed.get("title") or "",
