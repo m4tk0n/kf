@@ -426,7 +426,7 @@ def refresh_known_urls(db, source, pattern, max_age_days=7):
     rows = db.execute(
         """SELECT id, url, finished_at, status, last_error
            FROM scrape_queue
-           WHERE source=? AND status IN ('done','skipped')
+           WHERE source=? AND status IN ('done','skipped','failed')
            ORDER BY id""",
         (source,),
     ).fetchall()
