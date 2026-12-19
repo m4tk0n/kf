@@ -72,9 +72,9 @@ def retry_timestamp(value):
 
 
 def retry_delay(value, failures):
-    """Retry-After má přednost, jinak exponenciální prodleva."""
+    """Retry-After má přednost, ale jedna pauza nikdy nepřesáhne 3600 s."""
     if value:
-        return max(1, int(retry_timestamp(value) - timestamp()))
+        return min(3600, max(1, int(retry_timestamp(value) - timestamp())))
     return min(3600, 60 * (2 ** min(max(failures - 1, 0), 6)))
 
 
@@ -567,7 +567,7 @@ class SiteFetcher:
                                  response.status_code, f"robots.txt HTTP {response.status_code}")
                     print(f"{self.name}: robots.txt omezen serverem; pokračování po {wait} s.",
                           flush=True)
-                    wait_for_source_resume(self.db, self.name)
+                    wait_for_source_resume(self.db, self.name, self)
                     continue
                 if response.status_code == 200:
                     rp = RobotFileParser()
@@ -702,8 +702,8 @@ def pause_source(db, name, until, status, error):
     print(f"{name}: {error}, zdroj pozastaven do {when}", flush=True)
 
 
-def wait_for_source_resume(db, name):
-    """Čeká do konce uloženého cooldownu; kontrola DB probíhá po max. 60 s."""
+def wait_for_source_resume(db, name, fetcher=None):
+    """Cooldown nejvýše 3600 s; každých 120 s aktivně ověří dostupnost webu."""
     while True:
         state = retry_locked(
             lambda: db.execute(
@@ -713,14 +713,40 @@ def wait_for_source_resume(db, name):
         if not state or state["paused_until"] <= timestamp():
             if state and state["paused_until"]:
                 retry_locked(set_state, db, name, paused_until=0)
-            print(f"{name}: zdroj je opět dostupný, pokračuji.", flush=True)
+            print(f"{name}: cooldown skončil, pokračuji.", flush=True)
             return
 
         remaining = max(1, int(state["paused_until"] - timestamp()))
-        interval = min(60, remaining)
-        print(f"{name}: čekám na uvolnění zdroje; zbývá přibližně "
-              f"{remaining} s (další kontrola za {interval} s).", flush=True)
+        interval = min(120, remaining)
+        print(f"{name}: cooldown; zbývá přibližně {remaining} s "
+              f"(ověření dostupnosti za {interval} s).", flush=True)
         time.sleep(interval)
+
+        if fetcher is None or timestamp() >= state["paused_until"]:
+            continue
+
+        # Test dostupnosti jde přímo přes stejnou HTTP session. Nezapisuje
+        # stránku do fronty ani nemění data; při 429/503 respektuje další pauzu.
+        try:
+            response = fetcher.session.get(fetcher.base + "/", timeout=20)
+            code = response.status_code
+            if 200 <= code < 400:
+                retry_locked(set_state, db, name, paused_until=0,
+                             last_status=code, last_error="")
+                print(f"{name}: web je znovu dostupný (HTTP {code}), pokračuji.",
+                      flush=True)
+                return
+            if code in (429, 503):
+                retry = response.headers.get("Retry-After")
+                wait = retry_delay(retry, 1)
+                pause_source(db, name, timestamp() + wait, code,
+                             f"kontrolní požadavek HTTP {code}")
+            else:
+                print(f"{name}: kontrola dostupnosti HTTP {code}; cooldown pokračuje.",
+                      flush=True)
+        except Exception as exc:
+            print(f"{name}: kontrola dostupnosti selhala ({type(exc).__name__}); "
+                  "cooldown pokračuje.", flush=True)
 
 
 def prepare_queue(db, name, fetcher, max_age_days=7):
@@ -1089,7 +1115,9 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
         print(f"{name}: {msg} - zdroj přeskočen", flush=True)
         return 0
 
-    prepare_queue(db, name, fetcher, max_age_days)
+    # Nejdřív se musí zkontrolovat nejnovější čísla. Starší frontu/sitemap
+    # připravíme až po prvním průchodu nejnovějších.
+    queue_prepared = False
 
     unknown_streak = 0
     new_here = 0
@@ -1127,6 +1155,9 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             for k in ("checked", "new", "changed"):
                 latest_total[k] += res[k]
             next_latest = time.time() + latest_every * 60
+        if not queue_prepared:
+            prepare_queue(db, name, fetcher, max_age_days)
+            queue_prepared = True
         # Po průchodu nejnovějších znovu ověř limit, než stáhneme další detail.
         if details >= target:
             reason = "dosažen limit zkontrolovaných detailů (--max)"
@@ -1180,7 +1211,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             pause_source(db, name, timestamp() + wait, status, error)
             print(f"{name}: HTTP {status}, automatické pokračování po cooldownu.",
                   flush=True)
-            wait_for_source_resume(db, name)
+            wait_for_source_resume(db, name, fetcher)
             # Položka zůstala pending; po cooldownu se zkusí znovu tatáž URL.
             continue
 
@@ -1195,12 +1226,12 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
 
         if error.startswith("net:"):
             net_errors += 1
-            print(f"{name}: síť nedostupná ({error}), pokus {net_errors}/5", flush=True)
-            if net_errors >= 5:
-                retry_locked(set_state, db, name, last_error=error)
-                reason = "výpadek sítě"
-                break
-            time.sleep(min(60, 10 * net_errors))
+            retry_locked(set_state, db, name, last_error=error)
+            print(f"{name}: síť nedostupná ({error}); čekám 120 s a ověřuji "
+                  "dostupnost. Položka zůstává ve frontě.", flush=True)
+            pause_source(db, name, timestamp() + 120, 0, error)
+            wait_for_source_resume(db, name, fetcher)
+            # Žádný počet síťových chyb běh neukončí; zkusí se stejná URL znovu.
             continue
         net_errors = 0
 
@@ -1225,7 +1256,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                                  "opakované 401/403; automatický nový pokus za 1 hodinu")
                     print(f"{name}: opakované {status}; čekám 1 hodinu a potom pokračuji.",
                           flush=True)
-                    wait_for_source_resume(db, name)
+                    wait_for_source_resume(db, name, fetcher)
                     forbidden = 0
                 continue
 
@@ -1409,10 +1440,9 @@ def main():
     ap.add_argument("--latest-limit", type=int, default=80,
                     help="Max. čísel na jeden průchod nejnovějších (výchozí 80)")
     ap.add_argument("--no-watch", action="store_true",
-                    help="Při jednom zdroji neběžet nonstop (jinak běží, dokud ho neukončíš)")
+                    help="Jednorázový běh; u jednoho zdroje vypne výchozí nonstop režim")
     ap.add_argument("--watch", action="store_true",
-                    help="Když je fronta prázdná, neskončit, ale čekat a po každých "
-                         "--latest-every minutách znovu kontrolovat nejnovější (jen 1 zdroj)")
+                    help="Výslovně zapne nonstop režim (automaticky zapnutý pro jeden zdroj)")
     ap.add_argument("--max-age", type=float, default=7,
                     help="Detail čísla se znovu stahuje, až je starší než N dní (výchozí 7)")
     ap.add_argument("--recheck", action="store_true",
@@ -1425,10 +1455,11 @@ def main():
 
     if args.max < 0 or args.delay < 0:
         ap.error("Neplatná hodnota --max nebo --delay")
-    # Nonstop režim se zapíná výhradně explicitním --watch.
-    # Jednorázový test ani běžné spuštění nesmí samovolně čekat další hodinu.
-    if args.watch and (len(args.sites) != 1 or args.latest_every <= 0):
-        ap.error("--watch vyžaduje právě jeden zdroj v --sites a --latest-every > 0")
+    # Jeden zdroj běží standardně průběžně. --no-watch je výslovný
+    # způsob, jak udělat jednorázový běh; více zdrojů se zpracuje postupně.
+    watch = args.watch or (len(args.sites) == 1 and not args.no_watch)
+    if watch and (len(args.sites) != 1 or args.latest_every <= 0):
+        ap.error("Nonstop režim vyžaduje právě jeden zdroj v --sites a --latest-every > 0")
     unknown = set(args.sites) - set(SITES)
     if unknown:
         ap.error("Neznámé zdroje: " + ", ".join(sorted(unknown)))
@@ -1466,8 +1497,10 @@ def main():
             "Max. počet detailů na zdroj:",
             args.max or "bez omezení",
         )
-        print("Nonstop (--watch):", "ano" if args.watch else "ne",
-              "| kontrola nejnovějších každých", args.latest_every, "min")
+        print("Nonstop režim:", "ano" if watch else "ne",
+              "| nejnovější každých", args.latest_every, "min",
+              "| starší detaily po 7 dnech",
+              "| kontrola cooldownu každých 120 s")
         print("Zdroje:", ", ".join(args.sites))
         print("=" * 45)
 
@@ -1489,7 +1522,7 @@ def main():
                 scrape_site(name, db, args.delay, args.max or float("inf"),
                             0 if args.recheck else args.max_age,
                             not args.no_auto_recheck,
-                            args.latest_every, args.watch, args.latest_limit)
+                            args.latest_every, watch, args.latest_limit)
             except KeyboardInterrupt:
                 raise
             except Exception as exc:
