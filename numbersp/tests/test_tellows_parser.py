@@ -1,6 +1,6 @@
 import unittest
 
-from numbersp.parsers.tellows import extract_latest_reports, parse_detail
+from numbersp.parsers.tellows import extract_latest_reports, merge_comments, parse_detail
 
 
 SAMPLE = """
@@ -112,6 +112,22 @@ class TellowsParserTests(unittest.TestCase):
         self.assertIn("zvednutí hned zavěsí", data["tellows_comments"][0]["text"])
         self.assertEqual(data["tellows_comments"][1]["company"], "neznámé")
         self.assertEqual(data["tellows_comments"][1]["call_type"], "Horká linka prodejce")
+
+    def test_merges_homepage_reports_without_dropping_profile_history(self):
+        profile = [
+            {"author": "A", "date": "01.01.24 10:00", "text": "starší komentář"}
+        ]
+        latest = [
+            {"author": "A", "date": "01.01.24 10:00", "text": "starší komentář",
+             "review_count": 2},
+            {"author": "B", "date": "02.01.24 10:00", "text": "nový komentář",
+             "review_count": 2},
+        ]
+        merged = merge_comments(profile, latest)
+        self.assertEqual(len(merged), 2)
+        self.assertEqual(merged[0]["text"], "starší komentář")
+        self.assertEqual(merged[1]["text"], "nový komentář")
+        self.assertEqual(merged[1]["review_count"], 2)
 
     def test_extracts_only_current_number_evidence(self):
         parsed = parse_detail(SAMPLE)
