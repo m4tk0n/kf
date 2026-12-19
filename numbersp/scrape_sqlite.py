@@ -806,7 +806,10 @@ def build_record(name, cfg, parser, url, html, hint=None):
     number, country = extract_number(url, cfg["num_re"])
     if not number:
         return None
-    parsed = parser.parse_detail(html, hint)
+    # Tellows parser needs the exact profile URL to identify the current number
+    # even when the page title/canonical metadata is absent or changed.
+    parse_hint = url if name == "tellows" else hint
+    parsed = parser.parse_detail(html, parse_hint)
     return {
         "number": number, "country": country or "",
         "company": parsed.get("company") or "",
@@ -1135,7 +1138,10 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                           f"unikátních čísel v odkazech {len(seen_urls)}", flush=True)
             if number:
                 details += 1
-                parsed = parser.parse_detail(html, hint)
+                # Tellows profiles must receive their URL: their title format
+                # varies and the URL is the authoritative number identity.
+                parse_hint = url if name == "tellows" else hint
+                parsed = parser.parse_detail(html, parse_hint)
                 # Even pages without reviews contain useful source metadata
                 # (score defaults, searches, company/location and explicit no-review state).
                 # Persist them as a current source snapshot with category=unknown.
