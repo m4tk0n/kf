@@ -237,6 +237,52 @@ class SourceRecordStorageTests(unittest.TestCase):
         self.assertIn("https://kdo-volal.eu/numbers/detail/+420602123456", urls)
         self.assertIn("https://kdo-volal.eu/", urls)
 
+    def test_queue_validation_scans_large_kdovolal_queue_in_batches(self):
+        stamp = "2026-12-19T00:00:00+00:00"
+        rows = [
+            (
+                "kdovolal",
+                f"https://kdo-volal.eu/numbers/detail/+420602{index:06d}",
+                "pending",
+                stamp,
+            )
+            for index in range(100000, 100501)
+        ]
+        rows.append((
+            "kdovolal",
+            "https://kdo-volal.eu/numbers/detail/+420420734267331",
+            "pending",
+            stamp,
+        ))
+        rows.append(("kdovolal", "https://kdo-volal.eu/", "pending", stamp))
+        self.db.executemany("""
+            INSERT INTO scrape_queue(source,url,status,created_at)
+            VALUES(?,?,?,?)
+        """, rows)
+
+        from contextlib import redirect_stdout
+        from io import StringIO
+        output = StringIO()
+        with redirect_stdout(output):
+            changed = skip_invalid_detail_queue(self.db, "kdovolal")
+
+        self.assertEqual(changed, 1)
+        self.assertIn("Kontrola fronty: 503 čekajících URL.", output.getvalue())
+        self.assertIn("Kontrola fronty: 500/503", output.getvalue())
+        self.assertIn("Kontrola fronty: 503/503", output.getvalue())
+        statuses = dict(self.db.execute(
+            "SELECT url,status FROM scrape_queue WHERE source='kdovolal'"
+        ).fetchall())
+        self.assertEqual(
+            statuses["https://kdo-volal.eu/numbers/detail/+420420734267331"],
+            "skipped",
+        )
+        self.assertEqual(statuses["https://kdo-volal.eu/"], "pending")
+        self.assertEqual(
+            statuses["https://kdo-volal.eu/numbers/detail/+420602100000"],
+            "pending",
+        )
+
     def test_existing_invalid_detail_queue_entry_is_quarantined(self):
         self.db.execute("""
             INSERT INTO scrape_queue(source,url,status,created_at)
