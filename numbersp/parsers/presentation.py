@@ -1,17 +1,23 @@
 """One shared evidence/presentation contract for every NUMBERSP source.
 
-Risk category and information availability are separate:
-- category: scam/spam/safe/neutral/unknown
-- status: classified/evidence/uncertain
-
-Only uncertain observations count toward the consecutive-unknown stop rule.
+Only explicit scam/spam/safe verdicts are classified. Neutral and unknown
+source verdicts are presented uniformly as "Nelze určit"; raw source details
+remain stored separately for audit.
 """
 CATEGORIES = {"scam", "spam", "safe", "neutral", "unknown"}
+DISPLAY_CATEGORIES = {"scam", "spam", "safe", "unknown"}
+
+
+def normalize_category(category):
+    """Neutral is not a reliable risk verdict; preserve its raw value separately."""
+    value = str(category or "unknown").strip().casefold()
+    if value == "neutral" or value not in DISPLAY_CATEGORIES:
+        return "unknown"
+    return value
 CATEGORY_LABELS = {
     "scam": "Podvodné číslo",
     "spam": "Obtěžující číslo",
     "safe": "Bezpečné číslo",
-    "neutral": "Neutrální číslo",
 }
 UNKNOWN_STREAK_LIMIT = 20
 NON_INFORMATIVE_LABELS = {
@@ -62,7 +68,7 @@ def _has_source_evidence(source_data):
 def build_presentation(category="unknown", company=None, source_label=None,
                        category_source=None, source_data=None):
     """Return the canonical status and label without inventing a risk category."""
-    category = category if category in CATEGORIES else "unknown"
+    category = normalize_category(category)
     company = _clean_label(company)
     label = _clean_label(source_label)
     source_data = source_data if isinstance(source_data, dict) else {}
@@ -73,10 +79,10 @@ def build_presentation(category="unknown", company=None, source_label=None,
         display_label = CATEGORY_LABELS[category]
     elif has_evidence:
         status = "evidence"
-        display_label = label or ("Identifikovaný volající" if company else "Informace ze zdroje")
+        display_label = "Nelze určit"
     else:
         status = "uncertain"
-        display_label = "Nelze spolehlivě určit"
+        display_label = "Nelze určit"
 
     return {
         "status": status,
@@ -91,6 +97,6 @@ def build_presentation(category="unknown", company=None, source_label=None,
 
 
 def update_unknown_streak(current, presentation):
-    """Advance only for truly information-free records; evidence resets the run."""
+    """Advance only for records without a verdict or supporting information."""
     status = presentation.get("status") if isinstance(presentation, dict) else "uncertain"
     return current + 1 if status == "uncertain" else 0
