@@ -297,6 +297,19 @@ def _extract_profile_comments(soup, number):
 
     return comments
 
+
+def merge_comments(profile_comments, homepage_reports):
+    """Merge full profile history with recent homepage cards without data loss."""
+    merged = []
+    for item in (profile_comments or []) + (homepage_reports or []):
+        if not isinstance(item, dict):
+            continue
+        key = (item.get("date"), item.get("text"), item.get("author"))
+        if not any((old.get("date"), old.get("text"), old.get("author")) == key
+                   for old in merged):
+            merged.append(item)
+    return merged
+
 def parse_detail(html, hint=None):
     soup = BeautifulSoup(html or "", "html.parser")
     title = _clean(soup.title.get_text(" ", strip=True) if soup.title else "")
