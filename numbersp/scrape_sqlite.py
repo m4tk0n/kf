@@ -555,10 +555,24 @@ class SiteFetcher:
         # 429/503 při načítání robots.txt se nesmí změnit na obyčejné
         # "robots nedostupné"; zdroj se pozastaví a po Retry-After se zkusí znovu.
         failures = 0
+        transient_failures = 0
         while True:
             try:
                 response = self.session.get(url, timeout=25)
                 self.robots_status = f"HTTP {response.status_code}"
+                if response.status_code in (500, 502, 504):
+                    transient_failures += 1
+                    if transient_failures <= 3:
+                        wait = min(2 ** transient_failures, 8)
+                        print(
+                            f"{self.name}: robots.txt HTTP {response.status_code}; "
+                            f"opakování {transient_failures}/3 za {wait} s.",
+                            flush=True,
+                        )
+                        time.sleep(wait)
+                        continue
+                    self.robots = False
+                    break
                 if response.status_code in (429, 503):
                     failures += 1
                     retry = response.headers.get("Retry-After")
@@ -580,8 +594,19 @@ class SiteFetcher:
                     self.robots = False
                 break
             except Exception as exc:
-                self.robots = False
+                transient_failures += 1
                 self.robots_status = type(exc).__name__
+                if transient_failures <= 3:
+                    wait = min(2 ** transient_failures, 8)
+                    print(
+                        f"{self.name}: robots.txt dočasná síťová chyba "
+                        f"({self.robots_status}); opakování "
+                        f"{transient_failures}/3 za {wait} s.",
+                        flush=True,
+                    )
+                    time.sleep(wait)
+                    continue
+                self.robots = False
                 break
 
         state = "načteno" if self.robots else (
