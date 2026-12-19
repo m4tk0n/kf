@@ -148,9 +148,12 @@ def normalize(raw):
     elif not plus and len(digits) == 9:
         digits = "420" + digits
 
-    # E.164 allows at most 15 digits. Keep a conservative lower bound to
-    # exclude extensions, fragments and non-number URL tokens.
+    # E.164 allows at most 15 digits. Czech and Slovak national
+    # numbers are exactly nine digits after their country calling code.
+    # Enforce this independently of libphonenumber's possible-number result.
     if not 6 <= len(digits) <= 15:
+        return None, None
+    if digits.startswith(("420", "421")) and len(digits) != 12:
         return None, None
 
     number = "+" + digits
