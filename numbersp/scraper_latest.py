@@ -73,13 +73,24 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
     retry_locked(add_urls, db, name, [
         (u, lookup_hints.get(u)) for u in urls
     ])
-    for url in urls:
+    for index, url in enumerate(urls, 1):
+        # latest_pass() performs detail requests before the regular queue starts.
+        # Show a heartbeat here too, otherwise a slow request looks like a hang.
+        print(
+            f"[{name}] NEJNOVĚJŠÍ DETAIL {index}/{len(urls)}: {url}",
+            flush=True,
+        )
         html, status, retry, error = fetcher.get(url)
         if status in (429, 503):
             print(f"[{name}] NEJNOVĚJŠÍ: HTTP {status}, zbytek průchodu odložen", flush=True)
             break
         if not html:
             stats["failed"] += 1
+            print(
+                f"[{name}] NEJNOVĚJŠÍ DETAIL {index}/{len(urls)}: "
+                f"bez obsahu (HTTP {status or '-'}; {error or 'bez odpovědi'})",
+                flush=True,
+            )
             continue
         try:
             record = build_record(name, cfg, parser, url, html)
