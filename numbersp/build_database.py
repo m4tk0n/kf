@@ -240,7 +240,7 @@ def build(root: Path, limit: int):
             source_url TEXT NOT NULL DEFAULT '',
             source_data_json TEXT NOT NULL DEFAULT '{}',
             presentation_status TEXT NOT NULL DEFAULT 'uncertain',
-            presentation_label TEXT NOT NULL DEFAULT 'Nelze spolehlivě určit',
+            presentation_label TEXT NOT NULL DEFAULT 'Nelze určit',
             presentation_json TEXT NOT NULL DEFAULT '{}',
             fetched_at TEXT NOT NULL DEFAULT '',
             PRIMARY KEY(number, source)
@@ -556,6 +556,7 @@ def build(root: Path, limit: int):
                 if presentation_json and presentation_json != "{}":
                     try:
                         detail["presentation"] = json.loads(presentation_json)
+                        detail["presentation"].pop("source_label", None)
                     except json.JSONDecodeError:
                         detail["presentation"] = {}
                 if category_source:
