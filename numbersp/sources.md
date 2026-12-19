@@ -30,6 +30,14 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 | Kdo mi volal (kdomivolal) | https://www.kdomivolal.eu/ | Odkazy na čísla na domovských a přehledových stránkách. | Aktuálně vrací 403/429; zdroj zůstává mimo výchozí automatický seznam. Respektovat blokování. |
 | Neznámé čísla.cz | https://neznamecisla.cz/ | Oficiální REST API `/api/v1/cislo/<číslo>`; JSON obsahuje typ čísla, veřejné firemní údaje, rizikovost a poslední komentáře. | API token vydává provozovatel na žádost; limit 1 000 dotazů denně. Integrovat až po získání tokenu a ověření podmínek. |
 
+## Jednotné rozlišení kategorie a dostupnosti informací
+
+- `source_category` / `votes.category` je pouze klasifikace hovoru: `scam|spam|safe|neutral|unknown`. `unknown` se nepřevádí na jinou rizikovou kategorii jen proto, že zdroj poskytl metadata.
+- `presentation_status` je společný stav informační hodnoty: `classified` = určená kategorie, `evidence` = zdroj poskytl použitelné údaje, ale neurčil kategorii, `uncertain` = nejsou dostupné použitelné údaje.
+- Firma, zdrojový štítek, skóre, hodnocení, počet vyhledávání, lokalita nebo komentáře znamenají `evidence`, pokud mají skutečnou hodnotu. Technické příznaky typu `tellows_no_reviews` a `*_status` samy o sobě nejsou důkazem.
+- Vyhledávání se přepne na další zdroj po 20 po sobě jdoucích záznamech se stavem `uncertain`. Záznamy se ukládají do dosažení limitu; další čekající URL daného zdroje se přeskočí. `evidence` a `classified` sérii vynulují.
+- Tento kontrakt i limit jsou definovány pouze v `parsers/presentation.py` a používají je oba scrapery i importéry. Nepřidává se další riziková kategorie.
+
 ## Ukládání zdrojových údajů
 
 - `source_records` uchovává poslední snapshot každého zdroje a čísla; úplný původní záznam zůstává v `raw_json`. Exportní databáze `db/` navíc obsahuje `source_details` s kompaktními metadaty jednotlivých zdrojů, aby aplikace nemusela odvozovat původ výsledné kategorie.
