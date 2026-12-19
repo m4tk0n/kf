@@ -226,9 +226,49 @@ def ensure_source_record_columns(db):
         "source_url": "TEXT NOT NULL DEFAULT ''",
         "source_data_json": "TEXT NOT NULL DEFAULT '{}'",
     }
+    added_columns = []
     for column, declaration in additions.items():
         if column not in existing:
             db.execute(f"ALTER TABLE source_records ADD COLUMN {column} {declaration}")
+            added_columns.append(column)
+
+    # Backfill structured fields once when upgrading an existing database.
+    # raw_json remains untouched and is still the authoritative full snapshot.
+    if added_columns:
+        with write_tx(db):
+            rows = db.execute(
+                "SELECT source,number,raw_json FROM source_records"
+            ).fetchall()
+            for row in rows:
+                try:
+                    record = json.loads(row["raw_json"])
+                except (TypeError, json.JSONDecodeError):
+                    continue
+                if not isinstance(record, dict):
+                    continue
+                source_data = record.get("source_data")
+                if not isinstance(source_data, dict):
+                    source_data = {}
+                db.execute("""
+                    UPDATE source_records SET
+                        source_category=?,
+                        source_label=?,
+                        category_source=?,
+                        company=CASE WHEN ?<>'' THEN ? ELSE company END,
+                        source_url=?,
+                        source_data_json=?
+                    WHERE source=? AND number=?
+                """, (
+                    record.get("category") or "unknown",
+                    record.get("source_label") or "",
+                    record.get("category_source") or "",
+                    record.get("company") or "",
+                    record.get("company") or "",
+                    record.get("url") or record.get("source_url") or "",
+                    json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
+                    row["source"], row["number"],
+                ))
+
     db.execute("""
         CREATE INDEX IF NOT EXISTS idx_source_records_source_category
         ON source_records(source,source_category,number)
