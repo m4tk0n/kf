@@ -424,7 +424,7 @@ def build(root: Path, limit: int):
                 """, (
                     number,
                     source,
-                    source_category,
+                    category,
                     str(row.get("source_label") or ""),
                     str(row.get("category_source") or ""),
                     company,
