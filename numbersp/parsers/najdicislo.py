@@ -31,6 +31,8 @@ def parse_detail(html, hint=None):
     if match:
         label = " ".join(match.group(1).lower().split())
         result["category"] = RATINGS[label]
+        result["source_label"] = match.group(1).strip()
+        result["source_data"]["community_summary"] = match.group(1).strip()
         result["category_source"] = "community_summary"
     return result
 
