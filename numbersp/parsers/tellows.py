@@ -225,6 +225,78 @@ def extract_latest_reports(html, page_url=None):
             bucket.append(report)
     return reports
 
+
+def _extract_profile_comments(soup, number):
+    """Extract the review history rendered on a Tellows number profile."""
+    if not number:
+        return []
+
+    lines = [_clean(line) for line in soup.get_text("\n", strip=True).splitlines()]
+    lines = [line for line in lines if line]
+    comments = []
+    report_re = re.compile(r"\bhlásil[ao]?\b|\bnapsal[ao]?\b", re.I)
+    number_re = re.compile(r"(?<!\d)\+?" + re.escape(number) + r"(?!\d)")
+    date_re = re.compile(r"^\d{1,2}\.\d{1,2}\.\d{2,4}(?:\s+\d{1,2}:\d{2})?(?:\s+.*)?$")
+
+    for index, line in enumerate(lines):
+        if not report_re.search(line) or not number_re.search(line):
+            continue
+
+        date_index = next(
+            (j for j in range(index + 1, min(index + 6, len(lines)))
+             if date_re.match(lines[j])),
+            None,
+        )
+        if date_index is None:
+            continue
+
+        author = company = call_type = ""
+        match = re.search(
+            r"^(.+?)\s+hlásil[ao]?\s+(.+?)\s+s číslem\s+.*?\s+jako\s+(.+?)\s*$",
+            line, re.I,
+        )
+        if match:
+            author, company, call_type = (_clean(value) for value in match.groups())
+        else:
+            match = re.search(
+                r"^(.+?)\s+hlásil[ao]?\s+číslo\s+.*?\s+jako\s+(.+?)\s*$",
+                line, re.I,
+            )
+            if match:
+                author, call_type = (_clean(value) for value in match.groups())
+            else:
+                match = re.search(r"^(.+?)\s+napsal[ao]?\s*:", line, re.I)
+                if match:
+                    author = _clean(match.group(1))
+
+        text_lines = []
+        for candidate in lines[date_index + 1:]:
+            if report_re.search(candidate) and number_re.search(candidate):
+                break
+            if re.match(r"^\d+\.\s*$", candidate):
+                break
+            if re.match(r"^(?:Odpovědět|Nové hodnocení|Tvé ohodnocení|Jméno volajícího|"
+                        r"Druh hovoru|Vaše jméno|Komentář|E-mail|Please solve Captcha)\b",
+                        candidate, re.I):
+                break
+            text_lines.append(candidate)
+
+        review = {
+            "author": author or None,
+            "company": company or None,
+            "call_type": call_type or None,
+            "date": lines[date_index],
+            "text": _clean(" ".join(text_lines)) or None,
+        }
+        if not any(
+            old["date"] == review["date"] and old["text"] == review["text"]
+            and old["author"] == review["author"]
+            for old in comments
+        ):
+            comments.append(review)
+
+    return comments
+
 def parse_detail(html, hint=None):
     soup = BeautifulSoup(html or "", "html.parser")
     title = _clean(soup.title.get_text(" ", strip=True) if soup.title else "")
@@ -272,6 +344,14 @@ def parse_detail(html, hint=None):
         page_text,
         re.I,
     ))
+    profile_comments = _extract_profile_comments(soup, number)
+    review_count = _extract_reviews_for_current_number(soup, number)
+    if review_count is None:
+        count_match = re.search(r"^\s*Hodnocení\s*:\s*(\d[\d\s.]*)\s*$",
+                                page_text, re.I | re.M)
+        if count_match:
+            review_count = _integer(count_match.group(1))
+
     source_data = {
         "tellows_no_reviews": no_reviews,
         "tellows_score": score,
@@ -280,9 +360,13 @@ def parse_detail(html, hint=None):
         "tellows_activity": labelled.get("activity"),
         "tellows_location": location,
         "tellows_region": region,
-        "tellows_review_count": _extract_reviews_for_current_number(soup, number),
-        "tellows_comments": [],
-        "tellows_comments_status": "not_extracted_unverified_markup",
+        "tellows_review_count": review_count,
+        "tellows_comments": profile_comments,
+        "tellows_comments_status": (
+            "extracted" if profile_comments else
+            "no_reviews" if no_reviews else
+            "no_comments_found"
+        ),
     }
     return {
         "title": title,
