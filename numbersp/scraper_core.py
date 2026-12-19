@@ -478,37 +478,59 @@ def add_urls(db, source, items):
 
 
 def skip_invalid_detail_queue(db, source):
-    """Quarantine malformed detail URLs already present in the persistent queue.
+    """Quarantine malformed detail URLs without loading the entire queue into memory.
 
     Seed and listing URLs are retained. Invalid detail URLs are marked skipped
-    with an explicit reason; their history is not deleted.
+    with an explicit reason; their history is not deleted. Rows are scanned in
+    indexed primary-key batches so a large persistent queue cannot make startup
+    appear frozen before the scraper prints another status line.
     """
     pattern = SITES.get(source, {}).get("num_re")
     if not pattern:
         return 0
-    rows = db.execute(
-        "SELECT id,url FROM scrape_queue WHERE source=? AND status='pending'",
+
+    total = db.execute(
+        "SELECT COUNT(*) FROM scrape_queue WHERE source=? AND status='pending'",
         (source,),
-    ).fetchall()
-    invalid_ids = []
-    for row in rows:
-        match = re.match(pattern, unquote(urlparse(row["url"]).path))
-        if match and not normalize(match.group(1))[0]:
-            invalid_ids.append(row["id"])
-    if not invalid_ids:
-        return 0
-    stamp = now()
+    ).fetchone()[0]
+    if total:
+        print(f"[{source}] Kontrola fronty: {total} čekajících URL.", flush=True)
+
+    last_id = 0
+    processed = 0
     changed = 0
-    for start in range(0, len(invalid_ids), 500):
-        chunk = invalid_ids[start:start + 500]
-        marks = ",".join("?" * len(chunk))
-        with write_tx(db):
-            cur = db.execute(
-                f"UPDATE scrape_queue SET status='skipped',last_error='invalid_phone_number',"
-                f"finished_at=? WHERE source=? AND status='pending' AND id IN ({marks})",
-                [stamp, source] + chunk,
-            )
-            changed += cur.rowcount
+    while True:
+        rows = db.execute(
+            """SELECT id,url FROM scrape_queue
+               WHERE source=? AND status='pending' AND id>?
+               ORDER BY id LIMIT 500""",
+            (source, last_id),
+        ).fetchall()
+        if not rows:
+            break
+
+        invalid_ids = []
+        for row in rows:
+            last_id = row["id"]
+            match = re.match(pattern, unquote(urlparse(row["url"]).path))
+            if match and not normalize(match.group(1))[0]:
+                invalid_ids.append(row["id"])
+
+        if invalid_ids:
+            marks = ",".join("?" * len(invalid_ids))
+            with write_tx(db):
+                cur = db.execute(
+                    f"UPDATE scrape_queue SET status='skipped',last_error='invalid_phone_number',"
+                    f"finished_at=? WHERE source=? AND status='pending' AND id IN ({marks})",
+                    [now(), source] + invalid_ids,
+                )
+                changed += cur.rowcount
+
+        processed += len(rows)
+        if processed % 500 == 0 or processed >= total:
+            print(f"[{source}] Kontrola fronty: {processed}/{total}, "
+                  f"neplatných vyřazeno {changed}.", flush=True)
+
     return changed
 
 
