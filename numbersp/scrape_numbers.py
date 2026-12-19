@@ -505,6 +505,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
             "number": number,
             "country": country,
             "category": parsed["category"],
+            "source_label": parsed.get("source_label") or "",
             "category_source": parsed["category_source"],
             "company": parsed["company"],
             "source": name,
