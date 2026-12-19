@@ -61,4 +61,4 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 - Zmeškané.cz: stránka uvádí, že vyhledávání vyžaduje JavaScript a omezuje počet dotazů.
 - Prověř číslo: veřejně popisuje oddělení údajů z ČTÚ, uživatelských zkušeností a statistik vyhledávání.
 
-Poslední revize: 2026-12-18.
+Poslední revize: 2026-12-19.
