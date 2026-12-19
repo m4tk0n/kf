@@ -1,6 +1,6 @@
 import unittest
 
-from numbersp.parsers.tellows import parse_detail
+from numbersp.parsers.tellows import extract_latest_reports, parse_detail
 
 
 SAMPLE = """
@@ -51,6 +51,35 @@ class TellowsParserTests(unittest.TestCase):
         self.assertTrue(parsed["source_data"]["tellows_no_reviews"])
         self.assertEqual(parsed["source_data"]["tellows_searches"], 42)
         self.assertNotIn("skip", parsed)
+
+    def test_extracts_homepage_comment_for_matching_number(self):
+        html = """
+        <html><body>
+          <div class="report">
+            <a href="/num/774215111">774215111</a>
+            <div>To je asi jedno hlásil neznámé s číslem ‎774215111 jako Finanční past</div>
+            <div>17.12.26 16:24</div>
+            <div>Podvodný bankéř....</div>
+            <div>1 Hodnocení pro 774215111 (Vodafone česká republika)</div>
+          </div>
+          <div class="report">
+            <a href="/num/553617752">553617752</a>
+            <div>Pleška hlásil Káča/energetické centrum s číslem ‎553617752 jako Finanční past</div>
+            <div>15.12.26 12:26</div>
+            <div>Káča z Energetického centra</div>
+            <div>1 Hodnocení pro 553617752 (Moravskoslezský kraj)</div>
+          </div>
+        </body></html>
+        """
+        reports = extract_latest_reports(html, "https://www.tellows.cz/")
+        self.assertEqual(len(reports["774215111"]), 1)
+        report = reports["774215111"][0]
+        self.assertEqual(report["author"], "To je asi jedno")
+        self.assertEqual(report["company"], "neznámé")
+        self.assertEqual(report["call_type"], "Finanční past")
+        self.assertEqual(report["text"], "Podvodný bankéř....")
+        self.assertEqual(report["review_count"], 1)
+        self.assertEqual(reports["553617752"][0]["text"], "Káča z Energetického centra")
 
     def test_extracts_only_current_number_evidence(self):
         parsed = parse_detail(SAMPLE)
