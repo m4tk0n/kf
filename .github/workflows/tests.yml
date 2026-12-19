@@ -2,9 +2,21 @@ name: K&F integration tests
 
 on:
   workflow_call:
+    inputs:
+      run_event_integration:
+        description: Run event submission and moderation integration tests
+        required: false
+        type: boolean
+        default: true
   pull_request:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      run_event_integration:
+        description: Run event submission and moderation integration tests
+        required: false
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -90,4 +102,5 @@ jobs:
           find . -path './.git' -prune -o -name '*.php' -print0 | xargs -0 -n1 php -l
 
       - name: Run event workflow integration tests
+        if: inputs.run_event_integration != false
         run: php tests/integration/events_workflow.php
