@@ -144,12 +144,8 @@ class SourceRecordStorageTests(unittest.TestCase):
             );
             INSERT INTO phones(number) VALUES('+420987654321');
             INSERT INTO source_records(source,number,fetched_at,raw_json)
-            VALUES(
-                'legacy','+420987654321','2026-01-01',
-                '{"kept":true,"category":"scam","source_label":"legacy label",'
-                '"category_source":"explicit","company":"Old Co",'
-                '"url":"https://example.test/number","source_data":{"score":2}}'
-            );
+            VALUES('legacy','+420987654321','2026-01-01',
+            '{"kept":true,"category":"scam","source_label":"legacy label","category_source":"explicit","company":"Old Co","url":"https://example.test/number","source_data":{"score":2}}');
         """)
         legacy.close()
 
