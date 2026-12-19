@@ -829,6 +829,7 @@ def latest_pass(db, name, fetcher, parser, limit=80):
     base = cfg["base"].rstrip("/")
     stats = {"checked": 0, "new": 0, "same": 0, "changed": 0, "failed": 0, "seen": 0}
     urls = {}
+    homepage_reports = {}
     for path in LATEST.get(name, ["/"]):
         page = base + path
         html, status, retry, error = fetcher.get(page)
@@ -839,6 +840,16 @@ def latest_pass(db, name, fetcher, parser, limit=80):
             print(f"[{name}] NEJNOVĚJŠÍ: {page} nedostupné ({error or status})", flush=True)
             continue
         found = latest_urls(name, html, page)
+        if name == "tellows" and hasattr(parser, "extract_latest_reports"):
+            for national, reports in parser.extract_latest_reports(html, page).items():
+                bucket = homepage_reports.setdefault(national, [])
+                for report in reports:
+                    if not any(
+                        old.get("date") == report.get("date")
+                        and old.get("text") == report.get("text")
+                        for old in bucket
+                    ):
+                        bucket.append(report)
         print(f"[{name}] NEJNOVĚJŠÍ: {page} -> {len(found)} čísel", flush=True)
         for u in found:
             urls.setdefault(u, None)
@@ -874,6 +885,22 @@ def latest_pass(db, name, fetcher, parser, limit=80):
             record = build_record(name, cfg, parser, url, html)
             if not record:
                 continue
+            if name == "tellows":
+                national = record["number"].lstrip("+")
+                if national.startswith("420"):
+                    national = national[3:]
+                reports = homepage_reports.get(national, [])
+                source_data = record.setdefault("source_data", {})
+                source_data["tellows_comments"] = reports
+                source_data["tellows_comments_status"] = (
+                    "extracted_homepage_latest" if reports else "no_homepage_report_found"
+                )
+                counts = [item.get("review_count") for item in reports
+                          if item.get("review_count") is not None]
+                if counts:
+                    source_data["tellows_review_count"] = max(
+                        [source_data.get("tellows_review_count") or 0] + counts
+                    )
             is_new = retry_locked(save_record, db, record)
         except sqlite3.Error:
             raise
