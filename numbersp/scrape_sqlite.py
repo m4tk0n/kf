@@ -990,7 +990,7 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
             print(f"[{name}] NEJNOVĚJŠÍ: {page} HTTP {status}, cooldown {wait} s",
                   flush=True)
             wait_for_source_resume(db, name, fetcher)
-            return stats
+            continue
         if not html:
             print(f"[{name}] NEJNOVĚJŠÍ: {page} nedostupné ({error or status})", flush=True)
             continue
