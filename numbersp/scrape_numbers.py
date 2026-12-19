@@ -133,28 +133,42 @@ def finish_line():
 
 
 def normalize(raw):
-    raw = raw.strip()
+    """Normalize a phone number to E.164 and reject impossible numbers.
+
+    In particular, Czech numbers must have country code 420 followed by
+    exactly nine national digits. A malformed source URL such as
+    +420420734267331 must never enter the database as a phone number.
+    """
+    raw = str(raw or "").strip()
     plus = raw.startswith("+")
     digits = re.sub(r"\D", "", raw)
-
-    if len(digits) < 6:
-        return None, None
 
     if digits.startswith("00"):
         digits = digits[2:]
     elif not plus and len(digits) == 9:
         digits = "420" + digits
 
+    # E.164 allows at most 15 digits. Keep a conservative lower bound to
+    # exclude extensions, fragments and non-number URL tokens.
+    if not 6 <= len(digits) <= 15:
+        return None, None
+
     number = "+" + digits
     country = None
 
     if phonenumbers:
         try:
-            country = phonenumbers.region_code_for_number(
-                phonenumbers.parse(number, None)
-            )
-        except Exception:
-            pass
+            parsed = phonenumbers.parse(number, None)
+            if not phonenumbers.is_possible_number(parsed):
+                return None, None
+            country = phonenumbers.region_code_for_number(parsed)
+        except (phonenumbers.NumberParseException, ValueError):
+            return None, None
+    else:
+        # Fallback for environments where the optional library is absent.
+        # Czech and Slovak national numbers have nine digits.
+        if digits.startswith(("420", "421")) and len(digits) != 12:
+            return None, None
 
     if not country:
         for n in (3, 2, 1):
