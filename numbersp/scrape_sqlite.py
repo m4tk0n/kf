@@ -129,6 +129,7 @@ CREATE TABLE IF NOT EXISTS source_records (
     number TEXT NOT NULL REFERENCES phones(number) ON DELETE CASCADE,
     fetched_at TEXT NOT NULL DEFAULT '',
     source_category TEXT NOT NULL DEFAULT 'unknown',
+    source_label TEXT NOT NULL DEFAULT '',
     category_source TEXT NOT NULL DEFAULT '',
     company TEXT NOT NULL DEFAULT '',
     source_url TEXT NOT NULL DEFAULT '',
@@ -219,6 +220,7 @@ def ensure_source_record_columns(db):
     existing = {row["name"] for row in db.execute("PRAGMA table_info(source_records)")}
     additions = {
         "source_category": "TEXT NOT NULL DEFAULT 'unknown'",
+        "source_label": "TEXT NOT NULL DEFAULT ''",
         "category_source": "TEXT NOT NULL DEFAULT ''",
         "company": "TEXT NOT NULL DEFAULT ''",
         "source_url": "TEXT NOT NULL DEFAULT ''",
@@ -296,13 +298,14 @@ def save_record(db, record):
                          if not key.startswith("_")}
         db.execute("""
             INSERT INTO source_records(
-                source,number,fetched_at,source_category,category_source,
+                source,number,fetched_at,source_category,source_label,category_source,
                 company,source_url,source_data_json,raw_json
             )
-            VALUES(?,?,?,?,?,?,?,?,?)
+            VALUES(?,?,?,?,?,?,?,?,?,?)
             ON CONFLICT(source,number) DO UPDATE SET
                 fetched_at=excluded.fetched_at,
                 source_category=excluded.source_category,
+                source_label=excluded.source_label,
                 category_source=excluded.category_source,
                 company=CASE WHEN excluded.company<>'' THEN excluded.company
                              ELSE source_records.company END,
@@ -311,6 +314,7 @@ def save_record(db, record):
                 raw_json=excluded.raw_json
         """, (
             source, number, fetched, category,
+            record.get("source_label") or "",
             record.get("category_source") or "",
             record.get("company") or "", record.get("url") or "",
             json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
