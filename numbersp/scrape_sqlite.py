@@ -350,7 +350,7 @@ def save_record(db, record):
     fetched = record["fetched_at"]
 
     source_category = record.get("source_category") or record.get("category") or "unknown"
-    category = normalize_category(source_category)
+    category = normalize_category(record.get("category") or source_category)
     record["source_category"] = source_category
     record["category"] = category
     source_data = record.get("source_data")
