@@ -432,12 +432,17 @@ def refresh_known_urls(db, source, pattern, max_age_days=7):
     ).fetchall()
 
     ids = []
+    force_all = max_age_days <= 0
     for row in rows:
-        number = extract_number(row["url"], pattern)[0]
         finished = row["finished_at"] or ""
         old_enough = not finished or finished <= cutoff
-        # Older versions skipped Tellows pages without reviews. Requeue those
-        # rows immediately once so their available metadata is persisted too.
+        # --recheck is an explicit full refresh: retry every previously
+        # completed/skipped/failed detail, not just rows marked "done".
+        # This is important for Tellows, where older parser versions may have
+        # marked pages skipped before their available metadata was saved.
+        if force_all and row["status"] in ("done", "skipped", "failed"):
+            ids.append(row["id"])
+            continue
         retry_empty_tellows = (
             source == "tellows"
             and row["status"] == "skipped"
@@ -454,7 +459,7 @@ def refresh_known_urls(db, source, pattern, max_age_days=7):
             cur = db.execute(
                 f"""UPDATE scrape_queue
                     SET status='pending', attempts=0, last_error='', finished_at=''
-                    WHERE source=? AND status IN ('done','skipped') AND id IN ({marks})""",
+                    WHERE source=? AND status IN ('done','skipped','failed') AND id IN ({marks})""",
                 [source] + chunk,
             )
             refreshed += cur.rowcount
@@ -1383,7 +1388,7 @@ def main():
     ap.add_argument("--max-age", type=float, default=7,
                     help="Detail čísla se znovu stahuje, až je starší než N dní (výchozí 7)")
     ap.add_argument("--recheck", action="store_true",
-                    help="Znovu zkontroluje VŠECHNA čísla zdroje od začátku (= --max-age 0)")
+                    help="Znovu stáhne všechny uložené detailní URL zdroje včetně dříve přeskočených a neúspěšných (= --max-age 0)")
     ap.add_argument("--no-auto-recheck", action="store_true",
                     help="Nekontrolovat znovu, když nebylo co stáhnout")
     ap.add_argument("--reset-queue", action="store_true",
