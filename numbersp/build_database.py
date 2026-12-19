@@ -223,6 +223,22 @@ def build(root: Path, limit: int):
         )
     """)
 
+    # Preserve the latest source-specific evidence for the exported app database.
+    db.execute("""
+        CREATE TABLE source_records (
+            number TEXT NOT NULL,
+            source TEXT NOT NULL,
+            source_category TEXT NOT NULL DEFAULT 'unknown',
+            source_label TEXT NOT NULL DEFAULT '',
+            category_source TEXT NOT NULL DEFAULT '',
+            company TEXT NOT NULL DEFAULT '',
+            source_url TEXT NOT NULL DEFAULT '',
+            source_data_json TEXT NOT NULL DEFAULT '{}',
+            fetched_at TEXT NOT NULL DEFAULT '',
+            PRIMARY KEY(number, source)
+        )
+    """)
+
     files = sorted(
         [
             p for p in root.glob("*.jsonl")
@@ -373,6 +389,38 @@ def build(root: Path, limit: int):
                     fetched_at,
                 ))
 
+                source_data = row.get("source_data")
+                if not isinstance(source_data, dict):
+                    source_data = {}
+                db.execute("""
+                    INSERT INTO source_records(
+                        number,source,source_category,source_label,category_source,
+                        company,source_url,source_data_json,fetched_at
+                    )
+                    VALUES(?,?,?,?,?,?,?,?,?)
+                    ON CONFLICT(number,source)
+                    DO UPDATE SET
+                        source_category=excluded.source_category,
+                        source_label=excluded.source_label,
+                        category_source=excluded.category_source,
+                        company=CASE WHEN excluded.company<>'' THEN excluded.company
+                                     ELSE source_records.company END,
+                        source_url=excluded.source_url,
+                        source_data_json=excluded.source_data_json,
+                        fetched_at=excluded.fetched_at
+                    WHERE excluded.fetched_at >= source_records.fetched_at
+                """, (
+                    number,
+                    source,
+                    category,
+                    str(row.get("source_label") or ""),
+                    str(row.get("category_source") or ""),
+                    company,
+                    str(row.get("url") or row.get("source_url") or ""),
+                    json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
+                    str(fetched_at),
+                ))
+
         db.commit()
 
     print(
@@ -438,10 +486,17 @@ def build(root: Path, limit: int):
         """)
     )
 
-    vote = next(
-        vote_cursor,
-        None,
+    vote = next(vote_cursor, None)
+
+    source_cursor = iter(
+        db.execute("""
+            SELECT number,source,source_category,source_label,category_source,
+                   company,source_url,source_data_json,fetched_at
+            FROM source_records
+            ORDER BY number,source
+        """)
     )
+    source_record = next(source_cursor, None)
 
     try:
 
@@ -466,13 +521,36 @@ def build(root: Path, limit: int):
             sources = {}
 
             while vote and vote[0] == number:
-
                 sources[vote[1]] = vote[2]
+                vote = next(vote_cursor, None)
 
-                vote = next(
-                    vote_cursor,
-                    None,
-                )
+            source_details = {}
+            while source_record and source_record[0] < number:
+                source_record = next(source_cursor, None)
+            while source_record and source_record[0] == number:
+                (
+                    _number, source_name, source_category, source_label,
+                    category_source, source_company, source_url,
+                    source_data_json, source_fetched_at,
+                ) = source_record
+                detail = {"category": source_category}
+                if source_label:
+                    detail["label"] = source_label
+                if category_source:
+                    detail["category_source"] = category_source
+                if source_company:
+                    detail["company"] = source_company
+                if source_url:
+                    detail["url"] = source_url
+                if source_data_json and source_data_json != "{}":
+                    try:
+                        detail["data"] = json.loads(source_data_json)
+                    except json.JSONDecodeError:
+                        detail["data"] = {}
+                if source_fetched_at:
+                    detail["fetched_at"] = source_fetched_at
+                source_details[source_name] = detail
+                source_record = next(source_cursor, None)
 
             risk = scam + spam
 
@@ -500,6 +578,8 @@ def build(root: Path, limit: int):
                 "type": kind,
                 "sources": sources,
             }
+            if source_details:
+                record["source_details"] = source_details
 
             if country:
                 record["country"] = country
