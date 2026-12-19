@@ -33,7 +33,7 @@ Tento katalog rozlišuje mezi zdroji, které lze automaticky procházet, zdroji 
 ## Ukládání zdrojových údajů
 
 - `source_records` uchovává poslední snapshot každého zdroje a čísla; úplný původní záznam zůstává v `raw_json`.
-- Pro rychlé filtrování jsou navíc samostatně uloženy `source_category`, `category_source`, `company`, `source_url` a `source_data_json`. Tellows skóre, vyhledávání, lokalita a další jeho vlastní metriky patří do `source_data_json`, nikoli do společné NUMBERSP kategorie.
+- Pro rychlé filtrování jsou navíc samostatně uloženy `source_category`, `source_label`, `category_source`, `company`, `source_url` a `source_data_json`. Tellows skóre, vyhledávání, lokalita a další jeho vlastní metriky patří do `source_data_json`, nikoli do společné NUMBERSP kategorie.
 - `votes` obsahuje aktuální klasifikaci daného zdroje. Nový snapshot nahrazuje předchozí klasifikaci i tehdy, když je nová hodnota `unknown`; tím se nezachovává zastaralé hodnocení, které zdroj už nepotvrzuje.
 - Stránky Tellows bez uživatelských hodnocení se také ukládají, pokud obsahují údaje o čísle. Jsou označeny `tellows_no_reviews=true` a jejich společná kategorie zůstává `unknown`.
 - Komentáře Tellows zatím nejsou extrahovány: jejich HTML struktura nebyla dostatečně ověřena. Pole `tellows_comments_status` tuto skutečnost výslovně zaznamenává. Nejsou nahrazovány domyšleným obsahem.
