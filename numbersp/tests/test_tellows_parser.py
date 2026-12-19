@@ -174,6 +174,8 @@ class TellowsParserTests(unittest.TestCase):
         )
         self.assertEqual(parser.received_hint, url)
         self.assertEqual(record["number"], "+420477100111")
+        self.assertEqual(record["presentation"]["status"], "evidence")
+        self.assertTrue(record["presentation"]["has_information"])
 
 
 if __name__ == "__main__":
