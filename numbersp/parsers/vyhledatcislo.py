@@ -30,10 +30,17 @@ def parse_detail(html, hint=None):
     match = re.search(r"Komentáře k číslu.*?(?=Tipy na články|Další čísla|Menu|$)", text, re.I | re.S)
     if match:
         votes = Counter()
+        raw_votes = Counter()
         for line in match.group(0).splitlines():
             label = " ".join(line.strip().lower().split())
             if label in LABELS:
                 votes[LABELS[label]] += 1
+                raw_votes[label] += 1
+        if raw_votes:
+            result["source_data"]["comment_verdict_counts"] = dict(raw_votes)
+            result["source_label"] = "; ".join(
+                f"{label}: {count}" for label, count in raw_votes.items()
+            )
         if votes:
             top = votes.most_common()
             if len(top) == 1 or top[0][1] > top[1][1]:
