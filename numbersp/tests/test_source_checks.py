@@ -3,6 +3,7 @@ import unittest
 from check_sources import seed_urls
 from scrape_numbers import SITES
 from parsers import get as get_parser
+from scrape_sqlite import LATEST, latest_pass
 
 
 class NajdicisloSourceTests(unittest.TestCase):
@@ -20,6 +21,17 @@ class NajdicisloSourceTests(unittest.TestCase):
     def test_seed_urls_are_deduplicated(self):
         self.assertEqual(len(seed_urls("najdicislo")),
                          len(set(seed_urls("najdicislo"))))
+
+
+    def test_unconfigured_latest_pass_does_not_consume_detail_limit(self):
+        class UnexpectedFetcher:
+            def get(self, url):
+                raise AssertionError("latest_pass must not fetch an implicit homepage")
+
+        self.assertNotIn("najdicislo", LATEST)
+        result = latest_pass(None, "najdicislo", UnexpectedFetcher(), None, limit=1)
+        self.assertEqual(result["checked"], 0)
+        self.assertEqual(result["seen"], 0)
 
     def test_parser_keeps_explicit_community_verdict(self):
         parser = get_parser("najdicislo")
