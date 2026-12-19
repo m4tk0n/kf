@@ -261,7 +261,7 @@ def import_jsonl(db, path, root):
                     raw_json=excluded.raw_json
                 WHERE excluded.fetched_at >= source_records.fetched_at
             """, (
-                source, number, fetched_at, source_category,
+                source, number, fetched_at, category,
                 str(row.get("source_label") or ""),
                 str(row.get("category_source") or ""),
                 company, str(row.get("url") or row.get("source_url") or ""),
