@@ -128,6 +128,11 @@ CREATE TABLE IF NOT EXISTS source_records (
     source TEXT NOT NULL,
     number TEXT NOT NULL REFERENCES phones(number) ON DELETE CASCADE,
     fetched_at TEXT NOT NULL DEFAULT '',
+    source_category TEXT NOT NULL DEFAULT 'unknown',
+    category_source TEXT NOT NULL DEFAULT '',
+    company TEXT NOT NULL DEFAULT '',
+    source_url TEXT NOT NULL DEFAULT '',
+    source_data_json TEXT NOT NULL DEFAULT '{}',
     raw_json TEXT NOT NULL,
     PRIMARY KEY(source,number)
 ) WITHOUT ROWID;
@@ -205,7 +210,27 @@ def open_db(path):
     db.execute("PRAGMA synchronous=FULL")
     db.execute("PRAGMA wal_autocheckpoint=1000")
     retry_locked(db.executescript, SCHEMA)
+    ensure_source_record_columns(db)
     return db
+
+
+def ensure_source_record_columns(db):
+    """Add queryable source fields to existing databases without losing raw JSON."""
+    existing = {row["name"] for row in db.execute("PRAGMA table_info(source_records)")}
+    additions = {
+        "source_category": "TEXT NOT NULL DEFAULT 'unknown'",
+        "category_source": "TEXT NOT NULL DEFAULT ''",
+        "company": "TEXT NOT NULL DEFAULT ''",
+        "source_url": "TEXT NOT NULL DEFAULT ''",
+        "source_data_json": "TEXT NOT NULL DEFAULT '{}'",
+    }
+    for column, declaration in additions.items():
+        if column not in existing:
+            db.execute(f"ALTER TABLE source_records ADD COLUMN {column} {declaration}")
+    db.execute("""
+        CREATE INDEX IF NOT EXISTS idx_source_records_source_category
+        ON source_records(source,source_category,number)
+    """)
 
 
 def lock_source(db_path, name):
@@ -249,26 +274,48 @@ def save_record(db, record):
             VALUES(?,?,?,?)
             ON CONFLICT(number) DO UPDATE SET
                 country=CASE WHEN excluded.country<>'' THEN excluded.country ELSE phones.country END,
-                company=CASE WHEN excluded.company<>'' THEN excluded.company ELSE phones.company END,
+                company=CASE WHEN phones.company='' AND excluded.company<>'' THEN excluded.company ELSE phones.company END,
                 updated_at=MAX(phones.updated_at, excluded.updated_at)
         """, (number, record.get("country") or "", record.get("company") or "", fetched))
 
+        # A source's latest snapshot replaces that source's previous vote,
+        # including an explicit "unknown". Otherwise stale old classifications
+        # would remain active indefinitely after a source removes its verdict.
         db.execute("""
             INSERT INTO votes(number,source,category,fetched_at)
             VALUES(?,?,?,?)
             ON CONFLICT(number,source) DO UPDATE SET
-                category=CASE WHEN excluded.category='unknown'
-                              THEN votes.category ELSE excluded.category END,
+                category=excluded.category,
                 fetched_at=excluded.fetched_at
         """, (number, source, category, fetched))
 
+        source_data = record.get("source_data")
+        if not isinstance(source_data, dict):
+            source_data = {}
+        stored_record = {key: value for key, value in record.items()
+                         if not key.startswith("_")}
         db.execute("""
-            INSERT INTO source_records(source,number,fetched_at,raw_json)
-            VALUES(?,?,?,?)
+            INSERT INTO source_records(
+                source,number,fetched_at,source_category,category_source,
+                company,source_url,source_data_json,raw_json
+            )
+            VALUES(?,?,?,?,?,?,?,?,?)
             ON CONFLICT(source,number) DO UPDATE SET
                 fetched_at=excluded.fetched_at,
+                source_category=excluded.source_category,
+                category_source=excluded.category_source,
+                company=CASE WHEN excluded.company<>'' THEN excluded.company
+                             ELSE source_records.company END,
+                source_url=excluded.source_url,
+                source_data_json=excluded.source_data_json,
                 raw_json=excluded.raw_json
-        """, (source, number, fetched, json.dumps(record, ensure_ascii=False)))
+        """, (
+            source, number, fetched, category,
+            record.get("category_source") or "",
+            record.get("company") or "", record.get("url") or "",
+            json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
+            json.dumps(stored_record, ensure_ascii=False, separators=(",", ":")),
+        ))
 
     return known is None
 
@@ -716,8 +763,6 @@ def build_record(name, cfg, parser, url, html, hint=None):
     if not number:
         return None
     parsed = parser.parse_detail(html, hint)
-    if name == "tellows" and parsed.get("skip"):
-        return {"_skip": True}
     return {
         "number": number, "country": country or "",
         "company": parsed.get("company") or "",
@@ -783,13 +828,6 @@ def latest_pass(db, name, fetcher, parser, limit=80):
         try:
             record = build_record(name, cfg, parser, url, html)
             if not record:
-                continue
-            if record.get("_skip"):
-                retry_locked(db.execute, """
-                    UPDATE scrape_queue
-                    SET status='skipped',last_error='tellows_no_reviews',finished_at=?
-                    WHERE source=? AND url=?""", (now(), name, url))
-                stats["checked"] += 1
                 continue
             is_new = retry_locked(save_record, db, record)
         except sqlite3.Error:
@@ -1006,16 +1044,9 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             if number:
                 details += 1
                 parsed = parser.parse_detail(html, hint)
-                if name == "tellows" and parsed.get("skip"):
-                    # Explicit "no reviews" page: do not create phones, votes,
-                    # or source_records for this Tellows lookup.
-                    retry_locked(db.execute, """
-                        UPDATE scrape_queue
-                        SET status='skipped',last_error='tellows_no_reviews',finished_at=?
-                        WHERE id=?""", (now(), item["id"]))
-                    print(f"[{name}] přeskočeno {number}: bez hodnocení a komentářů",
-                          flush=True)
-                    continue
+                # Even pages without reviews contain useful source metadata
+                # (score defaults, searches, company/location and explicit no-review state).
+                # Persist them as a current source snapshot with category=unknown.
                 record = {
                     "number": number,
                     "country": country or "",
