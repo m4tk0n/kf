@@ -10,7 +10,7 @@ try:
     from .scraper_discovery import *
     from .scraper_latest import *
     from .scraper_runner import *
-    from .scraper_cli import main
+    from .scraper_cli import main, show_status
     from . import scraper_http as _http_module
 except ImportError:
     from scraper_core import *
@@ -18,7 +18,7 @@ except ImportError:
     from scraper_discovery import *
     from scraper_latest import *
     from scraper_runner import *
-    from scraper_cli import main
+    from scraper_cli import main, show_status
     import scraper_http as _http_module
 
 
