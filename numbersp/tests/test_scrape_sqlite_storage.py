@@ -1,0 +1,106 @@
+import json
+import sqlite3
+import tempfile
+import unittest
+from pathlib import Path
+
+from scrape_sqlite import open_db, save_record
+
+
+class SourceRecordStorageTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.db_path = Path(self.temp.name) / "numbers.db"
+        self.db = open_db(self.db_path)
+
+    def tearDown(self):
+        self.db.close()
+        self.temp.cleanup()
+
+    def record(self, category="unknown", source_data=None):
+        return {
+            "number": "+420123456789",
+            "country": "CZ",
+            "company": "Test company",
+            "category": category,
+            "category_source": "test_label",
+            "source": "tellows",
+            "url": "https://www.tellows.cz/num/123456789",
+            "title": "Test",
+            "sample": "Test sample",
+            "source_data": source_data or {"tellows_score": 2, "tellows_searches": 17},
+            "fetched_at": "2026-12-19T00:00:00+00:00",
+        }
+
+    def test_source_metadata_is_queryable_and_raw_json_is_preserved(self):
+        record = self.record()
+        save_record(self.db, record)
+
+        row = self.db.execute("""
+            SELECT source_category,category_source,company,source_url,source_data_json,raw_json
+            FROM source_records WHERE source='tellows' AND number=?
+        """, (record["number"],)).fetchone()
+        self.assertEqual(row["source_category"], "unknown")
+        self.assertEqual(row["category_source"], "test_label")
+        self.assertEqual(row["company"], "Test company")
+        self.assertEqual(row["source_url"], record["url"])
+        self.assertEqual(json.loads(row["source_data_json"])["tellows_score"], 2)
+        raw = json.loads(row["raw_json"])
+        self.assertEqual(raw["source_data"]["tellows_searches"], 17)
+        self.assertNotIn("_old_category", raw)
+
+        vote = self.db.execute(
+            "SELECT category FROM votes WHERE source='tellows' AND number=?",
+            (record["number"],),
+        ).fetchone()
+        self.assertEqual(vote["category"], "unknown")
+
+    def test_unknown_latest_snapshot_replaces_stale_source_vote(self):
+        record = self.record(category="scam")
+        save_record(self.db, record)
+        record["category"] = "unknown"
+        record["fetched_at"] = "2026-12-19T00:01:00+00:00"
+        record["source_data"] = {"tellows_no_reviews": True}
+        save_record(self.db, record)
+
+        vote = self.db.execute(
+            "SELECT category FROM votes WHERE source='tellows' AND number=?",
+            (record["number"],),
+        ).fetchone()
+        self.assertEqual(vote["category"], "unknown")
+
+    def test_old_database_is_migrated_without_losing_raw_json(self):
+        self.db.close()
+        old_path = Path(self.temp.name) / "legacy.db"
+        legacy = sqlite3.connect(old_path)
+        legacy.executescript("""
+            PRAGMA foreign_keys=ON;
+            CREATE TABLE phones (
+                number TEXT PRIMARY KEY, country TEXT NOT NULL DEFAULT '',
+                company TEXT NOT NULL DEFAULT '', updated_at TEXT NOT NULL DEFAULT ''
+            );
+            CREATE TABLE source_records (
+                source TEXT NOT NULL, number TEXT NOT NULL,
+                fetched_at TEXT NOT NULL DEFAULT '', raw_json TEXT NOT NULL,
+                PRIMARY KEY(source,number)
+            );
+            INSERT INTO phones(number) VALUES('+420987654321');
+            INSERT INTO source_records(source,number,fetched_at,raw_json)
+            VALUES('legacy','+420987654321','2026-01-01','{"kept":true}');
+        """)
+        legacy.close()
+
+        self.db = open_db(old_path)
+        columns = {row["name"] for row in self.db.execute("PRAGMA table_info(source_records)")}
+        self.assertTrue({
+            "source_category", "category_source", "company",
+            "source_url", "source_data_json"
+        }.issubset(columns))
+        raw = self.db.execute(
+            "SELECT raw_json FROM source_records WHERE source='legacy'"
+        ).fetchone()[0]
+        self.assertEqual(json.loads(raw), {"kept": True})
+
+
+if __name__ == "__main__":
+    unittest.main()
