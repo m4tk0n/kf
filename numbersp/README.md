@@ -42,6 +42,27 @@ Každý web má vlastní modul v `numbersp/parsers/`: `kdomivolal.py`, `vyhledat
 
 Fetcher vypisuje důvod nedostupnosti: `robots_disallowed`, `robots.txt` HTTP/request chybu, HTTP status, `timeout` nebo jinou `request_error`. Chyba načtení `robots.txt` se nezaměňuje za zákaz přístupu; pokud se pravidla nepodaří načíst, scraper pokračuje bez jejich lokálního vyhodnocení a zaznamená důvod.
 
+## Modulární SQLite scraper
+
+Spouštěcí příkaz zůstává beze změny:
+
+```bash
+python3 scrape_sqlite.py --sites kdovolal --delay 1.5 --spam --scam --safe --unknown
+```
+
+Implementace je rozdělena do samostatných modulů:
+
+- `scrape_sqlite.py` – zpětně kompatibilní vstupní bod pro Termux a starší importy.
+- `scraper_core.py` – SQLite schéma, migrace, transakce, ukládání záznamů, fronta a stav zdrojů.
+- `scraper_http.py` – HTTP session, robots.txt, timeouty, dekódování odpovědí a parsování seznamových stránek.
+- `scraper_discovery.py` – doplňování fronty, stránkování, WordPress API a sestavení zdrojového záznamu.
+- `scraper_latest.py` – samostatný průchod nejnovějšími čísly a komentáři.
+- `scraper_runner.py` – orchestraci jednoho zdroje, zpracování fronty a souhrn běhu.
+- `scraper_cli.py` – argumenty příkazové řádky, výběr zdrojů, signály a životní cyklus procesu.
+- `parsers/` – samostatný parser každého webu; parsery zůstávají nezávislé na SQLite.
+
+Rozdělení nemění databázové schéma, názvy tabulek, CLI argumenty ani pravidla ukládání kategorií. `--unknown` nadále doplňuje pouze již existující čísla. Moduly sdílejí původní implementaci; změny chování se zavádějí samostatně a ověřují regresními testy.
+
 ## Spuštění lokálně
 
 ```bash
