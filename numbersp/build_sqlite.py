@@ -149,12 +149,10 @@ def ensure_source_record_columns(db):
             source_data = record.get("source_data")
             if not isinstance(source_data, dict):
                 source_data = {}
-            presentation = record.get("presentation")
-            if not isinstance(presentation, dict):
-                presentation = build_presentation(
-                    record.get("category"), record.get("company"),
-                    record.get("source_label"), record.get("category_source"), source_data,
-                )
+            presentation = build_presentation(
+                record.get("category"), record.get("company"),
+                record.get("source_label"), record.get("category_source"), source_data,
+            )
             company = str(record.get("company") or "")
             db.execute("""
                 UPDATE source_records SET
