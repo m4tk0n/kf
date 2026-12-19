@@ -3,7 +3,9 @@ import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
+import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scrape_sqlite import open_db, save_record, refresh_known_urls
 from scrape_numbers import SITES
 from build_database import build
