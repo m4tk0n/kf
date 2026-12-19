@@ -36,8 +36,8 @@ jobs:
         working-directory: numbersp
         run: |
           mkdir -p artifacts
-          python check_sources.py --sites najdicislo --details 3 --delay 1 \
-            --max-listing-pages 20 --report artifacts/najdicislo-source-check.json
+          python check_sources.py --sites najdicislo --details 2 --delay 0.3 \
+            --max-listing-pages 4 --report artifacts/najdicislo-source-check.json
       - name: Upload source-check report
         if: always()
         uses: actions/upload-artifact@v4
