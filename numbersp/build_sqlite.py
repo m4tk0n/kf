@@ -238,12 +238,10 @@ def import_jsonl(db, path, root):
             source_data = row.get("source_data")
             if not isinstance(source_data, dict):
                 source_data = {}
-            presentation = row.get("presentation")
-            if not isinstance(presentation, dict):
-                presentation = build_presentation(
-                    category, company, row.get("source_label"),
-                    row.get("category_source"), source_data,
-                )
+            presentation = build_presentation(
+                category, company, row.get("source_label"),
+                row.get("category_source"), source_data,
+            )
             db.execute("""
                 INSERT INTO source_records(
                     source,number,fetched_at,source_category,source_label,category_source,
