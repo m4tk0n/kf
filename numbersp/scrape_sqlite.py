@@ -1029,7 +1029,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
     forbidden = 0
     net_errors = 0
     rate_limit_hits = 0
-    reason = "dosažen cíl (--max)"
+    reason = "dosažen limit detailů (--max)"
     list_pages = 0          # staženo seznamových stránek (bez čísla v URL)
     details = 0             # staženo detailů čísel = SKUTEČNĚ zkontrolováno
     changed = []            # (číslo, stará, nová kategorie)
@@ -1039,10 +1039,8 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
     next_latest = 0.0           # první průchod nejnovějších hned na začátku
     latest_total = {"checked": 0, "new": 0, "changed": 0, "runs": 0}
 
-    # Lookup-only sources (e.g. Tellows) enrich existing numbers. For them,
-    # --max must cap checked details, not only newly inserted source records;
-    # otherwise skipped/no-review pages can make one test run process thousands.
-    # --max je bezpečnostní limit stažených detailů, nikoli jen nových řádků.
+    # --max je bezpečnostní limit stažených detailů pro všechny zdroje,
+    # včetně lookup-only zdrojů. Známé záznamy se do limitu počítají také.
     # Díky tomu je i testovací běh předvídatelně krátký, když zdroj vrací známá čísla.
     while details < target:
         if latest_every and time.time() >= next_latest:
@@ -1057,9 +1055,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                 latest_total[k] += res[k]
             next_latest = time.time() + latest_every * 60
 
-        # The latest-number pass runs inside the loop body. Re-check the
-        # lookup-only detail cap before dequeuing another detail URL; otherwise
-        # --max 10 can fetch 10 latest numbers plus one queued number.
+        # Po průchodu nejnovějších znovu ověř limit, než stáhneme další detail.
         if details >= target:
             reason = "dosažen limit zkontrolovaných detailů (--max)"
             break
