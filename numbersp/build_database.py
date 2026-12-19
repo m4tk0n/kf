@@ -431,7 +431,7 @@ def build(root: Path, limit: int):
                     str(row.get("url") or row.get("source_url") or ""),
                     json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
                     presentation.get("status", "uncertain"),
-                    presentation.get("label", "Nelze spolehlivě určit"),
+                    presentation.get("label", "Nelze určit"),
                     json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
                     str(fetched_at),
                 ))
