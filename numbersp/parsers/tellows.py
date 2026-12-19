@@ -140,7 +140,7 @@ def _report_from_anchor(anchor, number):
     """Extract one homepage report only from the smallest DOM block tied to its number."""
     node = anchor
     candidates = []
-    for _ in range(8):
+    for _ in range(20):
         if node is None:
             break
         text = node.get_text("\n", strip=True)
