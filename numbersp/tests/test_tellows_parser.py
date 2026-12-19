@@ -49,6 +49,7 @@ class TellowsParserTests(unittest.TestCase):
         self.assertIsNone(data["tellows_review_count"])
         self.assertEqual(data["tellows_comments"], [])
         self.assertEqual(data["tellows_comments_status"], "not_extracted_unverified_markup")
+        self.assertNotIn("skip", parsed)
 
 
 if __name__ == "__main__":
