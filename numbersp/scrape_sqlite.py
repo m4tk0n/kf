@@ -259,6 +259,7 @@ def save_record(db, record):
     category = record.get("category") or "unknown"
     if category not in CATEGORIES:
         category = "unknown"
+    record["category"] = category
 
     with write_tx(db):
         known = db.execute(
