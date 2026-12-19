@@ -237,7 +237,7 @@ class SourceRecordStorageTests(unittest.TestCase):
         self.assertIn("https://kdo-volal.eu/numbers/detail/+420602123456", urls)
         self.assertIn("https://kdo-volal.eu/", urls)
 
-    def test_queue_validation_scans_large_kdovolal_queue_in_batches(self):
+    def test_queue_validation_scans_large_kdovolal_queue_one_url_at_a_time(self):
         stamp = "2026-12-19T00:00:00+00:00"
         rows = [
             (
@@ -268,7 +268,7 @@ class SourceRecordStorageTests(unittest.TestCase):
 
         self.assertEqual(changed, 1)
         self.assertIn("Kontrola fronty: 503 čekajících URL.", output.getvalue())
-        self.assertIn("Kontrola fronty: 500/503", output.getvalue())
+        self.assertIn("Kontrola fronty: 1/503", output.getvalue())
         self.assertIn("Kontrola fronty: 503/503", output.getvalue())
         statuses = dict(self.db.execute(
             "SELECT url,status FROM scrape_queue WHERE source='kdovolal'"
