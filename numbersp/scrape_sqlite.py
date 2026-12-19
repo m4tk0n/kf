@@ -1049,7 +1049,10 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                 latest_cap = min(latest_cap, max(0, int(target - details)))
             res = latest_pass(db, name, fetcher, parser, latest_cap)
             new_here += res["new"]
+            updated_here += res["same"] + res["changed"]
             details += res["checked"]
+            # Nejnovější průchod stahuje přímo detailní stránky mimo frontu.
+            pages += res["checked"]
             latest_total["runs"] += 1
             for k in ("checked", "new", "changed"):
                 latest_total[k] += res[k]
