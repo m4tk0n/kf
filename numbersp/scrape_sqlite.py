@@ -36,7 +36,7 @@ except ImportError:
 
 from scrape_numbers import SITES, DEFAULT_SITES, normalize, UA, HEADERS
 from parsers import get as get_parser
-from parsers.presentation import build_presentation
+from parsers.presentation import build_presentation, update_unknown_streak, UNKNOWN_STREAK_LIMIT
 
 DEFAULT_DB = "~/numbersp/numbers.db"
 BUSY_TIMEOUT = 60
@@ -256,12 +256,10 @@ def ensure_source_record_columns(db):
                 source_data = record.get("source_data")
                 if not isinstance(source_data, dict):
                     source_data = {}
-                presentation = record.get("presentation")
-                if not isinstance(presentation, dict):
-                    presentation = build_presentation(
-                        record.get("category"), record.get("company"),
-                        record.get("source_label"), record.get("category_source"), source_data,
-                    )
+                presentation = build_presentation(
+                    record.get("category"), record.get("company"),
+                    record.get("source_label"), record.get("category_source"), source_data,
+                )
                 db.execute("""
                     UPDATE source_records SET
                         source_category=?,
@@ -319,12 +317,10 @@ def save_record(db, record):
     source_data = record.get("source_data")
     if not isinstance(source_data, dict):
         source_data = {}
-    presentation = record.get("presentation")
-    if not isinstance(presentation, dict):
-        presentation = build_presentation(
-            category, record.get("company"), record.get("source_label"),
-            record.get("category_source"), source_data,
-        )
+    presentation = build_presentation(
+        category, record.get("company"), record.get("source_label"),
+        record.get("category_source"), source_data,
+    )
     record["presentation"] = presentation
 
     with write_tx(db):
@@ -942,14 +938,15 @@ def build_record(name, cfg, parser, url, html, hint=None):
     }
 
 
-def latest_pass(db, name, fetcher, parser, limit=80):
+def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
     """Znovu zkontroluje čísla s nejnovějším příspěvkem/komentářem a opraví kategorii."""
     if not LATEST.get(name, ["/"]):
         print(f"[{name}] NEJNOVĚJŠÍ: přeskočeno (zdroj je lookup-only)", flush=True)
         return {"checked": 0, "new": 0, "same": 0, "changed": 0, "failed": 0, "seen": 0}
     cfg = SITES[name]
     base = cfg["base"].rstrip("/")
-    stats = {"checked": 0, "new": 0, "same": 0, "changed": 0, "failed": 0, "seen": 0}
+    stats = {"checked": 0, "new": 0, "same": 0, "changed": 0, "failed": 0, "seen": 0,
+             "unknown_streak": unknown_streak, "unknown_limit_reached": False}
     urls = {}
     homepage_reports = {}
     for path in LATEST.get(name, ["/"]):
@@ -1055,6 +1052,12 @@ def latest_pass(db, name, fetcher, parser, limit=80):
         retry_locked(db.execute,
                      "UPDATE scrape_queue SET status='done',finished_at=?,last_error='' "
                      "WHERE source=? AND url=?", (now(), name, url))
+        unknown_streak = update_unknown_streak(unknown_streak, record.get("presentation"))
+        stats["unknown_streak"] = unknown_streak
+        if unknown_streak >= UNKNOWN_STREAK_LIMIT:
+            stats["unknown_limit_reached"] = True
+            print(f"[{name}] STOP: {UNKNOWN_STREAK_LIMIT} po sobě jdoucích čísel bez použitelných údajů.", flush=True)
+            break
         retry_locked(bump_state, db, name)
         try:
             more = parser.extract_links(html, url, cfg["num_re"])
@@ -1090,6 +1093,19 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
 
     prepare_queue(db, name, fetcher, max_age_days)
 
+    def stop_pending_after_unknown_streak():
+        with write_tx(db):
+            db.execute(
+                """UPDATE scrape_queue
+                   SET status='skipped',last_error='unknown_streak_limit',finished_at=?
+                   WHERE source=? AND status='pending'""",
+                (now(), name),
+            )
+        retry_locked(set_state, db, name,
+                     last_error=f"{UNKNOWN_STREAK_LIMIT} po sobě jdoucích výsledků bez použitelných údajů")
+        print(f"[{name}] Další URL tohoto zdroje přeskočeny; pokračuje se dalším zdrojem.", flush=True)
+
+    unknown_streak = 0
     new_here = 0
     updated_here = 0
     pages = 0
@@ -1114,7 +1130,8 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             latest_cap = latest_limit
             if target != float("inf"):
                 latest_cap = min(latest_cap, max(0, int(target - details)))
-            res = latest_pass(db, name, fetcher, parser, latest_cap)
+            res = latest_pass(db, name, fetcher, parser, latest_cap, unknown_streak)
+            unknown_streak = res.get("unknown_streak", unknown_streak)
             new_here += res["new"]
             updated_here += res["same"] + res["changed"]
             details += res["checked"]
@@ -1124,6 +1141,10 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             for k in ("checked", "new", "changed"):
                 latest_total[k] += res[k]
             next_latest = time.time() + latest_every * 60
+            if res.get("unknown_limit_reached"):
+                reason = f"{UNKNOWN_STREAK_LIMIT} po sobě jdoucích výsledků bez použitelných údajů"
+                stop_pending_after_unknown_streak()
+                break
 
         # Po průchodu nejnovějších znovu ověř limit, než stáhneme další detail.
         if details >= target:
@@ -1235,6 +1256,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
         pages += 1
         fetched_urls.add(url)
 
+        stop_after_unknown_streak = False
         try:
             number, country = extract_number(url, cfg["num_re"])
             if cfg.get("lookup_only"):
@@ -1280,7 +1302,14 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                 }
                 if name == "tellows":
                     preserve_tellows_history(db, record, parser)
+                record["presentation"] = build_presentation(
+                    record.get("category"), record.get("company"),
+                    record.get("source_label"), record.get("category_source"),
+                    record.get("source_data"),
+                )
                 is_new = retry_locked(save_record, db, record)
+                unknown_streak = update_unknown_streak(unknown_streak, record.get("presentation"))
+                stop_after_unknown_streak = unknown_streak >= UNKNOWN_STREAK_LIMIT
                 old_cat, new_cat = record.pop("_old_category", None), record["category"]
                 if old_cat and new_cat != "unknown" and old_cat != new_cat:
                     changed.append((number, old_cat, new_cat))
@@ -1322,6 +1351,10 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
         retry_locked(db.execute, """
             UPDATE scrape_queue SET status='done',finished_at=?,last_error=''
             WHERE id=?""", (now(), item["id"]))
+        if stop_after_unknown_streak:
+            reason = f"{UNKNOWN_STREAK_LIMIT} po sobě jdoucích výsledků bez použitelných údajů"
+            stop_pending_after_unknown_streak()
+            break
 
     retry_locked(update_source, db, name)
     pending = db.execute(
