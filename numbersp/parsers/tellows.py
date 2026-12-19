@@ -378,7 +378,7 @@ def parse_detail(html, hint=None):
         "tellows_comments_status": (
             "extracted" if profile_comments else
             "no_reviews" if no_reviews else
-            "no_comments_found"
+            "not_extracted_unverified_markup"
         ),
     }
     return {
