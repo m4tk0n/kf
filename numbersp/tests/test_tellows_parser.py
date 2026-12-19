@@ -38,6 +38,20 @@ SAMPLE = """
 
 
 class TellowsParserTests(unittest.TestCase):
+    def test_no_review_page_is_still_a_persistable_observation(self):
+        html = """
+        <html><head><title>Volající firma z Praha s 123456789 | Tellows</title></head>
+        <body><div id="details">
+          Dosud nebyly přidány žádné hodnocení
+          <div>Vyhledávání:</div><div>42</div>
+        </div></body></html>
+        """
+        parsed = parse_detail(html, "https://www.tellows.cz/num/123456789")
+        self.assertEqual(parsed["category"], "unknown")
+        self.assertTrue(parsed["source_data"]["tellows_no_reviews"])
+        self.assertEqual(parsed["source_data"]["tellows_searches"], 42)
+        self.assertNotIn("skip", parsed)
+
     def test_extracts_only_current_number_evidence(self):
         parsed = parse_detail(SAMPLE)
         data = parsed["source_data"]
