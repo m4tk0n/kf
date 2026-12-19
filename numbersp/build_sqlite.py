@@ -8,6 +8,8 @@ import sqlite3
 import time
 from pathlib import Path
 
+from numbersp.parsers.presentation import build_presentation
+
 CATEGORIES = {"scam", "spam", "safe", "neutral", "unknown"}
 BATCH_SIZE = 1000
 
@@ -40,6 +42,9 @@ CREATE TABLE IF NOT EXISTS source_records (
     company TEXT NOT NULL DEFAULT '',
     source_url TEXT NOT NULL DEFAULT '',
     source_data_json TEXT NOT NULL DEFAULT '{}',
+    presentation_status TEXT NOT NULL DEFAULT 'uncertain',
+    presentation_label TEXT NOT NULL DEFAULT 'Nelze spolehlivě určit',
+    presentation_json TEXT NOT NULL DEFAULT '{}',
     raw_json TEXT NOT NULL,
     PRIMARY KEY(source, number)
 ) WITHOUT ROWID;
@@ -117,6 +122,9 @@ def ensure_source_record_columns(db):
         "company": "TEXT NOT NULL DEFAULT ''",
         "source_url": "TEXT NOT NULL DEFAULT ''",
         "source_data_json": "TEXT NOT NULL DEFAULT '{}'",
+        "presentation_status": "TEXT NOT NULL DEFAULT 'uncertain'",
+        "presentation_label": "TEXT NOT NULL DEFAULT 'Nelze spolehlivě určit'",
+        "presentation_json": "TEXT NOT NULL DEFAULT '{}'",
     }
     added_columns = []
     for column, declaration in additions.items():
@@ -138,6 +146,12 @@ def ensure_source_record_columns(db):
             source_data = record.get("source_data")
             if not isinstance(source_data, dict):
                 source_data = {}
+            presentation = record.get("presentation")
+            if not isinstance(presentation, dict):
+                presentation = build_presentation(
+                    record.get("category"), record.get("company"),
+                    record.get("source_label"), record.get("category_source"), source_data,
+                )
             company = str(record.get("company") or "")
             db.execute("""
                 UPDATE source_records SET
@@ -146,7 +160,8 @@ def ensure_source_record_columns(db):
                     category_source=?,
                     company=CASE WHEN ?<>'' THEN ? ELSE company END,
                     source_url=?,
-                    source_data_json=?
+                    source_data_json=?,
+                    presentation_status=?, presentation_label=?, presentation_json=?
                 WHERE source=? AND number=?
             """, (
                 record.get("category") or "unknown",
@@ -155,6 +170,9 @@ def ensure_source_record_columns(db):
                 company, company,
                 record.get("url") or record.get("source_url") or "",
                 json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
+                presentation.get("status", "uncertain"),
+                presentation.get("label", "Nelze spolehlivě určit"),
+                json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
                 source, number,
             ))
 
@@ -217,12 +235,19 @@ def import_jsonl(db, path, root):
             source_data = row.get("source_data")
             if not isinstance(source_data, dict):
                 source_data = {}
+            presentation = row.get("presentation")
+            if not isinstance(presentation, dict):
+                presentation = build_presentation(
+                    category, company, row.get("source_label"),
+                    row.get("category_source"), source_data,
+                )
             db.execute("""
                 INSERT INTO source_records(
                     source,number,fetched_at,source_category,source_label,category_source,
-                    company,source_url,source_data_json,raw_json
+                    company,source_url,source_data_json,presentation_status,
+                    presentation_label,presentation_json,raw_json
                 )
-                VALUES(?,?,?,?,?,?,?,?,?,?)
+                VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)
                 ON CONFLICT(source,number) DO UPDATE SET
                     fetched_at=excluded.fetched_at,
                     source_category=excluded.source_category,
@@ -232,6 +257,9 @@ def import_jsonl(db, path, root):
                                  ELSE source_records.company END,
                     source_url=excluded.source_url,
                     source_data_json=excluded.source_data_json,
+                    presentation_status=excluded.presentation_status,
+                    presentation_label=excluded.presentation_label,
+                    presentation_json=excluded.presentation_json,
                     raw_json=excluded.raw_json
                 WHERE excluded.fetched_at >= source_records.fetched_at
             """, (
@@ -240,6 +268,9 @@ def import_jsonl(db, path, root):
                 str(row.get("category_source") or ""),
                 company, str(row.get("url") or row.get("source_url") or ""),
                 json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
+                presentation.get("status", "uncertain"),
+                presentation.get("label", "Nelze spolehlivě určit"),
+                json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
                 raw,
             ))
 
