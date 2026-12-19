@@ -961,6 +961,14 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             for k in ("checked", "new", "changed"):
                 latest_total[k] += res[k]
             next_latest = time.time() + latest_every * 60
+
+        # The latest-number pass runs inside the loop body. Re-check the
+        # lookup-only detail cap before dequeuing another detail URL; otherwise
+        # --max 10 can fetch 10 latest numbers plus one queued number.
+        if cfg.get("lookup_only") and target != float("inf") and details >= target:
+            reason = "dosažen limit zkontrolovaných detailů (--max)"
+            break
+
         item = db.execute("""
             SELECT id,url,hint,attempts FROM scrape_queue
             WHERE source=? AND status='pending'
@@ -1279,7 +1287,12 @@ def main():
         print("NUMBERSP SQLITE SCRAPER")
         print("Databáze:", db_path)
         print("Výchozí počet:", count_numbers(db))
-        print("Cíl nových čísel na zdroj:", args.max or "bez omezení")
+        print(
+            "Cíl zkontrolovaných detailů na lookup zdroj:"
+            if any(SITES[n].get("lookup_only") for n in args.sites)
+            else "Cíl nových čísel na zdroj:",
+            args.max or "bez omezení",
+        )
         print("Nonstop (--watch):", "ano" if args.watch else "ne",
               "| kontrola nejnovějších každých", args.latest_every, "min")
         print("Zdroje:", ", ".join(args.sites))
