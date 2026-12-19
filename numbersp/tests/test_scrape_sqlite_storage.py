@@ -4,7 +4,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scrape_sqlite import open_db, save_record
+from scrape_sqlite import open_db, save_record, refresh_known_urls
+from scrape_numbers import SITES
 from build_database import build
 
 
@@ -57,6 +58,26 @@ class SourceRecordStorageTests(unittest.TestCase):
             (record["number"],),
         ).fetchone()
         self.assertEqual(vote["category"], "unknown")
+
+    def test_old_tellows_no_review_queue_rows_are_reprocessed_immediately(self):
+        self.db.execute("""
+            INSERT INTO scrape_queue(source,url,hint,status,attempts,last_error,created_at,finished_at)
+            VALUES(?,?,?,?,?,?,?,?)
+        """, (
+            "tellows", "https://www.tellows.cz/num/123456789",
+            "+420123456789", "skipped", 0, "tellows_no_reviews",
+            "2026-12-19T00:00:00+00:00", "2026-12-19T00:00:00+00:00",
+        ))
+
+        refreshed = refresh_known_urls(
+            self.db, "tellows", SITES["tellows"]["num_re"], max_age_days=7
+        )
+        row = self.db.execute(
+            "SELECT status,last_error FROM scrape_queue WHERE source='tellows'"
+        ).fetchone()
+        self.assertEqual(refreshed, 1)
+        self.assertEqual(row["status"], "pending")
+        self.assertEqual(row["last_error"], "")
 
     def test_unknown_latest_snapshot_replaces_stale_source_vote(self):
         record = self.record(category="scam")
