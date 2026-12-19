@@ -400,13 +400,24 @@ def save_record(db, record):
 
 
 def add_urls(db, source, items):
-    """items = [(url, hint), ...]; vloží dávku v jedné transakci."""
+    """Insert queue URLs, excluding detail links with impossible phone numbers."""
     if not items:
         return 0
+    pattern = SITES.get(source, {}).get("num_re")
+    valid_items = []
+    for url, hint in items:
+        if pattern:
+            match = re.match(pattern, unquote(urlparse(url).path))
+            if match and not normalize(match.group(1))[0]:
+                continue
+        valid_items.append((url, hint))
+    if not valid_items:
+        return 0
+
     stamp = now()
     added = 0
-    for start in range(0, len(items), 500):
-        chunk = items[start:start + 500]
+    for start in range(0, len(valid_items), 500):
+        chunk = valid_items[start:start + 500]
         with write_tx(db):
             before = db.total_changes
             db.executemany(
@@ -415,6 +426,41 @@ def add_urls(db, source, items):
             )
             added += db.total_changes - before
     return added
+
+
+def skip_invalid_detail_queue(db, source):
+    """Quarantine malformed detail URLs already present in the persistent queue.
+
+    Seed and listing URLs are retained. Invalid detail URLs are marked skipped
+    with an explicit reason; their history is not deleted.
+    """
+    pattern = SITES.get(source, {}).get("num_re")
+    if not pattern:
+        return 0
+    rows = db.execute(
+        "SELECT id,url FROM scrape_queue WHERE source=? AND status='pending'",
+        (source,),
+    ).fetchall()
+    invalid_ids = []
+    for row in rows:
+        match = re.match(pattern, unquote(urlparse(row["url"]).path))
+        if match and not normalize(match.group(1))[0]:
+            invalid_ids.append(row["id"])
+    if not invalid_ids:
+        return 0
+    stamp = now()
+    changed = 0
+    for start in range(0, len(invalid_ids), 500):
+        chunk = invalid_ids[start:start + 500]
+        marks = ",".join("?" * len(chunk))
+        with write_tx(db):
+            cur = db.execute(
+                f"UPDATE scrape_queue SET status='skipped',last_error='invalid_phone_number',"
+                f"finished_at=? WHERE source=? AND status='pending' AND id IN ({marks})",
+                [stamp, source] + chunk,
+            )
+            changed += cur.rowcount
+    return changed
 
 
 def refresh_known_urls(db, source, pattern, max_age_days=7):
@@ -883,6 +929,11 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
             db.execute("DELETE FROM source_records WHERE source=? AND number NOT GLOB ?",
                        (name, "+420" + "[0-9]" * 9))
             # Keep phone master rows intact; other imports may legitimately own them.
+
+    quarantined = skip_invalid_detail_queue(db, name)
+    if quarantined:
+        print(f"[{name}] Vyřazeno neplatných URL detailů z fronty: {quarantined}",
+              flush=True)
 
     seeds = [base + (p if p.startswith("/") else "/" + p) for p in cfg.get("seeds", ["/"])]
     retry_locked(add_urls, db, name, [(u, None) for u in seeds])
