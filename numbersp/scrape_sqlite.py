@@ -136,7 +136,7 @@ CREATE TABLE IF NOT EXISTS source_records (
     source_url TEXT NOT NULL DEFAULT '',
     source_data_json TEXT NOT NULL DEFAULT '{}',
     presentation_status TEXT NOT NULL DEFAULT 'uncertain',
-    presentation_label TEXT NOT NULL DEFAULT 'Nelze spolehlivě určit',
+    presentation_label TEXT NOT NULL DEFAULT 'Nelze určit',
     presentation_json TEXT NOT NULL DEFAULT '{}',
     raw_json TEXT NOT NULL,
     PRIMARY KEY(source,number)
@@ -221,6 +221,7 @@ def open_db(path):
     db.execute("PRAGMA wal_autocheckpoint=1000")
     retry_locked(db.executescript, SCHEMA)
     ensure_source_record_columns(db)
+    migrate_neutral_records(db)
     return db
 
 
@@ -235,7 +236,7 @@ def ensure_source_record_columns(db):
         "source_url": "TEXT NOT NULL DEFAULT ''",
         "source_data_json": "TEXT NOT NULL DEFAULT '{}'",
         "presentation_status": "TEXT NOT NULL DEFAULT 'uncertain'",
-        "presentation_label": "TEXT NOT NULL DEFAULT 'Nelze spolehlivě určit'",
+        "presentation_label": "TEXT NOT NULL DEFAULT 'Nelze určit'",
         "presentation_json": "TEXT NOT NULL DEFAULT '{}'",
     }
     added_columns = []
@@ -283,7 +284,7 @@ def ensure_source_record_columns(db):
                     record.get("company") or "",
                     record.get("url") or record.get("source_url") or "",
                     json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
-                    presentation.get("status", "uncertain"), presentation.get("label", "Nelze spolehlivě určit"),
+                    presentation.get("status", "uncertain"), presentation.get("label", "Nelze určit"),
                     json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
                     row["source"], row["number"],
                 ))
@@ -293,6 +294,39 @@ def ensure_source_record_columns(db):
         ON source_records(source,source_category,number)
     """)
 
+
+
+def migrate_neutral_records(db):
+    """Convert legacy neutral votes and labels without changing raw source snapshots."""
+    with write_tx(db):
+        db.execute("UPDATE votes SET category='unknown' WHERE category='neutral'")
+        rows = db.execute("""
+            SELECT source,number,source_category,source_label,category_source,
+                   company,source_data_json
+            FROM source_records
+            WHERE source_category='neutral'
+               OR presentation_label<>'Nelze určit'
+        """).fetchall()
+        for row in rows:
+            try:
+                source_data = json.loads(row["source_data_json"] or "{}")
+            except (TypeError, json.JSONDecodeError):
+                source_data = {}
+            presentation = build_presentation(
+                "unknown" if row["source_category"] == "neutral" else row["source_category"],
+                row["company"], row["source_label"], row["category_source"], source_data,
+            )
+            db.execute("""
+                UPDATE source_records
+                SET source_category=CASE WHEN source_category='neutral' THEN 'unknown'
+                                         ELSE source_category END,
+                    presentation_status=?, presentation_label=?, presentation_json=?
+                WHERE source=? AND number=?
+            """, (
+                presentation["status"], "Nelze určit",
+                json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
+                row["source"], row["number"],
+            ))
 
 def lock_source(db_path, name):
     """Jeden běh na zdroj. Vrací otevřený soubor - držet po celou dobu běhu."""
@@ -391,7 +425,7 @@ def save_record(db, record):
             record.get("company") or "", record.get("url") or "",
             json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
             presentation.get("status", "uncertain"),
-            presentation.get("label", "Nelze spolehlivě určit"),
+            presentation.get("label", "Nelze určit"),
             json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
             json.dumps(stored_record, ensure_ascii=False, separators=(",", ":")),
         ))
