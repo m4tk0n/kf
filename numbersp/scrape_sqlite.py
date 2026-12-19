@@ -970,8 +970,10 @@ def build_record(name, cfg, parser, url, html, hint=None):
 
 def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
     """Znovu zkontroluje čísla s nejnovějším příspěvkem/komentářem a opraví kategorii."""
-    if not LATEST.get(name, ["/"]):
-        print(f"[{name}] NEJNOVĚJŠÍ: přeskočeno (zdroj je lookup-only)", flush=True)
+    latest_pages = LATEST.get(name, [])
+    if not latest_pages:
+        print(f"[{name}] NEJNOVĚJŠÍ: přeskočeno (zdroj nemá nakonfigurovanou stránku nejnovějších čísel)",
+              flush=True)
         return {"checked": 0, "new": 0, "same": 0, "changed": 0, "failed": 0, "seen": 0,
                 "unknown_streak": unknown_streak}
     cfg = SITES[name]
@@ -980,7 +982,7 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
              "unknown_streak": unknown_streak}
     urls = {}
     homepage_reports = {}
-    for path in LATEST.get(name, ["/"]):
+    for path in latest_pages:
         page = base + path
         html, status, retry, error = fetcher.get(page)
         if status in (429, 503):
