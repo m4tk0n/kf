@@ -45,6 +45,8 @@ def parse_detail(html, hint=None):
         label = _norm(tag.get_text(" ", strip=True))
         if label in BADGES:
             result["category"] = BADGES[label]
+            result["source_label"] = label
+            result["source_data"]["post_category"] = label
             result["category_source"] = "post_category"
             return result
 
@@ -67,10 +69,14 @@ def parse_detail(html, hint=None):
 
     if scoped and found:
         result["category"] = found[0]
+        result["source_label"] = label
+        result["source_data"]["post_category"] = label
         result["category_source"] = "post_category"
     elif not scoped and found:
         # bez <article>/<main>: první štítek v dokumentu mimo menu/boční panely
         result["category"] = found[0]
+        result["source_label"] = label
+        result["source_data"]["post_category"] = label
         result["category_source"] = "post_category_unscoped"
     return result
 
