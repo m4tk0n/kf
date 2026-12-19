@@ -12,6 +12,11 @@ import shutil
 import hashlib
 from pathlib import Path
 
+try:
+    from numbersp.parsers.presentation import build_presentation
+except ModuleNotFoundError:
+    from parsers.presentation import build_presentation
+
 MAX_BYTES = 1_000_000
 
 CATEGORIES = (
@@ -234,6 +239,9 @@ def build(root: Path, limit: int):
             company TEXT NOT NULL DEFAULT '',
             source_url TEXT NOT NULL DEFAULT '',
             source_data_json TEXT NOT NULL DEFAULT '{}',
+            presentation_status TEXT NOT NULL DEFAULT 'uncertain',
+            presentation_label TEXT NOT NULL DEFAULT 'Nelze spolehlivě určit',
+            presentation_json TEXT NOT NULL DEFAULT '{}',
             fetched_at TEXT NOT NULL DEFAULT '',
             PRIMARY KEY(number, source)
         )
@@ -393,12 +401,17 @@ def build(root: Path, limit: int):
                 source_data = row.get("source_data")
                 if not isinstance(source_data, dict):
                     source_data = {}
+                presentation = build_presentation(
+                    category, company, row.get("source_label"),
+                    row.get("category_source"), source_data,
+                )
                 db.execute("""
                     INSERT INTO source_records(
                         number,source,source_category,source_label,category_source,
-                        company,source_url,source_data_json,fetched_at
+                        company,source_url,source_data_json,presentation_status,
+                        presentation_label,presentation_json,fetched_at
                     )
-                    VALUES(?,?,?,?,?,?,?,?,?)
+                    VALUES(?,?,?,?,?,?,?,?,?,?,?,?)
                     ON CONFLICT(number,source)
                     DO UPDATE SET
                         source_category=excluded.source_category,
@@ -408,6 +421,9 @@ def build(root: Path, limit: int):
                                      ELSE source_records.company END,
                         source_url=excluded.source_url,
                         source_data_json=excluded.source_data_json,
+                        presentation_status=excluded.presentation_status,
+                        presentation_label=excluded.presentation_label,
+                        presentation_json=excluded.presentation_json,
                         fetched_at=excluded.fetched_at
                     WHERE excluded.fetched_at >= source_records.fetched_at
                 """, (
@@ -419,6 +435,9 @@ def build(root: Path, limit: int):
                     company,
                     str(row.get("url") or row.get("source_url") or ""),
                     json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
+                    presentation.get("status", "uncertain"),
+                    presentation.get("label", "Nelze spolehlivě určit"),
+                    json.dumps(presentation, ensure_ascii=False, separators=(",", ":")),
                     str(fetched_at),
                 ))
 
@@ -492,7 +511,8 @@ def build(root: Path, limit: int):
     source_cursor = iter(
         db.execute("""
             SELECT number,source,source_category,source_label,category_source,
-                   company,source_url,source_data_json,fetched_at
+                   company,source_url,source_data_json,presentation_status,
+                   presentation_label,presentation_json,fetched_at
             FROM source_records
             ORDER BY number,source
         """)
@@ -532,9 +552,17 @@ def build(root: Path, limit: int):
                 (
                     _number, source_name, source_category, source_label,
                     category_source, source_company, source_url,
-                    source_data_json, source_fetched_at,
+                    source_data_json, presentation_status, presentation_label,
+                    presentation_json, source_fetched_at,
                 ) = source_record
-                detail = {"category": source_category}
+                detail = {"category": source_category, "status": presentation_status}
+                if presentation_label:
+                    detail["presentation_label"] = presentation_label
+                if presentation_json and presentation_json != "{}":
+                    try:
+                        detail["presentation"] = json.loads(presentation_json)
+                    except json.JSONDecodeError:
+                        detail["presentation"] = {}
                 if source_label:
                     detail["label"] = source_label
                 if category_source:
