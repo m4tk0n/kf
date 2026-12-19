@@ -511,6 +511,7 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
             "url": url,
             "title": parsed["title"],
             "sample": parsed["text"][:400],
+            "source_data": parsed.get("source_data") or {},
             "fetched_at": datetime.now(
                 timezone.utc
             ).isoformat(timespec="seconds"),
@@ -709,6 +710,7 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
             "url": url,
             "title": parsed["title"],
             "sample": parsed["text"][:400],
+            "source_data": parsed.get("source_data") or {},
             "fetched_at": datetime.now(
                 timezone.utc
             ).isoformat(timespec="seconds"),
