@@ -157,10 +157,11 @@ class TellowsParserTests(unittest.TestCase):
                 return {
                     "title": "477100111 volá! 7 Hodnocení",
                     "text": "Profil Tellows",
-                    "company": None,
+                    "company": "Test firma",
                     "category": "unknown",
+                    "source_label": "komerční telefonní číslo",
                     "category_source": "none",
-                    "source_data": {"tellows_comments": []},
+                    "source_data": {"tellows_score": 2},
                 }
 
         parser = URLCheckingParser()
