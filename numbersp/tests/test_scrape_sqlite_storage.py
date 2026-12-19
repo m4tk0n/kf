@@ -42,7 +42,7 @@ class SourceRecordStorageTests(unittest.TestCase):
         save_record(self.db, record)
 
         row = self.db.execute("""
-            SELECT source_category,source_label,category_source,company,source_url,source_data_json,raw_json
+            SELECT source_category,source_label,category_source,company,source_url,source_data_json,raw_json,presentation_status,presentation_label
             FROM source_records WHERE source='tellows' AND number=?
         """, (record["number"],)).fetchone()
         self.assertEqual(row["source_category"], "unknown")
@@ -50,6 +50,8 @@ class SourceRecordStorageTests(unittest.TestCase):
         self.assertEqual(row["category_source"], "test_label")
         self.assertEqual(row["company"], "Test company")
         self.assertEqual(row["source_url"], record["url"])
+        self.assertEqual(row["presentation_status"], "evidence")
+        self.assertEqual(row["presentation_label"], "test source label")
         self.assertEqual(json.loads(row["source_data_json"])["tellows_score"], 2)
         raw = json.loads(row["raw_json"])
         self.assertEqual(raw["source_data"]["tellows_searches"], 17)
