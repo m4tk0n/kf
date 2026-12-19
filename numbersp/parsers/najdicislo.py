@@ -10,7 +10,7 @@ from .base import detail, links
 
 
 VERDICT_RE = re.compile(
-    r"Uživatelé\b.*?nejčastěji\s+označují\s+jako\s+"
+    r"(?:Uživatelé|Návštěvníci)\b.*?nejčastěji\s+označují\s+jako\s+"
     r"(bezpečné|užitečné|důvěryhodné|neutrální|obtěžující|otravné|nebezpečné)",
     re.I | re.S,
 )
