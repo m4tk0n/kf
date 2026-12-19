@@ -6,7 +6,9 @@ from numbersp.scrape_numbers import Fetcher
 
 from numbersp.parsers import get
 from numbersp.parsers.base import extract_company
-from numbersp.parsers.presentation import build_presentation
+from numbersp.parsers.presentation import (
+    build_presentation, update_unknown_streak, UNKNOWN_STREAK_LIMIT,
+)
 
 
 class ParserTests(unittest.TestCase):
@@ -32,6 +34,32 @@ class ParserTests(unittest.TestCase):
         result = build_presentation("unknown", "Česká pošta", None, "none", {})
         self.assertEqual(result["status"], "evidence")
         self.assertEqual(result["label"], "Identifikovaný volající")
+
+    def test_tellows_bookkeeping_without_real_data_is_uncertain(self):
+        result = build_presentation(
+            "unknown", None, None, "none",
+            {
+                "tellows_no_reviews": True,
+                "tellows_comments": [],
+                "tellows_comments_status": "not_extracted_unverified_markup",
+            },
+        )
+        self.assertEqual(result["status"], "uncertain")
+        self.assertFalse(result["has_information"])
+
+    def test_unknown_streak_counts_only_uncertain_and_resets_on_evidence(self):
+        uncertain = build_presentation("unknown", None, None, "none", {})
+        evidence = build_presentation(
+            "unknown", None, None, "none", {"tellows_score": 2}
+        )
+        streak = 0
+        for _ in range(UNKNOWN_STREAK_LIMIT - 1):
+            streak = update_unknown_streak(streak, uncertain)
+        self.assertEqual(streak, UNKNOWN_STREAK_LIMIT - 1)
+        self.assertEqual(update_unknown_streak(streak, evidence), 0)
+        for _ in range(UNKNOWN_STREAK_LIMIT):
+            streak = update_unknown_streak(streak, uncertain)
+        self.assertEqual(streak, UNKNOWN_STREAK_LIMIT)
 
     def test_classified_categories_have_shared_czech_labels(self):
         expected = {
