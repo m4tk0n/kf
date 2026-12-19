@@ -19,8 +19,10 @@ from bs4 import BeautifulSoup
 
 if __package__:
     from .parsers import get as get_parser
+    from .parsers.presentation import build_presentation
 else:
     from parsers import get as get_parser
+    from parsers.presentation import build_presentation
 
 try:
     import phonenumbers
@@ -500,6 +502,11 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
             return None
 
         parsed = parser.parse_detail(html, hint)
+        source_data = parsed.get("source_data") or {}
+        presentation = build_presentation(
+            parsed.get("category"), parsed.get("company"), parsed.get("source_label"),
+            parsed.get("category_source"), source_data,
+        )
 
         record = {
             "number": number,
@@ -512,7 +519,8 @@ def scrape_site(name, cfg, out_dir, max_n, delay):
             "url": url,
             "title": parsed["title"],
             "sample": parsed["text"][:400],
-            "source_data": parsed.get("source_data") or {},
+            "source_data": source_data,
+            "presentation": presentation,
             "fetched_at": datetime.now(
                 timezone.utc
             ).isoformat(timespec="seconds"),
@@ -700,6 +708,11 @@ def lookup_site(name, cfg, out_dir, max_n, delay):
 
         parsed = parser.parse_detail(html)
         _, country = normalize(number)
+        source_data = parsed.get("source_data") or {}
+        presentation = build_presentation(
+            parsed.get("category"), parsed.get("company"), parsed.get("source_label"),
+            parsed.get("category_source"), source_data,
+        )
 
         record = {
             "number": number,
