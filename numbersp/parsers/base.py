@@ -68,7 +68,9 @@ def detail(html, label_selectors=(), hint=None):
     text = soup.get_text("\n", strip=True)
     category = EXPLICIT_LABELS.get(label, "unknown")
     return {"title": title, "text": text, "company": extract_company(text),
-            "category": category, "category_source": "explicit_label" if label else "none"}
+            "category": category, "source_label": label or "",
+            "category_source": "explicit_label" if label else "none",
+            "source_data": {}}
 
 
 def links(html, page_url, num_re, hint_selectors=()):
