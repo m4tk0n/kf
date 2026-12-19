@@ -704,6 +704,10 @@ def pause_source(db, name, until, status, error):
 
 def wait_for_source_resume(db, name, fetcher=None):
     """Cooldown nejvýše 3600 s; každých 120 s aktivně ověří dostupnost webu."""
+    probe_session = fetcher.session if fetcher else requests.Session()
+    if fetcher is None:
+        probe_session.headers.update({"User-Agent": UA, **HEADERS})
+    probe_base = fetcher.base if fetcher else SITES[name]["base"].rstrip("/")
     while True:
         state = retry_locked(
             lambda: db.execute(
@@ -728,7 +732,7 @@ def wait_for_source_resume(db, name, fetcher=None):
         # Test dostupnosti jde přímo přes stejnou HTTP session. Nezapisuje
         # stránku do fronty ani nemění data; při 429/503 respektuje další pauzu.
         try:
-            response = fetcher.session.get(fetcher.base + "/", timeout=20)
+            response = probe_session.get(probe_base + "/", timeout=20)
             code = response.status_code
             if 200 <= code < 400:
                 retry_locked(set_state, db, name, paused_until=0,
@@ -1108,13 +1112,13 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
     cfg = SITES[name]
     parser = get_parser(name)
 
-    # Vytvoříme HTTP session před čekáním, aby šlo i po restartu každých
-    # 120 sekund aktivně ověřovat dostupnost zdroje.
-    fetcher = SiteFetcher(cfg["base"], delay, db, name)
+    # Při obnovení běhu respektujeme uložený cooldown ještě před novým
+    # načtením robots.txt; čekání přesto každých 120 s aktivně testuje web.
     state = db.execute("SELECT * FROM scrape_state WHERE source=?", (name,)).fetchone()
     if state and state["paused_until"] > timestamp():
-        wait_for_source_resume(db, name, fetcher)
+        wait_for_source_resume(db, name)
 
+    fetcher = SiteFetcher(cfg["base"], delay, db, name)
     if fetcher.robots is False:
         msg = f"Robots.txt nelze bezpečně ověřit ({fetcher.robots_status})"
         retry_locked(set_state, db, name, last_error=msg)
