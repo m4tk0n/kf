@@ -8,7 +8,10 @@ import sqlite3
 import time
 from pathlib import Path
 
-from numbersp.parsers.presentation import build_presentation
+try:
+    from numbersp.parsers.presentation import build_presentation
+except ModuleNotFoundError:  # direct execution: python numbersp/build_sqlite.py
+    from parsers.presentation import build_presentation
 
 CATEGORIES = {"scam", "spam", "safe", "neutral", "unknown"}
 BATCH_SIZE = 1000
