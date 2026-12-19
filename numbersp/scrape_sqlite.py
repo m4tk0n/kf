@@ -942,7 +942,8 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
     """Znovu zkontroluje čísla s nejnovějším příspěvkem/komentářem a opraví kategorii."""
     if not LATEST.get(name, ["/"]):
         print(f"[{name}] NEJNOVĚJŠÍ: přeskočeno (zdroj je lookup-only)", flush=True)
-        return {"checked": 0, "new": 0, "same": 0, "changed": 0, "failed": 0, "seen": 0}
+        return {"checked": 0, "new": 0, "same": 0, "changed": 0, "failed": 0, "seen": 0,
+                "unknown_streak": unknown_streak, "unknown_limit_reached": False}
     cfg = SITES[name]
     base = cfg["base"].rstrip("/")
     stats = {"checked": 0, "new": 0, "same": 0, "changed": 0, "failed": 0, "seen": 0,
@@ -1043,7 +1044,8 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
         old_cat, new_cat, number = record.pop("_old_category", None), record["category"], record["number"]
         if is_new:
             stats["new"] += 1
-            print(f"[{name}]   + nové {number} {new_cat}", flush=True)
+            shown = (record.get("presentation") or {}).get("label") if new_cat == "unknown" else new_cat
+            print(f"[{name}]   + nové {number} {shown or new_cat}", flush=True)
         elif old_cat and new_cat != "unknown" and old_cat != new_cat:
             stats["changed"] += 1
             print(f"[{name}]   ~ ZMĚNA {number}: {old_cat} -> {new_cat}", flush=True)
@@ -1052,13 +1054,13 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
         retry_locked(db.execute,
                      "UPDATE scrape_queue SET status='done',finished_at=?,last_error='' "
                      "WHERE source=? AND url=?", (now(), name, url))
+        retry_locked(bump_state, db, name)
         unknown_streak = update_unknown_streak(unknown_streak, record.get("presentation"))
         stats["unknown_streak"] = unknown_streak
         if unknown_streak >= UNKNOWN_STREAK_LIMIT:
             stats["unknown_limit_reached"] = True
             print(f"[{name}] STOP: {UNKNOWN_STREAK_LIMIT} po sobě jdoucích čísel bez použitelných údajů.", flush=True)
             break
-        retry_locked(bump_state, db, name)
         try:
             more = parser.extract_links(html, url, cfg["num_re"])
             retry_locked(add_urls, db, name, [(l, (d[1] if d else None)) for l, d in more.items()])
@@ -1316,8 +1318,10 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                     print(f"[{name}] ZMĚNA KATEGORIE {number}: {old_cat} -> {new_cat}", flush=True)
                 if is_new:
                     new_here += 1
+                    shown = ((record.get("presentation") or {}).get("label")
+                             if record["category"] == "unknown" else record["category"])
                     print(f"[{name} nové {new_here}" + (f"/{target}" if target != float("inf") else "")
-                          + f"] {number} {record['category']}",
+                          + f"] {number} {shown or record['category']}",
                           flush=True)
                     if new_here % 200 == 0:
                         print(f"Celkem v DB: {count_numbers(db)}", flush=True)
