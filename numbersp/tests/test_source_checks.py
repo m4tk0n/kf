@@ -1,4 +1,10 @@
 import unittest
+import sys
+from pathlib import Path
+
+# check_sources.py is a command-line module inside numbersp/ and intentionally
+# uses sibling imports when executed directly. Add that directory for CI imports.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from check_sources import seed_urls
 from scrape_numbers import SITES
