@@ -6,8 +6,8 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from scrape_sqlite import open_db, save_record, refresh_known_urls
-from scrape_numbers import SITES
+from scrape_sqlite import (open_db, save_record, refresh_known_urls,\n                            add_urls, skip_invalid_detail_queue)
+from scrape_numbers import SITES, normalize
 from build_database import build
 
 
@@ -173,6 +173,53 @@ class SourceRecordStorageTests(unittest.TestCase):
         self.assertEqual(migrated["company"], "Old Co")
         self.assertEqual(migrated["source_url"], "https://example.test/number")
         self.assertEqual(json.loads(migrated["source_data_json"]), {"score": 2})
+
+
+    def test_normalize_rejects_repeated_czech_country_prefix(self):
+        self.assertEqual(normalize("+420420734267331"), (None, None))
+        self.assertEqual(normalize("+420420734831415"), (None, None))
+
+    def test_normalize_keeps_possible_czech_e164_number(self):
+        number, country = normalize("+420602123456")
+        self.assertEqual(number, "+420602123456")
+        self.assertEqual(country, "CZ")
+
+    def test_add_urls_rejects_invalid_detail_but_keeps_seed(self):
+        added = add_urls(self.db, "kdovolal", [
+            ("https://kdo-volal.eu/numbers/detail/+420420734267331", None),
+            ("https://kdo-volal.eu/numbers/detail/+420602123456", None),
+            ("https://kdo-volal.eu/", None),
+        ])
+        self.assertEqual(added, 2)
+        urls = {
+            row[0] for row in self.db.execute(
+                "SELECT url FROM scrape_queue WHERE source='kdovolal'"
+            )
+        }
+        self.assertNotIn(
+            "https://kdo-volal.eu/numbers/detail/+420420734267331", urls
+        )
+        self.assertIn("https://kdo-volal.eu/numbers/detail/+420602123456", urls)
+        self.assertIn("https://kdo-volal.eu/", urls)
+
+    def test_existing_invalid_detail_queue_entry_is_quarantined(self):
+        self.db.execute("""
+            INSERT INTO scrape_queue(source,url,status,created_at)
+            VALUES(?,?,?,?)
+        """, (
+            "kdovolal",
+            "https://kdo-volal.eu/numbers/detail/+420420734267331",
+            "pending",
+            "2026-12-19T00:00:00+00:00",
+        ))
+        changed = skip_invalid_detail_queue(self.db, "kdovolal")
+        row = self.db.execute(
+            "SELECT status,last_error FROM scrape_queue WHERE source='kdovolal'"
+        ).fetchone()
+        self.assertEqual(changed, 1)
+        self.assertEqual(row["status"], "skipped")
+        self.assertEqual(row["last_error"], "invalid_phone_number")
+
 
 
 if __name__ == "__main__":
