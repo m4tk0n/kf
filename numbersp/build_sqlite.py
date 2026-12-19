@@ -9,9 +9,9 @@ import time
 from pathlib import Path
 
 try:
-    from numbersp.parsers.presentation import build_presentation
+    from numbersp.parsers.presentation import build_presentation, normalize_category
 except ModuleNotFoundError:  # direct execution: python numbersp/build_sqlite.py
-    from parsers.presentation import build_presentation
+    from parsers.presentation import build_presentation, normalize_category
 
 CATEGORIES = {"scam", "spam", "safe", "neutral", "unknown"}
 BATCH_SIZE = 1000
@@ -165,7 +165,7 @@ def ensure_source_record_columns(db):
                     presentation_status=?, presentation_label=?, presentation_json=?
                 WHERE source=? AND number=?
             """, (
-                record.get("category") or "unknown",
+                normalize_category(record.get("category")),
                 record.get("source_label") or "",
                 record.get("category_source") or "",
                 company, company,
@@ -207,9 +207,8 @@ def import_jsonl(db, path, root):
                 continue
 
             source = str(row.get("source") or source_name)
-            category = row.get("category", row.get("type", "unknown"))
-            if category not in CATEGORIES:
-                category = "unknown"
+            source_category = row.get("category", row.get("type", "unknown"))
+            category = normalize_category(source_category)
             fetched_at = str(row.get("fetched_at") or row.get("updated_at") or "")
             country = str(row.get("country") or "")
             company = str(row.get("company") or row.get("name") or "")
@@ -262,7 +261,7 @@ def import_jsonl(db, path, root):
                     raw_json=excluded.raw_json
                 WHERE excluded.fetched_at >= source_records.fetched_at
             """, (
-                source, number, fetched_at, category,
+                source, number, fetched_at, source_category,
                 str(row.get("source_label") or ""),
                 str(row.get("category_source") or ""),
                 company, str(row.get("url") or row.get("source_url") or ""),
