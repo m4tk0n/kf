@@ -39,6 +39,7 @@ from parsers import get as get_parser
 from parsers.presentation import build_presentation, update_unknown_streak
 
 DEFAULT_DB = "~/numbersp/numbers.db"
+DEFAULT_DELAY = 3.0  # společná prodleva pro každý HTTP požadavek všech zdrojů
 BUSY_TIMEOUT = 60
 CATEGORIES = ("scam", "spam", "safe", "neutral", "unknown")
 
@@ -608,6 +609,7 @@ class SiteFetcher:
         transient_failures = 0
         while True:
             try:
+                time.sleep(self.delay + random.random())
                 response = self.session.get(url, timeout=25)
                 self.robots_status = f"HTTP {response.status_code}"
                 if response.status_code in (500, 502, 504):
@@ -807,6 +809,8 @@ def wait_for_source_resume(db, name, fetcher=None):
         # Test dostupnosti jde přímo přes stejnou HTTP session. Nezapisuje
         # stránku do fronty ani nemění data; při 429/503 respektuje další pauzu.
         try:
+            probe_delay = fetcher.delay if fetcher else DEFAULT_DELAY
+            time.sleep(probe_delay + random.random())
             response = probe_session.get(probe_base + "/", timeout=20)
             code = response.status_code
             if 200 <= code < 400:
@@ -1607,7 +1611,8 @@ def main():
     ap.add_argument("--db", default=DEFAULT_DB)
     ap.add_argument("--max", type=int, default=0,
                     help="Max. počet stažených detailů čísel na zdroj (0 = bez omezení)")
-    ap.add_argument("--delay", type=float, default=3.0)
+    ap.add_argument("--delay", type=float, default=DEFAULT_DELAY,
+                    help="Minimální prodleva před každým HTTP požadavkem každého zdroje (výchozí 3 s)")
     ap.add_argument("--sites", nargs="*", default=list(DEFAULT_SITES))
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--latest-every", type=float, default=60,
