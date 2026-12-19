@@ -46,8 +46,7 @@ class SiteFetcher:
         while True:
             try:
                 if self.delay > 0:
-                    if self.delay > 0:
-            time.sleep(self.delay + random.random())
+                    time.sleep(self.delay + random.random())
                 response = self.session.get(url, timeout=25)
                 self.robots_status = f"HTTP {response.status_code}"
                 if response.status_code in (500, 502, 504):
@@ -111,7 +110,8 @@ class SiteFetcher:
             print("Robots zakazuje přístup:", url, flush=True)
             return None, 0, None, "robots_disallowed"
 
-        time.sleep(self.delay + random.random())
+        if self.delay > 0:
+            time.sleep(self.delay + random.random())
         try:
             response = self.session.get(url, timeout=25)
         except Exception as exc:
