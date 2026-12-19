@@ -23,4 +23,4 @@ jobs:
       - name: Compile scraper and parsers
         run: python -m compileall -q numbersp
       - name: Run parser and database regression tests
-        run: python -m unittest numbersp.test_parsers numbersp.test_database numbersp.tests.test_tellows_parser numbersp.tests.test_scrape_sqlite_storage -v
+        run: python -m unittest numbersp.test_parsers numbersp.test_database numbersp.tests.test_tellows_parser numbersp.tests.test_scrape_sqlite_storage numbersp.tests.test_source_checks -v
