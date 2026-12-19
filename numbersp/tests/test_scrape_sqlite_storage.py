@@ -125,6 +125,8 @@ class SourceRecordStorageTests(unittest.TestCase):
         exported = json.loads(shards[0].read_text(encoding="utf-8").splitlines()[0])
         tellows = exported["source_details"]["tellows"]
         self.assertEqual(tellows["category"], "unknown")
+        self.assertEqual(tellows["status"], "evidence")
+        self.assertTrue(tellows["presentation"]["has_information"])
         self.assertEqual(tellows["label"], "komerční telefonní číslo")
         self.assertEqual(tellows["data"]["tellows_score"], 2)
         self.assertEqual(tellows["data"]["tellows_searches"], 17)
