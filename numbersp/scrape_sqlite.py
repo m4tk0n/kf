@@ -891,10 +891,22 @@ def latest_pass(db, name, fetcher, parser, limit=80):
                     national = national[3:]
                 reports = homepage_reports.get(national, [])
                 source_data = record.setdefault("source_data", {})
-                source_data["tellows_comments"] = reports
-                source_data["tellows_comments_status"] = (
-                    "extracted_homepage_latest" if reports else "no_homepage_report_found"
-                )
+                profile_comments = source_data.get("tellows_comments") or []
+                if hasattr(parser, "merge_comments"):
+                    merged_comments = parser.merge_comments(profile_comments, reports)
+                else:
+                    merged_comments = profile_comments or reports
+                source_data["tellows_comments"] = merged_comments
+                if profile_comments and reports:
+                    source_data["tellows_comments_status"] = "extracted_profile_and_homepage"
+                elif profile_comments:
+                    source_data["tellows_comments_status"] = "extracted_profile_history"
+                elif reports:
+                    source_data["tellows_comments_status"] = "extracted_homepage_latest"
+                else:
+                    source_data["tellows_comments_status"] = (
+                        source_data.get("tellows_comments_status") or "no_comments_found"
+                    )
                 counts = [item.get("review_count") for item in reports
                           if item.get("review_count") is not None]
                 if counts:
