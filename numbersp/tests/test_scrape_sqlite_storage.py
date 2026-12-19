@@ -51,7 +51,7 @@ class SourceRecordStorageTests(unittest.TestCase):
         self.assertEqual(row["company"], "Test company")
         self.assertEqual(row["source_url"], record["url"])
         self.assertEqual(row["presentation_status"], "evidence")
-        self.assertEqual(row["presentation_label"], "test source label")
+        self.assertEqual(row["presentation_label"], "Nelze určit")
         self.assertEqual(json.loads(row["source_data_json"])["tellows_score"], 2)
         raw = json.loads(row["raw_json"])
         self.assertEqual(raw["source_data"]["tellows_searches"], 17)
@@ -127,7 +127,8 @@ class SourceRecordStorageTests(unittest.TestCase):
         self.assertEqual(tellows["category"], "unknown")
         self.assertEqual(tellows["status"], "evidence")
         self.assertTrue(tellows["presentation"]["has_information"])
-        self.assertEqual(tellows["label"], "komerční telefonní číslo")
+        self.assertNotIn("label", tellows)
+        self.assertEqual(tellows["presentation_label"], "Nelze určit")
         self.assertEqual(tellows["data"]["tellows_score"], 2)
         self.assertEqual(tellows["data"]["tellows_searches"], 17)
 
