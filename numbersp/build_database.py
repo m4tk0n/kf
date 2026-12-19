@@ -13,9 +13,9 @@ import hashlib
 from pathlib import Path
 
 try:
-    from numbersp.parsers.presentation import build_presentation
+    from numbersp.parsers.presentation import build_presentation, normalize_category
 except ModuleNotFoundError:
-    from parsers.presentation import build_presentation
+    from parsers.presentation import build_presentation, normalize_category
 
 MAX_BYTES = 1_000_000
 
@@ -329,13 +329,8 @@ def build(root: Path, limit: int):
                 ):
                     continue
 
-                category = row.get(
-                    "category",
-                    "unknown",
-                )
-
-                if category not in CATEGORIES:
-                    category = "unknown"
+                source_category = row.get("category", "unknown")
+                category = normalize_category(source_category)
 
                 source = str(
                     row.get("source") or path.stem
@@ -429,7 +424,7 @@ def build(root: Path, limit: int):
                 """, (
                     number,
                     source,
-                    category,
+                    source_category,
                     str(row.get("source_label") or ""),
                     str(row.get("category_source") or ""),
                     company,
@@ -555,7 +550,7 @@ def build(root: Path, limit: int):
                     source_data_json, presentation_status, presentation_label,
                     presentation_json, source_fetched_at,
                 ) = source_record
-                detail = {"category": source_category, "status": presentation_status}
+                detail = {"category": normalize_category(source_category), "status": presentation_status}
                 if presentation_label:
                     detail["presentation_label"] = presentation_label
                 if presentation_json and presentation_json != "{}":
@@ -563,8 +558,6 @@ def build(root: Path, limit: int):
                         detail["presentation"] = json.loads(presentation_json)
                     except json.JSONDecodeError:
                         detail["presentation"] = {}
-                if source_label:
-                    detail["label"] = source_label
                 if category_source:
                     detail["category_source"] = category_source
                 if source_company:
@@ -595,9 +588,6 @@ def build(root: Path, limit: int):
 
             elif risk == safe and risk:
                 kind = "unknown"
-
-            elif neutral:
-                kind = "neutral"
 
             else:
                 kind = "unknown"
