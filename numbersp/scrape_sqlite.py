@@ -40,7 +40,6 @@ from parsers.presentation import build_presentation, update_unknown_streak
 
 DEFAULT_DB = "~/numbersp/numbers.db"
 BUSY_TIMEOUT = 60
-MAX_SITEMAP_URLS = 50000
 CATEGORIES = ("scam", "spam", "safe", "neutral", "unknown")
 
 
@@ -967,10 +966,15 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
         (base + p, 0) for p in ("/sitemap.xml", "/sitemap_index.xml",
                                 "/sitemap-index.xml", "/wp-sitemap.xml")
     ]
-    seen_maps, found = set(), []
+    # Sitemap nemá pevný limit počtu detailů. URL ukládáme průběžně
+    # v dávkách, aby nonstop běh zvládl i velmi rozsáhlé sitemap soubory
+    # bez hromadění všech nalezených adres v paměti.
+    seen_maps, batch = set(), []
+    found_count = 0
+    added = 0
     rate_limit_hits = 0
 
-    while maps and len(found) < MAX_SITEMAP_URLS:
+    while maps:
         sitemap, depth = maps.pop(0)
         if sitemap in seen_maps:
             continue
@@ -999,20 +1003,24 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
                 continue
             path = unquote(urlparse(url).path)
             if path.endswith(".xml"):
-                if depth < 2:
-                    maps.append((url, depth + 1))
+                # Projdi i vnořené sitemap indexy bez pevného limitu hloubky.
+                # seen_maps zabrání opakovanému načítání a cyklům.
+                maps.append((url, depth + 1))
                 continue
             if re.match(pattern, path):
-                found.append((url, None))
-                if len(found) >= MAX_SITEMAP_URLS:
-                    break
+                batch.append((url, None))
+                found_count += 1
+                if len(batch) >= 500:
+                    added += retry_locked(add_urls, db, name, batch)
+                    batch.clear()
 
-    added = retry_locked(add_urls, db, name, found)
+    if batch:
+        added += retry_locked(add_urls, db, name, batch)
     if cfg.get("wp_api"):
         wp_api_enqueue(db, name, fetcher, cfg)
     looked = retry_locked(enqueue_lookup, db, name)
     print(f"[{name}] Fronta připravena: seed {len(seeds)}, znovu zařazeno URL {refreshed} "
-          f"(seznamy + detaily starší než {max_age_days} dní), sitemap nalezla {len(found)} "
+          f"(seznamy + detaily starší než {max_age_days} dní), sitemap nalezla {found_count} "
           f"detailů (nově {added}), z čísel v DB nově {looked}", flush=True)
     return True
 
