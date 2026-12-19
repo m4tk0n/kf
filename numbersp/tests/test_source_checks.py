@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from check_sources import seed_urls
 from scrape_numbers import SITES
 from parsers import get as get_parser
-from scrape_sqlite import LATEST, latest_pass
+from scrape_sqlite import LATEST
 
 
 class NajdicisloSourceTests(unittest.TestCase):
@@ -29,15 +29,13 @@ class NajdicisloSourceTests(unittest.TestCase):
                          len(set(seed_urls("najdicislo"))))
 
 
-    def test_unconfigured_latest_pass_does_not_consume_detail_limit(self):
-        class UnexpectedFetcher:
-            def get(self, url):
-                raise AssertionError("latest_pass must not fetch an implicit homepage")
-
-        self.assertNotIn("najdicislo", LATEST)
-        result = latest_pass(None, "najdicislo", UnexpectedFetcher(), None, limit=1)
-        self.assertEqual(result["checked"], 0)
-        self.assertEqual(result["seen"], 0)
+    def test_najdicislo_latest_page_is_configured(self):
+        self.assertIn("najdicislo", LATEST)
+        self.assertTrue(LATEST["najdicislo"])
+        self.assertTrue(
+            all(url.startswith(SITES["najdicislo"]["base"])
+                for url in LATEST["najdicislo"])
+        )
 
     def test_parser_keeps_explicit_community_verdict(self):
         parser = get_parser("najdicislo")
