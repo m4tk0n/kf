@@ -6,7 +6,7 @@ from neighbouring-number cards and the new-rating form are never treated as
 existing reviews.
 """
 import re
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urljoin, unquote
 
 from bs4 import BeautifulSoup
 
