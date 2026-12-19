@@ -235,7 +235,7 @@ def _extract_profile_comments(soup, number):
     lines = [line for line in lines if line]
     comments = []
     report_re = re.compile(r"\bhlásil[ao]?\b|\bnapsal[ao]?\b", re.I)
-    number_re = re.compile(r"(?<!\d)\+?" + re.escape(number) + r"(?!\d)")
+    number_re = re.compile(r"(?<!\d)(?:\+?420)?" + re.escape(number) + r"(?!\d)")
     date_re = re.compile(r"^\d{1,2}\.\d{1,2}\.\d{2,4}(?:\s+\d{1,2}:\d{2})?(?:\s+.*)?$")
 
     for index, line in enumerate(lines):
