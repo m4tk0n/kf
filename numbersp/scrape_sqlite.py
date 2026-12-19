@@ -685,7 +685,7 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
 # Stránky, kde web ukazuje čísla s nejnovějším příspěvkem/komentářem (nejnovější první).
 # Chybějící stránka (404) nevadí, přeskočí se. Neověřené položky jsou označeny "?".
 LATEST = {
-    "tellows": [],  # lookup-only: never crawl homepage or related-number cards
+    "tellows": ["/"],  # homepage exposes latest Czech user reports/comments
     "kdovolal_hledam": ["/", "/comments/feed/"],   # úvodní strana + komentáře (? feed)
     "kdomivolal": ["/", "/rss"],                   # "Naposledy komentovaná čísla" + RSS (? obsah)
     "kdovolal": ["/numbers/last", "/numbers/comments"],
@@ -752,13 +752,26 @@ def latest_pass(db, name, fetcher, parser, limit=80):
         print(f"[{name}] NEJNOVĚJŠÍ: {page} -> {len(found)} čísel", flush=True)
         for u in found:
             urls.setdefault(u, None)
+    lookup_hints = {}
+    if cfg.get("lookup_only"):
+        # The Tellows homepage lists both Czech and foreign numbers. This
+        # Czech source imports only Czech numbers; retain a canonical +420 hint
+        # so the regular lookup queue can validate and refresh these URLs.
+        for url in list(urls):
+            number, country = extract_number(url, cfg["num_re"])
+            if number and country == cfg.get("lookup_country"):
+                lookup_hints[url] = number
+            else:
+                urls.pop(url, None)
     urls = list(urls)[:limit]
     stats["seen"] = len(urls)
     if not urls:
         print(f"[{name}] NEJNOVĚJŠÍ: na stránkách nebyla žádná čísla "
               f"(změnil se web nebo regex num_re?)", flush=True)
         return stats
-    retry_locked(add_urls, db, name, [(u, None) for u in urls])
+    retry_locked(add_urls, db, name, [
+        (u, lookup_hints.get(u)) for u in urls
+    ])
     for url in urls:
         html, status, retry, error = fetcher.get(url)
         if status in (429, 503):
@@ -776,6 +789,7 @@ def latest_pass(db, name, fetcher, parser, limit=80):
                     UPDATE scrape_queue
                     SET status='skipped',last_error='tellows_no_reviews',finished_at=?
                     WHERE source=? AND url=?""", (now(), name, url))
+                stats["checked"] += 1
                 continue
             is_new = retry_locked(save_record, db, record)
         except sqlite3.Error:
@@ -853,8 +867,13 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
     # otherwise skipped/no-review pages can make one test run process thousands.
     while new_here < target and (not cfg.get("lookup_only") or details < target):
         if latest_every and time.time() >= next_latest:
-            res = latest_pass(db, name, fetcher, parser, latest_limit)
+            latest_cap = latest_limit
+            if cfg.get("lookup_only") and target != float("inf"):
+                latest_cap = min(latest_cap, max(0, int(target - details)))
+            res = latest_pass(db, name, fetcher, parser, latest_cap)
             new_here += res["new"]
+            if cfg.get("lookup_only"):
+                details += res["checked"]
             latest_total["runs"] += 1
             for k in ("checked", "new", "changed"):
                 latest_total[k] += res[k]
