@@ -34,6 +34,11 @@ CREATE TABLE IF NOT EXISTS source_records (
     source TEXT NOT NULL,
     number TEXT NOT NULL REFERENCES phones(number) ON DELETE CASCADE,
     fetched_at TEXT NOT NULL DEFAULT '',
+    source_category TEXT NOT NULL DEFAULT 'unknown',
+    category_source TEXT NOT NULL DEFAULT '',
+    company TEXT NOT NULL DEFAULT '',
+    source_url TEXT NOT NULL DEFAULT '',
+    source_data_json TEXT NOT NULL DEFAULT '{}',
     raw_json TEXT NOT NULL,
     PRIMARY KEY(source, number)
 ) WITHOUT ROWID;
@@ -96,8 +101,28 @@ def connect(db_path):
     db.execute("PRAGMA cache_size=-64000")
     db.execute("PRAGMA busy_timeout=60000")
     db.executescript(SCHEMA)
+    ensure_source_record_columns(db)
     db.commit()
     return db
+
+
+def ensure_source_record_columns(db):
+    """Migrate older databases while preserving existing source JSON."""
+    existing = {row[1] for row in db.execute("PRAGMA table_info(source_records)")}
+    additions = {
+        "source_category": "TEXT NOT NULL DEFAULT 'unknown'",
+        "category_source": "TEXT NOT NULL DEFAULT ''",
+        "company": "TEXT NOT NULL DEFAULT ''",
+        "source_url": "TEXT NOT NULL DEFAULT ''",
+        "source_data_json": "TEXT NOT NULL DEFAULT '{}'",
+    }
+    for column, declaration in additions.items():
+        if column not in existing:
+            db.execute(f"ALTER TABLE source_records ADD COLUMN {column} {declaration}")
+    db.execute("""
+        CREATE INDEX IF NOT EXISTS idx_source_records_source_category
+        ON source_records(source,source_category,number)
+    """)
 
 
 def import_jsonl(db, path, root):
@@ -137,7 +162,7 @@ def import_jsonl(db, path, root):
                 VALUES(?,?,?,?)
                 ON CONFLICT(number) DO UPDATE SET
                     country=CASE WHEN phones.country='' THEN excluded.country ELSE phones.country END,
-                    company=CASE WHEN phones.company='' THEN excluded.company ELSE phones.company END,
+                    company=CASE WHEN phones.company='' AND excluded.company<>'' THEN excluded.company ELSE phones.company END,
                     updated_at=MAX(phones.updated_at, excluded.updated_at)
             """, (number, country, company, fetched_at))
 
@@ -150,14 +175,32 @@ def import_jsonl(db, path, root):
                 WHERE excluded.fetched_at >= votes.fetched_at
             """, (number, source, category, fetched_at))
 
+            source_data = row.get("source_data")
+            if not isinstance(source_data, dict):
+                source_data = {}
             db.execute("""
-                INSERT INTO source_records(source,number,fetched_at,raw_json)
-                VALUES(?,?,?,?)
+                INSERT INTO source_records(
+                    source,number,fetched_at,source_category,category_source,
+                    company,source_url,source_data_json,raw_json
+                )
+                VALUES(?,?,?,?,?,?,?,?,?)
                 ON CONFLICT(source,number) DO UPDATE SET
                     fetched_at=excluded.fetched_at,
+                    source_category=excluded.source_category,
+                    category_source=excluded.category_source,
+                    company=CASE WHEN excluded.company<>'' THEN excluded.company
+                                 ELSE source_records.company END,
+                    source_url=excluded.source_url,
+                    source_data_json=excluded.source_data_json,
                     raw_json=excluded.raw_json
                 WHERE excluded.fetched_at >= source_records.fetched_at
-            """, (source, number, fetched_at, raw))
+            """, (
+                source, number, fetched_at, category,
+                str(row.get("category_source") or ""),
+                company, str(row.get("url") or row.get("source_url") or ""),
+                json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
+                raw,
+            ))
 
             imported += 1
             batch += 1
