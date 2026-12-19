@@ -89,7 +89,7 @@ class SourceRecordStorageTests(unittest.TestCase):
             "fetched_at": "2026-12-19T00:00:00+00:00",
         }
         (source_dir / "observations-00001.jsonl").write_text(
-            json.dumps(observation, ensure_ascii=False) + "\\n",
+            json.dumps(observation, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
 
