@@ -848,6 +848,50 @@ def latest_urls(name, html, page_url):
     return list(out)
 
 
+def preserve_tellows_history(db, record, parser):
+    """Keep Tellows comments already captured from the homepage when a profile refresh has none."""
+    if record.get("source") != "tellows":
+        return
+    row = db.execute(
+        "SELECT source_data_json FROM source_records WHERE source=? AND number=?",
+        ("tellows", record["number"]),
+    ).fetchone()
+    if not row:
+        return
+    try:
+        previous = json.loads(row["source_data_json"] or "{}")
+    except (TypeError, ValueError):
+        previous = {}
+    previous_comments = previous.get("tellows_comments") or []
+    if not previous_comments:
+        return
+
+    source_data = record.setdefault("source_data", {})
+    current_comments = source_data.get("tellows_comments") or []
+    if hasattr(parser, "merge_comments"):
+        source_data["tellows_comments"] = parser.merge_comments(
+            current_comments, previous_comments
+        )
+    else:
+        source_data["tellows_comments"] = current_comments or previous_comments
+
+    # A profile refresh must not erase the review count or extraction status
+    # already obtained from a verified homepage review card.
+    previous_count = previous.get("tellows_review_count")
+    current_count = source_data.get("tellows_review_count")
+    counts = [value for value in (previous_count, current_count)
+              if isinstance(value, int) and value >= 0]
+    if counts:
+        source_data["tellows_review_count"] = max(counts)
+
+    if not current_comments:
+        previous_status = previous.get("tellows_comments_status")
+        if previous_status and str(previous_status).startswith("extracted"):
+            source_data["tellows_comments_status"] = previous_status
+        else:
+            source_data["tellows_comments_status"] = "extracted_previous_snapshot"
+
+
 def build_record(name, cfg, parser, url, html, hint=None):
     number, country = extract_number(url, cfg["num_re"])
     if not number:
@@ -1211,6 +1255,8 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                     "source_data": parsed.get("source_data") or {},
                     "fetched_at": now(),
                 }
+                if name == "tellows":
+                    preserve_tellows_history(db, record, parser)
                 is_new = retry_locked(save_record, db, record)
                 old_cat, new_cat = record.pop("_old_category", None), record["category"]
                 if old_cat and new_cat != "unknown" and old_cat != new_cat:
