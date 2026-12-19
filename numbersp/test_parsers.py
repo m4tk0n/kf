@@ -157,7 +157,7 @@ class ParserTests(unittest.TestCase):
         </body></html>"""
         result = get("najdicislo").parse_detail(html)
         self.assertEqual(result["category"], "scam")
-        self.assertEqual(result["category_source"], "community_summary")
+        self.assertEqual(result["category_source"], "community_summary_verdict")
 
     def test_najdicislo_neutral_summary(self):
         html = """
