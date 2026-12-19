@@ -115,7 +115,7 @@ def _extract_reviews_for_current_number(soup, number):
         return None
     for node in soup.find_all(string=REVIEW_FOR_NUMBER_RE):
         match = REVIEW_FOR_NUMBER_RE.match(_clean(str(node)))
-        if match and re.sub(r"\\D", "", match.group(2)) == number:
+        if match and re.sub(r"\D", "", match.group(2)) == number:
             return _integer(match.group(1))
     for node in soup.find_all(string=REVIEW_COUNT_RE):
         # Only trust the nearest explicit number-card container. Never inspect
@@ -143,12 +143,12 @@ def _report_from_anchor(anchor, number):
     for _ in range(8):
         if node is None:
             break
-        text = node.get_text("\\n", strip=True)
+        text = node.get_text("\n", strip=True)
         lines = [_clean(line) for line in text.splitlines() if _clean(line)]
-        has_report = any(re.search(r"\\bhlásil[ao]?\\b|\\bbylo přiděleno\\b", line, re.I) for line in lines)
+        has_report = any(re.search(r"\bhlásil[ao]?\b|\bbylo přiděleno\b", line, re.I) for line in lines)
         has_count = any(
             (m := REVIEW_FOR_NUMBER_RE.match(line))
-            and re.sub(r"\\D", "", m.group(2)) == number
+            and re.sub(r"\D", "", m.group(2)) == number
             for line in lines
         )
         has_date = any(REPORT_DATE_RE.match(line) for line in lines)
@@ -161,27 +161,27 @@ def _report_from_anchor(anchor, number):
 
     lines = candidates[0]
     report_line = next((line for line in lines if re.search(
-        r"\\bhlásil[ao]?\\b|\\bbylo přiděleno\\b", line, re.I)), "")
+        r"\bhlásil[ao]?\b|\bbylo přiděleno\b", line, re.I)), "")
     date_index = next((i for i, line in enumerate(lines) if REPORT_DATE_RE.match(line)), None)
     if not report_line or date_index is None:
         return None
 
     author = company = call_type = ""
     match = re.search(
-        r"^(.+?)\\s+hlásil[ao]?\\s+(.+?)\\s+s číslem\\s+.*?\\s+ jako\\s+(.+?)\\s*$",
+        r"^(.+?)\s+hlásil[ao]?\s+(.+?)\s+s číslem\s+.*?\s+ jako\s+(.+?)\s*$",
         report_line, re.I,
     )
     if match:
         author, company, call_type = (_clean(value) for value in match.groups())
     else:
-        match = re.search(r"^Číslo\\s+.*?\\s+bylo přiděleno\\s+(.+?)\\s*$", report_line, re.I)
+        match = re.search(r"^Číslo\s+.*?\s+bylo přiděleno\s+(.+?)\s*$", report_line, re.I)
         if match:
             company = _clean(match.group(1))
 
     count = None
     for line in lines:
         match = REVIEW_FOR_NUMBER_RE.match(line)
-        if match and re.sub(r"\\D", "", match.group(2)) == number:
+        if match and re.sub(r"\D", "", match.group(2)) == number:
             count = _integer(match.group(1))
             break
 
@@ -189,7 +189,7 @@ def _report_from_anchor(anchor, number):
     for line in lines[date_index + 1:]:
         if REVIEW_FOR_NUMBER_RE.match(line) or REVIEW_COUNT_RE.match(line):
             break
-        if not re.search(r"^(?:Tvé číslo|Majitel a adresa|Hodnocení|Input|Select)\\b", line, re.I):
+        if not re.search(r"^(?:Tvé číslo|Majitel a adresa|Hodnocení|Input|Select)\b", line, re.I):
             comment_lines.append(line)
 
     comment = _clean(" ".join(comment_lines))
@@ -209,10 +209,10 @@ def extract_latest_reports(html, page_url=None):
     reports = {}
     for anchor in soup.find_all("a", href=True):
         url = urlparse(urljoin(page_url or "https://www.tellows.cz/", anchor["href"]))
-        match = re.match(r"^/num/(\\+?\\d{6,16})/?$", url.path)
+        match = re.match(r"^/num/(\+?\d{6,16})/?$", url.path)
         if not match:
             continue
-        number = re.sub(r"\\D", "", match.group(1))
+        number = re.sub(r"\D", "", match.group(1))
         report = _report_from_anchor(anchor, number)
         if not report:
             continue
