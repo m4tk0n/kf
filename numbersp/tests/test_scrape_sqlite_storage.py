@@ -267,7 +267,7 @@ class SourceRecordStorageTests(unittest.TestCase):
             changed = skip_invalid_detail_queue(self.db, "kdovolal")
 
         self.assertEqual(changed, 1)
-        self.assertIn("Kontrola fronty: 503 čekajících URL.", output.getvalue())
+        self.assertIn("Kontrola fronty: 503 čekajících URL, zpracování po jedné.", output.getvalue())
         self.assertIn("Kontrola fronty: 1/503", output.getvalue())
         self.assertIn("Kontrola fronty: 503/503", output.getvalue())
         statuses = dict(self.db.execute(
