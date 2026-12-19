@@ -40,10 +40,13 @@ UA = (
     "AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
 )
 
+# Jednotne HTTP hlavicky pro vsechny zdroje a oba scrapery.
 HEADERS = {
+    "User-Agent": UA,
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "cs-CZ,cs;q=0.9,en;q=0.7",
     "Upgrade-Insecure-Requests": "1",
+    "Cache-Control": "no-cache",
 }
 
 SITES = {
@@ -190,16 +193,13 @@ class Fetcher:
 
         if cffi_requests:
             self.session = cffi_requests.Session(
-                impersonate="chrome"
+                impersonate="chrome131"
             )
             self.session.headers.update(HEADERS)
             self.engine = "curl_cffi"
         else:
             self.session = requests.Session()
-            self.session.headers.update({
-                "User-Agent": UA,
-                **HEADERS,
-            })
+            self.session.headers.update(HEADERS)
             self.engine = "requests"
 
         progress(f"Připojuji se na {base}")
