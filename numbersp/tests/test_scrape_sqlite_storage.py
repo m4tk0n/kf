@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from scrape_sqlite import (open_db, save_record, refresh_known_urls,\n                            add_urls, skip_invalid_detail_queue)
+from scrape_sqlite import open_db, save_record, refresh_known_urls, add_urls, skip_invalid_detail_queue
 from scrape_numbers import SITES, normalize
 from build_database import build
 
