@@ -31,8 +31,10 @@ def _clean_label(value):
 
 
 def _has_value(value):
-    if value is None or isinstance(value, bool):
+    if value is None:
         return False
+    if isinstance(value, bool):
+        return value
     if isinstance(value, str):
         return bool(_clean_label(value))
     if isinstance(value, (dict, list, tuple, set)):
