@@ -1,4 +1,9 @@
 import unittest
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scrape_sqlite import build_record
 
 from numbersp.parsers.tellows import extract_latest_reports, merge_comments, parse_detail
 
@@ -141,6 +146,34 @@ class TellowsParserTests(unittest.TestCase):
         self.assertEqual(data["tellows_comments"], [])
         self.assertEqual(data["tellows_comments_status"], "not_extracted_unverified_markup")
         self.assertNotIn("skip", parsed)
+
+
+    def test_build_record_passes_profile_url_to_tellows_parser(self):
+        class URLCheckingParser:
+            received_hint = None
+
+            def parse_detail(self, html, hint=None):
+                self.received_hint = hint
+                return {
+                    "title": "477100111 volá! 7 Hodnocení",
+                    "text": "Profil Tellows",
+                    "company": None,
+                    "category": "unknown",
+                    "category_source": "none",
+                    "source_data": {"tellows_comments": []},
+                }
+
+        parser = URLCheckingParser()
+        url = "https://www.tellows.cz/num/477100111"
+        record = build_record(
+            "tellows",
+            {"num_re": r"^/num/(\+?\d{6,16})/?$"},
+            parser,
+            url,
+            "<html><title>477100111 volá! 7 Hodnocení</title></html>",
+        )
+        self.assertEqual(parser.received_hint, url)
+        self.assertEqual(record["number"], "+420477100111")
 
 
 if __name__ == "__main__":
