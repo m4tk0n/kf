@@ -118,9 +118,46 @@ def ensure_source_record_columns(db):
         "source_url": "TEXT NOT NULL DEFAULT ''",
         "source_data_json": "TEXT NOT NULL DEFAULT '{}'",
     }
+    added_columns = []
     for column, declaration in additions.items():
         if column not in existing:
             db.execute(f"ALTER TABLE source_records ADD COLUMN {column} {declaration}")
+            added_columns.append(column)
+
+    # Preserve and index metadata already present in legacy raw_json snapshots.
+    if added_columns:
+        for source, number, raw_json in db.execute(
+            "SELECT source,number,raw_json FROM source_records"
+        ).fetchall():
+            try:
+                record = json.loads(raw_json)
+            except (TypeError, json.JSONDecodeError):
+                continue
+            if not isinstance(record, dict):
+                continue
+            source_data = record.get("source_data")
+            if not isinstance(source_data, dict):
+                source_data = {}
+            company = str(record.get("company") or "")
+            db.execute("""
+                UPDATE source_records SET
+                    source_category=?,
+                    source_label=?,
+                    category_source=?,
+                    company=CASE WHEN ?<>'' THEN ? ELSE company END,
+                    source_url=?,
+                    source_data_json=?
+                WHERE source=? AND number=?
+            """, (
+                record.get("category") or "unknown",
+                record.get("source_label") or "",
+                record.get("category_source") or "",
+                company, company,
+                record.get("url") or record.get("source_url") or "",
+                json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
+                source, number,
+            ))
+
     db.execute("""
         CREATE INDEX IF NOT EXISTS idx_source_records_source_category
         ON source_records(source,source_category,number)
