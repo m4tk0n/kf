@@ -6,9 +6,47 @@ from numbersp.scrape_numbers import Fetcher
 
 from numbersp.parsers import get
 from numbersp.parsers.base import extract_company
+from numbersp.parsers.presentation import build_presentation
 
 
 class ParserTests(unittest.TestCase):
+    def test_unknown_category_with_source_evidence_is_not_presented_as_unknown(self):
+        result = build_presentation(
+            "unknown", "Vodafone Czech Republic a.s.", "komerční telefonní číslo",
+            "none", {"tellows_score": 2, "tellows_searches": 3073},
+        )
+        self.assertEqual(result["status"], "evidence")
+        self.assertEqual(result["label"], "komerční telefonní číslo")
+        self.assertTrue(result["has_information"])
+        self.assertEqual(result["category"], "unknown")
+        self.assertEqual(result["company"], "Vodafone Czech Republic a.s.")
+
+    def test_generic_unknown_label_without_evidence_becomes_uncertain(self):
+        result = build_presentation("unknown", None, "neznámé", "none", {})
+        self.assertEqual(result["status"], "uncertain")
+        self.assertEqual(result["label"], "Nelze spolehlivě určit")
+        self.assertFalse(result["has_information"])
+        self.assertIsNone(result["source_label"])
+
+    def test_company_alone_is_useful_information(self):
+        result = build_presentation("unknown", "Česká pošta", None, "none", {})
+        self.assertEqual(result["status"], "evidence")
+        self.assertEqual(result["label"], "Identifikovaný volající")
+
+    def test_classified_categories_have_shared_czech_labels(self):
+        expected = {
+            "scam": "Podvodné číslo",
+            "spam": "Obtěžující číslo",
+            "safe": "Bezpečné číslo",
+            "neutral": "Neutrální číslo",
+        }
+        for category, label in expected.items():
+            with self.subTest(category=category):
+                result = build_presentation(category)
+                self.assertEqual(result["status"], "classified")
+                self.assertEqual(result["label"], label)
+
+
     def test_kdomivolal_explicit_rating(self):
         html = """
         <html><title>702219536</title><body>
