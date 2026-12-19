@@ -39,9 +39,9 @@ jobs:
 
       - run: pip install requests beautifulsoup4 phonenumbers openpyxl curl_cffi
       - name: Syntax check
-        run: python -m py_compile numbersp/scrape_numbers.py numbersp/ctu_download.py numbersp/build_database.py numbersp/parsers/*.py
+        run: python -m py_compile numbersp/scrape_numbers.py numbersp/scrape_sqlite.py numbersp/build_sqlite.py numbersp/ctu_download.py numbersp/build_database.py numbersp/parsers/*.py
       - name: Run parser and database regression tests
-        run: python -m unittest numbersp.test_parsers numbersp.test_database -v
+        run: python -m unittest numbersp.test_parsers numbersp.test_database numbersp.tests.test_tellows_parser numbersp.tests.test_scrape_sqlite_storage -v
 
       - name: ČTÚ rozsahy
         run: |
