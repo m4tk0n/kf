@@ -195,7 +195,6 @@ def parse_detail(html, hint=None):
         "category": "unknown",
         "category_source": "none",
         "source_data": source_data,
-        "skip": no_reviews,
     }
 
 
