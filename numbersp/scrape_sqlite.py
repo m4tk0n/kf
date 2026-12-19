@@ -363,15 +363,14 @@ def refresh_known_urls(db, source, pattern, max_age_days=7):
         number = extract_number(row["url"], pattern)[0]
         finished = row["finished_at"] or ""
         old_enough = not finished or finished <= cutoff
-        # Tellows no-review pages are deliberately not stored as source_records.
-        # Keep their queue row and retry it only after max_age_days, instead of
-        # selecting the same first phones again on every invocation.
+        # Older versions skipped Tellows pages without reviews. Requeue those
+        # rows immediately once so their available metadata is persisted too.
         retry_empty_tellows = (
             source == "tellows"
             and row["status"] == "skipped"
             and row["last_error"] == "tellows_no_reviews"
         )
-        if old_enough and (row["status"] == "done" or retry_empty_tellows):
+        if retry_empty_tellows or (old_enough and row["status"] == "done"):
             ids.append(row["id"])
 
     refreshed = 0
