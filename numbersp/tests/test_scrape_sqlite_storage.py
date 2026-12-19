@@ -23,6 +23,7 @@ class SourceRecordStorageTests(unittest.TestCase):
             "country": "CZ",
             "company": "Test company",
             "category": category,
+            "source_label": "test source label",
             "category_source": "test_label",
             "source": "tellows",
             "url": "https://www.tellows.cz/num/123456789",
@@ -37,10 +38,11 @@ class SourceRecordStorageTests(unittest.TestCase):
         save_record(self.db, record)
 
         row = self.db.execute("""
-            SELECT source_category,category_source,company,source_url,source_data_json,raw_json
+            SELECT source_category,source_label,category_source,company,source_url,source_data_json,raw_json
             FROM source_records WHERE source='tellows' AND number=?
         """, (record["number"],)).fetchone()
         self.assertEqual(row["source_category"], "unknown")
+        self.assertEqual(row["source_label"], "test source label")
         self.assertEqual(row["category_source"], "test_label")
         self.assertEqual(row["company"], "Test company")
         self.assertEqual(row["source_url"], record["url"])
@@ -93,7 +95,7 @@ class SourceRecordStorageTests(unittest.TestCase):
         self.db = open_db(old_path)
         columns = {row["name"] for row in self.db.execute("PRAGMA table_info(source_records)")}
         self.assertTrue({
-            "source_category", "category_source", "company",
+            "source_category", "source_label", "category_source", "company",
             "source_url", "source_data_json"
         }.issubset(columns))
         raw = self.db.execute(
