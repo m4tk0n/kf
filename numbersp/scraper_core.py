@@ -478,12 +478,11 @@ def add_urls(db, source, items):
 
 
 def skip_invalid_detail_queue(db, source):
-    """Quarantine malformed detail URLs without loading the entire queue into memory.
+    """Check pending URLs strictly one row at a time.
 
     Seed and listing URLs are retained. Invalid detail URLs are marked skipped
-    with an explicit reason; their history is not deleted. Rows are scanned in
-    indexed primary-key batches so a large persistent queue cannot make startup
-    appear frozen before the scraper prints another status line.
+    with an explicit reason; their history is not deleted. Only one queue row
+    is fetched into memory per iteration, regardless of queue size.
     """
     pattern = SITES.get(source, {}).get("num_re")
     if not pattern:
@@ -494,42 +493,38 @@ def skip_invalid_detail_queue(db, source):
         (source,),
     ).fetchone()[0]
     if total:
-        print(f"[{source}] Kontrola fronty: {total} čekajících URL.", flush=True)
+        print(f"[{source}] Kontrola fronty: {total} čekajících URL, zpracování po jedné.",
+              flush=True)
 
     last_id = 0
     processed = 0
     changed = 0
     while True:
-        rows = db.execute(
+        row = db.execute(
             """SELECT id,url FROM scrape_queue
                WHERE source=? AND status='pending' AND id>?
-               ORDER BY id LIMIT 500""",
+               ORDER BY id LIMIT 1""",
             (source, last_id),
-        ).fetchall()
-        if not rows:
+        ).fetchone()
+        if row is None:
             break
 
-        invalid_ids = []
-        for row in rows:
-            last_id = row["id"]
-            match = re.match(pattern, unquote(urlparse(row["url"]).path))
-            if match and not normalize(match.group(1))[0]:
-                invalid_ids.append(row["id"])
-
-        if invalid_ids:
-            marks = ",".join("?" * len(invalid_ids))
+        last_id = row["id"]
+        match = re.match(pattern, unquote(urlparse(row["url"]).path))
+        if match and not normalize(match.group(1))[0]:
             with write_tx(db):
                 cur = db.execute(
-                    f"UPDATE scrape_queue SET status='skipped',last_error='invalid_phone_number',"
-                    f"finished_at=? WHERE source=? AND status='pending' AND id IN ({marks})",
-                    [now(), source] + invalid_ids,
+                    """UPDATE scrape_queue
+                       SET status='skipped',last_error='invalid_phone_number',finished_at=?
+                       WHERE id=? AND source=? AND status='pending'""",
+                    (now(), row["id"], source),
                 )
                 changed += cur.rowcount
 
-        processed += len(rows)
-        if processed % 500 == 0 or processed >= total:
-            print(f"[{source}] Kontrola fronty: {processed}/{total}, "
-                  f"neplatných vyřazeno {changed}.", flush=True)
+        processed += 1
+        print(f"[{source}] Kontrola fronty: {processed}/{total}, "
+              f"neplatných vyřazeno {changed}.", end="\\r" if processed < total else "\\n",
+              flush=True)
 
     return changed
 
