@@ -209,7 +209,7 @@ def extract_latest_reports(html, page_url=None):
     reports = {}
     for anchor in soup.find_all("a", href=True):
         url = urlparse(urljoin(page_url or "https://www.tellows.cz/", anchor["href"]))
-        match = re.match(r"^/num/(\+?\d{6,16})/?$", url.path)
+        match = re.match(r"^/num/(\+?\d{6,16})/?$", unquote(url.path))
         if not match:
             continue
         number = re.sub(r"\D", "", match.group(1))
