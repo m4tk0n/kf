@@ -1764,7 +1764,8 @@ def main():
                 if fetcher.robots is False:
                     print(f"{name}: robots.txt nelze ověřit - přeskočeno", flush=True)
                     continue
-                latest_pass(db, name, fetcher, get_parser(name), args.latest_limit)
+                latest_pass(db, name, fetcher, get_parser(name), args.latest_limit,
+                            selected_categories=selected_categories)
                 retry_locked(update_source, db, name)
             print("\nCelkem v DB:", count_numbers(db))
             return
