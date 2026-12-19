@@ -15,6 +15,8 @@ SCORE_RE = re.compile(r"\bscore\s*[:=]?\s*([1-9])\b", re.I)
 SCORE_IMAGE_RE = re.compile(r"(?:^|[/_-])s([1-9])(?:\.[a-z0-9]+)?$", re.I)
 SEARCHES_RE = re.compile(r"\b(?:vyhledávání|vyhledavani|suchen|searches)\s*:\s*([\d\s.,]+)", re.I)
 REVIEW_COUNT_RE = re.compile(r"^\s*(\d[\d\s.]*)\s+(?:hodnocení|hodnoceni|bewertungen|ratings?)\s*$", re.I)
+REVIEW_FOR_NUMBER_RE = re.compile(r"^\s*(\d[\d\s.]*)\s+(?:hodnocení|hodnoceni)\s+pro\s+(\+?\d{6,16})\b", re.I)
+REPORT_DATE_RE = re.compile(r"^\d{1,2}\.\d{1,2}\.\d{2,4}(?:\s+\d{1,2}:\d{2})?(?:\s+.*)?$")
 LABEL_RE = re.compile(
     r"^\s*(posouzení|posouzeni|aktivita|vyhledávání|vyhledavani|město|mesto|"
     r"firma|společnost|název)\s*:\s*(.*?)\s*$",
@@ -128,6 +130,96 @@ def _extract_reviews_for_current_number(soup, number):
                 return _integer(match.group(1))
     return None
 
+
+
+def _report_from_anchor(anchor, number):
+    """Extract one homepage report only from the smallest DOM block tied to its number."""
+    node = anchor
+    candidates = []
+    for _ in range(8):
+        if node is None:
+            break
+        text = node.get_text("\\n", strip=True)
+        lines = [_clean(line) for line in text.splitlines() if _clean(line)]
+        has_report = any(re.search(r"\\bhlásil[ao]?\\b|\\bbylo přiděleno\\b", line, re.I) for line in lines)
+        has_count = any(
+            (m := REVIEW_FOR_NUMBER_RE.match(line))
+            and re.sub(r"\\D", "", m.group(2)) == number
+            for line in lines
+        )
+        has_date = any(REPORT_DATE_RE.match(line) for line in lines)
+        if has_report and has_date and has_count:
+            candidates.append(lines)
+            break
+        node = node.parent
+    if not candidates:
+        return None
+
+    lines = candidates[0]
+    report_line = next((line for line in lines if re.search(
+        r"\\bhlásil[ao]?\\b|\\bbylo přiděleno\\b", line, re.I)), "")
+    date_index = next((i for i, line in enumerate(lines) if REPORT_DATE_RE.match(line)), None)
+    if not report_line or date_index is None:
+        return None
+
+    author = company = call_type = ""
+    match = re.search(
+        r"^(.+?)\\s+hlásil[ao]?\\s+(.+?)\\s+s číslem\\s+.*?\\s+ jako\\s+(.+?)\\s*$",
+        report_line, re.I,
+    )
+    if match:
+        author, company, call_type = (_clean(value) for value in match.groups())
+    else:
+        match = re.search(r"^Číslo\\s+.*?\\s+bylo přiděleno\\s+(.+?)\\s*$", report_line, re.I)
+        if match:
+            company = _clean(match.group(1))
+
+    count = None
+    for line in lines:
+        match = REVIEW_FOR_NUMBER_RE.match(line)
+        if match and re.sub(r"\\D", "", match.group(2)) == number:
+            count = _integer(match.group(1))
+            break
+
+    comment_lines = []
+    for line in lines[date_index + 1:]:
+        if REVIEW_FOR_NUMBER_RE.match(line) or REVIEW_COUNT_RE.match(line):
+            break
+        if not re.search(r"^(?:Tvé číslo|Majitel a adresa|Hodnocení|Input|Select)\\b", line, re.I):
+            comment_lines.append(line)
+
+    comment = _clean(" ".join(comment_lines))
+    return {
+        "author": author or None,
+        "company": company or None,
+        "call_type": call_type or None,
+        "date": lines[date_index],
+        "text": comment or None,
+        "review_count": count,
+    }
+
+
+def extract_latest_reports(html, page_url=None):
+    """Read Tellows' homepage report cards; map comments to their exact phone number."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    reports = {}
+    for anchor in soup.find_all("a", href=True):
+        url = urlparse(urljoin(page_url or "https://www.tellows.cz/", anchor["href"]))
+        match = re.match(r"^/num/(\\+?\\d{6,16})/?$", url.path)
+        if not match:
+            continue
+        number = re.sub(r"\\D", "", match.group(1))
+        report = _report_from_anchor(anchor, number)
+        if not report:
+            continue
+        bucket = reports.setdefault(number, [])
+        # The homepage may repeat the same report in multiple sections.
+        if not any(
+            old.get("date") == report.get("date") and old.get("text") == report.get("text")
+            for old in bucket
+        ):
+            bucket.append(report)
+    return reports
 
 def parse_detail(html, hint=None):
     soup = BeautifulSoup(html or "", "html.parser")
