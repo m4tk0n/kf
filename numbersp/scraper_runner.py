@@ -122,6 +122,13 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             break
 
         url, hint = item["url"], item["hint"]
+        # Visible heartbeat before every network operation: a quiet terminal
+        # must never look like a dead process while a request is in flight.
+        print(
+            f"[{name}] STAHUJI FRONTU: položka {item['id']}, "
+            f"pokus {item['attempts'] + 1}, stránka {pages + 1}: {url}",
+            flush=True,
+        )
         html, status, retry, error = fetcher.get(url)
 
         if status in (429, 503):
