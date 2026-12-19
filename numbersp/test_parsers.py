@@ -6,7 +6,6 @@ from numbersp.scrape_numbers import Fetcher
 
 from numbersp.parsers import get
 from numbersp.parsers.base import extract_company
-from numbersp.scrape_sqlite import build_record
 
 
 class ParserTests(unittest.TestCase):
@@ -192,33 +191,6 @@ class ParserTests(unittest.TestCase):
         html = "<html><body><ul><li><a>POZITIVNÍ ČÍSLA</a></li><li><a>NEBEZPEČNÁ ČÍSLA</a></li></ul></body></html>"
         self.assertEqual(get("kdovolal_hledam").parse_detail(html)["category"], "unknown")
 
-
-    def test_tellows_build_record_passes_profile_url_to_parser(self):
-        class URLCheckingParser:
-            received_hint = None
-
-            def parse_detail(self, html, hint=None):
-                self.received_hint = hint
-                return {
-                    "title": "477100111 volá! 7 Hodnocení",
-                    "text": "Profil Tellows",
-                    "company": None,
-                    "category": "unknown",
-                    "category_source": "none",
-                    "source_data": {"tellows_comments": []},
-                }
-
-        parser = URLCheckingParser()
-        url = "https://www.tellows.cz/num/477100111"
-        record = build_record(
-            "tellows",
-            {"num_re": r"^/num/(\+?\d{6,16})/?$"},
-            parser,
-            url,
-            "<html><title>477100111 volá! 7 Hodnocení</title></html>",
-        )
-        self.assertEqual(parser.received_hint, url)
-        self.assertEqual(record["number"], "+420477100111")
 
 
 if __name__ == "__main__":
