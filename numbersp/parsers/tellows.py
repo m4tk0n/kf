@@ -168,7 +168,7 @@ def _report_from_anchor(anchor, number):
 
     author = company = call_type = ""
     match = re.search(
-        r"^(.+?)\s+hlásil[ao]?\s+(.+?)\s+s číslem\s+.*?\s+ jako\s+(.+?)\s*$",
+        r"^(.+?)\s+hlásil[ao]?\s+(.+?)\s+s číslem\s+.*?\s+jako\s+(.+?)\s*$",
         report_line, re.I,
     )
     if match:
