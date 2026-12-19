@@ -155,6 +155,7 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
         if sitemap in seen_maps:
             continue
         seen_maps.add(sitemap)
+        print(f"[{name}] PROHLEDÁVÁM SITEMAP: {sitemap}", flush=True)
 
         while True:
             text, status, retry, error = fetcher.get(sitemap)
