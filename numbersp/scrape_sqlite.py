@@ -183,6 +183,11 @@ ON scrape_queue(source,status,id);
 CREATE INDEX IF NOT EXISTS idx_queue_pick
 ON scrape_queue(source,status,attempts,id);
 
+CREATE TABLE IF NOT EXISTS source_cursor (
+    source TEXT PRIMARY KEY,
+    value TEXT NOT NULL DEFAULT ''
+) WITHOUT ROWID;
+
 CREATE TABLE IF NOT EXISTS scrape_state (
     source TEXT PRIMARY KEY,
     paused_until REAL NOT NULL DEFAULT 0,
@@ -778,6 +783,75 @@ def wait_for_source_resume(db, name, fetcher=None):
                   "cooldown pokračuje.", flush=True)
 
 
+WP_API_PAGES_PER_CALL = 60      # 60 stran x 100 = až 6000 URL na jedno volání
+
+
+def wp_api_enqueue(db, name, fetcher, cfg, max_pages=WP_API_PAGES_PER_CALL):
+    """Postupně doplňuje frontu z WordPress REST API (řazeno podle ID vzestupně,
+    takže čísla stránek zůstávají stabilní i když web přidává nové příspěvky).
+    Kurzor (příští stránka) je uložen v tabulce source_cursor. Vrací True, pokud
+    do fronty přibyly URL nebo ještě nejsou projité všechny stránky."""
+    api = cfg.get("wp_api")
+    if not api:
+        return False
+    base = cfg["base"].rstrip("/")
+    pattern = cfg["num_re"]
+    row = retry_locked(lambda: db.execute(
+        "SELECT value FROM source_cursor WHERE source=?", (name,)).fetchone())
+    page = int(row[0]) if row and str(row[0]).isdigit() and int(row[0]) > 0 else 1
+
+    def save_cursor(value):
+        with write_tx(db):
+            db.execute("INSERT INTO source_cursor(source,value) VALUES(?,?) "
+                       "ON CONFLICT(source) DO UPDATE SET value=excluded.value",
+                       (name, str(value)))
+
+    added_total, scanned, at_end, rate_hits = 0, 0, False, 0
+    while scanned < max_pages:
+        url = (f"{base}{api}?per_page=100&orderby=id&order=asc&_fields=link&page={page}")
+        text, status, retry, error = fetcher.get(url)
+        if status in (429, 503):
+            rate_hits += 1
+            wait = retry_delay(retry, rate_hits)
+            pause_source(db, name, timestamp() + wait, status, error)
+            wait_for_source_resume(db, name, fetcher)
+            continue
+        if not text:
+            # 400 = stránka za posledním výsledkem (rest_post_invalid_page_number)
+            at_end = status == 400
+            if not at_end:
+                print(f"[{name}] API seznam: stránka {page} nedostupná ({error or status}).",
+                      flush=True)
+            break
+        try:
+            items = json.loads(text)
+        except ValueError:
+            print(f"[{name}] API seznam: stránka {page} není JSON.", flush=True)
+            break
+        if not isinstance(items, list) or not items:
+            at_end = True
+            break
+        found = []
+        for item in items:
+            link = item.get("link") if isinstance(item, dict) else None
+            if link and link.startswith(base + "/") and re.match(
+                    pattern, unquote(urlparse(link).path)):
+                found.append((link, None))
+        added_total += retry_locked(add_urls, db, name, found)
+        scanned += 1
+        if len(items) < 100:
+            # Poslední (neúplná) strana: příště ji načti znovu, přibudou na ni nové.
+            retry_locked(save_cursor, page)
+            at_end = True
+            break
+        page += 1
+        retry_locked(save_cursor, page)
+    print(f"[{name}] API seznam: projito stran {scanned}, nově do fronty {added_total}, "
+          f"další strana {page}{' (konec seznamu)' if at_end else ''}.", flush=True)
+    return added_total > 0 or (not at_end and scanned > 0)
+
+
+
 def prepare_queue(db, name, fetcher, max_age_days=7):
     """Připraví seed, obnoví staré URL a doplní URL ze sitemap."""
     cfg = SITES[name]
@@ -883,6 +957,8 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
                     break
 
     added = retry_locked(add_urls, db, name, found)
+    if cfg.get("wp_api"):
+        wp_api_enqueue(db, name, fetcher, cfg)
     looked = retry_locked(enqueue_lookup, db, name)
     print(f"[{name}] Fronta připravena: seed {len(seeds)}, znovu zařazeno URL {refreshed} "
           f"(seznamy + detaily starší než {max_age_days} dní), sitemap nalezla {len(found)} "
@@ -896,6 +972,8 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
 # Stránky, kde web ukazuje čísla s nejnovějším příspěvkem/komentářem (nejnovější první).
 # Chybějící stránka (404) nevadí, přeskočí se. Neověřené položky jsou označeny "?".
 LATEST = {
+    # WordPress REST API: naposledy upravené/nové detaily (JSON, nejnovější první).
+    "najdicislo": ["/wp-json/wp/v2/telefon?per_page=60&orderby=modified&order=desc&_fields=link"],
     "tellows": ["/"],  # homepage exposes latest Czech user reports/comments
     "kdovolal_hledam": ["/", "/comments/feed/"],   # úvodní strana + komentáře (? feed)
     "kdomivolal": ["/", "/rss"],                   # "Naposledy komentovaná čísla" + RSS (? obsah)
@@ -912,7 +990,9 @@ def latest_urls(name, html, page_url):
     soup = parse_document(html)
     for a in soup.find_all("a", href=True):
         cands.append(urljoin(page_url, a["href"]))
-    cands += [html_lib.unescape(u).rstrip(".,;") for u in URL_RE.findall(html or "")]
+    # JSON (WordPress REST API) escapuje lomítka jako \/ .
+    flat = (html or "").replace("\\/", "/")
+    cands += [html_lib.unescape(u).rstrip(".,;") for u in URL_RE.findall(flat)]
     out = {}
     for url in cands:
         url = url.split("#")[0]
@@ -1208,6 +1288,8 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
         """, (name,)).fetchone()
 
         if item is None:
+            if cfg.get("wp_api") and wp_api_enqueue(db, name, fetcher, cfg):
+                continue
             if retry_locked(enqueue_lookup, db, name):
                 continue
             if auto_recheck and not rechecked and details == 0 and seen_urls:

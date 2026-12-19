@@ -88,6 +88,8 @@ SITES = {
         "base": "https://najdicislo.cz",
         "seeds": ["/", "/nejnebezpecnejsi-telefonni-cisla/"],
         "num_re": r"^/telefon/(\+?\d{6,16})/?$",
+        # WordPress REST API: seznam všech detailů (typ příspěvku "telefon").
+        "wp_api": "/wp-json/wp/v2/telefon",
     },
     "tellows": {
         "base": "https://www.tellows.cz",
