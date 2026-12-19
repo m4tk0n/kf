@@ -12,11 +12,18 @@ def parse_detail(html, hint=None):
     match = re.search(r"Hodnocení(?:\s+\d+)?(.*?)(?=Kategorie|Recenze|O čísle|Jak vzniká verdikt|$)", text, re.I | re.S)
     if match:
         votes = Counter()
+        raw_votes = Counter()
         for line in match.group(1).splitlines():
             found = re.search(r"(\d+)\s*x\s*(pozitivní|neutrální|negativní)", line, re.I)
             if found:
                 label = found.group(2).lower()
                 votes[{"pozitivní":"safe","neutrální":"neutral","negativní":"spam"}[label]] += int(found.group(1))
+                raw_votes[label] += int(found.group(1))
+        if raw_votes:
+            result["source_data"]["rating_votes"] = dict(raw_votes)
+            result["source_label"] = "; ".join(
+                f"{label}: {count}" for label, count in raw_votes.items()
+            )
         if sum(votes.values()):
             ordered = votes.most_common()
             if len(ordered) == 1 or ordered[0][1] > ordered[1][1]:
@@ -32,10 +39,16 @@ def parse_detail(html, hint=None):
             label = verdict.group(1).strip().lower()
             if label == "můžete to zvednout":
                 result["category"], result["category_source"] = "safe", "site_verdict"
+                result["source_label"] = verdict.group(1).strip()
+                result["source_data"]["site_verdict"] = verdict.group(1).strip()
             elif label in ("raději nezvedat", "buďte opatrní"):
                 result["category"], result["category_source"] = "spam", "site_verdict"
+                result["source_label"] = verdict.group(1).strip()
+                result["source_data"]["site_verdict"] = verdict.group(1).strip()
             elif label == "smíšené zkušenosti":
                 result["category"], result["category_source"] = "neutral", "site_verdict"
+                result["source_label"] = verdict.group(1).strip()
+                result["source_data"]["site_verdict"] = verdict.group(1).strip()
     return result
 
 def extract_links(html, page_url, num_re):
