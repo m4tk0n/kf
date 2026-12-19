@@ -209,6 +209,7 @@ class Fetcher:
         self.robots_status = "not_checked"
 
         try:
+            time.sleep(self.delay + random.random())
             response = self.session.get(
                 base + "/robots.txt",
                 timeout=10,
@@ -817,7 +818,7 @@ def main():
     ap.add_argument(
         "--delay",
         type=float,
-        default=2.0,
+        default=3.0,
     )
 
     ap.add_argument(
