@@ -12,13 +12,13 @@ from numbersp.parsers.presentation import (
 
 
 class ParserTests(unittest.TestCase):
-    def test_unknown_category_with_source_evidence_is_not_presented_as_unknown(self):
+    def test_unknown_category_with_source_evidence_still_displays_cannot_determine(self):
         result = build_presentation(
             "unknown", "Vodafone Czech Republic a.s.", "komerční telefonní číslo",
             "none", {"tellows_score": 2, "tellows_searches": 3073},
         )
         self.assertEqual(result["status"], "evidence")
-        self.assertEqual(result["label"], "komerční telefonní číslo")
+        self.assertEqual(result["label"], "Nelze určit")
         self.assertTrue(result["has_information"])
         self.assertEqual(result["category"], "unknown")
         self.assertEqual(result["company"], "Vodafone Czech Republic a.s.")
@@ -26,14 +26,14 @@ class ParserTests(unittest.TestCase):
     def test_generic_unknown_label_without_evidence_becomes_uncertain(self):
         result = build_presentation("unknown", None, "neznámé", "none", {})
         self.assertEqual(result["status"], "uncertain")
-        self.assertEqual(result["label"], "Nelze spolehlivě určit")
+        self.assertEqual(result["label"], "Nelze určit")
         self.assertFalse(result["has_information"])
         self.assertIsNone(result["source_label"])
 
     def test_company_alone_is_useful_information(self):
         result = build_presentation("unknown", "Česká pošta", None, "none", {})
         self.assertEqual(result["status"], "evidence")
-        self.assertEqual(result["label"], "Identifikovaný volající")
+        self.assertEqual(result["label"], "Nelze určit")
 
     def test_tellows_bookkeeping_without_real_data_is_uncertain(self):
         result = build_presentation(
@@ -62,12 +62,11 @@ class ParserTests(unittest.TestCase):
             streak = update_unknown_streak(streak, uncertain)
         self.assertEqual(streak, UNKNOWN_STREAK_LIMIT)
 
-    def test_classified_categories_have_shared_czech_labels(self):
+    def test_only_explicit_risk_categories_have_classified_labels(self):
         expected = {
             "scam": "Podvodné číslo",
             "spam": "Obtěžující číslo",
             "safe": "Bezpečné číslo",
-            "neutral": "Neutrální číslo",
         }
         for category, label in expected.items():
             with self.subTest(category=category):
@@ -75,6 +74,16 @@ class ParserTests(unittest.TestCase):
                 self.assertEqual(result["status"], "classified")
                 self.assertEqual(result["label"], label)
 
+
+
+    def test_neutral_is_normalized_to_unknown_and_never_displayed_as_neutral(self):
+        for category in ("neutral", "Neutrální", "unknown", "unknown "):
+            with self.subTest(category=category):
+                result = build_presentation(category, None, "neutrální", "source", {"raw": "neutral"})
+                self.assertEqual(result["category"], "unknown")
+                self.assertIn(result["status"], ("evidence", "uncertain"))
+                self.assertEqual(result["label"], "Nelze určit")
+                self.assertEqual(result["source_label"], "neutrální")
 
     def test_kdomivolal_explicit_rating(self):
         html = """
@@ -134,6 +143,8 @@ class ParserTests(unittest.TestCase):
         <p>Tipy na články</p></body></html>"""
         result = get("vyhledatcislo").parse_detail(html)
         self.assertEqual(result["category"], "neutral")
+        self.assertEqual(build_presentation(result["category"])["category"], "unknown")
+        self.assertEqual(build_presentation(result["category"])["label"], "Nelze určit")
         self.assertEqual(result["category_source"], "comment_verdict_majority")
 
     def test_no_rating_is_unknown_for_every_source(self):
