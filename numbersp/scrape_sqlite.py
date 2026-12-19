@@ -343,6 +343,25 @@ def count_numbers(db):
     return db.execute("SELECT COUNT(*) FROM phones").fetchone()[0]
 
 
+def should_store_record(db, record, selected_categories=None):
+    """Apply optional category filters only to database writes.
+
+    Unknown observations may enrich an existing phone, but must never create
+    a new phone row. With no category flags, preserve the legacy behavior.
+    """
+    if selected_categories is None:
+        return True
+    category = normalize_category(record.get("category") or "unknown")
+    if category not in selected_categories:
+        return False
+    if category == "unknown":
+        exists = db.execute(
+            "SELECT 1 FROM phones WHERE number=?", (record["number"],)
+        ).fetchone()
+        return exists is not None
+    return True
+
+
 def save_record(db, record):
     """Atomicky uloží jedno pozorování. Vrací True, pokud je (source,number) nové."""
     number = record["number"]
@@ -1171,7 +1190,7 @@ def build_record(name, cfg, parser, url, html, hint=None):
     }
 
 
-def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
+def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_categories=None):
     """Znovu zkontroluje čísla s nejnovějším příspěvkem/komentářem a opraví kategorii."""
     latest_pages = LATEST.get(name, [])
     if not latest_pages:
@@ -1273,7 +1292,11 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
                     source_data["tellows_review_count"] = max(
                         [source_data.get("tellows_review_count") or 0] + counts
                     )
-            is_new = retry_locked(save_record, db, record)
+            should_save = should_store_record(db, record, selected_categories)
+            is_new = retry_locked(save_record, db, record) if should_save else False
+            if not should_save:
+                stats.setdefault("filtered", 0)
+                stats["filtered"] += 1
         except sqlite3.Error:
             raise
         except Exception as exc:
@@ -1313,7 +1336,7 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0):
 # ---------------------------------------------------------------- hlavní smyčka
 
 def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
-                latest_every=60, watch=False, latest_limit=80):
+                latest_every=60, watch=False, latest_limit=80, selected_categories=None):
     cfg = SITES[name]
     parser = get_parser(name)
 
@@ -1359,7 +1382,8 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             latest_cap = latest_limit
             if target != float("inf"):
                 latest_cap = min(latest_cap, max(0, int(target - details)))
-            res = latest_pass(db, name, fetcher, parser, latest_cap, unknown_streak)
+            res = latest_pass(db, name, fetcher, parser, latest_cap, unknown_streak,
+                              selected_categories)
             unknown_streak = res.get("unknown_streak", unknown_streak)
             new_here += res["new"]
             updated_here += res["same"] + res["changed"]
@@ -1535,9 +1559,13 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                     record.get("source_label"), record.get("category_source"),
                     record.get("source_data"),
                 )
-                is_new = retry_locked(save_record, db, record)
+                should_save = should_store_record(db, record, selected_categories)
+                is_new = retry_locked(save_record, db, record) if should_save else False
                 unknown_streak = update_unknown_streak(unknown_streak, record.get("presentation"))
                 old_cat, new_cat = record.pop("_old_category", None), record["category"]
+                if not should_save:
+                    print(f"[{name}] přeskočeno ukládání {number} ({new_cat}) podle filtru kategorií",
+                          flush=True)
                 if old_cat and new_cat != "unknown" and old_cat != new_cat:
                     changed.append((number, old_cat, new_cat))
                     print(f"[{name}] ZMĚNA KATEGORIE {number}: {old_cat} -> {new_cat}", flush=True)
@@ -1550,7 +1578,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                           flush=True)
                     if new_here % 200 == 0:
                         print(f"Celkem v DB: {count_numbers(db)}", flush=True)
-                else:
+                elif should_save:
                     updated_here += 1
                 if details % 100 == 0:
                     print(f"[{name}] zkontrolováno detailů {details} (nových {new_here}, "
@@ -1649,6 +1677,11 @@ def main():
     ap.add_argument("--delay", type=float, default=DEFAULT_DELAY,
                     help="Minimální prodleva před každým HTTP požadavkem každého zdroje (výchozí 3 s)")
     ap.add_argument("--sites", nargs="*", default=list(DEFAULT_SITES))
+    ap.add_argument("--spam", action="store_true", help="Ukládat záznamy kategorie spam")
+    ap.add_argument("--scam", action="store_true", help="Ukládat záznamy kategorie scam")
+    ap.add_argument("--safe", action="store_true", help="Ukládat záznamy kategorie safe")
+    ap.add_argument("--unknown", action="store_true",
+                    help="Přidat unknown jako informaci jen k již existujícím číslům")
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--latest-every", type=float, default=60,
                     help="Každých N minut znovu zkontrolovat čísla s nejnovějším komentářem "
@@ -1678,6 +1711,12 @@ def main():
     watch = args.watch or (len(args.sites) == 1 and not args.no_watch)
     if watch and (len(args.sites) != 1 or args.latest_every <= 0):
         ap.error("Nonstop režim vyžaduje právě jeden zdroj v --sites a --latest-every > 0")
+    selected_categories = {
+        category for category, enabled in (
+            ("spam", args.spam), ("scam", args.scam),
+            ("safe", args.safe), ("unknown", args.unknown),
+        ) if enabled
+    } or None
     unknown = set(args.sites) - set(SITES)
     if unknown:
         ap.error("Neznámé zdroje: " + ", ".join(sorted(unknown)))
@@ -1720,6 +1759,10 @@ def main():
               "| starší detaily po 7 dnech",
               "| kontrola cooldownu každých 120 s")
         print("Zdroje:", ", ".join(args.sites))
+        print("Ukládané kategorie:", ", ".join(sorted(selected_categories))
+              if selected_categories is not None else "všechny (bez filtru)")
+        if selected_categories is not None and "unknown" in selected_categories:
+            print("Unknown: pouze doplnění k již existujícím číslům")
         print("=" * 45)
 
         if args.latest_only:
@@ -1740,7 +1783,8 @@ def main():
                 scrape_site(name, db, args.delay, args.max or float("inf"),
                             0 if args.recheck else args.max_age,
                             not args.no_auto_recheck,
-                            args.latest_every, watch, args.latest_limit)
+                            args.latest_every, watch, args.latest_limit,
+                            selected_categories)
             except KeyboardInterrupt:
                 raise
             except Exception as exc:
