@@ -35,6 +35,7 @@ CREATE TABLE IF NOT EXISTS source_records (
     number TEXT NOT NULL REFERENCES phones(number) ON DELETE CASCADE,
     fetched_at TEXT NOT NULL DEFAULT '',
     source_category TEXT NOT NULL DEFAULT 'unknown',
+    source_label TEXT NOT NULL DEFAULT '',
     category_source TEXT NOT NULL DEFAULT '',
     company TEXT NOT NULL DEFAULT '',
     source_url TEXT NOT NULL DEFAULT '',
@@ -111,6 +112,7 @@ def ensure_source_record_columns(db):
     existing = {row[1] for row in db.execute("PRAGMA table_info(source_records)")}
     additions = {
         "source_category": "TEXT NOT NULL DEFAULT 'unknown'",
+        "source_label": "TEXT NOT NULL DEFAULT ''",
         "category_source": "TEXT NOT NULL DEFAULT ''",
         "company": "TEXT NOT NULL DEFAULT ''",
         "source_url": "TEXT NOT NULL DEFAULT ''",
@@ -180,13 +182,14 @@ def import_jsonl(db, path, root):
                 source_data = {}
             db.execute("""
                 INSERT INTO source_records(
-                    source,number,fetched_at,source_category,category_source,
+                    source,number,fetched_at,source_category,source_label,category_source,
                     company,source_url,source_data_json,raw_json
                 )
-                VALUES(?,?,?,?,?,?,?,?,?)
+                VALUES(?,?,?,?,?,?,?,?,?,?)
                 ON CONFLICT(source,number) DO UPDATE SET
                     fetched_at=excluded.fetched_at,
                     source_category=excluded.source_category,
+                    source_label=excluded.source_label,
                     category_source=excluded.category_source,
                     company=CASE WHEN excluded.company<>'' THEN excluded.company
                                  ELSE source_records.company END,
@@ -196,6 +199,7 @@ def import_jsonl(db, path, root):
                 WHERE excluded.fetched_at >= source_records.fetched_at
             """, (
                 source, number, fetched_at, category,
+                str(row.get("source_label") or ""),
                 str(row.get("category_source") or ""),
                 company, str(row.get("url") or row.get("source_url") or ""),
                 json.dumps(source_data, ensure_ascii=False, separators=(",", ":")),
