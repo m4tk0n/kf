@@ -523,7 +523,7 @@ def skip_invalid_detail_queue(db, source):
 
         processed += 1
         print(f"[{source}] Kontrola fronty: {processed}/{total}, "
-              f"neplatných vyřazeno {changed}.", end="\\r" if processed < total else "\\n",
+              f"neplatných vyřazeno {changed}.", end="\r" if processed < total else "\n",
               flush=True)
 
     return changed
