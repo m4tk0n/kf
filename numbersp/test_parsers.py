@@ -56,7 +56,8 @@ class ParserTests(unittest.TestCase):
         for _ in range(UNKNOWN_STREAK_LIMIT - 1):
             streak = update_unknown_streak(streak, uncertain)
         self.assertEqual(streak, UNKNOWN_STREAK_LIMIT - 1)
-        self.assertEqual(update_unknown_streak(streak, evidence), 0)
+        streak = update_unknown_streak(streak, evidence)
+        self.assertEqual(streak, 0)
         for _ in range(UNKNOWN_STREAK_LIMIT):
             streak = update_unknown_streak(streak, uncertain)
         self.assertEqual(streak, UNKNOWN_STREAK_LIMIT)
