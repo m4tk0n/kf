@@ -832,7 +832,7 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
             pause_source(db, name, timestamp() + wait, status, error)
             print(f"{name}: HTTP {status}, automatické pokračování po cooldownu.",
                   flush=True)
-            wait_for_source_resume(db, name)
+            wait_for_source_resume(db, name, fetcher)
 
         if text:
             rate_limit_hits = 0
