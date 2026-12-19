@@ -336,6 +336,7 @@ def build(root: Path, limit: int):
                 fetched_at = row.get(
                     "fetched_at"
                 ) or ""
+                company = str(row.get("company") or row.get("name") or "")
 
                 db.execute("""
                     INSERT INTO phones(
@@ -363,7 +364,7 @@ def build(root: Path, limit: int):
                 """, (
                     number,
                     row.get("country") or "",
-                    row.get("company") or "",
+                    company,
                     fetched_at,
                 ))
 
