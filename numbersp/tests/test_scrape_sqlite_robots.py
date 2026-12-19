@@ -9,7 +9,7 @@ import scrape_sqlite
 
 class RobotsFetchRetryTests(unittest.TestCase):
     @staticmethod
-    def make_response(status=200, body="User-agent: *\\nAllow: /\\n"):
+    def make_response(status=200, body="User-agent: *\nAllow: /\n"):
         response = Mock()
         response.status_code = status
         response.headers = {}
@@ -19,9 +19,11 @@ class RobotsFetchRetryTests(unittest.TestCase):
         return response
 
     def build_fetcher(self, session):
-        with patch.object(scrape_sqlite, "cffi_requests", None), \\
-             patch.object(scrape_sqlite.requests, "Session", return_value=session), \\
-             patch.object(scrape_sqlite.time, "sleep") as sleep:
+        with (
+            patch.object(scrape_sqlite, "cffi_requests", None),
+            patch.object(scrape_sqlite.requests, "Session", return_value=session),
+            patch.object(scrape_sqlite.time, "sleep") as sleep,
+        ):
             fetcher = scrape_sqlite.SiteFetcher(
                 "https://example.test", 0, None, "test"
             )
