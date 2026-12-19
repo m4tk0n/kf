@@ -45,7 +45,9 @@ class SiteFetcher:
         transient_failures = 0
         while True:
             try:
-                time.sleep(self.delay + random.random())
+                if self.delay > 0:
+                    if self.delay > 0:
+            time.sleep(self.delay + random.random())
                 response = self.session.get(url, timeout=25)
                 self.robots_status = f"HTTP {response.status_code}"
                 if response.status_code in (500, 502, 504):
