@@ -248,9 +248,33 @@ def info(db):
     print("\n" + "=" * 65)
 
 def clear(db):
+    con = connect(db)
+    names = tables(con)
+
+    # Před smazáním zobrazíme skutečné počty záznamů v hlavních tabulkách.
+    deleted = {
+        "phones": count(con, "phones") if "phones" in names else 0,
+        "votes": count(con, "votes") if "votes" in names else 0,
+        "source_records": count(con, "source_records") if "source_records" in names else 0,
+        "sources": count(con, "sources") if "sources" in names else 0,
+        "queue_total": count(con, "scrape_queue") if "scrape_queue" in names else 0,
+        "queue_pending": 0,
+    }
+    if "scrape_queue" in names and "status" in columns(con, "scrape_queue"):
+        deleted["queue_pending"] = con.execute(
+            "SELECT COUNT(*) FROM scrape_queue WHERE status='pending'"
+        ).fetchone()[0]
+
     print("NUMBERSP – KOMPLETNÍ VYČIŠTĚNÍ")
     print("Databáze:", db)
-    print("Všechny záznamy budou odstraněny.")
+    print("\nPŘEHLED ZÁZNAMŮ URČENÝCH KE SMAZÁNÍ")
+    print(f"  Původní telefonní čísla (phones): {deleted['phones']:,}")
+    print(f"  Čekající úlohy (pending):         {deleted['queue_pending']:,}")
+    print(f"  Všechny URL úlohy ve frontě:      {deleted['queue_total']:,}")
+    print(f"  Záznamy zdrojů (source_records):  {deleted['source_records']:,}")
+    print(f"  Registrované zdroje (sources):    {deleted['sources']:,}")
+    print(f"  Hlasy (votes):                    {deleted['votes']:,}")
+    print("\nBudou odstraněny také záznamy pomocných tabulek.")
     print("Tabulky, sloupce a indexy zůstanou zachovány.")
     print("Záloha nebude vytvořena.")
     print("Nalezené zálohy budou odstraněny.")
@@ -258,11 +282,10 @@ def clear(db):
     answer = input("\nPotvrdit vyčištění databáze? [a/y = ano]: ").strip().lower()
     if answer not in ("a", "y", "ano", "yes"):
         print("Zrušeno.")
+        con.close()
         return
 
-    con = connect(db)
     con.execute("PRAGMA foreign_keys=OFF")
-    names = tables(con)
 
     try:
         con.execute("BEGIN")
