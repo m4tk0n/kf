@@ -191,6 +191,18 @@ ON scrape_queue(source,status,id);
 CREATE INDEX IF NOT EXISTS idx_queue_pick
 ON scrape_queue(source,status,attempts,id);
 
+CREATE TABLE IF NOT EXISTS scrape_discovery_overflow (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    source TEXT NOT NULL,
+    url TEXT NOT NULL,
+    hint TEXT,
+    created_at TEXT NOT NULL,
+    UNIQUE(source,url)
+);
+
+CREATE INDEX IF NOT EXISTS idx_discovery_overflow_source_id
+ON scrape_discovery_overflow(source,id);
+
 CREATE TABLE IF NOT EXISTS source_cursor (
     source TEXT PRIMARY KEY,
     value TEXT NOT NULL DEFAULT ''
@@ -463,7 +475,12 @@ MAX_QUEUE_ROWS_PER_SOURCE = 1000
 
 
 def add_urls(db, source, items):
-    """Keep only a small working set of URLs; the queue is not the phone database."""
+    """Persist every discovered URL while keeping only 500 active per source.
+
+    Overflow is stored in SQLite, not discarded. The runner promotes it to the
+    active queue as soon as there is room, so a busy source cannot lose links
+    from a large listing or a multi-page WordPress response.
+    """
     if not items:
         return 0
     pattern = SITES.get(source, {}).get("num_re")
@@ -487,15 +504,39 @@ def add_urls(db, source, items):
             (source,),
         ).fetchone()[0]
         room = max(0, MAX_PENDING_URLS_PER_SOURCE - pending)
-        if not room:
-            return 0
         stamp = now()
         before = db.total_changes
-        db.executemany(
-            "INSERT OR IGNORE INTO scrape_queue(source,url,hint,created_at) VALUES(?,?,?,?)",
-            [(source, url, hint, stamp) for url, hint in valid_items[:room]],
-        )
+
+        active_items = valid_items[:room]
+        overflow_items = valid_items[room:]
+
+        if active_items:
+            db.executemany("""
+                INSERT OR IGNORE INTO scrape_queue(source,url,hint,created_at)
+                SELECT ?,?,?,?
+                WHERE NOT EXISTS (
+                    SELECT 1 FROM scrape_discovery_overflow
+                    WHERE source=? AND url=?
+                )
+            """, [
+                (source, url, hint, stamp, source, url)
+                for url, hint in active_items
+            ])
+
+        if overflow_items:
+            db.executemany("""
+                INSERT OR IGNORE INTO scrape_discovery_overflow(source,url,hint,created_at)
+                SELECT ?,?,?,?
+                WHERE NOT EXISTS (
+                    SELECT 1 FROM scrape_queue WHERE source=? AND url=?
+                )
+            """, [
+                (source, url, hint, stamp, source, url)
+                for url, hint in overflow_items
+            ])
+
         added = db.total_changes - before
+
         # Keep a small amount of completed history for refresh/deduplication.
         excess = db.execute(
             "SELECT MAX(0, COUNT(*) - ?) FROM scrape_queue WHERE source=?",
@@ -510,6 +551,40 @@ def add_urls(db, source, items):
                 )
             """, (source, excess))
     return added
+
+
+def promote_discovery_overflow(db, source, limit=MAX_PENDING_URLS_PER_SOURCE):
+    """Move deferred discoveries into the active queue without dropping URLs."""
+    pending = db.execute(
+        "SELECT COUNT(*) FROM scrape_queue WHERE source=? AND status='pending'",
+        (source,),
+    ).fetchone()[0]
+    room = max(0, min(limit, MAX_PENDING_URLS_PER_SOURCE - pending))
+    if not room:
+        return 0
+
+    rows = db.execute("""
+        SELECT id,url,hint,created_at
+        FROM scrape_discovery_overflow
+        WHERE source=?
+        ORDER BY id
+        LIMIT ?
+    """, (source, room)).fetchall()
+    if not rows:
+        return 0
+
+    with write_tx(db):
+        before = db.total_changes
+        db.executemany("""
+            INSERT OR IGNORE INTO scrape_queue(source,url,hint,created_at)
+            VALUES(?,?,?,?)
+        """, [(source, row["url"], row["hint"], row["created_at"]) for row in rows])
+        db.executemany(
+            "DELETE FROM scrape_discovery_overflow WHERE id=?",
+            [(row["id"],) for row in rows],
+        )
+        moved = db.total_changes - before
+    return len(rows)
 
 
 # Bump when the URL/number validation rules change; every source's pending
