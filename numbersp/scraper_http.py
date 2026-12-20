@@ -25,6 +25,7 @@ class SiteFetcher:
         self.delay = delay
         self.db = db
         self.name = name
+        self.show_latency = getattr(type(self), "show_latency", False)
         if cffi_requests:
             self.session = cffi_requests.Session(impersonate="chrome131")
             self.session.headers.update(HEADERS)
@@ -117,22 +118,24 @@ class SiteFetcher:
             response = self.session.get(url, timeout=25)
         except Exception as exc:
             elapsed = time.monotonic() - started
-            print(
-                f"[{self.name} HTTP] chyba {type(exc).__name__} "
-                f"({elapsed:.2f} s)",
-                flush=True,
-            )
+            if self.show_latency:
+                print(
+                    f"[{self.name} HTTP] chyba {type(exc).__name__} "
+                    f"(odezva {elapsed:.2f} s)",
+                    flush=True,
+                )
             return None, 0, None, f"net:{type(exc).__name__}"
 
         elapsed = time.monotonic() - started
         status = response.status_code
         match = re.match(SITES[self.name]["num_re"], unquote(urlparse(url).path))
         number = normalize(match.group(1))[0] if match else "seznam"
-        print(
-            f"[{self.name} HTTP] {number or 'neznámé číslo'} "
-            f"HTTP {status} – odezva {elapsed:.2f} s",
-            flush=True,
-        )
+        if self.show_latency:
+            print(
+                f"[{self.name} HTTP] {number or 'neznámé číslo'} "
+                f"HTTP {status} – odezva {elapsed:.2f} s",
+                flush=True,
+            )
         if status == 200:
             return decode_body(response), status, None, ""
         if status in (429, 503):
