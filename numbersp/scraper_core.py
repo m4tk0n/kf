@@ -38,12 +38,14 @@ try:
     from .source_config import (SITES, DEFAULT_SITES, normalize, UA, HEADERS,
                                 DEFAULT_DELAY, HTTP_TIMEOUT, ROBOTS_TIMEOUT,
                                 RETRYABLE_HTTP_STATUSES)
+    from .http_client import retry_timestamp, retry_delay
     from .parsers import get as get_parser
     from .parsers.presentation import build_presentation, normalize_category, update_unknown_streak
 except ImportError:
     from source_config import (SITES, DEFAULT_SITES, normalize, UA, HEADERS,
                                DEFAULT_DELAY, HTTP_TIMEOUT, ROBOTS_TIMEOUT,
                                RETRYABLE_HTTP_STATUSES)
+    from http_client import retry_timestamp, retry_delay
     from parsers import get as get_parser
     from parsers.presentation import build_presentation, normalize_category, update_unknown_streak
 
@@ -60,30 +62,6 @@ def now():
 
 def timestamp():
     return datetime.now(timezone.utc).timestamp()
-
-
-def retry_timestamp(value):
-    """Převede Retry-After (sekundy nebo HTTP datum) na Unix timestamp."""
-    if not value:
-        return timestamp() + 60
-    try:
-        return timestamp() + max(0, int(value))
-    except (ValueError, TypeError):
-        pass
-    try:
-        dt = email.utils.parsedate_to_datetime(value)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
-        return max(timestamp(), dt.timestamp())
-    except Exception:
-        return timestamp() + 60
-
-
-def retry_delay(value, failures):
-    """Retry-After má přednost, ale jedna pauza nikdy nepřesáhne 3600 s."""
-    if value:
-        return min(3600, max(1, int(retry_timestamp(value) - timestamp())))
-    return min(3600, 60 * (2 ** min(max(failures - 1, 0), 6)))
 
 
 def retry_locked(fn, *args, tries=8, **kwargs):
