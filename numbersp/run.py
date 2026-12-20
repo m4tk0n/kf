@@ -53,7 +53,15 @@ def one_pass(con, cfg, name, max_items):
     counts, note, blocked = Counter(), "", False
     try:
         for rec in source.run(max_items):
-            counts[db.add(con, cfg, name, rec)] += 1
+            if getattr(rec, "spoofing_status", None):
+                counts["spoofing_" + db.report_spoofing(
+                    con, cfg, name, rec.number,
+                    status=rec.spoofing_status,
+                    details=getattr(rec, "spoofing_details", None),
+                    reported_at=rec.reported_at,
+                )] += 1
+            if (rec.verdict or "").lower() in db.VALID_VERDICTS | set(db.ALIASES):
+                counts[db.add(con, cfg, name, rec)] += 1
             counts["checked"] += 1
             con.commit()
     except Blocked as exc:
@@ -64,8 +72,9 @@ def one_pass(con, cfg, name, max_items):
         con.commit()
 
     log(cfg, name, "zkontrolováno %d | nových %d | aktualizováno %d | beze změny %d | "
-        "zámek %d | přeskočeno %d | neplatných %d %s" % (
+        "spoofing nových %d / aktualizovaných %d | zámek %d | přeskočeno %d | neplatných %d %s" % (
             counts["checked"], counts["added"], counts["updated"], counts["known"],
+            counts["spoofing_added"], counts["spoofing_updated"],
             counts["locked"], counts["skipped"] + counts["whitelist"], counts["invalid"], note))
     return blocked
 
