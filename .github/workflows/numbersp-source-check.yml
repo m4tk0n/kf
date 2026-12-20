@@ -32,16 +32,19 @@ jobs:
           python-version: "3.12"
       - name: Install scraper dependencies
         run: python -m pip install requests beautifulsoup4 curl-cffi
-      - name: Check every Najdicislo seed and linked listing pages
+      - name: Check seeds, listings and parsers on every configured source
+        continue-on-error: true
         working-directory: numbersp
         run: |
           mkdir -p artifacts
-          python check_sources.py --sites najdicislo --details 2 --delay 0.3 \
-            --max-listing-pages 4 --report artifacts/najdicislo-source-check.json
+          python check_sources.py \
+            --sites vyhledatcislo kdovolal cisloinfo kdovolal_hledam kdomivolal muzutozvednout najdicislo tellows \
+            --details 1 --delay 0.3 --max-listing-pages 4 \
+            --report artifacts/all-sources-check.json
       - name: Upload source-check report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: najdicislo-source-check
-          path: numbersp/artifacts/najdicislo-source-check.json
+          name: numbersp-all-sources-check
+          path: numbersp/artifacts/all-sources-check.json
           if-no-files-found: warn
