@@ -42,6 +42,8 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
     forbidden = 0
     net_errors = 0
     rate_limit_hits = 0
+    page_errors = 0
+    parser_errors = 0
     reason = "dosažen limit detailů (--max)"
     list_pages = 0          # staženo seznamových stránek (bez čísla v URL)
     details = 0             # staženo detailů čísel = SKUTEČNĚ zkontrolováno
@@ -226,6 +228,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                     forbidden = 0
                 continue
 
+            page_errors += 1
             retry_locked(fail_item, db, item, error)
             retry_locked(set_state, db, name, last_status=status, last_error=error)
             continue
@@ -315,6 +318,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
         except sqlite3.Error:
             raise
         except Exception as exc:
+            parser_errors += 1
             msg = f"parser: {type(exc).__name__}: {exc}"
             print(f"{name}: {msg} ({url})", flush=True)
             retry_locked(fail_item, db, item, msg)
@@ -361,6 +365,9 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
               flush=True)
     for number, old, new in changed[:50]:
         print(f"    {number}: {old} -> {new}", flush=True)
+    if page_errors or parser_errors:
+        print(f"    CHYBY: HTTP/stránky {page_errors}, parser {parser_errors}.", flush=True)
+        return -1
     return new_here
 
 
