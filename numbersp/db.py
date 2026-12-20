@@ -181,10 +181,18 @@ def _verdict_id(con, code):
 
 def _source_id(con, source, cfg):
     """Zdroje jsou v DB pouze jako ID a název; parametry zůstávají v TOML."""
-    name = source
+    name = str(cfg.get(source, {}).get("name", source)).strip() or source
     con.execute("INSERT OR IGNORE INTO sources(name) VALUES(?)", (name,))
     return con.execute("SELECT id FROM sources WHERE name=?", (name,)).fetchone()["id"]
 
+
+def _source_cfg(cfg, source_name):
+    if source_name in cfg:
+        return cfg[source_name]
+    for key, value in cfg.items():
+        if isinstance(value, dict) and value.get("name") == source_name:
+            return value
+    return {}
 
 def _effective(trust, half_life, reported, now):
     age = max(0.0, (now - reported) / DAY)
@@ -207,7 +215,7 @@ def recompute(con, nid, cfg, now=None):
 
     active_official = [
         r for r in rows
-        if int(cfg.get(r["source_name"], {}).get("weight", 3)) >= 10
+        if int(_source_cfg(cfg, r["source_name"]).get("weight", 3)) >= 10
         and int(cfg.get(r["source_name"], {}).get("lock_days", 0)) > 0
         and now < r["last_reported"] + int(cfg.get(r["source_name"], {}).get("lock_days", 0)) * DAY
     ]
@@ -279,7 +287,7 @@ def add(con, cfg, source, rec, now=None):
             "SELECT s.name, o.last_reported FROM observations o JOIN sources s ON s.id=o.source_id WHERE o.number_id=?", (nid,)
         ).fetchall()
         if any(
-            int(cfg.get(r["name"], {}).get("weight", 3)) >= 10
+            int(_source_cfg(cfg, r["name"]).get("weight", 3)) >= 10
             and int(cfg.get(r["name"], {}).get("lock_days", 0)) > 0
             and now < r["last_reported"] + int(cfg.get(r["name"], {}).get("lock_days", 0)) * DAY
             for r in locked_rows
