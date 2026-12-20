@@ -40,33 +40,19 @@ class SiteFetcher:
         # 429/503 při načítání robots.txt se nesmí změnit na obyčejné
         # "robots nedostupné"; zdroj se pozastaví a po Retry-After se zkusí znovu.
         failures = 0
-        transient_failures = 0
         while True:
             try:
                 response = self.client.get(url, timeout=ROBOTS_TIMEOUT)
                 self.robots_status = f"HTTP {response.status_code}"
-                if response.status_code in (408, 425, 500, 502, 504, 522, 524):
-                    transient_failures += 1
-                    if transient_failures <= 3:
-                        wait = min(2 ** transient_failures, 8)
-                        print(
-                            f"{self.name}: robots.txt HTTP {response.status_code}; "
-                            f"opakování {transient_failures}/3 za {wait} s.",
-                            flush=True,
-                        )
-                        time.sleep(wait)
-                        continue
-                    self.robots = False
-                    break
-                if response.status_code in (429, 503):
+                if response.status_code in RETRYABLE_HTTP_STATUSES:
                     failures += 1
                     retry = response.headers.get("Retry-After")
                     wait = retry_delay(retry, failures)
                     pause_source(self.db, self.name, timestamp() + wait,
                                  response.status_code, f"robots.txt HTTP {response.status_code}")
-                    print(f"{self.name}: robots.txt omezen serverem; pokračování po {wait} s.",
-                          flush=True)
-                    wait_for_source_resume(self.db, self.name, self)
+                    print(f"{self.name}: robots.txt HTTP {response.status_code}; "
+                          f"pokračování po cooldownu {wait} s.", flush=True)
+                    wait_for_source_resume(self.db, self.name, self, probe_url=url)
                     continue
                 if response.status_code == 200:
                     rp = RobotFileParser()
