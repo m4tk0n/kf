@@ -12,6 +12,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 class ModularScraperImportTests(unittest.TestCase):
     def test_all_runtime_modules_import(self):
         for name in (
+            "source_config",
+            "http_client",
             "scraper_core",
             "scraper_http",
             "scraper_discovery",
