@@ -741,7 +741,8 @@ def wait_for_source_resume(db, name, fetcher=None, probe_url=None):
         try:
             probe_delay = fetcher.delay if fetcher else DEFAULT_DELAY
             time.sleep(probe_delay + random.random())
-            response = probe_session.get(probe_base + "/", timeout=20)
+            probe_target = probe_url or (probe_base + "/")
+            response = probe_session.get(probe_target, timeout=HTTP_TIMEOUT)
             code = response.status_code
             if 200 <= code < 400:
                 retry_locked(set_state, db, name, paused_until=0,
