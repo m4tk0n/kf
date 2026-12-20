@@ -28,7 +28,7 @@ def wp_api_enqueue(db, name, fetcher, cfg, max_pages=WP_API_PAGES_PER_CALL):
                        (name, str(value)))
 
     start_page = page
-    added_total, scanned, at_end, rate_hits = 0, 0, False, 0
+    added_total, scanned, at_end = 0, 0, False
     while scanned < max_pages:
         url = (f"{base}{api}?per_page=100&orderby=id&order=asc&_fields=link&page={page}")
         text, status, retry, error = fetch_with_recovery(fetcher, url, 'WordPress API')
@@ -80,7 +80,7 @@ def wp_api_enqueue(db, name, fetcher, cfg, max_pages=WP_API_PAGES_PER_CALL):
 
 
 def prepare_queue(db, name, fetcher, max_age_days=7):
-    """Připraví seed, obnoví staré URL a doplní URL ze sitemap."""
+    """Připraví seed a obnoví staré URL; historické sitemap záměrně neprochází."""
     cfg = SITES[name]
     base = cfg["base"].rstrip("/")
     pattern = cfg["num_re"]
@@ -148,64 +148,14 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
     print(f"[{name}] PŘÍPRAVA FRONTY: kontroluji stáří uložených záznamů.", flush=True)
     refreshed = retry_locked(refresh_known_urls, db, name, pattern, max_age_days)
     print(f"[{name}] PŘÍPRAVA FRONTY: znovu zařazeno {refreshed} URL.", flush=True)
-    # Neprocházíme celé sitemap: často obsahují statisíce až miliony historických
-    # URL. Zpracováváme pouze odkazy z aktuálních seznamových/nejnovějších stránek.
-    # add_urls navíc tvrdě omezuje pracovní frontu na 500 čekajících URL na zdroj.
-    maps = []
-    seen_maps, batch = set(), []
-    found_count = 0
-    added = 0
-    rate_limit_hits = 0
-
-    while maps:
-        sitemap, depth = maps.pop(0)
-        if sitemap in seen_maps:
-            continue
-        seen_maps.add(sitemap)
-        print(f"[{name}] PROHLEDÁVÁM SITEMAP: {sitemap}", flush=True)
-
-        while True:
-            text, status, retry, error = fetch_with_recovery(fetcher, sitemap, 'sitemap')
-            if status not in RETRYABLE_HTTP_STATUSES:
-                break
-
-            rate_limit_hits += 1
-            wait = retry_delay(retry, rate_limit_hits)
-            pause_source(db, name, timestamp() + wait, status, error)
-            print(f"{name}: HTTP {status}, automatické pokračování po cooldownu.",
-                  flush=True)
-            wait_for_source_resume(db, name, fetcher)
-
-        if text:
-            rate_limit_hits = 0
-        if not text:
-            continue
-
-        for raw in re.findall(r"<loc[^>]*>(.*?)</loc>", text, re.I | re.S):
-            url = html_lib.unescape(raw.strip()).split("#")[0]
-            if not url.startswith(base + "/"):
-                continue
-            path = unquote(urlparse(url).path)
-            if path.endswith(".xml"):
-                # Projdi i vnořené sitemap indexy bez pevného limitu hloubky.
-                # seen_maps zabrání opakovanému načítání a cyklům.
-                maps.append((url, depth + 1))
-                continue
-            if re.match(pattern, path):
-                batch.append((url, None))
-                found_count += 1
-                if len(batch) >= 500:
-                    added += retry_locked(add_urls, db, name, batch)
-                    batch.clear()
-
-    if batch:
-        added += retry_locked(add_urls, db, name, batch)
+    # Historické sitemap se záměrně neprocházejí: některé obsahují miliony
+    # starých detailů. Nové URL získáváme ze seed/listing a latest stránek.
     if cfg.get("wp_api"):
         wp_api_enqueue(db, name, fetcher, cfg)
     looked = retry_locked(enqueue_lookup, db, name)
     print(f"[{name}] Fronta připravena: seed {len(seeds)}, znovu zařazeno URL {refreshed} "
-          f"(seznamy + detaily starší než {max_age_days} dní), sitemap nalezla {found_count} "
-          f"detailů (nově {added}), z čísel v DB nově {looked}", flush=True)
+          f"(seznamy + detaily starší než {max_age_days} dní), "
+          f"z čísel v DB nově {looked}. Historické sitemap se neprocházejí.", flush=True)
     return True
 
 
