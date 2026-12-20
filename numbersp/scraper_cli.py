@@ -146,31 +146,52 @@ def main():
             print("Unknown: pouze doplnění k již existujícím číslům")
         print("=" * 45)
 
+        source_failures = []
+
         if args.latest_only:
             for name in args.sites:
                 print("\nNEJNOVĚJŠÍ:", name, flush=True)
-                fetcher = SiteFetcher(SITES[name]["base"], args.delay, db, name)
-                if fetcher.robots is False:
-                    print(f"{name}: robots.txt nelze ověřit - přeskočeno", flush=True)
-                    continue
-                latest_pass(db, name, fetcher, get_parser(name), args.latest_limit,
-                            selected_categories=selected_categories)
-                retry_locked(update_source, db, name)
+                try:
+                    fetcher = SiteFetcher(SITES[name]["base"], args.delay, db, name)
+                    if fetcher.robots is False:
+                        msg = f"robots.txt nelze ověřit ({fetcher.robots_status})"
+                        print(f"{name}: {msg} - zdroj přeskočen", flush=True)
+                        source_failures.append(name)
+                        retry_locked(set_state, db, name, last_error=msg)
+                        continue
+                    latest_pass(db, name, fetcher, get_parser(name), args.latest_limit,
+                                selected_categories=selected_categories)
+                    retry_locked(update_source, db, name)
+                except KeyboardInterrupt:
+                    raise
+                except Exception as exc:
+                    print(f"CHYBA ZDROJE {name}: {type(exc).__name__}: {exc}", flush=True)
+                    source_failures.append(name)
+                    try:
+                        retry_locked(set_state, db, name, last_error=str(exc)[:300])
+                    except Exception:
+                        pass
             print("\nCelkem v DB:", count_numbers(db))
-            return
+            if source_failures:
+                print("NEÚSPĚŠNÉ ZDROJE:", ", ".join(source_failures), flush=True)
+                return 1
+            return 0
 
         for name in args.sites:
             print("\nZPRACOVÁVÁM:", name, flush=True)
             try:
-                scrape_site(name, db, args.delay, args.max or float("inf"),
-                            0 if args.recheck else args.max_age,
-                            not args.no_auto_recheck,
-                            args.latest_every, watch, args.latest_limit,
-                            selected_categories)
+                result = scrape_site(name, db, args.delay, args.max or float("inf"),
+                                     0 if args.recheck else args.max_age,
+                                     not args.no_auto_recheck,
+                                     args.latest_every, watch, args.latest_limit,
+                                     selected_categories)
+                if result < 0:
+                    source_failures.append(name)
             except KeyboardInterrupt:
                 raise
             except Exception as exc:
                 print(f"CHYBA ZDROJE {name}: {type(exc).__name__}: {exc}", flush=True)
+                source_failures.append(name)
                 try:
                     retry_locked(set_state, db, name, last_error=str(exc)[:300])
                 except Exception:
@@ -179,6 +200,10 @@ def main():
         print("\n========== KONEČNÝ STAV ==========")
         print("Celkem v DB:", count_numbers(db))
         print("Databáze:", db_path)
+        if source_failures:
+            print("NEÚSPĚŠNÉ ZDROJE:", ", ".join(source_failures), flush=True)
+            return 1
+        return 0
 
     except KeyboardInterrupt:
         print("\nBĚH PŘERUŠEN. Uložená data zůstávají.")
