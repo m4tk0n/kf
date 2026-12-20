@@ -20,7 +20,7 @@ Připravené samostatné zdroje a skupiny:
 7. bezpečnostní upozornění bank a operátorů,
 8. veřejné open-source seznamy z GitHubu.
 
-Každý zdroj má vlastní modul v `source/` a vlastní sekci v `sources.toml`.
+Každý zdroj má vlastní modul v `source/` a vlastní sekci v `config/sources.toml`.
 `kdovolal.cz` a `kdomivolal.cz` jsou zapnuté pouze pro omezený testovací běh
 jedné stránky. Ostatní zdroje jsou připravené, ale vypnuté do ověření dostupnosti,
 formátu dat, podmínek použití a `robots.txt`. Referenční číslovací plán ČTÚ zůstává mimo
@@ -120,7 +120,7 @@ ověř, že tmux sessions skutečně běží.
 Obsahuje šest tabulek:
 
 - `numbers` – telefonní čísla a jejich aktuální výsledný verdikt.
-- `sources` – pouze číselník `id` a `name`; důvěryhodnost a časové parametry jsou v `sources.toml`.
+- `sources` – pouze číselník `id` a `name`; důvěryhodnost a časové parametry jsou v `config/sources.toml`.
 - `verdicts` – číselník `scam`, `spam`, `safe`.
 - `observations` – samostatné hlášení každého zdroje pro dané číslo.
 - `whitelist` – ověřená telefonní čísla institucí.
@@ -135,7 +135,7 @@ poslední zdroj. Důvěryhodnost a stav `confirmed` se při slabším novém hl�
 nesnižují.
 
 Výchozí platnost komunitního hlášení je 7 dní. Jednotlivý zdroj může dobu změnit
-nastavením `spoofing_days` v `sources.toml`. Po expiraci se záznam pouze
+nastavením `spoofing_days` v `config/sources.toml`. Po expiraci se záznam pouze
 přestane vracet jako aktivní; v databázi zůstává.
 
 Zápis se provádí přes
