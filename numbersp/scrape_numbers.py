@@ -97,7 +97,21 @@ class Fetcher:
 
         for attempt in range(2):
             try:
-                response = self.client.get(url, timeout=HTTP_TIMEOUT)
+                client = getattr(self, "client", None)
+                if client is not None:
+                    response = client.get(url, timeout=HTTP_TIMEOUT)
+                else:
+                    # Preserve compatibility for older callers/tests that
+                    # instantiate Fetcher with __new__ and inject a session.
+                    time.sleep(self.delay)
+                    response = self.session.get(url, timeout=HTTP_TIMEOUT)
+                    if response.status_code == 431:
+                        try:
+                            self.session.cookies.clear()
+                        except Exception:
+                            pass
+                        time.sleep(self.delay)
+                        response = self.session.get(url, timeout=HTTP_TIMEOUT)
             except Exception as exc:
                 progress(f"Chyba připojení: {type(exc).__name__}")
                 if attempt == 0:
