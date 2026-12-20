@@ -9,9 +9,9 @@ import db
 
 CFG = {
     "global": {"official_weight": 10},
-    "policie": {"weight": 10, "half_life": 120, "lock_days": 30},
+    "policie": {"weight": 10, "half_life": 120, "lock_days": 30, "spoofing_days": 30},
     "kdovolal": {"weight": 3, "half_life": 365, "lock_days": 0},
-    "banka": {"weight": 10, "half_life": 120, "lock_days": 30},
+    "banka": {"weight": 10, "half_life": 120, "lock_days": 30, "spoofing_days": 30},
 }
 
 
@@ -28,11 +28,13 @@ class DatabaseTests(unittest.TestCase):
         self.con.close()
         self.tmp.cleanup()
 
-    def test_exactly_five_tables(self):
+    def test_exactly_six_tables(self):
         names = {r[0] for r in self.con.execute(
             "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'"
         )}
-        self.assertEqual(names, {"numbers", "sources", "verdicts", "observations", "whitelist"})
+        self.assertEqual(names, {
+            "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports"
+        })
 
     def test_separate_observation_per_source(self):
         number = "+420777123456"
@@ -73,6 +75,44 @@ class DatabaseTests(unittest.TestCase):
                WHERE n.e164=?""", (number,)
         ).fetchone()
         self.assertIn(row[0], {"spam", "safe"})
+
+    def test_spoofing_keeps_one_row_and_refreshes_expiry(self):
+        number = "+420777123456"
+        first = 2_000_000_000
+        self.assertEqual(
+            db.report_spoofing(self.con, CFG, "kdovolal", number, now=first),
+            "added",
+        )
+        self.assertEqual(
+            db.report_spoofing(self.con, CFG, "policie", number, "confirmed",
+                               "Potvrzeno policií", now=first + 86400),
+            "updated",
+        )
+        rows = self.con.execute("SELECT * FROM spoofing_reports").fetchall()
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["status"], "confirmed")
+        self.assertEqual(rows[0]["last_source"], "policie")
+        self.assertEqual(rows[0]["confidence"], 10)
+        self.assertEqual(rows[0]["expires_at"], first + 86400 + 30 * db.DAY)
+
+    def test_spoofing_expires_and_is_deleted(self):
+        number = "+420777123456"
+        now = 2_000_000_000
+        db.report_spoofing(self.con, CFG, "kdovolal", number, now=now)
+        self.assertIsNotNone(db.active_spoofing(self.con, number, now + 6 * db.DAY))
+        self.assertIsNone(db.active_spoofing(self.con, number, now + 7 * db.DAY))
+        self.assertEqual(db.cleanup_expired_spoofing(self.con, now + 7 * db.DAY), 1)
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM spoofing_reports").fetchone()[0], 0)
+
+    def test_expired_old_report_is_ignored(self):
+        number = "+420777123456"
+        now = 2_000_000_000
+        self.assertEqual(
+            db.report_spoofing(self.con, CFG, "kdovolal", number,
+                               reported_at=now - 8 * db.DAY, now=now),
+            "expired",
+        )
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM spoofing_reports").fetchone()[0], 0)
 
 
 if __name__ == "__main__":
