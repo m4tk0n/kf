@@ -25,6 +25,7 @@ def connect(path):
     con.execute("PRAGMA foreign_keys=ON")
     with open(_SCHEMA, encoding="utf-8") as f:
         con.executescript(f.read())
+    _migrate_sources_table(con)
     _migrate_spoofing_columns(con)
     return con
 
@@ -41,6 +42,27 @@ class State:
     def set(self, key, value):
         self.data[key] = str(value)
 
+
+def _migrate_sources_table(con):
+    """Převod starší tabulky sources na sloupce id a name."""
+    cols = {r["name"] for r in con.execute("PRAGMA table_info(sources)")}
+    if cols == {"id", "name"}:
+        return
+    con.commit()
+    con.execute("PRAGMA foreign_keys=OFF")
+    try:
+        con.execute("BEGIN")
+        con.execute("CREATE TABLE sources_new (id INTEGER PRIMARY KEY, name TEXT NOT NULL UNIQUE)")
+        old_col = "name" if "name" in cols else "code"
+        con.execute("INSERT INTO sources_new(id,name) SELECT id," + old_col + " FROM sources")
+        con.execute("DROP TABLE sources")
+        con.execute("ALTER TABLE sources_new RENAME TO sources")
+        con.commit()
+    except Exception:
+        con.rollback()
+        raise
+    finally:
+        con.execute("PRAGMA foreign_keys=ON")
 
 def _migrate_spoofing_columns(con):
     """Převede starší DB z reported_at na first_seen/last_seen."""
@@ -159,7 +181,7 @@ def _verdict_id(con, code):
 
 def _source_id(con, source, cfg):
     """Zdroje jsou v DB pouze jako ID a název; parametry zůstávají v TOML."""
-    name = str(cfg.get(source, {}).get("name", source)).strip() or source
+    name = source
     con.execute("INSERT OR IGNORE INTO sources(name) VALUES(?)", (name,))
     return con.execute("SELECT id FROM sources WHERE name=?", (name,)).fetchone()["id"]
 
@@ -238,6 +260,7 @@ def add(con, cfg, source, rec, now=None):
     source_cfg = cfg.get(source, {})
     trust = int(source_cfg.get("weight", 3))
     official = trust >= 10
+    reported = int(rec.reported_at) if rec.reported_at is not None else now
 
     number = con.execute("SELECT id FROM numbers WHERE e164=?", (e164,)).fetchone()
     if number is None:
@@ -292,7 +315,7 @@ def add(con, cfg, source, rec, now=None):
             (reported, nid, source_id),
         )
 
-    recompute(con, nid, now)
+    recompute(con, nid, cfg, now)
     con.execute("UPDATE numbers SET last_seen=? WHERE id=?", (now, nid))
     return status
 
@@ -331,13 +354,13 @@ def stats(con):
         """SELECT v.code,COUNT(*) AS n FROM numbers p
            JOIN verdicts v ON v.id=p.verdict_id GROUP BY v.code ORDER BY n DESC"""
     ):
-        lines.append("  %-6s %d" % (r["name"], r["n"]))
+        lines.append("  %-6s %d" % (r["code"], r["n"]))
     lines.append("Hlášení podle zdroje:")
     for r in con.execute(
         """SELECT s.name,COUNT(*) AS n FROM observations o
            JOIN sources s ON s.id=o.source_id GROUP BY s.name ORDER BY s.name"""
     ):
-        lines.append("  %-20s %d" % (r["code"], r["n"]))
+        lines.append("  %-20s %d" % (r["name"], r["n"]))
     lines.append("Aktivní spoofing: %d" % len(active_spoofing(con)))
     lines.append("Celkem evidovaných spoofingů: %d" % con.execute(
         "SELECT COUNT(*) FROM spoofing_reports"
