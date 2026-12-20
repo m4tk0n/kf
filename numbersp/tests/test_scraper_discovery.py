@@ -68,7 +68,9 @@ class WordPressDiscoveryTests(unittest.TestCase):
     def test_http_431_without_cursor_progress_stops_the_pass(self):
         blocked = (None, 431, None, "HTTP 431")
         fetcher = FakeFetcher([(wp_page(), 200, None, ""), blocked, blocked, blocked, blocked])
-        with patch.object(scraper_discovery, "add_urls", return_value=0):
+        with patch.object(scraper_discovery, "add_urls", return_value=0), \
+             patch.object(scraper_discovery, "fetch_with_recovery",
+                          side_effect=lambda current, url, context="": current.get(url)):
             first = scraper_discovery.wp_api_enqueue(
                 self.db, "najdicislo", fetcher, self.cfg, max_pages=2
             )
