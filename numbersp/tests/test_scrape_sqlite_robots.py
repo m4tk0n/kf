@@ -42,8 +42,9 @@ class RobotsFetchRetryTests(unittest.TestCase):
         self.assertIsNot(fetcher.robots, False)
         self.assertEqual(fetcher.robots_status, "HTTP 200")
         self.assertEqual(session.get.call_count, 2)
-        pause.assert_called_once()
-        resume.assert_called_once()
+        sleep.assert_called_once_with(2)
+        pause.assert_not_called()
+        resume.assert_not_called()
 
     def test_robots_retries_transient_server_errors(self):
         session = Mock()
@@ -56,7 +57,9 @@ class RobotsFetchRetryTests(unittest.TestCase):
         self.assertIsNot(fetcher.robots, False)
         self.assertEqual(fetcher.robots_status, "HTTP 200")
         self.assertEqual(session.get.call_count, 2)
-        sleep.assert_called_once_with(2)
+        pause.assert_called_once()
+        resume.assert_called_once()
+        sleep.assert_not_called()
 
     def test_robots_stays_unavailable_after_retry_budget(self):
         session = Mock()
