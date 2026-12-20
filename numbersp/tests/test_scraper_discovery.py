@@ -37,7 +37,7 @@ class WordPressDiscoveryTests(unittest.TestCase):
         self.cfg = {
             "base": "https://najdicislo.cz",
             "wp_api": "/wp-json/wp/v2/telefon",
-            "num_re": r"^/telefon/(\\+?\\d{6,16})/?$",
+            "num_re": r"^/telefon/(\+?\d{6,16})/?$",
         }
 
     def tearDown(self):
