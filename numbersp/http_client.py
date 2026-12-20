@@ -30,15 +30,13 @@ class SharedHTTPClient:
 
     def get(self, url, timeout=HTTP_TIMEOUT):
         """GET with common pacing, timeout and one HTTP 431 cookie-reset retry."""
-        if self.delay > 0:
-            time.sleep(self.delay)
+        time.sleep(self.delay)
         response = self.session.get(url, timeout=timeout)
         if response.status_code == 431:
             try:
                 self.session.cookies.clear()
             except Exception:
                 pass
-            if self.delay > 0:
-                time.sleep(self.delay)
+            time.sleep(self.delay)
             response = self.session.get(url, timeout=timeout)
         return response
