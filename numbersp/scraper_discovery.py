@@ -31,19 +31,8 @@ def wp_api_enqueue(db, name, fetcher, cfg, max_pages=WP_API_PAGES_PER_CALL):
     added_total, scanned, at_end, rate_hits = 0, 0, False, 0
     while scanned < max_pages:
         url = (f"{base}{api}?per_page=100&orderby=id&order=asc&_fields=link&page={page}")
-        text, status, retry, error = fetcher.get(url)
-        if status == 431:
-            # HTTP 431 často způsobí narostlá cookie v dlouho používané session.
-            # Vyčisti cookies a zkus stránku ještě jednou; při opakování chyby
-            # skonči tento průchod a ponech kurzor na stejné stránce pro další běh.
-            try:
-                fetcher.session.cookies.clear()
-            except Exception:
-                pass
-            print(f"[{name}] API seznam: HTTP 431, čistím cookies a opakuji stránku {page}.",
-                  flush=True)
-            text, status, retry, error = fetcher.get(url)
-        if status in (429, 503):
+        text, status, retry, error = fetch_with_recovery(fetcher, url, 'WordPress API')
+        if status in RETRYABLE_HTTP_STATUSES:
             rate_hits += 1
             wait = retry_delay(retry, rate_hits)
             pause_source(db, name, timestamp() + wait, status, error)
@@ -176,8 +165,8 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
         print(f"[{name}] PROHLEDÁVÁM SITEMAP: {sitemap}", flush=True)
 
         while True:
-            text, status, retry, error = fetcher.get(sitemap)
-            if status not in (429, 503):
+            text, status, retry, error = fetch_with_recovery(fetcher, sitemap, 'sitemap')
+            if status not in RETRYABLE_HTTP_STATUSES:
                 break
 
             rate_limit_hits += 1
