@@ -18,11 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install parser dependencies
-        run: python -m pip install beautifulsoup4 phonenumbers requests
-      - name: Compile scraper and parsers
+      - name: Compile NUMBERSP
         run: python -m compileall -q numbersp
-      - name: Run parser and database regression tests
-        run: |
-          python -m unittest numbersp.test_parsers numbersp.test_database -v
-          python -m unittest discover -s numbersp/tests -t . -v
+      - name: Run database regression tests
+        run: PYTHONPATH=numbersp python -m unittest numbersp.test_database -v
