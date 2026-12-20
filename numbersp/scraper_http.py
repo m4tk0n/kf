@@ -165,10 +165,6 @@ def fetch_with_recovery(fetcher, url, context=""):
 # Stránkování a seznamy
 LIST_PATH_RE = re.compile(r"/(?:page|strana|stranka)/\d+/?$", re.I)
 LIST_QUERY_RE = re.compile(r"(?:^|&)(?:page|paged|strana|stranka|pg)=\d+(?:&|$)", re.I)
-EXTRA = {
-    "kdovolal_hledam": {"list_re": r"^/(?:category|kategorie)/[^/]+(?:/page/\d+)?/?$"},
-}
-
 
 def parse_document(html):
     """Použije XML parser pro RSS/feed/sitemap, HTML parser pro běžné stránky."""
@@ -185,7 +181,7 @@ def parse_document(html):
 
 def listing_links(html, page_url, name, limit=60):
     host = urlparse(SITES[name]["base"]).netloc
-    extra = EXTRA.get(name, {}).get("list_re")
+    extra = SITES.get(name, {}).get("list_re")
     num_re = SITES[name]["num_re"]
     found = []
     soup = parse_document(html)
