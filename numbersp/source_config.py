@@ -99,3 +99,10 @@ PREFIX_COUNTRY = {
     "31": "NL", "32": "BE", "41": "CH",
     "40": "RO", "359": "BG",
 }
+
+
+# Shared runtime policy: these values are identical for every source.
+DEFAULT_DELAY = 3.0
+ROBOTS_TIMEOUT = 25
+HTTP_TIMEOUT = 25
+RETRYABLE_HTTP_STATUSES = frozenset({408, 425, 429, 431, 500, 502, 503, 504, 522, 524})
