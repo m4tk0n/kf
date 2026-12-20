@@ -1,6 +1,6 @@
 # NUMBERSP – sběr a vyhodnocení telefonních čísel
 
-Kód je ve složce `numbersp`. Databáze se vytváří podle `schema.sql`.
+Kód je ve složce `numbersp`. Databáze se vytváří podle `schema.sql` v `~/numbersp/data/numbers.db`.
 
 ## Databáze
 
