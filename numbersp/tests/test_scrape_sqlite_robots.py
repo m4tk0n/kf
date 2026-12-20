@@ -22,12 +22,14 @@ class RobotsFetchRetryTests(unittest.TestCase):
         with (
             patch.object(scrape_sqlite, "cffi_requests", None),
             patch.object(scrape_sqlite.requests, "Session", return_value=session),
+            patch.object(scrape_sqlite._http_module, "pause_source") as pause,
+            patch.object(scrape_sqlite._http_module, "wait_for_source_resume") as resume,
             patch.object(scrape_sqlite.time, "sleep") as sleep,
         ):
             fetcher = scrape_sqlite.SiteFetcher(
                 "https://example.test", 0, None, "test"
             )
-        return fetcher, sleep
+        return fetcher, sleep, pause, resume
 
     def test_robots_timeout_is_retried_and_then_loaded(self):
         session = Mock()
@@ -36,11 +38,12 @@ class RobotsFetchRetryTests(unittest.TestCase):
             scrape_sqlite.requests.Timeout("temporary timeout"),
             self.make_response(),
         ]
-        fetcher, sleep = self.build_fetcher(session)
+        fetcher, sleep, pause, resume = self.build_fetcher(session)
         self.assertIsNot(fetcher.robots, False)
         self.assertEqual(fetcher.robots_status, "HTTP 200")
         self.assertEqual(session.get.call_count, 2)
-        sleep.assert_called_once_with(2)
+        pause.assert_called_once()
+        resume.assert_called_once()
 
     def test_robots_retries_transient_server_errors(self):
         session = Mock()
@@ -49,7 +52,7 @@ class RobotsFetchRetryTests(unittest.TestCase):
             self.make_response(502),
             self.make_response(),
         ]
-        fetcher, sleep = self.build_fetcher(session)
+        fetcher, sleep, pause, resume = self.build_fetcher(session)
         self.assertIsNot(fetcher.robots, False)
         self.assertEqual(fetcher.robots_status, "HTTP 200")
         self.assertEqual(session.get.call_count, 2)
@@ -59,7 +62,7 @@ class RobotsFetchRetryTests(unittest.TestCase):
         session = Mock()
         session.headers = {}
         session.get.side_effect = scrape_sqlite.requests.Timeout("offline")
-        fetcher, _ = self.build_fetcher(session)
+        fetcher, _, _, _ = self.build_fetcher(session)
         self.assertIs(fetcher.robots, False)
         self.assertEqual(fetcher.robots_status, "Timeout")
         self.assertEqual(session.get.call_count, 4)
