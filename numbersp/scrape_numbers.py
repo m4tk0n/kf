@@ -37,7 +37,7 @@ try:
     )
 except ImportError:
     from source_config import (
-        UA, HEADERS, SITES, DEFAULT_SITES, PREFIX_COUNTRY, normalize,
+        UA, HEADERS, SITES, DEFAULT_SITES, PREFIX_COUNTRY, normalize, RETRYABLE_HTTP_STATUSES,
     )
 
 
