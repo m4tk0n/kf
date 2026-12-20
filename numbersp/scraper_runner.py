@@ -1,5 +1,8 @@
 """Per-source scrape orchestration and persistent queue processing."""
 
+import contextlib
+import io
+
 try:
     from .scraper_core import *
     from .scraper_http import *
@@ -75,7 +78,13 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                 latest_total[k] += res[k]
             next_latest = time.time() + latest_every * 60
         if not queue_prepared:
-            prepare_queue(db, name, fetcher, max_age_days)
+            if watch:
+                # V nonstop režimu ponecháme terminál jen pro nově nalezená čísla
+                # a skutečné chyby; příprava fronty proběhne potichu.
+                with contextlib.redirect_stdout(io.StringIO()):
+                    prepare_queue(db, name, fetcher, max_age_days)
+            else:
+                prepare_queue(db, name, fetcher, max_age_days)
             queue_prepared = True
         # Po průchodu nejnovějších znovu ověř limit, než stáhneme další detail.
         if details >= target:
@@ -116,15 +125,17 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                             "last_error='',finished_at='' WHERE source=? AND status='done' "
                             f"AND url IN ({','.join('?' * len(chunk))})", [name] + chunk)
                         n += cur.rowcount
-                print(f"[{name}] Nic nového ke stažení - kontroluji znovu {n} čísel "
-                      f"z odkazů na webu (od začátku).", flush=True)
+                if not watch:
+                    print(f"[{name}] Nic nového ke stažení - kontroluji znovu {n} čísel "
+                          f"z odkazů na webu (od začátku).", flush=True)
                 if n:
                     continue
             if watch and latest_every:
                 remaining = int(next_latest - time.time())
                 if remaining > 0:
-                    print(f"[{name}] Fronta je prázdná; další kontrola nejnovějších za "
-                          f"{remaining // 60} min {remaining % 60} s (Ctrl+C ukončí).", flush=True)
+                    if not watch:
+                        print(f"[{name}] Fronta je prázdná; další kontrola nejnovějších za "
+                              f"{remaining // 60} min {remaining % 60} s (Ctrl+C ukončí).", flush=True)
                     while time.time() < next_latest:
                         time.sleep(min(30, max(1, next_latest - time.time())))
                 continue
@@ -134,11 +145,6 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
         url, hint = item["url"], item["hint"]
         # Visible heartbeat before every network operation: a quiet terminal
         # must never look like a dead process while a request is in flight.
-        print(
-            f"[{name}] STAHUJI FRONTU: položka {item['id']}, "
-            f"pokus {item['attempts'] + 1}, stránka {pages + 1}: {url}",
-            flush=True,
-        )
         html, status, retry, error = fetcher.get(url)
 
         if status in (429, 503):
@@ -220,7 +226,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                 number, country = hinted_number, "CZ"
             if not number:
                 list_pages += 1
-                if list_pages % 25 == 0:
+                if list_pages % 25 == 0 and not watch:
                     print(f"[{name}] seznamů {list_pages}, zkontrolováno čísel {details}, "
                           f"nových {new_here}, změn kategorie {len(changed)}, "
                           f"unikátních čísel v odkazech {len(seen_urls)}", flush=True)
@@ -258,12 +264,13 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                 should_save = is_new is not None
                 unknown_streak = update_unknown_streak(unknown_streak, record.get("presentation"))
                 old_cat, new_cat = record.pop("_old_category", None), record["category"]
-                if not should_save:
+                if not should_save and not watch:
                     print(f"[{name}] přeskočeno ukládání {number} ({new_cat}) podle filtru kategorií",
                           flush=True)
                 if old_cat and new_cat != "unknown" and old_cat != new_cat:
                     changed.append((number, old_cat, new_cat))
-                    print(f"[{name}] ZMĚNA KATEGORIE {number}: {old_cat} -> {new_cat}", flush=True)
+                    if not watch:
+                        print(f"[{name}] ZMĚNA KATEGORIE {number}: {old_cat} -> {new_cat}", flush=True)
                 if is_new:
                     new_here += 1
                     shown = ((record.get("presentation") or {}).get("label")
@@ -271,11 +278,11 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                     print(f"[{name} nové {new_here}" + (f"/{target}" if target != float("inf") else "")
                           + f"] {number} {shown or record['category']}",
                           flush=True)
-                    if new_here % 200 == 0:
+                    if new_here % 200 == 0 and not watch:
                         print(f"Celkem v DB: {count_numbers(db)}", flush=True)
                 elif should_save:
                     updated_here += 1
-                if details % 100 == 0:
+                if details % 100 == 0 and not watch:
                     print(f"[{name}] zkontrolováno detailů {details} (nových {new_here}, "
                           f"známých {updated_here}, změn kategorie {len(changed)})", flush=True)
 
