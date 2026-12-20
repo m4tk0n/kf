@@ -51,11 +51,18 @@ class WordPressDiscoveryTests(unittest.TestCase):
 
     def test_advances_even_when_page_has_no_new_urls(self):
         fetcher = FakeFetcher([(wp_page(), 200, None, "")])
-        with patch.object(scraper_discovery, "add_urls", return_value=0):
+        discovered = []
+
+        def capture_urls(_db, _source, items):
+            discovered.extend(items)
+            return 0  # all discovered URLs are already known
+
+        with patch.object(scraper_discovery, "add_urls", side_effect=capture_urls):
             more_work = scraper_discovery.wp_api_enqueue(
                 self.db, "najdicislo", fetcher, self.cfg, max_pages=1
             )
         self.assertTrue(more_work)
+        self.assertEqual(len(discovered), 100)
         self.assertEqual(self.cursor(), 2)
 
     def test_http_431_without_cursor_progress_stops_the_pass(self):
