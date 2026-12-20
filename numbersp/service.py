@@ -47,6 +47,39 @@ def table_counts(con: sqlite3.Connection) -> list[tuple[str, int]]:
     return result
 
 
+def print_table(con: sqlite3.Connection, table: str) -> None:
+    """Vypíše obsah jedné existující tabulky ve formátu podobném sqlite .mode line."""
+    row = con.execute(
+        "SELECT name FROM sqlite_master WHERE type='table' AND name=?",
+        (table,),
+    ).fetchone()
+    if row is None:
+        available = [
+            r["name"] for r in con.execute(
+                "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%' ORDER BY name"
+            )
+        ]
+        raise ValueError(
+            f"Tabulka '{table}' neexistuje. Dostupné tabulky: {', '.join(available)}"
+        )
+
+    quoted = '"' + table.replace('"', '""') + '"'
+    cursor = con.execute(f"SELECT * FROM {quoted}")
+    columns = [item[0] for item in cursor.description]
+    print("=" * 60)
+    print(f"NUMBERSP – TABULKA: {table}")
+    print("=" * 60)
+    count = 0
+    for count, row in enumerate(cursor, 1):
+        print(f"\n--- ZÁZNAM {count} ---")
+        for column, value in zip(columns, row):
+            print(f"{column:<22} = {value if value is not None else 'NULL'}")
+    if count == 0:
+        print("Tabulka neobsahuje žádné záznamy.")
+    print("\n" + "=" * 60)
+    print(f"Celkem záznamů: {count}")
+
+
 def print_info(path: Path, con: sqlite3.Connection) -> None:
     print("=" * 52)
     print("NUMBERSP – INFORMACE O DATABÁZI")
@@ -204,20 +237,30 @@ def main(argv: list[str] | None = None) -> int:
     actions.add_argument("--cleardb", action="store_true", help="smazat data, zachovat strukturu a provést VACUUM")
     actions.add_argument("--deletedb", action="store_true", help="odstranit databázi a nabídnout vytvoření nové")
     actions.add_argument("--infodb", action="store_true", help="zobrazit informace o databázi")
+    parser.add_argument("--tab", metavar="TABULKA", help="s --infodb vypíše obsah zvolené tabulky")
     parser.add_argument("--db", type=Path, default=DEFAULT_DB, help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
     path = args.db.expanduser().resolve()
 
     try:
         if args.createdb:
+            if args.tab:
+                parser.error("--tab lze použít pouze společně s --infodb")
             return create_db(path)
         if args.cleardb:
+            if args.tab:
+                parser.error("--tab lze použít pouze společně s --infodb")
             return clear_db(path)
         if args.deletedb:
+            if args.tab:
+                parser.error("--tab lze použít pouze společně s --infodb")
             return delete_db(path)
         con = open_db(path)
         try:
-            print_info(path, con)
+            if args.tab:
+                print_table(con, args.tab)
+            else:
+                print_info(path, con)
         finally:
             con.close()
         return 0
