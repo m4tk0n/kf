@@ -48,9 +48,9 @@ class SiteFetcher:
             try:
                 if self.delay > 0:
                     time.sleep(self.delay)
-                response = self.session.get(url, timeout=25)
+                response = self.session.get(url, timeout=ROBOTS_TIMEOUT)
                 self.robots_status = f"HTTP {response.status_code}"
-                if response.status_code in (500, 502, 504):
+                if response.status_code in (408, 425, 500, 502, 504, 522, 524):
                     transient_failures += 1
                     if transient_failures <= 3:
                         wait = min(2 ** transient_failures, 8)
@@ -60,6 +60,18 @@ class SiteFetcher:
                             flush=True,
                         )
                         time.sleep(wait)
+                        continue
+                    self.robots = False
+                    break
+                if response.status_code == 431:
+                    failures += 1
+                    try:
+                        self.session.cookies.clear()
+                    except Exception:
+                        pass
+                    if failures <= 1:
+                        print(f"{self.name}: robots.txt HTTP 431; mažu cookies a opakuji.",
+                              flush=True)
                         continue
                     self.robots = False
                     break
@@ -115,7 +127,15 @@ class SiteFetcher:
             time.sleep(self.delay)
         started = time.monotonic()
         try:
-            response = self.session.get(url, timeout=25)
+            response = self.session.get(url, timeout=HTTP_TIMEOUT)
+            # HTTP 431 commonly means the accumulated Cookie header is too large.
+            # Clear cookies and retry the same URL once before queue-level backoff.
+            if response.status_code == 431:
+                try:
+                    self.session.cookies.clear()
+                except Exception:
+                    pass
+                response = self.session.get(url, timeout=HTTP_TIMEOUT)
         except Exception as exc:
             elapsed = time.monotonic() - started
             if self.show_latency:
@@ -138,7 +158,7 @@ class SiteFetcher:
             )
         if status == 200:
             return decode_body(response), status, None, ""
-        if status in (429, 503):
+        if status in RETRYABLE_HTTP_STATUSES:
             return None, status, response.headers.get("Retry-After"), f"HTTP {status}"
         if status in (401, 403):
             return None, status, None, f"HTTP {status} přístup zakázán"
