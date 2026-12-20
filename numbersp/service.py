@@ -232,7 +232,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Servisní nástroje NUMBERSP – správa SQLite databáze."
     )
-    actions = parser.add_mutually_exclusive_group(required=True)
+    actions = parser.add_mutually_exclusive_group(required=False)
     actions.add_argument("--createdb", action="store_true", help="vytvořit databázi podle schema.sql")
     actions.add_argument("--cleardb", action="store_true", help="smazat data, zachovat strukturu a provést VACUUM")
     actions.add_argument("--deletedb", action="store_true", help="odstranit databázi a nabídnout vytvoření nové")
@@ -241,6 +241,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--db", type=Path, default=DEFAULT_DB, help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
     path = args.db.expanduser().resolve()
+
+    if not any((args.createdb, args.cleardb, args.deletedb, args.infodb)) and not args.tab:
+        return interactive_menu(path)
+    if args.tab and not args.infodb:
+        parser.error("--tab lze použít pouze společně s --infodb")
 
     try:
         if args.createdb:
