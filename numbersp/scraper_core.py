@@ -48,7 +48,6 @@ except ImportError:
     from parsers.presentation import build_presentation, normalize_category, update_unknown_streak
 
 DEFAULT_DB = "~/numbersp/numbers.db"
-DEFAULT_DELAY = 3.0  # společná prodleva pro každý HTTP požadavek všech zdrojů
 BUSY_TIMEOUT = 60
 CATEGORIES = ("scam", "spam", "safe", "neutral", "unknown")
 
