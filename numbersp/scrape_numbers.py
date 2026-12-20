@@ -43,10 +43,10 @@ except ImportError:
 
 try:
     from .http_client import SharedHTTPClient, retry_delay
-    from .source_config import HTTP_TIMEOUT, ROBOTS_TIMEOUT
+    from .source_config import DEFAULT_DELAY, HTTP_TIMEOUT, ROBOTS_TIMEOUT
 except ImportError:
     from http_client import SharedHTTPClient, retry_delay
-    from source_config import HTTP_TIMEOUT, ROBOTS_TIMEOUT
+    from source_config import DEFAULT_DELAY, HTTP_TIMEOUT, ROBOTS_TIMEOUT
 
 def progress(message):
     print(message, flush=True)
@@ -697,7 +697,7 @@ def main():
     ap.add_argument(
         "--delay",
         type=float,
-        default=3.0,
+        default=DEFAULT_DELAY,
     )
 
     ap.add_argument(
