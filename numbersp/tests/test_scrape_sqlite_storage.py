@@ -7,7 +7,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scrape_sqlite import (open_db, save_record, refresh_known_urls, add_urls,
-                           skip_invalid_detail_queue)
+                           skip_invalid_detail_queue, promote_discovery_overflow)
 from scrape_numbers import SITES, normalize
 from build_database import build
 
@@ -37,6 +37,48 @@ class SourceRecordStorageTests(unittest.TestCase):
             "source_data": source_data or {"tellows_score": 2, "tellows_searches": 17},
             "fetched_at": "2026-12-19T00:00:00+00:00",
         }
+
+    def test_discovered_urls_overflow_instead_of_being_dropped(self):
+        items = [(f"https://example.test/phone/{i}", None) for i in range(1200)]
+        added = add_urls(self.db, "test-source", items)
+        self.assertEqual(added, 1200)
+        self.assertEqual(self.db.execute(
+            "SELECT COUNT(*) FROM scrape_queue WHERE source='test-source' AND status='pending'"
+        ).fetchone()[0], 500)
+        self.assertEqual(self.db.execute(
+            "SELECT COUNT(*) FROM scrape_discovery_overflow WHERE source='test-source'"
+        ).fetchone()[0], 700)
+
+        # Once the active batch is completed, the next batch is promoted.
+        self.db.execute(
+            "UPDATE scrape_queue SET status='done',finished_at='2026-12-20' "
+            "WHERE source='test-source'"
+        )
+        self.assertEqual(promote_discovery_overflow(self.db, "test-source"), 500)
+        self.assertEqual(self.db.execute(
+            "SELECT COUNT(*) FROM scrape_queue WHERE source='test-source' AND status='pending'"
+        ).fetchone()[0], 500)
+        self.assertEqual(self.db.execute(
+            "SELECT COUNT(*) FROM scrape_discovery_overflow WHERE source='test-source'"
+        ).fetchone()[0], 200)
+
+        # Repeated discovery cannot create duplicate deferred URLs.
+        self.assertEqual(add_urls(self.db, "test-source", items), 0)
+
+        self.db.execute(
+            "UPDATE scrape_queue SET status='done',finished_at='2026-12-20' "
+            "WHERE source='test-source'"
+        )
+        self.assertEqual(promote_discovery_overflow(self.db, "test-source"), 200)
+        self.assertEqual(self.db.execute(
+            "SELECT COUNT(*) FROM scrape_discovery_overflow WHERE source='test-source'"
+        ).fetchone()[0], 0)
+        self.assertLessEqual(self.db.execute(
+            "SELECT COUNT(*) FROM scrape_queue WHERE source='test-source'"
+        ).fetchone()[0], 1000)
+        self.assertEqual(self.db.execute(
+            "SELECT COUNT(*) FROM scrape_queue WHERE source='test-source' AND status='pending'"
+        ).fetchone()[0], 200)
 
     def test_category_filter_saves_selected_new_categories_only(self):
         selected = {"scam", "spam", "safe", "unknown"}
