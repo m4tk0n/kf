@@ -1,25 +1,12 @@
-# Konfigurace zdrojů NUMBERSP.
-# Každá aktivní sekce musí mít odpovídající modul source/<název>.py.
-# weight          důvěryhodnost zdroje 0–10
-# half_life       počet dní do poklesu váhy na polovinu
-# lock_days       počet dní, kdy oficiální zdroj s vahou >= official_weight
-#                 potlačí slabší komunitní hlášení
-# interval_hours  interval opakování v režimu --loop
-# delay           minimální prodleva mezi HTTP požadavky v sekundách
-# jitter          náhodná dodatečná prodleva v sekundách
-#
-# U testovacích URL je enabled=true určeno pro ověřovací běh.
-# Před ostrým hromadným sběrem je nutné respektovat podmínky webu a robots.txt.
-
 [global]
 db = "~/numbersp/data/numbers.db"
 logs = ""
 official_weight = 10
-user_agent = "NUMBERSP/1.0 (+local research; contact: configure-before-use)"
+user_agent = "NUMBERSP/1.0 (+local research)"
 
-# Komunitní zdroje
 [kdovolal]
-enabled = true # Testovací zdroj – omezený běh, max_pages=1.
+name = "kdovolal.cz"
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 2
@@ -31,7 +18,8 @@ score_bad_min = 8
 score_higher_is_worse = true
 
 [kdomivolal]
-enabled = true # Testovací URL dle zadání – omezený běh, max_pages=1.
+name = "kdomivolal.cz"
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 2
@@ -42,8 +30,20 @@ max_pages = 1
 score_bad_min = 8
 score_higher_is_worse = true
 
+[telefonnidatabaze]
+name = "telefonnidatabaze.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.telefonnidatabaze.cz/"
+max_pages = 1
+
 [muzutozvednout]
-enabled = false # Čeká na ověření robots.txt a podmínek automatického sběru.
+name = "muzutozvednout.cz"
+enabled = false
 weight = 3
 half_life = 365
 interval_hours = 24
@@ -51,32 +51,119 @@ delay = 3.0
 jitter = 1.5
 page_url = "https://www.muzutozvednout.cz/"
 max_pages = 1
+
+[vyhledatcislo]
+name = "vyhledatcislo.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.vyhledatcislo.cz/"
+max_pages = 1
+
+[tellows]
+name = "tellows.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.tellows.cz/"
+max_pages = 1
 score_bad_min = 8
 score_higher_is_worse = true
 
-# Oficiální varování. RSS NÚKIB je veřejně uváděný feed.
-# Zdroj zůstává vypnutý do ověření robots.txt a podmínek pro automatické použití.
-[rss_police]
+[zmeskane]
+name = "zmeskane.cz"
 enabled = false
-weight = 10
-half_life = 120
-lock_days = 30
-spoofing_days = 30
-interval_hours = 12
-delay = 5.0
-jitter = 3.0
-max_items = 100
-urls = ["https://www.nukib.cz/rss.xml"]
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.zmeskane.cz/"
+max_pages = 1
 
-# Bankovní feedy doplníme až podle konkrétních bank a jejich oficiálních RSS/API.
-[rss_banky]
+[neznamicislo]
+name = "neznamicislo.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.neznamicislo.cz/"
+max_pages = 1
+
+[policie]
+name = "Policie ČR"
 enabled = false
 weight = 10
 half_life = 120
 lock_days = 30
 spoofing_days = 30
-interval_hours = 12
+interval_hours = 168
 delay = 5.0
 jitter = 3.0
-max_items = 100
+urls = []
+
+[nukib]
+name = "NÚKIB"
+enabled = false
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 5.0
+jitter = 3.0
+urls = []
+
+[coi]
+name = "ČOI"
+enabled = false
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 168
+delay = 5.0
+jitter = 3.0
+urls = []
+
+[banky]
+name = "Banky"
+enabled = false
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 5.0
+jitter = 3.0
+urls = []
+
+[operatori]
+name = "Operátoři"
+enabled = false
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 5.0
+jitter = 3.0
+urls = []
+
+[github_lists]
+name = "GitHub veřejné seznamy"
+enabled = false
+weight = 2
+half_life = 180
+interval_hours = 168
+delay = 2.0
+jitter = 1.0
 urls = []
