@@ -1,0 +1,169 @@
+[global]
+db = "~/numbersp/data/numbers.db"
+logs = ""
+official_weight = 10
+user_agent = "NUMBERSP/1.0 (+local research)"
+
+[kdovolal]
+name = "kdovolal.cz"
+enabled = true
+weight = 3
+half_life = 365
+interval_hours = 2
+delay = 2.0
+jitter = 1.0
+page_url = "https://www.kdovolal.cz/"
+max_pages = 1
+score_bad_min = 8
+score_higher_is_worse = true
+
+[kdomivolal]
+name = "kdomivolal.cz"
+enabled = true
+weight = 3
+half_life = 365
+interval_hours = 2
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.kdomivolal.cz/"
+max_pages = 1
+score_bad_min = 8
+score_higher_is_worse = true
+
+[telefonnidatabaze]
+name = "telefonnidatabaze.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.telefonnidatabaze.cz/"
+max_pages = 1
+
+[muzutozvednout]
+name = "muzutozvednout.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.muzutozvednout.cz/"
+max_pages = 1
+
+[vyhledatcislo]
+name = "vyhledatcislo.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.vyhledatcislo.cz/"
+max_pages = 1
+
+[tellows]
+name = "tellows.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.tellows.cz/"
+max_pages = 1
+score_bad_min = 8
+score_higher_is_worse = true
+
+[zmeskane]
+name = "zmeskane.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.zmeskane.cz/"
+max_pages = 1
+
+[neznamicislo]
+name = "neznamicislo.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.neznamicislo.cz/"
+max_pages = 1
+
+[policie]
+name = "Policie ČR"
+enabled = false
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 168
+delay = 5.0
+jitter = 3.0
+urls = []
+
+[nukib]
+name = "NÚKIB"
+enabled = false
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 5.0
+jitter = 3.0
+urls = []
+
+[coi]
+name = "ČOI"
+enabled = false
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 168
+delay = 5.0
+jitter = 3.0
+urls = []
+
+[banky]
+name = "Banky"
+enabled = false
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 5.0
+jitter = 3.0
+urls = []
+
+[operatori]
+name = "Operátoři"
+enabled = false
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 5.0
+jitter = 3.0
+urls = []
+
+[github_lists]
+name = "GitHub veřejné seznamy"
+enabled = false
+weight = 2
+half_life = 180
+interval_hours = 168
+delay = 2.0
+jitter = 1.0
+urls = []
