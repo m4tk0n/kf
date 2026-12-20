@@ -81,6 +81,8 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
             break
         if not html:
             stats["failed"] += 1
+            if status in (404, 410):
+                retry_locked(complete_discovered_url, db, name, url, "notfound", error)
             print(
                 f"[{name}] NEJNOVĚJŠÍ DETAIL {index}/{len(urls)}: "
                 f"bez obsahu (HTTP {status or '-'}; {error or 'bez odpovědi'})",
@@ -90,6 +92,8 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
         try:
             record = build_record(name, cfg, parser, url, html)
             if not record:
+                retry_locked(complete_discovered_url, db, name, url, "skipped",
+                             "latest_pass_no_record")
                 continue
             if name == "tellows":
                 national = record["number"].lstrip("+")
@@ -139,9 +143,7 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
             stats["changed"] += 1
         else:
             stats["same"] += 1
-        retry_locked(db.execute,
-                     "UPDATE scrape_queue SET status='done',finished_at=?,last_error='' "
-                     "WHERE source=? AND url=?", (now(), name, url))
+        retry_locked(complete_discovered_url, db, name, url, "done", "")
         if is_new is not None:
             retry_locked(bump_state, db, name)
         unknown_streak = update_unknown_streak(unknown_streak, record.get("presentation"))
