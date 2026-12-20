@@ -142,13 +142,10 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
     print(f"[{name}] PŘÍPRAVA FRONTY: kontroluji stáří uložených záznamů.", flush=True)
     refreshed = retry_locked(refresh_known_urls, db, name, pattern, max_age_days)
     print(f"[{name}] PŘÍPRAVA FRONTY: znovu zařazeno {refreshed} URL.", flush=True)
-    maps = [] if (cfg.get("lookup_only") or cfg.get("sitemap") is False) else [
-        (base + p, 0) for p in ("/sitemap.xml", "/sitemap_index.xml",
-                                "/sitemap-index.xml", "/wp-sitemap.xml")
-    ]
-    # Sitemap nemá pevný limit počtu detailů. URL ukládáme průběžně
-    # v dávkách, aby nonstop běh zvládl i velmi rozsáhlé sitemap soubory
-    # bez hromadění všech nalezených adres v paměti.
+    # Neprocházíme celé sitemap: často obsahují statisíce až miliony historických
+    # URL. Zpracováváme pouze odkazy z aktuálních seznamových/nejnovějších stránek.
+    # add_urls navíc tvrdě omezuje pracovní frontu na 500 čekajících URL na zdroj.
+    maps = []
     seen_maps, batch = set(), []
     found_count = 0
     added = 0
