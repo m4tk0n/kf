@@ -139,7 +139,7 @@ def main():
         print(db.stats(con))
         return
     if args.recompute:
-        print("přepočteno čísel:", db.recompute_all(con))
+        print("přepočteno čísel:", db.recompute_all(con, cfg))
         return
     if not args.source:
         parser.print_help()
