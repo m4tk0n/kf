@@ -29,7 +29,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
         msg = f"Robots.txt nelze bezpečně ověřit ({fetcher.robots_status})"
         retry_locked(set_state, db, name, last_error=msg)
         print(f"{name}: {msg} - zdroj přeskočen", flush=True)
-        return 0
+        return -1
 
     # Nejdřív se musí zkontrolovat nejnovější čísla. Starší frontu/sitemap
     # připravíme až po prvním průchodu nejnovějších.
