@@ -32,9 +32,6 @@ SITES = {
     },
     "kdovolal": {
         "base": "https://kdo-volal.eu",
-        # Sitemap tohoto webu vyjmenovává miliony čísel (22,9 mil. URL ve frontě
-        # za 2 hodiny). Fronta se plní jen z odkazů na stránkách a z "nejnovějších".
-        "sitemap": False,
         "seeds": [
             "/",
             "/numbers/last",
