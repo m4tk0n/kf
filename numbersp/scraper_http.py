@@ -2,8 +2,10 @@
 
 try:
     from .scraper_core import *
+    from .http_client import SharedHTTPClient
 except ImportError:
     from scraper_core import *
+    from http_client import SharedHTTPClient
 
 def decode_body(response):
     """Dekóduje text přednostně jako UTF-8, potom CP1250."""
@@ -26,14 +28,9 @@ class SiteFetcher:
         self.db = db
         self.name = name
         self.show_latency = getattr(type(self), "show_latency", False)
-        if cffi_requests:
-            self.session = cffi_requests.Session(impersonate="chrome131")
-            self.session.headers.update(HEADERS)
-            self.engine = "curl_cffi (Chrome)"
-        else:
-            self.session = requests.Session()
-            self.session.headers.update({"User-Agent": UA, **HEADERS})
-            self.engine = "requests (bez curl_cffi: pip install curl_cffi)"
+        self.client = SharedHTTPClient(delay)
+        self.session = self.client.session
+        self.engine = self.client.engine
         print(f"Engine: {self.engine}", flush=True)
 
         self.robots = None
@@ -46,9 +43,7 @@ class SiteFetcher:
         transient_failures = 0
         while True:
             try:
-                if self.delay > 0:
-                    time.sleep(self.delay)
-                response = self.session.get(url, timeout=ROBOTS_TIMEOUT)
+                response = self.client.get(url, timeout=ROBOTS_TIMEOUT)
                 self.robots_status = f"HTTP {response.status_code}"
                 if response.status_code in (408, 425, 500, 502, 504, 522, 524):
                     transient_failures += 1
@@ -60,18 +55,6 @@ class SiteFetcher:
                             flush=True,
                         )
                         time.sleep(wait)
-                        continue
-                    self.robots = False
-                    break
-                if response.status_code == 431:
-                    failures += 1
-                    try:
-                        self.session.cookies.clear()
-                    except Exception:
-                        pass
-                    if failures <= 1:
-                        print(f"{self.name}: robots.txt HTTP 431; mažu cookies a opakuji.",
-                              flush=True)
                         continue
                     self.robots = False
                     break
@@ -123,19 +106,9 @@ class SiteFetcher:
             print("Robots zakazuje přístup:", url, flush=True)
             return None, 0, None, "robots_disallowed"
 
-        if self.delay > 0:
-            time.sleep(self.delay)
         started = time.monotonic()
         try:
-            response = self.session.get(url, timeout=HTTP_TIMEOUT)
-            # HTTP 431 commonly means the accumulated Cookie header is too large.
-            # Clear cookies and retry the same URL once before queue-level backoff.
-            if response.status_code == 431:
-                try:
-                    self.session.cookies.clear()
-                except Exception:
-                    pass
-                response = self.session.get(url, timeout=HTTP_TIMEOUT)
+            response = self.client.get(url, timeout=HTTP_TIMEOUT)
         except Exception as exc:
             elapsed = time.monotonic() - started
             if self.show_latency:
