@@ -11,7 +11,7 @@ try:
 except ImportError:
     from scraper_discovery import *
 
-def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_categories=None):
+def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_categories=None, new_offset=0):
     """Znovu zkontroluje čísla s nejnovějším příspěvkem/komentářem a opraví kategorii."""
     latest_pages = LATEST.get(name, [])
     if not latest_pages:
@@ -50,7 +50,6 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
                         for old in bucket
                     ):
                         bucket.append(report)
-        print(f"[{name}] NEJNOVĚJŠÍ: {page} -> {len(found)} čísel", flush=True)
         for u in found:
             urls.setdefault(u, None)
     lookup_hints = {}
@@ -76,10 +75,6 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
     for index, url in enumerate(urls, 1):
         # latest_pass() performs detail requests before the regular queue starts.
         # Show a heartbeat here too, otherwise a slow request looks like a hang.
-        print(
-            f"[{name}] NEJNOVĚJŠÍ DETAIL {index}/{len(urls)}: {url}",
-            flush=True,
-        )
         html, status, retry, error = fetcher.get(url)
         if status in (429, 503):
             print(f"[{name}] NEJNOVĚJŠÍ: HTTP {status}, zbytek průchodu odložen", flush=True)
@@ -139,7 +134,7 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
         if is_new:
             stats["new"] += 1
             shown = (record.get("presentation") or {}).get("label") if new_cat == "unknown" else new_cat
-            print(f"[{name}]   + nové {number} {shown or new_cat}", flush=True)
+            print(f"[{name} nové {new_offset + stats['new']}] {number} {shown or new_cat}", flush=True)
         elif old_cat and new_cat != "unknown" and old_cat != new_cat:
             stats["changed"] += 1
             print(f"[{name}]   ~ ZMĚNA {number}: {old_cat} -> {new_cat}", flush=True)
@@ -159,9 +154,6 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
             raise
         except Exception:
             pass
-    print(f"[{name}] NEJNOVĚJŠÍ HOTOVO: zkontrolováno {stats['checked']} z {stats['seen']} "
-          f"(nových {stats['new']}, beze změny {stats['same']}, změněná kategorie "
-          f"{stats['changed']}, chyb {stats['failed']})", flush=True)
     return stats
 
 
