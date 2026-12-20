@@ -50,17 +50,21 @@ CREATE TABLE IF NOT EXISTS whitelist (
     note TEXT
 ) WITHOUT ROWID;
 
--- Jeden aktuální záznam spoofingu na číslo; po expiraci se odstraní.
+-- Jeden souhrnný záznam spoofingu na číslo s prvním a posledním nálezem.
 CREATE TABLE IF NOT EXISTS spoofing_reports (
     e164 TEXT PRIMARY KEY,
     status TEXT NOT NULL CHECK (status IN ('suspected', 'confirmed')),
     last_source TEXT NOT NULL,
     confidence INTEGER NOT NULL DEFAULT 0 CHECK (confidence BETWEEN 0 AND 10),
     confidence_source TEXT NOT NULL,
-    reported_at INTEGER NOT NULL,
+    first_seen INTEGER NOT NULL,
+    last_seen INTEGER NOT NULL,
     expires_at INTEGER NOT NULL,
     details TEXT
 ) WITHOUT ROWID;
 
 CREATE INDEX IF NOT EXISTS ix_spoofing_expires
     ON spoofing_reports(expires_at);
+
+CREATE INDEX IF NOT EXISTS ix_spoofing_last_seen
+    ON spoofing_reports(last_seen);
