@@ -1,4 +1,4 @@
-"""kdomivolal.eu - komunitní seznam (při HTTP 403 se interval automaticky natahuje)."""
+"""kdomivolal.cz - komunitní seznam pro omezené testovací běhy."""
 from base import ListingSource
 
 
