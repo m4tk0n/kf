@@ -1,11 +1,11 @@
 # NUMBERSP – sběr a vyhodnocení telefonních čísel
 
-Kód je ve složce `numbersp`. Databáze se vytváří podle `schema.sql` v
+Kód je ve složce `numbersp`. Databáze se vytváří podle `db/schema.sql` v
 `~/numbersp/data/numbers.db`.
 
 ## Zdroje dat
 
-Konfigurace zdrojů je v `sources.toml`; konkrétní parsery jsou v `source/`.
+Konfigurace zdrojů je v `config/sources.toml`; konkrétní parsery jsou v `source/`.
 Každý zdroj se spouští samostatně příkazem `python run.py NAZEV --loop`.
 Nespouštíme jeden dlouhý sekvenční proces pro všechny weby.
 
@@ -48,6 +48,24 @@ běžnou sběrnou smyčku; slouží k ověření rozsahů, operátorů a typu li
   číslo, klasifikace, skóre (pokud existuje), čas, zdroj a stručný technický
   kontext nutný k vysvětlení výsledku. Osobní údaje autorů komentářů se
   nezískávají.
+
+## Struktura projektu
+
+V kořeni zůstávají pouze vstupní a provozní soubory:
+
+- `run.py` – jediné vstupní místo pro spuštění parserů,
+- `service.py` – správa SQLite databáze,
+- `start_all.sh`, `stop_all.sh` – správa samostatných běhů v tmux,
+- `README.md` – dokumentace.
+
+Pomocné části jsou oddělené:
+
+- `db/` – databázová vrstva a `schema.sql`,
+- `lib/` – společné síťové a normalizační funkce,
+- `config/` – konfigurace zdrojů a whitelist,
+- `source/` – samostatné moduly jednotlivých zdrojů,
+- `tests/` – regresní testy,
+- `data/` – databáze a výstupy diagnostického dumpu.
 
 ## Spouštění v Termuxu
 
@@ -126,7 +144,7 @@ Samotná zmínka telefonního čísla v článku není důkaz spoofingu.
 
 ## Whitelist
 
-Soubor `whitelist.txt` používá formát:
+Soubor `config/whitelist.txt` používá formát:
 
     +420 800 123 456 | Název instituce | Poznámka
 
@@ -142,3 +160,9 @@ spoofing – podvodník může podvrhnout i číslo uvedené na whitelistu.
     python run.py muzutozvednout --loop
     python run.py --stats
     python run.py --recompute
+
+Správa databáze:
+
+    python service.py --createdb
+    python service.py --infodb
+    python service.py --infodb --tab sources
