@@ -4,6 +4,7 @@ from unittest.mock import patch
 
 from numbersp import source_config
 from numbersp import scraper_http
+from numbersp.http_client import SharedHTTPClient
 from numbersp.parsers import PARSERS
 
 
@@ -43,7 +44,12 @@ class ScraperHTTPTests(unittest.TestCase):
         fetcher.name = "najdicislo"
         fetcher.show_latency = False
         fetcher.robots = None
-        fetcher.session = FakeSession(responses)
+        client = SharedHTTPClient.__new__(SharedHTTPClient)
+        client.delay = 0
+        client.session = FakeSession(responses)
+        client.engine = "test"
+        fetcher.client = client
+        fetcher.session = client.session
         return fetcher
 
     def test_http_431_clears_cookies_and_retries_same_url(self):
