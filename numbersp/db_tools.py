@@ -255,7 +255,8 @@ def clear(db):
     print("Záloha nebude vytvořena.")
     print("Nalezené zálohy budou odstraněny.")
 
-    if input("\nPro potvrzení napiš SMAZAT: ") != "SMAZAT":
+    answer = input("\nPotvrdit vyčištění databáze? [a/y = ano]: ").strip().lower()
+    if answer not in ("a", "y", "ano", "yes"):
         print("Zrušeno.")
         return
 
@@ -288,7 +289,8 @@ def clear(db):
         print("Smazána záloha:", p)
 
     print("\nVšechny záznamy byly odstraněny.")
-    print("Pro fyzické zmenšení spusť: python3 db_tools.py vacuum")
+    print("Automaticky zmenšuji fyzický soubor databáze...")
+    vacuum(db)
 
 def vacuum(db):
     con = connect(db)
@@ -320,7 +322,8 @@ def clean_queue(db):
     print("Databáze:", db)
     print("URL úlohy určené ke smazání:", f"{before:,}")
     print("Telefonní čísla, hlasy a záznamy zdrojů zůstanou zachovány.")
-    if input("\nPro potvrzení napiš SMAZAT FRONTU: ") != "SMAZAT FRONTU":
+    answer = input("\nPotvrdit vymazání fronty? [a/y = ano]: ").strip().lower()
+    if answer not in ("a", "y", "ano", "yes"):
         print("Zrušeno.")
         con.close()
         return
