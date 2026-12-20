@@ -531,6 +531,22 @@ def add_urls(db, source, items):
     return added
 
 
+def complete_discovered_url(db, source, url, status="done", error=""):
+    """Finish a URL fetched by the latest-pass path and remove any deferred copy."""
+    if status not in {"done", "skipped", "notfound"}:
+        raise ValueError("Invalid completed URL status")
+    with write_tx(db):
+        db.execute("""
+            UPDATE scrape_queue
+            SET status=?,attempts=0,last_error=?,finished_at=?
+            WHERE source=? AND url=? AND status='pending'
+        """, (status, error[:300], now(), source, url))
+        db.execute(
+            "DELETE FROM scrape_discovery_overflow WHERE source=? AND url=?",
+            (source, url),
+        )
+
+
 def promote_discovery_overflow(db, source, limit=MAX_PENDING_URLS_PER_SOURCE):
     """Move deferred discoveries into the active queue without dropping URLs."""
     pending = db.execute(
