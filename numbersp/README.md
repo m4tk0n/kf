@@ -1,6 +1,98 @@
 # NUMBERSP – sběr a vyhodnocení telefonních čísel
 
-Kód je ve složce `numbersp`. Databáze se vytváří podle `schema.sql` v `~/numbersp/data/numbers.db`.
+Kód je ve složce `numbersp`. Databáze se vytváří podle `schema.sql` v
+`~/numbersp/data/numbers.db`.
+
+## Zdroje dat
+
+Konfigurace zdrojů je v `sources.toml`; konkrétní parsery jsou v `source/`.
+Každý zdroj se spouští samostatně příkazem `python run.py NAZEV --loop`.
+Nespouštíme jeden dlouhý sekvenční proces pro všechny weby.
+
+Plánované skupiny osmi dynamických zdrojů:
+
+1. komunitní web kdovolal.cz,
+2. komunitní web kdomivolal.eu,
+3. telefonnidatabaze.cz,
+4. muzutozvednout.cz,
+5. vyhledatcislo.cz nebo tellows.cz (záložně zmeskane.cz / neznamicislo.cz),
+6. oficiální varování Policie ČR, NÚKIB a ČOI,
+7. bezpečnostní upozornění bank a operátorů,
+8. veřejné open-source seznamy z GitHubu.
+
+Toto je cílové rozdělení, nikoliv tvrzení, že všech osm zdrojů už je technicky
+a právně aktivních. Nový zdroj se zapne až po ověření dostupnosti, formátu dat,
+podmínek použití a `robots.txt`. Referenční číslovací plán ČTÚ zůstává mimo
+běžnou sběrnou smyčku; slouží k ověření rozsahů, operátorů a typu linky.
+
+### Právní a technické kontroly
+
+- Podmínky kdovolal.cz výslovně zakazují automatické roboty, dávkové načítání,
+  crawlování, sběr, ukládání a další poskytování dat. Automatický parser proto
+  zůstává vypnutý; pro použití je nutný výslovný souhlas provozovatele.
+- Podmínky kdomivolal.eu zakazují automatizované roboty, vyhledávání,
+  shromažďování a ukládání dat třetí osobou. I tento parser zůstává vypnutý.
+- U ostatních komunitních webů je nutné před zapnutím samostatně ověřit aktuální
+  podmínky a pravidla `robots.txt`; samotná veřejná dostupnost stránky není
+  povolením k automatickému sběru.
+- U GitHub datasetů se kontroluje licence konkrétního repozitáře, původ dat,
+  země a formát čísel. Neznámý seznam se nesmí automaticky vydávat za ověřený
+  český seznam podvodných čísel.
+- U RSS/API se používají oficiálně zveřejněné kanály. Číslo v článku není samo
+  o sobě důkazem podvodu ani spoofingu; musí být jasně uvedeno, jakou roli
+  číslo v upozornění má.
+- Komentáře uživatelů se do NUMBERSP nekopírují celé. Ukládají se normalizované
+  číslo, klasifikace, skóre (pokud existuje), čas, zdroj a stručný technický
+  kontext nutný k vysvětlení výsledku. Osobní údaje autorů komentářů se
+  nezískávají.
+
+## Spouštění v Termuxu
+
+Doporučené balíčky:
+
+    pkg install python tmux
+
+Pro delší běh:
+
+    termux-wake-lock
+    bash start_all.sh
+
+`start_all.sh` spustí každý zapnutý zdroj v samostatné tmux session
+`np_<zdroj>`. Připojení k oknu:
+
+    tmux attach -t np_kdovolal
+
+Odpojení bez ukončení procesu: `Ctrl-b`, potom `d`.
+
+Přehled běžících oken:
+
+    tmux list-sessions
+
+Zastavení všech NUMBERSP oken:
+
+    bash stop_all.sh
+    termux-wake-unlock
+
+### Autostart po restartu telefonu
+
+1. Nainstaluj aplikaci Termux:Boot ze stejného distribučního zdroje jako Termux.
+2. Jednou spusť Termux:Boot, aby se zaregistroval.
+3. V Termuxu vytvoř spouštěcí adresář a skript:
+
+       mkdir -p ~/.termux/boot
+       cat > ~/.termux/boot/start-numbersp <<'EOF'
+       #!/data/data/com.termux/files/usr/bin/bash
+       termux-wake-lock
+       cd "$HOME/storage/shared/numbersp" || exit 1
+       bash start_all.sh
+       EOF
+       chmod +x ~/.termux/boot/start-numbersp
+
+4. V nastavení Androidu vypni optimalizaci baterie pro Termux i Termux:Boot.
+   Povol běh na pozadí a automatické spouštění, pokud to výrobce telefonu nabízí.
+
+Autostart je závislý na Androidu a výrobci zařízení; po aktualizaci systému
+ověř, že tmux sessions skutečně běží.
 
 ## Databáze
 
@@ -11,26 +103,23 @@ Obsahuje šest tabulek:
 - `verdicts` – číselník `scam`, `spam`, `safe`.
 - `observations` – samostatné hlášení každého zdroje pro dané číslo.
 - `whitelist` – ověřená telefonní čísla institucí.
-- `spoofing_reports` – nejvýše jeden aktuální záznam spoofingu na číslo.
+- `spoofing_reports` – nejvýše jeden aktuální souhrnný záznam spoofingu na číslo.
 
 ## Spoofing
 
-Spoofing je oddělený od verdiktů `scam`, `spam` a `safe`. Tabulka uchovává pouze
+Spoofing je oddělený od verdiktů `scam`, `spam` a `safe`. Tabulka uchovává
 jeden souhrnný záznam pro každé číslo. Uchovává `first_seen` (první nález) a
-`last_seen` (poslední nález), takže lze zjistit dobu, po kterou bylo zneužití
-opakovaně zaznamenáváno. Novější hlášení obnoví platnost a aktualizuje poslední
-zdroj. Důvěryhodnost a stav `confirmed` se při slabším novém hlášení nesnižují.
+`last_seen` (poslední nález). Novější hlášení obnoví platnost a aktualizuje
+poslední zdroj. Důvěryhodnost a stav `confirmed` se při slabším novém hlášení
+nesnižují.
 
 Výchozí platnost komunitního hlášení je 7 dní. Jednotlivý zdroj může dobu změnit
-nastavením `spoofing_days` v `sources.toml` (například instituce 30 dní).
-Po expiraci se záznam pouze přestane vracet jako aktivní; v databázi zůstává.
-Automatické mazání zatím není zapnuté. Funkce `cleanup_expired_spoofing` je
-ponechána pro pozdější ruční nebo plánované čištění.
+nastavením `spoofing_days` v `sources.toml`. Po expiraci se záznam pouze
+přestane vracet jako aktivní; v databázi zůstává.
 
-Zápis z parseru nebo jiného zdroje se provádí přes
+Zápis se provádí přes
 `db.report_spoofing(con, cfg, source, number, status="suspected", details=None)`.
-Stav je `suspected` nebo `confirmed`. Samotná zmínka telefonního čísla v článku
-není důkaz spoofingu; parser musí předat číslo jen při výslovném kontextu zneužití.
+Samotná zmínka telefonního čísla v článku není důkaz spoofingu.
 
 ## Whitelist
 
@@ -42,18 +131,11 @@ Do whitelistu se zapisují jen čísla ověřená na oficiálním webu instituce
 Whitelist chrání před chybným označením běžných oficiálních linek, ale neřeší
 spoofing – podvodník může podvrhnout i číslo uvedené na whitelistu.
 
-## Instituce
-
-Registr institucí je v `source/institutions.py`. Zatím obsahuje pouze Policii ČR.
-Její informační stránky vysvětlují podvodné telefonáty, ale samy o sobě nejsou
-databází útočných čísel. Číslo zmíněné v článku se nesmí automaticky označit
-jako podvodné.
-
 ## Příkazy
 
     python run.py --init
     python run.py --list
-    python run.py kdovolal
-    python run.py kdovolal --loop
+    python run.py muzutozvednout
+    python run.py muzutozvednout --loop
     python run.py --stats
     python run.py --recompute
