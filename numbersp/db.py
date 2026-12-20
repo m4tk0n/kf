@@ -145,7 +145,7 @@ def active_spoofing(con, number=None, now=None):
             (e164, now),
         ).fetchone()
     return con.execute(
-        "SELECT * FROM spoofing_reports WHERE expires_at>? ORDER BY reported_at DESC",
+        "SELECT * FROM spoofing_reports WHERE expires_at>? ORDER BY last_seen DESC",
         (now,),
     ).fetchall()
 
@@ -169,12 +169,11 @@ def _effective(trust, half_life, reported, now):
     return float(trust) * 0.5 ** (age / max(1, int(half_life)))
 
 
-def recompute(con, nid, now=None):
+def recompute(con, nid, cfg, now=None):
     """Výsledný verdikt vypočítá ze všech samostatných hlášení zdrojů."""
     now = int(now or time.time())
     rows = con.execute(
-        """SELECT v.code AS verdict, o.last_reported, s.trust,
-                  s.half_life, s.lock_days
+        """SELECT v.code AS verdict, o.last_reported, s.name AS source_name
            FROM observations o
            JOIN sources s ON s.id=o.source_id
            JOIN verdicts v ON v.id=o.verdict_id
@@ -186,8 +185,9 @@ def recompute(con, nid, now=None):
 
     active_official = [
         r for r in rows
-        if r["trust"] >= 10 and r["lock_days"] > 0
-        and now < r["last_reported"] + r["lock_days"] * DAY
+        if int(cfg.get(r["source_name"], {}).get("weight", 3)) >= 10
+        and int(cfg.get(r["source_name"], {}).get("lock_days", 0)) > 0
+        and now < r["last_reported"] + int(cfg.get(r["source_name"], {}).get("lock_days", 0)) * DAY
     ]
     used = active_official if active_official else rows
 
@@ -195,7 +195,7 @@ def recompute(con, nid, now=None):
     latest = 0
     for r in used:
         totals[r["verdict"]] = totals.get(r["verdict"], 0.0) + _effective(
-            r["trust"], r["half_life"], r["last_reported"], now
+            int(cfg.get(r["source_name"], {}).get("weight", 3)), int(cfg.get(r["source_name"], {}).get("half_life", 365)), r["last_reported"], now
         )
         latest = max(latest, r["last_reported"])
 
@@ -208,11 +208,11 @@ def recompute(con, nid, now=None):
     return verdict
 
 
-def recompute_all(con):
+def recompute_all(con, cfg):
     now = int(time.time())
     ids = [r["id"] for r in con.execute("SELECT id FROM numbers")]
     for i, nid in enumerate(ids, 1):
-        recompute(con, nid, now)
+        recompute(con, nid, cfg, now)
         if i % 500 == 0:
             con.commit()
     con.commit()
@@ -235,11 +235,9 @@ def add(con, cfg, source, rec, now=None):
 
     source_id = _source_id(con, source, cfg)
     verdict_id = _verdict_id(con, verdict)
-    source_row = con.execute(
-        "SELECT trust, lock_days FROM sources WHERE id=?", (source_id,)
-    ).fetchone()
-    official = source_row["trust"] >= 10
-    reported = int(rec.reported_at) if rec.reported_at is not None else now
+    source_cfg = cfg.get(source, {})
+    trust = int(source_cfg.get("weight", 3))
+    official = trust >= 10
 
     number = con.execute("SELECT id FROM numbers WHERE e164=?", (e164,)).fetchone()
     if number is None:
@@ -254,13 +252,15 @@ def add(con, cfg, source, rec, now=None):
         status = "known"
 
     if not official:
-        locked = con.execute(
-            """SELECT 1 FROM observations o JOIN sources s ON s.id=o.source_id
-               WHERE o.number_id=? AND s.trust>=10 AND s.lock_days>0
-                 AND ? < o.last_reported + s.lock_days * ? LIMIT 1""",
-            (nid, now, DAY),
-        ).fetchone()
-        if locked:
+        locked_rows = con.execute(
+            "SELECT s.name, o.last_reported FROM observations o JOIN sources s ON s.id=o.source_id WHERE o.number_id=?", (nid,)
+        ).fetchall()
+        if any(
+            int(cfg.get(r["name"], {}).get("weight", 3)) >= 10
+            and int(cfg.get(r["name"], {}).get("lock_days", 0)) > 0
+            and now < r["last_reported"] + int(cfg.get(r["name"], {}).get("lock_days", 0)) * DAY
+            for r in locked_rows
+        ):
             return "locked"
 
     old = con.execute(
@@ -331,11 +331,11 @@ def stats(con):
         """SELECT v.code,COUNT(*) AS n FROM numbers p
            JOIN verdicts v ON v.id=p.verdict_id GROUP BY v.code ORDER BY n DESC"""
     ):
-        lines.append("  %-6s %d" % (r["code"], r["n"]))
+        lines.append("  %-6s %d" % (r["name"], r["n"]))
     lines.append("Hlášení podle zdroje:")
     for r in con.execute(
-        """SELECT s.code,COUNT(*) AS n FROM observations o
-           JOIN sources s ON s.id=o.source_id GROUP BY s.code ORDER BY s.code"""
+        """SELECT s.name,COUNT(*) AS n FROM observations o
+           JOIN sources s ON s.id=o.source_id GROUP BY s.name ORDER BY s.name"""
     ):
         lines.append("  %-20s %d" % (r["code"], r["n"]))
     lines.append("Aktivní spoofing: %d" % len(active_spoofing(con)))
