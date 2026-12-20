@@ -43,7 +43,7 @@ score_bad_min = 8
 score_higher_is_worse = true
 
 [muzutozvednout]
-enabled = true
+enabled = false # Čeká na ověření robots.txt a podmínek automatického sběru.
 weight = 3
 half_life = 365
 interval_hours = 24
