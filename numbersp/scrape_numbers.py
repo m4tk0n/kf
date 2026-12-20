@@ -41,6 +41,13 @@ except ImportError:
     )
 
 
+try:
+    from .http_client import SharedHTTPClient
+    from .source_config import HTTP_TIMEOUT, ROBOTS_TIMEOUT
+except ImportError:
+    from http_client import SharedHTTPClient
+    from source_config import HTTP_TIMEOUT, ROBOTS_TIMEOUT
+
 def progress(message):
     print(message, flush=True)
 
@@ -54,69 +61,45 @@ def finish_line():
 
 
 class Fetcher:
+    """Compatibility adapter over the shared HTTP client for JSONL ingestion."""
 
     def __init__(self, base, delay):
         self.delay = delay
         self.base = base
-
-        if cffi_requests:
-            self.session = cffi_requests.Session(
-                impersonate="chrome131"
-            )
-            self.session.headers.update(HEADERS)
-            self.engine = "curl_cffi"
-        else:
-            self.session = requests.Session()
-            self.session.headers.update(HEADERS)
-            self.engine = "requests"
-
+        self.client = SharedHTTPClient(delay)
+        self.session = self.client.session
+        self.engine = self.client.engine
         progress(f"Připojuji se na {base}")
         progress(f"Použitý engine: {self.engine}")
 
         self.rp = robotparser.RobotFileParser()
         self.robots_status = "not_checked"
-
         try:
-            time.sleep(self.delay + random.random())
-            response = self.session.get(
-                base + "/robots.txt",
-                timeout=10,
-            )
-
+            response = self.client.get(base.rstrip("/") + "/robots.txt",
+                                       timeout=ROBOTS_TIMEOUT)
             if response.status_code == 200:
-                self.rp.set_url(base + "/robots.txt")
+                self.rp.set_url(base.rstrip("/") + "/robots.txt")
                 self.rp.parse(response.text.splitlines())
                 self.robots_status = "loaded"
             else:
                 self.rp = None
                 self.robots_status = f"http_{response.status_code}"
-
-        except Exception:
+        except Exception as exc:
             self.rp = None
-            self.robots_status = "request_error"
+            self.robots_status = f"request_error:{type(exc).__name__}"
 
         self.blocked = 0
 
     def get(self, url):
-
-        if self.rp is not None:
-            if not self.rp.can_fetch(UA, url):
-                progress(f"Robots zakazuje přístup: {url}")
-                return None
+        if self.rp is not None and not self.rp.can_fetch(UA, url):
+            progress(f"Robots zakazuje přístup: {url}")
+            return None
 
         for attempt in range(2):
-
-            time.sleep(self.delay + random.random())
-
             try:
-                response = self.session.get(
-                    url,
-                    timeout=20,
-                )
+                response = self.client.get(url, timeout=HTTP_TIMEOUT)
             except Exception as exc:
-                progress(
-                    f"Chyba připojení: {type(exc).__name__}"
-                )
+                progress(f"Chyba připojení: {type(exc).__name__}")
                 if attempt == 0:
                     time.sleep(3)
                     continue
@@ -135,7 +118,7 @@ class Fetcher:
                 self.blocked = 3
                 retry = response.headers.get("Retry-After")
                 progress(
-                    f"HTTP 429 – zdroj pozastaven"
+                    "HTTP 429 – zdroj pozastaven"
                     + (f", Retry-After={retry}" if retry else "")
                 )
                 return None
@@ -144,7 +127,7 @@ class Fetcher:
                 retry = response.headers.get("Retry-After")
                 try:
                     wait = min(30, max(0, int(retry))) if retry else 5
-                except ValueError:
+                except (ValueError, TypeError):
                     wait = 5
                 time.sleep(wait)
                 continue
