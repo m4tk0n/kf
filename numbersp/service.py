@@ -228,6 +228,73 @@ def delete_db(path: Path) -> int:
     return 0
 
 
+
+def interactive_menu(path: Path) -> int:
+    """Interaktivní nabídka správy databáze NUMBERSP."""
+    while True:
+        print("\\n" + "=" * 52)
+        print("NUMBERSP – SPRÁVA DATABÁZE")
+        print("=" * 52)
+        print(f"Databáze: {path}")
+        print()
+        print("  1  Vytvořit databázi podle db/schema.sql")
+        print("  2  Informace o databázi")
+        print("  3  Vypsat obsah tabulky")
+        print("  4  Vyčistit databázi (zachovat strukturu)")
+        print("  5  Smazat databázi")
+        print("  0  Konec")
+        try:
+            choice = input("\\nVyber akci: ").strip().lower()
+        except (EOFError, KeyboardInterrupt):
+            print("\\nUkončeno.")
+            return 0
+
+        try:
+            if choice == "0":
+                print("Ukončeno.")
+                return 0
+            if choice == "1":
+                create_db(path)
+            elif choice == "2":
+                con = open_db(path)
+                try:
+                    print_info(path, con)
+                finally:
+                    con.close()
+            elif choice == "3":
+                con = open_db(path)
+                try:
+                    tables = [
+                        row["name"] for row in con.execute(
+                            """SELECT name FROM sqlite_master
+                               WHERE type='table' AND name NOT LIKE 'sqlite_%'
+                               ORDER BY name"""
+                        )
+                    ]
+                    print("\\nDostupné tabulky:")
+                    for name in tables:
+                        print("  " + name)
+                    table = input("\\nNázev tabulky (Enter = zpět): ").strip()
+                    if table:
+                        print_table(con, table)
+                finally:
+                    con.close()
+            elif choice == "4":
+                clear_db(path)
+            elif choice == "5":
+                delete_db(path)
+            else:
+                print("Neplatná volba.")
+        except (OSError, sqlite3.Error, ValueError) as exc:
+            print(f"CHYBA: {exc}", file=sys.stderr)
+
+        try:
+            input("\\nPokračuj Enterem...")
+        except (EOFError, KeyboardInterrupt):
+            print()
+            return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Servisní nástroje NUMBERSP – správa SQLite databáze."
