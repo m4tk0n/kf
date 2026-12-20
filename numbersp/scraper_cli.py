@@ -52,6 +52,8 @@ def main():
                     help="Max. počet stažených detailů čísel na zdroj (0 = bez omezení)")
     ap.add_argument("--delay", type=float, default=DEFAULT_DELAY,
                     help="Minimální prodleva před každým HTTP požadavkem každého zdroje (výchozí 3 s)")
+    ap.add_argument("--odezva", action="store_true",
+                    help="Zobrazovat dobu HTTP odezvy u každého požadavku")
     ap.add_argument("--sites", nargs="*", default=list(DEFAULT_SITES))
     ap.add_argument("--spam", action="store_true", help="Ukládat záznamy kategorie spam")
     ap.add_argument("--scam", action="store_true", help="Ukládat záznamy kategorie scam")
@@ -79,6 +81,7 @@ def main():
     ap.add_argument("--reset-queue", action="store_true",
                     help="Znovu zařadí neúspěšné URL")
     args = ap.parse_args()
+    SiteFetcher.show_latency = args.odezva
 
     if args.max < 0 or args.delay < 0:
         ap.error("Neplatná hodnota --max nebo --delay")
