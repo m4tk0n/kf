@@ -31,6 +31,17 @@ def wp_api_enqueue(db, name, fetcher, cfg, max_pages=WP_API_PAGES_PER_CALL):
     while scanned < max_pages:
         url = (f"{base}{api}?per_page=100&orderby=id&order=asc&_fields=link&page={page}")
         text, status, retry, error = fetcher.get(url)
+        if status == 431:
+            # HTTP 431 často způsobí narostlá cookie v dlouho používané session.
+            # Vyčisti cookies a zkus stránku ještě jednou; při opakování chyby
+            # skonči tento průchod a ponech kurzor na stejné stránce pro další běh.
+            try:
+                fetcher.session.cookies.clear()
+            except Exception:
+                pass
+            print(f"[{name}] API seznam: HTTP 431, čistím cookies a opakuji stránku {page}.",
+                  flush=True)
+            text, status, retry, error = fetcher.get(url)
         if status in (429, 503):
             rate_hits += 1
             wait = retry_delay(retry, rate_hits)
@@ -41,7 +52,8 @@ def wp_api_enqueue(db, name, fetcher, cfg, max_pages=WP_API_PAGES_PER_CALL):
             # 400 = stránka za posledním výsledkem (rest_post_invalid_page_number)
             at_end = status == 400
             if not at_end:
-                print(f"[{name}] API seznam: stránka {page} nedostupná ({error or status}).",
+                print(f"[{name}] API seznam: stránka {page} nedostupná ({error or status}); "
+                      "průchod API ukončen, kurzor zůstává na této stránce.",
                       flush=True)
             break
         try:
@@ -69,7 +81,10 @@ def wp_api_enqueue(db, name, fetcher, cfg, max_pages=WP_API_PAGES_PER_CALL):
         retry_locked(save_cursor, page)
     print(f"[{name}] API seznam: projito stran {scanned}, nově do fronty {added_total}, "
           f"další strana {page}{' (konec seznamu)' if at_end else ''}.", flush=True)
-    return added_total > 0 or (not at_end and scanned > 0)
+    # Nevracej True jen proto, že byly přečteny předchozí stránky.
+    # Jinak runner při chybě další stránky (např. HTTP 431) volá API znovu
+    # v nekonečné smyčce na stejném kurzoru.
+    return added_total > 0
 
 
 
