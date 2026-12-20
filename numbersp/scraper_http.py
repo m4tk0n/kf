@@ -165,6 +165,30 @@ class SiteFetcher:
         return None, status, None, f"HTTP {status}"
 
 
+
+def fetch_with_recovery(fetcher, url, context=""):
+    """Fetch one URL and apply the same persistent cooldown policy everywhere.
+
+    Retryable HTTP statuses never become permanently failed queue rows. A 431
+    gets one cookie-jar reset in SiteFetcher.get(), then follows this policy.
+    """
+    failures = 0
+    while True:
+        result = fetcher.get(url)
+        _html, status, retry_after, error = result
+        if status not in RETRYABLE_HTTP_STATUSES:
+            return result
+        failures += 1
+        wait = retry_delay(retry_after, failures)
+        reason = f"{context + ': ' if context else ''}HTTP {status}"
+        pause_source(fetcher.db, fetcher.name, timestamp() + wait, status,
+                     error or reason)
+        print(f"[{fetcher.name}] {reason}; opakuji stejnou URL po cooldownu {wait} s.",
+              flush=True)
+        wait_for_source_resume(fetcher.db, fetcher.name, fetcher, probe_url=url)
+
+
+
 # Stránkování a seznamy
 LIST_PATH_RE = re.compile(r"/(?:page|strana|stranka)/\d+/?$", re.I)
 LIST_QUERY_RE = re.compile(r"(?:^|&)(?:page|paged|strana|stranka|pg)=\d+(?:&|$)", re.I)
