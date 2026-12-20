@@ -8,7 +8,7 @@ import sqlite3
 import sys
 from pathlib import Path
 
-DEFAULT_DB = Path.home() / "numbersp" / "data" / "numbers.db"
+DEFAULT_DB = Path.home() / "numbersp" / "numbers.db"
 
 
 def db_files(path: Path) -> list[Path]:
