@@ -9,7 +9,7 @@ Konfigurace zdrojů je v `sources.toml`; konkrétní parsery jsou v `source/`.
 Každý zdroj se spouští samostatně příkazem `python run.py NAZEV --loop`.
 Nespouštíme jeden dlouhý sekvenční proces pro všechny weby.
 
-Plánované skupiny osmi dynamických zdrojů:
+Připravené samostatné zdroje a skupiny:
 
 1. komunitní web kdovolal.cz,
 2. komunitní web kdomivolal.cz,
@@ -20,18 +20,21 @@ Plánované skupiny osmi dynamických zdrojů:
 7. bezpečnostní upozornění bank a operátorů,
 8. veřejné open-source seznamy z GitHubu.
 
-Toto je cílové rozdělení, nikoliv tvrzení, že všech osm zdrojů už je technicky
-a právně aktivních. Nový zdroj se zapne až po ověření dostupnosti, formátu dat,
-podmínek použití a `robots.txt`. Referenční číslovací plán ČTÚ zůstává mimo
+Každý zdroj má vlastní modul v `source/` a vlastní sekci v `sources.toml`.
+`kdovolal.cz` a `kdomivolal.cz` jsou zapnuté pouze pro omezený testovací běh
+jedné stránky. Ostatní zdroje jsou připravené, ale vypnuté do ověření dostupnosti,
+formátu dat, podmínek použití a `robots.txt`. Referenční číslovací plán ČTÚ zůstává mimo
 běžnou sběrnou smyčku; slouží k ověření rozsahů, operátorů a typu linky.
 
 ### Právní a technické kontroly
 
 - Podmínky kdovolal.cz výslovně zakazují automatické roboty, dávkové načítání,
-  crawlování, sběr, ukládání a další poskytování dat. Automatický parser proto
-  zůstává vypnutý; pro použití je nutný výslovný souhlas provozovatele.
+  crawlování, sběr, ukládání a další poskytování dat. V NUMBERSP je zapnutý
+  pouze uživatelem určený omezený testovací běh jedné stránky; nejde o povolení
+  k hromadnému sběru ani o potvrzení souladu s podmínkami.
 - Podmínky kdomivolal.cz zakazují automatizované roboty, vyhledávání,
-  shromažďování a ukládání dat třetí osobou. I tento parser zůstává vypnutý.
+  shromažďování a ukládání dat třetí osobou. V NUMBERSP je zapnutý pouze
+  omezený testovací běh jedné stránky; nejde o povolení k hromadnému sběru.
 - U ostatních komunitních webů je nutné před zapnutím samostatně ověřit aktuální
   podmínky a pravidla `robots.txt`; samotná veřejná dostupnost stránky není
   povolením k automatickému sběru.
