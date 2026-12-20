@@ -709,12 +709,12 @@ def pause_source(db, name, until, status, error):
     print(f"{name}: {error}, zdroj pozastaven do {when}", flush=True)
 
 
-def wait_for_source_resume(db, name, fetcher=None):
+def wait_for_source_resume(db, name, fetcher=None, probe_url=None):
     """Cooldown nejvýše 3600 s; každých 120 s aktivně ověří dostupnost webu."""
     probe_session = fetcher.session if fetcher else requests.Session()
     if fetcher is None:
         probe_session.headers.update({"User-Agent": UA, **HEADERS})
-    probe_base = fetcher.base if fetcher else SITES[name]["base"].rstrip("/")
+    probe_base = probe_url or (fetcher.base if fetcher else SITES[name]["base"].rstrip("/"))
     while True:
         state = retry_locked(
             lambda: db.execute(
