@@ -36,12 +36,16 @@ class DatabaseTests(unittest.TestCase):
             "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports"
         })
 
+    def test_sources_table_has_only_id_and_name(self):
+        columns = [r[1] for r in self.con.execute("PRAGMA table_info(sources)")]
+        self.assertEqual(columns, ["id", "name"])
+
     def test_separate_observation_per_source(self):
         number = "+420777123456"
         self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam"), 1000), "added")
         self.assertEqual(db.add(self.con, CFG, "banka", rec(number, "scam"), 1100), "updated")
         rows = self.con.execute(
-            """SELECT s.code FROM observations o JOIN sources s ON s.id=o.source_id
+            """SELECT s.name FROM observations o JOIN sources s ON s.id=o.source_id
                JOIN numbers n ON n.id=o.number_id WHERE n.e164=? ORDER BY s.code""",
             (number,),
         ).fetchall()
