@@ -4,17 +4,31 @@ Kód je ve složce `numbersp`. Databáze se vytváří podle `schema.sql` v `~/n
 
 ## Databáze
 
-Obsahuje pouze pět tabulek:
+Obsahuje šest tabulek:
 
 - `numbers` – telefonní čísla a jejich aktuální výsledný verdikt.
 - `sources` – číselník zdrojů a jejich důvěryhodnost.
 - `verdicts` – číselník `scam`, `spam`, `safe`.
 - `observations` – samostatné hlášení každého zdroje pro dané číslo.
 - `whitelist` – ověřená telefonní čísla institucí.
+- `spoofing_reports` – nejvýše jeden aktuální záznam spoofingu na číslo.
 
-Žádné tabulky `runs` ani `source_state`. Stav parseru je pouze v paměti.
-Verdikt čísla se přepočítává ze všech jeho hlášení. Čerstvé oficiální hlášení
-má po nastavenou dobu přednost před komunitními zdroji.
+## Spoofing
+
+Spoofing je oddělený od verdiktů `scam`, `spam` a `safe`. Tabulka uchovává pouze
+poslední aktuální záznam pro každé číslo. Novější hlášení obnoví platnost a
+aktualizuje poslední zdroj. Důvěryhodnost a stav `confirmed` se při slabším
+novém hlášení nesnižují.
+
+Výchozí platnost komunitního hlášení je 7 dní. Jednotlivý zdroj může dobu změnit
+nastavením `spoofing_days` v `sources.toml` (například instituce 30 dní).
+Záznamy po expiraci se automaticky mažou při otevření databáze; dotazy na aktivní
+spoofing prošlé záznamy nikdy nevracejí.
+
+Zápis z parseru nebo jiného zdroje se provádí přes
+`db.report_spoofing(con, cfg, source, number, status="suspected", details=None)`.
+Stav je `suspected` nebo `confirmed`. Samotná zmínka telefonního čísla v článku
+není důkaz spoofingu; parser musí předat číslo jen při výslovném kontextu zneužití.
 
 ## Whitelist
 
