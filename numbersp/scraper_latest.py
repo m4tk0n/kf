@@ -13,7 +13,7 @@ except ImportError:
 
 def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_categories=None, new_offset=0):
     """Znovu zkontroluje čísla s nejnovějším příspěvkem/komentářem a opraví kategorii."""
-    latest_pages = LATEST.get(name, [])
+    latest_pages = SITES.get(name, {}).get('latest', [])
     if not latest_pages:
         print(f"[{name}] NEJNOVĚJŠÍ: přeskočeno (zdroj nemá nakonfigurovanou stránku nejnovějších čísel)",
               flush=True)
