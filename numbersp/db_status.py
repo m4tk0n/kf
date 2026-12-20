@@ -93,6 +93,16 @@ sources:
             print(f"\n{table}: {count:,}".replace(",", " "))
             print("  ->", description)
 
+        has_overflow = db.execute(
+            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='scrape_discovery_overflow'"
+        ).fetchone()
+        if has_overflow:
+            overflow_count = db.execute(
+                "SELECT COUNT(*) FROM scrape_discovery_overflow"
+            ).fetchone()[0]
+            print(f"\nscrape_discovery_overflow: {overflow_count:,}".replace(",", " "))
+            print("  -> Odložené odkazy čekající na zařazení do aktivní fronty")
+
         print("""
 
 =============================================================
