@@ -106,14 +106,11 @@ def info(db):
     print(f"Velikost databáze:      {human(page_size * page_count)}")
     print(f"Volné místo uvnitř DB:  {human(page_size * free_pages)}")
 
-    section("TABULKY A POČTY ZÁZNAMŮ")
-    total = 0
-    for table in names:
-        n = count(con, table)
-        total += n
-        print(f"{table:30} {n:>15,}")
-    print("-" * 65)
-    print(f"{'CELKEM':30} {total:>15,}")
+    section("HLAVNÍ DATA – TELEFONNÍ ČÍSLA A JEJICH HODNOCENÍ")
+    for table in ("phones", "votes", "source_records", "ctu_ranges"):
+        if table in names:
+            print(f"{table:30} {count(con, table):>15,}")
+    print("\nPomocné tabulky parserů nejsou součástí počtu telefonních čísel.")
 
     section("TELEFONNÍ ČÍSLA – PHONES")
     if "phones" in names:
@@ -188,13 +185,10 @@ def info(db):
             if row[6]:
                 print(f"  Poslední chyba:  {row[6]}")
 
-    section("SCRAPE QUEUE – FRONTa")
+    section("POMOCNÁ FRONTA PARSERŮ – NEJDE O TELEFONNÍ DATA")
     if "scrape_queue" in names:
-        print(f"Celkem úloh: {count(con, 'scrape_queue'):,}")
-        print("\nPodle stavu:")
-        distribution(con, "scrape_queue", "status")
-        print("\nPodle zdroje:")
-        distribution(con, "scrape_queue", "source")
+        print(f"Počet technických URL úloh: {count(con, 'scrape_queue'):,}")
+        print("Frontu lze vymazat příkazem: python3 db_tools.py clean-queue")
 
     section("CTU RANGES – OPERÁTOŘI A ROZSAHY")
     if "ctu_ranges" in names:
@@ -315,6 +309,28 @@ def vacuum(db):
     print("Uvolněno:         ", human(max(0, before - after)))
     print("Integrita:        ", result)
 
+def clean_queue(db):
+    """Remove scraper URL backlog and physically reclaim its SQLite pages."""
+    con = connect(db)
+    if "scrape_queue" not in tables(con):
+        print("Fronta parserů v databázi není.")
+        con.close()
+        return
+    before = count(con, "scrape_queue")
+    print("Databáze:", db)
+    print("URL úlohy určené ke smazání:", f"{before:,}")
+    print("Telefonní čísla, hlasy a záznamy zdrojů zůstanou zachovány.")
+    if input("\nPro potvrzení napiš SMAZAT FRONTU: ") != "SMAZAT FRONTU":
+        print("Zrušeno.")
+        con.close()
+        return
+    con.execute("DELETE FROM scrape_queue")
+    con.commit()
+    con.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+    con.close()
+    print("Fronta vymazána. Zmenšuji fyzický soubor databáze...")
+    vacuum(db)
+
 def check(db):
     con = connect(db)
     print("Databáze:", db)
@@ -332,7 +348,7 @@ def main():
     )
     parser.add_argument(
         "command",
-        choices=["info", "clear", "vacuum", "check"]
+        choices=["info", "clear", "clean-queue", "vacuum", "check"]
     )
     parser.add_argument("--db", default=str(DB))
     args = parser.parse_args()
@@ -343,6 +359,8 @@ def main():
             info(db)
         elif args.command == "clear":
             clear(db)
+        elif args.command == "clean-queue":
+            clean_queue(db)
         elif args.command == "vacuum":
             vacuum(db)
         elif args.command == "check":
