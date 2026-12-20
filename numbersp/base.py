@@ -15,6 +15,8 @@ class Rec:
     score: Optional[float] = None
     reported_at: Optional[int] = None  # epoch UTC; None = zdroj datum nedává
     review: bool = False              # čeká na potvrzení druhým zdrojem
+    spoofing_status: Optional[str] = None  # suspected / confirmed
+    spoofing_details: Optional[str] = None
 
 
 class Source:
