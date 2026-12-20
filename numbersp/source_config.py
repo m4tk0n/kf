@@ -42,6 +42,7 @@ SITES = {
             "/numbers/comments",
         ],
         "num_re": r"^/numbers/detail/(\+?\d{6,})$",
+        "latest": ["/numbers/last", "/numbers/comments"],
     },
     "cisloinfo": {
         "base": "https://cislo.info",
@@ -52,11 +53,13 @@ SITES = {
         "base": "https://kdovolal.hledam.info",
         "seeds": ["/"],
         "num_re": r"^/(\d{9})(?:-[\w-]+)?/?$",
+        "latest": ["/", "/comments/feed/"],
     },
     "kdomivolal": {
         "base": "https://www.kdomivolal.eu",
         "seeds": ["/"],
         "num_re": r"^/(\d{6,16})$",
+        "latest": ["/", "/rss"],
     },
     "muzutozvednout": {
         "base": "https://www.muzutozvednout.cz",
@@ -71,6 +74,7 @@ SITES = {
         "num_re": r"^/telefon/(\+?\d{6,16})/?$",
         # WordPress REST API: seznam všech detailů (typ příspěvku "telefon").
         "wp_api": "/wp-json/wp/v2/telefon",
+        "latest": ["/wp-json/wp/v2/telefon?per_page=60&orderby=modified&order=desc&_fields=link"],
     },
     "tellows": {
         "base": "https://www.tellows.cz",
@@ -79,6 +83,7 @@ SITES = {
         "lookup": "https://www.tellows.cz/num/{national}",
         "lookup_country": "CZ",
         "lookup_only": True,
+        "latest": ["/"],
     },
 }
 
