@@ -37,7 +37,7 @@ jobs:
         run: |
           python numbersp/scrape_sqlite.py \
             --db "$RUNNER_TEMP/numbersp-smoke.sqlite" \
-            --sites cisloinfo \
+            --sites cisloinfo kdovolal \
             --max 1 \
             --delay 0.3 \
             --latest-every 0 \
@@ -58,8 +58,14 @@ jobs:
           print("Persisted records:", counts)
           if integrity != "ok":
               raise SystemExit("SQLite integrity check failed")
+          source_count = db.execute(
+              "SELECT COUNT(DISTINCT source) FROM source_records"
+          ).fetchone()[0]
+          print("Distinct scraped sources:", source_count)
           if not counts["phones"] or not counts["votes"] or not counts["source_records"]:
               raise SystemExit("Live scrape did not persist a phone and source observation")
+          if source_count != 2:
+              raise SystemExit(f"Expected SQLite observations from both live sources, got {source_count}")
           db.close()
           PY
 
