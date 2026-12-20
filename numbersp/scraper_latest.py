@@ -137,7 +137,6 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
             print(f"[{name} nové {new_offset + stats['new']}] {number} {shown or new_cat}", flush=True)
         elif old_cat and new_cat != "unknown" and old_cat != new_cat:
             stats["changed"] += 1
-            print(f"[{name}]   ~ ZMĚNA {number}: {old_cat} -> {new_cat}", flush=True)
         else:
             stats["same"] += 1
         retry_locked(db.execute,
