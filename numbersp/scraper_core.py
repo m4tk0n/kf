@@ -35,11 +35,15 @@ except ImportError:
     cffi_requests = None
 
 try:
-    from .source_config import (SITES, DEFAULT_SITES, normalize, UA, HEADERS,\n                                DEFAULT_DELAY, HTTP_TIMEOUT, ROBOTS_TIMEOUT,\n                                RETRYABLE_HTTP_STATUSES)
+    from .source_config import (SITES, DEFAULT_SITES, normalize, UA, HEADERS,
+                                DEFAULT_DELAY, HTTP_TIMEOUT, ROBOTS_TIMEOUT,
+                                RETRYABLE_HTTP_STATUSES)
     from .parsers import get as get_parser
     from .parsers.presentation import build_presentation, normalize_category, update_unknown_streak
 except ImportError:
-    from source_config import (SITES, DEFAULT_SITES, normalize, UA, HEADERS,\n                               DEFAULT_DELAY, HTTP_TIMEOUT, ROBOTS_TIMEOUT,\n                               RETRYABLE_HTTP_STATUSES)
+    from source_config import (SITES, DEFAULT_SITES, normalize, UA, HEADERS,
+                               DEFAULT_DELAY, HTTP_TIMEOUT, ROBOTS_TIMEOUT,
+                               RETRYABLE_HTTP_STATUSES)
     from parsers import get as get_parser
     from parsers.presentation import build_presentation, normalize_category, update_unknown_streak
 
