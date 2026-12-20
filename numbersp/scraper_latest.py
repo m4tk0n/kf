@@ -27,8 +27,8 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
     homepage_reports = {}
     for path in latest_pages:
         page = base + path
-        html, status, retry, error = fetcher.get(page)
-        if status in (429, 503):
+        html, status, retry, error = fetch_with_recovery(fetcher, page, 'nejnovější stránka')
+        if status in RETRYABLE_HTTP_STATUSES:
             wait = retry_delay(retry, 1)
             pause_source(db, name, timestamp() + wait, status,
                          f"nejnovější stránka HTTP {status}")
@@ -75,8 +75,8 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
     for index, url in enumerate(urls, 1):
         number_hint, _country_hint = extract_number(url, cfg["num_re"])
         print(f"[{name} kontrola {index}/{len(urls)}] {number_hint or 'neznámé číslo'}", flush=True)
-        html, status, retry, error = fetcher.get(url)
-        if status in (429, 503):
+        html, status, retry, error = fetch_with_recovery(fetcher, url, 'nejnovější detail')
+        if status in RETRYABLE_HTTP_STATUSES:
             print(f"[{name}] NEJNOVĚJŠÍ: HTTP {status}, zbytek průchodu odložen", flush=True)
             break
         if not html:
