@@ -187,7 +187,9 @@ def info(db):
 
     section("POMOCNÁ FRONTA PARSERŮ – NEJDE O TELEFONNÍ DATA")
     if "scrape_queue" in names:
-        print(f"Počet technických URL úloh: {count(con, 'scrape_queue'):,}")
+        print(f"Počet aktivních URL úloh: {count(con, 'scrape_queue'):,}")
+        if "scrape_discovery_overflow" in names:
+            print(f"Odložené URL k zařazení: {count(con, 'scrape_discovery_overflow'):,}")
         print("Frontu lze vymazat příkazem: python3 db_tools.py clean-queue")
 
     section("CTU RANGES – OPERÁTOŘI A ROZSAHY")
@@ -258,19 +260,23 @@ def clear(db):
         "source_records": count(con, "source_records") if "source_records" in names else 0,
         "sources": count(con, "sources") if "sources" in names else 0,
         "queue_total": count(con, "scrape_queue") if "scrape_queue" in names else 0,
+        "queue_overflow": count(con, "scrape_discovery_overflow") if "scrape_discovery_overflow" in names else 0,
         "queue_pending": 0,
     }
     if "scrape_queue" in names and "status" in columns(con, "scrape_queue"):
         deleted["queue_pending"] = con.execute(
             "SELECT COUNT(*) FROM scrape_queue WHERE status='pending'"
         ).fetchone()[0]
+    deleted["queue_pending"] += deleted["queue_overflow"]
 
     print("NUMBERSP – KOMPLETNÍ VYČIŠTĚNÍ")
     print("Databáze:", db)
     print("\nPŘEHLED ZÁZNAMŮ URČENÝCH KE SMAZÁNÍ")
     print(f"  Původní telefonní čísla (phones): {deleted['phones']:,}")
     print(f"  Čekající úlohy (pending):         {deleted['queue_pending']:,}")
-    print(f"  Všechny URL úlohy ve frontě:      {deleted['queue_total']:,}")
+    print(f"  Všechny URL úlohy ve frontě:      {deleted['queue_total'] + deleted['queue_overflow']:,}")
+    print(f"    Aktivní / čekající fronta:       {deleted['queue_total']:,}")
+    print(f"    Odložené odkazy (overflow):      {deleted['queue_overflow']:,}")
     print(f"  Záznamy zdrojů (source_records):  {deleted['source_records']:,}")
     print(f"  Registrované zdroje (sources):    {deleted['sources']:,}")
     print(f"  Hlasy (votes):                    {deleted['votes']:,}")
@@ -342,8 +348,11 @@ def clean_queue(db):
         con.close()
         return
     before = count(con, "scrape_queue")
+    overflow = count(con, "scrape_discovery_overflow") if "scrape_discovery_overflow" in tables(con) else 0
     print("Databáze:", db)
-    print("URL úlohy určené ke smazání:", f"{before:,}")
+    print("URL úlohy určené ke smazání:", f"{before + overflow:,}")
+    print("  aktivní fronta:", f"{before:,}")
+    print("  odložené odkazy:", f"{overflow:,}")
     print("Telefonní čísla, hlasy a záznamy zdrojů zůstanou zachovány.")
     answer = input("\nPotvrdit vymazání fronty? [a/y = ano]: ").strip().lower()
     if answer not in ("a", "y", "ano", "yes"):
@@ -351,6 +360,8 @@ def clean_queue(db):
         con.close()
         return
     con.execute("DELETE FROM scrape_queue")
+    if "scrape_discovery_overflow" in tables(con):
+        con.execute("DELETE FROM scrape_discovery_overflow")
     con.commit()
     con.execute("PRAGMA wal_checkpoint(TRUNCATE)")
     con.close()
