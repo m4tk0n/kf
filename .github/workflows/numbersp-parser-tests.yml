@@ -21,4 +21,4 @@ jobs:
       - name: Compile NUMBERSP
         run: python -m compileall -q numbersp
       - name: Run database regression tests
-        run: PYTHONPATH=numbersp python -m unittest numbersp.test_database -v
+        run: PYTHONPATH=numbersp python -m unittest discover -s numbersp/tests -v
