@@ -1,0 +1,66 @@
+# Konfigurace zdrojů. Každá sekce [název] odpovídá souboru source/název.py
+#   weight          váha zdroje (policie/banky 10, komunitní weby 3)
+#   half_life       za kolik dní klesne váha záznamu na polovinu
+#   lock_days       (jen zdroje s vahou >= official_weight) kolik dní po hlášení
+#                   nepřidávají nic zdroje s nižší vahou
+#   interval_hours  jak často opakovat v režimu --loop
+#   delay           pauza mezi dotazy v sekundách (+ náhodný jitter)
+
+[global]
+db = "~/numbersp/data/numbers.db"
+logs = ""
+official_weight = 10
+user_agent = "Mozilla/5.0 (Linux; Android 14; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36"
+
+[kdovolal]
+enabled = true
+weight = 3
+half_life = 365
+interval_hours = 2
+delay = 2.0
+page_url = "https://www.kdovolal.cz/"   # má-li stránkování, použij {n} a nastav max_pages
+max_pages = 1
+score_bad_min = 8
+score_higher_is_worse = true
+
+[kdomivolal]
+enabled = true
+weight = 3
+half_life = 365
+interval_hours = 2
+delay = 3.0
+page_url = "https://www.kdomivolal.eu/"
+max_pages = 1
+score_bad_min = 8
+score_higher_is_worse = true
+
+[muzutozvednout]
+enabled = true
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+page_url = "https://www.muzutozvednout.cz/"
+max_pages = 1
+score_bad_min = 8
+score_higher_is_worse = true
+
+[rss_police]
+enabled = false          # zapni, až doplníš URL feedů
+weight = 10
+half_life = 120
+lock_days = 30
+interval_hours = 12
+delay = 2.0
+max_items = 100
+urls = ["https://DOPLN-RSS-URL-POLICIE"]
+
+[rss_banky]
+enabled = false          # zapni, až doplníš URL feedů
+weight = 10
+half_life = 120
+lock_days = 30
+interval_hours = 12
+delay = 2.0
+max_items = 100
+urls = ["https://DOPLN-RSS-URL-BANKY"]
