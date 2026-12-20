@@ -158,19 +158,10 @@ def _verdict_id(con, code):
 
 
 def _source_id(con, source, cfg):
-    c = cfg.get(source, {})
-    trust = int(c.get("weight", 3))
-    half_life = max(1, int(float(c.get("half_life", 365))))
-    lock_days = max(0, int(float(c.get("lock_days", 0))))
-    con.execute(
-        """INSERT INTO sources(code,trust,half_life,lock_days) VALUES(?,?,?,?)
-           ON CONFLICT(code) DO UPDATE SET
-             trust=excluded.trust,
-             half_life=excluded.half_life,
-             lock_days=excluded.lock_days""",
-        (source, trust, half_life, lock_days),
-    )
-    return con.execute("SELECT id FROM sources WHERE code=?", (source,)).fetchone()["id"]
+    """Zdroje jsou v DB pouze jako ID a název; parametry zůstávají v TOML."""
+    name = str(cfg.get(source, {}).get("name", source)).strip() or source
+    con.execute("INSERT OR IGNORE INTO sources(name) VALUES(?)", (name,))
+    return con.execute("SELECT id FROM sources WHERE name=?", (name,)).fetchone()["id"]
 
 
 def _effective(trust, half_life, reported, now):
