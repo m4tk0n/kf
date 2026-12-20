@@ -33,7 +33,7 @@ except ImportError:
 # Shared source configuration is imported here for backwards compatibility.
 try:
     from .source_config import (
-        UA, HEADERS, SITES, DEFAULT_SITES, PREFIX_COUNTRY, normalize,
+        UA, HEADERS, SITES, DEFAULT_SITES, PREFIX_COUNTRY, normalize, RETRYABLE_HTTP_STATUSES,
     )
 except ImportError:
     from source_config import (
@@ -42,10 +42,10 @@ except ImportError:
 
 
 try:
-    from .http_client import SharedHTTPClient
+    from .http_client import SharedHTTPClient, retry_delay
     from .source_config import HTTP_TIMEOUT, ROBOTS_TIMEOUT
 except ImportError:
-    from http_client import SharedHTTPClient
+    from http_client import SharedHTTPClient, retry_delay
     from source_config import HTTP_TIMEOUT, ROBOTS_TIMEOUT
 
 def progress(message):
@@ -74,19 +74,35 @@ class Fetcher:
 
         self.rp = robotparser.RobotFileParser()
         self.robots_status = "not_checked"
-        try:
-            response = self.client.get(base.rstrip("/") + "/robots.txt",
-                                       timeout=ROBOTS_TIMEOUT)
+        failures = 0
+        while True:
+            try:
+                response = self.client.get(base.rstrip("/") + "/robots.txt",
+                                           timeout=ROBOTS_TIMEOUT)
+            except Exception as exc:
+                self.robots_status = f"request_error:{type(exc).__name__}"
+                self.rp = None
+                break
+
+            self.robots_status = f"http_{response.status_code}"
             if response.status_code == 200:
                 self.rp.set_url(base.rstrip("/") + "/robots.txt")
                 self.rp.parse(response.text.splitlines())
                 self.robots_status = "loaded"
-            else:
+                break
+            if response.status_code == 404:
                 self.rp = None
-                self.robots_status = f"http_{response.status_code}"
-        except Exception as exc:
+                break
+            if response.status_code in RETRYABLE_HTTP_STATUSES:
+                failures += 1
+                if failures <= 5:
+                    wait = retry_delay(response.headers.get("Retry-After"), failures)
+                    progress(f"{base}: robots.txt HTTP {response.status_code}; "
+                             f"opakování {failures}/5 za {wait} s.")
+                    time.sleep(wait)
+                    continue
             self.rp = None
-            self.robots_status = f"request_error:{type(exc).__name__}"
+            break
 
         self.blocked = 0
 
@@ -95,14 +111,15 @@ class Fetcher:
             progress(f"Robots zakazuje přístup: {url}")
             return None
 
-        for attempt in range(2):
+        failures = 0
+        while True:
             try:
                 client = getattr(self, "client", None)
                 if client is not None:
                     response = client.get(url, timeout=HTTP_TIMEOUT)
                 else:
-                    # Preserve compatibility for older callers/tests that
-                    # instantiate Fetcher with __new__ and inject a session.
+                    # Compatibility for older callers/tests that inject a
+                    # session directly instead of constructing SharedHTTPClient.
                     time.sleep(self.delay)
                     response = self.session.get(url, timeout=HTTP_TIMEOUT)
                     if response.status_code == 431:
@@ -113,43 +130,40 @@ class Fetcher:
                         time.sleep(self.delay)
                         response = self.session.get(url, timeout=HTTP_TIMEOUT)
             except Exception as exc:
+                failures += 1
                 progress(f"Chyba připojení: {type(exc).__name__}")
-                if attempt == 0:
-                    time.sleep(3)
+                if failures <= 3:
+                    wait = min(30, 2 ** failures)
+                    time.sleep(wait)
                     continue
+                self.blocked = 3
                 return None
 
-            if response.status_code == 200:
+            status = response.status_code
+            if status == 200:
                 self.blocked = 0
                 return response.text
 
-            if response.status_code == 403:
+            if status == 403 or status in (401,):
                 self.blocked += 1
-                progress(f"HTTP 403: {url}")
+                progress(f"HTTP {status}: {url}")
                 return None
 
-            if response.status_code == 429:
+            if status in RETRYABLE_HTTP_STATUSES:
+                failures += 1
+                if failures <= 5:
+                    wait = retry_delay(response.headers.get("Retry-After"), failures)
+                    progress(f"HTTP {status}: {url}; opakuji stejnou URL za {wait} s "
+                             f"({failures}/5).")
+                    time.sleep(wait)
+                    continue
                 self.blocked = 3
-                retry = response.headers.get("Retry-After")
-                progress(
-                    "HTTP 429 – zdroj pozastaven"
-                    + (f", Retry-After={retry}" if retry else "")
-                )
+                progress(f"HTTP {status}: limit opakování vyčerpán, zdroj pozastaven.")
                 return None
 
-            if response.status_code == 503 and attempt == 0:
-                retry = response.headers.get("Retry-After")
-                try:
-                    wait = min(30, max(0, int(retry))) if retry else 5
-                except (ValueError, TypeError):
-                    wait = 5
-                time.sleep(wait)
-                continue
-
-            progress(f"HTTP {response.status_code}: {url}")
+            progress(f"HTTP {status}: {url}")
             return None
 
-        return None
 
 
 def repair_jsonl_tail(path):
