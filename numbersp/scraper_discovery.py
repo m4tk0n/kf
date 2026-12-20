@@ -33,11 +33,11 @@ def wp_api_enqueue(db, name, fetcher, cfg, max_pages=WP_API_PAGES_PER_CALL):
         url = (f"{base}{api}?per_page=100&orderby=id&order=asc&_fields=link&page={page}")
         text, status, retry, error = fetch_with_recovery(fetcher, url, 'WordPress API')
         if status in RETRYABLE_HTTP_STATUSES:
-            rate_hits += 1
-            wait = retry_delay(retry, rate_hits)
-            pause_source(db, name, timestamp() + wait, status, error)
-            wait_for_source_resume(db, name, fetcher)
-            continue
+            # fetch_with_recovery normally consumes these statuses; retain the
+            # cursor unchanged if a custom/test fetcher returns one directly.
+            print(f"[{name}] API seznam: HTTP {status}; kurzor zůstává na stránce {page}.",
+                  flush=True)
+            break
         if not text:
             # 400 = stránka za posledním výsledkem (rest_post_invalid_page_number)
             at_end = status == 400
