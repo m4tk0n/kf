@@ -7,7 +7,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scrape_sqlite import (open_db, save_record, refresh_known_urls, add_urls,
-                           skip_invalid_detail_queue, promote_discovery_overflow)
+                           skip_invalid_detail_queue, promote_discovery_overflow, complete_discovered_url)
 from scrape_numbers import SITES, normalize
 from build_database import build
 
@@ -37,6 +37,26 @@ class SourceRecordStorageTests(unittest.TestCase):
             "source_data": source_data or {"tellows_score": 2, "tellows_searches": 17},
             "fetched_at": "2026-12-19T00:00:00+00:00",
         }
+
+    def test_latest_pass_completion_removes_active_and_overflow_copies(self):
+        items = [(f"https://example.test/phone/{i}", None) for i in range(501)]
+        add_urls(self.db, "test-source", items)
+        active_url = items[0][0]
+        overflow_url = items[-1][0]
+
+        complete_discovered_url(self.db, "test-source", active_url)
+        complete_discovered_url(self.db, "test-source", overflow_url)
+
+        active = self.db.execute(
+            "SELECT status FROM scrape_queue WHERE source='test-source' AND url=?",
+            (active_url,),
+        ).fetchone()
+        self.assertEqual(active["status"], "done")
+        self.assertEqual(self.db.execute(
+            "SELECT COUNT(*) FROM scrape_discovery_overflow "
+            "WHERE source='test-source' AND url=?",
+            (overflow_url,),
+        ).fetchone()[0], 0)
 
     def test_discovered_urls_overflow_instead_of_being_dropped(self):
         items = [(f"https://example.test/phone/{i}", None) for i in range(1200)]
