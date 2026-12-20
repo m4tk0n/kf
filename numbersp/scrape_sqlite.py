@@ -12,6 +12,7 @@ try:
     from .scraper_runner import *
     from .scraper_cli import main, show_status
     from . import scraper_http as _http_module
+    from . import http_client as _client_module
 except ImportError:
     from scraper_core import *
     from scraper_http import *
@@ -20,6 +21,7 @@ except ImportError:
     from scraper_runner import *
     from scraper_cli import main, show_status
     import scraper_http as _http_module
+    import http_client as _client_module
 
 
 class SiteFetcher(_http_module.SiteFetcher):
@@ -27,6 +29,7 @@ class SiteFetcher(_http_module.SiteFetcher):
 
     def __init__(self, *args, **kwargs):
         _http_module.cffi_requests = globals().get("cffi_requests")
+        _client_module.cffi_requests = globals().get("cffi_requests")
         super().__init__(*args, **kwargs)
 
 
