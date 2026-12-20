@@ -232,7 +232,7 @@ def delete_db(path: Path) -> int:
 def interactive_menu(path: Path) -> int:
     """Interaktivní nabídka správy databáze NUMBERSP."""
     while True:
-        print("\\n" + "=" * 52)
+        print("\n" + "=" * 52)
         print("NUMBERSP – SPRÁVA DATABÁZE")
         print("=" * 52)
         print(f"Databáze: {path}")
@@ -244,9 +244,9 @@ def interactive_menu(path: Path) -> int:
         print("  5  Smazat databázi")
         print("  0  Konec")
         try:
-            choice = input("\\nVyber akci: ").strip().lower()
+            choice = input("\nVyber akci: ").strip().lower()
         except (EOFError, KeyboardInterrupt):
-            print("\\nUkončeno.")
+            print("\nUkončeno.")
             return 0
 
         try:
@@ -271,10 +271,10 @@ def interactive_menu(path: Path) -> int:
                                ORDER BY name"""
                         )
                     ]
-                    print("\\nDostupné tabulky:")
+                    print("\nDostupné tabulky:")
                     for name in tables:
                         print("  " + name)
-                    table = input("\\nNázev tabulky (Enter = zpět): ").strip()
+                    table = input("\nNázev tabulky (Enter = zpět): ").strip()
                     if table:
                         print_table(con, table)
                 finally:
@@ -289,7 +289,7 @@ def interactive_menu(path: Path) -> int:
             print(f"CHYBA: {exc}", file=sys.stderr)
 
         try:
-            input("\\nPokračuj Enterem...")
+            input("\nPokračuj Enterem...")
         except (EOFError, KeyboardInterrupt):
             print()
             return 0
