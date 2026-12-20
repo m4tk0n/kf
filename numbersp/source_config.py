@@ -53,6 +53,7 @@ SITES = {
         "base": "https://kdovolal.hledam.info",
         "seeds": ["/"],
         "num_re": r"^/(\d{9})(?:-[\w-]+)?/?$",
+        "list_re": r"^/(?:category|kategorie)/[^/]+(?:/page/\d+)?/?$",
         "latest": ["/", "/comments/feed/"],
     },
     "kdomivolal": {
