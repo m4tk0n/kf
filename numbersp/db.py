@@ -1,23 +1,26 @@
-"""SQLite vrstva: připojení, zápis záznamů, váhy, útlum, zámek čerstvosti."""
+"""Minimalistická SQLite vrstva NUMBERSP."""
 import os
 import sqlite3
 import time
 
 from normalize import normalize
 
-BAD = ("spam", "scam", "ano")
 DAY = 86400
+VALID_VERDICTS = {"scam", "spam", "safe"}
+ALIASES = {"ano": "spam", "ok": "safe"}
 _SCHEMA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "schema.sql")
 
 
 def connect(path):
     path = os.path.expanduser(path)
-    os.makedirs(os.path.dirname(path), exist_ok=True)
+    parent = os.path.dirname(path)
+    if parent:
+        os.makedirs(parent, exist_ok=True)
     con = sqlite3.connect(path, timeout=30)
     con.row_factory = sqlite3.Row
     con.execute("PRAGMA busy_timeout=30000")
     con.execute("PRAGMA journal_mode=WAL")
-    con.execute("PRAGMA synchronous=NORMAL")
+    con.execute("PRAGMA synchronous=FULL")
     con.execute("PRAGMA foreign_keys=ON")
     with open(_SCHEMA, encoding="utf-8") as f:
         con.executescript(f.read())
@@ -25,71 +28,93 @@ def connect(path):
 
 
 class State:
-    """Malé key-value úložiště (checkpointy) pro jeden zdroj."""
+    """Dočasný stav parseru v paměti; do databáze se neukládá."""
 
-    def __init__(self, con, source):
-        self.con, self.source = con, source
+    def __init__(self, con=None, source=None):
+        self.data = {}
 
     def get(self, key, default=None):
-        r = self.con.execute("SELECT value FROM source_state WHERE source=? AND key=?",
-                             (self.source, key)).fetchone()
-        return r["value"] if r else default
+        return self.data.get(key, default)
 
     def set(self, key, value):
-        self.con.execute(
-            "INSERT INTO source_state(source,key,value) VALUES(?,?,?) "
-            "ON CONFLICT(source,key) DO UPDATE SET value=excluded.value",
-            (self.source, key, str(value)))
-        self.con.commit()
+        self.data[key] = str(value)
 
 
-def load_whitelist(con, path):
-    if not os.path.exists(path):
-        return 0
-    n = 0
-    with open(path, encoding="utf-8") as f:
-        for line in f:
-            line = line.split("#", 1)[0].strip()
-            e = normalize(line)
-            if e:
-                con.execute("INSERT OR IGNORE INTO whitelist(e164,note) VALUES(?,?)", (e, "whitelist.txt"))
-                n += 1
-    con.commit()
-    return n
+def _verdict_id(con, code):
+    row = con.execute("SELECT id FROM verdicts WHERE code=?", (code,)).fetchone()
+    if row is None:
+        raise ValueError("Neznámý verdikt: %s" % code)
+    return row["id"]
 
 
-def _eff(cfg, source, last_reported, now):
+def _source_id(con, source, cfg):
     c = cfg.get(source, {})
-    w = float(c.get("weight", 1))
-    hl = float(c.get("half_life", 365))
-    age = max(0.0, (now - last_reported) / DAY)
-    return w * 0.5 ** (age / hl)
-
-
-def recompute(con, cfg, nid, now=None):
-    """Přepočítá verdikt čísla ze všech záznamů s útlumem podle stáří."""
-    now = now or int(time.time())
-    sums, last = {}, 0
-    for o in con.execute("SELECT source,verdict,last_reported FROM observations WHERE number_id=?", (nid,)):
-        sums[o["verdict"]] = sums.get(o["verdict"], 0.0) + _eff(cfg, o["source"], o["last_reported"], now)
-        last = max(last, o["last_reported"])
-    bad = {k: v for k, v in sums.items() if k in BAD}
-    if not bad:
-        return
-    verdict = max(bad, key=bad.get)
-    score, ok = sum(bad.values()), sums.get("ok", 0.0)
+    trust = int(c.get("weight", 3))
+    half_life = max(1, int(float(c.get("half_life", 365))))
+    lock_days = max(0, int(float(c.get("lock_days", 0))))
     con.execute(
-        "UPDATE numbers SET verdict=?, score=?, ok_score=?, verdict_weight=?, conflict=?, active=?, "
-        "last_reported_at=? WHERE id=?",
-        (verdict, round(score, 4), round(ok, 4), round(bad[verdict], 4),
-         int(ok > 0), int(score >= ok), last, nid))
+        """INSERT INTO sources(code,trust,half_life,lock_days) VALUES(?,?,?,?)
+           ON CONFLICT(code) DO UPDATE SET
+             trust=excluded.trust,
+             half_life=excluded.half_life,
+             lock_days=excluded.lock_days""",
+        (source, trust, half_life, lock_days),
+    )
+    return con.execute("SELECT id FROM sources WHERE code=?", (source,)).fetchone()["id"]
 
 
-def recompute_all(con, cfg):
+def _effective(trust, half_life, reported, now):
+    age = max(0.0, (now - reported) / DAY)
+    return float(trust) * 0.5 ** (age / max(1, int(half_life)))
+
+
+def recompute(con, nid, now=None):
+    """Výsledný verdikt vypočítá ze všech samostatných hlášení zdrojů."""
+    now = int(now or time.time())
+    rows = con.execute(
+        """SELECT v.code AS verdict, o.last_reported, s.trust,
+                  s.half_life, s.lock_days
+           FROM observations o
+           JOIN sources s ON s.id=o.source_id
+           JOIN verdicts v ON v.id=o.verdict_id
+           WHERE o.number_id=?""",
+        (nid,),
+    ).fetchall()
+    if not rows:
+        return None
+
+    # Čerstvé oficiální hlášení má po dobu své platnosti přednost
+    # před komunitními zdroji. Každý oficiální zdroj se posuzuje zvlášť.
+    active_official = [
+        r for r in rows
+        if r["trust"] >= 10 and r["lock_days"] > 0
+        and now < r["last_reported"] + r["lock_days"] * DAY
+    ]
+    used = active_official if active_official else rows
+
+    totals = {}
+    latest = 0
+    for r in used:
+        totals[r["verdict"]] = totals.get(r["verdict"], 0.0) + _effective(
+            r["trust"], r["half_life"], r["last_reported"], now
+        )
+        latest = max(latest, r["last_reported"])
+
+    # Při shodě má přednost závažnější verdikt.
+    priority = {"scam": 3, "spam": 2, "safe": 1}
+    verdict = max(totals, key=lambda x: (totals[x], priority.get(x, 0)))
+    con.execute(
+        "UPDATE numbers SET verdict_id=?, last_seen=MAX(last_seen, ?) WHERE id=?",
+        (_verdict_id(con, verdict), latest, nid),
+    )
+    return verdict
+
+
+def recompute_all(con):
     now = int(time.time())
     ids = [r["id"] for r in con.execute("SELECT id FROM numbers")]
     for i, nid in enumerate(ids, 1):
-        recompute(con, cfg, nid, now)
+        recompute(con, nid, now)
         if i % 500 == 0:
             con.commit()
     con.commit()
@@ -97,97 +122,124 @@ def recompute_all(con, cfg):
 
 
 def add(con, cfg, source, rec, now=None):
-    """Zapíše jeden záznam. Vrací: added/updated/known/locked/skipped/invalid/whitelist."""
-    now = now or int(time.time())
-    sc = cfg[source]
-    official_w = float(cfg.get("global", {}).get("official_weight", 10))
-    weight = float(sc.get("weight", 1))
-    official = weight >= official_w
-    lock_days = float(sc.get("lock_days", 0))
-
+    """Zapíše hlášení jednoho zdroje. Vrací stav operace."""
+    now = int(now or time.time())
     e164 = normalize(rec.number)
     if not e164:
         return "invalid"
+
     if con.execute("SELECT 1 FROM whitelist WHERE e164=?", (e164,)).fetchone():
         return "whitelist"
 
-    v = rec.verdict
-    dated = rec.reported_at is not None
-    rep = int(rec.reported_at) if dated else now
-    row = con.execute("SELECT * FROM numbers WHERE e164=?", (e164,)).fetchone()
+    verdict = ALIASES.get((rec.verdict or "").lower(), (rec.verdict or "").lower())
+    if verdict not in VALID_VERDICTS:
+        return "skipped"
 
-    if row is None:
-        if v not in BAD:                       # nové číslo jen s jednoznačným typem
-            return "skipped"
-        cur = con.execute(
-            "INSERT OR IGNORE INTO numbers(e164,verdict,origin,first_seen,last_seen,last_reported_at,needs_review) "
-            "VALUES(?,?,?,?,?,?,?)",
-            (e164, v, source, now, now, rep, 1 if (official and rec.review) else 0))
-        if cur.rowcount == 1:
-            nid, status = cur.lastrowid, "added"
-        else:                                  # mezitím ho založil jiný proces
-            row = con.execute("SELECT * FROM numbers WHERE e164=?", (e164,)).fetchone()
-    if row is not None:
-        nid = row["id"]
-        if row["locked_until"] and now < row["locked_until"] and not official:
-            if v == "ok":                      # protihlas projde jen jako příznak
-                con.execute("UPDATE numbers SET conflict=1 WHERE id=?", (nid,))
-            return "locked"
-        if v not in BAD and v != "ok":
-            return "skipped"
+    source_id = _source_id(con, source, cfg)
+    verdict_id = _verdict_id(con, verdict)
+    source_row = con.execute(
+        "SELECT trust, lock_days FROM sources WHERE id=?", (source_id,)
+    ).fetchone()
+    official = source_row["trust"] >= 10
+    reported = int(rec.reported_at) if rec.reported_at is not None else now
+
+    number = con.execute("SELECT id FROM numbers WHERE e164=?", (e164,)).fetchone()
+    if number is None:
+        con.execute(
+            "INSERT INTO numbers(e164,verdict_id,first_seen,last_seen) VALUES(?,?,?,?)",
+            (e164, verdict_id, now, now),
+        )
+        nid = con.execute("SELECT id FROM numbers WHERE e164=?", (e164,)).fetchone()["id"]
+        status = "added"
+    else:
+        nid = number["id"]
         status = "known"
 
-    obs = con.execute("SELECT * FROM observations WHERE number_id=? AND source=?", (nid, source)).fetchone()
-    if obs is None:
-        con.execute(
-            "INSERT OR IGNORE INTO observations(number_id,source,verdict,category,score,first_reported,last_reported,cnt) "
-            "VALUES(?,?,?,?,?,?,?,1)", (nid, source, v, rec.category, rec.score, rep, rep))
-        if status == "known":
-            status = "updated"
-    elif dated and rep > obs["last_reported"]:
-        con.execute(
-            "UPDATE observations SET verdict=?, category=COALESCE(?,category), score=COALESCE(?,score), "
-            "last_reported=?, cnt=cnt+1 WHERE number_id=? AND source=?",
-            (v, rec.category, rec.score, rep, nid, source))
-        status = "updated"
-    elif not dated and obs["verdict"] != v:
-        con.execute(
-            "UPDATE observations SET verdict=?, category=COALESCE(?,category), score=COALESCE(?,score), "
-            "last_reported=?, cnt=cnt+1 WHERE number_id=? AND source=?",
-            (v, rec.category, rec.score, now, nid, source))
-        status = "updated"
-    elif dated and rep < obs["first_reported"]:
-        con.execute("UPDATE observations SET first_reported=? WHERE number_id=? AND source=?", (rep, nid, source))
+    # Během platného oficiálního zámku komunitní hlášení nepřidáváme.
+    if not official:
+        locked = con.execute(
+            """SELECT 1 FROM observations o JOIN sources s ON s.id=o.source_id
+               WHERE o.number_id=? AND s.trust>=10 AND s.lock_days>0
+                 AND ? < o.last_reported + s.lock_days * ? LIMIT 1""",
+            (nid, now, DAY),
+        ).fetchone()
+        if locked:
+            return "locked"
 
+    old = con.execute(
+        "SELECT verdict_id,first_reported,last_reported FROM observations "
+        "WHERE number_id=? AND source_id=?",
+        (nid, source_id),
+    ).fetchone()
+
+    if old is None:
+        con.execute(
+            """INSERT INTO observations
+               (number_id,source_id,verdict_id,first_reported,last_reported)
+               VALUES(?,?,?,?,?)""",
+            (nid, source_id, verdict_id, reported, reported),
+        )
+        status = "added" if status == "added" else "updated"
+    elif rec.reported_at is None or reported >= old["last_reported"]:
+        con.execute(
+            """UPDATE observations
+               SET verdict_id=?, first_reported=MIN(first_reported, ?),
+                   last_reported=MAX(last_reported, ?)
+               WHERE number_id=? AND source_id=?""",
+            (verdict_id, reported, reported, nid, source_id),
+        )
+        status = "updated" if old["verdict_id"] != verdict_id or reported > old["last_reported"] else "known"
+    elif reported < old["first_reported"]:
+        con.execute(
+            "UPDATE observations SET first_reported=? WHERE number_id=? AND source_id=?",
+            (reported, nid, source_id),
+        )
+
+    recompute(con, nid, now)
     con.execute("UPDATE numbers SET last_seen=? WHERE id=?", (now, nid))
-    if v in BAD:
-        if official and lock_days > 0:
-            con.execute("UPDATE numbers SET locked_until=MAX(COALESCE(locked_until,0),?) WHERE id=?",
-                        (rep + int(lock_days * DAY), nid))
-        if not official and status != "added":
-            con.execute("UPDATE numbers SET needs_review=0 WHERE id=?", (nid,))
-    if status in ("added", "updated"):
-        recompute(con, cfg, nid, now)
     return status
 
 
+def load_whitelist(con, path):
+    """Načte řádky: číslo | název instituce | poznámka."""
+    if not os.path.exists(path):
+        return 0
+    count = 0
+    with open(path, encoding="utf-8") as f:
+        for raw in f:
+            line = raw.split("#", 1)[0].strip()
+            if not line:
+                continue
+            parts = [x.strip() for x in line.split("|", 2)]
+            number = normalize(parts[0])
+            if not number:
+                continue
+            name = parts[1] if len(parts) > 1 and parts[1] else "Neurčená instituce"
+            note = parts[2] if len(parts) > 2 else None
+            con.execute(
+                """INSERT INTO whitelist(e164,name,note) VALUES(?,?,?)
+                   ON CONFLICT(e164) DO UPDATE SET name=excluded.name,note=excluded.note""",
+                (number, name, note),
+            )
+            count += 1
+    con.commit()
+    return count
+
+
 def stats(con):
-    q = lambda sql, *a: con.execute(sql, a).fetchall()
     lines = []
-    t = q("SELECT COUNT(*) c, SUM(active) a, SUM(needs_review) r, SUM(conflict) k FROM numbers")[0]
-    lines.append("Čísel v DB: %d (aktivní %d, ke kontrole %d, s konfliktem %d)" %
-                 (t["c"], t["a"] or 0, t["r"] or 0, t["k"] or 0))
-    for r in q("SELECT verdict, COUNT(*) c FROM numbers GROUP BY verdict ORDER BY c DESC"):
-        lines.append("  %-5s %d" % (r["verdict"], r["c"]))
-    lines.append("Podle zdroje (založilo / záznamů):")
-    origin = {r["origin"]: r["c"] for r in q("SELECT origin, COUNT(*) c FROM numbers GROUP BY origin")}
-    obsn = {r["source"]: r["c"] for r in q("SELECT source, COUNT(*) c FROM observations GROUP BY source")}
-    for s in sorted(set(origin) | set(obsn)):
-        lines.append("  %-18s %6d / %d" % (s, origin.get(s, 0), obsn.get(s, 0)))
-    lines.append("Poslední běhy:")
-    for r in q("SELECT * FROM runs ORDER BY id DESC LIMIT 8"):
-        when = time.strftime("%d.%m. %H:%M", time.localtime(r["started"]))
-        lines.append("  %s %-16s zkontrolováno %d, nových %d, aktualizováno %d, beze změny %d, zámek %d%s" % (
-            when, r["source"], r["checked"] or 0, r["added"] or 0, r["updated"] or 0,
-            r["known"] or 0, r["locked"] or 0, ("  [" + r["note"] + "]") if r["note"] else ""))
+    total = con.execute("SELECT COUNT(*) FROM numbers").fetchone()[0]
+    lines.append("Telefonních čísel: %d" % total)
+    for r in con.execute(
+        """SELECT v.code,COUNT(*) AS n FROM numbers p
+           JOIN verdicts v ON v.id=p.verdict_id GROUP BY v.code ORDER BY n DESC"""
+    ):
+        lines.append("  %-6s %d" % (r["code"], r["n"]))
+    lines.append("Hlášení podle zdroje:")
+    for r in con.execute(
+        """SELECT s.code,COUNT(*) AS n FROM observations o
+           JOIN sources s ON s.id=o.source_id GROUP BY s.code ORDER BY s.code"""
+    ):
+        lines.append("  %-20s %d" % (r["code"], r["n"]))
+    lines.append("Whitelist: %d" % con.execute("SELECT COUNT(*) FROM whitelist").fetchone()[0])
     return "\n".join(lines)
