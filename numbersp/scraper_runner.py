@@ -164,9 +164,9 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
         if watch:
             print(f"[{name} kontrola fronty] {number_hint or 'seznamová stránka'}",
                   flush=True)
-        html, status, retry, error = fetcher.get(url)
+        html, status, retry, error = fetch_with_recovery(fetcher, url, 'fronta')
 
-        if status in (429, 503):
+        if status in RETRYABLE_HTTP_STATUSES:
             rate_limit_hits += 1
             wait = retry_delay(retry, rate_limit_hits)
             pause_source(db, name, timestamp() + wait, status, error)
