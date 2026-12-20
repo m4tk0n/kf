@@ -583,7 +583,18 @@ def promote_discovery_overflow(db, source, limit=MAX_PENDING_URLS_PER_SOURCE):
             "DELETE FROM scrape_discovery_overflow WHERE id=?",
             [(row["id"],) for row in rows],
         )
-        moved = db.total_changes - before
+        excess = db.execute(
+            "SELECT MAX(0, COUNT(*) - ?) FROM scrape_queue WHERE source=?",
+            (MAX_QUEUE_ROWS_PER_SOURCE, source),
+        ).fetchone()[0]
+        if excess:
+            db.execute("""
+                DELETE FROM scrape_queue WHERE id IN (
+                    SELECT id FROM scrape_queue
+                    WHERE source=? AND status<>'pending'
+                    ORDER BY id LIMIT ?
+                )
+            """, (source, excess))
     return len(rows)
 
 
