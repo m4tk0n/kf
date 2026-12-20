@@ -76,7 +76,7 @@ class DatabaseTests(unittest.TestCase):
         ).fetchone()
         self.assertIn(row[0], {"spam", "safe"})
 
-    def test_spoofing_keeps_one_row_and_refreshes_expiry(self):
+    def test_spoofing_keeps_one_row_and_tracks_first_last_seen(self):
         number = "+420777123456"
         first = 2_000_000_000
         self.assertEqual(
@@ -93,26 +93,33 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(rows[0]["status"], "confirmed")
         self.assertEqual(rows[0]["last_source"], "policie")
         self.assertEqual(rows[0]["confidence"], 10)
+        self.assertEqual(rows[0]["first_seen"], first)
+        self.assertEqual(rows[0]["last_seen"], first + 86400)
         self.assertEqual(rows[0]["expires_at"], first + 86400 + 30 * db.DAY)
 
-    def test_spoofing_expires_and_is_deleted(self):
+    def test_expired_spoofing_is_hidden_but_retained(self):
         number = "+420777123456"
         now = 2_000_000_000
         db.report_spoofing(self.con, CFG, "kdovolal", number, now=now)
         self.assertIsNotNone(db.active_spoofing(self.con, number, now + 6 * db.DAY))
         self.assertIsNone(db.active_spoofing(self.con, number, now + 7 * db.DAY))
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM spoofing_reports").fetchone()[0], 1)
         self.assertEqual(db.cleanup_expired_spoofing(self.con, now + 7 * db.DAY), 1)
         self.assertEqual(self.con.execute("SELECT COUNT(*) FROM spoofing_reports").fetchone()[0], 0)
 
-    def test_expired_old_report_is_ignored(self):
+    def test_late_old_report_only_moves_first_seen_back(self):
         number = "+420777123456"
         now = 2_000_000_000
-        self.assertEqual(
-            db.report_spoofing(self.con, CFG, "kdovolal", number,
-                               reported_at=now - 8 * db.DAY, now=now),
-            "expired",
-        )
-        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM spoofing_reports").fetchone()[0], 0)
+        db.report_spoofing(self.con, CFG, "kdovolal", number, now=now)
+        db.report_spoofing(self.con, CFG, "policie", number, "confirmed",
+                           reported_at=now - 2 * db.DAY, now=now)
+        row = self.con.execute(
+            "SELECT * FROM spoofing_reports WHERE e164=?", (number,)
+        ).fetchone()
+        self.assertEqual(row["first_seen"], now - 2 * db.DAY)
+        self.assertEqual(row["last_seen"], now)
+        self.assertEqual(row["last_source"], "kdovolal")
+        self.assertEqual(row["status"], "confirmed")
 
 
 if __name__ == "__main__":
