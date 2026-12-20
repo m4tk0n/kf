@@ -12,7 +12,9 @@ from collections import Counter
 
 sys.dont_write_bytecode = True
 BASE = os.path.dirname(os.path.abspath(__file__))
+LIB = os.path.join(BASE, "lib")
 sys.path.insert(0, BASE)
+sys.path.insert(0, LIB)
 
 import db  # noqa: E402
 from net import Blocked, Http  # noqa: E402
@@ -101,7 +103,8 @@ def dump(con, cfg, name, max_items):
         print("BLOKACE:", exc)
 
     for i, (url, body) in enumerate(pages[:2]):
-        path = os.path.join(BASE, "dump_%s_%d.html" % (name, i + 1))
+        path = os.path.join(BASE, "data", "dumps", "%s_%d.html" % (name, i + 1))
+        os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:
             f.write(body)
         print("uloženo:", path, "(%d znaků) <- %s" % (len(body), url))
@@ -119,7 +122,7 @@ def main():
     parser.add_argument("--list", action="store_true")
     parser.add_argument("--max", type=int, default=None)
     parser.add_argument("--db", default=None)
-    parser.add_argument("--config", default=os.path.join(BASE, "sources.toml"))
+    parser.add_argument("--config", default=os.path.join(BASE, "config", "sources.toml"))
     args = parser.parse_args()
 
     with open(args.config, "rb") as f:
@@ -132,7 +135,7 @@ def main():
     con = db.connect(path)
 
     if args.init:
-        count = db.load_whitelist(con, os.path.join(BASE, "whitelist.txt"))
+        count = db.load_whitelist(con, os.path.join(BASE, "config", "whitelist.txt"))
         print("DB připravena: %s (whitelist: %d)" % (os.path.expanduser(path), count))
         return
     if args.stats:
