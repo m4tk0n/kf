@@ -1,34 +1,42 @@
-# Konfigurace zdrojů. Každá sekce [název] odpovídá souboru source/název.py
-#   weight          váha zdroje (policie/banky 10, komunitní weby 3)
-#   half_life       za kolik dní klesne váha záznamu na polovinu
-#   lock_days       (jen zdroje s vahou >= official_weight) kolik dní po hlášení
-#                   nepřidávají nic zdroje s nižší vahou
-#   interval_hours  jak často opakovat v režimu --loop
-#   delay           pauza mezi dotazy v sekundách (+ náhodný jitter)
+# Konfigurace zdrojů NUMBERSP.
+# Každá aktivní sekce musí mít odpovídající modul source/<název>.py.
+# weight          důvěryhodnost zdroje 0–10
+# half_life       počet dní do poklesu váhy na polovinu
+# lock_days       počet dní, kdy oficiální zdroj s vahou >= official_weight
+#                 potlačí slabší komunitní hlášení
+# interval_hours  interval opakování v režimu --loop
+# delay           minimální prodleva mezi HTTP požadavky v sekundách
+# jitter          náhodná dodatečná prodleva v sekundách
+#
+# POZOR: enabled=true neznamená automaticky právní souhlas s automatickým sběrem.
+# Před aktivací zdroje musí být ověřeny jeho podmínky, robots.txt a licence dat.
 
 [global]
 db = "~/numbersp/data/numbers.db"
 logs = ""
 official_weight = 10
-user_agent = "Mozilla/5.0 (Linux; Android 14; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36"
+user_agent = "NUMBERSP/1.0 (+local research; contact: configure-before-use)"
 
+# Komunitní zdroje
 [kdovolal]
-enabled = true
+enabled = false # Podmínky výslovně zakazují roboty, dávkové načítání a sběr dat.
 weight = 3
 half_life = 365
 interval_hours = 2
 delay = 2.0
-page_url = "https://www.kdovolal.cz/"   # má-li stránkování, použij {n} a nastav max_pages
+jitter = 1.0
+page_url = "https://www.kdovolal.cz/"
 max_pages = 1
 score_bad_min = 8
 score_higher_is_worse = true
 
 [kdomivolal]
-enabled = true
+enabled = false # Podmínky zakazují automatizované roboty a shromažďování dat třetí stranou.
 weight = 3
 half_life = 365
 interval_hours = 2
 delay = 3.0
+jitter = 1.5
 page_url = "https://www.kdomivolal.eu/"
 max_pages = 1
 score_bad_min = 8
@@ -40,29 +48,35 @@ weight = 3
 half_life = 365
 interval_hours = 24
 delay = 3.0
+jitter = 1.5
 page_url = "https://www.muzutozvednout.cz/"
 max_pages = 1
 score_bad_min = 8
 score_higher_is_worse = true
 
+# Oficiální varování. RSS NÚKIB je veřejně uváděný feed.
+# Zdroj zůstává vypnutý do ověření robots.txt a podmínek pro automatické použití.
 [rss_police]
-enabled = false          # zapni, až doplníš URL feedů
+enabled = false
 weight = 10
 half_life = 120
 lock_days = 30
 spoofing_days = 30
 interval_hours = 12
-delay = 2.0
+delay = 5.0
+jitter = 3.0
 max_items = 100
-urls = ["https://DOPLN-RSS-URL-POLICIE"]
+urls = ["https://www.nukib.cz/rss.xml"]
 
+# Bankovní feedy doplníme až podle konkrétních bank a jejich oficiálních RSS/API.
 [rss_banky]
-enabled = false          # zapni, až doplníš URL feedů
+enabled = false
 weight = 10
 half_life = 120
 lock_days = 30
 spoofing_days = 30
 interval_hours = 12
-delay = 2.0
+delay = 5.0
+jitter = 3.0
 max_items = 100
-urls = ["https://DOPLN-RSS-URL-BANKY"]
+urls = []
