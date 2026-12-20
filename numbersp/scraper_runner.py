@@ -60,8 +60,10 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             latest_cap = latest_limit
             if target != float("inf"):
                 latest_cap = min(latest_cap, max(0, int(target - details)))
+            if latest_total["runs"] == 0:
+                print(f"[{name}] KONTROLA NEJNOVEJSI", flush=True)
             res = latest_pass(db, name, fetcher, parser, latest_cap, unknown_streak,
-                              selected_categories)
+                              selected_categories, new_here)
             unknown_streak = res.get("unknown_streak", unknown_streak)
             new_here += res["new"]
             updated_here += res["same"] + res["changed"]
