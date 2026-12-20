@@ -1,8 +1,5 @@
 """Per-source scrape orchestration and persistent queue processing."""
 
-import contextlib
-import io
-
 try:
     from .scraper_core import *
     from .scraper_http import *
@@ -78,13 +75,10 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                 latest_total[k] += res[k]
             next_latest = time.time() + latest_every * 60
         if not queue_prepared:
-            if watch:
-                # V nonstop režimu ponecháme terminál jen pro nově nalezená čísla
-                # a skutečné chyby; příprava fronty proběhne potichu.
-                with contextlib.redirect_stdout(io.StringIO()):
-                    prepare_queue(db, name, fetcher, max_age_days)
-            else:
-                prepare_queue(db, name, fetcher, max_age_days)
+            # Příprava fronty může zahrnovat pomalé načítání sitemap.
+            # I v nonstop režimu proto necháváme průběžný stav viditelný;
+            # jinak terminál po přeskočení latest kontroly vypadá zamrzle.
+            prepare_queue(db, name, fetcher, max_age_days)
             queue_prepared = True
         # Po průchodu nejnovějších znovu ověř limit, než stáhneme další detail.
         if details >= target:
@@ -145,6 +139,10 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
         url, hint = item["url"], item["hint"]
         # Visible heartbeat before every network operation: a quiet terminal
         # must never look like a dead process while a request is in flight.
+        number_hint, _country_hint = extract_number(url, cfg["num_re"])
+        if watch:
+            print(f"[{name} kontrola fronty] {number_hint or 'seznamová stránka'}",
+                  flush=True)
         html, status, retry, error = fetcher.get(url)
 
         if status in (429, 503):
