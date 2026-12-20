@@ -73,8 +73,8 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
         (u, lookup_hints.get(u)) for u in urls
     ])
     for index, url in enumerate(urls, 1):
-        # latest_pass() performs detail requests before the regular queue starts.
-        # Show a heartbeat here too, otherwise a slow request looks like a hang.
+        number_hint, _country_hint = extract_number(url, cfg["num_re"])
+        print(f"[{name} kontrola {index}/{len(urls)}] {number_hint or 'neznámé číslo'}", flush=True)
         html, status, retry, error = fetcher.get(url)
         if status in (429, 503):
             print(f"[{name}] NEJNOVĚJŠÍ: HTTP {status}, zbytek průchodu odložen", flush=True)
