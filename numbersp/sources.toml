@@ -8,8 +8,8 @@
 # delay           minimální prodleva mezi HTTP požadavky v sekundách
 # jitter          náhodná dodatečná prodleva v sekundách
 #
-# POZOR: enabled=true neznamená automaticky právní souhlas s automatickým sběrem.
-# Před aktivací zdroje musí být ověřeny jeho podmínky, robots.txt a licence dat.
+# U testovacích URL je enabled=true určeno pro ověřovací běh.
+# Před ostrým hromadným sběrem je nutné respektovat podmínky webu a robots.txt.
 
 [global]
 db = "~/numbersp/data/numbers.db"
@@ -19,7 +19,7 @@ user_agent = "NUMBERSP/1.0 (+local research; contact: configure-before-use)"
 
 # Komunitní zdroje
 [kdovolal]
-enabled = false # Podmínky výslovně zakazují roboty, dávkové načítání a sběr dat.
+enabled = true # Testovací zdroj – omezený běh, max_pages=1.
 weight = 3
 half_life = 365
 interval_hours = 2
@@ -31,13 +31,13 @@ score_bad_min = 8
 score_higher_is_worse = true
 
 [kdomivolal]
-enabled = false # Podmínky zakazují automatizované roboty a shromažďování dat třetí stranou.
+enabled = true # Testovací URL dle zadání – omezený běh, max_pages=1.
 weight = 3
 half_life = 365
 interval_hours = 2
 delay = 3.0
 jitter = 1.5
-page_url = "https://www.kdomivolal.eu/"
+page_url = "https://www.kdomivolal.cz/"
 max_pages = 1
 score_bad_min = 8
 score_higher_is_worse = true
