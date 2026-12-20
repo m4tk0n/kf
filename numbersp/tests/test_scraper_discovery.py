@@ -80,7 +80,7 @@ class WordPressDiscoveryTests(unittest.TestCase):
         self.assertTrue(first)   # page 1 advanced the cursor to page 2
         self.assertFalse(second) # page 2 failed twice; no further progress
         self.assertEqual(self.cursor(), 2)
-        self.assertEqual(len(fetcher.calls), 5)
+        self.assertEqual(len(fetcher.calls), 3)
 
 
 if __name__ == "__main__":
