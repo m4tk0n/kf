@@ -8,6 +8,7 @@ from normalize import normalize
 DAY = 86400
 VALID_VERDICTS = {"scam", "spam", "safe"}
 ALIASES = {"ano": "spam", "ok": "safe"}
+SPOOFING_STATUSES = {"suspected", "confirmed"}
 _SCHEMA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "schema.sql")
 
 
@@ -24,6 +25,7 @@ def connect(path):
     con.execute("PRAGMA foreign_keys=ON")
     with open(_SCHEMA, encoding="utf-8") as f:
         con.executescript(f.read())
+    cleanup_expired_spoofing(con)
     return con
 
 
@@ -38,6 +40,94 @@ class State:
 
     def set(self, key, value):
         self.data[key] = str(value)
+
+
+def cleanup_expired_spoofing(con, now=None):
+    """Odstraní prošlá hlášení; spouští se automaticky při otevření DB."""
+    now = int(time.time() if now is None else now)
+    cur = con.execute("DELETE FROM spoofing_reports WHERE expires_at<=?", (now,))
+    con.commit()
+    return cur.rowcount
+
+
+def report_spoofing(con, cfg, source, number, status="suspected",
+                    details=None, reported_at=None, now=None):
+    """Uloží/obnoví jediné aktuální hlášení spoofingu pro číslo."""
+    e164 = normalize(number)
+    if not e164:
+        return "invalid"
+    if status not in SPOOFING_STATUSES:
+        raise ValueError("Neplatný stav spoofingu: %s" % status)
+
+    now = int(time.time() if now is None else now)
+    reported = int(reported_at) if reported_at is not None else now
+    source_cfg = cfg.get(source, {})
+    confidence = max(0, min(10, int(source_cfg.get("weight", 0))))
+    validity_days = max(1, int(source_cfg.get("spoofing_days", 7)))
+    expires = reported + validity_days * DAY
+    if expires <= now:
+        return "expired"
+
+    old = con.execute(
+        "SELECT * FROM spoofing_reports WHERE e164=?", (e164,)
+    ).fetchone()
+
+    if old is None:
+        con.execute(
+            """INSERT INTO spoofing_reports
+               (e164,status,last_source,confidence,confidence_source,
+                reported_at,expires_at,details)
+               VALUES(?,?,?,?,?,?,?,?)""",
+            (e164, status, source, confidence, source, reported, expires, details),
+        )
+        con.commit()
+        return "added"
+
+    # Novější hlášení obnoví sedmidenní platnost a určí poslední zdroj.
+    newer = reported >= old["reported_at"]
+    latest_source = source if newer else old["last_source"]
+    latest_reported = reported if newer else old["reported_at"]
+    latest_expiry = expires if newer else old["expires_at"]
+    latest_details = details if newer and details else old["details"]
+
+    # Nikdy nesnižujeme dosaženou úroveň potvrzení ani důvěryhodnost.
+    strongest_status = (
+        "confirmed" if status == "confirmed" or old["status"] == "confirmed"
+        else "suspected"
+    )
+    if confidence > old["confidence"]:
+        strongest_confidence, confidence_source = confidence, source
+    else:
+        strongest_confidence = old["confidence"]
+        confidence_source = old["confidence_source"]
+
+    con.execute(
+        """UPDATE spoofing_reports
+           SET status=?, last_source=?, confidence=?, confidence_source=?,
+               reported_at=?, expires_at=?, details=?
+           WHERE e164=?""",
+        (strongest_status, latest_source, strongest_confidence,
+         confidence_source, latest_reported, latest_expiry, latest_details, e164),
+    )
+    con.commit()
+    return "updated"
+
+
+def active_spoofing(con, number=None, now=None):
+    """Vrátí pouze platná hlášení; po expiraci se již nezobrazují."""
+    now = int(time.time() if now is None else now)
+    if number is not None:
+        e164 = normalize(number)
+        if not e164:
+            return None
+        return con.execute(
+            "SELECT * FROM spoofing_reports WHERE e164=? AND expires_at>?",
+            (e164, now),
+        ).fetchone()
+    return con.execute(
+        "SELECT * FROM spoofing_reports WHERE expires_at>? ORDER BY reported_at DESC",
+        (now,),
+    ).fetchall()
 
 
 def _verdict_id(con, code):
@@ -83,8 +173,6 @@ def recompute(con, nid, now=None):
     if not rows:
         return None
 
-    # Čerstvé oficiální hlášení má po dobu své platnosti přednost
-    # před komunitními zdroji. Každý oficiální zdroj se posuzuje zvlášť.
     active_official = [
         r for r in rows
         if r["trust"] >= 10 and r["lock_days"] > 0
@@ -100,7 +188,6 @@ def recompute(con, nid, now=None):
         )
         latest = max(latest, r["last_reported"])
 
-    # Při shodě má přednost závažnější verdikt.
     priority = {"scam": 3, "spam": 2, "safe": 1}
     verdict = max(totals, key=lambda x: (totals[x], priority.get(x, 0)))
     con.execute(
@@ -155,7 +242,6 @@ def add(con, cfg, source, rec, now=None):
         nid = number["id"]
         status = "known"
 
-    # Během platného oficiálního zámku komunitní hlášení nepřidáváme.
     if not official:
         locked = con.execute(
             """SELECT 1 FROM observations o JOIN sources s ON s.id=o.source_id
@@ -241,5 +327,6 @@ def stats(con):
            JOIN sources s ON s.id=o.source_id GROUP BY s.code ORDER BY s.code"""
     ):
         lines.append("  %-20s %d" % (r["code"], r["n"]))
+    lines.append("Aktivní spoofing: %d" % len(active_spoofing(con)))
     lines.append("Whitelist: %d" % con.execute("SELECT COUNT(*) FROM whitelist").fetchone()[0])
     return "\n".join(lines)
