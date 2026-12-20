@@ -52,16 +52,20 @@ python3 scrape_sqlite.py --sites kdovolal --delay 1.5 --spam --scam --safe --unk
 
 Implementace je rozdělena do samostatných modulů:
 
+- `source_config.py` – jediný registr zdrojů, společná normalizace telefonů, výchozí prodleva, timeouty a seznam opakovatelných HTTP stavů.
+- `http_client.py` – společná HTTP session pro oba vstupní postupy, stejné hlavičky, pacing, timeout a jednorázová obnova po HTTP 431 vymazáním cookies.
 - `scrape_sqlite.py` – zpětně kompatibilní vstupní bod pro Termux a starší importy.
 - `scraper_core.py` – SQLite schéma, migrace, transakce, ukládání záznamů, fronta a stav zdrojů.
-- `scraper_http.py` – HTTP session, robots.txt, timeouty, dekódování odpovědí a parsování seznamových stránek.
+- `scraper_http.py` – robots.txt, dekódování odpovědí, seznamové odkazy a jednotné cooldown/retry pro dočasné HTTP chyby.
 - `scraper_discovery.py` – doplňování fronty, stránkování, WordPress API a sestavení zdrojového záznamu.
 - `scraper_latest.py` – samostatný průchod nejnovějšími čísly a komentáři.
 - `scraper_runner.py` – orchestraci jednoho zdroje, zpracování fronty a souhrn běhu.
 - `scraper_cli.py` – argumenty příkazové řádky, výběr zdrojů, signály a životní cyklus procesu.
 - `parsers/` – samostatný parser každého webu; parsery zůstávají nezávislé na SQLite.
 
-Rozdělení nemění databázové schéma, názvy tabulek, CLI argumenty ani pravidla ukládání kategorií. `--unknown` nadále doplňuje pouze již existující čísla. Moduly sdílejí původní implementaci; změny chování se zavádějí samostatně a ověřují regresními testy.
+Starší `scrape_numbers.py` ukládá průběžná zdrojová pozorování do JSONL; `scrape_sqlite.py` používá obnovitelnou SQLite frontu a databázi. Zatím zůstávají dva rozdílné způsoby ukládání, aby se neporušila existující data a workflow. Oba ale používají stejný registr zdrojů, normalizaci, HTTP klient a parsery. Konkrétní rozdíly mezi weby jsou omezeny na jejich URL/seed/lookup nastavení a HTML parser.
+
+Dočasné HTTP stavy (včetně 408, 425, 429, 431 a vybraných 5xx) se ve SQLite běhu řeší společným cooldownem a opakováním stejné URL; nemají se po třech pokusech trvale odložit jako neúspěšné. HTTP 431 navíc vyvolá vymazání cookies a jeden okamžitý opakovaný požadavek. Každý parser musí implementovat `parse_detail` a `extract_links`; kontrakt je ověřen testem všech zaregistrovaných zdrojů.
 
 ## Spuštění lokálně
 
