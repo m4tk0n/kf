@@ -17,7 +17,7 @@ def show_status(db):
     print("\n========== NUMBERSP STATUS ==========")
     print("Telefonních čísel:", count_numbers(db))
     for table in ("votes", "source_records", "ctu_ranges",
-                  "sources", "scrape_queue", "scrape_state"):
+                  "sources", "scrape_queue", "scrape_discovery_overflow", "scrape_state"):
         try:
             count = db.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
             print(f"{table}: {count}")
@@ -32,12 +32,14 @@ def show_status(db):
                (SELECT COUNT(*) FROM scrape_queue q
                 WHERE q.source=s.source AND q.status='done') AS done,
                (SELECT COUNT(*) FROM scrape_queue q
-                WHERE q.source=s.source AND q.status='failed') AS failed
+                WHERE q.source=s.source AND q.status='failed') AS failed,
+               (SELECT COUNT(*) FROM scrape_discovery_overflow o
+                WHERE o.source=s.source) AS deferred
         FROM scrape_state s ORDER BY s.source
     """):
         remaining = max(0, int(row["paused_until"] - timestamp()))
         print(f"\n{row['source']}: pending={row['pending']}, "
-              f"done={row['done']}, failed={row['failed']}")
+              f"deferred={row['deferred']}, done={row['done']}, failed={row['failed']}")
         if remaining:
             print("Pozastaveno ještě:", remaining, "sekund")
         if row["last_error"]:
