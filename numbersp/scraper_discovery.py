@@ -212,16 +212,6 @@ def prepare_queue(db, name, fetcher, max_age_days=7):
 
 # ---------------------------------------------------------------- nejnovější čísla
 
-# Stránky, kde web ukazuje čísla s nejnovějším příspěvkem/komentářem (nejnovější první).
-# Chybějící stránka (404) nevadí, přeskočí se. Neověřené položky jsou označeny "?".
-LATEST = {
-    # WordPress REST API: naposledy upravené/nové detaily (JSON, nejnovější první).
-    "najdicislo": ["/wp-json/wp/v2/telefon?per_page=60&orderby=modified&order=desc&_fields=link"],
-    "tellows": ["/"],  # homepage exposes latest Czech user reports/comments
-    "kdovolal_hledam": ["/", "/comments/feed/"],   # úvodní strana + komentáře (? feed)
-    "kdomivolal": ["/", "/rss"],                   # "Naposledy komentovaná čísla" + RSS (? obsah)
-    "kdovolal": ["/numbers/last", "/numbers/comments"],
-}
 URL_RE = re.compile(r"https?://[^\s<>\"'\)\]]+")
 
 
