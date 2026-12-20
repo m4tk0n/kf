@@ -101,6 +101,55 @@ PREFIX_COUNTRY = {
 }
 
 
+def normalize(raw):
+    """Normalize a phone number to E.164 and reject impossible numbers.
+
+    In particular, Czech numbers must have country code 420 followed by
+    exactly nine national digits. A malformed source URL such as
+    +420420734267331 must never enter the database as a phone number.
+    """
+    raw = str(raw or "").strip()
+    plus = raw.startswith("+")
+    digits = re.sub(r"\D", "", raw)
+
+    if digits.startswith("00"):
+        digits = digits[2:]
+    elif not plus and len(digits) == 9:
+        digits = "420" + digits
+
+    # E.164 allows at most 15 digits. Czech and Slovak national
+    # numbers are exactly nine digits after their country calling code.
+    # Enforce this independently of libphonenumber's possible-number result.
+    if not 6 <= len(digits) <= 15:
+        return None, None
+    if digits.startswith(("420", "421")) and len(digits) != 12:
+        return None, None
+
+    number = "+" + digits
+    country = None
+
+    if phonenumbers:
+        try:
+            parsed = phonenumbers.parse(number, None)
+            if not phonenumbers.is_possible_number(parsed):
+                return None, None
+            country = phonenumbers.region_code_for_number(parsed)
+        except (phonenumbers.NumberParseException, ValueError):
+            return None, None
+    else:
+        # Fallback for environments where the optional library is absent.
+        # Czech and Slovak national numbers have nine digits.
+        if digits.startswith(("420", "421")) and len(digits) != 12:
+            return None, None
+
+    if not country:
+        for n in (3, 2, 1):
+            if digits[:n] in PREFIX_COUNTRY:
+                country = PREFIX_COUNTRY[digits[:n]]
+                break
+
+    return number, country
+
 # Shared runtime policy: these values are identical for every source.
 DEFAULT_DELAY = 3.0
 ROBOTS_TIMEOUT = 25
