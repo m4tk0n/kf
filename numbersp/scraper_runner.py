@@ -104,6 +104,11 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             """, (name,)).fetchone()
 
         if item is None:
+            promoted = retry_locked(promote_discovery_overflow, db, name)
+            if promoted:
+                print(f"[{name}] Z odložených odkazů zařazeno do aktivní fronty: {promoted}.",
+                      flush=True)
+                continue
             if cfg.get("wp_api") and wp_api_enqueue(db, name, fetcher, cfg):
                 continue
             if retry_locked(enqueue_lookup, db, name):
