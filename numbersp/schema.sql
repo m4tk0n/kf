@@ -1,5 +1,5 @@
 -- NUMBERSP – jednoduché SQLite schéma.
--- Pouze telefonní čísla, číselníky zdrojů a verdiktů, hlášení a whitelist.
+-- Telefonní čísla, zdroje, verdikty, hlášení, whitelist a aktuální spoofing.
 
 PRAGMA foreign_keys = ON;
 
@@ -49,3 +49,18 @@ CREATE TABLE IF NOT EXISTS whitelist (
     name TEXT NOT NULL,
     note TEXT
 ) WITHOUT ROWID;
+
+-- Jeden aktuální záznam spoofingu na číslo; po expiraci se odstraní.
+CREATE TABLE IF NOT EXISTS spoofing_reports (
+    e164 TEXT PRIMARY KEY,
+    status TEXT NOT NULL CHECK (status IN ('suspected', 'confirmed')),
+    last_source TEXT NOT NULL,
+    confidence INTEGER NOT NULL DEFAULT 0 CHECK (confidence BETWEEN 0 AND 10),
+    confidence_source TEXT NOT NULL,
+    reported_at INTEGER NOT NULL,
+    expires_at INTEGER NOT NULL,
+    details TEXT
+) WITHOUT ROWID;
+
+CREATE INDEX IF NOT EXISTS ix_spoofing_expires
+    ON spoofing_reports(expires_at);
