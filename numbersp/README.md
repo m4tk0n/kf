@@ -12,7 +12,7 @@ Nespouštíme jeden dlouhý sekvenční proces pro všechny weby.
 Plánované skupiny osmi dynamických zdrojů:
 
 1. komunitní web kdovolal.cz,
-2. komunitní web kdomivolal.eu,
+2. komunitní web kdomivolal.cz,
 3. telefonnidatabaze.cz,
 4. muzutozvednout.cz,
 5. vyhledatcislo.cz nebo tellows.cz (záložně zmeskane.cz / neznamicislo.cz),
@@ -30,7 +30,7 @@ běžnou sběrnou smyčku; slouží k ověření rozsahů, operátorů a typu li
 - Podmínky kdovolal.cz výslovně zakazují automatické roboty, dávkové načítání,
   crawlování, sběr, ukládání a další poskytování dat. Automatický parser proto
   zůstává vypnutý; pro použití je nutný výslovný souhlas provozovatele.
-- Podmínky kdomivolal.eu zakazují automatizované roboty, vyhledávání,
+- Podmínky kdomivolal.cz zakazují automatizované roboty, vyhledávání,
   shromažďování a ukládání dat třetí osobou. I tento parser zůstává vypnutý.
 - U ostatních komunitních webů je nutné před zapnutím samostatně ověřit aktuální
   podmínky a pravidla `robots.txt`; samotná veřejná dostupnost stránky není
@@ -99,7 +99,7 @@ ověř, že tmux sessions skutečně běží.
 Obsahuje šest tabulek:
 
 - `numbers` – telefonní čísla a jejich aktuální výsledný verdikt.
-- `sources` – číselník zdrojů a jejich důvěryhodnost.
+- `sources` – pouze číselník `id` a `name`; důvěryhodnost a časové parametry jsou v `sources.toml`.
 - `verdicts` – číselník `scam`, `spam`, `safe`.
 - `observations` – samostatné hlášení každého zdroje pro dané číslo.
 - `whitelist` – ověřená telefonní čísla institucí.
