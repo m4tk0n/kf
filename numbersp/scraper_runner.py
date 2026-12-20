@@ -50,6 +50,7 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
     fetched_urls = set()
     rechecked = False
     next_latest = 0.0           # první průchod nejnovějších hned na začátku
+    next_discovery = 0.0        # v nonstop režimu pravidelně znovu objevit nové URL
     latest_total = {"checked": 0, "new": 0, "changed": 0, "runs": 0}
 
     # --max je bezpečnostní limit stažených detailů pro všechny zdroje,
@@ -80,6 +81,8 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
             # jinak terminál po přeskočení latest kontroly vypadá zamrzle.
             prepare_queue(db, name, fetcher, max_age_days)
             queue_prepared = True
+            if watch and latest_every:
+                next_discovery = time.time() + latest_every * 60
         # Po průchodu nejnovějších znovu ověř limit, než stáhneme další detail.
         if details >= target:
             reason = "dosažen limit zkontrolovaných detailů (--max)"
@@ -125,13 +128,31 @@ def scrape_site(name, db, delay, target, max_age_days=7, auto_recheck=True,
                 if n:
                     continue
             if watch and latest_every:
-                remaining = int(next_latest - time.time())
-                if remaining > 0:
-                    if not watch:
-                        print(f"[{name}] Fronta je prázdná; další kontrola nejnovějších za "
-                              f"{remaining // 60} min {remaining % 60} s (Ctrl+C ukončí).", flush=True)
-                    while time.time() < next_latest:
-                        time.sleep(min(30, max(1, next_latest - time.time())))
+                # Kontrola nejnovějších čísel sama o sobě nestačí: některé
+                # zdroje (např. cisloinfo) nemají samostatnou stránku novinek.
+                # Po vyčerpání fronty proto pravidelně znovu načteme seed/listing
+                # stránky a objevíme nová URL. Historie i uložená čísla zůstávají.
+                now_ts = time.time()
+                if now_ts >= next_discovery:
+                    print(f"[{name}] Fronta je prázdná; znovu vyhledávám nové odkazy.", flush=True)
+                    prepare_queue(db, name, fetcher, max_age_days)
+                    next_discovery = time.time() + latest_every * 60
+                    pending_after_discovery = db.execute(
+                        "SELECT COUNT(*) FROM scrape_queue WHERE source=? AND status='pending'",
+                        (name,),
+                    ).fetchone()[0]
+                    if pending_after_discovery:
+                        print(f"[{name}] Objeveno / obnoveno čekajících URL: "
+                              f"{pending_after_discovery}.", flush=True)
+                        continue
+
+                wake_at = min(next_latest, next_discovery)
+                remaining = max(0, int(wake_at - time.time()))
+                if remaining:
+                    print(f"[{name}] Fronta prázdná; další hledání / kontrola za "
+                          f"{remaining // 60} min {remaining % 60} s (Ctrl+C ukončí).",
+                          flush=True)
+                    time.sleep(min(30, remaining))
                 continue
             reason = "fronta je prázdná (web už neodkazuje na další stránky)"
             break
