@@ -1,7 +1,7 @@
 """Single shared source registry and phone-number normalization for NUMBERSP.
 
-Per-source configuration contains only real site differences. HTTP policy and
-runtime defaults live in the shared scraper modules.
+Per-source configuration contains only real site differences. Runtime defaults
+and HTTP policy are shared by both scraper entry points.
 """
 import re
 
