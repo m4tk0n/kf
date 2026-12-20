@@ -137,6 +137,15 @@ def check(name, delay, details, dump, db, max_listing_pages=20):
 
         try:
             page_details, page_listings = inspect_seed_html(html, page_url, name)
+            # Tellows publishes its newest reports as cards; some templates
+            # expose the phone number in report data but not as a crawlable
+            # profile link. Turn those observations into canonical lookup URLs.
+            if name == "tellows" and hasattr(parser, "extract_latest_reports"):
+                for national in parser.extract_latest_reports(html, page_url):
+                    template = cfg.get("lookup")
+                    if template:
+                        profile_url = template.format(national=national)
+                        page_details.setdefault(profile_url, (None, profile_url))
         except Exception as exc:
             issue = f"extrakce odkazů spadla na {page_url}: {type(exc).__name__}: {exc}"
             problems.append(issue)
@@ -276,9 +285,6 @@ def main():
     print(f"\nHotovo: {len(reports) - bad} OK, {bad} s problémem")
     sys.exit(1 if bad else 0)
 
-
-if __name__ == "__main__":
-    main()
 
 if __name__ == "__main__":
     main()
