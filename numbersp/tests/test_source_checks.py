@@ -9,7 +9,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from check_sources import seed_urls
 from scrape_numbers import SITES
 from parsers import get as get_parser
-from scrape_sqlite import LATEST
 
 
 class NajdicisloSourceTests(unittest.TestCase):
@@ -34,7 +33,7 @@ class NajdicisloSourceTests(unittest.TestCase):
         self.assertTrue(SITES["najdicislo"]["latest"])
         self.assertTrue(
             all(url.startswith("/")
-                for url in LATEST["najdicislo"])
+                for url in SITES["najdicislo"]["latest"])
         )
 
     def test_parser_keeps_explicit_community_verdict(self):
