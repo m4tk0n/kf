@@ -65,6 +65,3 @@ CREATE TABLE IF NOT EXISTS spoofing_reports (
 
 CREATE INDEX IF NOT EXISTS ix_spoofing_expires
     ON spoofing_reports(expires_at);
-
-CREATE INDEX IF NOT EXISTS ix_spoofing_last_seen
-    ON spoofing_reports(last_seen);
