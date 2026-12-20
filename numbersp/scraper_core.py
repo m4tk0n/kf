@@ -455,13 +455,21 @@ def save_record(db, record, selected_categories=None):
     return known is None
 
 
+MAX_PENDING_URLS_PER_SOURCE = 500
+MAX_QUEUE_ROWS_PER_SOURCE = 1000
+
+
 def add_urls(db, source, items):
-    """Insert queue URLs, excluding detail links with impossible phone numbers."""
+    """Keep only a small working set of URLs; the queue is not the phone database."""
     if not items:
         return 0
     pattern = SITES.get(source, {}).get("num_re")
     valid_items = []
+    seen = set()
     for url, hint in items:
+        if url in seen:
+            continue
+        seen.add(url)
         if pattern:
             match = re.match(pattern, unquote(urlparse(url).path))
             if match and not normalize(match.group(1))[0]:
@@ -470,17 +478,34 @@ def add_urls(db, source, items):
     if not valid_items:
         return 0
 
-    stamp = now()
-    added = 0
-    for start in range(0, len(valid_items), 500):
-        chunk = valid_items[start:start + 500]
-        with write_tx(db):
-            before = db.total_changes
-            db.executemany(
-                "INSERT OR IGNORE INTO scrape_queue(source,url,hint,created_at) VALUES(?,?,?,?)",
-                [(source, url, hint, stamp) for url, hint in chunk],
-            )
-            added += db.total_changes - before
+    with write_tx(db):
+        pending = db.execute(
+            "SELECT COUNT(*) FROM scrape_queue WHERE source=? AND status='pending'",
+            (source,),
+        ).fetchone()[0]
+        room = max(0, MAX_PENDING_URLS_PER_SOURCE - pending)
+        if not room:
+            return 0
+        stamp = now()
+        before = db.total_changes
+        db.executemany(
+            "INSERT OR IGNORE INTO scrape_queue(source,url,hint,created_at) VALUES(?,?,?,?)",
+            [(source, url, hint, stamp) for url, hint in valid_items[:room]],
+        )
+        added = db.total_changes - before
+        # Keep a small amount of completed history for refresh/deduplication.
+        excess = db.execute(
+            "SELECT MAX(0, COUNT(*) - ?) FROM scrape_queue WHERE source=?",
+            (MAX_QUEUE_ROWS_PER_SOURCE, source),
+        ).fetchone()[0]
+        if excess:
+            db.execute("""
+                DELETE FROM scrape_queue WHERE id IN (
+                    SELECT id FROM scrape_queue
+                    WHERE source=? AND status<>'pending'
+                    ORDER BY id LIMIT ?
+                )
+            """, (source, excess))
     return added
 
 
