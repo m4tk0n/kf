@@ -41,7 +41,8 @@ jobs:
             --max 1 \
             --delay 0.3 \
             --latest-every 0 \
-            --no-watch
+            --no-watch \
+            --odezva
       - name: Verify persisted SQLite records and integrity
         run: |
           python - "$RUNNER_TEMP/numbersp-smoke.sqlite" <<'PY'
