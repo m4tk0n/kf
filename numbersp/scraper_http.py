@@ -40,6 +40,7 @@ class SiteFetcher:
         # 429/503 při načítání robots.txt se nesmí změnit na obyčejné
         # "robots nedostupné"; zdroj se pozastaví a po Retry-After se zkusí znovu.
         failures = 0
+        transient_failures = 0
         while True:
             try:
                 response = self.client.get(url, timeout=ROBOTS_TIMEOUT)
