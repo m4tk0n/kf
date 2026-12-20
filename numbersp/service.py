@@ -154,7 +154,7 @@ def clear_db(path: Path) -> int:
 
 def create_db(path: Path) -> int:
     """Vytvoří novou databázi provedením lokálního schema.sql."""
-    schema = Path(__file__).resolve().with_name("schema.sql")
+    schema = Path(__file__).resolve().parent / "db" / "schema.sql"
     if not schema.is_file():
         raise FileNotFoundError(f"Soubor se schématem neexistuje: {schema}")
     if path.exists() or Path(str(path) + "-wal").exists() or Path(str(path) + "-shm").exists():
