@@ -223,18 +223,24 @@ class ParserTests(unittest.TestCase):
         sleep.assert_called_once()
         self.assertEqual(fetcher.blocked, 1)
 
-    def test_fetcher_stops_source_on_rate_limit(self):
+    def test_fetcher_retries_rate_limit_after_retry_after(self):
         fetcher = Fetcher.__new__(Fetcher)
         fetcher.delay = 0
         fetcher.rp = None
         fetcher.blocked = 0
         fetcher.session = Mock()
-        fetcher.session.get.return_value = Mock(status_code=429, headers={"Retry-After": "120"}, text="Too many requests")
+        fetcher.session.get.side_effect = [
+            Mock(status_code=429, headers={"Retry-After": "1"}, text="Too many requests"),
+            Mock(status_code=200, headers={}, text="<html>ok</html>"),
+        ]
         with patch("numbersp.scrape_numbers.time.sleep") as sleep:
-            self.assertIsNone(fetcher.get("https://example.test/limited"))
-        fetcher.session.get.assert_called_once()
-        sleep.assert_called_once()
-        self.assertEqual(fetcher.blocked, 3)
+            self.assertEqual(
+                fetcher.get("https://example.test/limited"),
+                "<html>ok</html>",
+            )
+        self.assertEqual(fetcher.session.get.call_count, 2)
+        sleep.assert_any_call(1)
+        self.assertEqual(fetcher.blocked, 0)
 
     def test_fetcher_retries_transient_server_error_once(self):
         fetcher = Fetcher.__new__(Fetcher)
