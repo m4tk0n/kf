@@ -29,3 +29,51 @@ CREATE TABLE IF NOT EXISTS spoofing_reports (
  expires_at INTEGER NOT NULL, details TEXT
 ) WITHOUT ROWID;
 CREATE INDEX IF NOT EXISTS ix_spoofing_expires ON spoofing_reports(expires_at);
+
+ 
+-- Pevné číselníky: textové kódy jsou uloženy pouze jednou.
+CREATE TABLE IF NOT EXISTS spoofing_statuses (
+ id INTEGER PRIMARY KEY,
+ code TEXT NOT NULL UNIQUE
+);
+INSERT OR IGNORE INTO spoofing_statuses(id,code)
+ VALUES(1,'suspected'),(2,'confirmed');
+
+CREATE TABLE IF NOT EXISTS number_types (
+ id INTEGER PRIMARY KEY,
+ code TEXT NOT NULL UNIQUE
+);
+INSERT OR IGNORE INTO number_types(id,code)
+ VALUES
+ (1,'mobile'),
+ (2,'landline'),
+ (3,'toll_free'),
+ (4,'premium'),
+ (5,'voip'),
+ (6,'short_code'),
+ (7,'unknown');
+
+CREATE TABLE IF NOT EXISTS institution_types (
+ id INTEGER PRIMARY KEY,
+ code TEXT NOT NULL UNIQUE
+);
+INSERT OR IGNORE INTO institution_types(id,code)
+ VALUES
+ (1,'police'),
+ (2,'bank'),
+ (3,'operator'),
+ (4,'government'),
+ (5,'security'),
+ (6,'other');
+
+CREATE TABLE IF NOT EXISTS evidence_types (
+ id INTEGER PRIMARY KEY,
+ code TEXT NOT NULL UNIQUE
+);
+INSERT OR IGNORE INTO evidence_types(id,code)
+ VALUES
+ (1,'community_report'),
+ (2,'official_warning'),
+ (3,'automated_check'),
+ (4,'community_rating'),
+ (5,'verified_information');
