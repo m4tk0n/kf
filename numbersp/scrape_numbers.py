@@ -35,95 +35,15 @@ except ImportError:
     cffi_requests = None
 
 
-UA = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-    "AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
-)
-
-# Jednotne HTTP hlavicky pro vsechny zdroje a oba scrapery.
-HEADERS = {
-    "User-Agent": UA,
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    "Accept-Language": "cs-CZ,cs;q=0.9,en;q=0.7",
-    "Upgrade-Insecure-Requests": "1",
-    "Cache-Control": "no-cache",
-}
-
-SITES = {
-    "vyhledatcislo": {
-        "base": "https://www.vyhledatcislo.cz",
-        "seeds": ["/"],
-        "num_re": r"^/cislo/(\+?\d{6,})$",
-    },
-    "kdovolal": {
-        "base": "https://kdo-volal.eu",
-        # Sitemap tohoto webu vyjmenovává miliony čísel (22,9 mil. URL ve frontě
-        # za 2 hodiny). Fronta se plní jen z odkazů na stránkách a z "nejnovějších".
-        "sitemap": False,
-        "seeds": [
-            "/",
-            "/numbers/last",
-            "/numbers/",
-            "/numbers/comments",
-        ],
-        "num_re": r"^/numbers/detail/(\+?\d{6,})$",
-    },
-    "cisloinfo": {
-        "base": "https://cislo.info",
-        "seeds": ["/"],
-        "num_re": r"^/(\d{9})/?$",
-    },
-    "kdovolal_hledam": {
-        "base": "https://kdovolal.hledam.info",
-        "seeds": ["/"],
-        "num_re": r"^/(\d{9})(?:-[\w-]+)?/?$",
-    },
-    "kdomivolal": {
-        "base": "https://www.kdomivolal.eu",
-        "seeds": ["/"],
-        "num_re": r"^/(\d{6,16})$",
-    },
-    "muzutozvednout": {
-        "base": "https://www.muzutozvednout.cz",
-        "seeds": ["/"],
-        "num_re": r"^/telefonni-cislo/(\d{6,})/?$",
-        "lookup": "https://www.muzutozvednout.cz/telefonni-cislo/{national}",
-        "lookup_country": "CZ",
-    },
-    "najdicislo": {
-        "base": "https://najdicislo.cz",
-        "seeds": ["/", "/nejnebezpecnejsi-telefonni-cisla/"],
-        "num_re": r"^/telefon/(\+?\d{6,16})/?$",
-        # WordPress REST API: seznam všech detailů (typ příspěvku "telefon").
-        "wp_api": "/wp-json/wp/v2/telefon",
-    },
-    "tellows": {
-        "base": "https://www.tellows.cz",
-        "seeds": [],
-        "num_re": r"^/num/(\+?\d{6,16})/?$",
-        "lookup": "https://www.tellows.cz/num/{national}",
-        "lookup_country": "CZ",
-        "lookup_only": True,
-    },
-}
-
-# Candidate sources are deliberately excluded from unattended defaults until
-# robots.txt, terms, and a small live test have been verified. Tellows is
-# lookup-only and can be run explicitly with --sites tellows.
-DEFAULT_SITES = (
-    "vyhledatcislo", "kdovolal", "cisloinfo",
-    "kdovolal_hledam", "muzutozvednout",
-)
-
-PREFIX_COUNTRY = {
-    "420": "CZ", "421": "SK", "48": "PL",
-    "49": "DE", "43": "AT", "44": "GB",
-    "39": "IT", "33": "FR", "34": "ES",
-    "36": "HU", "380": "UA", "389": "MK",
-    "30": "GR", "1": "US", "7": "RU",
-    "31": "NL", "32": "BE", "41": "CH",
-    "40": "RO", "359": "BG",
-}
+# Shared source configuration is imported here for backwards compatibility.
+try:
+    from .source_config import (
+        UA, HEADERS, SITES, DEFAULT_SITES, PREFIX_COUNTRY, normalize,
+    )
+except ImportError:
+    from source_config import (
+        UA, HEADERS, SITES, DEFAULT_SITES, PREFIX_COUNTRY, normalize,
+    )
 
 
 def progress(message):
