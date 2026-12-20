@@ -25,11 +25,6 @@ else:
     from parsers.presentation import build_presentation, update_unknown_streak, UNKNOWN_STREAK_LIMIT
 
 try:
-    import phonenumbers
-except ImportError:
-    phonenumbers = None
-
-try:
     from curl_cffi import requests as cffi_requests
 except ImportError:
     cffi_requests = None
