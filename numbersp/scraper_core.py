@@ -35,11 +35,11 @@ except ImportError:
     cffi_requests = None
 
 try:
-    from .scrape_numbers import SITES, DEFAULT_SITES, normalize, UA, HEADERS
+    from .source_config import SITES, DEFAULT_SITES, normalize, UA, HEADERS
     from .parsers import get as get_parser
     from .parsers.presentation import build_presentation, normalize_category, update_unknown_streak
 except ImportError:
-    from scrape_numbers import SITES, DEFAULT_SITES, normalize, UA, HEADERS
+    from source_config import SITES, DEFAULT_SITES, normalize, UA, HEADERS
     from parsers import get as get_parser
     from parsers.presentation import build_presentation, normalize_category, update_unknown_streak
 
