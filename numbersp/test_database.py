@@ -46,7 +46,7 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(db.add(self.con, CFG, "banka", rec(number, "scam"), 1100), "updated")
         rows = self.con.execute(
             """SELECT s.name FROM observations o JOIN sources s ON s.id=o.source_id
-               JOIN numbers n ON n.id=o.number_id WHERE n.e164=? ORDER BY s.code""",
+               JOIN numbers n ON n.id=o.number_id WHERE n.e164=? ORDER BY s.name""",
             (number,),
         ).fetchall()
         self.assertEqual([r[0] for r in rows], ["banka", "kdovolal"])
