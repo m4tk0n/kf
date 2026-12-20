@@ -119,6 +119,51 @@ def clear_db(path: Path) -> int:
     return 0
 
 
+def create_db(path: Path) -> int:
+    """Vytvoří novou databázi provedením lokálního schema.sql."""
+    schema = Path(__file__).resolve().with_name("schema.sql")
+    if not schema.is_file():
+        raise FileNotFoundError(f"Soubor se schématem neexistuje: {schema}")
+    if path.exists() or Path(str(path) + "-wal").exists() or Path(str(path) + "-shm").exists():
+        print(f"Databáze už existuje nebo má pomocné soubory: {path}")
+        print("Nová databáze nebyla vytvořena; stávající soubory nebyly změněny.")
+        return 1
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        sql = schema.read_text(encoding="utf-8")
+        con = sqlite3.connect(str(path), timeout=30)
+        try:
+            con.execute("PRAGMA foreign_keys=ON")
+            con.executescript(sql)
+            con.execute("PRAGMA journal_mode=WAL")
+            con.execute("PRAGMA synchronous=FULL")
+            con.commit()
+            result = con.execute("PRAGMA integrity_check").fetchone()[0]
+            if result != "ok":
+                raise sqlite3.DatabaseError(f"Kontrola integrity_check selhala: {result}")
+        finally:
+            con.close()
+    except Exception:
+        # Při chybě schématu nezanecháme neúplnou databázi.
+        for item in db_files(path):
+            try:
+                item.unlink()
+            except FileNotFoundError:
+                pass
+        raise
+
+    print("\nDatabáze NUMBERSP byla vytvořena ze schema.sql.")
+    print(f"Schéma: {schema}")
+    print(f"Databáze: {path}")
+    con = open_db(path)
+    try:
+        print_info(path, con)
+    finally:
+        con.close()
+    return 0
+
+
 def delete_db(path: Path) -> int:
     if not path.is_file():
         print(f"Databáze neexistuje: {path}")
@@ -129,9 +174,8 @@ def delete_db(path: Path) -> int:
         if not confirm("úplně odstranit databázi včetně WAL/SHM souborů"):
             print("Databáze nebyla změněna.")
             return 1
-        # Uzavření spojení před odstraněním souborů je důležité zejména
-        # kvůli WAL režimu SQLite.
     finally:
+        # Spojení musí být uzavřené před odstraněním souborů kvůli WAL.
         con.close()
 
     removed = []
@@ -144,6 +188,10 @@ def delete_db(path: Path) -> int:
     print("\nDatabáze byla odstraněna.")
     for name in removed:
         print(f"  odstraněno: {name}")
+
+    if confirm("vytvořit novou prázdnou databázi podle schema.sql"):
+        return create_db(path)
+    print("Nová databáze nebyla vytvořena.")
     return 0
 
 
@@ -152,14 +200,17 @@ def main(argv: list[str] | None = None) -> int:
         description="Servisní nástroje NUMBERSP – správa SQLite databáze."
     )
     actions = parser.add_mutually_exclusive_group(required=True)
+    actions.add_argument("--createdb", action="store_true", help="vytvořit databázi podle schema.sql")
     actions.add_argument("--cleardb", action="store_true", help="smazat data, zachovat strukturu a provést VACUUM")
-    actions.add_argument("--deletedb", action="store_true", help="úplně odstranit databázový soubor")
+    actions.add_argument("--deletedb", action="store_true", help="odstranit databázi a nabídnout vytvoření nové")
     actions.add_argument("--infodb", action="store_true", help="zobrazit informace o databázi")
     parser.add_argument("--db", type=Path, default=DEFAULT_DB, help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
     path = args.db.expanduser().resolve()
 
     try:
+        if args.createdb:
+            return create_db(path)
         if args.cleardb:
             return clear_db(path)
         if args.deletedb:
