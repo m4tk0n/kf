@@ -50,6 +50,10 @@ def latest_pass(db, name, fetcher, parser, limit=80, unknown_streak=0, selected_
                         for old in bucket
                     ):
                         bucket.append(report)
+                # Report cards are a discovery source even when the profile
+                # URL is not rendered as an ordinary anchor in the page.
+                if cfg.get("lookup"):
+                    urls.setdefault(cfg["lookup"].format(national=national), national)
         for u in found:
             urls.setdefault(u, None)
     lookup_hints = {}
