@@ -27,6 +27,7 @@ def wp_api_enqueue(db, name, fetcher, cfg, max_pages=WP_API_PAGES_PER_CALL):
                        "ON CONFLICT(source) DO UPDATE SET value=excluded.value",
                        (name, str(value)))
 
+    start_page = page
     added_total, scanned, at_end, rate_hits = 0, 0, False, 0
     while scanned < max_pages:
         url = (f"{base}{api}?per_page=100&orderby=id&order=asc&_fields=link&page={page}")
@@ -81,10 +82,11 @@ def wp_api_enqueue(db, name, fetcher, cfg, max_pages=WP_API_PAGES_PER_CALL):
         retry_locked(save_cursor, page)
     print(f"[{name}] API seznam: projito stran {scanned}, nově do fronty {added_total}, "
           f"další strana {page}{' (konec seznamu)' if at_end else ''}.", flush=True)
-    # Nevracej True jen proto, že byly přečteny předchozí stránky.
-    # Jinak runner při chybě další stránky (např. HTTP 431) volá API znovu
-    # v nekonečné smyčce na stejném kurzoru.
-    return added_total > 0
+    # Runner musí pokračovat i tehdy, když stránka obsahovala pouze URL,
+    # které už v databázi jsou. Rozhodující je posun kurzoru, ne jen počet
+    # nově vložených řádků. Při chybě (např. HTTP 431) bez posunu se naopak
+    # musí vrátit False, aby se stejná stránka netočila v nekonečné smyčce.
+    return added_total > 0 or page > start_page
 
 
 
