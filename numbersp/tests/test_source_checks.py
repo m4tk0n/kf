@@ -30,8 +30,8 @@ class NajdicisloSourceTests(unittest.TestCase):
 
 
     def test_najdicislo_latest_page_is_configured(self):
-        self.assertIn("najdicislo", LATEST)
-        self.assertTrue(LATEST["najdicislo"])
+        self.assertIn("latest", SITES["najdicislo"])
+        self.assertTrue(SITES["najdicislo"]["latest"])
         self.assertTrue(
             all(url.startswith("/")
                 for url in LATEST["najdicislo"])
