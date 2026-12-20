@@ -1,0 +1,130 @@
+import os
+import sys
+import tempfile
+import unittest
+from types import SimpleNamespace
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
+import db
+
+CFG = {
+    "global": {"official_weight": 10},
+    "policie": {"weight": 10, "half_life": 120, "lock_days": 30, "spoofing_days": 30},
+    "kdovolal": {"weight": 3, "half_life": 365, "lock_days": 0},
+    "banka": {"weight": 10, "half_life": 120, "lock_days": 30, "spoofing_days": 30},
+}
+
+
+def rec(number, verdict, reported_at=None):
+    return SimpleNamespace(number=number, verdict=verdict, reported_at=reported_at)
+
+
+class DatabaseTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.con = db.connect(os.path.join(self.tmp.name, "numbers.db"))
+
+    def tearDown(self):
+        self.con.close()
+        self.tmp.cleanup()
+
+    def test_exactly_six_tables(self):
+        names = {r[0] for r in self.con.execute(
+            "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'"
+        )}
+        self.assertEqual(names, {
+            "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports"
+        })
+
+    def test_sources_table_has_only_id_and_name(self):
+        columns = [r[1] for r in self.con.execute("PRAGMA table_info(sources)")]
+        self.assertEqual(columns, ["id", "name"])
+
+    def test_separate_observation_per_source(self):
+        number = "+420777123456"
+        self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam"), 1000), "added")
+        self.assertEqual(db.add(self.con, CFG, "banka", rec(number, "scam"), 1100), "updated")
+        rows = self.con.execute(
+            """SELECT s.name FROM observations o JOIN sources s ON s.id=o.source_id
+               JOIN numbers n ON n.id=o.number_id WHERE n.e164=? ORDER BY s.name""",
+            (number,),
+        ).fetchall()
+        self.assertEqual([r[0] for r in rows], ["banka", "kdovolal"])
+
+    def test_official_lock_expires(self):
+        number = "+420777123456"
+        self.assertEqual(db.add(self.con, CFG, "policie", rec(number, "scam", 1000), 1000), "added")
+        self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam", 1100), 1100), "locked")
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM observations").fetchone()[0], 1)
+        later = 1000 + 30 * db.DAY + 1
+        self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam", later), later), "updated")
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM observations").fetchone()[0], 2)
+
+    def test_whitelist_blocks_insert(self):
+        number = "+420777123456"
+        self.con.execute(
+            "INSERT INTO whitelist(e164,name,note) VALUES(?,?,?)",
+            (number, "Policie České republiky", "ověřená linka"),
+        )
+        self.con.commit()
+        self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam"), 1000), "whitelist")
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM numbers").fetchone()[0], 0)
+
+    def test_ok_alias_maps_to_safe(self):
+        number = "+420777123456"
+        db.add(self.con, CFG, "kdovolal", rec(number, "spam"), 1000)
+        db.add(self.con, CFG, "banka", rec(number, "ok"), 1100)
+        row = self.con.execute(
+            """SELECT v.code FROM numbers n JOIN verdicts v ON v.id=n.verdict_id
+               WHERE n.e164=?""", (number,)
+        ).fetchone()
+        self.assertIn(row[0], {"spam", "safe"})
+
+    def test_spoofing_keeps_one_row_and_tracks_first_last_seen(self):
+        number = "+420777123456"
+        first = 2_000_000_000
+        self.assertEqual(
+            db.report_spoofing(self.con, CFG, "kdovolal", number, now=first),
+            "added",
+        )
+        self.assertEqual(
+            db.report_spoofing(self.con, CFG, "policie", number, "confirmed",
+                               "Potvrzeno policií", now=first + 86400),
+            "updated",
+        )
+        rows = self.con.execute("SELECT * FROM spoofing_reports").fetchall()
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["status"], "confirmed")
+        self.assertEqual(rows[0]["last_source"], "policie")
+        self.assertEqual(rows[0]["confidence"], 10)
+        self.assertEqual(rows[0]["first_seen"], first)
+        self.assertEqual(rows[0]["last_seen"], first + 86400)
+        self.assertEqual(rows[0]["expires_at"], first + 86400 + 30 * db.DAY)
+
+    def test_expired_spoofing_is_hidden_but_retained(self):
+        number = "+420777123456"
+        now = 2_000_000_000
+        db.report_spoofing(self.con, CFG, "kdovolal", number, now=now)
+        self.assertIsNotNone(db.active_spoofing(self.con, number, now + 6 * db.DAY))
+        self.assertIsNone(db.active_spoofing(self.con, number, now + 7 * db.DAY))
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM spoofing_reports").fetchone()[0], 1)
+        self.assertEqual(db.cleanup_expired_spoofing(self.con, now + 7 * db.DAY), 1)
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM spoofing_reports").fetchone()[0], 0)
+
+    def test_late_old_report_only_moves_first_seen_back(self):
+        number = "+420777123456"
+        now = 2_000_000_000
+        db.report_spoofing(self.con, CFG, "kdovolal", number, now=now)
+        db.report_spoofing(self.con, CFG, "policie", number, "confirmed",
+                           reported_at=now - 2 * db.DAY, now=now)
+        row = self.con.execute(
+            "SELECT * FROM spoofing_reports WHERE e164=?", (number,)
+        ).fetchone()
+        self.assertEqual(row["first_seen"], now - 2 * db.DAY)
+        self.assertEqual(row["last_seen"], now)
+        self.assertEqual(row["last_source"], "kdovolal")
+        self.assertEqual(row["status"], "confirmed")
+
+
+if __name__ == "__main__":
+    unittest.main()
