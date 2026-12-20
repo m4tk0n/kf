@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""Servisní nástroje NUMBERSP pro SQLite databázi."""
+from __future__ import annotations
+
+import argparse
+import os
+import sqlite3
+import sys
+from pathlib import Path
+
+DEFAULT_DB = Path.home() / "numbersp" / "numbers.db"
+
+
+def db_files(path: Path) -> list[Path]:
+    return [path, Path(str(path) + "-wal"), Path(str(path) + "-shm")]
+
+
+def size_bytes(path: Path) -> int:
+    return sum(p.stat().st_size for p in db_files(path) if p.exists())
+
+
+def format_size(value: int) -> str:
+    return f"{value / (1024 * 1024):.2f} MB"
+
+
+def open_db(path: Path) -> sqlite3.Connection:
+    if not path.is_file():
+        raise FileNotFoundError(f"Databáze neexistuje: {path}")
+    con = sqlite3.connect(str(path), timeout=30)
+    con.row_factory = sqlite3.Row
+    con.execute("PRAGMA busy_timeout=30000")
+    con.execute("PRAGMA foreign_keys=ON")
+    return con
+
+
+def table_counts(con: sqlite3.Connection) -> list[tuple[str, int]]:
+    tables = con.execute(
+        """SELECT name FROM sqlite_master
+           WHERE type='table' AND name NOT LIKE 'sqlite_%'
+           ORDER BY name"""
+    ).fetchall()
+    result = []
+    for row in tables:
+        name = row["name"]
+        quoted = '"' + name.replace('"', '""') + '"'
+        result.append((name, con.execute(f"SELECT COUNT(*) FROM {quoted}").fetchone()[0]))
+    return result
+
+
+def print_info(path: Path, con: sqlite3.Connection) -> None:
+    print("=" * 52)
+    print("NUMBERSP – INFORMACE O DATABÁZI")
+    print("=" * 52)
+    print(f"Databáze: {path}")
+    print(f"Velikost (DB + WAL/SHM): {format_size(size_bytes(path))}")
+    print(f"Velikost hlavního souboru: {format_size(path.stat().st_size)}")
+    counts = table_counts(con)
+    print("\nPočty záznamů:")
+    total = 0
+    for name, count in counts:
+        print(f"  {name:<24} {count:>12,}".replace(",", " "))
+        total += count
+    print("-" * 52)
+    print(f"Celkem záznamů ve všech tabulkách: {total:,}".replace(",", " "))
+    print("=" * 52)
+
+
+def confirm(action: str) -> bool:
+    try:
+        answer = input(f"\nOpravdu {action}? [a/y = ano, cokoliv jiného = ne]: ").strip().lower()
+    except (EOFError, KeyboardInterrupt):
+        print("\nOperace zrušena.")
+        return False
+    return answer in {"a", "y"}
+
+
+def clear_db(path: Path) -> int:
+    con = open_db(path)
+    try:
+        print_info(path, con)
+        if not confirm("vyčistit všechna data a zachovat strukturu databáze"):
+            print("Databáze nebyla změněna.")
+            return 1
+
+        # Odstraníme obsah všech aplikačních tabulek. Tabulka verdicts
+        # obsahuje pevný číselník vložený schématem a zůstává zachována.
+        counts = dict(table_counts(con))
+        con.execute("PRAGMA foreign_keys=OFF")
+        tables = [
+            row["name"] for row in con.execute(
+                """SELECT name FROM sqlite_master
+                   WHERE type='table' AND name NOT LIKE 'sqlite_%'
+                     AND name <> 'verdicts'
+                   ORDER BY name"""
+            )
+        ]
+        for name in tables:
+            quoted = '"' + name.replace('"', '""') + '"'
+            con.execute(f"DELETE FROM {quoted}")
+        if con.execute(
+            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='sqlite_sequence'"
+        ).fetchone():
+            con.execute("DELETE FROM sqlite_sequence")
+        con.commit()
+        con.execute("PRAGMA foreign_keys=ON")
+        deleted = sum(counts.get(name, 0) for name in tables)
+        con.execute("VACUUM")
+        con.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+        print(f"\nSmazáno záznamů: {deleted:,}".replace(",", " "))
+    finally:
+        con.close()
+
+    con = open_db(path)
+    try:
+        print("\nNOVÝ STAV DATABÁZE")
+        print_info(path, con)
+    finally:
+        con.close()
+    return 0
+
+
+def delete_db(path: Path) -> int:
+    if not path.is_file():
+        print(f"Databáze neexistuje: {path}")
+        return 1
+    con = open_db(path)
+    try:
+        print_info(path, con)
+        if not confirm("úplně odstranit databázi včetně WAL/SHM souborů"):
+            print("Databáze nebyla změněna.")
+            return 1
+        # Uzavření spojení před odstraněním souborů je důležité zejména
+        # kvůli WAL režimu SQLite.
+    finally:
+        con.close()
+
+    removed = []
+    for item in db_files(path):
+        try:
+            item.unlink()
+            removed.append(item.name)
+        except FileNotFoundError:
+            pass
+    print("\nDatabáze byla odstraněna.")
+    for name in removed:
+        print(f"  odstraněno: {name}")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="Servisní nástroje NUMBERSP – správa SQLite databáze."
+    )
+    actions = parser.add_mutually_exclusive_group(required=True)
+    actions.add_argument("--cleardb", action="store_true", help="smazat data, zachovat strukturu a provést VACUUM")
+    actions.add_argument("--deletedb", action="store_true", help="úplně odstranit databázový soubor")
+    actions.add_argument("--infodb", action="store_true", help="zobrazit informace o databázi")
+    parser.add_argument("--db", type=Path, default=DEFAULT_DB, help=argparse.SUPPRESS)
+    args = parser.parse_args(argv)
+    path = args.db.expanduser().resolve()
+
+    try:
+        if args.cleardb:
+            return clear_db(path)
+        if args.deletedb:
+            return delete_db(path)
+        con = open_db(path)
+        try:
+            print_info(path, con)
+        finally:
+            con.close()
+        return 0
+    except (OSError, sqlite3.Error) as exc:
+        print(f"CHYBA: {exc}", file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
