@@ -25,6 +25,8 @@ VERDICT_PRIORITY = {
 
 # Slovníky názvosloví jednotlivých webů jsou zde, nikoli v jejich parserech.
 # Klíčem je normalizovaný popisek zdroje; hodnotou je interní verdikt.
+SOURCE_RATING_RE = {"kdovolal": r"nebezpečné|obtěžující|neutrální|bezpečné|užitečné"}
+
 SOURCE_LABELS = {
     "tellows": {
         "finanční past": "scam",
