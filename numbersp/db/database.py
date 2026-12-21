@@ -1,4 +1,5 @@
 """Minimalistická SQLite vrstva NUMBERSP."""
+import hashlib
 import os
 import sqlite3
 import time
@@ -78,6 +79,85 @@ def _migrate_spoofing_columns(con):
                SET first_seen=COALESCE(first_seen, reported_at),
                    last_seen=COALESCE(last_seen, reported_at)
                WHERE first_seen IS NULL OR last_seen IS NULL"""
+        )
+    con.commit()
+
+
+def save_institution_update(con, source_name, url, title, content,
+                           published_at=None, fetched_at=None):
+    """Uloží plný text oficiálního upozornění; opakovaný sběr je idempotentní."""
+    now = int(time.time() if fetched_at is None else fetched_at)
+    title = (title or url).strip()
+    content = (content or "").strip()
+    digest = hashlib.sha256((title + "\\n" + content).encode("utf-8")).hexdigest()
+    con.execute("INSERT OR IGNORE INTO sources(name) VALUES(?)", (source_name,))
+    source_id = con.execute(
+        "SELECT id FROM sources WHERE name=?", (source_name,)
+    ).fetchone()["id"]
+    old = con.execute(
+        "SELECT id,content_hash FROM institution_updates WHERE source_id=? AND url=?",
+        (source_id, url),
+    ).fetchone()
+    if old is None:
+        con.execute(
+            """INSERT INTO institution_updates
+               (source_id,url,title,published_at,fetched_at,content,content_hash,
+                first_seen,revision_count)
+               VALUES(?,?,?,?,?,?,?,?,1)""",
+            (source_id,url,title,published_at,now,content,digest,now),
+        )
+        return "added"
+    if old["content_hash"] != digest:
+        con.execute(
+            """UPDATE institution_updates
+               SET title=?, published_at=COALESCE(?,published_at),
+                   fetched_at=?, content=?, content_hash=?,
+                   revision_count=revision_count+1
+               WHERE id=?""",
+            (title,published_at,now,content,digest,old["id"]),
+        )
+        return "updated"
+    con.execute(
+        "UPDATE institution_updates SET fetched_at=? WHERE id=?",
+        (now,old["id"]),
+    )
+    return "known"
+
+
+def institution_state(con, source_name):
+    row = con.execute(
+        """SELECT st.* FROM institution_state st
+           JOIN sources s ON s.id=st.source_id WHERE s.name=?""",
+        (source_name,),
+    ).fetchone()
+    return dict(row) if row else None
+
+
+def set_institution_state(con, source_name, *, checked_at=None, success_at=None,
+                          full_scan_at=None, last_item_date=None, pages_scanned=0):
+    con.execute("INSERT OR IGNORE INTO sources(name) VALUES(?)", (source_name,))
+    source_id = con.execute(
+        "SELECT id FROM sources WHERE name=?", (source_name,)
+    ).fetchone()["id"]
+    old = con.execute(
+        "SELECT * FROM institution_state WHERE source_id=?", (source_id,)
+    ).fetchone()
+    checked_at = int(time.time() if checked_at is None else checked_at)
+    success_at = checked_at if success_at is None else int(success_at)
+    if old is None:
+        con.execute(
+            """INSERT INTO institution_state
+               (source_id,last_checked,last_success,last_full_scan,last_item_date,pages_scanned)
+               VALUES(?,?,?,?,?,?)""",
+            (source_id,checked_at,success_at,full_scan_at,last_item_date,pages_scanned),
+        )
+    else:
+        con.execute(
+            """UPDATE institution_state SET last_checked=?,last_success=?,
+               last_full_scan=COALESCE(?,last_full_scan),
+               last_item_date=COALESCE(?,last_item_date),pages_scanned=?
+               WHERE source_id=?""",
+            (checked_at,success_at,full_scan_at,last_item_date,pages_scanned,source_id),
         )
     con.commit()
 
