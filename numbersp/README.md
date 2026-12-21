@@ -49,6 +49,29 @@ běžnou sběrnou smyčku; slouží k ověření rozsahů, operátorů a typu li
   kontext nutný k vysvětlení výsledku. Osobní údaje autorů komentářů se
   nezískávají.
 
+## Jednotná pravidla všech zdrojů
+
+Všechny zdroje NUMBERSP podléhají stejným pravidlům. Samostatné soubory v
+`source/` existují výhradně kvůli rozdílné technické struktuře webů, jejich
+HTML/API, stránkování a způsobu vyhledání záznamů. Parser nesmí zavádět vlastní
+pravidla ukládání, normalizace, aktualizací ani vyhodnocení.
+
+Společná pravidla:
+
+- každý parser vrací záznamy ve společném formátu `Rec`;
+- normalizace telefonních čísel, kontrola duplicit, zápis, časové údaje,
+  vážení zdrojů a přepočet výsledného verdiktu probíhají společnou vrstvou;
+- všechny zdroje používají stejný číselník verdiktů:
+  `scam`, `spam`, `safe`, `telemarketing`, `debt_collection`,
+  `survey`, `robocall`, `unknown`;
+- `unknown` nesmí založit nové číslo; může doplnit evidenci již známého čísla;
+- zdrojový parser pouze překládá konkrétní označení webu do společných kódů;
+- komentáře uživatelů se nestahují ani neukládají; telefonní operátoři se
+  nesbírají. Ukládají se pouze povolené strukturované údaje potřebné pro evidenci.
+
+Změna společného pravidla se provádí v centrální vrstvě a platí pro všechny
+zdroje. Úprava jednoho parseru smí řešit pouze odlišnost konkrétního webu.
+
 ## Struktura projektu
 
 V kořeni zůstávají pouze vstupní a provozní soubory:
@@ -121,7 +144,7 @@ Obsahuje šest tabulek:
 
 - `numbers` – telefonní čísla a jejich aktuální výsledný verdikt.
 - `sources` – pouze číselník `id` a `name`; důvěryhodnost a časové parametry jsou v `config/sources.toml`.
-- `verdicts` – číselník `scam`, `spam`, `safe`.
+- `verdicts` – společný číselník osmi verdiktů: `scam`, `spam`, `safe`, `telemarketing`, `debt_collection`, `survey`, `robocall`, `unknown`.
 - `observations` – samostatné hlášení každého zdroje pro dané číslo.
 - `whitelist` – ověřená telefonní čísla institucí.
 - `spoofing_reports` – nejvýše jeden aktuální souhrnný záznam spoofingu na číslo.
