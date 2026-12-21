@@ -4,6 +4,7 @@ import re
 from urllib.parse import urljoin, urlparse
 
 from base import Rec, Source, strip_html, classify_text
+from vocabulary import classify_contact_type
 from normalize import find_numbers, normalize
 from source.rss_police import _attacker_numbers, parse_feed
 
@@ -84,16 +85,6 @@ def _root_url(url):
     return "%s://%s/" % (parsed.scheme, parsed.netloc)
 
 
-def _contact_type(context):
-    if re.search(r"partner|extern[ií]|smluvn|call.?cent", context, re.I):
-        return "official_partner"
-    if re.search(r"blok|ztrát|odcizen|bezpečnostn[ií].{0,30}link|security", context, re.I):
-        return "official_security"
-    if re.search(r"odchoz[ií]|voláme|zavoláme|budeme.{0,20}volat|kontaktovat vás", context, re.I):
-        return "official_outbound"
-    if re.search(r"klientsk|zákaznick|zakaznick|infolink|kontaktujte|zavolejte|ústředn|ústredn", context, re.I):
-        return "official_inbound"
-    return "unverified"
 
 
 def _contact_evidence(html, page_url):
