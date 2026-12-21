@@ -17,17 +17,17 @@ _NUMBER_LINK = re.compile(
 )
 
 _LABEL_PATTERN = re.compile(
-    r"([^|\\d]{2,80}?)\\s*(\\d+)\\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
+    r"([^|\d]{2,80}?)\s*(\d+)\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
     re.I,
 )
 _SCORE = re.compile(
-    r"(?:Skóre telefonního čísla|tellows\\s+score)\\s*[:=]\\s*([1-9])",
+    r"(?:Skóre telefonního čísla|tellows\s+score)\s*[:=]\s*([1-9])",
     re.I,
 )
 _REVIEW_PATTERNS = (
-    re.compile(r"Hodnocení\\s*:?\\s*(\\d+)", re.I),
-    re.compile(r"(\\d+)\\s+Hodnocení", re.I),
-    re.compile(r"(\\d+)\\s+(?:reviews?|Bewertungen)", re.I),
+    re.compile(r"Hodnocení\s*:?\s*(\d+)", re.I),
+    re.compile(r"(\d+)\s+Hodnocení", re.I),
+    re.compile(r"(\d+)\s+(?:reviews?|Bewertungen)", re.I),
 )
 
 def parse_detail(html_text, number):
