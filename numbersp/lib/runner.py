@@ -96,7 +96,8 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                     if exists is None:
                         counts["unclear_new_skipped"] += 1
                         print("%d. -kontr %s %s" %
-                              (line_number, db.format_number(e164), kind), flush=True)
+                              (line_number, db.format_number(e164),
+                               db.verdict_display_name(kind)), flush=True)
                         counts["checked"] += 1
                         con.commit()
                         continue
@@ -115,8 +116,8 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                         display_action = "+nové"
                 # Jeden profil = jeden řádek. +nové pouze po skutečném INSERTu.
                 print("%d. %s %s %s" %
-                      (line_number, display_action, db.format_number(e164), kind),
-                      flush=True)
+                      (line_number, display_action, db.format_number(e164),
+                       db.verdict_display_name(kind)), flush=True)
                 counts["checked"] += 1
                 con.commit()
 
