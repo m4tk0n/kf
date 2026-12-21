@@ -168,8 +168,13 @@ def create_db(path: Path) -> int:
         sql = schema.read_text(encoding="utf-8")
         con = sqlite3.connect(str(path), timeout=30)
         try:
+            # Nastavení režimu souboru a synchronizace musí proběhnout
+            # před prvním zápisem; SQLite je uvnitř transakce zakazuje měnit.
+            con.execute("PRAGMA journal_mode=WAL")
+            con.execute("PRAGMA synchronous=FULL")
             con.execute("PRAGMA foreign_keys=ON")
             con.executescript(sql)
+
             # Předvyplníme registr všech zdrojů z konfigurace, nejen zapnutých.
             config_path = Path(__file__).resolve().parent / "config" / "sources.toml"
             with config_path.open("rb") as config_file:
@@ -182,8 +187,6 @@ def create_db(path: Path) -> int:
                     "INSERT OR IGNORE INTO sources(name) VALUES(?)",
                     (source_name,),
                 )
-            con.execute("PRAGMA journal_mode=WAL")
-            con.execute("PRAGMA synchronous=FULL")
             con.commit()
             result = con.execute("PRAGMA integrity_check").fetchone()[0]
             if result != "ok":
