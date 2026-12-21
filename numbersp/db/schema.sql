@@ -66,8 +66,7 @@ CREATE TABLE IF NOT EXISTS institution_state (
  last_success INTEGER,
  last_full_scan INTEGER,
  last_item_date INTEGER,
- pages_scanned INTEGER NOT NULL DEFAULT 0,
- parser_state TEXT
+ pages_scanned INTEGER NOT NULL DEFAULT 0
 );
 
 -- Evidence zveřejněných institucionálních kontaktů. Není to verdikt bezpečnosti.
