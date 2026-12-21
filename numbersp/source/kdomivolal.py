@@ -1,7 +1,7 @@
 """Parserový adaptér KdoMiVolal.
 
-Zdroj nemá zvláštní autorizační přepínač. Přístup řídí pouze společná
-konfigurace zdroje (enabled). Konkrétní extrakce dat se doplní v parseru.
+Zdroj nemá vlastní autorizační ani přístupovou blokaci.
+Konkrétní extrakce dat se doplní v parseru.
 """
 from base import Source as BaseSource
 
