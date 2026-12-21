@@ -6,6 +6,7 @@ from types import SimpleNamespace
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 import db
+from lib.normalize import format_number, normalize
 
 CFG = {
     "global": {"official_weight": 10},
@@ -36,6 +37,13 @@ class DatabaseTests(unittest.TestCase):
             "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports",
             "institution_state"
         })
+
+    def test_e164_is_stored_and_displayed_without_country_column(self):
+        columns = [r["name"] for r in self.con.execute("PRAGMA table_info(numbers)")]
+        self.assertEqual(columns, ["id", "e164", "verdict_id", "first_seen", "last_seen"])
+        self.assertEqual(normalize("800 207 207"), "+420800207207")
+        self.assertEqual(format_number("+420800207207"), "+420 800 207 207")
+        self.assertEqual(format_number("+421800123456"), "+421 800 123 456")
 
     def test_schema_seeds_all_configured_sources(self):
         expected = {
