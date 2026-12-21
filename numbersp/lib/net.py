@@ -66,6 +66,8 @@ class Http:
                         wait = min(60, max(1, int(retry_after))) if retry_after else 5 * (attempt + 1)
                     except (TypeError, ValueError):
                         wait = 5 * (attempt + 1)
+                    print("      Server HTTP %d; čekání %d s před opakováním: %s"
+                          % (e.code, wait, url), flush=True)
                     time.sleep(wait)
                     continue
                 if e.code == 503:
@@ -75,7 +77,10 @@ class Http:
                 self._last = time.time()
                 last_err = e
                 if attempt < self.retries:
-                    time.sleep(3 * (attempt + 1))
+                    wait = 3 * (attempt + 1)
+                    print("      Síťová chyba (%s); čekání %d s před opakováním: %s"
+                          % (e, wait, url), flush=True)
+                    time.sleep(wait)
                     continue
                 raise
         raise last_err
