@@ -4,7 +4,7 @@ import unittest
 from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
-from source.institutions import parse_date, parse_page, _page_url
+from source.institutions import parse_date, parse_page, _page_url, extract_attacker_numbers
 
 
 class InstitutionParserTests(unittest.TestCase):
@@ -29,6 +29,17 @@ class InstitutionParserTests(unittest.TestCase):
     def test_parses_czech_month_name(self):
         value = parse_date("Publikováno: 15. června 2026")
         self.assertEqual(value, int(datetime(2026, 6, 15).timestamp()))
+
+    def test_extracts_only_explicit_attacker_number_context(self):
+        text = "Podvodník volal z telefonního čísla +420 777 123 456 a vydával se za bankéře."
+        self.assertEqual(
+            [number for number, evidence in extract_attacker_numbers(text)],
+            ["+420777123456"],
+        )
+
+    def test_does_not_extract_official_contact_number(self):
+        text = "V případě potíží kontaktujte Policii ČR na čísle +420 974 123 456."
+        self.assertEqual(extract_attacker_numbers(text), [])
 
     def test_archive_pagination_starts_at_page_one_after_root(self):
         url = _page_url("https://policie.gov.cz/kyberkriminalita/clanky", 1)
