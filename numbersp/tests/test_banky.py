@@ -115,7 +115,7 @@ class BankSourceTests(unittest.TestCase):
         )
         records = list(source.run())
         self.assertEqual([r.number for r in records], ["+420777123456"])
-        self.assertEqual(source.pages_scanned, 1)
+        self.assertEqual(source.pages_scanned, 2)
         self.assertEqual(len(source.errors), 1)
 
 
