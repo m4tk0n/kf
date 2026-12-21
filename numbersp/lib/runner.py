@@ -58,13 +58,7 @@ def one_pass(con, cfg, name, max_items=None, http=None):
             e164 = db.normalize(rec.number)
             if not e164:
                 continue
-            exists = con.execute(
-                "SELECT 1 FROM numbers WHERE e164=?", (e164,)
-            ).fetchone()
-            if exists is None:
-                verdict = db.ALIASES.get((rec.verdict or "").lower(),
-                                         (rec.verdict or "").lower())
-                print("+ NOVÉ %s %s" % (db.format_number(e164), verdict), flush=True)
+            # Nová čísla se vypisují až při ukládání, jednotně jako +nové.
     except Blocked:
         blocked = True
     except Exception as exc:
