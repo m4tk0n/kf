@@ -6,6 +6,7 @@ from datetime import datetime
 from html.parser import HTMLParser
 from urllib.parse import parse_qs, urlencode, urljoin, urlparse, urlunparse
 from base import Rec, Source as BaseSource, classify_text
+from vocabulary import CZECH_MONTHS
 from normalize import find_numbers
 
 POLICE_NAME = "Policie ČR"
@@ -30,7 +31,6 @@ SKIP_PATH = re.compile(
 )
 DATE_RE = re.compile(r"(?:Publikováno|Zveřejněno|Aktualizace)\s*:?\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})", re.I)
 CZECH_DATE_RE = re.compile(r"(?:Publikováno|Zveřejněno|Aktualizace)\s*:?\s*(\d{1,2})\.\s*(ledna|února|března|dubna|května|června|července|srpna|září|října|listopadu|prosince)\s+(\d{4})", re.I)
-CZECH_MONTHS = {name: index for index, name in enumerate(("", "ledna", "února", "března", "dubna", "května", "června", "července", "srpna", "září", "října", "listopadu", "prosince")) if name}
 
 
 class PageParser(HTMLParser):
