@@ -26,7 +26,7 @@ class _NumberLinks(HTMLParser):
         if not href:
             return
         path = unquote(urlsplit(href).path)
-        match = re.fullmatch(r"/num/(?:\\+)?(\\d{9,15})/?", path, re.I)
+        match = re.fullmatch(r"/num/(?:\+)?(\d{9,15})/?", path, re.I)
         if match:
             self.numbers.append(match.group(1))
 
