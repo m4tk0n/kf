@@ -82,6 +82,7 @@ class TellowsParserTests(unittest.TestCase):
         })
         source = Source({"page_url": home, "stats_url": stats}, http, None)
         self.assertEqual(source.seed_numbers(), ["+420774902464"])
+        self.assertEqual(source.last_seed_count, 1)
         self.assertEqual(http.requested, [home, stats])
 
     def test_tellows_uses_distinct_shared_verdicts(self):
