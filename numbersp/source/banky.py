@@ -1,9 +1,10 @@
-"""Sběr bezpečnostních upozornění českých bank."""
+"""Sběr bezpečnostních upozornění a oficiálních kontaktů bank."""
 from html.parser import HTMLParser
 import re
 from urllib.parse import urljoin, urlparse
 
 from base import Rec, Source, strip_html
+from normalize import find_numbers, normalize
 from source.rss_police import _attacker_numbers, parse_feed
 
 KEYWORDS = re.compile(
@@ -11,6 +12,49 @@ KEYWORDS = re.compile(
     r"kyber|útok|varov|upozorn",
     re.I,
 )
+CONTACT_LINK = re.compile(
+    r"kontakt|contact|telefon|phone|infolink|call.?cent|pobo[cč]|"
+    r"podpor|support|klient|customer|help",
+    re.I,
+)
+CONTACT_CONTEXT = re.compile(
+    r"telefon|tel\\.?|infolink|klientsk|zákaznick|zakaznick|"
+    r"call.?cent|ústředn|ústredn|kontaktujte|zavolejte|"
+    r"jsme vám k dispozici|jsme vam k dispozici",
+    re.I,
+)
+ATTACK_CONTEXT = re.compile(
+    r"podvodn[ií]k|volal.{0,35}z čísla|volání.{0,35}z čísla|"
+    r"telefonní číslo.{0,35}podvod|číslo.{0,35}podvod|"
+    r"falešn[ýí].{0,35}(?:bankéř|banker|pracovník)|"
+    r"nevolejte.{0,35}(?:zpět|na toto číslo)",
+    re.I,
+)
+
+
+class _PageLinks(HTMLParser):
+    """Sbírá odkazy ze stejného oficiálního webu."""
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self._href = None
+        self._label = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = {key.lower(): value or "" for key, value in attrs}
+        if tag.lower() == "a":
+            self._href = attrs.get("href", "").strip()
+            self._label = []
+
+    def handle_data(self, data):
+        if self._href is not None:
+            self._label.append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "a" and self._href is not None:
+            self.links.append((self._href, " ".join(self._label).strip()))
+            self._href = None
+            self._label = []
 
 
 class _FeedLinks(HTMLParser):
@@ -35,23 +79,56 @@ def _same_host(url, base_url):
     return urlparse(url).hostname == urlparse(base_url).hostname
 
 
+def _root_url(url):
+    parsed = urlparse(url)
+    return "%s://%s/" % (parsed.scheme, parsed.netloc)
+
+
+def _contact_numbers(html, page_url):
+    """Vrátí pouze čísla nalezená na oficiální kontaktní stránce nebo v kontaktním kontextu."""
+    text = strip_html(html)
+    contact_page = bool(CONTACT_LINK.search(urlparse(page_url).path))
+    found = []
+    seen = set()
+    for number, start, end in find_numbers(text):
+        if number in seen or not normalize(number):
+            continue
+        context = text[max(0, start - 150):min(len(text), end + 150)]
+        if ATTACK_CONTEXT.search(context):
+            continue
+        if not contact_page and not CONTACT_CONTEXT.search(context):
+            continue
+        seen.add(number)
+        found.append(number)
+    return found
+
+
 class Source(Source):
     name = "banky"
 
     def run(self, max_items=None):
         seen = set()
         feed_urls = list(self.cfg.get("rss_urls", []))
-        official = {
-            re.sub(r"\D", "", str(number))
-            for number in self.cfg.get("official_numbers", [])
-        }
         count = 0
         self.pages_scanned = 0
         self.errors = []
+        self.official_contacts = []
 
-        for url in self.cfg.get("urls", []):
-            if not url:
+        configured_urls = [u for u in self.cfg.get("urls", []) if u]
+        seed_urls = []
+        for url in configured_urls:
+            root = _root_url(url)
+            if root not in seed_urls:
+                seed_urls.append(root)
+            if url not in seed_urls:
+                seed_urls.append(url)
+
+        contact_pages = []
+        visited = set()
+        for url in seed_urls:
+            if url in visited:
                 continue
+            visited.add(url)
             try:
                 body = self.http.get(url)
             except Exception as exc:
@@ -67,22 +144,48 @@ class Source(Source):
                 if _same_host(feed_url, url) and feed_url not in feed_urls:
                     feed_urls.append(feed_url)
 
+            links = _PageLinks()
+            links.feed(body)
+            for href, label in links.links:
+                target = urljoin(url, href)
+                if (
+                    target.startswith(("http://", "https://"))
+                    and _same_host(target, url)
+                    and CONTACT_LINK.search(target + " " + label)
+                    and target not in contact_pages
+                ):
+                    contact_pages.append(target)
+
             text = strip_html(body)
-            if not KEYWORDS.search(text):
+            if KEYWORDS.search(text):
+                for number in _attacker_numbers(text):
+                    key = normalize(number)
+                    if not key or key in seen:
+                        continue
+                    seen.add(key)
+                    yield Rec(
+                        key,
+                        "scam",
+                        category=(self.cfg.get("name", "Banka") + " – bezpečnostní upozornění")[:60],
+                    )
+                    count += 1
+                    if max_items and count >= max_items:
+                        return
+
+        # Kontakty se hledají automaticky přes interní odkazy oficiálního webu.
+        for url in contact_pages:
+            if url in visited:
                 continue
-            for number in _attacker_numbers(text):
-                digits = re.sub(r"\D", "", number)
-                if digits in official or number in seen:
-                    continue
-                seen.add(number)
-                yield Rec(
-                    number,
-                    "scam",
-                    category=(self.cfg.get("name", "Banka") + " – bezpečnostní upozornění")[:60],
-                )
-                count += 1
-                if max_items and count >= max_items:
-                    return
+            visited.add(url)
+            try:
+                body = self.http.get(url)
+            except Exception as exc:
+                self.errors.append((url, "%s: %s" % (type(exc).__name__, exc)))
+                print("      Kontaktní stránka nedostupná, pokračuji dál: %s" % url, flush=True)
+                continue
+            self.pages_scanned += 1
+            for number in _contact_numbers(body, url):
+                self.official_contacts.append((number, url))
 
         for url in feed_urls:
             if not url:
@@ -104,13 +207,13 @@ class Source(Source):
                 if not KEYWORDS.search(text):
                     continue
                 for number in _attacker_numbers(text):
-                    digits = re.sub(r"\D", "", number)
-                    key = (number, published)
-                    if digits in official or key in seen:
+                    key = normalize(number)
+                    item_key = (key, published)
+                    if not key or item_key in seen:
                         continue
-                    seen.add(key)
+                    seen.add(item_key)
                     yield Rec(
-                        number,
+                        key,
                         "scam",
                         category=(self.cfg.get("name", "Banka") + " – " + title)[:60],
                         reported_at=published,
