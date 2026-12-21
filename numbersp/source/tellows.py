@@ -99,16 +99,19 @@ class Source(ListingSource):
         listing = self.http.get(self.cfg["page_url"])
         numbers = self._listing_numbers(listing)
         limit = int(max_items) if max_items else int(self.cfg.get("latest_limit", 25))
-        checked = 0
+        checked = classified = 0
         for number in numbers:
             if checked >= limit:
                 break
             detail_html = self._get_detail(number)
             checked += 1
-            if detail_html:
-                record = parse_detail(detail_html, number)
-                if record is not None:
-                    yield record
+            record = parse_detail(detail_html, number) if detail_html else None
+            if record is not None:
+                classified += 1
+                yield record
+            else:
+                print("-Tellows URL bez použitelného hodnocení: %s" % number, flush=True)
+        self.last_run_stats = {"checked": checked, "classified": classified}
 
     def collect(self, max_items=None):
         listing = self.http.get(self.cfg["page_url"])
@@ -145,6 +148,8 @@ class Source(ListingSource):
                 if record is not None:
                     classified += 1
                     yield record
+                else:
+                    print("-Tellows bez použitelného hodnocení: %s" % number, flush=True)
                 for related in self._listing_numbers(detail_html):
                     if related not in visited and related not in queued:
                         queue.append(related)
