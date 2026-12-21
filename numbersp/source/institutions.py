@@ -1,14 +1,68 @@
 """Koordinátor kontrol oficiálních institucí.
 
-run.py je jediný spouštěč. Tento modul pouze předává práci parserům institucí.
-RSS je součástí příslušné instituce, nikoli samostatná skupina.
+run.py je jediný spouštěč. RSS je součástí příslušné instituce.
 """
 from __future__ import annotations
 
 from collections import Counter
+import time
 
 import db
 from net import Http
+
+
+def _run_bank(con, cfg, key, max_items=None, force=False):
+    bank = cfg[key]
+    name = bank.get("name", key)
+    interval = max(1, int(bank.get("interval_hours", 24))) * 3600
+    state = db.institution_state(con, name)
+    now = int(time.time())
+    if not force and state and state.get("last_success") and now - state["last_success"] < interval:
+        remaining = interval - (now - state["last_success"])
+        print("%s: přeskočeno (další kontrola za %.1f h)." % (name, remaining / 3600), flush=True)
+        return
+
+    print("\n" + "=" * 58, flush=True)
+    print("BANKA: %s" % name, flush=True)
+    print("[1/5] Připojení ke zdrojům ...", flush=True)
+    http = Http(
+        cfg["global"].get("user_agent", "NUMBERSP/1.0 (+local research)"),
+        delay=bank.get("delay", 4.0),
+        jitter=bank.get("jitter", 2.0),
+    )
+    from source.banky import Source
+    source = Source(bank, http, db.State())
+    print("[1/5] Připojení ke zdrojům ... OK", flush=True)
+    print("[2/5] Načítání stránek a RSS ...", flush=True)
+    counts = Counter()
+    print("[3/5] Kontrola bezpečnostních oznámení ...", flush=True)
+    try:
+        for rec in source.run(max_items):
+            counts["numbers"] += 1
+            counts[db.add_logged(con, cfg, key, rec)] += 1
+            con.commit()
+        pages = source.pages_scanned
+        print("[4/5] Další stránky / kanály ... %d zkontrolováno" % pages, flush=True)
+        print("[5/5] Ukládání výsledků ...", flush=True)
+        con.commit()
+        db.set_institution_state(
+            con, name, checked_at=int(time.time()), success_at=int(time.time()),
+            pages_scanned=pages,
+        )
+        print("[5/5] Ukládání výsledků ... OK", flush=True)
+        print(
+            "%s: hotovo | stránky %d | nalezená čísla %d | nová %d | aktualizovaná %d | "
+            "známá %d | přeskočená %d | whitelist %d"
+            % (name, pages, counts["numbers"], counts["added"], counts["updated"],
+               counts["known"], counts["skipped"] + counts["locked"], counts["whitelist"]),
+            flush=True,
+        )
+    except Exception as exc:
+        con.commit()
+        db.set_institution_state(con, name, checked_at=int(time.time()),
+                                 success_at=(state or {}).get("last_success"),
+                                 pages_scanned=source.pages_scanned)
+        print("%s: CHYBA %s: %s" % (name, type(exc).__name__, exc), flush=True)
 
 
 def _run_police_rss(con, cfg, max_items=None):
@@ -18,15 +72,9 @@ def _run_police_rss(con, cfg, max_items=None):
     if not urls:
         print("[1/5] RSS Policie ČR: není nastaven ověřený RSS kanál; přeskočeno.", flush=True)
         return
-
     from source.rss_police import Source
-
-    global_cfg = cfg.get("global", {})
-    http = Http(
-        global_cfg.get("user_agent", "NUMBERSP/1.0 (+local research)"),
-        delay=rss_cfg.get("delay", 5.0),
-        jitter=rss_cfg.get("jitter", 2.0),
-    )
+    http = Http(cfg["global"].get("user_agent", "NUMBERSP/1.0 (+local research)"),
+                delay=rss_cfg.get("delay", 5.0), jitter=rss_cfg.get("jitter", 2.0))
     source = Source(rss_cfg, http, db.State())
     counts = Counter()
     print("[1/5] Připojení k RSS Policie ČR ... OK", flush=True)
@@ -39,58 +87,35 @@ def _run_police_rss(con, cfg, max_items=None):
             if verdict not in db.VALID_VERDICTS | set(db.ALIASES):
                 counts["invalid"] += 1
                 continue
-            status = db.add_logged(con, cfg, "policie", rec)
-            counts[status] += 1
+            counts[db.add_logged(con, cfg, "policie", rec)] += 1
             con.commit()
-            if counts["checked"] % 10 == 0:
-                print(
-                    "      Zpracováno: %d | nových: %d | aktualizováno: %d | známých: %d"
-                    % (counts["checked"], counts["added"], counts["updated"], counts["known"]),
-                    flush=True,
-                )
     except Exception as exc:
         counts["failed"] += 1
         print("      RSS CHYBA %s: %s" % (type(exc).__name__, exc), flush=True)
-
     print("[4/5] Kontrola dalších RSS položek ...", flush=True)
-    print(
-        "      Zpracováno: %d | nových: %d | aktualizováno: %d | známých: %d"
-        % (counts["checked"], counts["added"], counts["updated"], counts["known"]),
-        flush=True,
-    )
     print("[5/5] Ukládání výsledků ...", flush=True)
     con.commit()
-    print("[5/5] Ukládání výsledků ... OK" if not counts["failed"]
-          else "[5/5] Výsledky uloženy s chybou RSS.", flush=True)
-    print(
-        "Policie ČR RSS: dokončeno | záznamů %d | nových %d | aktualizovaných %d | známých %d | "
-        "přeskočeno %d | whitelist %d | neplatných %d | chyby %d"
-        % (counts["checked"], counts["added"], counts["updated"], counts["known"],
-           counts["skipped"] + counts["locked"], counts["whitelist"], counts["invalid"],
-           counts["failed"]),
-        flush=True,
-    )
+    print("[5/5] Ukládání výsledků ... OK", flush=True)
+    print("Policie ČR RSS: dokončeno | záznamů %d | nových %d | aktualizovaných %d | známých %d"
+          % (counts["checked"], counts["added"], counts["updated"], counts["known"]), flush=True)
+
 
 def run_institutions(con, cfg, groups, full=False, max_items=None):
     selected = set(groups)
-
     if "policie" in selected:
         from source.policie import run_police
         try:
             run_police(con, cfg, full=full, max_items=max_items)
         except Exception as exc:
-            # Selhání webového archivu nesmí zastavit RSS ani další instituce.
             print("Policie ČR web: CHYBA %s: %s" % (type(exc).__name__, exc), flush=True)
         _run_police_rss(con, cfg, max_items=max_items)
 
     if "banky" in selected:
-        print(
-            "Banky: parsery bank a jejich RSS se doplní v modulu banky; zatím se nic nestahuje.",
-            flush=True,
-        )
+        bank_keys = cfg.get("banky", {}).get("banks", [])
+        for key in bank_keys:
+            if key not in cfg or not cfg[key].get("enabled", True):
+                continue
+            _run_bank(con, cfg, key, max_items=max_items, force=full)
 
     if "ostatni" in selected:
-        print(
-            "Ostatní instituce: zatím nejsou připojené ověřené parsery.",
-            flush=True,
-        )
+        print("Ostatní instituce: zatím nejsou připojené ověřené parsery.", flush=True)
