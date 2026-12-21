@@ -8,7 +8,7 @@ from urllib.parse import urljoin
 
 from base import Rec, ListingSource, strip_html
 from normalize import normalize
-from vocabulary import classify_source_counts
+from vocabulary import classify_source_counts, extract_source_label_counts
 
 
 _NUMBER_LINK = re.compile(
@@ -51,11 +51,11 @@ def parse_detail(html_text, number):
         return None
     section = plain[start.end():end.start()]
 
-    label_counts = Counter()
-    for label, amount in _LABEL_PATTERN.findall(section):
-        label = label.strip(" :|")
-        if label:
-            label_counts[label] += int(amount)
+    label_counts = Counter(
+        extract_source_label_counts("tellows", section, full_text=plain)
+    )
+    if not label_counts:
+        return None
 
     verdict = classify_source_counts("tellows", label_counts, score=score)
     if verdict == "unknown":
