@@ -27,6 +27,7 @@ def connect(path):
         con.executescript(f.read())
     _migrate_sources_table(con)
     _migrate_spoofing_columns(con)
+    _migrate_whitelist_columns(con)
     return con
 
 
@@ -80,6 +81,74 @@ def _migrate_spoofing_columns(con):
                WHERE first_seen IS NULL OR last_seen IS NULL"""
         )
     con.commit()
+
+
+def _migrate_whitelist_columns(con):
+    """Doplní čas posledního ověření oficiálního kontaktu bez nové tabulky."""
+    cols = {r["name"] for r in con.execute("PRAGMA table_info(whitelist)")}
+    if "last_verified" not in cols:
+        con.execute("ALTER TABLE whitelist ADD COLUMN last_verified INTEGER")
+        con.commit()
+
+
+def add_official_contact(con, number, name, note=None, now=None):
+    """Uloží ručně ověřený oficiální kontakt do whitelist a numbers jako safe."""
+    e164 = normalize(number)
+    name = str(name or "").strip()
+    if not e164 or not name:
+        return "invalid"
+
+    now = int(time.time() if now is None else now)
+    existing = con.execute(
+        "SELECT 1 FROM numbers WHERE e164=?", (e164,)
+    ).fetchone()
+    whitelist_existing = con.execute(
+        "SELECT 1 FROM whitelist WHERE e164=?", (e164,)
+    ).fetchone()
+
+    con.execute(
+        """INSERT INTO whitelist(e164,name,note,last_verified) VALUES(?,?,?,?)
+           ON CONFLICT(e164) DO UPDATE SET
+             name=excluded.name,
+             note=COALESCE(excluded.note, whitelist.note),
+             last_verified=excluded.last_verified""",
+        (e164, name, note, now),
+    )
+
+    safe_id = _verdict_id(con, "safe")
+    con.execute(
+        """INSERT INTO numbers(e164,verdict_id,first_seen,last_seen)
+           VALUES(?,?,?,?)
+           ON CONFLICT(e164) DO UPDATE SET
+             verdict_id=excluded.verdict_id,
+             last_seen=MAX(numbers.last_seen, excluded.last_seen)""",
+        (e164, safe_id, now, now),
+    )
+    number_id = con.execute(
+        "SELECT id FROM numbers WHERE e164=?", (e164,)
+    ).fetchone()["id"]
+
+    # Oficiální kontakt je samostatné bezpečné hlášení zdroje Banky.
+    con.execute("INSERT OR IGNORE INTO sources(id,name) VALUES(12,'Banky')")
+    source_id = con.execute(
+        "SELECT id FROM sources WHERE name='Banky'"
+    ).fetchone()["id"]
+    con.execute(
+        """INSERT INTO observations
+           (number_id,source_id,verdict_id,first_reported,last_reported)
+           VALUES(?,?,?,?,?)
+           ON CONFLICT(number_id,source_id) DO UPDATE SET
+             verdict_id=excluded.verdict_id,
+             last_reported=MAX(observations.last_reported, excluded.last_reported)""",
+        (number_id, source_id, safe_id, now, now),
+    )
+    con.commit()
+
+    if existing is None:
+        return "added"
+    if whitelist_existing is None:
+        return "updated"
+    return "known"
 
 
 def institution_state(con, source_name):
