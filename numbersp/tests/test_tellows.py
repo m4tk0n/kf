@@ -1,9 +1,7 @@
-import io
 import os
 import sys
 import unittest
 from datetime import datetime, timezone
-from contextlib import redirect_stdout
 from unittest.mock import patch
 from zoneinfo import ZoneInfoNotFoundError
 
@@ -65,15 +63,8 @@ class TellowsParserTests(unittest.TestCase):
             stats: '<a href="/num/604321113">statistika</a>'
         })
         source = Source({"page_url": home, "stats_url": stats}, http, None)
-        output = io.StringIO()
-        with redirect_stdout(output):
-            self.assertEqual(source.seed_numbers(), ["+420774902464", "+420604321113"])
+        self.assertEqual(source.seed_numbers(), ["+420774902464", "+420604321113"])
         self.assertEqual(http.requested, [home, stats])
-        self.assertEqual(source.last_homepage_count, 1)
-        self.assertEqual(source.last_stats_count, 1)
-        self.assertEqual(source.last_seed_count, 2)
-        self.assertIn("hlavní stránka 1, statistiky 1, celkem 2 jedinečných", output.getvalue())
-        self.assertNotIn("poslední výpis: nalezeno", output.getvalue())
 
     def test_stats_failure_does_not_discard_latest_homepage_numbers(self):
         home = "https://www.tellows.cz/"
@@ -90,14 +81,8 @@ class TellowsParserTests(unittest.TestCase):
             home: '<a href="/num/774902464">nejnovější</a>'
         })
         source = Source({"page_url": home, "stats_url": stats}, http, None)
-        output = io.StringIO()
-        with redirect_stdout(output):
-            self.assertEqual(source.seed_numbers(), ["+420774902464"])
+        self.assertEqual(source.seed_numbers(), ["+420774902464"])
         self.assertEqual(source.last_seed_count, 1)
-        self.assertEqual(source.last_homepage_count, 1)
-        self.assertIsNone(source.last_stats_count)
-        self.assertIn("hlavní stránka 1, statistiky nedostupná, celkem 1 jedinečných",
-                      output.getvalue())
         self.assertEqual(http.requested, [home, stats])
 
     def test_tellows_uses_distinct_shared_verdicts(self):

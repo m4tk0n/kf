@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from base import Rec, ProfileSource, strip_html
 from normalize import normalize
-from vocabulary import classify_source_counts, extract_source_label_counts
+from vocabulary import classify_source_label, extract_source_label_counts
 
 
 class _NumberLinks(HTMLParser):
@@ -36,7 +36,7 @@ _SCORE = re.compile(
     re.I,
 )
 _REVIEW_PATTERNS = (
-    re.compile(r"Hodnocení\s*:?\s*(\d+)", re.I),
+    re.compile(r"Hodnocení\s*:\s*(\d+)", re.I),
     re.compile(r"(\d+)\s+Hodnocení", re.I),
     re.compile(r"(\d+)\s+(?:reviews?|Bewertungen)", re.I),
 )
@@ -79,11 +79,45 @@ def _reported_at(plain):
         ).timestamp())
 
 
+_SCORE_IMG = re.compile(r"""alt\s*=\s*["'][^"']*\bScore\s*([1-9])\b""", re.I)
+_SCORE_SRC = re.compile(r"/images/score/s([1-9])\.(?:jpg|png|gif|webp)", re.I)
+_TYPES_HEAD = re.compile(r"Typy hovorů\s*:?", re.I)
+_CALLER_HEAD = re.compile(r"Jméno volajícího\s*:?", re.I)
+
+
+def _score(raw_html, plain):
+    """tellows skóre 1–9: na stránce je jen v obrázku (alt/src), ne v textu."""
+    for pattern, text in ((_SCORE_IMG, raw_html), (_SCORE_SRC, raw_html), (_SCORE, plain)):
+        match = pattern.search(text or "")
+        if match:
+            return float(match.group(1))
+    return None
+
+
+def _type_counts(plain):
+    """Rozdělení typů hovorů. Stránka má „Typy hovorů:“ dvakrát: nahoře jen souhrn
+    bez počtů, níže (Distribuce typů volání) s počty. Bere se blok s nejvíce hlasy;
+    jako záloha slouží věta „Nkrát hodnoceno jako …“."""
+    best = Counter()
+    for head in _TYPES_HEAD.finditer(plain):
+        end = _CALLER_HEAD.search(plain, head.end())
+        if not end:
+            continue
+        counts = Counter(extract_source_label_counts("tellows", plain[head.end():end.start()]))
+        if sum(counts.values()) > sum(best.values()):
+            best = counts
+    if best:
+        return best
+    return Counter(extract_source_label_counts("tellows", "", full_text=plain))
+
+
 def parse_detail(html_text, number):
-    """Vrátí pouze souhrnný verdikt, počty typů a datum nejnovějšího příspěvku."""
+    """Vrátí pouze souhrnný verdikt, počty typů a datum nejnovějšího příspěvku.
+
+    Neukládá se nic nejednoznačného: bez počtu hodnocení, bez známého typu nebo
+    při shodě dvou verdiktů vrací None."""
     plain = strip_html(html.unescape(html_text or ""))
-    score_match = _SCORE.search(plain)
-    score = float(score_match.group(1)) if score_match else None
+    score = _score(html_text, plain)
 
     reviews = 0
     for pattern in _REVIEW_PATTERNS:
@@ -94,21 +128,21 @@ def parse_detail(html_text, number):
     if reviews <= 0:
         return None
 
-    start = re.search(r"Typy hovorů\s*:?", plain, re.I)
-    end = re.search(r"Jméno volajícího\s*:?", plain, re.I)
-    if not start or not end or end.start() <= start.end():
-        return None
-    section = plain[start.end():end.start()]
-
-    label_counts = Counter(
-        extract_source_label_counts("tellows", section, full_text=plain)
-    )
+    label_counts = _type_counts(plain)
     if not label_counts:
         return None
 
-    verdict = classify_source_counts("tellows", label_counts, score=score)
-    if verdict == "unknown":
+    totals = Counter()
+    for label, amount in label_counts.items():
+        verdict = classify_source_label("tellows", label, score)
+        if verdict != "unknown":
+            totals[verdict] += amount
+    if not totals:
         return None
+    ranked = totals.most_common()
+    if len(ranked) > 1 and ranked[0][1] == ranked[1][1]:
+        return None                      # shoda dvou verdiktů = nejednoznačné
+    verdict = ranked[0][0]
 
     category = ", ".join("%s:%d" % item for item in label_counts.most_common(3))
     return Rec(
@@ -134,12 +168,14 @@ class Source(ProfileSource):
 
     def seed_numbers(self):
         """Čísla z posledních příspěvků i žebříčku nejhledanějších čísel."""
+        cached = self.__dict__.get("_seeds")
+        if cached is not None:              # další fáze stejného průchodu: bez nového stahování
+            return list(cached)
         found, seen = [], set()
         urls = [self.cfg["page_url"]]
         stats_url = self.cfg.get("stats_url")
         if stats_url and stats_url not in urls:
             urls.append(stats_url)
-        page_counts = []
         for index, url in enumerate(urls):
             try:
                 page = self.http.get(url)
@@ -151,27 +187,17 @@ class Source(ProfileSource):
                     raise
                 print("-tellows doplňková statistika nedostupná: %s: %s" %
                       (type(exc).__name__, exc), flush=True)
-                page_counts.append(None)
                 continue
-            page_numbers = self._listing_numbers(page)
-            page_counts.append(len(page_numbers))
-            for number in page_numbers:
+            for number in self._listing_numbers(page):
                 if number not in seen:
                     seen.add(number)
                     found.append(number)
-
-        # Až po načtení všech výpisů vypíšeme skutečný součet.
-        # Počty jednotlivých stránek zahrnují i profily, které se mezi
-        # stránkami opakují; celkový počet je deduplikovaný.
-        self.last_homepage_count = page_counts[0] if page_counts else 0
-        self.last_stats_count = page_counts[1] if len(page_counts) > 1 else 0
+            if index == 0:
+                self.last_seed_count = len(found)
+                print("-tellows poslední výpis: nalezeno %d profilů" %
+                      self.last_seed_count, flush=True)
         self.last_seed_count = len(found)
-        stats_label = ("nenastaveno" if len(urls) < 2 else
-                       "nedostupná" if self.last_stats_count is None else
-                       str(self.last_stats_count))
-        print("-tellows profily: hlavní stránka %s, statistiky %s, celkem %d jedinečných" %
-              ("nedostupná" if self.last_homepage_count is None else self.last_homepage_count,
-               stats_label, self.last_seed_count), flush=True)
+        self._seeds = list(found)
         return found
 
     def detail_url(self, number):

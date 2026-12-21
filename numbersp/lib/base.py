@@ -73,13 +73,22 @@ class ProfileSource(Source):
                 % self.name
             )
 
+    _PAGE_CACHE_MAX = 200
+
     def _get_detail(self, number):
+        """Detail profilu; stránka otevřená v jedné fázi se v dalších fázích nestahuje znovu."""
+        cache = self.__dict__.setdefault("_page_cache", {})
+        if number in cache:
+            return cache[number]
         try:
-            return self.http.get(self.detail_url(number))
+            page = self.http.get(self.detail_url(number))
         except urllib.error.HTTPError as exc:
-            if exc.code == 404:
-                return None
-            raise
+            if exc.code != 404:
+                raise
+            page = None
+        if len(cache) < self._PAGE_CACHE_MAX:
+            cache[number] = page
+        return page
 
     def _state_value(self, suffix, default):
         if self.state is None:
@@ -159,8 +168,6 @@ class ProfileSource(Source):
                 if record is not None:
                     classified += 1
                     yield record
-                else:
-                    print("-%s profil bez použitelného hodnocení: %s" % (self.name, number), flush=True)
                 for raw_related in self.related_numbers(detail_html):
                     related = normalize(raw_related)
                     if related and related not in visited and related not in queued:
