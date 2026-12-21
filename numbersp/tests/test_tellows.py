@@ -41,6 +41,10 @@ class TellowsParserTests(unittest.TestCase):
         self.assertIn("SMS spam:8", rec.category)
         self.assertNotIn("tento text", rec.category)
 
+    def test_comment_text_without_structured_type_section_is_ignored(self):
+        page = """<p>Hodnocení: 2</p><p>Komentář: SMS spam 2 Zpráv</p>"""
+        self.assertIsNone(parse_detail(page, "+420732487286"))
+
     def test_unrated_profile_is_skipped(self):
         page = """
         <p>Skóre telefonního čísla: 5</p>
