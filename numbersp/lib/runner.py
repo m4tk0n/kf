@@ -44,11 +44,18 @@ def phase(name):
     print("%s [%s]" % (time.strftime("%H:%M:%S"), name), flush=True)
 
 
-def one_pass(con, cfg, name, max_items=None, http=None, detail=False):
+def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("url", "stare", "sber")):
     source = load_source(name, cfg, http or make_http(cfg, name))
     counts, blocked = Counter(), False
     note = ""
-    phase("kontrola url posledních ")
+    if "url" not in phases:
+        source.run = lambda max_items=None: iter(())
+    if "stare" not in phases:
+        source.recheck_stale = lambda numbers, max_items=None: iter(())
+    if "sber" not in phases:
+        source.collect = lambda max_items=None: iter(())
+    if "url" in phases:
+        phase("kontrola url posledních")
     try:
         # Každé číslo vyhodnotíme a uložíme hned při kontrole seznamu.
         # Výpis -kontr tedy není jen informativní: následuje okamžitý zápis
@@ -103,9 +110,10 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False):
     except Exception as exc:
         note = "CHYBA: %s: %s" % (type(exc).__name__, exc)
 
-    phase("kontrola db starších 7 dnů")
+    if "stare" in phases:
+        phase("kontrola db starších 7 dnů")
     try:
-        db.recompute_stale(con, cfg, name)
+        if "stare" in phases:\n            db.recompute_stale(con, cfg, name)
         source_name = str(cfg.get(name, {}).get("name", name)).strip() or name
         cutoff = int(time.time()) - 7 * 86400
         source_row = con.execute(
@@ -149,7 +157,7 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False):
     except Exception as exc:
         note = "CHYBA DB: %s: %s" % (type(exc).__name__, exc)
 
-    phase("sber dat")
+    if "sber" in phases:\n        phase("sběr dat")
     try:
         collected = Counter()
         for rec in source.collect(max_items):
@@ -239,7 +247,7 @@ def wait_after_block(cfg, name, http, probe_url):
         time.sleep(120)
 
 
-def run_source_forever(db_path, cfg, name, delay=None, max_items=None, detail=False):
+def run_source_forever(db_path, cfg, name, delay=None, max_items=None, detail=False, phases=("url", "stare", "sber")):
     """Samostatný nepřetržitý běh jednoho zdroje; opakovaná kontrola po 12 h."""
     http = make_http(cfg, name, delay)
     section = cfg[name]
@@ -251,7 +259,7 @@ def run_source_forever(db_path, cfg, name, delay=None, max_items=None, detail=Fa
     while True:
         con = db.connect(db_path)
         try:
-            blocked = one_pass(con, cfg, name, max_items, http=http, detail=detail)
+            blocked = one_pass(con, cfg, name, max_items, http=http, detail=detail, phases=phases)
         finally:
             con.close()
         if blocked:
