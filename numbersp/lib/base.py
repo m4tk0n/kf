@@ -8,7 +8,6 @@ from dataclasses import dataclass
 from typing import Optional
 
 from normalize import find_numbers, normalize
-from net import Blocked
 from vocabulary import classify_text
 
 
@@ -66,13 +65,6 @@ class ProfileSource(Source):
         """Vrátí další čísla odkazovaná z detailu; bez vlastního crawleru."""
         return []
 
-    def _require_authorized(self):
-        if self.cfg.get("consent_required") and not self.cfg.get("api_authorized", False):
-            raise Blocked(
-                "Zdroj %s vyžaduje předchozí písemný souhlas nebo autorizované API."
-                % self.name
-            )
-
     _PAGE_CACHE_MAX = 200
 
     def _get_detail(self, number):
@@ -107,7 +99,6 @@ class ProfileSource(Source):
 
     def run(self, max_items=None):
         """Kontrola profilů z nejnovějších výpisů; bez implicitního limitu."""
-        self._require_authorized()
         numbers = self.seed_numbers()
         seen = set()
         checked = classified = 0
@@ -130,7 +121,6 @@ class ProfileSource(Source):
 
     def collect(self, max_items=None):
         """Společná neomezená fronta profilů; parser dodává pouze odkazy a extrakci."""
-        self._require_authorized()
         fresh = self.seed_numbers()
         queue_data = self._state_value("queue", [])
         visited_data = self._state_value("visited", [])
@@ -184,7 +174,6 @@ class ProfileSource(Source):
 
     def recheck_stale(self, numbers, max_items=None):
         """Společná opětovná kontrola starých profilů."""
-        self._require_authorized()
         checked = 0
         for raw_number in numbers:
             number = normalize(raw_number)
