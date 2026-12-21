@@ -179,7 +179,7 @@ class Source(Source):
                         category=(self.cfg.get("name", "Banka") + " – bezpečnostní upozornění")[:60],
                     )
                     count += 1
-                    if max_items and count >= max_items:
+                    if max_items is not None and count >= max_items:
                         return
 
         # Kontakty se hledají automaticky přes interní odkazy oficiálního webu.
@@ -232,5 +232,5 @@ class Source(Source):
                         reported_at=published,
                     )
                     count += 1
-                    if max_items and count >= max_items:
+                    if max_items is not None and count >= max_items:
                         return

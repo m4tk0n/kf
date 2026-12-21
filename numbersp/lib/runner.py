@@ -213,7 +213,7 @@ def dump_source(con, cfg, name, max_items=None):
     source = load_source(name, cfg, http, con)
     count = 0
     try:
-        for rec in source.run(max_items or 15):
+        for rec in source.run(max_items):
             count += 1
             print("%-16s %-8s skóre=%-5s %s" %
                   (rec.number, rec.verdict, rec.score, (rec.category or "")[:50]))

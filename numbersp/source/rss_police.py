@@ -103,5 +103,5 @@ class Source(Source):
                     seen.add(key)
                     yield Rec(number, verdict, category=title[:60], reported_at=ts)
                     count += 1
-                    if max_items and count >= max_items:
+                    if max_items is not None and count >= max_items:
                         return

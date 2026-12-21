@@ -18,5 +18,5 @@ class Source(Source):
                 for number, _, _ in find_numbers(line):
                     yield Rec(number, verdict, category="GitHub dataset")
                     count += 1
-                    if max_items and count >= max_items:
+                    if max_items is not None and count >= max_items:
                         return
