@@ -58,3 +58,31 @@ CREATE INDEX IF NOT EXISTS ix_spoofing_expires ON spoofing_reports(expires_at);
 
 -- Whitelist zůstává záměrně prázdný: vloží se pouze telefonní čísla
 -- ověřená na oficiálním webu příslušné instituce.
+
+
+-- Oficiální upozornění a články institucí. Jeden záznam na URL a instituci.
+CREATE TABLE IF NOT EXISTS institution_updates (
+ id INTEGER PRIMARY KEY,
+ source_id INTEGER NOT NULL REFERENCES sources(id),
+ url TEXT NOT NULL,
+ title TEXT NOT NULL,
+ published_at INTEGER,
+ fetched_at INTEGER NOT NULL,
+ content TEXT NOT NULL,
+ content_hash TEXT NOT NULL,
+ first_seen INTEGER NOT NULL,
+ revision_count INTEGER NOT NULL DEFAULT 1,
+ UNIQUE(source_id,url)
+);
+CREATE INDEX IF NOT EXISTS ix_institution_updates_date
+ ON institution_updates(source_id,published_at DESC);
+
+-- Trvalý stav kontrol; aktualizuje se až po úspěšném dokončení sběru.
+CREATE TABLE IF NOT EXISTS institution_state (
+ source_id INTEGER PRIMARY KEY REFERENCES sources(id),
+ last_checked INTEGER,
+ last_success INTEGER,
+ last_full_scan INTEGER,
+ last_item_date INTEGER,
+ pages_scanned INTEGER NOT NULL DEFAULT 0
+);
