@@ -139,8 +139,18 @@ class Source(ProfileSource):
         stats_url = self.cfg.get("stats_url")
         if stats_url and stats_url not in urls:
             urls.append(stats_url)
-        for url in urls:
-            page = self.http.get(url)
+        for index, url in enumerate(urls):
+            try:
+                page = self.http.get(url)
+            except Exception as exc:
+                # Hlavní stránka s nejnovějšími komentáři je povinná.
+                # Statistiky jsou pouze doplňkový zdroj; jejich výpadek
+                # nesmí zastavit kontrolu aktuálních příspěvků.
+                if index == 0:
+                    raise
+                print("-tellows doplňková statistika nedostupná: %s: %s" %
+                      (type(exc).__name__, exc), flush=True)
+                continue
             for number in self._listing_numbers(page):
                 if number not in seen:
                     seen.add(number)
