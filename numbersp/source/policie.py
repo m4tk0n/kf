@@ -8,7 +8,7 @@ from html.parser import HTMLParser
 from urllib.parse import parse_qs, urlencode, urljoin, urlparse, urlunparse
 
 import db
-from base import Rec
+from base import Rec, classify_text
 from normalize import find_numbers
 
 POLICE_NAME = "Policie ČR"
@@ -264,9 +264,12 @@ def run_police(con, cfg, full=False, max_items=None):
                 counts["irrelevant"] += 1
             else:
                 for number, evidence in extract_attacker_numbers(content):
+                    verdict = classify_text(title + " " + evidence, None, source_cfg)
+                    if verdict == "unknown":
+                        continue
                     result = db.add_logged(
                         con, cfg, "policie",
-                        Rec(number, "scam", category=(title or label)[:60],
+                        Rec(number, verdict, category=(title or label)[:60],
                             reported_at=published_at),
                     )
                     if result == "added":
