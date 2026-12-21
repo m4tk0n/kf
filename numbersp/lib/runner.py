@@ -48,21 +48,51 @@ def one_pass(con, cfg, name, max_items=None, http=None):
     source = load_source(name, cfg, http or make_http(cfg, name))
     counts, blocked = Counter(), False
     note = ""
-    records = []
     phase("kontrola url posledních ")
     try:
-        # Stránku načteme jen jednou. Stejné záznamy pak projdou kontrolou DB
-        # a uložením; neděláme druhý HTTP požadavek na stejný seznam.
+        # Každé číslo vyhodnotíme a uložíme hned při kontrole seznamu.
+        # Výpis -kontr tedy není jen informativní: následuje okamžitý zápis
+        # nové nebo změněné evidence do DB.
         for rec in source.run(max_items):
-            records.append(rec)
             e164 = db.normalize(rec.number)
-            if e164:
-                counts["url_checked"] += 1
-                kind = db.ALIASES.get((rec.verdict or "").lower(),
-                                      (rec.verdict or "unknown").lower())
-                print("-kontr %s %s" % (db.format_number(e164), kind),
-                      flush=True)
+            if not e164:
+                continue
+            counts["url_checked"] += 1
+            raw_kind = (rec.verdict or "").lower()
+            kind = db.ALIASES.get(raw_kind, raw_kind or "unknown")
+            print("-kontr %s %s" % (db.format_number(e164), kind),
+                  flush=True)
+
+            if getattr(rec, "spoofing_status", None):
+                key = db.report_spoofing(
+                    con, cfg, name, rec.number,
+                    status=rec.spoofing_status,
+                    details=getattr(rec, "spoofing_details", None),
+                    reported_at=rec.reported_at,
+                )
+                counts["spoofing_" + key] += 1
+
+            # Nejasný záznam nikdy nezakládá nové číslo. U již evidovaného
+            # čísla ale uloží/obnoví doplňující důkaz tohoto zdroje.
+            if kind == "unclear":
+                kind = "unknown"
+            if kind == "unknown":
+                exists = con.execute(
+                    "SELECT 1 FROM numbers WHERE e164=?", (e164,)
+                ).fetchone()
+                if exists is None:
+                    counts["unclear_new_skipped"] += 1
+                    continue
+                rec.verdict = "unknown"
+            if kind in db.VALID_VERDICTS:
+                counts[db.add_logged(con, cfg, name, rec)] += 1
+            counts["checked"] += 1
+            con.commit()
+
         print("-zkontrolováno %d čísel" % counts["url_checked"], flush=True)
+        print("-uloženo: %d nových, %d aktualizovaných; nejasných nových přeskočeno: %d" %
+              (counts["added"], counts["updated"],
+               counts["unclear_new_skipped"]), flush=True)
     except Blocked:
         blocked = True
     except Exception as exc:
@@ -77,20 +107,6 @@ def one_pass(con, cfg, name, max_items=None, http=None):
         note = "CHYBA DB: %s: %s" % (type(exc).__name__, exc)
 
     phase("sber dat")
-    if not blocked:
-        for rec in records:
-            if getattr(rec, "spoofing_status", None):
-                key = db.report_spoofing(
-                    con, cfg, name, rec.number,
-                    status=rec.spoofing_status,
-                    details=getattr(rec, "spoofing_details", None),
-                    reported_at=rec.reported_at,
-                )
-                counts["spoofing_" + key] += 1
-            if (rec.verdict or "").lower() in db.VALID_VERDICTS | set(db.ALIASES):
-                counts[db.add_logged(con, cfg, name, rec)] += 1
-            counts["checked"] += 1
-            con.commit()
     if note:
         log(cfg, name, note)
     return blocked
