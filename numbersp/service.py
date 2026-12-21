@@ -6,6 +6,7 @@ import argparse
 import os
 import sqlite3
 import sys
+import tomllib
 from pathlib import Path
 
 DEFAULT_DB = Path.home() / "numbersp" / "data" / "numbers.db"
