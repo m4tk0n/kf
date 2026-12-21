@@ -152,7 +152,7 @@ jitter = 2.0
 
 [nukib]
 name = "NÚKIB"
-enabled = false
+enabled = true
 weight = 10
 half_life = 120
 lock_days = 30
@@ -160,7 +160,8 @@ spoofing_days = 30
 interval_hours = 24
 delay = 5.0
 jitter = 3.0
-urls = []
+urls = ["https://portal.nukib.gov.cz/rss.xml"]
+item_keywords = "podvod|vishing|smishing|falešn|spoof|phishing|telefon|číslo"
 
 [coi]
 name = "ČOI"

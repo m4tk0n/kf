@@ -7,6 +7,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(__file__)), "lib
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 from source.policie import parse_date, parse_page, _page_url, extract_attacker_numbers, _crawl_police
 from source.rss_police import parse_feed, _attacker_numbers, Source as PoliceRSSSource
+from source.nukib import Source as NukibRSSSource
 
 
 class InstitutionParserTests(unittest.TestCase):
@@ -86,6 +87,28 @@ class InstitutionParserTests(unittest.TestCase):
             _attacker_numbers(items[0][0] + " . " + items[0][1]),
             ["+420777123456"],
         )
+
+    def test_nukib_uses_the_shared_rss_parser(self):
+        xml = """<rss version="2.0"><channel><item>
+          <title>NÚKIB varuje před podvodníkem</title>
+          <description>Podvodník volal z čísla +420777000001.</description>
+          <pubDate>Mon, 15 Jun 2026 10:30:00 +0200</pubDate>
+        </item></channel></rss>"""
+
+        class FakeHttp:
+            def get(self, url):
+                return xml
+
+        source = NukibRSSSource(
+            {"urls": ["https://portal.nukib.gov.cz/rss.xml"], "name": "NÚKIB"},
+            FakeHttp(),
+            None,
+        )
+        records = list(source.run())
+        self.assertEqual(len(records), 1)
+        self.assertEqual(records[0].number, "+420777000001")
+        self.assertEqual(records[0].verdict, "scam")
+        self.assertIsNotNone(records[0].reported_at)
 
     def test_police_rss_has_no_implicit_item_limit(self):
         items = []

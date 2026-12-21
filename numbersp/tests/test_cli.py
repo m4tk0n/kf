@@ -33,6 +33,13 @@ api_authorized = false
                         main()
         self.assertIn("předchozí písemný souhlas", errors.getvalue())
 
+    def test_nukib_source_is_selectable(self):
+        output = io.StringIO()
+        with patch.object(sys, "argv", ["run.py", "--list"]):
+            with contextlib.redirect_stdout(output):
+                main()
+        self.assertIn("nukib", output.getvalue())
+
     def test_start_all_loop_flag_is_accepted(self):
         output = io.StringIO()
         with patch.object(sys, "argv", ["run.py", "--list", "--loop"]):

@@ -90,7 +90,7 @@ def main():
     # Přepínač se generuje pro každý nakonfigurovaný zdroj; jiné zdroje se nenačtou.
     source_names = [key for key, value in cfg.items()
                     if key not in {"global", "banky"} and isinstance(value, dict)
-                    and ("page_url" in value or key in {"tellows", "nevolejte"})]
+                    and ("page_url" in value or key in {"tellows", "nevolejte", "nukib"})]
     switch_map = {"--" + key.replace("_", "-"): key for key in source_names}
     bad = [item for item in unknown if item not in switch_map]
     if bad:
