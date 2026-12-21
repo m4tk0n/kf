@@ -12,6 +12,58 @@ from lib.normalize import format_number
 from net import Http
 
 
+def _run_police_web(con, cfg, full=False, max_items=None):
+    """Koordinuje uložení výsledků parseru Policie ČR do společné DB vrstvy."""
+    source_cfg = dict(cfg.get("policie", {}))
+    source_cfg["full"] = bool(full)
+    http = Http(
+        cfg["global"].get("user_agent", "NUMBERSP/1.0 (+local research)"),
+        delay=source_cfg.get("delay", 3.0),
+        jitter=source_cfg.get("jitter", 2.0),
+    )
+    from source.policie import Source
+    source = Source(source_cfg, http, db.State())
+    counts = Counter()
+
+    print("[1/5] Připojení k webu policie.gov.cz ...", flush=True)
+    print("[2/5] Načítání archivních stránek ...", flush=True)
+    print("[3/5] Kontrola jednotlivých oznámení ...", flush=True)
+    try:
+        for rec in source.run(max_items):
+            counts["records"] += 1
+            counts[db.add_logged(con, cfg, "policie", rec)] += 1
+            con.commit()
+    except Exception as exc:
+        source.errors.append(("run", "%s: %s" % (type(exc).__name__, exc)))
+        print("Policie ČR parser: CHYBA %s: %s" % (type(exc).__name__, exc), flush=True)
+
+    print("[4/5] Kontrola detailních stránek ...", flush=True)
+    print("[5/5] Ukládání výsledků ...", flush=True)
+    con.commit()
+    checked_at = int(time.time())
+    failures = len(source.errors)
+    if not failures:
+        db.set_institution_state(
+            con, "Policie ČR", checked_at=checked_at, success_at=checked_at,
+            full_scan_at=checked_at if full else None,
+            last_item_date=source.latest_item_date,
+            pages_scanned=source.pages_scanned,
+        )
+        print("[5/5] Ukládání výsledků ... OK", flush=True)
+    else:
+        print("[5/5] Výsledky uloženy, ale kontrola zůstává neúspěšná (%d chyb)"
+              % failures, flush=True)
+
+    print(
+        "Policie ČR: %s | stránky výpisů %d | nová čísla %d | aktualizovaná %d | "
+        "známá %d | nerelevantní %d | chyby %d"
+        % ("dokončeno" if not failures else "částečně",
+           source.pages_scanned, counts["added"], counts["updated"],
+           counts["known"], source.irrelevant, failures),
+        flush=True,
+    )
+
+
 def _run_bank(con, cfg, key, max_items=None, force=False):
     bank = cfg[key]
     name = bank.get("name", key)
@@ -117,9 +169,8 @@ def _run_police_rss(con, cfg, max_items=None):
 def run_institutions(con, cfg, groups, full=False, max_items=None, bank_filter=None):
     selected = set(groups)
     if "policie" in selected:
-        from source.policie import run_police
         try:
-            run_police(con, cfg, full=full, max_items=max_items)
+            _run_police_web(con, cfg, full=full, max_items=max_items)
         except Exception as exc:
             print("Policie ČR web: CHYBA %s: %s" % (type(exc).__name__, exc), flush=True)
         _run_police_rss(con, cfg, max_items=max_items)
