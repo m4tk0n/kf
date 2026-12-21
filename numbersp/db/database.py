@@ -309,6 +309,17 @@ def _effective(trust, half_life, reported, now):
 def recompute(con, nid, cfg, now=None):
     """Výsledný verdikt vypočítá ze všech samostatných hlášení zdrojů."""
     now = int(now or time.time())
+    number_row = con.execute("SELECT e164 FROM numbers WHERE id=?", (nid,)).fetchone()
+    if number_row and con.execute(
+        "SELECT 1 FROM whitelist WHERE e164=?", (number_row["e164"],)
+    ).fetchone():
+        # Ověřený kontakt zůstává safe; případný spoofing se eviduje odděleně.
+        con.execute(
+            "UPDATE numbers SET verdict_id=? WHERE id=?",
+            (_verdict_id(con, "safe"), nid),
+        )
+        return "safe"
+
     rows = con.execute(
         """SELECT v.code AS verdict, o.last_reported, s.name AS source_name
            FROM observations o
