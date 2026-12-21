@@ -54,6 +54,34 @@ class TellowsParserTests(unittest.TestCase):
         """
         self.assertIsNone(parse_detail(page, "+420732487286"))
 
+    def test_collect_resumes_from_saved_queue_without_reopening_old_profiles(self):
+        base = "https://www.tellows.cz/"
+        first = base + "num/774902464"
+        second = base + "num/777123456"
+        third = base + "num/778123456"
+        homepage = '<a href="/num/774902464">první</a>'
+        first_detail = DETAIL + '<a href="/num/777123456">druhý</a><a href="/num/778123456">třetí</a>'
+        second_detail = DETAIL.replace("774902464", "777123456")
+        third_detail = DETAIL.replace("774902464", "778123456")
+
+        class MemoryState:
+            def __init__(self):
+                self.data = {}
+            def get(self, key, default=None):
+                return self.data.get(key, default)
+            def set(self, key, value):
+                self.data[key] = value
+
+        state = MemoryState()
+        http1 = FakeHttp({base: homepage, first: first_detail, second: second_detail})
+        source1 = Source({"page_url": base, "crawl_limit": 1}, http1, state)
+        self.assertEqual(len(list(source1.collect())), 1)
+
+        http2 = FakeHttp({base: homepage, second: second_detail, third: third_detail})
+        source2 = Source({"page_url": base, "crawl_limit": 1}, http2, state)
+        self.assertEqual(len(list(source2.collect())), 1)
+        self.assertEqual(http2.requested, [base, second])
+
     def test_collect_follows_related_profile_links_and_checks_details(self):
         base = "https://www.tellows.cz/"
         first = base + "num/774902464"
