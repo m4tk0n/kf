@@ -11,6 +11,12 @@ VALID_VERDICTS = frozenset({
     "survey", "robocall", "unknown",
 })
 ALIASES = {"ano": "spam", "ok": "safe", "unclear": "unknown"}
+SPOOFING_STATUSES = frozenset({"suspected", "confirmed"})
+BANK_ALIASES = {
+    "csas": "banka_csas", "csob": "banka_csob", "kb": "banka_kb",
+    "airbank": "banka_airbank", "moneta": "banka_moneta", "fio": "banka_fio",
+    "rb": "banka_rb", "mbank": "banka_mbank", "unicredit": "banka_unicredit",
+}
 
 VERDICT_PRIORITY = {
     # Pořadí zachovává historická ID z původního schema.sql.
