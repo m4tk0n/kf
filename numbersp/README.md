@@ -21,23 +21,17 @@ Připravené samostatné zdroje a skupiny:
 8. veřejné open-source seznamy z GitHubu.
 
 Každý zdroj má vlastní modul v `source/` a vlastní sekci v `config/sources.toml`.
-`kdovolal.cz` a `kdomivolal.cz` jsou zapnuté pouze pro omezený testovací běh
-jedné stránky. Ostatní zdroje jsou připravené, ale vypnuté do ověření dostupnosti,
-formátu dat, podmínek použití a `robots.txt`. Referenční číslovací plán ČTÚ zůstává mimo
-běžnou sběrnou smyčku; slouží k ověření rozsahů, operátorů a typu linky.
+Aplikace nepoužívá vlastní autorizační ani konfigurační blokace přístupu ke zdrojům.
+Referenční číslovací plán ČTÚ zůstává mimo běžnou sběrnou smyčku; slouží k ověření
+rozsahů, operátorů a typu linky.
 
-### Právní a technické kontroly
+### Chování při síťových odpovědích
 
-- Podmínky kdovolal.cz výslovně zakazují automatické roboty, dávkové načítání,
-  crawlování, sběr, ukládání a další poskytování dat. V NUMBERSP je zapnutý
-  pouze uživatelem určený omezený testovací běh jedné stránky; nejde o povolení
-  k hromadnému sběru ani o potvrzení souladu s podmínkami.
-- Podmínky kdomivolal.cz zakazují automatizované roboty, vyhledávání,
-  shromažďování a ukládání dat třetí osobou. V NUMBERSP je zapnutý pouze
-  omezený testovací běh jedné stránky; nejde o povolení k hromadnému sběru.
-- U ostatních komunitních webů je nutné před zapnutím samostatně ověřit aktuální
-  podmínky a pravidla `robots.txt`; samotná veřejná dostupnost stránky není
-  povolením k automatickému sběru.
+- NUMBERSP nevyžaduje vlastní autorizační příznaky ani ruční povolování zdrojů.
+- Pokud vzdálený server vrátí chybu nebo odmítne požadavek (například HTTP 403,
+  429 nebo CAPTCHA), aplikace nemůže změnit rozhodnutí vzdáleného serveru.
+  Taková odpověď se zaznamená; aplikace ji nesmí obcházet ani opakovanými
+  požadavky vynucovat přístup.
 - U GitHub datasetů se kontroluje licence konkrétního repozitáře, původ dat,
   země a formát čísel. Neznámý seznam se nesmí automaticky vydávat za ověřený
   český seznam podvodných čísel.
