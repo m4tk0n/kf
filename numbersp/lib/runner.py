@@ -72,10 +72,8 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                 raw_kind = (rec.verdict or "").lower()
                 kind = db.ALIASES.get(raw_kind, raw_kind or "unknown")
                 action_taken = False
-                # Výpis a pořadí kontrolovaných profilů řídí výhradně runner.
-                # Počítá i profily bez použitelného hodnocení.
-                print("%d. -kontr %s %s" %
-                      (line_number, db.format_number(e164), kind), flush=True)
+                # Výpis se určí až podle skutečného výsledku zápisu.
+                display_action = "-kontr"
 
                 if getattr(rec, "spoofing_status", None):
                     key = db.report_spoofing(
@@ -97,6 +95,8 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                     ).fetchone()
                     if exists is None:
                         counts["unclear_new_skipped"] += 1
+                        print("%d. -kontr %s %s" %
+                              (line_number, db.format_number(e164), kind), flush=True)
                         counts["checked"] += 1
                         con.commit()
                         continue
@@ -105,6 +105,12 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                     result = db.add_logged(con, cfg, name, rec, detail=detail)
                     counts[result] += 1
                     action_taken = action_taken or result in {"added", "updated"}
+                    if result == "added":
+                        display_action = "+nové"
+                # Jeden profil = jeden řádek. +nové pouze po skutečném INSERTu.
+                print("%d. %s %s %s" %
+                      (line_number, display_action, db.format_number(e164), kind),
+                      flush=True)
                 counts["checked"] += 1
                 con.commit()
 
