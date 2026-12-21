@@ -110,7 +110,7 @@ delay = 5.0
 jitter = 3.0
 urls = []
 
-# RSS je součástí kontroly Policie ČR. URL se doplní až po ověření oficiálního kanálu.
+# Oficiální RSS kanál NCOZ; RSS se zpracovává jako součást kontroly Policie ČR.
 [rss_police]
 enabled = true
 urls = ["https://policie.gov.cz/SCRIPT/rss.aspx?nid=30799"]
