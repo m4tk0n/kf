@@ -110,6 +110,16 @@ delay = 5.0
 jitter = 3.0
 urls = []
 
+# RSS je součástí kontroly Policie ČR. URL se doplní až po ověření oficiálního kanálu.
+[rss_police]
+enabled = true
+urls = []
+item_keywords = "podvod|vishing|smishing|falešn|výstrah|spoof|phishing"
+verdict = "scam"
+max_items = 100
+delay = 5.0
+jitter = 2.0
+
 [nukib]
 name = "NÚKIB"
 enabled = false
