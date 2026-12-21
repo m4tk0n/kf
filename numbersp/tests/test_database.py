@@ -108,6 +108,45 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam", later), later), "updated")
         self.assertEqual(self.con.execute("SELECT COUNT(*) FROM observations").fetchone()[0], 2)
 
+    def test_official_contact_is_saved_as_safe_and_verified(self):
+        number = "+420221210031"
+        self.assertEqual(
+            db.add_official_contact(
+                self.con, number, "UniCredit Bank",
+                "Oficiální infolinka", now=2000,
+            ),
+            "added",
+        )
+        row = self.con.execute(
+            """SELECT n.e164,v.code FROM numbers n
+               JOIN verdicts v ON v.id=n.verdict_id WHERE n.e164=?""",
+            (number,),
+        ).fetchone()
+        self.assertEqual(row["code"], "safe")
+        white = self.con.execute(
+            "SELECT name,note,last_verified FROM whitelist WHERE e164=?",
+            (number,),
+        ).fetchone()
+        self.assertEqual(white["name"], "UniCredit Bank")
+        self.assertEqual(white["note"], "Oficiální infolinka")
+        self.assertEqual(white["last_verified"], 2000)
+        self.assertEqual(
+            db.add_official_contact(self.con, number, "UniCredit Bank", now=3000),
+            "known",
+        )
+        self.assertEqual(
+            self.con.execute(
+                "SELECT last_verified FROM whitelist WHERE e164=?", (number,)
+            ).fetchone()[0],
+            3000,
+        )
+        self.assertEqual(
+            self.con.execute(
+                "SELECT COUNT(*) FROM numbers WHERE e164=?", (number,)
+            ).fetchone()[0],
+            1,
+        )
+
     def test_whitelist_blocks_insert(self):
         number = "+420777123456"
         self.con.execute(
