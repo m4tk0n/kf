@@ -84,8 +84,20 @@ def _root_url(url):
     return "%s://%s/" % (parsed.scheme, parsed.netloc)
 
 
-def _contact_numbers(html, page_url):
-    """Vrátí pouze čísla nalezená na oficiální kontaktní stránce nebo v kontaktním kontextu."""
+def _contact_type(context):
+    if re.search(r"partner|extern[ií]|smluvn|call.?cent", context, re.I):
+        return "official_partner"
+    if re.search(r"blok|ztrát|odcizen|bezpečnostn[ií].{0,30}link|security", context, re.I):
+        return "official_security"
+    if re.search(r"odchoz[ií]|voláme|zavoláme|budeme.{0,20}volat|kontaktovat vás", context, re.I):
+        return "official_outbound"
+    if re.search(r"klientsk|zákaznick|zakaznick|infolink|kontaktujte|zavolejte|ústředn|ústredn", context, re.I):
+        return "official_inbound"
+    return "unverified"
+
+
+def _contact_evidence(html, page_url):
+    """Vrátí číslo, URL, okolní text a účel; nález nikdy neznamená verdict safe."""
     text = strip_html(html)
     contact_page = bool(CONTACT_LINK.search(urlparse(page_url).path))
     found = []
@@ -93,15 +105,19 @@ def _contact_numbers(html, page_url):
     for number, start, end in find_numbers(text):
         if number in seen or not normalize(number):
             continue
-        context = text[max(0, start - 150):min(len(text), end + 150)]
+        context = text[max(0, start - 180):min(len(text), end + 180)].strip()
         if ATTACK_CONTEXT.search(context):
             continue
         if not contact_page and not CONTACT_CONTEXT.search(context):
             continue
         seen.add(number)
-        found.append(number)
+        found.append((number, page_url, context, _contact_type(context)))
     return found
 
+
+def _contact_numbers(html, page_url):
+    """Zpětně kompatibilní seznam čísel; ukládání používá úplnou evidenci."""
+    return [item[0] for item in _contact_evidence(html, page_url)]
 
 class Source(Source):
     name = "banky"
@@ -184,8 +200,8 @@ class Source(Source):
                 print("      Kontaktní stránka nedostupná, pokračuji dál: %s" % url, flush=True)
                 continue
             self.pages_scanned += 1
-            for number in _contact_numbers(body, url):
-                self.official_contacts.append((number, url))
+            for item in _contact_evidence(body, url):
+                self.official_contacts.append(item)
 
         for url in feed_urls:
             if not url:
