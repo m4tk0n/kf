@@ -241,7 +241,6 @@ class Source(BaseSource):
             first_html = self.http.get(POLICE_ROOTS[0])
         except Exception as exc:
             self.errors.append((POLICE_ROOTS[0], "%s: %s" % (type(exc).__name__, exc)))
-                  % (type(exc).__name__, exc), flush=True)
             return
 
         try:
