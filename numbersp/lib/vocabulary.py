@@ -185,14 +185,14 @@ def extract_source_label_counts(source, section, full_text=None):
     if source == "vyhledatcislo":
         labels_re = "|".join(re.escape(label) for label in ordered)
         label_pattern = re.compile(
-            r"(?<![\\w])(" + labels_re + r")(?![\\w])\\s+(\\d+)"
-            r"(?=\\s*(?:" + labels_re + r"|$))",
+            r"(?<![\w])(" + labels_re + r")(?![\w])\s+(\d+)"
+            r"(?=\s*(?:" + labels_re + r"|$))",
             re.I,
         )
     else:
         label_pattern = re.compile(
-            r"(?<![\\w])(" + "|".join(re.escape(label) for label in ordered) +
-            r")(?![\\w])\\s*(\\d+)\\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
+            r"(?<![\w])(" + "|".join(re.escape(label) for label in ordered) +
+            r")(?![\w])\s*(\d+)\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
             re.I,
         )
     for match in label_pattern.finditer(str(section or "")):
