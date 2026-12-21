@@ -34,7 +34,7 @@ _NUM_LINK = re.compile(
 _TOP_MARK = re.compile(r"Nejhledan\S+\s+čísla\s+za\s+posledn")
 _RECENT_MARK = re.compile(r"Vaše\s+zkušenosti")
 
-_RATING = r"nebezpečné|obtěžující|neutrální|bezpečné|užitečné"
+_RATING = SOURCE_RATING_RE["kdovolal"]
 _COMMENT = re.compile(
     r"(?<!\w)(?P<rating>%s)(?!\w)[\s|]+(?P<type>[^|\d]{3,45}?)[\s|]+"
     r"(?P<dt>\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})" % _RATING,
@@ -74,7 +74,7 @@ def _prague_epoch(text):
 
 def parse_listing(html):
     """-> (recent, top)
-    recent: [(číslo_z_URL, text_komentáře)] od nejnovějšího, bez duplicit
+    recent: [(číslo_z_URL, prázdná_nápověda)] od nejnovějšího, bez duplicit
     top:    [(číslo_z_URL, počet_hledání)] za posledních 14 dní
     """
     s = _NUM_LINK.sub(lambda m: " \x00%s\x01 " % m.group(1), _clean_script(html))
@@ -91,7 +91,7 @@ def parse_listing(html):
         if num in seen:
             continue
         seen.add(num)
-        recent.append((num, comment.strip()))
+        recent.append((num, ""))
 
     top = [(num, int(cnt)) for num, cnt in
            re.findall(r"\x00(\+?\d+)\x01\s*(\d+)\s*x", tail)]
