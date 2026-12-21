@@ -49,25 +49,26 @@ def one_pass(con, cfg, name, max_items=None, http=None):
     counts, blocked = Counter(), False
     note = ""
     records = []
-    phase("kontrola url poslednich ")
+    phase("kontrola url posledních ")
     try:
         # Stránku načteme jen jednou. Stejné záznamy pak projdou kontrolou DB
         # a uložením; neděláme druhý HTTP požadavek na stejný seznam.
         for rec in source.run(max_items):
             records.append(rec)
             e164 = db.normalize(rec.number)
-            if not e164:
-                continue
-            # Nová čísla se vypisují až při ukládání, jednotně jako +nové.
+            if e164:
+                counts["url_checked"] += 1
+        print("-zkontrolováno %d čísel" % counts["url_checked"], flush=True)
     except Blocked:
         blocked = True
     except Exception as exc:
         note = "CHYBA: %s: %s" % (type(exc).__name__, exc)
 
-    phase("kontrola db starsich 7 dnů")
+    phase("kontrola db starších 7 dnů")
     try:
         counts["stale"] = db.recompute_stale(con, cfg, name)
         con.commit()
+        print("-zkontrolováno %d čísel" % counts["stale"], flush=True)
     except Exception as exc:
         note = "CHYBA DB: %s: %s" % (type(exc).__name__, exc)
 
