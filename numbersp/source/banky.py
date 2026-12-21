@@ -1,8 +1,4 @@
-"""Sběr bezpečnostních upozornění českých bank.
-
-Ukládají se pouze telefonní čísla výslovně spojena s pachatelem/podvodným
-voláním. Text článků ani komentáře se do databáze nekopírují.
-"""
+"""Sběr bezpečnostních upozornění českých bank."""
 from html.parser import HTMLParser
 import re
 from urllib.parse import urljoin, urlparse
@@ -45,13 +41,23 @@ class Source(Source):
     def run(self, max_items=None):
         seen = set()
         feed_urls = list(self.cfg.get("rss_urls", []))
+        official = {
+            re.sub(r"\D", "", str(number))
+            for number in self.cfg.get("official_numbers", [])
+        }
         count = 0
         self.pages_scanned = 0
+        self.errors = []
 
         for url in self.cfg.get("urls", []):
             if not url:
                 continue
-            body = self.http.get(url)
+            try:
+                body = self.http.get(url)
+            except Exception as exc:
+                self.errors.append((url, "%s: %s" % (type(exc).__name__, exc)))
+                print("      Zdroj nedostupný, pokračuji další stránkou: %s" % url, flush=True)
+                continue
             self.pages_scanned += 1
 
             parser = _FeedLinks()
@@ -65,7 +71,8 @@ class Source(Source):
             if not KEYWORDS.search(text):
                 continue
             for number in _attacker_numbers(text):
-                if number in seen:
+                digits = re.sub(r"\D", "", number)
+                if digits in official or number in seen:
                     continue
                 seen.add(number)
                 yield Rec(
@@ -80,15 +87,26 @@ class Source(Source):
         for url in feed_urls:
             if not url:
                 continue
-            feed = self.http.get(url)
+            try:
+                feed = self.http.get(url)
+            except Exception as exc:
+                self.errors.append((url, "%s: %s" % (type(exc).__name__, exc)))
+                print("      RSS nedostupné, pokračuji dalším kanálem: %s" % url, flush=True)
+                continue
             self.pages_scanned += 1
-            for title, body, published in parse_feed(feed):
+            try:
+                items = parse_feed(feed)
+            except Exception as exc:
+                self.errors.append((url, "RSS parse %s: %s" % (type(exc).__name__, exc)))
+                continue
+            for title, body, published in items:
                 text = title + " . " + body
                 if not KEYWORDS.search(text):
                     continue
                 for number in _attacker_numbers(text):
+                    digits = re.sub(r"\D", "", number)
                     key = (number, published)
-                    if key in seen:
+                    if digits in official or key in seen:
                         continue
                     seen.add(key)
                     yield Rec(
