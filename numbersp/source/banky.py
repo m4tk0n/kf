@@ -3,7 +3,9 @@
 Ukládají se pouze telefonní čísla výslovně spojena s pachatelem/podvodným
 voláním. Text článků ani komentáře se do databáze nekopírují.
 """
+from html.parser import HTMLParser
 import re
+from urllib.parse import urljoin, urlparse
 
 from base import Rec, Source, strip_html
 from source.rss_police import _attacker_numbers, parse_feed
@@ -15,11 +17,34 @@ KEYWORDS = re.compile(
 )
 
 
+class _FeedLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "link":
+            return
+        attrs = {key.lower(): value or "" for key, value in attrs}
+        rel = attrs.get("rel", "").lower().split()
+        kind = attrs.get("type", "").lower()
+        href = attrs.get("href", "").strip()
+        if href and "alternate" in rel and (
+            "rss" in kind or "atom" in kind or "xml" in kind
+        ):
+            self.links.append(href)
+
+
+def _same_host(url, base_url):
+    return urlparse(url).hostname == urlparse(base_url).hostname
+
+
 class Source(Source):
     name = "banky"
 
     def run(self, max_items=None):
         seen = set()
+        feed_urls = list(self.cfg.get("rss_urls", []))
         count = 0
         self.pages_scanned = 0
 
@@ -28,14 +53,21 @@ class Source(Source):
                 continue
             body = self.http.get(url)
             self.pages_scanned += 1
+
+            parser = _FeedLinks()
+            parser.feed(body)
+            for href in parser.links:
+                feed_url = urljoin(url, href)
+                if _same_host(feed_url, url) and feed_url not in feed_urls:
+                    feed_urls.append(feed_url)
+
             text = strip_html(body)
             if not KEYWORDS.search(text):
                 continue
             for number in _attacker_numbers(text):
-                key = (number, url)
-                if key in seen:
+                if number in seen:
                     continue
-                seen.add(key)
+                seen.add(number)
                 yield Rec(
                     number,
                     "scam",
@@ -45,7 +77,7 @@ class Source(Source):
                 if max_items and count >= max_items:
                     return
 
-        for url in self.cfg.get("rss_urls", []):
+        for url in feed_urls:
             if not url:
                 continue
             feed = self.http.get(url)
