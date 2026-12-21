@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Vstupní bod NUMBERSP; logika je rozdělena do lib/."""
+"""Vstupní bod NUMBERSP; zdroje povoluje výhradně enabled v sources.toml."""
 import os
 import sys
 
