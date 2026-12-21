@@ -63,7 +63,7 @@ def one_pass(con, cfg, name, max_items):
                     reported_at=rec.reported_at,
                 )] += 1
             if (rec.verdict or "").lower() in db.VALID_VERDICTS | set(db.ALIASES):
-                counts[db.add(con, cfg, name, rec)] += 1
+                counts[db.add_logged(con, cfg, name, rec)] += 1
             counts["checked"] += 1
             con.commit()
     except Blocked as exc:
