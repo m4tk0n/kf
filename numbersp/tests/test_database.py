@@ -36,6 +36,16 @@ class DatabaseTests(unittest.TestCase):
             "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports"
         })
 
+    def test_schema_seeds_all_configured_sources(self):
+        expected = {
+            "kdovolal.cz", "kdomivolal.cz", "telefonnidatabaze.cz",
+            "muzutozvednout.cz", "vyhledatcislo.cz", "tellows.cz",
+            "zmeskane.cz", "neznamicislo.cz", "Policie ČR", "NÚKIB",
+            "ČOI", "Banky", "Operátoři", "GitHub veřejné seznamy",
+        }
+        actual = {r[0] for r in self.con.execute("SELECT name FROM sources")}
+        self.assertEqual(actual, expected)
+
     def test_verdict_lookup_contains_supported_codes(self):
         expected = {
             "scam", "spam", "safe", "telemarketing",
