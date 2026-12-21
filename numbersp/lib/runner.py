@@ -58,6 +58,10 @@ def one_pass(con, cfg, name, max_items=None, http=None):
             e164 = db.normalize(rec.number)
             if e164:
                 counts["url_checked"] += 1
+                kind = db.ALIASES.get((rec.verdict or "").lower(),
+                                      (rec.verdict or "unknown").lower())
+                print("-kontr %s %s" % (db.format_number(e164), kind),
+                      flush=True)
         print("-zkontrolováno %d čísel" % counts["url_checked"], flush=True)
     except Blocked:
         blocked = True
