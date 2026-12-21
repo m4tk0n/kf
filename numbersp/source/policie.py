@@ -2,13 +2,10 @@
 from __future__ import annotations
 
 import re
-import time
 from datetime import datetime
 from html.parser import HTMLParser
 from urllib.parse import parse_qs, urlencode, urljoin, urlparse, urlunparse
-
-import db
-from base import Rec, classify_text
+from base import Rec, Source as BaseSource, classify_text
 from normalize import find_numbers
 
 POLICE_NAME = "Policie ČR"
@@ -223,107 +220,77 @@ def _crawl_police(http, full, max_items=None, first_page_html=None):
         ordered = ordered[:max_items]
     return ordered, len(seen_pages)
 
-def run_police(con, cfg, full=False, max_items=None):
-    source_cfg = cfg.get("policie", {})
-    http = _http(cfg, source_cfg)
-    counts = {"numbers_added": 0, "numbers_updated": 0, "numbers_known": 0,
-              "irrelevant": 0, "failed": 0}
-    print("[1/5] Připojení k webu policie.gov.cz ...", flush=True)
-    try:
-        first_url = POLICE_ROOTS[0]
-        first_html = http.get(first_url)
-        print("[1/5] Připojení k webu policie.gov.cz ... OK", flush=True)
-    except Exception as exc:
-        counts["failed"] += 1
-        print("[1/5] Připojení k webu policie.gov.cz ... CHYBA: %s: %s"
-              % (type(exc).__name__, exc), flush=True)
-        return counts
+class Source(BaseSource):
+    """Parser webu Policie ČR; pouze načítá stránky a vrací strukturovaná hlášení."""
+    name = "policie"
 
-    print("[2/5] Načítání archivních stránek ...", flush=True)
-    try:
-        candidates, listing_pages = _crawl_police(
-            http, full, max_items=max_items, first_page_html=first_html
-        )
-    except Exception as exc:
-        counts["failed"] += 1
-        print("Archiv Policie ČR nelze načíst; stav kontroly nebyl aktualizován: %s: %s"
-              % (type(exc).__name__, exc), flush=True)
-        return counts
+    def __init__(self, cfg, http, state):
+        super().__init__(cfg, http, state)
+        self.pages_scanned = 0
+        self.errors = []
+        self.irrelevant = 0
+        self.latest_item_date = None
 
-    print("[2/5] Načítání archivních stránek ... OK", flush=True)
-    print("      Stránek načteno: %d" % listing_pages, flush=True)
-    print("      Nalezených oznámení: %d" % len(candidates), flush=True)
-    print("[3/5] Kontrola jednotlivých oznámení ...", flush=True)
-    print("[4/5] Kontrola detailních stránek ...", flush=True)
-    latest = None
-    for index, (url, label) in enumerate(candidates, 1):
+    def run(self, max_items=None):
+        self.errors = []
+        self.pages_scanned = 0
+        self.irrelevant = 0
+        self.latest_item_date = None
+
+        print("[1/5] Připojení k webu policie.gov.cz ...", flush=True)
         try:
-            html = http.get(url)
-            title, content, published_at, _ = parse_page(html, url)
-            if not RELEVANT.search(title + " " + content):
-                counts["irrelevant"] += 1
-            else:
-                for number, evidence in extract_attacker_numbers(content):
-                    verdict = classify_text(title + " " + evidence, None, source_cfg)
-                    if verdict == "unknown":
-                        continue
-                    result = db.add_logged(
-                        con, cfg, "policie",
-                        Rec(number, verdict, category=(title or label)[:60],
-                            reported_at=published_at),
-                    )
-                    if result == "added":
-                        counts["numbers_added"] += 1
-                    elif result == "updated":
-                        counts["numbers_updated"] += 1
-                    elif result == "known":
-                        counts["numbers_known"] += 1
-            if published_at is not None:
-                latest = published_at if latest is None else max(latest, published_at)
-            if index % 10 == 0 or index == len(candidates):
-                con.commit()
-                print(
-                    "      Zpracováno: %d / %d | nových: %d | aktualizováno: %d | známých: %d"
-                    % (index, len(candidates), counts["numbers_added"],
-                       counts["numbers_updated"], counts["numbers_known"]),
-                    flush=True,
-                )
+            first_html = self.http.get(POLICE_ROOTS[0])
         except Exception as exc:
-            counts["failed"] += 1
-            print("      CHYBA stránky: %s: %s" % (url, exc), flush=True)
+            self.errors.append((POLICE_ROOTS[0], "%s: %s" % (type(exc).__name__, exc)))
+            print("[1/5] Připojení k webu policie.gov.cz ... CHYBA: %s: %s"
+                  % (type(exc).__name__, exc), flush=True)
+            return
 
-    print("[5/5] Ukládání výsledků ...", flush=True)
-    con.commit()
-    checked_at = int(time.time())
-    # Neúspěšné načtení některé stránky nesmí posunout úspěšný stav kontroly.
-    if not counts["failed"]:
-        db.set_institution_state(
-            con, POLICE_NAME, checked_at=checked_at, success_at=checked_at,
-            full_scan_at=checked_at if full else None,
-            last_item_date=latest, pages_scanned=listing_pages,
-        )
-        print("[5/5] Ukládání výsledků ... OK", flush=True)
-    else:
-        print("[5/5] Výsledky uloženy, ale kontrola zůstává neúspěšná (%d chyb)"
-              % counts["failed"], flush=True)
-    print(
-        "Policie ČR: dokončeno | stránky výpisů %d | oznámení %d | nová čísla %d | "
-        "aktualizovaná %d | známá %d | nerelevantní %d | chyby %d"
-        % (listing_pages, len(candidates), counts["numbers_added"],
-           counts["numbers_updated"], counts["numbers_known"],
-           counts["irrelevant"], counts["failed"]),
-        flush=True,
-    )
-    return counts
+        print("[1/5] Připojení k webu policie.gov.cz ... OK", flush=True)
+        print("[2/5] Načítání archivních stránek ...", flush=True)
+        try:
+            candidates, listing_pages = _crawl_police(
+                self.http, bool(self.cfg.get("full", False)),
+                max_items=max_items, first_page_html=first_html,
+            )
+        except Exception as exc:
+            self.errors.append(("archive", "%s: %s" % (type(exc).__name__, exc)))
+            print("Archiv Policie ČR nelze načíst: %s: %s"
+                  % (type(exc).__name__, exc), flush=True)
+            return
 
-def _http(cfg, source_cfg):
-    from net import Http
-    global_cfg = cfg.get("global", {})
-    return Http(
-        global_cfg.get("user_agent", "NUMBERSP/1.0 (+local research)"),
-        delay=source_cfg.get("delay", 3.0),
-        jitter=source_cfg.get("jitter", 2.0),
-    )
+        self.pages_scanned = listing_pages
+        print("[2/5] Načítání archivních stránek ... OK", flush=True)
+        print("      Stránek načteno: %d" % listing_pages, flush=True)
+        print("      Nalezených oznámení: %d" % len(candidates), flush=True)
+        print("[3/5] Kontrola jednotlivých oznámení ...", flush=True)
+        print("[4/5] Kontrola detailních stránek ...", flush=True)
 
-# Zachování běžného rozhraní Source pro kompatibilitu s run.py.
-from source.rss_police import Source
+        for index, (url, label) in enumerate(candidates, 1):
+            try:
+                html = self.http.get(url)
+                title, content, published_at, _ = parse_page(html, url)
+                if not RELEVANT.search(title + " " + content):
+                    self.irrelevant += 1
+                else:
+                    for number, evidence in extract_attacker_numbers(content):
+                        verdict = classify_text(title + " " + evidence, None, self.cfg)
+                        if verdict == "unknown":
+                            continue
+                        yield Rec(
+                            number, verdict,
+                            category=(title or label)[:60],
+                            reported_at=published_at,
+                        )
+                if published_at is not None:
+                    self.latest_item_date = (
+                        published_at if self.latest_item_date is None
+                        else max(self.latest_item_date, published_at)
+                    )
+            except Exception as exc:
+                self.errors.append((url, "%s: %s" % (type(exc).__name__, exc)))
+                print("      CHYBA stránky: %s: %s" % (url, exc), flush=True)
+
+            if index % 10 == 0 or index == len(candidates):
+                print("      Zpracováno: %d / %d"
+                      % (index, len(candidates)), flush=True)
