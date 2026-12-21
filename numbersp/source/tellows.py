@@ -84,6 +84,22 @@ class Source(ListingSource):
             digits = digits[3:]
         return urljoin(base, "num/" + digits)
 
+    def _seed_numbers(self):
+        """Čísla z posledních příspěvků i žebříčku nejhledanějších čísel."""
+        found, seen = [], set()
+        urls = [self.cfg["page_url"]]
+        stats_url = self.cfg.get("stats_url")
+        if stats_url and stats_url not in urls:
+            urls.append(stats_url)
+        for url in urls:
+            page = self.http.get(url)
+            for number in self._listing_numbers(page):
+                if number not in seen:
+                    seen.add(number)
+                    found.append(number)
+        self.last_seed_count = len(found)
+        return found
+
     def _get_detail(self, number):
         try:
             return self.http.get(self._detail_url(number))
@@ -96,9 +112,8 @@ class Source(ListingSource):
         return []
 
     def run(self, max_items=None):
-        listing = self.http.get(self.cfg["page_url"])
-        numbers = self._listing_numbers(listing)
-        limit = int(max_items) if max_items else int(self.cfg.get("latest_limit", 25))
+        numbers = self._seed_numbers()
+        limit = int(max_items) if max_items else int(self.cfg.get("latest_limit", 75))
         checked = classified = 0
         for number in numbers:
             if checked >= limit:
@@ -114,8 +129,7 @@ class Source(ListingSource):
         self.last_run_stats = {"checked": checked, "classified": classified}
 
     def collect(self, max_items=None):
-        listing = self.http.get(self.cfg["page_url"])
-        fresh = self._listing_numbers(listing)
+        fresh = self._seed_numbers()
         try:
             queue_data = json.loads(self.state.get("tellows_queue", "[]"))
             visited_data = json.loads(self.state.get("tellows_visited", "[]"))
