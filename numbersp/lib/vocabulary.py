@@ -10,6 +10,24 @@ VALID_VERDICTS = frozenset({
     "scam", "spam", "safe", "telemarketing", "debt_collection",
     "survey", "robocall", "unknown",
 })
+
+# Uživatelské názvy výsledných verdiktů; interní kódy zůstávají beze změny.
+VERDICT_DISPLAY_NAMES = {
+    "scam": "Podvod",
+    "spam": "Spam",
+    "safe": "Bezpečné",
+    "telemarketing": "Telemarketing",
+    "debt_collection": "Vymáhání dluhů",
+    "survey": "Průzkum",
+    "robocall": "Automatizovaný hovor",
+    "unknown": "Nelze určit",
+}
+
+
+def verdict_display_name(verdict):
+    """Vrátí český zobrazovaný název interního verdiktu."""
+    code = normalize_verdict(verdict)
+    return VERDICT_DISPLAY_NAMES[code]
 ALIASES = {"ano": "spam", "ok": "safe", "unclear": "unknown"}
 SPOOFING_STATUSES = frozenset({"suspected", "confirmed"})
 BANK_ALIASES = {
