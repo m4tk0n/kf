@@ -3,7 +3,7 @@ import os
 import sqlite3
 import time
 
-from lib.normalize import normalize
+from lib.normalize import format_number, normalize
 
 DAY = 86400
 VALID_VERDICTS = {"scam", "spam", "safe", "telemarketing", "debt_collection", "survey", "robocall", "unknown"}
@@ -495,9 +495,9 @@ def add_logged(con, cfg, source, rec):
     ).fetchone()
 
     if status == "added" and after is not None:
-        print("+ NOVÉ %s %s" % (e164, after["code"]), flush=True)
+        print("+ NOVÉ %s %s" % (format_number(e164), after["code"]), flush=True)
     elif before is not None and after is not None and before["code"] != after["code"]:
-        print("- AKT. %s %s -> %s" % (e164, before["code"], after["code"]), flush=True)
+        print("- AKT. %s %s -> %s" % (format_number(e164), before["code"], after["code"]), flush=True)
     return status
 
 
