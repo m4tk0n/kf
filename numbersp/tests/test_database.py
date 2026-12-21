@@ -147,8 +147,15 @@ class DatabaseTests(unittest.TestCase):
             1,
         )
         # Ani starší negativní hlášení nesmí přepsat ověřený kontakt.
-        source_id = db._source_id(self.con, "kdovolal", CFG)
-        scam_id = db._verdict_id(self.con, "scam")
+        self.con.execute(
+            "INSERT OR IGNORE INTO sources(name) VALUES(?)", ("kdovolal.cz",)
+        )
+        source_id = self.con.execute(
+            "SELECT id FROM sources WHERE name=?", ("kdovolal.cz",)
+        ).fetchone()["id"]
+        scam_id = self.con.execute(
+            "SELECT id FROM verdicts WHERE code='scam'"
+        ).fetchone()["id"]
         number_id = self.con.execute(
             "SELECT id FROM numbers WHERE e164=?", (number,)
         ).fetchone()["id"]
