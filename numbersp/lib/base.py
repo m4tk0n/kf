@@ -1,10 +1,13 @@
 """Společné základy pro zdroje: Rec, Source, ListingSource a jednotná klasifikace."""
 import html as htmlmod
+import json
 import re
+import urllib.error
+from collections import deque
 from dataclasses import dataclass
 from typing import Optional
 
-from normalize import find_numbers
+from normalize import find_numbers, normalize
 from vocabulary import classify_text
 
 
@@ -41,6 +44,142 @@ class Source:
             "%s: vlastní parser kontroly starých čísel není implementován" %
             (self.name or self.__class__.__name__)
         )
+
+
+class ProfileSource(Source):
+    """Společné procházení profilů: fronta, detaily, návazné odkazy a pokračování."""
+
+    def seed_numbers(self):
+        """Vrátí čísla nalezená ve zdrojových výpisech; implementuje pouze parser."""
+        raise NotImplementedError("%s: chybí seed_numbers()" % self.name)
+
+    def detail_url(self, number):
+        """Převede normalizované číslo na URL jeho profilu."""
+        raise NotImplementedError("%s: chybí detail_url()" % self.name)
+
+    def parse_detail(self, html, number):
+        """Převede strukturu detailu na společný Rec."""
+        raise NotImplementedError("%s: chybí parse_detail()" % self.name)
+
+    def related_numbers(self, html):
+        """Vrátí další čísla odkazovaná z detailu; bez vlastního crawleru."""
+        return []
+
+    def _get_detail(self, number):
+        try:
+            return self.http.get(self.detail_url(number))
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                return None
+            raise
+
+    def _state_value(self, suffix, default):
+        if self.state is None:
+            return default
+        try:
+            value = json.loads(self.state.get("%s_%s" % (self.name, suffix), json.dumps(default)))
+        except (TypeError, ValueError, AttributeError):
+            return default
+        return value
+
+    def _save_state(self, queue, visited):
+        if self.state is None:
+            return
+        self.state.set("%s_queue" % self.name, json.dumps(list(queue), ensure_ascii=False))
+        self.state.set("%s_visited" % self.name, json.dumps(sorted(visited), ensure_ascii=False))
+
+    def run(self, max_items=None):
+        """Kontrola profilů z nejnovějších výpisů; bez implicitního limitu."""
+        numbers = self.seed_numbers()
+        seen = set()
+        checked = classified = 0
+        for raw_number in numbers:
+            number = normalize(raw_number)
+            if not number or number in seen:
+                continue
+            seen.add(number)
+            if max_items is not None and checked >= max_items:
+                break
+            detail_html = self._get_detail(number)
+            checked += 1
+            record = self.parse_detail(detail_html, number) if detail_html else None
+            if record is not None:
+                classified += 1
+                yield record
+            else:
+                print("-%s profil bez použitelného hodnocení: %s" % (self.name, number), flush=True)
+        self.last_run_stats = {"checked": checked, "classified": classified}
+
+    def collect(self, max_items=None):
+        """Společná neomezená fronta profilů; parser dodává pouze odkazy a extrakci."""
+        fresh = self.seed_numbers()
+        queue_data = self._state_value("queue", [])
+        visited_data = self._state_value("visited", [])
+        queue, queued = deque(), set()
+        visited = set(visited_data if isinstance(visited_data, list) else [])
+
+        for raw_number in queue_data if isinstance(queue_data, list) else []:
+            number = normalize(raw_number)
+            if number and number not in visited and number not in queued:
+                queue.append(number)
+                queued.add(number)
+        for raw_number in fresh:
+            number = normalize(raw_number)
+            if number and number not in visited and number not in queued:
+                queue.append(number)
+                queued.add(number)
+
+        checked = classified = 0
+        while queue and (max_items is None or checked < max_items):
+            number = queue.popleft()
+            queued.discard(number)
+            if number in visited:
+                continue
+            try:
+                detail_html = self._get_detail(number)
+            except Exception:
+                queue.appendleft(number)
+                self._save_state(queue, visited)
+                raise
+
+            checked += 1
+            visited.add(number)
+            if detail_html:
+                record = self.parse_detail(detail_html, number)
+                if record is not None:
+                    classified += 1
+                    yield record
+                else:
+                    print("-%s profil bez použitelného hodnocení: %s" % (self.name, number), flush=True)
+                for raw_related in self.related_numbers(detail_html):
+                    related = normalize(raw_related)
+                    if related and related not in visited and related not in queued:
+                        queue.append(related)
+                        queued.add(related)
+            else:
+                print("-%s profil nedostupný: %s" % (self.name, number), flush=True)
+            self._save_state(queue, visited)
+
+        self._save_state(queue, visited)
+        self.last_run_stats = {"checked": checked, "classified": classified, "queued": len(queue)}
+        print("-%s: otevřeno nových detailů %d, klasifikováno %d, bez použitelného hodnocení %d; ve frontě čeká %d dalších profilů" %
+              (self.name, checked, classified, checked - classified, len(queue)), flush=True)
+
+    def recheck_stale(self, numbers, max_items=None):
+        """Společná opětovná kontrola starých profilů."""
+        checked = 0
+        for raw_number in numbers:
+            number = normalize(raw_number)
+            if not number:
+                continue
+            if max_items is not None and checked >= max_items:
+                break
+            detail_html = self._get_detail(number)
+            checked += 1
+            if detail_html:
+                record = self.parse_detail(detail_html, number)
+                if record is not None:
+                    yield record
 
 
 def strip_html(s):
