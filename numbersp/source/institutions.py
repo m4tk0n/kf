@@ -14,11 +14,9 @@ from net import Http
 def _run_police_rss(con, cfg, max_items=None):
     rss_cfg = cfg.get("rss_police", {})
     urls = [url for url in rss_cfg.get("urls", []) if url and "DOPLN" not in url]
+    print("[1/5] Připojení k RSS Policie ČR ...", flush=True)
     if not urls:
-        print(
-            "Policie ČR RSS: není nastaven ověřený RSS kanál; webový sběr pokračuje.",
-            flush=True,
-        )
+        print("[1/5] RSS Policie ČR: není nastaven ověřený RSS kanál; přeskočeno.", flush=True)
         return
 
     from source.rss_police import Source
@@ -31,6 +29,9 @@ def _run_police_rss(con, cfg, max_items=None):
     )
     source = Source(rss_cfg, http, db.State())
     counts = Counter()
+    print("[1/5] Připojení k RSS Policie ČR ... OK", flush=True)
+    print("[2/5] Načítání RSS kanálů ... %d" % len(urls), flush=True)
+    print("[3/5] Kontrola jednotlivých oznámení ...", flush=True)
     try:
         for rec in source.run(max_items):
             counts["checked"] += 1
@@ -41,20 +42,34 @@ def _run_police_rss(con, cfg, max_items=None):
             status = db.add_logged(con, cfg, "policie", rec)
             counts[status] += 1
             con.commit()
-    except Exception as exc:  # RSS je doplněk; nesmí zrušit hotový webový sběr.
+            if counts["checked"] % 10 == 0:
+                print(
+                    "      Zpracováno: %d | nových: %d | aktualizováno: %d | známých: %d"
+                    % (counts["checked"], counts["added"], counts["updated"], counts["known"]),
+                    flush=True,
+                )
+    except Exception as exc:
         counts["failed"] += 1
-        print("Policie ČR RSS: CHYBA %s: %s" % (type(exc).__name__, exc), flush=True)
+        print("      RSS CHYBA %s: %s" % (type(exc).__name__, exc), flush=True)
 
-    con.commit()
+    print("[4/5] Kontrola dalších RSS položek ...", flush=True)
     print(
-        "Policie ČR RSS: záznamů %d | nových %d | aktualizovaných %d | známých %d | "
+        "      Zpracováno: %d | nových: %d | aktualizováno: %d | známých: %d"
+        % (counts["checked"], counts["added"], counts["updated"], counts["known"]),
+        flush=True,
+    )
+    print("[5/5] Ukládání výsledků ...", flush=True)
+    con.commit()
+    print("[5/5] Ukládání výsledků ... OK" if not counts["failed"]
+          else "[5/5] Výsledky uloženy s chybou RSS.", flush=True)
+    print(
+        "Policie ČR RSS: dokončeno | záznamů %d | nových %d | aktualizovaných %d | známých %d | "
         "přeskočeno %d | whitelist %d | neplatných %d | chyby %d"
         % (counts["checked"], counts["added"], counts["updated"], counts["known"],
            counts["skipped"] + counts["locked"], counts["whitelist"], counts["invalid"],
            counts["failed"]),
         flush=True,
     )
-
 
 def run_institutions(con, cfg, groups, full=False, max_items=None):
     selected = set(groups)
