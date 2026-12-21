@@ -35,7 +35,7 @@ class DatabaseTests(unittest.TestCase):
         )}
         self.assertEqual(names, {
             "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports",
-            "institution_state"
+            "institution_state", "official_contact_evidence"
         })
 
     def test_e164_is_stored_and_displayed_without_country_column(self):
@@ -50,7 +50,7 @@ class DatabaseTests(unittest.TestCase):
             "kdovolal.cz", "kdomivolal.cz", "telefonnidatabaze.cz",
             "muzutozvednout.cz", "vyhledatcislo.cz", "tellows.cz",
             "zmeskane.cz", "neznamicislo.cz", "Policie ČR", "NÚKIB",
-            "ČOI", "Banky", "Operátoři", "GitHub veřejné seznamy",
+            "ČOI", "Banky", "Operátoři", "GitHub veřejné seznamy", "nevolejte.cz",
         }
         actual = {r[0] for r in self.con.execute("SELECT name FROM sources")}
         self.assertEqual(actual, expected)
@@ -116,79 +116,62 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam", later), later), "updated")
         self.assertEqual(self.con.execute("SELECT COUNT(*) FROM observations").fetchone()[0], 2)
 
-    def test_official_contact_is_saved_as_safe_and_verified(self):
+    def test_official_contact_evidence_does_not_create_safe_verdict(self):
         number = "+420221210031"
         self.assertEqual(
-            db.add_official_contact(
+            db.add(self.con, CFG, "kdovolal", rec(number, "scam"), 1000),
+            "added",
+        )
+        self.assertEqual(
+            db.record_official_contact(
                 self.con, number, "UniCredit Bank",
-                "Oficiální infolinka", now=2000,
+                "https://bank.example/kontakt",
+                context="Klientská infolinka",
+                contact_type="official_inbound", now=2000,
             ),
             "added",
         )
         row = self.con.execute(
-            """SELECT n.e164,v.code FROM numbers n
-               JOIN verdicts v ON v.id=n.verdict_id WHERE n.e164=?""",
-            (number,),
-        ).fetchone()
-        self.assertEqual(row["code"], "safe")
-        white = self.con.execute(
-            "SELECT name,note,last_verified FROM whitelist WHERE e164=?",
-            (number,),
-        ).fetchone()
-        self.assertEqual(white["name"], "UniCredit Bank")
-        self.assertEqual(white["note"], "Oficiální infolinka")
-        self.assertEqual(white["last_verified"], 2000)
-        self.assertEqual(
-            db.add_official_contact(self.con, number, "UniCredit Bank", now=3000),
-            "known",
-        )
-        self.assertEqual(
-            self.con.execute(
-                "SELECT last_verified FROM whitelist WHERE e164=?", (number,)
-            ).fetchone()[0],
-            3000,
-        )
-        self.assertEqual(
-            self.con.execute(
-                "SELECT COUNT(*) FROM numbers WHERE e164=?", (number,)
-            ).fetchone()[0],
-            1,
-        )
-        # Ani starší negativní hlášení nesmí přepsat ověřený kontakt.
-        self.con.execute(
-            "INSERT OR IGNORE INTO sources(name) VALUES(?)", ("kdovolal.cz",)
-        )
-        source_id = self.con.execute(
-            "SELECT id FROM sources WHERE name=?", ("kdovolal.cz",)
-        ).fetchone()["id"]
-        scam_id = self.con.execute(
-            "SELECT id FROM verdicts WHERE code='scam'"
-        ).fetchone()["id"]
-        number_id = self.con.execute(
-            "SELECT id FROM numbers WHERE e164=?", (number,)
-        ).fetchone()["id"]
-        self.con.execute(
-            """INSERT INTO observations
-               (number_id,source_id,verdict_id,first_reported,last_reported)
-               VALUES(?,?,?,?,?)""",
-            (number_id, source_id, scam_id, 1500, 1500),
-        )
-        db.recompute(self.con, number_id, CFG, now=4000)
-        final_verdict = self.con.execute(
             """SELECT v.code FROM numbers n JOIN verdicts v ON v.id=n.verdict_id
                WHERE n.e164=?""", (number,)
-        ).fetchone()["code"]
-        self.assertEqual(final_verdict, "safe")
+        ).fetchone()
+        self.assertEqual(row["code"], "scam")
+        evidence = self.con.execute(
+            """SELECT institution,source_url,context,contact_type,last_checked
+               FROM official_contact_evidence WHERE e164=?""", (number,)
+        ).fetchone()
+        self.assertEqual(evidence["institution"], "UniCredit Bank")
+        self.assertEqual(evidence["source_url"], "https://bank.example/kontakt")
+        self.assertEqual(evidence["context"], "Klientská infolinka")
+        self.assertEqual(evidence["contact_type"], "official_inbound")
+        self.assertEqual(evidence["last_checked"], 2000)
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM whitelist").fetchone()[0], 0)
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM observations").fetchone()[0], 1)
+        self.assertEqual(
+            db.record_official_contact(
+                self.con, number, "UniCredit Bank",
+                "https://bank.example/kontakt",
+                context="Klientská infolinka", contact_type="official_inbound", now=3000,
+            ),
+            "updated",
+        )
+        self.assertEqual(
+            self.con.execute(
+                "SELECT last_checked FROM official_contact_evidence WHERE e164=?", (number,)
+            ).fetchone()[0], 3000,
+        )
 
-    def test_whitelist_blocks_insert(self):
+
+    def test_whitelist_does_not_hide_community_observations(self):
         number = "+420777123456"
         self.con.execute(
             "INSERT INTO whitelist(e164,name,note) VALUES(?,?,?)",
             (number, "Policie České republiky", "ověřená linka"),
         )
         self.con.commit()
-        self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam"), 1000), "whitelist")
-        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM numbers").fetchone()[0], 0)
+        self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam"), 1000), "added")
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM numbers").fetchone()[0], 1)
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM observations").fetchone()[0], 1)
 
     def test_ok_alias_maps_to_safe(self):
         number = "+420777123456"
