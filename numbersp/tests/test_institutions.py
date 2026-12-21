@@ -5,7 +5,7 @@ from datetime import datetime
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(__file__)), "lib"))
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
-from source.policie import parse_date, parse_page, _page_url, extract_attacker_numbers
+from source.policie import parse_date, parse_page, _page_url, extract_attacker_numbers, _crawl_police
 from source.rss_police import parse_feed, _attacker_numbers, Source as PoliceRSSSource
 
 
@@ -115,6 +115,28 @@ class InstitutionParserTests(unittest.TestCase):
             "Policii ČR na telefon: +420 974 123 456."
         )
         self.assertEqual(_attacker_numbers(text), [])
+
+    def test_police_crawl_has_no_200_page_cap(self):
+        root = "https://policie.gov.cz/kyberkriminalita/clanky"
+
+        class FakeHttp:
+            def get(self, url):
+                from urllib.parse import parse_qs, urlparse
+                query = parse_qs(urlparse(url).query)
+                page = int(query.get("page", ["0"])[0]) + 1
+                if page > 205:
+                    return "<html><body><h1>Archiv</h1></body></html>"
+                article = (
+                    '<a href="/kyberkriminalita/clanky/podvod-%03d">'
+                    'Podvodné oznámení číslo %03d</a>' % (page, page)
+                )
+                return "<html><body><h1>Archiv</h1>%s</body></html>" % article
+
+        from unittest.mock import patch
+        with patch("source.policie.POLICE_ROOTS", (root,)):
+            candidates, pages = _crawl_police(FakeHttp(), full=False)
+        self.assertEqual(len(candidates), 205)
+        self.assertEqual(pages, 207)
 
     def test_archive_pagination_starts_at_page_one_after_root(self):
         url = _page_url("https://policie.gov.cz/kyberkriminalita/clanky", 1)

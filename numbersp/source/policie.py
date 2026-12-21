@@ -183,16 +183,17 @@ def _article_candidate(url, label):
 
 
 def _crawl_police(http, full, max_items=None, first_page_html=None):
+    """Projde všechny nakonfigurované archivy a stránkování až do konce."""
     seen_pages, candidates = set(), {}
-    roots = POLICE_ROOTS if full else POLICE_ROOTS[:3]
+    roots = POLICE_ROOTS
     total_roots = len(roots)
     for root_index, root in enumerate(roots, 1):
-        page_count = 1 if not full else 200
+        page = 1
         empty_pages = 0
-        for page in range(1, page_count + 1):
+        while True:
             listing_url = root if page == 1 else _page_url(root, page - 1)
             if listing_url in seen_pages:
-                continue
+                break
             seen_pages.add(listing_url)
             if root_index == 1 and page == 1 and first_page_html is not None:
                 html = first_page_html
@@ -213,10 +214,12 @@ def _crawl_police(http, full, max_items=None, first_page_html=None):
                 empty_pages += 1
             else:
                 empty_pages = 0
-            if not full or empty_pages >= 2:
+            if empty_pages >= 2:
                 break
+            page += 1
+
     ordered = list(candidates.items())
-    if max_items:
+    if max_items is not None:
         ordered = ordered[:max_items]
     return ordered, len(seen_pages)
 
