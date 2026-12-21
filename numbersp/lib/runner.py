@@ -102,10 +102,16 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                         continue
                     rec.verdict = "unknown"
                 if kind in db.VALID_VERDICTS:
-                    result = db.add_logged(con, cfg, name, rec, detail=detail)
+                    existed_before = con.execute(
+                        "SELECT 1 FROM numbers WHERE e164=?", (e164,)
+                    ).fetchone() is not None
+                    result = db.add_logged(
+                        con, cfg, name, rec, detail=detail,
+                        show_new=False, show_output=False,
+                    )
                     counts[result] += 1
                     action_taken = action_taken or result in {"added", "updated"}
-                    if result == "added":
+                    if not existed_before and result in {"added", "updated"}:
                         display_action = "+nové"
                 # Jeden profil = jeden řádek. +nové pouze po skutečném INSERTu.
                 print("%d. %s %s %s" %
