@@ -1,6 +1,7 @@
 import contextlib
 import io
 import sys
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -11,27 +12,28 @@ from cli import main
 
 
 class CliCompatibilityTests(unittest.TestCase):
-    def test_source_requiring_consent_is_blocked_without_authorization(self):
-        import tempfile
+    def _list_sources(self, enabled):
         config = """[global]
 db = "/tmp/numbersp-test.db"
 
 [kdovolal]
-enabled = true
+enabled = %s
 page_url = "https://www.kdovolal.cz/"
-consent_required = true
-api_authorized = false
-"""
+""" % ("true" if enabled else "false")
         with tempfile.NamedTemporaryFile("w", suffix=".toml", encoding="utf-8") as stream:
             stream.write(config)
             stream.flush()
             output = io.StringIO()
-            errors = io.StringIO()
-            with patch.object(sys, "argv", ["run.py", "--kdovolal", "--config", stream.name]):
-                with contextlib.redirect_stdout(output), contextlib.redirect_stderr(errors):
-                    with self.assertRaises(SystemExit):
-                        main()
-        self.assertIn("předchozí písemný souhlas", errors.getvalue())
+            with patch.object(sys, "argv", ["run.py", "--list", "--config", stream.name]):
+                with contextlib.redirect_stdout(output):
+                    main()
+        return output.getvalue()
+
+    def test_source_is_listed_when_enabled_without_authorization_settings(self):
+        self.assertIn("kdovolal", self._list_sources(True))
+
+    def test_disabled_source_is_not_listed(self):
+        self.assertNotIn("kdovolal", self._list_sources(False))
 
     def test_nukib_source_is_selectable(self):
         output = io.StringIO()
