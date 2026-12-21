@@ -6,7 +6,7 @@ voláním. Text článků ani komentáře se do databáze nekopírují.
 import re
 
 from base import Rec, Source, strip_html
-from rss_police import _attacker_numbers, parse_feed
+from source.rss_police import _attacker_numbers, parse_feed
 
 KEYWORDS = re.compile(
     r"podvod|phishing|smishing|vishing|falešn|spoof|bezpečnost|"
