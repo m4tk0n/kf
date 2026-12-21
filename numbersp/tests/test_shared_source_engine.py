@@ -72,7 +72,7 @@ class SharedSourceEngineTests(unittest.TestCase):
         with patch("runner.load_source", return_value=BrokenSource()):
             with contextlib.redirect_stdout(output):
                 one_pass(object(), {"global": {"logs": ""}}, "tellows",
-                         phases=("url",))
+                         http=object(), phases=("url",))
         self.assertIn("CHYBA kontroly posledních URL", output.getvalue())
         self.assertIn("listing request failed", output.getvalue())
 
@@ -85,7 +85,7 @@ class SharedSourceEngineTests(unittest.TestCase):
         with patch("runner.load_source", return_value=BlockedSource()):
             with contextlib.redirect_stdout(output):
                 blocked = one_pass(object(), {"global": {"logs": ""}},
-                                   "tellows", phases=("url",))
+                                   "tellows", http=object(), phases=("url",))
         self.assertTrue(blocked)
         self.assertIn("kontrola posledních URL pozastavena", output.getvalue())
         self.assertIn("HTTP 403", output.getvalue())
