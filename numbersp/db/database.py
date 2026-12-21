@@ -432,8 +432,30 @@ def remove_source_number(con, cfg, source, number):
     return "detached"
 
 
-def add_logged(con, cfg, source, rec):
-    """Zapíše hlášení; vypíše pouze nové číslo nebo změnu výsledného verdiktu."""
+def recompute_stale(con, cfg, source, days=7, now=None):
+    """Přepočítá výsledné verdikty čísel se starou evidencí daného zdroje."""
+    now = int(time.time() if now is None else now)
+    cutoff = now - max(1, int(days)) * DAY
+    source_name = str(cfg.get(source, {}).get("name", source)).strip() or source
+    row = con.execute("SELECT id FROM sources WHERE name=?", (source_name,)).fetchone()
+    if row is None:
+        return 0
+    ids = [r["id"] for r in con.execute(
+        """SELECT DISTINCT n.id FROM numbers n
+           JOIN observations o ON o.number_id=n.id
+           WHERE o.source_id=? AND o.last_reported<? ORDER BY n.id""",
+        (row["id"], cutoff),
+    )]
+    for index, nid in enumerate(ids, 1):
+        recompute(con, nid, cfg, now)
+        if index % 500 == 0:
+            con.commit()
+    con.commit()
+    return len(ids)
+
+
+def add_logged(con, cfg, source, rec, show_new=True):
+    """Zapíše hlášení; vypíše nové číslo nebo změnu výsledného verdiktu."""
     e164 = normalize(rec.number)
     if not e164:
         return "invalid"
@@ -450,7 +472,7 @@ def add_logged(con, cfg, source, rec):
         (e164,),
     ).fetchone()
 
-    if status == "added" and after is not None:
+    if show_new and status == "added" and after is not None:
         print("+nové %s %s" % (format_number(e164), after["code"]), flush=True)
     elif before is not None and after is not None and before["code"] != after["code"]:
         print("-aktu %s %s -> %s" %
