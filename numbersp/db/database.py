@@ -451,9 +451,9 @@ def add_logged(con, cfg, source, rec):
     ).fetchone()
 
     if status == "added" and after is not None:
-        print("+ nové %s %s" % (format_number(e164), after["code"]), flush=True)
+        print("+nové %s %s" % (format_number(e164), after["code"]), flush=True)
     elif before is not None and after is not None and before["code"] != after["code"]:
-        print("- akt. %s %s -> %s" %
+        print("-aktu %s %s -> %s" %
               (format_number(e164), before["code"], after["code"]), flush=True)
     return status
 
