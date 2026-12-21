@@ -111,6 +111,32 @@ class TellowsParserTests(unittest.TestCase):
         self.assertEqual(len(list(source2.collect())), 1)
         self.assertEqual(http2.requested, [base, second])
 
+    def test_collect_also_seeds_top_searched_numbers_from_stats(self):
+        base = "https://www.tellows.cz/"
+        stats = base + "stats"
+        first, second = base + "num/774902464", base + "num/777123456"
+        homepage = '<a href="/num/774902464">poslední příspěvek</a>'
+        stats_page = (
+            '<a href="/num/777123456">nejhledanější číslo</a>'
+            '<a href="/num/417">krátký prefix se nesmí použít</a>'
+        )
+        first_detail = DETAIL
+        second_detail = DETAIL.replace("774902464", "777123456")
+        http = FakeHttp({
+            base: homepage, stats: stats_page,
+            first: first_detail, second: second_detail,
+        })
+        source = Source({
+            "page_url": base, "stats_url": stats, "crawl_limit": 10,
+        }, http, None)
+        records = list(source.collect())
+        self.assertEqual(
+            [rec.number for rec in records],
+            ["+420774902464", "+420777123456"],
+        )
+        self.assertEqual(http.requested[:2], [base, stats])
+        self.assertIn(second, http.requested)
+
     def test_collect_follows_related_profile_links_and_checks_details(self):
         base = "https://www.tellows.cz/"
         first, second = base + "num/774902464", base + "num/777123456"
