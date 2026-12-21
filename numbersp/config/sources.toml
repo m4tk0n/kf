@@ -4,10 +4,6 @@ logs = ""
 official_weight = 10
 user_agent = "NUMBERSP/1.0 (+local research)"
 
-[authorization]
-# Jediné centrální místo pro přístupová omezení zdrojů.
-required_sources = ["kdovolal", "kdomivolal", "telefonnidatabaze", "muzutozvednout", "vyhledatcislo", "neznamicislo", "nevolejte"]
-authorized_sources = []
 [kdovolal]
 name = "kdovolal.cz"
 enabled = true
