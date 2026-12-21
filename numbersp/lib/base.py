@@ -5,6 +5,10 @@ from dataclasses import dataclass
 from typing import Optional
 
 from normalize import find_numbers
+from vocabulary import (
+    SCAM_RE, DEBT_RE, SURVEY_RE, ROBOCALL_RE, TELEMARKETING_RE, SPAM_RE, OK_RE,
+    classify_text,
+)
 
 
 @dataclass
@@ -40,48 +44,6 @@ class Source:
             "%s: vlastní parser kontroly starých čísel není implementován" %
             (self.name or self.__class__.__name__)
         )
-
-
-# Jediná společná klasifikace textových signálů pro všechny komunitní zdroje.
-# Specifický parser smí převést pouze slovník/označení daného webu na tyto kódy.
-SCAM_RE = re.compile(r"podvod|scam|phishing|vishing|smishing|vylák|spoof|falešn|finanční past|nákladová past", re.I)
-DEBT_RE = re.compile(r"vymáhání dluh|inkasní agent|dluhov", re.I)
-SURVEY_RE = re.compile(r"průzkum|výzkum veřejného mínění|anket", re.I)
-ROBOCALL_RE = re.compile(r"automatizovan|robocall|hlasový automat|automatický hovor", re.I)
-TELEMARKETING_RE = re.compile(r"telemarket|agresivní reklama|reklam|nevyžádan|obchodn|nabídk|prodej|energi|pojišť|prodejní link", re.I)
-SPAM_RE = re.compile(r"spam|telefonní teror|obtěžuj|vyrušov|ping call", re.I)
-OK_RE = re.compile(r"v pořádku|neškodn|legit|důvěryhodn|kamarád|rodina|bezpečn", re.I)
-
-
-def classify_text(text, score, cfg):
-    """Vrací jednotný verdikt; skórovací hranice zůstávají konfigurovatelné."""
-    bad_min = float(cfg.get("score_bad_min", 8))
-    worse_high = bool(cfg.get("score_higher_is_worse", True))
-    if score is None:
-        bad = low = None
-    elif worse_high:
-        bad, low = score >= bad_min, score <= 3
-    else:
-        bad, low = score <= 11 - bad_min, score >= 8
-
-    value = text or ""
-    if SCAM_RE.search(value) and bad is not False:
-        return "scam"
-    if DEBT_RE.search(value):
-        return "debt_collection"
-    if SURVEY_RE.search(value):
-        return "survey"
-    if ROBOCALL_RE.search(value):
-        return "robocall"
-    if TELEMARKETING_RE.search(value):
-        return "telemarketing"
-    if SPAM_RE.search(value) and bad is not False:
-        return "spam"
-    if bad:
-        return "spam"
-    if low and OK_RE.search(value):
-        return "safe"
-    return "unknown"
 
 
 def strip_html(s):
