@@ -152,6 +152,10 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                        WHERE o.source_id=? AND o.last_reported<?
                        ORDER BY n.id""", (source_row["id"], cutoff)
                 )]
+            stale_target = len(stale_numbers)
+            if max_items is not None:
+                stale_target = min(stale_target, max(0, int(max_items)))
+            phase("kontrola db > 7 dnů] %d záznamů" % stale_target)
             stale_checked = 0
             for rec in source.recheck_stale(stale_numbers, max_items):
                 e164 = db.normalize(rec.number)
@@ -175,10 +179,10 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                     )] += 1
                 stale_checked += 1
                 con.commit()
-                print("%d. -kontrola %s %s" %
+                print("%d. ~kontr %s %s" %
                       (stale_checked, db.format_number(e164), kind), flush=True)
             counts["stale"] = stale_checked
-            print("-znovu ověřeno %d čísel (DB starší než 7 dnů)" % stale_checked, flush=True)
+            print("= zkontrolováno %d čísel (DB > 7 dnů)" % stale_checked, flush=True)
         except NotImplementedError as exc:
             print("-kontrola starých čísel zatím nemá vlastní parser: %s" % exc, flush=True)
         except Exception as exc:
