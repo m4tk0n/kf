@@ -1,9 +1,4 @@
-"""Sběr oficiálních bezpečnostních upozornění institucí.
-
-Policie ČR se při --full prochází přes archiv kyberkriminality a jeho stránkované
-výpisy. Běžný běh kontroluje pouze aktuální výpisy. Upozornění se ukládají i bez
-telefonního čísla; číslo zmíněné v článku se samo o sobě neklasifikuje jako scam.
-"""
+"""Sběr telefonních čísel z oficiálních upozornění institucí."""
 from __future__ import annotations
 
 import re
@@ -225,7 +220,7 @@ def run_police(con, cfg, full=False, max_items=None):
     now = int(time.time())
     print("Policie ČR: %s průchod archivem" % ("ÚPLNÝ" if full else "aktualizační"), flush=True)
     candidates, listing_pages = _crawl_police(http, full, max_items=max_items)
-    counts = {"added": 0, "updated": 0, "known": 0, "irrelevant": 0, "failed": 0, "numbers_added": 0, "numbers_updated": 0}
+    counts = {"numbers_added": 0, "numbers_updated": 0, "numbers_known": 0, "irrelevant": 0, "failed": 0}
     latest = None
     for index, (url, label) in enumerate(candidates, 1):
         try:
@@ -234,11 +229,6 @@ def run_police(con, cfg, full=False, max_items=None):
             if not RELEVANT.search(title + " " + content):
                 counts["irrelevant"] += 1
                 continue
-            result = db.save_institution_update(
-                con, POLICE_NAME, url, title or label, content,
-                published_at=published_at, fetched_at=int(time.time()),
-            )
-            counts[result] += 1
             for number, evidence in extract_attacker_numbers(content):
                 number_result = db.add(
                     con, cfg, "policie",
@@ -249,12 +239,14 @@ def run_police(con, cfg, full=False, max_items=None):
                     counts["numbers_added"] += 1
                 elif number_result == "updated":
                     counts["numbers_updated"] += 1
+                elif number_result == "known":
+                    counts["numbers_known"] += 1
             if published_at is not None:
                 latest = published_at if latest is None else max(latest, published_at)
             if index % 20 == 0:
                 con.commit()
-                print("Policie ČR: %d/%d | nové %d | změněné %d | beze změny %d" %
-                      (index, len(candidates), counts["added"], counts["updated"], counts["known"]),
+                print("Policie ČR: %d/%d | nová čísla %d | aktualizovaná %d | známá %d" %
+                      (index, len(candidates), counts["numbers_added"], counts["numbers_updated"], counts["numbers_known"]),
                       flush=True)
         except Exception as exc:
             counts["failed"] += 1
@@ -266,11 +258,10 @@ def run_police(con, cfg, full=False, max_items=None):
         full_scan_at=int(time.time()) if full and not counts["failed"] else None,
         last_item_date=latest, pages_scanned=listing_pages,
     )
-    print("Policie ČR: stránky výpisů %d | článků %d | nové %d | změněné %d | beze změny %d | "
-          "nová čísla %d | aktualizovaná čísla %d | nerelevantní %d | chyby %d" %
-          (listing_pages, len(candidates), counts["added"], counts["updated"],
-           counts["known"], counts["numbers_added"], counts["numbers_updated"],
-           counts["irrelevant"], counts["failed"]), flush=True)
+    print("Policie ČR: stránky výpisů %d | článků %d | nová čísla %d | aktualizovaná %d | "
+          "známá %d | nerelevantní %d | chyby %d" %
+          (listing_pages, len(candidates), counts["numbers_added"], counts["numbers_updated"],
+           counts["numbers_known"], counts["irrelevant"], counts["failed"]), flush=True)
     return counts
 
 
