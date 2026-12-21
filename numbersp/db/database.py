@@ -1,4 +1,5 @@
 """Minimalistická SQLite vrstva NUMBERSP."""
+import json
 import os
 import sqlite3
 import time
@@ -28,37 +29,51 @@ def connect(path):
     _migrate_sources_table(con)
     _migrate_spoofing_columns(con)
     _migrate_whitelist_columns(con)
+    _migrate_parser_state_column(con)
     return con
 
 
 class State:
-    """Trvalý stav parseru konkrétního zdroje uložený v SQLite."""
+    """Trvalý stav parseru konkrétního zdroje uložený v tabulce stavů."""
 
     def __init__(self, con=None, source=None):
         self.con = con
         self.source = str(source or "")
         self.data = {}
 
-    def get(self, key, default=None):
+    def _read(self):
         if self.con is None or not self.source:
-            return self.data.get(key, default)
+            return self.data
         row = self.con.execute(
-            "SELECT value FROM source_state WHERE source=? AND key=?",
-            (self.source, str(key)),
+            """SELECT st.parser_state FROM institution_state st
+               JOIN sources s ON s.id=st.source_id WHERE s.name=?""",
+            (self.source,),
         ).fetchone()
-        return row["value"] if row else default
+        if not row or not row["parser_state"]:
+            return {}
+        try:
+            value = json.loads(row["parser_state"])
+            return value if isinstance(value, dict) else {}
+        except (TypeError, ValueError):
+            return {}
+
+    def get(self, key, default=None):
+        return self._read().get(str(key), default)
 
     def set(self, key, value):
-        value = str(value)
         if self.con is None or not self.source:
-            self.data[key] = value
+            self.data[str(key)] = value
             return
+        self.con.execute("INSERT OR IGNORE INTO sources(name) VALUES(?)", (self.source,))
+        source_id = self.con.execute(
+            "SELECT id FROM sources WHERE name=?", (self.source,)
+        ).fetchone()["id"]
+        state = self._read()
+        state[str(key)] = value
         self.con.execute(
-            """INSERT INTO source_state(source,key,value,updated_at)
-               VALUES(?,?,?,?)
-               ON CONFLICT(source,key) DO UPDATE SET
-                 value=excluded.value, updated_at=excluded.updated_at""",
-            (self.source, str(key), value, int(time.time())),
+            """INSERT INTO institution_state(source_id,parser_state) VALUES(?,?)
+               ON CONFLICT(source_id) DO UPDATE SET parser_state=excluded.parser_state""",
+            (source_id, json.dumps(state, ensure_ascii=False)),
         )
         self.con.commit()
 
@@ -107,6 +122,15 @@ def _migrate_whitelist_columns(con):
     cols = {r["name"] for r in con.execute("PRAGMA table_info(whitelist)")}
     if "last_verified" not in cols:
         con.execute("ALTER TABLE whitelist ADD COLUMN last_verified INTEGER")
+        con.commit()
+
+
+
+def _migrate_parser_state_column(con):
+    """Doplní trvalý stav parserů bez přidávání další databázové tabulky."""
+    cols = {r["name"] for r in con.execute("PRAGMA table_info(institution_state)")}
+    if "parser_state" not in cols:
+        con.execute("ALTER TABLE institution_state ADD COLUMN parser_state TEXT")
         con.commit()
 
 
