@@ -81,21 +81,23 @@ def parse_detail(html_text, number):
         verdict_counts[key] += int(amount)
 
     # Některé profily uvádějí kategorii také v krátkém souhrnu nad statistikou.
-    if not counts:
+    if not verdict_counts:
         for label, verdict in _TYPE_LABELS.items():
             match = re.search(
                 r"(\d+)\s*krát\s+hodnoceno\s+jako\s+" + re.escape(label),
                 plain, re.I,
             )
             if match:
-                counts[verdict] += int(match.group(1))
+                amount = int(match.group(1))
+                label_counts[label] += amount
+                verdict_counts[verdict] += amount
 
-    if not counts:
+    if not verdict_counts:
         return None
 
     priority = {"scam": 3, "spam": 2, "safe": 1}
-    verdict = max(counts, key=lambda key: (counts[key], priority[key]))
-    category = ", ".join("%s:%d" % item for item in counts.most_common(3))
+    verdict = max(verdict_counts, key=lambda key: (verdict_counts[key], priority[key]))
+    category = ", ".join("%s:%d" % item for item in label_counts.most_common(3))
     return Rec(number, verdict, category=category, score=score)
 
 
