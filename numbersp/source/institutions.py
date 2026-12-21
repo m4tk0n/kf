@@ -35,6 +35,11 @@ def _run_bank(con, cfg, key, max_items=None, force=False):
     print("[1/5] Připojení ke zdrojům ... OK", flush=True)
     print("[2/5] Načítání stránek a RSS ...", flush=True)
     counts = Counter()
+    # Opraví případná starší chybná přiřazení oficiálních linek této banky.
+    for number in bank.get("official_numbers", []):
+        result = db.remove_source_number(con, cfg, key, number)
+        if result in ("deleted", "detached"):
+            counts["official_removed"] += 1
     print("[3/5] Kontrola bezpečnostních oznámení ...", flush=True)
     try:
         for rec in source.run(max_items):
@@ -42,19 +47,24 @@ def _run_bank(con, cfg, key, max_items=None, force=False):
             counts[db.add_logged(con, cfg, key, rec)] += 1
             con.commit()
         pages = source.pages_scanned
-        print("[4/5] Další stránky / kanály ... %d zkontrolováno" % pages, flush=True)
+        failures = len(source.errors)
+        print("[4/5] Další stránky / kanály ... %d úspěšně, %d chyb" % (pages, failures), flush=True)
         print("[5/5] Ukládání výsledků ...", flush=True)
         con.commit()
-        db.set_institution_state(
-            con, name, checked_at=int(time.time()), success_at=int(time.time()),
-            pages_scanned=pages,
-        )
+        if failures == 0:
+            db.set_institution_state(
+                con, name, checked_at=int(time.time()), success_at=int(time.time()),
+                pages_scanned=pages,
+            )
+        else:
+            print("      Částečný sběr: úspěšný interval se neposouvá, neúspěšné stránky se zkusí znovu.", flush=True)
         print("[5/5] Ukládání výsledků ... OK", flush=True)
         print(
-            "%s: hotovo | stránky %d | nalezená čísla %d | nová %d | aktualizovaná %d | "
-            "známá %d | přeskočená %d | whitelist %d"
-            % (name, pages, counts["numbers"], counts["added"], counts["updated"],
-               counts["known"], counts["skipped"] + counts["locked"], counts["whitelist"]),
+            "%s: %s | stránky %d | chyby %d | nalezená čísla %d | nová %d | aktualizovaná %d | "
+            "známá %d | přeskočená %d | whitelist %d | odstraněné oficiální linky %d"
+            % (name, "hotovo" if failures == 0 else "částečně", pages, failures,
+               counts["numbers"], counts["added"], counts["updated"], counts["known"],
+               counts["skipped"] + counts["locked"], counts["whitelist"], counts["official_removed"]),
             flush=True,
         )
     except Exception as exc:
