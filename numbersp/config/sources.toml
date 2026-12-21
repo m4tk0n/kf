@@ -110,7 +110,6 @@ delay = 5.0
 jitter = 3.0
 urls = []
 
-# Oficiální RSS kanál NCOZ; RSS se zpracovává jako součást kontroly Policie ČR.
 [rss_police]
 enabled = true
 urls = ["https://policie.gov.cz/SCRIPT/rss.aspx?nid=30799"]
@@ -144,17 +143,144 @@ delay = 5.0
 jitter = 3.0
 urls = []
 
+# Skupina bank; každá banka má vlastní stav a interval kontroly.
 [banky]
-name = "Banky"
-enabled = false
+enabled = true
+banks = ["banka_csas", "banka_csob", "banka_kb", "banka_airbank", "banka_moneta", "banka_fio", "banka_rb", "banka_mbank", "banka_unicredit"]
+
+[banka_csas]
+name = "Česká spořitelna"
 weight = 10
 half_life = 120
 lock_days = 30
 spoofing_days = 30
 interval_hours = 24
-delay = 5.0
-jitter = 3.0
-urls = []
+delay = 4.0
+jitter = 2.0
+urls = [
+  "https://www.csas.cz/cs/o-nas/bezpecnost-ochrana-dat",
+  "https://www.csas.cz/cs/o-nas/bezpecnost-ochrana-dat/phishing",
+  "https://www.csas.cz/cs/o-nas/bezpecnost-ochrana-dat/podvody-v-praxi"
+]
+rss_urls = []
+
+[banka_csob]
+name = "ČSOB"
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 4.0
+jitter = 2.0
+urls = [
+  "https://www.csob.cz/branteserozumem",
+  "https://www.csob.cz/branteserozumem/falesny-banker",
+  "https://www.csob.cz/branteserozumem/podvodne-sms-a-e-maily"
+]
+rss_urls = []
+
+[banka_kb]
+name = "Komerční banka"
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 4.0
+jitter = 2.0
+urls = [
+  "https://www.kb.cz/cs/o-bance/novinky/bezpecnost/jak-se-branit-aktualnim-podvodum-na-internetu",
+  "https://www.kb.cz/cs/o-bance/novinky"
+]
+rss_urls = []
+
+[banka_airbank]
+name = "Air Bank"
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 4.0
+jitter = 2.0
+urls = [
+  "https://www.airbank.cz/bezpecnost/",
+  "https://www.airbank.cz/bezpecnost/co-delat-pri-podvodu/",
+  "https://www.airbank.cz/novinky/"
+]
+rss_urls = []
+
+[banka_moneta]
+name = "MONETA Money Bank"
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 4.0
+jitter = 2.0
+urls = [
+  "https://www.moneta.cz/bezpecnost",
+  "https://www.moneta.cz/bezpecnost/phishing-a-smishing",
+  "https://www.moneta.cz/bezpecnost/moje-bezpecnost",
+  "https://www.moneta.cz/blog/podvodne-e-maily-jmenem-nasi-banky"
+]
+rss_urls = []
+
+[banka_fio]
+name = "Fio banka"
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 4.0
+jitter = 2.0
+urls = ["https://www.fio.cz/bezpecnost/phishing"]
+rss_urls = []
+
+[banka_rb]
+name = "Raiffeisenbank"
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 4.0
+jitter = 2.0
+urls = [
+  "https://www.rb.cz/podpora/bezpecnost",
+  "https://www.rb.cz/bezpecne-bankovnictvi/phishing"
+]
+rss_urls = []
+
+[banka_mbank]
+name = "mBank"
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 4.0
+jitter = 2.0
+urls = [
+  "https://www.mbank.cz/o-nas/bezpecnost/klient/phishing/",
+  "https://www.mbank.cz/informace-k-produktum/info/bezpecnost/zasady-bezpecnosti.html"
+]
+rss_urls = []
+
+[banka_unicredit]
+name = "UniCredit Bank"
+weight = 10
+half_life = 120
+lock_days = 30
+spoofing_days = 30
+interval_hours = 24
+delay = 4.0
+jitter = 2.0
+urls = ["https://www.unicreditbank.cz/cs/obcane/digital/bezpecnost.html"]
+rss_urls = []
 
 [operatori]
 name = "Operátoři"
