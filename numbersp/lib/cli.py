@@ -6,9 +6,9 @@ import time
 import tomllib
 
 import db
-from runner import dump_source, log, one_pass, run_source_forever
+from runner import dump_source, log, one_pass, require_source_access, run_source_forever
+from net import Blocked
 from vocabulary import BANK_ALIASES
-from access import require_source_access
 
 
 def _bank_info(con, cfg, banks):
@@ -108,7 +108,7 @@ def main():
             parser.error("Zdroj '%s' není v sources.toml nebo je vypnutý." % name)
         try:
             require_source_access(name, cfg)
-        except Exception as exc:
+        except Blocked as exc:
             parser.error(str(exc))
     if args.delay is not None and args.delay < 0:
         parser.error("--delay nesmí být záporný.")
