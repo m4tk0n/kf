@@ -36,6 +36,33 @@ class DatabaseTests(unittest.TestCase):
             "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports"
         })
 
+    def test_verdict_lookup_contains_supported_codes(self):
+        expected = {
+            "scam", "spam", "safe", "telemarketing",
+            "debt_collection", "survey", "robocall", "unknown",
+        }
+        actual = {r[0] for r in self.con.execute("SELECT code FROM verdicts")}
+        self.assertEqual(actual, expected)
+
+    def test_add_accepts_all_supported_verdicts(self):
+        supported = (
+            "scam", "spam", "safe", "telemarketing",
+            "debt_collection", "survey", "robocall", "unknown",
+        )
+        for index, verdict in enumerate(supported, 1):
+            number = "+4207771234%02d" % index
+            self.assertEqual(
+                db.add(self.con, CFG, "kdovolal", rec(number, verdict), 1000 + index),
+                "added",
+            )
+        saved = {
+            r[0] for r in self.con.execute(
+                """SELECT DISTINCT v.code FROM observations o
+                   JOIN verdicts v ON v.id=o.verdict_id"""
+            )
+        }
+        self.assertEqual(saved, set(supported))
+
     def test_sources_table_has_only_id_and_name(self):
         columns = [r[1] for r in self.con.execute("PRAGMA table_info(sources)")]
         self.assertEqual(columns, ["id", "name"])
