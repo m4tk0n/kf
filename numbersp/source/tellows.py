@@ -179,14 +179,12 @@ class Source(ProfileSource):
         for index, url in enumerate(urls):
             try:
                 page = self.http.get(url)
-            except Exception as exc:
+            except Exception:
                 # Hlavní stránka s nejnovějšími komentáři je povinná.
                 # Statistiky jsou pouze doplňkový zdroj; jejich výpadek
                 # nesmí zastavit kontrolu aktuálních příspěvků.
                 if index == 0:
                     raise
-                print("-tellows doplňková statistika nedostupná: %s: %s" %
-                      (type(exc).__name__, exc), flush=True)
                 continue
             for number in self._listing_numbers(page):
                 if number not in seen:
