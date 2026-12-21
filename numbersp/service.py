@@ -6,7 +6,6 @@ import argparse
 import os
 import sqlite3
 import sys
-import tomllib
 from pathlib import Path
 
 DEFAULT_DB = Path.home() / "numbersp" / "data" / "numbers.db"
@@ -175,18 +174,6 @@ def create_db(path: Path) -> int:
             con.execute("PRAGMA foreign_keys=ON")
             con.executescript(sql)
 
-            # Předvyplníme registr všech zdrojů z konfigurace, nejen zapnutých.
-            config_path = Path(__file__).resolve().parent / "config" / "sources.toml"
-            with config_path.open("rb") as config_file:
-                config = tomllib.load(config_file)
-            for key, settings in config.items():
-                if key == "global" or not isinstance(settings, dict):
-                    continue
-                source_name = str(settings.get("name", key)).strip() or key
-                con.execute(
-                    "INSERT OR IGNORE INTO sources(name) VALUES(?)",
-                    (source_name,),
-                )
             con.commit()
             result = con.execute("PRAGMA integrity_check").fetchone()[0]
             if result != "ok":
