@@ -35,11 +35,14 @@ def _run_bank(con, cfg, key, max_items=None, force=False):
     print("[1/5] Připojení ke zdrojům ... OK", flush=True)
     print("[2/5] Načítání stránek a RSS ...", flush=True)
     counts = Counter()
-    # Opraví případná starší chybná přiřazení oficiálních linek této banky.
+    # Pouze ručně ověřené kontakty z oficiálního webu se zapisují jako safe.
+    # Čísla nalezená v bezpečnostních varováních zůstávají odděleně scam.
     for number in bank.get("official_numbers", []):
-        result = db.remove_source_number(con, cfg, key, number)
-        if result in ("deleted", "detached"):
-            counts["official_removed"] += 1
+        result = db.add_official_contact(
+            con, number, name,
+            note="Oficiální kontakt ověřený na webu instituce",
+        )
+        counts["official_" + result] += 1
     print("[3/5] Kontrola bezpečnostních oznámení ...", flush=True)
     try:
         for rec in source.run(max_items):
@@ -60,11 +63,12 @@ def _run_bank(con, cfg, key, max_items=None, force=False):
             print("      Částečný sběr: úspěšný interval se neposouvá, neúspěšné stránky se zkusí znovu.", flush=True)
         print("[5/5] Ukládání výsledků ... OK", flush=True)
         print(
-            "%s: %s | stránky %d | chyby %d | nalezená čísla %d | nová %d | aktualizovaná %d | "
-            "známá %d | přeskočená %d | whitelist %d | odstraněné oficiální linky %d"
+            "%s: %s | stránky %d | chyby %d | varovná čísla %d | nová %d | aktualizovaná %d | "
+            "známá %d | přeskočená %d | oficiální kontakty přidány %d / aktualizovány %d"
             % (name, "hotovo" if failures == 0 else "částečně", pages, failures,
                counts["numbers"], counts["added"], counts["updated"], counts["known"],
-               counts["skipped"] + counts["locked"], counts["whitelist"], counts["official_removed"]),
+               counts["skipped"] + counts["locked"], counts["official_added"],
+               counts["official_updated"]),
             flush=True,
         )
     except Exception as exc:
