@@ -176,7 +176,7 @@ class ProfileSource(Source):
               (self.name, checked, classified, checked - classified, len(queue)), flush=True)
 
     def recheck_stale(self, numbers, max_items=None):
-        """Společná opětovná kontrola starých profilů."""
+        """Společná opětovná kontrola starých profilů; každý pokus předá runneru."""
         checked = 0
         for raw_number in numbers:
             number = normalize(raw_number)
@@ -186,10 +186,10 @@ class ProfileSource(Source):
                 break
             detail_html = self._get_detail(number)
             checked += 1
-            if detail_html:
-                record = self.parse_detail(detail_html, number)
-                if record is not None:
-                    yield record
+            record = self.parse_detail(detail_html, number) if detail_html else None
+            # I nedostupný profil nebo profil bez použitelného hodnocení musí být
+            # vidět ve společném výpisu; unknown se nesmí použít jako nový záznam.
+            yield record if record is not None else Rec(number, "unknown")
 
 
 def strip_html(s):
