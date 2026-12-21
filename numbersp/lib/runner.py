@@ -33,11 +33,11 @@ def make_http(cfg, name, delay=None):
     )
 
 
-def load_source(name, cfg, http):
+def load_source(name, cfg, http, con=None):
     if name not in cfg or name == "global":
         raise ValueError("Zdroj '%s' není v sources.toml" % name)
     module = importlib.import_module("source." + name)
-    return module.Source(cfg[name], http, db.State())
+    return module.Source(cfg[name], http, db.State(con, name))
 
 
 def phase(name):
@@ -45,7 +45,7 @@ def phase(name):
 
 
 def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("url", "stare", "sber")):
-    source = load_source(name, cfg, http or make_http(cfg, name))
+    source = load_source(name, cfg, http or make_http(cfg, name), con)
     counts, blocked = Counter(), False
     note = ""
     if ("url" in phases):
@@ -203,7 +203,7 @@ def dump_source(con, cfg, name, max_items=None):
         return body
 
     http.get = capture
-    source = load_source(name, cfg, http)
+    source = load_source(name, cfg, http, con)
     count = 0
     try:
         for rec in source.run(max_items or 15):
