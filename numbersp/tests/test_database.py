@@ -134,7 +134,7 @@ class DatabaseTests(unittest.TestCase):
         row = self.con.execute(
             """SELECT last_reported FROM observations
                JOIN sources ON sources.id=observations.source_id
-               WHERE sources.name='Policie ČR'"""
+               WHERE sources.name='policie'"""
         ).fetchone()
         self.assertIsNone(row["last_reported"])
 
