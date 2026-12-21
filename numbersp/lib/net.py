@@ -56,12 +56,20 @@ class Http:
                 return text
             except urllib.error.HTTPError as e:
                 self._last = time.time()
-                if e.code in (403, 429, 503):
+                if e.code in (403, 429):
                     raise Blocked("HTTP %s: %s" % (e.code, url))
                 last_err = e
-                if e.code >= 500 and attempt < self.retries:
-                    time.sleep(3 * (attempt + 1))
+                # 503 je dočasná nedostupnost serveru, ne trvalá blokace.
+                if (e.code == 503 or e.code >= 500) and attempt < self.retries:
+                    retry_after = e.headers.get("Retry-After") if e.headers else None
+                    try:
+                        wait = min(60, max(1, int(retry_after))) if retry_after else 5 * (attempt + 1)
+                    except (TypeError, ValueError):
+                        wait = 5 * (attempt + 1)
+                    time.sleep(wait)
                     continue
+                if e.code == 503:
+                    raise Blocked("HTTP 503 po opakovaných pokusech: " + url)
                 raise
             except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
                 self._last = time.time()
