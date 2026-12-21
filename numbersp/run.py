@@ -121,7 +121,7 @@ def choose_bank(cfg):
         print("Nejsou nastavené žádné aktivní banky.")
         return None
 
-    print("\\nNUMBERSP — výběr banky")
+    print("\nNUMBERSP — výběr banky")
     print("  0. Zpět / ukončit")
     print("  A. Všechny banky")
     for index, key in enumerate(banks, 1):
@@ -129,9 +129,9 @@ def choose_bank(cfg):
 
     while True:
         try:
-            choice = input("\\nVyber banku (číslo, A = všechny): ").strip().lower()
+            choice = input("\nVyber banku (číslo, A = všechny): ").strip().lower()
         except (EOFError, KeyboardInterrupt):
-            print("\\nVýběr zrušen.")
+            print("\nVýběr zrušen.")
             return None
         if choice in {"0", "q", "konec"}:
             return None
