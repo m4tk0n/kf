@@ -61,7 +61,11 @@ def run_institutions(con, cfg, groups, full=False, max_items=None):
 
     if "policie" in selected:
         from source.policie import run_police
-        run_police(con, cfg, full=full, max_items=max_items)
+        try:
+            run_police(con, cfg, full=full, max_items=max_items)
+        except Exception as exc:
+            # Selhání webového archivu nesmí zastavit RSS ani další instituce.
+            print("Policie ČR web: CHYBA %s: %s" % (type(exc).__name__, exc), flush=True)
         _run_police_rss(con, cfg, max_items=max_items)
 
     if "banky" in selected:
