@@ -6,7 +6,7 @@ user_agent = "NUMBERSP/1.0 (+local research)"
 
 [kdovolal]
 name = "kdovolal.cz"
-enabled = false
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 2
@@ -22,7 +22,7 @@ api_contact = ""
 
 [kdomivolal]
 name = "kdomivolal.cz"
-enabled = false
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 2
@@ -38,7 +38,7 @@ api_contact = ""
 
 [telefonnidatabaze]
 name = "telefonnidatabaze.cz"
-enabled = false
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 24
@@ -54,7 +54,7 @@ api_contact = ""
 
 [muzutozvednout]
 name = "muzutozvednout.cz"
-enabled = false
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 24
@@ -70,7 +70,7 @@ api_contact = ""
 
 [vyhledatcislo]
 name = "vyhledatcislo.cz"
-enabled = false
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 24
@@ -102,7 +102,7 @@ api_contact = ""
 
 [zmeskane]
 name = "zmeskane.cz"
-enabled = false
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 24
@@ -117,7 +117,7 @@ api_contact = ""
 
 [neznamicislo]
 name = "neznamicislo.cz"
-enabled = false
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 24
@@ -133,7 +133,7 @@ api_contact = ""
 
 [policie]
 name = "Policie ČR"
-enabled = false
+enabled = true
 weight = 10
 half_life = 120
 lock_days = 30
@@ -165,7 +165,7 @@ item_keywords = "podvod|vishing|smishing|falešn|spoof|phishing|telefon|číslo"
 
 [coi]
 name = "ČOI"
-enabled = false
+enabled = true
 weight = 10
 half_life = 120
 lock_days = 30
@@ -315,7 +315,7 @@ rss_urls = []
 
 [operatori]
 name = "Operátoři"
-enabled = false
+enabled = true
 weight = 10
 half_life = 120
 lock_days = 30
@@ -327,7 +327,7 @@ urls = []
 
 [github_lists]
 name = "GitHub veřejné seznamy"
-enabled = false
+enabled = true
 weight = 2
 half_life = 180
 interval_hours = 168
@@ -339,7 +339,7 @@ urls = []
 # Zdroj je registrován, ale zůstává vypnutý do získání výslovného API přístupu.
 [nevolejte]
 name = "nevolejte.cz"
-enabled = false
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 24
