@@ -366,6 +366,32 @@ def add(con, cfg, source, rec, now=None):
     return status
 
 
+
+def add_logged(con, cfg, source, rec):
+    """Zapíše hlášení a vypíše pouze nové číslo nebo změnu výsledné kategorie."""
+    e164 = normalize(rec.number)
+    if not e164:
+        return "invalid"
+
+    before = con.execute(
+        """SELECT v.code FROM numbers n
+           JOIN verdicts v ON v.id=n.verdict_id WHERE n.e164=?""",
+        (e164,),
+    ).fetchone()
+    status = add(con, cfg, source, rec)
+    after = con.execute(
+        """SELECT v.code FROM numbers n
+           JOIN verdicts v ON v.id=n.verdict_id WHERE n.e164=?""",
+        (e164,),
+    ).fetchone()
+
+    if status == "added" and after is not None:
+        print("+ NOVÉ %s %s" % (e164, after["code"]), flush=True)
+    elif before is not None and after is not None and before["code"] != after["code"]:
+        print("- AKT. %s %s -> %s" % (e164, before["code"], after["code"]), flush=True)
+    return status
+
+
 def load_whitelist(con, path):
     """Načte řádky: číslo | název instituce | poznámka."""
     if not os.path.exists(path):
