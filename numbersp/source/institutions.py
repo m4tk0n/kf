@@ -43,16 +43,15 @@ def _run_bank(con, cfg, key, max_items=None, force=False):
             counts[db.add_logged(con, cfg, key, rec)] += 1
             con.commit()
         # Oficiální kontakty se zapisují až po dokončení parsování stránek.
-        for number, page_url in source.official_contacts:
-            result = db.add_official_contact(
-                con, number, name,
-                note="Automaticky nalezeno na oficiální kontaktní stránce: " + page_url,
+        for number, page_url, context, contact_type in source.official_contacts:
+            result = db.record_official_contact(
+                con, number, name, page_url, context=context,
+                contact_type=contact_type,
             )
             counts["official_" + result] += 1
-            if result == "added":
-                print("+ NOVÉ %s safe | %s" % (format_number(number), name), flush=True)
-            elif result == "updated":
-                print("- AKTUALIZACE %s safe | %s" % (format_number(number), name), flush=True)
+            if result in {"added", "updated"}:
+                print("+ KONTAKT %s | %s | %s" %
+                      (format_number(number), name, contact_type), flush=True)
         pages = source.pages_scanned
         failures = len(source.errors)
         print("[4/5] Další stránky / kanály ... %d úspěšně, %d chyb" % (pages, failures), flush=True)
@@ -68,7 +67,7 @@ def _run_bank(con, cfg, key, max_items=None, force=False):
         print("[5/5] Ukládání výsledků ... OK", flush=True)
         print(
             "%s: %s | stránky %d | chyby %d | varovná čísla %d | nová %d | aktualizovaná %d | "
-            "známá %d | přeskočená %d | oficiální kontakty přidány %d / aktualizovány %d"
+            "známá %d | přeskočená %d | kontakty evidovány %d / aktualizovány %d"
             % (name, "hotovo" if failures == 0 else "částečně", pages, failures,
                counts["numbers"], counts["added"], counts["updated"], counts["known"],
                counts["skipped"] + counts["locked"], counts["official_added"],
