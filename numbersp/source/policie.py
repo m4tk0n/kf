@@ -239,7 +239,7 @@ def run_police(con, cfg, full=False, max_items=None):
                 counts["irrelevant"] += 1
                 continue
             for number, evidence in extract_attacker_numbers(content):
-                result = db.add(
+                result = db.add_logged(
                     con, cfg, "policie",
                     Rec(number, "scam", category=(title or label)[:60],
                         reported_at=published_at),
