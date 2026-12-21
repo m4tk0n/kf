@@ -8,6 +8,8 @@ import sqlite3
 import sys
 from pathlib import Path
 
+from lib.vocabulary import VERDICT_PRIORITY
+
 DEFAULT_DB = Path.home() / "numbersp" / "data" / "numbers.db"
 
 
@@ -173,6 +175,9 @@ def create_db(path: Path) -> int:
             con.execute("PRAGMA synchronous=FULL")
             con.execute("PRAGMA foreign_keys=ON")
             con.executescript(sql)
+            # Stejný centrální číselník jako při běžném připojení přes db.connect().
+            for code in VERDICT_PRIORITY:
+                con.execute("INSERT OR IGNORE INTO verdicts(code) VALUES(?)", (code,))
 
             con.commit()
             result = con.execute("PRAGMA integrity_check").fetchone()[0]
