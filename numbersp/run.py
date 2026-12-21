@@ -115,6 +115,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", nargs="?")
     parser.add_argument("--loop", action="store_true")
+    parser.add_argument("--institutions", nargs="+", choices=("policie", "banky", "ostatni", "all"), help="sběr oficiálních institucí")
+    parser.add_argument("--full", action="store_true", help="počáteční úplný průchod archivem institucí")
     parser.add_argument("--dump", action="store_true")
     parser.add_argument("--init", action="store_true")
     parser.add_argument("--stats", action="store_true")
@@ -127,12 +129,23 @@ def main():
 
     with open(args.config, "rb") as f:
         cfg = tomllib.load(f)
+    if args.institutions and args.source:
+        parser.error("--institutions nelze kombinovat s názvem běžného zdroje")
+    if args.full and not args.institutions:
+        parser.error("--full lze použít pouze s --institutions")
+
     if args.list:
         print(" ".join(k for k, v in cfg.items() if k != "global" and v.get("enabled", True)))
         return
 
     path = args.db or os.environ.get("NUMBERSP_DB") or cfg["global"]["db"]
     con = db.connect(path)
+
+    if args.institutions:
+        from source.institutions import run_institutions
+        groups = ("policie", "banky", "ostatni") if "all" in args.institutions else args.institutions
+        run_institutions(con, cfg, groups, full=args.full, max_items=args.max)
+        return
 
     if args.init:
         count = db.load_whitelist(con, os.path.join(BASE, "config", "whitelist.txt"))
