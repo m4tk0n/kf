@@ -81,6 +81,14 @@ TEXT_PATTERNS = (
     (r"spam|telefonní teror|obtěžuj|vyrušov|ping call", "spam"),
     (r"v pořádku|neškodn|legit|důvěryhodn|kamarád|rodina|bezpečn", "safe"),
 )
+SCAM_RE = re.compile(TEXT_PATTERNS[0][0], re.I)
+DEBT_RE = re.compile(TEXT_PATTERNS[1][0], re.I)
+SURVEY_RE = re.compile(TEXT_PATTERNS[2][0], re.I)
+ROBOCALL_RE = re.compile(TEXT_PATTERNS[3][0], re.I)
+TELEMARKETING_RE = re.compile(TEXT_PATTERNS[4][0], re.I)
+SPAM_RE = re.compile(TEXT_PATTERNS[5][0], re.I)
+OK_RE = re.compile(TEXT_PATTERNS[6][0], re.I)
+
 _COMPILED_TEXT = tuple((re.compile(pattern, re.I), verdict) for pattern, verdict in TEXT_PATTERNS)
 
 
