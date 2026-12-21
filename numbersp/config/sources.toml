@@ -22,7 +22,7 @@ api_contact = ""
 
 [kdomivolal]
 name = "kdomivolal.cz"
-enabled = false
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 2
@@ -32,9 +32,9 @@ page_url = "https://www.kdomivolal.cz/"
 max_pages = 1
 score_bad_min = 8
 score_higher_is_worse = true
-mode = "official_api_only"
+mode = "web"
 api_authorized = false
-api_contact = "kontakt provozovatele KdoMiVolal.cz"
+api_contact = ""
 
 [telefonnidatabaze]
 name = "telefonnidatabaze.cz"
@@ -54,7 +54,7 @@ api_contact = ""
 
 [muzutozvednout]
 name = "muzutozvednout.cz"
-enabled = false
+enabled = true
 weight = 3
 half_life = 365
 interval_hours = 24

@@ -1,0 +1,51 @@
+﻿   cd ~/storage/shared/numbersp
+
+informace o db
+   python3 service.py --infodb
+vycisteni db
+   python3 service.py --cleardb
+smazani/odstraneni db + createdb
+   python3 service.py --deletedb
+vytvoreni db
+   python3 service.py --createdb
+....
+vypis tabulky sources
+   python3 service.py --infodb --tab sources
+
+... 
+Všechny instituce včetně jejich RSS
+   python3 run.py --institutions
+Policii ČR včetně RSS Policie
+   python3 run.py --policie
+Pro úplný průchod archivem:
+   python3 run.py --policie --full
+Banky včetně jejich RSS
+   python3 run.py --banky
+
+   Zobrazí nabídku:
+     A. Všechny banky
+     i. informace
+     1. Česká spořitelna
+     2. ČSOB
+     3. Komerční banka
+     4.. Air Bank
+     5.. MONETA Money Bank
+     6. Fio banka
+     7. Raiffeisenbank
+     8. mBank
+     9. UniCredit Bank
+    10. Zpět
+   python run.py --banky --full
+
+   python3 run.py --banky csas
+   python3 run.py --banky csob
+   python3 run.py --banky fio
+   python3 run.py --banky csas
+   python3 run.py --banky csob
+   python3 run.py --banky fio
+…....
+automaticke otevirani v pracovnim adresari
+
+  mkdir -p ~/.termux
+echo 'cd ~/storage/shared/numbersp' >> ~/.bashrc
+
