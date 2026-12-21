@@ -56,21 +56,32 @@ Všechny zdroje NUMBERSP podléhají stejným pravidlům. Samostatné soubory v
 HTML/API, stránkování a způsobu vyhledání záznamů. Parser nesmí zavádět vlastní
 pravidla ukládání, normalizace, aktualizací ani vyhodnocení.
 
-Společná pravidla:
+Společná pravidla a jejich jediné umístění:
 
-- každý parser vrací záznamy ve společném formátu `Rec`;
-- normalizace telefonních čísel, kontrola duplicit, zápis, časové údaje,
-  vážení zdrojů a přepočet výsledného verdiktu probíhají společnou vrstvou;
-- všechny zdroje používají stejný číselník verdiktů:
+- `lib/vocabulary.py` je jediný zdroj pravdy pro verdikty, aliasy, priority,
+  slovníky názvosloví jednotlivých webů, textovou klasifikaci a další společné
+  štítky. Slovníky se nesmějí kopírovat do parserů, konfigurace ani databázového
+  schématu.
+- `lib/normalize.py` zajišťuje jedinou normalizaci a validaci telefonních čísel.
+- `lib/base.py` definuje společný datový formát `Rec` a rozhraní parserů.
+- `lib/runner.py` a `db/database.py` zajišťují společné zpracování, pravidla
+  nových a existujících čísel, ukládání, aktualizace a výsledné vyhodnocení.
+- každý parser vrací strukturované záznamy ve formátu `Rec`; může obsahovat
+  pouze načítání konkrétního webu, jeho HTML/API strukturu, stránkování a
+  extrakci zdrojových polí. Původní štítek předává centrálnímu slovníku.
+- parser nesmí definovat vlastní převodní tabulku, verdikt, prioritu,
+  normalizaci, validaci ani ukládání do databáze. Parsery do databáze přímo
+  nezapisují.
+- všechny zdroje používají jediný číselník:
   `scam`, `spam`, `safe`, `telemarketing`, `debt_collection`,
-  `survey`, `robocall`, `unknown`;
-- `unknown` nesmí založit nové číslo; může doplnit evidenci již známého čísla;
-- zdrojový parser pouze překládá konkrétní označení webu do společných kódů;
+  `survey`, `robocall`, `unknown`.
+- `unknown` nesmí založit nové číslo; může doplnit evidenci již známého čísla.
 - komentáře uživatelů se nestahují ani neukládají; telefonní operátoři se
   nesbírají. Ukládají se pouze povolené strukturované údaje potřebné pro evidenci.
 
-Změna společného pravidla se provádí v centrální vrstvě a platí pro všechny
-zdroje. Úprava jednoho parseru smí řešit pouze odlišnost konkrétního webu.
+Změna společného pravidla se provádí pouze v centrální vrstvě a automaticky
+platí pro všechny zdroje. Úprava parseru smí řešit výhradně technickou odlišnost
+konkrétního webu. Testy kontrolují, že parsery znovu nezavádějí vlastní slovníky.
 
 ## Struktura projektu
 
