@@ -4,6 +4,11 @@ logs = ""
 official_weight = 10
 user_agent = "NUMBERSP/1.0 (+local research)"
 
+[authorization]
+# Jediné centrální místo pro přístupová omezení zdrojů.
+required_sources = []
+authorized_sources = []
+
 [kdovolal]
 name = "kdovolal.cz"
 enabled = true
@@ -16,8 +21,6 @@ page_url = "https://www.kdovolal.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
-consent_required = true
-api_authorized = false
 api_contact = ""
 
 [kdomivolal]
@@ -32,8 +35,6 @@ page_url = "https://www.kdomivolal.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
-consent_required = true
-api_authorized = false
 api_contact = ""
 
 [telefonnidatabaze]
@@ -48,8 +49,6 @@ page_url = "https://www.telefonnidatabaze.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
-consent_required = true
-api_authorized = false
 api_contact = ""
 
 [muzutozvednout]
@@ -64,8 +63,6 @@ page_url = "https://www.muzutozvednout.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
-consent_required = true
-api_authorized = false
 api_contact = ""
 
 [vyhledatcislo]
@@ -80,8 +77,6 @@ page_url = "https://www.vyhledatcislo.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
-consent_required = true
-api_authorized = false
 api_contact = ""
 
 [tellows]
@@ -97,7 +92,6 @@ stats_url = "https://www.tellows.cz/stats"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
-api_authorized = false
 api_contact = ""
 
 [zmeskane]
@@ -112,7 +106,6 @@ page_url = "https://www.zmeskane.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
-api_authorized = false
 api_contact = ""
 
 [neznamicislo]
@@ -127,8 +120,6 @@ page_url = "https://www.neznamicislo.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
-consent_required = true
-api_authorized = false
 api_contact = ""
 
 [policie]
@@ -349,6 +340,4 @@ page_url = ""
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "official_api_only"
-consent_required = true
-api_authorized = false
 api_contact = "api@nevolejte.cz"
