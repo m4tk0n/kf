@@ -183,6 +183,25 @@ Následné aktualizační kontroly:
 
     python run.py --institutions policie
 
-Skupiny CLI jsou připravené také pro `banky`, `ostatni` a `all`. Konkrétní
-adresy bankovních a dalších institucionálních zdrojů se přidají až po ověření
-jejich oficiálních archivů a RSS/API.
+### Banky
+
+Samostatný sběr bezpečnostních upozornění českých bank:
+
+    python run.py --banky
+
+První kontrola všech nastavených bank bez čekání na interval:
+
+    python run.py --banky --full
+
+Připravené zdroje: Česká spořitelna, ČSOB, Komerční banka, Air Bank,
+MONETA Money Bank, Fio banka, Raiffeisenbank, mBank a UniCredit Bank.
+Každá banka má vlastní interval (výchozí 24 hodin) a vlastní stav poslední
+úspěšné kontroly v `institution_state`.
+
+Parser kontroluje oficiální bezpečnostní stránky a případné RSS/Atom kanály.
+RSS odkazy zveřejněné přímo na stránce banky vyhledává automaticky; další
+ověřené kanály lze přidat do `rss_urls` u konkrétní banky v
+`config/sources.toml`. Číslo se uloží pouze tehdy, když text výslovně
+spojuje telefonní číslo s podvodným voláním nebo pachatelem. Běžné kontaktní
+linky bank se neukládají jako podvodná čísla. Celé články ani komentáře se
+do databáze nekopírují.
