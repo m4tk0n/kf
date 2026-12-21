@@ -92,6 +92,52 @@ class DatabaseTests(unittest.TestCase):
         }
         self.assertEqual(saved, set(supported))
 
+    def test_missing_source_date_is_stored_as_null(self):
+        number = "+420777123456"
+        self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam"), 2000), "added")
+        row = self.con.execute(
+            """SELECT first_reported,last_reported FROM observations
+               JOIN numbers ON numbers.id=observations.number_id WHERE e164=?""",
+            (number,),
+        ).fetchone()
+        self.assertIsNone(row["first_reported"])
+        self.assertIsNone(row["last_reported"])
+
+    def test_missing_date_does_not_replace_known_source_date(self):
+        number = "+420777123456"
+        db.add(self.con, CFG, "kdovolal", rec(number, "spam", 1000), 2000)
+        db.add(self.con, CFG, "kdovolal", rec(number, "spam"), 3000)
+        row = self.con.execute(
+            """SELECT first_reported,last_reported FROM observations
+               JOIN numbers ON numbers.id=observations.number_id WHERE e164=?""",
+            (number,),
+        ).fetchone()
+        self.assertEqual(row["first_reported"], 1000)
+        self.assertEqual(row["last_reported"], 1000)
+
+    def test_known_date_fills_previously_unknown_observation_date(self):
+        number = "+420777123456"
+        db.add(self.con, CFG, "kdovolal", rec(number, "spam"), 2000)
+        db.add(self.con, CFG, "kdovolal", rec(number, "spam", 1500), 3000)
+        row = self.con.execute(
+            """SELECT first_reported,last_reported FROM observations
+               JOIN numbers ON numbers.id=observations.number_id WHERE e164=?""",
+            (number,),
+        ).fetchone()
+        self.assertEqual(row["first_reported"], 1500)
+        self.assertEqual(row["last_reported"], 1500)
+
+    def test_unknown_official_date_does_not_create_a_temporary_lock(self):
+        number = "+420777123456"
+        self.assertEqual(db.add(self.con, CFG, "policie", rec(number, "scam"), 2000), "added")
+        self.assertEqual(db.add(self.con, CFG, "kdovolal", rec(number, "spam", 2100), 2100), "updated")
+        row = self.con.execute(
+            """SELECT last_reported FROM observations
+               JOIN sources ON sources.id=observations.source_id
+               WHERE sources.name='Policie ČR'"""
+        ).fetchone()
+        self.assertIsNone(row["last_reported"])
+
     def test_sources_table_has_only_id_and_name(self):
         columns = [r[1] for r in self.con.execute("PRAGMA table_info(sources)")]
         self.assertEqual(columns, ["id", "name"])
