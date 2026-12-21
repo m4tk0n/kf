@@ -50,11 +50,19 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
     counts, blocked = Counter(), False
     note = ""
     if ("url" in phases):
-        phase("kontrola url posledních")
         try:
+            # U profilových zdrojů nejprve načteme počet odkazů; seed_numbers()
+            # si výsledek uloží do cache a source.run() jej znovu nestahuje.
+            seed_loader = getattr(source, "seed_numbers", None)
+            if callable(seed_loader):
+                latest_count = len(seed_loader())
+                phase("kontrola url posledních] %d záznamu" % latest_count)
+            else:
+                phase("kontrola url posledních")
             # Každé číslo vyhodnotíme a uložíme hned při kontrole seznamu.
             # Výpis -kontr tedy není jen informativní: následuje okamžitý zápis
             # nové nebo změněné evidence do DB.
+            line_number = 0
             for rec in source.run(max_items):
                 e164 = db.normalize(rec.number)
                 if not e164:
@@ -90,9 +98,9 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                     result = db.add_logged(con, cfg, name, rec, detail=detail)
                     counts[result] += 1
                     action_taken = action_taken or result in {"added", "updated"}
-                if not action_taken:
-                    print("-kontr %s %s" % (db.format_number(e164), kind),
-                          flush=True)
+                line_number += 1
+                print("%d. -kontr %s %s" %
+                      (line_number, db.format_number(e164), kind), flush=True)
                 counts["checked"] += 1
                 con.commit()
 
