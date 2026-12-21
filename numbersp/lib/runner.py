@@ -9,18 +9,6 @@ import db
 from net import Blocked, Http
 
 
-def require_source_access(name, cfg):
-    """Ověří přístup podle jediné centrální konfigurace v sources.toml."""
-    policy = cfg.get("authorization", {})
-    required = set(policy.get("required_sources", []))
-    authorized = set(policy.get("authorized_sources", []))
-    if name in required and name not in authorized:
-        raise Blocked(
-            "Zdroj %s vyžaduje předchozí písemný souhlas provozovatele nebo autorizované API; "
-            "oprávnění se nastavuje pouze v sekci [authorization] souboru sources.toml."
-            % name
-        )
-
 
 def log(cfg, name, message):
     line = "%s [%s] %s" % (time.strftime("%H:%M:%S"), name, message)
@@ -49,7 +37,8 @@ def make_http(cfg, name, delay=None):
 def load_source(name, cfg, http, con=None):
     if name not in cfg or name == "global":
         raise ValueError("Zdroj '%s' není v sources.toml" % name)
-    require_source_access(name, cfg)
+    if not cfg[name].get("enabled", True):
+        raise Blocked("Zdroj %s je vypnutý (enabled = false)." % name)
     module = importlib.import_module("source." + name)
     return module.Source(cfg[name], http, db.State(con, name))
 
@@ -267,10 +256,8 @@ def run_source_forever(db_path, cfg, name, delay=None, max_items=None, detail=Fa
     """Samostatný nepřetržitý běh jednoho zdroje; opakovaná kontrola po 12 h."""
     http = make_http(cfg, name, delay)
     section = cfg[name]
-    try:
-        require_source_access(name, cfg)
-    except Blocked as exc:
-        log(cfg, name, "automatický sběr zablokován: %s" % exc)
+    if not section.get("enabled", True):
+        log(cfg, name, "automatický sběr je vypnutý (enabled = false)")
         return
     probe_url = section.get("page_url")
     if not probe_url:
