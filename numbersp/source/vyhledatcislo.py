@@ -74,7 +74,6 @@ class Source(ProfileSource):
         return found
 
     def seed_numbers(self):
-        self._require_authorized()
         return self._listing_numbers(self.http.get(self.cfg["page_url"]))
 
     def detail_url(self, number):
