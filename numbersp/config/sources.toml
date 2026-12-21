@@ -221,9 +221,8 @@ interval_hours = 24
 delay = 4.0
 jitter = 2.0
 urls = [
-  "https://www.moneta.cz/bezpecnost",
-  "https://www.moneta.cz/bezpecnost/phishing-a-smishing",
   "https://www.moneta.cz/bezpecnost/moje-bezpecnost",
+  "https://www.moneta.cz/bezpecnost/bezpecnostni-desatero",
   "https://www.moneta.cz/blog/podvodne-e-maily-jmenem-nasi-banky"
 ]
 rss_urls = []
@@ -281,6 +280,8 @@ delay = 4.0
 jitter = 2.0
 urls = ["https://www.unicreditbank.cz/cs/obcane/digital/bezpecnost.html"]
 rss_urls = []
+# Ověřená oficiální infolinka; nikdy ji neklasifikovat jako podvodné číslo.
+official_numbers = ["+420221210031", "+420221210014", "+420221210011", "+420588288491"]
 
 [operatori]
 name = "Operátoři"
