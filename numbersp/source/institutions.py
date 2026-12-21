@@ -155,7 +155,7 @@ ATTACK_NUMBER_CONTEXT = re.compile(
 )
 OFFICIAL_NUMBER_CONTEXT = re.compile(
     r"kontaktujte|zavolejte|volejte|tísňová linka|linka 158|ústředna|"
-    r"telefon:\\s|tel\\.\\s",
+    r"telefon:\s|tel\.\s",
     re.I,
 )
 
