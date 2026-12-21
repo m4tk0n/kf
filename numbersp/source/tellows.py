@@ -65,10 +65,9 @@ def parse_detail(html_text, number):
 
     start = re.search(r"Typy hovorů\s*:?", plain, re.I)
     end = re.search(r"Jméno volajícího\s*:?", plain, re.I)
-    if start and end and end.start() > start.end():
-        section = plain[start.end():end.start()]
-    else:
-        section = plain
+    if not start or not end or end.start() <= start.end():
+        return None
+    section = plain[start.end():end.start()]
 
     label_counts = Counter()
     verdict_counts = Counter()
