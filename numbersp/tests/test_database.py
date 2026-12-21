@@ -28,7 +28,7 @@ class DatabaseTests(unittest.TestCase):
         self.con.close()
         self.tmp.cleanup()
 
-    def test_exactly_six_tables(self):
+    def test_exactly_seven_tables(self):
         names = {r[0] for r in self.con.execute(
             "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'"
         )}
