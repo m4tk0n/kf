@@ -116,7 +116,10 @@ class ProfileSource(Source):
                 classified += 1
                 yield record
             else:
-                print("~kontr %s bez hodnocení" % number, flush=True)
+                # I profil bez použitelného hodnocení je kontrolovaný výsledek.
+                # Neutrální záznam slouží pouze společnému runneru pro počítání;
+                # runner jej nesmí uložit jako nové číslo do databáze.
+                yield Rec(number, "unknown")
         self.last_run_stats = {"checked": checked, "classified": classified}
 
     def collect(self, max_items=None):
