@@ -18,7 +18,7 @@ CONTACT_LINK = re.compile(
     re.I,
 )
 CONTACT_CONTEXT = re.compile(
-    r"telefon|tel\\.?|infolink|klientsk|zákaznick|zakaznick|"
+    r"telefon|tel\.?|infolink|klientsk|zákaznick|zakaznick|"
     r"call.?cent|ústředn|ústredn|kontaktujte|zavolejte|"
     r"jsme vám k dispozici|jsme vam k dispozici",
     re.I,
