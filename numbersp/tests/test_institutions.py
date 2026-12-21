@@ -32,6 +32,34 @@ class InstitutionParserTests(unittest.TestCase):
         value = parse_date("Publikováno: 15. června 2026")
         self.assertEqual(value, int(datetime(2026, 6, 15).timestamp()))
 
+    def test_extracts_phone_from_official_contact_page(self):
+        from source.banky import _contact_numbers
+        html = """
+        <html><body><h1>Kontakt</h1>
+        <p>Klientská linka: +420 221 210 031</p>
+        <p>Provozní doba: Po-Pá 8:00–18:00</p></body></html>
+        """
+        self.assertEqual(
+            _contact_numbers(html, "https://www.examplebank.cz/kontakt"),
+            ["+420221210031"],
+        )
+
+    def test_extracts_phone_from_contact_context_on_other_page(self):
+        from source.banky import _contact_numbers
+        html = "<p>Zavolejte nám na telefon +420 221 210 031.</p>"
+        self.assertEqual(
+            _contact_numbers(html, "https://www.examplebank.cz/sluzby"),
+            ["+420221210031"],
+        )
+
+    def test_does_not_save_number_mentioned_as_fraudster_number(self):
+        from source.banky import _contact_numbers
+        html = "<p>Podvodník volal z čísla +420 777 123 456.</p>"
+        self.assertEqual(
+            _contact_numbers(html, "https://www.examplebank.cz/kontakt"),
+            [],
+        )
+
     def test_extracts_only_explicit_attacker_number_context(self):
         text = "Podvodník volal z telefonního čísla +420 777 123 456 a vydával se za bankéře."
         self.assertEqual(
