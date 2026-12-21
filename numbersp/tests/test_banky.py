@@ -81,7 +81,12 @@ class BankSourceTests(unittest.TestCase):
             FakeHttp(pages), None,
         )
         self.assertEqual(list(source.run()), [])
-        self.assertEqual(source.official_contacts, [("+420221210031", contact)])
+        self.assertEqual(len(source.official_contacts), 1)
+        number, source_url, context, contact_type = source.official_contacts[0]
+        self.assertEqual(number, "+420221210031")
+        self.assertEqual(source_url, contact)
+        self.assertIn("Klientská linka", context)
+        self.assertEqual(contact_type, "official_inbound")
 
     def test_does_not_collect_fraudster_number_as_official_contact(self):
         root = "https://bank.example/"
