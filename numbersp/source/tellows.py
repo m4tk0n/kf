@@ -1,14 +1,12 @@
 """Parser tellows.cz – pouze strukturovaná data, bez textů komentářů."""
 import html
-import json
 import re
-import urllib.error
-from collections import Counter, deque
-from datetime import datetime, timedelta
+from collections import Counter
+from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
-from base import Rec, ListingSource, strip_html
+from base import Rec, ProfileSource, strip_html
 from normalize import normalize
 from vocabulary import classify_source_counts, extract_source_label_counts
 
@@ -103,7 +101,7 @@ def parse_detail(html_text, number):
     )
 
 
-class Source(ListingSource):
+class Source(ProfileSource):
     name = "tellows"
 
     def _listing_numbers(self, page):
@@ -115,14 +113,7 @@ class Source(ListingSource):
                 found.append(number)
         return found
 
-    def _detail_url(self, number):
-        base = self.cfg["page_url"].rstrip("/") + "/"
-        digits = normalize(number).lstrip("+")
-        if digits.startswith("420") and len(digits) == 12:
-            digits = digits[3:]
-        return urljoin(base, "num/" + digits)
-
-    def _seed_numbers(self):
+    def seed_numbers(self):
         """Čísla z posledních příspěvků i žebříčku nejhledanějších čísel."""
         found, seen = [], set()
         urls = [self.cfg["page_url"]]
@@ -138,96 +129,15 @@ class Source(ListingSource):
         self.last_seed_count = len(found)
         return found
 
-    def _get_detail(self, number):
-        try:
-            return self.http.get(self._detail_url(number))
-        except urllib.error.HTTPError as exc:
-            if exc.code == 404:
-                return None
-            raise
+    def detail_url(self, number):
+        base = self.cfg["page_url"].rstrip("/") + "/"
+        digits = normalize(number).lstrip("+")
+        if digits.startswith("420") and len(digits) == 12:
+            digits = digits[3:]
+        return urljoin(base, "num/" + digits)
 
-    def parse_page(self, html_text):
-        return []
+    def parse_detail(self, html_text, number):
+        return parse_detail(html_text, number)
 
-    def run(self, max_items=None):
-        numbers = self._seed_numbers()
-        checked = classified = 0
-        for number in numbers:
-            if max_items is not None and checked >= max_items:
-                break
-            detail_html = self._get_detail(number)
-            checked += 1
-            record = parse_detail(detail_html, number) if detail_html else None
-            if record is not None:
-                classified += 1
-                yield record
-            else:
-                print("-Tellows URL bez použitelného hodnocení: %s" % number, flush=True)
-        self.last_run_stats = {"checked": checked, "classified": classified}
-
-    def collect(self, max_items=None):
-        fresh = self._seed_numbers()
-        try:
-            queue_data = json.loads(self.state.get("tellows_queue", "[]"))
-            visited_data = json.loads(self.state.get("tellows_visited", "[]"))
-        except (TypeError, ValueError, AttributeError):
-            queue_data, visited_data = [], []
-
-        queue, queued = deque(), set()
-        visited = set(visited_data if isinstance(visited_data, list) else [])
-        for number in queue_data if isinstance(queue_data, list) else []:
-            if number not in visited and number not in queued:
-                queue.append(number)
-                queued.add(number)
-        for number in fresh:
-            if number not in visited and number not in queued:
-                queue.append(number)
-                queued.add(number)
-
-        checked = classified = 0
-        while queue and (max_items is None or checked < max_items):
-            number = queue.popleft()
-            queued.discard(number)
-            if number in visited:
-                continue
-            detail_html = self._get_detail(number)
-            checked += 1
-            visited.add(number)
-            if detail_html:
-                record = parse_detail(detail_html, number)
-                if record is not None:
-                    classified += 1
-                    yield record
-                else:
-                    print("-Tellows bez použitelného hodnocení: %s" % number, flush=True)
-                for related in self._listing_numbers(detail_html):
-                    if related not in visited and related not in queued:
-                        queue.append(related)
-                        queued.add(related)
-            else:
-                print("-Tellows profil nedostupný: %s" % number, flush=True)
-            if self.state is not None:
-                self.state.set("tellows_queue", json.dumps(list(queue), ensure_ascii=False))
-                self.state.set("tellows_visited", json.dumps(sorted(visited), ensure_ascii=False))
-
-        if self.state is not None:
-            self.state.set("tellows_queue", json.dumps(list(queue), ensure_ascii=False))
-            self.state.set("tellows_visited", json.dumps(sorted(visited), ensure_ascii=False))
-        self.last_run_stats = {"checked": checked, "classified": classified, "queued": len(queue)}
-        print("-Tellows: otevřeno nových detailů %d, jednoznačně klasifikováno %d, bez použitelného hodnocení %d; ve frontě čeká %d dalších profilů" %
-              (checked, classified, checked - classified, len(queue)), flush=True)
-
-    def recheck_stale(self, numbers, max_items=None):
-        checked = 0
-        for number in numbers:
-            if max_items is not None and checked >= max_items:
-                break
-            e164 = normalize(number)
-            if not e164:
-                continue
-            detail_html = self._get_detail(e164)
-            checked += 1
-            if detail_html:
-                record = parse_detail(detail_html, e164)
-                if record is not None:
-                    yield record
+    def related_numbers(self, html_text):
+        return self._listing_numbers(html_text)
