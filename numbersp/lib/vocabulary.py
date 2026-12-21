@@ -1,0 +1,151 @@
+"""Jediný centrální slovník a klasifikační pravidla NUMBERSP.
+
+Parsery smějí předat pouze původní označení nebo text získaný ze zdroje.
+Převod na interní verdikty, aliasy a priorita se definují výhradně zde.
+"""
+import re
+import unicodedata
+
+VALID_VERDICTS = frozenset({
+    "scam", "spam", "safe", "telemarketing", "debt_collection",
+    "survey", "robocall", "unknown",
+})
+ALIASES = {"ano": "spam", "ok": "safe", "unclear": "unknown"}
+
+VERDICT_PRIORITY = {
+    "scam": 8,
+    "spam": 7,
+    "robocall": 6,
+    "telemarketing": 5,
+    "debt_collection": 4,
+    "survey": 3,
+    "safe": 2,
+    "unknown": 1,
+}
+
+# Slovníky názvosloví jednotlivých webů jsou zde, nikoli v jejich parserech.
+# Klíčem je normalizovaný popisek zdroje; hodnotou je interní verdikt.
+SOURCE_LABELS = {
+    "tellows": {
+        "finanční past": "scam",
+        "soutěž": "scam",
+        "nákladová past": "scam",
+        "podvod": "scam",
+        "sms spam": "spam",
+        "agresivní reklama": "telemarketing",
+        "telefonní teror": "spam",
+        "ping call": "spam",
+        "firma vymáhající dluhy": "debt_collection",
+        "výzkum veřejného mínění": "survey",
+        "horká linka prodejce": "telemarketing",
+        "automatizovaný hovor": "robocall",
+        "bezpečné číslo": "safe",
+        "legitimní číslo": "safe",
+    },
+    "kdovolal": {
+        "nebezpečné": "scam",
+        "obtěžující": "spam",
+        "neutrální": "unknown",
+        "bezpečné": "safe",
+        "užitečné": "safe",
+    },
+}
+
+# Výrazy pro volnější kategorie kdovolal.cz. I tyto výjimky jsou centrální.
+SOURCE_LABEL_PATTERNS = {
+    "kdovolal": (
+        (r"hlásí se jako|podvod|phishing", "scam"),
+        (r"vymáhání dluh|inkas", "debt_collection"),
+        (r"průzkum|výzkum|anket", "survey"),
+        (r"automatiz|robocall", "robocall"),
+        (r"marketing|reklam|prodejní", "telemarketing"),
+        (r"urážliv|spam", "spam"),
+        (r"bezpečné číslo", "safe"),
+    ),
+}
+
+# Centrální textová klasifikace používaná všemi zdroji.
+TEXT_PATTERNS = (
+    (r"podvod|scam|phishing|vishing|smishing|vylák|spoof|falešn|finanční past|nákladová past", "scam"),
+    (r"vymáhání dluh|inkasní agent|dluhov", "debt_collection"),
+    (r"průzkum|výzkum veřejného mínění|anket", "survey"),
+    (r"automatizovan|robocall|hlasový automat|automatický hovor", "robocall"),
+    (r"telemarket|agresivní reklama|reklam|nevyžádan|obchodn|nabídk|prodej|energi|pojišť|prodejní link", "telemarketing"),
+    (r"spam|telefonní teror|obtěžuj|vyrušov|ping call", "spam"),
+    (r"v pořádku|neškodn|legit|důvěryhodn|kamarád|rodina|bezpečn", "safe"),
+)
+_COMPILED_TEXT = tuple((re.compile(pattern, re.I), verdict) for pattern, verdict in TEXT_PATTERNS)
+
+
+def _key(value):
+    value = unicodedata.normalize("NFKC", str(value or "")).casefold()
+    return re.sub(r"\\s+", " ", value).strip(" .,:;|")
+
+
+def normalize_verdict(value):
+    key = _key(value)
+    key = ALIASES.get(key, key)
+    return key if key in VALID_VERDICTS else "unknown"
+
+
+def classify_source_label(source, label, score=None, context=None, cfg=None):
+    """Převede původní štítek zdroje na společný verdikt."""
+    cfg = cfg or {}
+    key = _key(label)
+    direct = SOURCE_LABELS.get(source, {}).get(key)
+    if direct:
+        return direct
+    for pattern, verdict in SOURCE_LABEL_PATTERNS.get(source, ()):
+        if re.search(pattern, key, re.I):
+            return verdict
+    return classify_text(context or label, score, cfg)
+
+
+def classify_source_counts(source, counts, score=None, context=None, cfg=None):
+    """Vyhodnotí počty štítků jedním společným algoritmem."""
+    totals = {}
+    for label, amount in counts.items():
+        verdict = classify_source_label(source, label, score, context, cfg)
+        if verdict == "unknown":
+            continue
+        totals[verdict] = totals.get(verdict, 0) + int(amount)
+    if not totals:
+        return "unknown"
+    return max(totals, key=lambda verdict: (totals[verdict], VERDICT_PRIORITY[verdict]))
+
+
+def aggregate_verdicts(verdicts):
+    """Většina hlasů; při shodě rozhoduje centrální priorita."""
+    totals = {}
+    for verdict in verdicts:
+        code = normalize_verdict(verdict)
+        if code != "unknown":
+            totals[code] = totals.get(code, 0) + 1
+    if not totals:
+        return "unknown"
+    return max(totals, key=lambda verdict: (totals[verdict], VERDICT_PRIORITY[verdict]))
+
+
+def classify_text(text, score=None, cfg=None):
+    """Společná klasifikace textu a skóre; bez důkazu vrací unknown."""
+    cfg = cfg or {}
+    bad_min = float(cfg.get("score_bad_min", 8))
+    higher_is_worse = bool(cfg.get("score_higher_is_worse", True))
+    if score is None:
+        bad = low = None
+    elif higher_is_worse:
+        bad, low = score >= bad_min, score <= 3
+    else:
+        bad, low = score <= 11 - bad_min, score >= 8
+
+    value = str(text or "")
+    for pattern, verdict in _COMPILED_TEXT:
+        if pattern.search(value):
+            if verdict in {"scam", "spam"} and bad is False:
+                continue
+            if verdict == "safe" and not low:
+                continue
+            return verdict
+    if bad:
+        return "spam"
+    return "unknown"
