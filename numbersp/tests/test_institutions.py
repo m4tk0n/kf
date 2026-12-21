@@ -6,6 +6,7 @@ from datetime import datetime
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(__file__)), "lib"))
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 from source.policie import parse_date, parse_page, _page_url, extract_attacker_numbers
+from source.rss_police import parse_feed, _attacker_numbers
 
 
 class InstitutionParserTests(unittest.TestCase):
@@ -41,6 +42,29 @@ class InstitutionParserTests(unittest.TestCase):
     def test_does_not_extract_official_contact_number(self):
         text = "V případě potíží kontaktujte Policii ČR na čísle +420 974 123 456."
         self.assertEqual(extract_attacker_numbers(text), [])
+
+    def test_parses_police_rss_item(self):
+        xml = """<?xml version="1.0"?>
+        <rss version="2.0"><channel><item>
+          <title>Policie varuje před podvodníkem</title>
+          <description>Podvodník volal z čísla +420 777 123 456.</description>
+          <pubDate>Mon, 15 Jun 2026 10:30:00 +0200</pubDate>
+        </item></channel></rss>"""
+        items = parse_feed(xml)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0][0], "Policie varuje před podvodníkem")
+        self.assertIsNotNone(items[0][2])
+        self.assertEqual(
+            _attacker_numbers(items[0][0] + " . " + items[0][1]),
+            ["+420777123456"],
+        )
+
+    def test_rss_does_not_extract_police_contact(self):
+        text = (
+            "Policie varuje před podvodem. V případě potíží kontaktujte "
+            "Policii ČR na telefon: +420 974 123 456."
+        )
+        self.assertEqual(_attacker_numbers(text), [])
 
     def test_archive_pagination_starts_at_page_one_after_root(self):
         url = _page_url("https://policie.gov.cz/kyberkriminalita/clanky", 1)
