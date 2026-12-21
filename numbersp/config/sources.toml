@@ -6,7 +6,7 @@ user_agent = "NUMBERSP/1.0 (+local research)"
 
 [kdovolal]
 name = "kdovolal.cz"
-enabled = true
+enabled = false
 weight = 3
 half_life = 365
 interval_hours = 2
@@ -16,12 +16,13 @@ page_url = "https://www.kdovolal.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
+consent_required = true
 api_authorized = false
 api_contact = ""
 
 [kdomivolal]
 name = "kdomivolal.cz"
-enabled = true
+enabled = false
 weight = 3
 half_life = 365
 interval_hours = 2
@@ -31,6 +32,7 @@ page_url = "https://www.kdomivolal.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
+consent_required = true
 api_authorized = false
 api_contact = ""
 
@@ -46,12 +48,13 @@ page_url = "https://www.telefonnidatabaze.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
+consent_required = true
 api_authorized = false
 api_contact = ""
 
 [muzutozvednout]
 name = "muzutozvednout.cz"
-enabled = true
+enabled = false
 weight = 3
 half_life = 365
 interval_hours = 24
@@ -61,12 +64,13 @@ page_url = "https://www.muzutozvednout.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
+consent_required = true
 api_authorized = false
 api_contact = ""
 
 [vyhledatcislo]
 name = "vyhledatcislo.cz"
-enabled = true
+enabled = false
 weight = 3
 half_life = 365
 interval_hours = 24
@@ -76,6 +80,7 @@ page_url = "https://www.vyhledatcislo.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
+consent_required = true
 api_authorized = false
 api_contact = ""
 
@@ -122,6 +127,7 @@ page_url = "https://www.neznamicislo.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "web"
+consent_required = true
 api_authorized = false
 api_contact = ""
 
@@ -342,5 +348,6 @@ page_url = ""
 score_bad_min = 8
 score_higher_is_worse = true
 mode = "official_api_only"
+consent_required = true
 api_authorized = false
 api_contact = "api@nevolejte.cz"
