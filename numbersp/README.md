@@ -68,7 +68,9 @@ Společná pravidla a jejich jediné umístění:
   nezapisují.
 - všechny zdroje používají jediný číselník:
   `scam`, `spam`, `safe`, `telemarketing`, `debt_collection`,
-  `survey`, `robocall`, `unknown`.
+  `survey`, `robocall`, `unknown`. Uživatelské české názvy jsou centrálně
+  definované v `VERDICT_DISPLAY_NAMES`; `debt_collection` se zobrazuje jako
+  „Vymáhání dluhů“ a zůstává samostatnou kategorií, nikoli podvodem nebo spamem.
 - `unknown` nesmí založit nové číslo; může doplnit evidenci již známého čísla.
 - komentáře uživatelů se nestahují ani neukládají; telefonní operátoři se
   nesbírají. Ukládají se pouze povolené strukturované údaje potřebné pro evidenci.
