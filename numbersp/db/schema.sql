@@ -43,7 +43,8 @@ CREATE TABLE IF NOT EXISTS observations (
 ) WITHOUT ROWID;
 CREATE INDEX IF NOT EXISTS ix_observations_source ON observations(source_id);
 CREATE TABLE IF NOT EXISTS whitelist (
- e164 TEXT PRIMARY KEY, name TEXT NOT NULL, note TEXT
+ e164 TEXT PRIMARY KEY, name TEXT NOT NULL, note TEXT,
+ last_verified INTEGER
 ) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS spoofing_reports (
  e164 TEXT PRIMARY KEY,
