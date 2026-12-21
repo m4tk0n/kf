@@ -31,7 +31,7 @@ def _bank_info(con, cfg, banks):
 
 def _choose_bank(cfg, con):
     banks = [key for key in cfg.get("banky", {}).get("banks", [])
-             if key in cfg and cfg[key].get("enabled", True)]
+             if key in cfg]
     if not banks:
         print("Nejsou nastavené žádné aktivní banky.")
         return None
@@ -103,8 +103,8 @@ def main():
     if len(set(selected)) != len(selected):
         parser.error("Zdroj byl vybrán vícekrát.")
     for name in selected:
-        if name not in cfg or not cfg[name].get("enabled", True):
-            parser.error("Zdroj '%s' není v sources.toml nebo je vypnutý." % name)
+        if name not in cfg:
+            parser.error("Zdroj '%s' není v sources.toml." % name)
     if args.delay is not None and args.delay < 0:
         parser.error("--delay nesmí být záporný.")
     phases = (("url",) if args.url else ("stare",) if args.stare else
@@ -117,7 +117,7 @@ def main():
     if args.full and not institutions:
         parser.error("--full lze použít pouze s přepínačem institucí.")
     if args.list:
-        print(" ".join(key for key in source_names if cfg[key].get("enabled", True)))
+        print(" ".join(source_names))
         return
     if not selected and not institutions and not (args.init or args.stats or args.recompute):
         parser.print_help()
