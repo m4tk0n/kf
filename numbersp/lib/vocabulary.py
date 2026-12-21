@@ -38,6 +38,13 @@ SOURCE_LABEL_DISPLAY = {
     "tellows": {
         "sms spam": "SMS spam",
     },
+    "vyhledatcislo": {
+        "nebezpečné": "Nebezpečné",
+        "obtěžující": "Obtěžující",
+        "neutrální": "Neutrální",
+        "bezpečné": "Bezpečné",
+        "užitečné": "Užitečné",
+    },
 }
 
 SOURCE_LABELS = {
