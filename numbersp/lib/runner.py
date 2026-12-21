@@ -36,6 +36,10 @@ def make_http(cfg, name, delay=None):
 def load_source(name, cfg, http, con=None):
     if name not in cfg or name == "global":
         raise ValueError("Zdroj '%s' není v sources.toml" % name)
+    if cfg[name].get("consent_required") and not cfg[name].get("api_authorized", False):
+        raise Blocked(
+            "Zdroj %s vyžaduje předchozí písemný souhlas nebo autorizované API." % name
+        )
     module = importlib.import_module("source." + name)
     return module.Source(cfg[name], http, db.State(con, name))
 
@@ -249,6 +253,9 @@ def run_source_forever(db_path, cfg, name, delay=None, max_items=None, detail=Fa
     """Samostatný nepřetržitý běh jednoho zdroje; opakovaná kontrola po 12 h."""
     http = make_http(cfg, name, delay)
     section = cfg[name]
+    if section.get("consent_required") and not section.get("api_authorized", False):
+        log(cfg, name, "automatický sběr zablokován: chybí písemný souhlas nebo autorizované API")
+        return
     probe_url = section.get("page_url")
     if not probe_url:
         urls = section.get("urls", [])
