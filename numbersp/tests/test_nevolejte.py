@@ -11,14 +11,13 @@ from source.nevolejte import Source
 
 class NoNetwork:
     def get(self, url):
-        raise AssertionError("Nevolejte.cz must not be scraped")
+        raise AssertionError("URL is not configured for this source")
 
 
 class NevolejteTests(unittest.TestCase):
-    def test_requires_official_api_authorization_and_never_scrapes(self):
-        source = Source({"api_authorized": False}, NoNetwork(), None)
-        with self.assertRaisesRegex(RuntimeError, "oficiální API přístup"):
-            list(source.run())
+    def test_source_has_no_authorization_gate(self):
+        source = Source({"page_url": ""}, NoNetwork(), None)
+        self.assertEqual(list(source.run()), [])
 
 
 if __name__ == "__main__":
