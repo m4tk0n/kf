@@ -9,7 +9,9 @@ sys.path.insert(0, ROOT)
 
 from vocabulary import (
     VALID_VERDICTS,
+    VERDICT_DISPLAY_NAMES,
     VERDICT_PRIORITY,
+    verdict_display_name,
     aggregate_verdicts,
     classify_source_label,
     classify_source_text,
@@ -57,6 +59,15 @@ class CentralVocabularyTests(unittest.TestCase):
         for text, expected in cases.items():
             with self.subTest(text=text):
                 self.assertEqual(classify_source_text("github_lists", text), expected)
+
+    def test_debt_collection_has_czech_display_name_and_is_separate(self):
+        self.assertEqual(
+            VERDICT_DISPLAY_NAMES["debt_collection"],
+            "Vymáhání dluhů",
+        )
+        self.assertEqual(verdict_display_name("debt_collection"), "Vymáhání dluhů")
+        self.assertEqual(classify_source_label("tellows", "Firma vymáhající dluhy"), "debt_collection")
+        self.assertNotIn("debt_collection", {"scam", "spam"})
 
     def test_text_classifier_and_priority_are_shared(self):
         self.assertEqual(classify_text("phishing"), "scam")
