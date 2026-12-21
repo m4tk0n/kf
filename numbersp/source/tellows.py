@@ -155,6 +155,10 @@ class Source(ProfileSource):
                 if number not in seen:
                     seen.add(number)
                     found.append(number)
+            if index == 0:
+                self.last_seed_count = len(found)
+                print("-tellows poslední výpis: nalezeno %d profilů" %
+                      self.last_seed_count, flush=True)
         self.last_seed_count = len(found)
         return found
 
