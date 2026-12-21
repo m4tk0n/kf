@@ -1,6 +1,24 @@
 PRAGMA foreign_keys = ON;
 CREATE TABLE IF NOT EXISTS sources (id INTEGER PRIMARY KEY, name TEXT NOT NULL UNIQUE);
+-- Výchozí registr zdrojů. Názvy odpovídají config/sources.toml.
+-- Konfigurace sběru (váha, interval, URL atd.) zůstává výhradně v TOML.
+INSERT OR IGNORE INTO sources(id,name) VALUES
+ (1,'kdovolal.cz'),
+ (2,'kdomivolal.cz'),
+ (3,'telefonnidatabaze.cz'),
+ (4,'muzutozvednout.cz'),
+ (5,'vyhledatcislo.cz'),
+ (6,'tellows.cz'),
+ (7,'zmeskane.cz'),
+ (8,'neznamicislo.cz'),
+ (9,'Policie ČR'),
+ (10,'NÚKIB'),
+ (11,'ČOI'),
+ (12,'Banky'),
+ (13,'Operátoři'),
+ (14,'GitHub veřejné seznamy');
 CREATE TABLE IF NOT EXISTS verdicts (id INTEGER PRIMARY KEY, code TEXT NOT NULL UNIQUE);
+-- Povolené výsledné klasifikace telefonních čísel.
 INSERT OR IGNORE INTO verdicts(id,code) VALUES
  (1,'scam'),
  (2,'spam'),
@@ -37,3 +55,6 @@ CREATE TABLE IF NOT EXISTS spoofing_reports (
  expires_at INTEGER NOT NULL, details TEXT
 ) WITHOUT ROWID;
 CREATE INDEX IF NOT EXISTS ix_spoofing_expires ON spoofing_reports(expires_at);
+
+-- Whitelist zůstává záměrně prázdný: vloží se pouze telefonní čísla
+-- ověřená na oficiálním webu příslušné instituce.
