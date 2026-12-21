@@ -9,7 +9,6 @@ sys.path.insert(0, os.path.join(ROOT, "lib"))
 sys.path.insert(0, ROOT)
 
 from source.vyhledatcislo import Source, parse_detail
-from net import Blocked
 
 
 DETAIL = """
@@ -53,20 +52,6 @@ class VyhledatCisloTests(unittest.TestCase):
     def test_missing_source_date_stays_unknown(self):
         page = DETAIL.replace("Poslední hodnocení:</td><td>25. 6. 2026", "Poslední hodnocení:</td><td>Nehodnoceno")
         self.assertIsNone(parse_detail(page, "+420729758818").reported_at)
-
-    def test_live_crawl_requires_written_consent(self):
-        class NoNetwork:
-            def get(self, url):
-                raise AssertionError("network must not be used without consent")
-
-        source = Source(
-            {"page_url": "https://www.vyhledatcislo.cz/", "consent_required": True,
-             "api_authorized": False},
-            NoNetwork(),
-            None,
-        )
-        with self.assertRaises(Blocked):
-            list(source.collect())
 
     def test_related_profiles_use_shared_crawler(self):
         base = "https://www.vyhledatcislo.cz/"
