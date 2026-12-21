@@ -19,16 +19,9 @@ ATTACKER_CONTEXT = re.compile(
 )
 OFFICIAL_CONTEXT = re.compile(
     r"kontaktujte|zavolejte|volejte|tísňová linka|linka 158|ústředna|"
-    r"telefon:\\s|tel\\.\\s|tiskový mluvčí|policie čr",
+    r"telefon:\s|tel\.\s|tiskový mluvčí|policie čr",
     re.I,
 )
-ITEM_KEYWORDS = re.compile(
-    r"podvod|vishing|smishing|falešn|výstrah|spoof|phishing|"
-    r"falešný bankéř|podvodné volání",
-    re.I,
-)
-
-
 def _ts(s):
     s = (s or "").strip()
     if not s:
@@ -54,7 +47,7 @@ def _text(el, *names):
 
 def parse_feed(xml_text):
     """Vrací [(title, body_text, epoch|None)] z RSS 2.0 nebo Atom."""
-    root = ET.fromstring(xml_text.lstrip("\\ufeff").encode("utf-8"))
+    root = ET.fromstring(xml_text.lstrip("\ufeff").encode("utf-8"))
     items = []
     for it in root.iter("item"):
         items.append((
