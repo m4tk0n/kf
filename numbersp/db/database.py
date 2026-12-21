@@ -32,16 +32,35 @@ def connect(path):
 
 
 class State:
-    """Dočasný stav parseru v paměti; do databáze se neukládá."""
+    """Trvalý stav parseru konkrétního zdroje uložený v SQLite."""
 
     def __init__(self, con=None, source=None):
+        self.con = con
+        self.source = str(source or "")
         self.data = {}
 
     def get(self, key, default=None):
-        return self.data.get(key, default)
+        if self.con is None or not self.source:
+            return self.data.get(key, default)
+        row = self.con.execute(
+            "SELECT value FROM source_state WHERE source=? AND key=?",
+            (self.source, str(key)),
+        ).fetchone()
+        return row["value"] if row else default
 
     def set(self, key, value):
-        self.data[key] = str(value)
+        value = str(value)
+        if self.con is None or not self.source:
+            self.data[key] = value
+            return
+        self.con.execute(
+            """INSERT INTO source_state(source,key,value,updated_at)
+               VALUES(?,?,?,?)
+               ON CONFLICT(source,key) DO UPDATE SET
+                 value=excluded.value, updated_at=excluded.updated_at""",
+            (self.source, str(key), value, int(time.time())),
+        )
+        self.con.commit()
 
 
 def _migrate_sources_table(con):
