@@ -1,4 +1,5 @@
 import os
+import sqlite3
 import sys
 import tempfile
 import unittest
@@ -91,6 +92,58 @@ class DatabaseTests(unittest.TestCase):
             )
         }
         self.assertEqual(saved, set(supported))
+
+    def test_existing_database_migrates_report_dates_to_nullable(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = os.path.join(directory, "legacy.db")
+            schema_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "db", "schema.sql")
+            with open(schema_path, "r", encoding="utf-8") as stream:
+                schema = stream.read()
+            legacy_schema = schema.replace(
+                "first_reported INTEGER, last_reported INTEGER,",
+                "first_reported INTEGER NOT NULL, last_reported INTEGER NOT NULL,",
+            )
+            raw = sqlite3.connect(path)
+            raw.executescript(legacy_schema)
+            raw.execute("INSERT INTO verdicts(code) VALUES('spam')")
+            verdict_id = raw.execute(
+                "SELECT id FROM verdicts WHERE code='spam'"
+            ).fetchone()[0]
+            source_id = raw.execute(
+                "SELECT id FROM sources WHERE name='kdovolal.cz'"
+            ).fetchone()[0]
+            cursor = raw.execute(
+                "INSERT INTO numbers(e164,verdict_id,first_seen,last_seen) VALUES(?,?,?,?)",
+                ("+420777123456", verdict_id, 100, 200),
+            )
+            raw.execute(
+                """INSERT INTO observations
+                   (number_id,source_id,verdict_id,first_reported,last_reported)
+                   VALUES(?,?,?,?,?)""",
+                (cursor.lastrowid, source_id, verdict_id, 150, 180),
+            )
+            raw.commit()
+            raw.close()
+
+            migrated = db.connect(path)
+            try:
+                columns = {
+                    row["name"]: row["notnull"]
+                    for row in migrated.execute("PRAGMA table_info(observations)")
+                }
+                self.assertEqual(columns["first_reported"], 0)
+                self.assertEqual(columns["last_reported"], 0)
+                row = migrated.execute(
+                    """SELECT first_reported,last_reported FROM observations
+                       JOIN numbers ON numbers.id=observations.number_id
+                       WHERE e164=?""",
+                    ("+420777123456",),
+                ).fetchone()
+                self.assertEqual(row["first_reported"], 150)
+                self.assertEqual(row["last_reported"], 180)
+                self.assertEqual(list(migrated.execute("PRAGMA foreign_key_check")), [])
+            finally:
+                migrated.close()
 
     def test_missing_source_date_is_stored_as_null(self):
         number = "+420777123456"
