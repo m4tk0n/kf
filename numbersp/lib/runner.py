@@ -40,11 +40,47 @@ def load_source(name, cfg, http):
     return module.Source(cfg[name], http, db.State())
 
 
+def phase(name):
+    print("%s [%s]" % (time.strftime("%H:%M:%S"), name), flush=True)
+
+
 def one_pass(con, cfg, name, max_items=None, http=None):
     source = load_source(name, cfg, http or make_http(cfg, name))
-    counts, note, blocked = Counter(), "", False
+    counts, blocked = Counter(), False
+    note = ""
+    records = []
+    phase("kontrola url poslednich ")
     try:
+        # Stránku načteme jen jednou. Stejné záznamy pak projdou kontrolou DB
+        # a uložením; neděláme druhý HTTP požadavek na stejný seznam.
         for rec in source.run(max_items):
+            records.append(rec)
+            e164 = db.normalize(rec.number)
+            if not e164:
+                continue
+            exists = con.execute(
+                "SELECT 1 FROM numbers WHERE e164=?", (e164,)
+            ).fetchone()
+            if exists is None:
+                verdict = db.ALIASES.get((rec.verdict or "").lower(),
+                                         (rec.verdict or "").lower())
+                print("+ NOVÉ %s %s" % (db.format_number(e164), verdict), flush=True)
+    except Blocked:
+        blocked = True
+        raise
+    except Exception as exc:
+        note = "CHYBA: %s: %s" % (type(exc).__name__, exc)
+
+    phase("kontrola db starsich 7 dnů")
+    try:
+        counts["stale"] = db.recompute_stale(con, cfg, name)
+        con.commit()
+    except Exception as exc:
+        note = "CHYBA DB: %s: %s" % (type(exc).__name__, exc)
+
+    phase("sber dat")
+    if not blocked:
+        for rec in records:
             if getattr(rec, "spoofing_status", None):
                 key = db.report_spoofing(
                     con, cfg, name, rec.number,
@@ -54,22 +90,11 @@ def one_pass(con, cfg, name, max_items=None, http=None):
                 )
                 counts["spoofing_" + key] += 1
             if (rec.verdict or "").lower() in db.VALID_VERDICTS | set(db.ALIASES):
-                counts[db.add_logged(con, cfg, name, rec)] += 1
+                counts[db.add_logged(con, cfg, name, rec, show_new=False)] += 1
             counts["checked"] += 1
             con.commit()
-    except Blocked as exc:
-        blocked, note = True, "BLOKACE: %s" % exc
-    except Exception as exc:
-        note = "CHYBA: %s: %s" % (type(exc).__name__, exc)
-    finally:
-        con.commit()
-    log(cfg, name,
-        "zkontrolováno %d | nových %d | evidence aktualizována %d | beze změny %d | "
-        "spoofing nových %d / aktualizovaných %d | zámek %d | přeskočeno %d | "
-        "neplatných %d %s" % (
-            counts["checked"], counts["added"], counts["updated"], counts["known"],
-            counts["spoofing_added"], counts["spoofing_updated"], counts["locked"],
-            counts["skipped"] + counts["whitelist"], counts["invalid"], note))
+    if note:
+        log(cfg, name, note)
     return blocked
 
 
@@ -131,7 +156,6 @@ def run_source_forever(db_path, cfg, name, delay=None, max_items=None):
         urls = section.get("urls", [])
         probe_url = urls[0] if urls else None
     print("[%s]" % name, flush=True)
-    log(cfg, name, "samostatný sběr spuštěn; kontrolní cyklus 12 hodin")
     while True:
         con = db.connect(db_path)
         try:
@@ -145,5 +169,4 @@ def run_source_forever(db_path, cfg, name, delay=None, max_items=None):
                 log(cfg, name, "zdroj nemá kontrolní URL; bezpečnostní pauza 3600 s")
                 time.sleep(3600)
         else:
-            log(cfg, name, "další kontrola nových a upravených záznamů za 12 hodin")
-            time.sleep(12 * 3600)
+            time.sleep(max(60, int(section.get("interval_hours", 1)) * 3600))
