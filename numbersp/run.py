@@ -111,7 +111,30 @@ def dump(con, cfg, name, max_items):
     print("nalezeno záznamů: %d (do DB se nic nezapsalo)" % count)
 
 
-def choose_bank(cfg):
+def show_bank_info(con, cfg, banks):
+    """Zobrazí počet unikátních čísel a poslední úspěšnou kontrolu každé banky."""
+    print("\\nNUMBERSP — informace o bankách")
+    print("-" * 78)
+    print("%-28s %14s  %s" % ("Banka", "Záznamů", "Poslední aktualizace"))
+    print("-" * 78)
+    for key in banks:
+        name = cfg[key].get("name", key)
+        row = con.execute(
+            """SELECT COUNT(DISTINCT n.id)
+               FROM observations o
+               JOIN numbers n ON n.id=o.number_id
+               JOIN sources s ON s.id=o.source_id
+               WHERE s.name=?""",
+            (name,),
+        ).fetchone()
+        state = db.institution_state(con, name)
+        last_success = state.get("last_success") if state else None
+        updated = time.strftime("%d.%m.%Y %H:%M:%S", time.localtime(last_success)) if last_success else "zatím neověřeno"
+        print("%-28s %14d  %s" % (name[:28], row[0], updated))
+    print("-" * 78)
+
+
+def choose_bank(cfg, con):
     """Interaktivní výběr banky; vrací klíč konfigurace, all nebo None."""
     banks = [
         key for key in cfg.get("banky", {}).get("banks", [])
@@ -124,6 +147,7 @@ def choose_bank(cfg):
     print("\nNUMBERSP — výběr banky")
     print("  0. Zpět / ukončit")
     print("  A. Všechny banky")
+    print("  I. Informace o bankách")
     for index, key in enumerate(banks, 1):
         print("  %d. %s" % (index, cfg[key].get("name", key)))
 
@@ -135,6 +159,9 @@ def choose_bank(cfg):
             return None
         if choice in {"0", "q", "konec"}:
             return None
+        if choice in {"i", "info", "informace"}:
+            show_bank_info(con, cfg, banks)
+            continue
         if choice in {"a", "vse", "vše", "all"}:
             return "all"
         if choice.isdigit() and 1 <= int(choice) <= len(banks):
@@ -192,7 +219,7 @@ def main():
                 "fio": "banka_fio", "rb": "banka_rb", "mbank": "banka_mbank",
                 "unicredit": "banka_unicredit",
             }
-            selected_bank = choose_bank(cfg) if args.banky == "menu" else args.banky.lower()
+            selected_bank = choose_bank(cfg, con) if args.banky == "menu" else args.banky.lower()
             if selected_bank is None:
                 return
             if selected_bank != "all":
