@@ -185,10 +185,11 @@ def _article_candidate(url, label):
     return len(path.strip("/").split("/")) >= 2 and len(label) >= 8
 
 
-def _crawl_police(http, full, max_items=None):
+def _crawl_police(http, full, max_items=None, first_page_html=None):
     seen_pages, candidates = set(), {}
     roots = POLICE_ROOTS if full else POLICE_ROOTS[:3]
-    for root in roots:
+    total_roots = len(roots)
+    for root_index, root in enumerate(roots, 1):
         page_count = 1 if not full else 200
         empty_pages = 0
         for page in range(1, page_count + 1):
@@ -196,12 +197,21 @@ def _crawl_police(http, full, max_items=None):
             if listing_url in seen_pages:
                 continue
             seen_pages.add(listing_url)
-            html = http.get(listing_url)
+            if root_index == 1 and page == 1 and first_page_html is not None:
+                html = first_page_html
+            else:
+                html = http.get(listing_url)
             _, _, _, links = parse_page(html, listing_url)
             before = len(candidates)
             for url, label in links:
                 if _article_candidate(url, label):
                     candidates.setdefault(url, label)
+            added = len(candidates) - before
+            print(
+                "[2/5] Archiv %d/%d, stránka %d | nalezeno odkazů: %d | celkem: %d"
+                % (root_index, total_roots, page, added, len(candidates)),
+                flush=True,
+            )
             if len(candidates) == before:
                 empty_pages += 1
             else:
@@ -213,23 +223,38 @@ def _crawl_police(http, full, max_items=None):
         ordered = ordered[:max_items]
     return ordered, len(seen_pages)
 
-
-
-
 def run_police(con, cfg, full=False, max_items=None):
     source_cfg = cfg.get("policie", {})
     http = _http(cfg, source_cfg)
-    print("Policie ČR: %s průchod archivem" % ("ÚPLNÝ" if full else "aktualizační"), flush=True)
-    counts = {"numbers_added": 0, "numbers_updated": 0, "numbers_known": 0, "irrelevant": 0, "failed": 0}
+    counts = {"numbers_added": 0, "numbers_updated": 0, "numbers_known": 0,
+              "irrelevant": 0, "failed": 0}
+    print("[1/5] Připojení k webu policie.gov.cz ...", flush=True)
     try:
-        candidates, listing_pages = _crawl_police(http, full, max_items=max_items)
+        first_url = POLICE_ROOTS[0]
+        first_html = http.get(first_url)
+        print("[1/5] Připojení k webu policie.gov.cz ... OK", flush=True)
     except Exception as exc:
-        # Nedostupný archiv není úspěšná kontrola. Neaktualizujeme stav kontroly
-        # a vrátíme řízení koordinátoru, aby mohl pokračovat RSS a další instituce.
         counts["failed"] += 1
-        print("Policie ČR: archiv nelze načíst; kontrola nebyla označena jako úspěšná: %s: %s"
+        print("[1/5] Připojení k webu policie.gov.cz ... CHYBA: %s: %s"
               % (type(exc).__name__, exc), flush=True)
         return counts
+
+    print("[2/5] Načítání archivních stránek ...", flush=True)
+    try:
+        candidates, listing_pages = _crawl_police(
+            http, full, max_items=max_items, first_page_html=first_html
+        )
+    except Exception as exc:
+        counts["failed"] += 1
+        print("Archiv Policie ČR nelze načíst; stav kontroly nebyl aktualizován: %s: %s"
+              % (type(exc).__name__, exc), flush=True)
+        return counts
+
+    print("[2/5] Načítání archivních stránek ... OK", flush=True)
+    print("      Stránek načteno: %d" % listing_pages, flush=True)
+    print("      Nalezených oznámení: %d" % len(candidates), flush=True)
+    print("[3/5] Kontrola jednotlivých oznámení ...", flush=True)
+    print("[4/5] Kontrola detailních stránek ...", flush=True)
     latest = None
     for index, (url, label) in enumerate(candidates, 1):
         try:
@@ -237,49 +262,56 @@ def run_police(con, cfg, full=False, max_items=None):
             title, content, published_at, _ = parse_page(html, url)
             if not RELEVANT.search(title + " " + content):
                 counts["irrelevant"] += 1
-                continue
-            for number, evidence in extract_attacker_numbers(content):
-                result = db.add_logged(
-                    con, cfg, "policie",
-                    Rec(number, "scam", category=(title or label)[:60],
-                        reported_at=published_at),
-                )
-                if result == "added":
-                    counts["numbers_added"] += 1
-                elif result == "updated":
-                    counts["numbers_updated"] += 1
-                elif result == "known":
-                    counts["numbers_known"] += 1
+            else:
+                for number, evidence in extract_attacker_numbers(content):
+                    result = db.add_logged(
+                        con, cfg, "policie",
+                        Rec(number, "scam", category=(title or label)[:60],
+                            reported_at=published_at),
+                    )
+                    if result == "added":
+                        counts["numbers_added"] += 1
+                    elif result == "updated":
+                        counts["numbers_updated"] += 1
+                    elif result == "known":
+                        counts["numbers_known"] += 1
             if published_at is not None:
                 latest = published_at if latest is None else max(latest, published_at)
-            if index % 20 == 0:
+            if index % 10 == 0 or index == len(candidates):
                 con.commit()
                 print(
-                    "Policie ČR: %d/%d | nová čísla %d | aktualizovaná %d | známá %d"
+                    "      Zpracováno: %d / %d | nových: %d | aktualizováno: %d | známých: %d"
                     % (index, len(candidates), counts["numbers_added"],
                        counts["numbers_updated"], counts["numbers_known"]),
                     flush=True,
                 )
         except Exception as exc:
             counts["failed"] += 1
-            print("CHYBA článku %s: %s" % (url, exc), flush=True)
+            print("      CHYBA stránky: %s: %s" % (url, exc), flush=True)
+
+    print("[5/5] Ukládání výsledků ...", flush=True)
     con.commit()
     checked_at = int(time.time())
-    db.set_institution_state(
-        con, POLICE_NAME, checked_at=checked_at, success_at=checked_at,
-        full_scan_at=checked_at if full and not counts["failed"] else None,
-        last_item_date=latest, pages_scanned=listing_pages,
-    )
+    # Neúspěšné načtení některé stránky nesmí posunout úspěšný stav kontroly.
+    if not counts["failed"]:
+        db.set_institution_state(
+            con, POLICE_NAME, checked_at=checked_at, success_at=checked_at,
+            full_scan_at=checked_at if full else None,
+            last_item_date=latest, pages_scanned=listing_pages,
+        )
+        print("[5/5] Ukládání výsledků ... OK", flush=True)
+    else:
+        print("[5/5] Výsledky uloženy, ale kontrola zůstává neúspěšná (%d chyb)"
+              % counts["failed"], flush=True)
     print(
-        "Policie ČR: stránky výpisů %d | článků %d | nová čísla %d | aktualizovaná %d | "
-        "známá %d | nerelevantní %d | chyby %d"
+        "Policie ČR: dokončeno | stránky výpisů %d | oznámení %d | nová čísla %d | "
+        "aktualizovaná %d | známá %d | nerelevantní %d | chyby %d"
         % (listing_pages, len(candidates), counts["numbers_added"],
            counts["numbers_updated"], counts["numbers_known"],
            counts["irrelevant"], counts["failed"]),
         flush=True,
     )
     return counts
-
 
 def _http(cfg, source_cfg):
     from net import Http
