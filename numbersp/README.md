@@ -154,6 +154,15 @@ spoofing – podvodník může podvrhnout i číslo uvedené na whitelistu.
 
 ## Příkazy
 
+Každý zdroj se spouští samostatně. Fázové přepínače platí stejně pro všechny zdroje:
+
+    python3 run.py --tellows --delay 2          # všechny fáze
+    python3 run.py --tellows --delay 2 --url     # pouze kontrola URL
+    python3 run.py --tellows --delay 2 --stare   # pouze kontrola záznamů starších 7 dnů
+    python3 run.py --tellows --delay 2 --sber    # pouze sběr nových dat
+
+Bez `--url`, `--stare` nebo `--sber` proběhnou všechny fáze v pořadí URL, staré záznamy, sběr dat. Fázové přepínače jsou vzájemně výlučné.
+
     python run.py --init
     python run.py --list
     python run.py muzutozvednout
