@@ -20,7 +20,7 @@ import urllib.error
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 
-from base import Rec, Source, classify_text, strip_html
+from base import Rec, Source, strip_html
 from vocabulary import (
     SOURCE_RATING_RE, classify_source_label, aggregate_verdicts,
 )
