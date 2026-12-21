@@ -215,9 +215,14 @@ class ListingSource(Source):
 
     def pages(self):
         template = self.cfg["page_url"]
-        max_pages = int(self.cfg.get("max_pages", 1)) if "{n}" in template else 1
-        for number in range(1, max_pages + 1):
+        if "{n}" not in template:
+            yield template
+            return
+        max_pages = self.cfg.get("max_pages")
+        number = 1
+        while max_pages is None or number <= int(max_pages):
             yield template.replace("{n}", str(number))
+            number += 1
 
     def parse_page(self, html):
         raise NotImplementedError(
@@ -229,9 +234,14 @@ class ListingSource(Source):
         template = self.cfg.get("collect_url")
         if not template:
             return
-        max_pages = int(self.cfg.get("collect_max_pages", 1)) if "{n}" in template else 1
-        for number in range(1, max_pages + 1):
+        if "{n}" not in template:
+            yield template
+            return
+        max_pages = self.cfg.get("collect_max_pages")
+        number = 1
+        while max_pages is None or number <= int(max_pages):
             yield template.replace("{n}", str(number))
+            number += 1
 
     def parse_collection_page(self, html):
         raise NotImplementedError(
@@ -242,13 +252,19 @@ class ListingSource(Source):
     def _walk(self, urls, parser, max_items=None):
         count = 0
         for url in urls:
-            records = parser(self.http.get(url))
+            try:
+                html = self.http.get(url)
+            except urllib.error.HTTPError as exc:
+                if exc.code == 404:
+                    break
+                raise
+            records = parser(html)
             if not records:
                 break
             for record in records:
                 yield record
                 count += 1
-                if max_items and count >= max_items:
+                if max_items is not None and count >= max_items:
                     return
 
     def run(self, max_items=None):

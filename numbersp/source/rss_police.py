@@ -84,13 +84,12 @@ class Source(Source):
             ),
             re.I,
         )
-        limit = int(self.cfg.get("max_items", 100))
         count = 0
         seen = set()
         for url in self.cfg.get("urls", []):
             if not url or "DOPLN" in url:
                 continue
-            for title, body, ts in parse_feed(self.http.get(url))[:limit]:
+            for title, body, ts in parse_feed(self.http.get(url)):
                 text = title + " . " + body
                 if not keywords.search(text):
                     continue

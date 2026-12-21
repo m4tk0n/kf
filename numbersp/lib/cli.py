@@ -77,6 +77,8 @@ def main():
     parser.add_argument("--stats", action="store_true")
     parser.add_argument("--recompute", action="store_true")
     parser.add_argument("--list", action="store_true")
+    parser.add_argument("--loop", action="store_true",
+                        help="kompatibilní přepínač; běžné spuštění již běží opakovaně")
     parser.add_argument("--max", type=int, default=None)
     parser.add_argument("--db", default=None)
     parser.add_argument("--config", default=os.path.join(root, "config", "sources.toml"))

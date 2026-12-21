@@ -6,7 +6,7 @@ from datetime import datetime
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(__file__)), "lib"))
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 from source.policie import parse_date, parse_page, _page_url, extract_attacker_numbers
-from source.rss_police import parse_feed, _attacker_numbers
+from source.rss_police import parse_feed, _attacker_numbers, Source as PoliceRSSSource
 
 
 class InstitutionParserTests(unittest.TestCase):
@@ -86,6 +86,28 @@ class InstitutionParserTests(unittest.TestCase):
             _attacker_numbers(items[0][0] + " . " + items[0][1]),
             ["+420777123456"],
         )
+
+    def test_police_rss_has_no_implicit_item_limit(self):
+        items = []
+        for index in range(120):
+            number = "777%06d" % index
+            items.append(
+                "<item><title>Policie varuje před podvodníkem</title>"
+                "<description>Podvodník volal z čísla +420%s.</description>"
+                "<pubDate>Mon, 15 Jun 2026 10:30:00 +0200</pubDate></item>" % number
+            )
+        xml = "<rss version='2.0'><channel>%s</channel></rss>" % "".join(items)
+
+        class FakeHttp:
+            def get(self, url):
+                return xml
+
+        source = PoliceRSSSource(
+            {"urls": ["https://policie.gov.cz/rss"]}, FakeHttp(), None
+        )
+        records = list(source.run())
+        self.assertEqual(len(records), 120)
+        self.assertEqual(len({record.number for record in records}), 120)
 
     def test_rss_does_not_extract_police_contact(self):
         text = (
