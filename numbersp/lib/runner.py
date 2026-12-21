@@ -136,7 +136,6 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
             print("-%s: %s" % (name, note), flush=True)
 
     if ("stare" in phases):
-        phase("kontrola db starších 7 dnů")
         try:
             db.recompute_stale(con, cfg, name)
             source_name = str(cfg.get(name, {}).get("name", name)).strip() or name
@@ -180,7 +179,8 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                 stale_checked += 1
                 con.commit()
                 print("%d. ~kontr %s %s" %
-                      (stale_checked, db.format_number(e164), kind), flush=True)
+                      (stale_checked, db.format_number(e164),
+                       db.verdict_display_name(kind)), flush=True)
             counts["stale"] = stale_checked
             print("= zkontrolováno %d čísel (DB > 7 dnů)" % stale_checked, flush=True)
         except NotImplementedError as exc:
