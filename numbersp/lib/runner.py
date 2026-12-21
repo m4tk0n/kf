@@ -48,152 +48,146 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
     source = load_source(name, cfg, http or make_http(cfg, name))
     counts, blocked = Counter(), False
     note = ""
-    if "url" not in phases:
-        source.run = lambda max_items=None: iter(())
-    if "stare" not in phases:
-        source.recheck_stale = lambda numbers, max_items=None: iter(())
-    if "sber" not in phases:
-        source.collect = lambda max_items=None: iter(())
-    if "url" in phases:
+    if ("url" in phases):
         phase("kontrola url posledních")
-    try:
-        # Každé číslo vyhodnotíme a uložíme hned při kontrole seznamu.
-        # Výpis -kontr tedy není jen informativní: následuje okamžitý zápis
-        # nové nebo změněné evidence do DB.
-        for rec in source.run(max_items):
-            e164 = db.normalize(rec.number)
-            if not e164:
-                continue
-            counts["url_checked"] += 1
-            raw_kind = (rec.verdict or "").lower()
-            kind = db.ALIASES.get(raw_kind, raw_kind or "unknown")
-            action_taken = False
-
-            if getattr(rec, "spoofing_status", None):
-                key = db.report_spoofing(
-                    con, cfg, name, rec.number,
-                    status=rec.spoofing_status,
-                    details=getattr(rec, "spoofing_details", None),
-                    reported_at=rec.reported_at,
-                )
-                counts["spoofing_" + key] += 1
-                action_taken = key in {"added", "updated"}
-
-            # Nejasný záznam nikdy nezakládá nové číslo. U již evidovaného
-            # čísla ale uloží/obnoví doplňující důkaz tohoto zdroje.
-            if kind == "unclear":
-                kind = "unknown"
-            if kind == "unknown":
-                exists = con.execute(
-                    "SELECT 1 FROM numbers WHERE e164=?", (e164,)
-                ).fetchone()
-                if exists is None:
-                    counts["unclear_new_skipped"] += 1
+        try:
+            # Každé číslo vyhodnotíme a uložíme hned při kontrole seznamu.
+            # Výpis -kontr tedy není jen informativní: následuje okamžitý zápis
+            # nové nebo změněné evidence do DB.
+            for rec in source.run(max_items):
+                e164 = db.normalize(rec.number)
+                if not e164:
                     continue
-                rec.verdict = "unknown"
-            if kind in db.VALID_VERDICTS:
-                result = db.add_logged(con, cfg, name, rec, detail=detail)
-                counts[result] += 1
-                action_taken = action_taken or result in {"added", "updated"}
-            if not action_taken:
-                print("-kontr %s %s" % (db.format_number(e164), kind),
-                      flush=True)
-            counts["checked"] += 1
-            con.commit()
+                counts["url_checked"] += 1
+                raw_kind = (rec.verdict or "").lower()
+                kind = db.ALIASES.get(raw_kind, raw_kind or "unknown")
+                action_taken = False
 
-        print("-zkontrolováno %d čísel" % counts["url_checked"], flush=True)
-        print("-uloženo: %d nových, %d aktualizovaných; nejasných nových přeskočeno: %d" %
-              (counts["added"], counts["updated"],
-               counts["unclear_new_skipped"]), flush=True)
-    except Blocked:
-        blocked = True
-    except Exception as exc:
-        note = "CHYBA: %s: %s" % (type(exc).__name__, exc)
+                if getattr(rec, "spoofing_status", None):
+                    key = db.report_spoofing(
+                        con, cfg, name, rec.number,
+                        status=rec.spoofing_status,
+                        details=getattr(rec, "spoofing_details", None),
+                        reported_at=rec.reported_at,
+                    )
+                    counts["spoofing_" + key] += 1
+                    action_taken = key in {"added", "updated"}
 
-    if "stare" in phases:
+                # Nejasný záznam nikdy nezakládá nové číslo. U již evidovaného
+                # čísla ale uloží/obnoví doplňující důkaz tohoto zdroje.
+                if kind == "unclear":
+                    kind = "unknown"
+                if kind == "unknown":
+                    exists = con.execute(
+                        "SELECT 1 FROM numbers WHERE e164=?", (e164,)
+                    ).fetchone()
+                    if exists is None:
+                        counts["unclear_new_skipped"] += 1
+                        continue
+                    rec.verdict = "unknown"
+                if kind in db.VALID_VERDICTS:
+                    result = db.add_logged(con, cfg, name, rec, detail=detail)
+                    counts[result] += 1
+                    action_taken = action_taken or result in {"added", "updated"}
+                if not action_taken:
+                    print("-kontr %s %s" % (db.format_number(e164), kind),
+                          flush=True)
+                counts["checked"] += 1
+                con.commit()
+
+            print("-zkontrolováno %d čísel" % counts["url_checked"], flush=True)
+            print("-uloženo: %d nových, %d aktualizovaných; nejasných nových přeskočeno: %d" %
+                  (counts["added"], counts["updated"],
+                   counts["unclear_new_skipped"]), flush=True)
+        except Blocked:
+            blocked = True
+        except Exception as exc:
+            note = "CHYBA: %s: %s" % (type(exc).__name__, exc)
+
+    if ("stare" in phases):
         phase("kontrola db starších 7 dnů")
-    try:
-        if "stare" in phases:
-            db.recompute_stale(con, cfg, name)
-        source_name = str(cfg.get(name, {}).get("name", name)).strip() or name
-        cutoff = int(time.time()) - 7 * 86400
-        source_row = con.execute(
-            "SELECT id FROM sources WHERE name=?", (source_name,)
-        ).fetchone()
-        stale_numbers = []
-        if source_row:
-            stale_numbers = [row["e164"] for row in con.execute(
-                """SELECT DISTINCT n.e164 FROM numbers n
-                   JOIN observations o ON o.number_id=n.id
-                   WHERE o.source_id=? AND o.last_reported<?
-                   ORDER BY n.id""", (source_row["id"], cutoff)
-            )]
-        stale_checked = 0
-        for rec in source.recheck_stale(stale_numbers, max_items):
-            e164 = db.normalize(rec.number)
-            if not e164:
-                continue
-            kind = db.ALIASES.get((rec.verdict or "").lower(),
-                                  (rec.verdict or "").lower() or "unknown")
-            if kind == "unclear":
-                kind = "unknown"
-            if kind == "unknown":
-                exists = con.execute(
-                    "SELECT 1 FROM numbers WHERE e164=?", (e164,)
-                ).fetchone()
-                if exists is None:
-                    counts["unclear_new_skipped"] += 1
+        try:
+            if "stare" in phases:
+                db.recompute_stale(con, cfg, name)
+            source_name = str(cfg.get(name, {}).get("name", name)).strip() or name
+            cutoff = int(time.time()) - 7 * 86400
+            source_row = con.execute(
+                "SELECT id FROM sources WHERE name=?", (source_name,)
+            ).fetchone()
+            stale_numbers = []
+            if source_row:
+                stale_numbers = [row["e164"] for row in con.execute(
+                    """SELECT DISTINCT n.e164 FROM numbers n
+                       JOIN observations o ON o.number_id=n.id
+                       WHERE o.source_id=? AND o.last_reported<?
+                       ORDER BY n.id""", (source_row["id"], cutoff)
+                )]
+            stale_checked = 0
+            for rec in source.recheck_stale(stale_numbers, max_items):
+                e164 = db.normalize(rec.number)
+                if not e164:
                     continue
-                rec.verdict = "unknown"
-            if kind in db.VALID_VERDICTS:
-                counts["stale_" + db.add_logged(
-                    con, cfg, name, rec, detail=detail
-                )] += 1
-            stale_checked += 1
-            con.commit()
-        counts["stale"] = stale_checked
-        print("-znovu ověřeno %d čísel (DB starší než 7 dnů)" % stale_checked, flush=True)
-    except NotImplementedError as exc:
-        print("-kontrola starých čísel zatím nemá vlastní parser: %s" % exc, flush=True)
-    except Exception as exc:
-        note = "CHYBA DB: %s: %s" % (type(exc).__name__, exc)
+                kind = db.ALIASES.get((rec.verdict or "").lower(),
+                                      (rec.verdict or "").lower() or "unknown")
+                if kind == "unclear":
+                    kind = "unknown"
+                if kind == "unknown":
+                    exists = con.execute(
+                        "SELECT 1 FROM numbers WHERE e164=?", (e164,)
+                    ).fetchone()
+                    if exists is None:
+                        counts["unclear_new_skipped"] += 1
+                        continue
+                    rec.verdict = "unknown"
+                if kind in db.VALID_VERDICTS:
+                    counts["stale_" + db.add_logged(
+                        con, cfg, name, rec, detail=detail
+                    )] += 1
+                stale_checked += 1
+                con.commit()
+            counts["stale"] = stale_checked
+            print("-znovu ověřeno %d čísel (DB starší než 7 dnů)" % stale_checked, flush=True)
+        except NotImplementedError as exc:
+            print("-kontrola starých čísel zatím nemá vlastní parser: %s" % exc, flush=True)
+        except Exception as exc:
+            note = "CHYBA DB: %s: %s" % (type(exc).__name__, exc)
 
-    if "sber" in phases:
+    if ("sber" in phases):
         phase("sběr dat")
-    try:
-        collected = Counter()
-        for rec in source.collect(max_items):
-            e164 = db.normalize(rec.number)
-            if not e164:
-                continue
-            kind = db.ALIASES.get((rec.verdict or "").lower(),
-                                  (rec.verdict or "").lower() or "unknown")
-            if kind == "unclear":
-                kind = "unknown"
-            if kind == "unknown":
-                exists = con.execute(
-                    "SELECT 1 FROM numbers WHERE e164=?", (e164,)
-                ).fetchone()
-                if exists is None:
-                    collected["unclear_new_skipped"] += 1
+        try:
+            collected = Counter()
+            for rec in source.collect(max_items):
+                e164 = db.normalize(rec.number)
+                if not e164:
                     continue
-                rec.verdict = "unknown"
-            if kind in db.VALID_VERDICTS:
-                result = db.add_logged(con, cfg, name, rec, detail=detail)
-                collected[result] += 1
-            collected["checked"] += 1
-            con.commit()
-        print("-prohledáno a zkontrolováno %d záznamů" % collected["checked"], flush=True)
-        print("-uloženo: %d nových, %d aktualizovaných; nejasných nových přeskočeno: %d" %
-              (collected["added"], collected["updated"],
-               collected["unclear_new_skipped"]), flush=True)
-    except NotImplementedError as exc:
-        print("-sběr dat zatím nemá vlastní parser: %s" % exc, flush=True)
-    except Blocked as exc:
-        blocked = True
-        print("-sběr dat pozastaven: %s" % exc, flush=True)
-    except Exception as exc:
-        note = "CHYBA sběru: %s: %s" % (type(exc).__name__, exc)
+                kind = db.ALIASES.get((rec.verdict or "").lower(),
+                                      (rec.verdict or "").lower() or "unknown")
+                if kind == "unclear":
+                    kind = "unknown"
+                if kind == "unknown":
+                    exists = con.execute(
+                        "SELECT 1 FROM numbers WHERE e164=?", (e164,)
+                    ).fetchone()
+                    if exists is None:
+                        collected["unclear_new_skipped"] += 1
+                        continue
+                    rec.verdict = "unknown"
+                if kind in db.VALID_VERDICTS:
+                    result = db.add_logged(con, cfg, name, rec, detail=detail)
+                    collected[result] += 1
+                collected["checked"] += 1
+                con.commit()
+            print("-prohledáno a zkontrolováno %d záznamů" % collected["checked"], flush=True)
+            print("-uloženo: %d nových, %d aktualizovaných; nejasných nových přeskočeno: %d" %
+                  (collected["added"], collected["updated"],
+                   collected["unclear_new_skipped"]), flush=True)
+        except NotImplementedError as exc:
+            print("-sběr dat zatím nemá vlastní parser: %s" % exc, flush=True)
+        except Blocked as exc:
+            blocked = True
+            print("-sběr dat pozastaven: %s" % exc, flush=True)
+        except Exception as exc:
+            note = "CHYBA sběru: %s: %s" % (type(exc).__name__, exc)
 
     if note:
         log(cfg, name, note)
