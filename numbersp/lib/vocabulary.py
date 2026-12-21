@@ -79,7 +79,7 @@ _COMPILED_TEXT = tuple((re.compile(pattern, re.I), verdict) for pattern, verdict
 
 def _key(value):
     value = unicodedata.normalize("NFKC", str(value or "")).casefold()
-    return re.sub(r"\\s+", " ", value).strip(" .,:;|")
+    return re.sub(r"\s+", " ", value).strip(" .,:;|")
 
 
 def normalize_verdict(value):
