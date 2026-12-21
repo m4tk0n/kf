@@ -102,16 +102,23 @@ def parse_listing(html):
 # ---------------------------------------------------------------- detail
 
 def _type_verdict(ctype):
+    """Převod kategorií kdovolal na společný číselník NUMBERSP."""
     t = (ctype or "").lower()
-    if "hlásí se jako" in t or "podvod" in t:
+    if "hlásí se jako" in t or "podvod" in t or "phishing" in t:
         return "scam"
-    if "marketing" in t:
+    if "vymáhání dluh" in t or "inkas" in t:
+        return "debt_collection"
+    if "průzkum" in t or "výzkum" in t or "anket" in t:
+        return "survey"
+    if "automatiz" in t or "robocall" in t:
+        return "robocall"
+    if "marketing" in t or "reklam" in t or "prodejní" in t:
         return "telemarketing"
     if "bezpečné číslo" in t:
         return "safe"
-    if "urážliv" in t:
+    if "urážliv" in t or "spam" in t:
         return "spam"
-    return None        # banka/finance, kurýr, omyl, nerozeznatelný -> rozhodne hodnocení
+    return None        # neurčený typ rozhodne pouze strukturované hodnocení
 
 
 def _comment_verdict(rating, ctype, text, cfg):
