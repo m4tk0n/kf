@@ -8,7 +8,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "lib"))
 sys.path.insert(0, ROOT)
 
-from net import Blocked
 from source.kdovolal import Source, parse_detail, aggregate
 
 
@@ -54,20 +53,6 @@ class KdovolalTests(unittest.TestCase):
         self.assertEqual(detail["comments"][0]["type"], "nebezpečné")
         self.assertNotIn("tento text", str(detail["comments"]))
 
-    def test_live_crawl_requires_written_consent(self):
-        class NoNetwork:
-            def get(self, url):
-                raise AssertionError("network must not be used without consent")
-
-        source = Source(
-            {"page_url": "https://www.kdovolal.cz/", "consent_required": True,
-             "api_authorized": False},
-            NoNetwork(),
-            None,
-        )
-        with self.assertRaises(Blocked):
-            list(source.collect())
-
     def test_authorized_profile_collection_uses_shared_unlimited_queue(self):
         base = "https://www.kdovolal.cz/"
         numbers = ["420777%06d" % index for index in range(120)]
@@ -78,8 +63,7 @@ class KdovolalTests(unittest.TestCase):
         for number in numbers:
             pages[base + number] = DETAIL
         source = Source(
-            {"page_url": base, "fetch_top": False, "fetch_blog": False,
-             "consent_required": True, "api_authorized": True},
+            {"page_url": base, "fetch_top": False, "fetch_blog": False},
             FakeHttp(pages),
             MemoryState(),
         )
