@@ -433,62 +433,29 @@ def remove_source_number(con, cfg, source, number):
 
 
 def add_logged(con, cfg, source, rec):
-    """Zapíše hlášení a vypíše konkrétní změnu evidence."""
+    """Zapíše hlášení; vypíše pouze nové číslo nebo změnu výsledného verdiktu."""
     e164 = normalize(rec.number)
     if not e164:
         return "invalid"
 
     before = con.execute(
-        """SELECT n.id, v.code FROM numbers n
+        """SELECT v.code FROM numbers n
            JOIN verdicts v ON v.id=n.verdict_id WHERE n.e164=?""",
         (e164,),
     ).fetchone()
-    source_id = _source_id(con, source, cfg) if before is not None else None
-    old_observation = None
-    if before is not None:
-        old_observation = con.execute(
-            """SELECT v.code AS verdict, o.first_reported, o.last_reported
-               FROM observations o JOIN verdicts v ON v.id=o.verdict_id
-               WHERE o.number_id=? AND o.source_id=?""",
-            (before["id"], source_id),
-        ).fetchone()
-
     status = add(con, cfg, source, rec)
     after = con.execute(
-        """SELECT n.id, v.code FROM numbers n
+        """SELECT v.code FROM numbers n
            JOIN verdicts v ON v.id=n.verdict_id WHERE n.e164=?""",
         (e164,),
     ).fetchone()
 
     if status == "added" and after is not None:
-        print("+ NOVÉ ČÍSLO %s | výsledný verdikt: %s" %
-              (format_number(e164), after["code"]), flush=True)
-    elif status == "updated" and after is not None:
-        current_observation = con.execute(
-            """SELECT v.code AS verdict, o.first_reported, o.last_reported
-               FROM observations o JOIN verdicts v ON v.id=o.verdict_id
-               WHERE o.number_id=? AND o.source_id=?""",
-            (after["id"], _source_id(con, source, cfg)),
-        ).fetchone()
-        if old_observation is None:
-            detail = "nové hlášení tohoto zdroje"
-        else:
-            old_verdict = old_observation["verdict"]
-            new_verdict = current_observation["verdict"]
-            old_time = old_observation["last_reported"]
-            new_time = current_observation["last_reported"]
-            old_stamp = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(old_time))
-            new_stamp = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(new_time))
-            detail = "verdikt zdroje %s -> %s | čas evidence %s -> %s" % (
-                old_verdict, new_verdict, old_stamp, new_stamp)
-        print("~ AKTUALIZACE EVIDENCE %s | %s | výsledný verdikt: %s" %
-              (format_number(e164), detail, after["code"]), flush=True)
-
-    if before is not None and after is not None and before["code"] != after["code"]:
-        print("- ZMĚNA VÝSLEDNÉHO VERDIKTU %s: %s -> %s" %
+        print("+ nové %s %s" % (format_number(e164), after["code"]), flush=True)
+    elif before is not None and after is not None and before["code"] != after["code"]:
+        print("- akt. %s %s -> %s" %
               (format_number(e164), before["code"], after["code"]), flush=True)
     return status
-
 
 def load_whitelist(con, path):
     """Načte řádky: číslo | název instituce | poznámka."""
