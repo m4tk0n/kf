@@ -220,8 +220,16 @@ def run_police(con, cfg, full=False, max_items=None):
     source_cfg = cfg.get("policie", {})
     http = _http(cfg, source_cfg)
     print("Policie ČR: %s průchod archivem" % ("ÚPLNÝ" if full else "aktualizační"), flush=True)
-    candidates, listing_pages = _crawl_police(http, full, max_items=max_items)
     counts = {"numbers_added": 0, "numbers_updated": 0, "numbers_known": 0, "irrelevant": 0, "failed": 0}
+    try:
+        candidates, listing_pages = _crawl_police(http, full, max_items=max_items)
+    except Exception as exc:
+        # Nedostupný archiv není úspěšná kontrola. Neaktualizujeme stav kontroly
+        # a vrátíme řízení koordinátoru, aby mohl pokračovat RSS a další instituce.
+        counts["failed"] += 1
+        print("Policie ČR: archiv nelze načíst; kontrola nebyla označena jako úspěšná: %s: %s"
+              % (type(exc).__name__, exc), flush=True)
+        return counts
     latest = None
     for index, (url, label) in enumerate(candidates, 1):
         try:
