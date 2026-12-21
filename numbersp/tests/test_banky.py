@@ -44,7 +44,7 @@ class BankSourceTests(unittest.TestCase):
         html = """
         <html><body>
         <h1>Bezpečnostní upozornění</h1>
-        <p>Podvodník vás kontaktuje. V případě potíží volejte naši
+        <p>Podvodník vám volal. V případě potíží kontaktujte naši
         klientskou linku +420 800 123 456.</p>
         </body></html>
         """
