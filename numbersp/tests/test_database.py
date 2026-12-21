@@ -146,6 +146,24 @@ class DatabaseTests(unittest.TestCase):
             ).fetchone()[0],
             1,
         )
+        # Ani starší negativní hlášení nesmí přepsat ověřený kontakt.
+        source_id = db._source_id(self.con, "kdovolal", CFG)
+        scam_id = db._verdict_id(self.con, "scam")
+        number_id = self.con.execute(
+            "SELECT id FROM numbers WHERE e164=?", (number,)
+        ).fetchone()["id"]
+        self.con.execute(
+            """INSERT INTO observations
+               (number_id,source_id,verdict_id,first_reported,last_reported)
+               VALUES(?,?,?,?,?)""",
+            (number_id, source_id, scam_id, 1500, 1500),
+        )
+        db.recompute(self.con, number_id, CFG, now=4000)
+        final_verdict = self.con.execute(
+            """SELECT v.code FROM numbers n JOIN verdicts v ON v.id=n.verdict_id
+               WHERE n.e164=?""", (number,)
+        ).fetchone()["code"]
+        self.assertEqual(final_verdict, "safe")
 
     def test_whitelist_blocks_insert(self):
         number = "+420777123456"
