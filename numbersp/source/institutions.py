@@ -48,6 +48,10 @@ def _run_bank(con, cfg, key, max_items=None, force=False):
                 note="Automaticky nalezeno na oficiální kontaktní stránce: " + page_url,
             )
             counts["official_" + result] += 1
+            if result == "added":
+                print("+ NOVÝ OFICIÁLNÍ KONTAKT %s safe | %s" % (number, name), flush=True)
+            elif result == "updated":
+                print("- AKT. OFICIÁLNÍ KONTAKT %s safe | %s" % (number, name), flush=True)
         pages = source.pages_scanned
         failures = len(source.errors)
         print("[4/5] Další stránky / kanály ... %d úspěšně, %d chyb" % (pages, failures), flush=True)
