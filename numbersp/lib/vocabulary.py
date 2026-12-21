@@ -121,7 +121,7 @@ def classify_source_text(source, text, cfg=None):
     value = str(text or "")
     labels = SOURCE_LABELS.get(source, {})
     for label, verdict in labels.items():
-        if re.search(r"(?<![\\w])" + re.escape(label) + r"(?![\\w])", value, re.I):
+        if re.search(r"(?<![\w])" + re.escape(label) + r"(?![\w])", value, re.I):
             return verdict
     return classify_text(value, None, cfg or {})
 
