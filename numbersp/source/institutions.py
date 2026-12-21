@@ -38,7 +38,7 @@ def _run_police_rss(con, cfg, max_items=None):
             if verdict not in db.VALID_VERDICTS | set(db.ALIASES):
                 counts["invalid"] += 1
                 continue
-            status = db.add(con, cfg, "policie", rec)
+            status = db.add_logged(con, cfg, "policie", rec)
             counts[status] += 1
             con.commit()
     except Exception as exc:  # RSS je doplněk; nesmí zrušit hotový webový sběr.
