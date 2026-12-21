@@ -14,13 +14,13 @@ Volitelné klíče v [kdovolal] (výchozí hodnoty fungují bez úpravy TOML):
   recheck_hours = 12    # jak dlouho se číslo znovu nestahuje (během běhu procesu)
 """
 import html as htmlmod
+import json
 import re
-import time
 import urllib.error
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 
-from base import Rec, Source, strip_html
+from base import Rec, ProfileSource, strip_html
 from vocabulary import (
     SOURCE_RATING_RE, classify_source_label, aggregate_verdicts,
 )
@@ -185,75 +185,50 @@ def blog_numbers(article_html, slug=""):
 
 # ---------------------------------------------------------------- zdroj
 
-class Source(Source):
+class Source(ProfileSource):
     name = "kdovolal"
 
-    def _detail_url(self, num):
-        return self.cfg["page_url"].rstrip("/") + "/" + num.lstrip("+")
-
-    def _queue(self, listing_html):
-        """Číslo + text komentáře z titulky; potom nejhledanější; nakonec čísla z blogu (líně)."""
-        cfg = self.cfg
+    def seed_numbers(self):
+        """Získá kandidátní čísla z výpisu a článků; detailní crawling je společný."""
+        self._require_authorized()
+        listing_html = self.http.get(self.cfg["page_url"])
         recent, top = parse_listing(listing_html)
-        yield from recent
-        if cfg.get("fetch_top", True):
-            for n, _ in top[: int(cfg.get("top_limit", 50))]:
-                yield n, ""
-        if not cfg.get("fetch_blog", True):
-            return
-        fetched = 0
-        for slug in blog_slugs(listing_html):
-            if slug in _blog_done:
-                continue
-            if fetched >= int(cfg.get("blog_budget", 15)):
-                break
-            fetched += 1
-            try:
-                art = self.http.get(self.cfg["page_url"].rstrip("/") + "/blog/%s.html" % slug)
-            except urllib.error.HTTPError:
-                art = ""
-            _blog_done.add(slug)
-            for n in blog_numbers(art, slug):
-                yield n, ""
+        numbers = [number for number, _ in recent]
+        if self.cfg.get("fetch_top", True):
+            numbers.extend(number for number, _ in top)
 
-    def run(self, max_items=None):
-        cfg = self.cfg
-        fetch_detail = bool(cfg.get("fetch_detail", True))
-        recheck = float(cfg.get("recheck_hours", 12)) * 3600
-        budget = int(cfg.get("detail_budget", 60))
-
-        listing_html = self.http.get(cfg["page_url"])
-        seen, count, fetched = set(), 0, 0
-        for num, listing_text in self._queue(listing_html):
-            e164 = normalize(num)                      # 11místná a cizí čísla web neplatí
-            if not e164 or e164 in seen:
-                continue
-            seen.add(e164)
-
-            if fetch_detail:
-                if time.time() - _checked.get(e164, 0) < recheck:
+        if self.cfg.get("fetch_blog", True):
+            visited = set(self._state_value("blog_visited", []))
+            for slug in blog_slugs(listing_html):
+                if slug in visited:
                     continue
-                if fetched >= budget:
-                    break
-                fetched += 1
+                url = self.cfg["page_url"].rstrip("/") + "/blog/%s.html" % slug
                 try:
-                    det = parse_detail(self.http.get(self._detail_url(e164)), cfg)
+                    article = self.http.get(url)
                 except urllib.error.HTTPError as exc:
-                    _checked[e164] = time.time()
-                    if exc.code == 404:
-                        continue
-                    raise
-                _checked[e164] = time.time()
-                verdict, ts = aggregate(det)
-                kinds = Counter(c["type"] for c in det["comments"])
-                cat = ", ".join("%s×%d" % kv for kv in kinds.most_common(2)) or det["risk"]
-                yield Rec(e164, verdict, category=cat,
-                          score=float(det["searches"]) if det["searches"] else None,
-                          reported_at=ts)
-            else:
-                # Bez detailu není k dispozici strukturovaný důkaz; text komentářů se nesbírá.
-                continue
+                    if exc.code != 404:
+                        raise
+                    article = ""
+                visited.add(slug)
+                numbers.extend(blog_numbers(article, slug))
+                if self.state is not None:
+                    self.state.set(
+                        "%s_blog_visited" % self.name,
+                        json.dumps(sorted(visited), ensure_ascii=False),
+                    )
+        return numbers
 
-            count += 1
-            if max_items and count >= max_items:
-                return
+    def detail_url(self, number):
+        return self.cfg["page_url"].rstrip("/") + "/" + normalize(number).lstrip("+")
+
+    def parse_detail(self, html_text, number):
+        detail = parse_detail(html_text, self.cfg)
+        verdict, reported_at = aggregate(detail)
+        kinds = Counter(comment["type"] for comment in detail["comments"])
+        category = ", ".join("%s×%d" % item for item in kinds.most_common(3))
+        if not category:
+            category = detail.get("risk")
+        return Rec(number, verdict, category=category, reported_at=reported_at)
+
+    def related_numbers(self, html_text):
+        return _NUM_HREF.findall(html_text or "")
