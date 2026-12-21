@@ -1,24 +1,250 @@
-"""Registr oficiálních institucí sledovaných NUMBERSP.
+"""Sběr oficiálních bezpečnostních upozornění institucí.
 
-Zatím je zařazena pouze Policie České republiky. Odkazy níže jsou oficiální
-informační stránky k podvodným telefonátům; nejsou to seznamy konkrétních
-útočných čísel. Samotná zmínka čísla v článku proto nesmí automaticky vytvořit
-verdikt scam. Číslo se uloží až tehdy, když ho zdroj výslovně označí jako
-telefonní číslo použité pachatelem.
+Policie ČR se při --full prochází přes archiv kyberkriminality a jeho stránkované
+výpisy. Běžný běh kontroluje pouze aktuální výpisy. Upozornění se ukládají i bez
+telefonního čísla; číslo zmíněné v článku se samo o sobě neklasifikuje jako scam.
 """
+from __future__ import annotations
 
-POLICIE = {
-    "code": "policie",
-    "name": "Policie České republiky",
-    "trust": 10,
-    "half_life": 120,
-    "lock_days": 30,
-    "interval_hours": 168,
-    "urls": (
-        "https://policie.gov.cz/kyberkriminalita/podvodne-telefonaty",
-        "https://policie.gov.cz/kyberkriminalita/vishing",
-        "https://policie.gov.cz/kyberkriminalita/podvody-v-digitalnim-svete",
-    ),
-}
+import hashlib
+import re
+import time
+from datetime import datetime
+from html.parser import HTMLParser
+from urllib.parse import parse_qs, urlencode, urljoin, urlparse, urlunparse
 
-INSTITUTIONS = (POLICIE,)
+import db
+
+POLICE_NAME = "Policie ČR"
+POLICE_ROOTS = (
+    "https://policie.gov.cz/kyberkriminalita/",
+    "https://policie.gov.cz/kyberkriminalita/clanky",
+    "https://policie.gov.cz/kyberkriminalita/bezpecne-v-online-2",
+    "https://policie.gov.cz/kyberkriminalita/podvodne-telefonaty",
+    "https://policie.gov.cz/kyberkriminalita/vishing",
+    "https://policie.gov.cz/kyberkriminalita/falesny-banker-a-policista",
+    "https://policie.gov.cz/kyberkriminalita/podvody-v-digitalnim-svete",
+    "https://policie.gov.cz/kyberkriminalita/seniori---online-podvody-a-kyberkriminalita",
+)
+RELEVANT = re.compile(
+    r"podvod|podvodn|vishing|smishing|phishing|spoof|falešn|kyberkriminal|"
+    r"telefon|telefonát|sms|bank|investič|plateb|pachatel|volal|volaj",
+    re.I,
+)
+SKIP_PATH = re.compile(
+    r"/(kontakty|kontakt|socialni-site|ochrana-osobnich-udaju|"
+    r"mapa-stranek|vyhledavani|sluzebni-pomery)(/|$)", re.I
+)
+DATE_RE = re.compile(r"(?:Publikováno|Zveřejněno|Aktualizace)\s*:?\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})", re.I)
+
+
+class PageParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.text = []
+        self.links = []
+        self._link = None
+        self._skip = 0
+        self.meta = {}
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag in ("script", "style", "noscript", "svg"):
+            self._skip += 1
+        if tag == "meta":
+            key = (attrs.get("property") or attrs.get("name") or "").lower()
+            value = attrs.get("content", "").strip()
+            if key and value:
+                self.meta[key] = value
+        if tag == "a" and attrs.get("href"):
+            self._link = [attrs["href"], []]
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript", "svg") and self._skip:
+            self._skip -= 1
+        if tag == "a" and self._link:
+            self.links.append((self._link[0], " ".join(self._link[1]).strip()))
+            self._link = None
+
+    def handle_data(self, data):
+        if self._skip:
+            return
+        value = re.sub(r"\s+", " ", data).strip()
+        if not value:
+            return
+        self.text.append(value)
+        if self._link is not None:
+            self._link[1].append(value)
+
+
+def parse_date(value):
+    if not value:
+        return None
+    value = value.strip()
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return int(dt.timestamp())
+    except ValueError:
+        pass
+    match = DATE_RE.search(value)
+    if not match:
+        match = re.search(r"(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})", value)
+    if match:
+        day, month, year = map(int, match.groups())
+        try:
+            return int(datetime(year, month, day).timestamp())
+        except ValueError:
+            return None
+    return None
+
+
+def parse_page(html, url):
+    parser = PageParser()
+    parser.feed(html)
+    text = re.sub(r"\s+", " ", " ".join(parser.text)).strip()
+    title = parser.meta.get("og:title") or parser.meta.get("twitter:title")
+    if not title:
+        match = re.search(r"<h1\b[^>]*>(.*?)</h1>", html, re.I | re.S)
+        if match:
+            title = re.sub(r"<[^>]+>", " ", match.group(1))
+            title = re.sub(r"\s+", " ", title).strip()
+    if not title:
+        title = parser.meta.get("title") or urlparse(url).path.rsplit("/", 1)[-1]
+    published = (
+        parser.meta.get("article:published_time")
+        or parser.meta.get("datepublished")
+        or parser.meta.get("dc.date")
+        or ""
+    )
+    if not published:
+        published = text[:500]
+    links = []
+    for href, label in parser.links:
+        absolute = urljoin(url, href)
+        parsed = urlparse(absolute)
+        if parsed.scheme not in ("http", "https") or parsed.netloc.lower() != "policie.gov.cz":
+            continue
+        if SKIP_PATH.search(parsed.path) or parsed.path.lower().endswith(
+            (".jpg", ".jpeg", ".png", ".gif", ".pdf", ".doc", ".docx", ".zip")
+        ):
+            continue
+        if parsed.path.rstrip("/") == urlparse(url).path.rstrip("/"):
+            continue
+        if len(parsed.path.strip("/").split("/")) < 2:
+            continue
+        links.append((urlunparse(parsed._replace(query="", fragment="")), label))
+    return title, text, parse_date(published), links
+
+
+def _page_url(root, page):
+    parsed = urlparse(root)
+    query = parse_qs(parsed.query)
+    query["page"] = [str(page)]
+    query["pageSize"] = ["24"]
+    return urlunparse(parsed._replace(query=urlencode(query, doseq=True)))
+
+
+def _article_candidate(url, label):
+    path = urlparse(url).path.lower()
+    if not path.startswith("/"):
+        return False
+    if path.rstrip("/") in {urlparse(x).path.rstrip("/") for x in POLICE_ROOTS}:
+        return False
+    if path.startswith("/kyberkriminalita/"):
+        return len(path.strip("/").split("/")) >= 2
+    # Články z krajských ředitelství mohou být vypsané v archivu kyberkriminality.
+    return len(path.strip("/").split("/")) >= 2 and len(label) >= 8
+
+
+def _crawl_police(http, full, max_items=None):
+    seen_pages, candidates = set(), {}
+    roots = POLICE_ROOTS if full else POLICE_ROOTS[:3]
+    for root in roots:
+        page_count = 1 if not full else 200
+        empty_pages = 0
+        for page in range(1, page_count + 1):
+            listing_url = root if page == 1 else _page_url(root, page)
+            if listing_url in seen_pages:
+                continue
+            seen_pages.add(listing_url)
+            html = http.get(listing_url)
+            _, _, _, links = parse_page(html, listing_url)
+            before = len(candidates)
+            for url, label in links:
+                if _article_candidate(url, label):
+                    candidates.setdefault(url, label)
+            if len(candidates) == before:
+                empty_pages += 1
+            else:
+                empty_pages = 0
+            if not full or empty_pages >= 2:
+                break
+    ordered = list(candidates.items())
+    if max_items:
+        ordered = ordered[:max_items]
+    return ordered, len(seen_pages)
+
+
+def run_police(con, cfg, full=False, max_items=None):
+    source_cfg = cfg.get("policie", {})
+    http = _http(cfg, source_cfg)
+    now = int(time.time())
+    print("Policie ČR: %s průchod archivem" % ("ÚPLNÝ" if full else "aktualizační"), flush=True)
+    candidates, listing_pages = _crawl_police(http, full, max_items=max_items)
+    counts = {"added": 0, "updated": 0, "known": 0, "irrelevant": 0, "failed": 0}
+    latest = None
+    for index, (url, label) in enumerate(candidates, 1):
+        try:
+            html = http.get(url)
+            title, content, published_at, _ = parse_page(html, url)
+            if not RELEVANT.search(title + " " + content):
+                counts["irrelevant"] += 1
+                continue
+            result = db.save_institution_update(
+                con, POLICE_NAME, url, title or label, content,
+                published_at=published_at, fetched_at=int(time.time()),
+            )
+            counts[result] += 1
+            if published_at is not None:
+                latest = published_at if latest is None else max(latest, published_at)
+            if index % 20 == 0:
+                con.commit()
+                print("Policie ČR: %d/%d | nové %d | změněné %d | beze změny %d" %
+                      (index, len(candidates), counts["added"], counts["updated"], counts["known"]),
+                      flush=True)
+        except Exception as exc:
+            counts["failed"] += 1
+            print("CHYBA článku %s: %s" % (url, exc), flush=True)
+    con.commit()
+    # Stav aktualizujeme pouze po dokončeném běhu; při --full uložíme datum úplného průchodu.
+    db.set_institution_state(
+        con, POLICE_NAME, checked_at=int(time.time()), success_at=int(time.time()),
+        full_scan_at=int(time.time()) if full and not counts["failed"] else None,
+        last_item_date=latest, pages_scanned=listing_pages,
+    )
+    print("Policie ČR: stránky výpisů %d | článků %d | nové %d | změněné %d | beze změny %d | "
+          "nerelevantní %d | chyby %d" %
+          (listing_pages, len(candidates), counts["added"], counts["updated"],
+           counts["known"], counts["irrelevant"], counts["failed"]), flush=True)
+    return counts
+
+
+def _http(cfg, source_cfg):
+    from net import Http
+    global_cfg = cfg.get("global", {})
+    return Http(
+        global_cfg.get("user_agent", "NUMBERSP/1.0 (+local research)"),
+        delay=source_cfg.get("delay", 3.0),
+        jitter=source_cfg.get("jitter", 2.0),
+    )
+
+
+def run_institutions(con, cfg, groups, full=False, max_items=None):
+    """Společné CLI pro skupiny policie/banky/ostatní; nyní je aktivní Policie ČR."""
+    selected = set(groups)
+    if "policie" in selected or "all" in selected:
+        run_police(con, cfg, full=full, max_items=max_items)
+    for group in ("banky", "ostatni"):
+        if group in selected:
+            print("Skupina %s zatím nemá nakonfigurované ověřené adresy zdrojů." % group,
+                  flush=True)
