@@ -535,7 +535,7 @@ def recompute_stale(con, cfg, source, days=7, now=None):
     return len(ids)
 
 
-def add_logged(con, cfg, source, rec, show_new=True, detail=False):
+def add_logged(con, cfg, source, rec, show_new=True, detail=False, show_output=True):
     """Zapíše hlášení; --detail vypíše přesný důvod nové nebo změněné evidence."""
     e164 = normalize(rec.number)
     if not e164:
@@ -594,7 +594,7 @@ def add_logged(con, cfg, source, rec, show_new=True, detail=False):
         print("%s %s | zdroj: %s | verdikt zdroje: %s -> %s | výsledný: %s -> %s | důvod: %s" %
               (prefix, number, source_name, old_source_verdict, new_source_verdict,
                old_total, new_total, reason), flush=True)
-    elif not detail:
+    elif not detail and show_output:
         number = format_number(e164)
         if show_new and status == "added" and after_number is not None:
             print("+nové %s %s" % (number, after_number["code"]), flush=True)
