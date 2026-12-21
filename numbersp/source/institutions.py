@@ -114,7 +114,7 @@ def _run_police_rss(con, cfg, max_items=None):
           % (counts["checked"], counts["added"], counts["updated"], counts["known"]), flush=True)
 
 
-def run_institutions(con, cfg, groups, full=False, max_items=None):
+def run_institutions(con, cfg, groups, full=False, max_items=None, bank_filter=None):
     selected = set(groups)
     if "policie" in selected:
         from source.policie import run_police
@@ -127,6 +127,8 @@ def run_institutions(con, cfg, groups, full=False, max_items=None):
     if "banky" in selected:
         bank_keys = cfg.get("banky", {}).get("banks", [])
         for key in bank_keys:
+            if bank_filter and key != bank_filter:
+                continue
             if key not in cfg or not cfg[key].get("enabled", True):
                 continue
             _run_bank(con, cfg, key, max_items=max_items, force=full)
