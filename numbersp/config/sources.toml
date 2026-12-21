@@ -321,8 +321,7 @@ delay = 2.0
 jitter = 1.0
 urls = []
 
-# Nevolejte.cz zakazuje automatizované roboty a sběr dat třetí stranou.
-# Zdroj je registrován, ale zůstává vypnutý do získání výslovného API přístupu.
+# Nevolejte.cz: adaptér čeká na implementaci oficiálního API klienta.
 [nevolejte]
 name = "nevolejte.cz"
 enabled = true
