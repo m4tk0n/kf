@@ -111,6 +111,37 @@ def dump(con, cfg, name, max_items):
     print("nalezeno záznamů: %d (do DB se nic nezapsalo)" % count)
 
 
+def choose_bank(cfg):
+    """Interaktivní výběr banky; vrací klíč konfigurace, all nebo None."""
+    banks = [
+        key for key in cfg.get("banky", {}).get("banks", [])
+        if key in cfg and cfg[key].get("enabled", True)
+    ]
+    if not banks:
+        print("Nejsou nastavené žádné aktivní banky.")
+        return None
+
+    print("\\nNUMBERSP — výběr banky")
+    print("  0. Zpět / ukončit")
+    print("  A. Všechny banky")
+    for index, key in enumerate(banks, 1):
+        print("  %d. %s" % (index, cfg[key].get("name", key)))
+
+    while True:
+        try:
+            choice = input("\\nVyber banku (číslo, A = všechny): ").strip().lower()
+        except (EOFError, KeyboardInterrupt):
+            print("\\nVýběr zrušen.")
+            return None
+        if choice in {"0", "q", "konec"}:
+            return None
+        if choice in {"a", "vse", "vše", "all"}:
+            return "all"
+        if choice.isdigit() and 1 <= int(choice) <= len(banks):
+            return banks[int(choice) - 1]
+        print("Neplatná volba. Zadej číslo z nabídky, A nebo 0.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", nargs="?")
@@ -118,7 +149,7 @@ def main():
     institution_group = parser.add_mutually_exclusive_group()
     institution_group.add_argument("--institutions", action="store_true", help="sběr všech institucí včetně jejich RSS")
     institution_group.add_argument("--policie", action="store_true", help="sběr Policie ČR včetně jejího RSS")
-    institution_group.add_argument("--banky", nargs="?", const="all", metavar="BANKA", help="sběr všech bank, nebo pouze vybrané banky (např. --banky airbank)")
+    institution_group.add_argument("--banky", nargs="?", const="menu", metavar="BANKA", help="zobrazí výběr bank, nebo spustí vybranou banku (např. --banky airbank)")
     parser.add_argument("--full", action="store_true", help="počáteční úplný průchod archivem institucí")
     parser.add_argument("--dump", action="store_true")
     parser.add_argument("--init", action="store_true")
@@ -154,17 +185,21 @@ def main():
     if selected_institutions:
         from source.institutions import run_institutions
         bank_filter = None
-        if args.banky not in (None, "all"):
+        if args.banky is not None:
             aliases = {
                 "csas": "banka_csas", "csob": "banka_csob", "kb": "banka_kb",
                 "airbank": "banka_airbank", "moneta": "banka_moneta",
                 "fio": "banka_fio", "rb": "banka_rb", "mbank": "banka_mbank",
                 "unicredit": "banka_unicredit",
             }
-            bank_filter = aliases.get(args.banky.lower(), args.banky.lower())
-            configured = cfg.get("banky", {}).get("banks", [])
-            if bank_filter not in configured:
-                parser.error("Neznámá banka %r. Dostupné: %s" % (args.banky, ", ".join(aliases)))
+            selected_bank = choose_bank(cfg) if args.banky == "menu" else args.banky.lower()
+            if selected_bank is None:
+                return
+            if selected_bank != "all":
+                bank_filter = aliases.get(selected_bank, selected_bank)
+                configured = cfg.get("banky", {}).get("banks", [])
+                if bank_filter not in configured:
+                    parser.error("Neznámá banka %r. Dostupné: %s" % (args.banky, ", ".join(aliases)))
         run_institutions(con, cfg, selected_institutions, full=args.full, max_items=args.max, bank_filter=bank_filter)
         return
 
