@@ -16,7 +16,8 @@ INSERT OR IGNORE INTO sources(id,name) VALUES
  (11,'ČOI'),
  (12,'Banky'),
  (13,'Operátoři'),
- (14,'GitHub veřejné seznamy');
+ (14,'GitHub veřejné seznamy'),
+ (15,'nevolejte.cz');
 CREATE TABLE IF NOT EXISTS verdicts (id INTEGER PRIMARY KEY, code TEXT NOT NULL UNIQUE);
 -- Povolené výsledné klasifikace telefonních čísel.
 INSERT OR IGNORE INTO verdicts(id,code) VALUES
@@ -67,6 +68,22 @@ CREATE TABLE IF NOT EXISTS institution_state (
  last_item_date INTEGER,
  pages_scanned INTEGER NOT NULL DEFAULT 0
 );
+
+-- Evidence zveřejněných institucionálních kontaktů. Není to verdikt bezpečnosti.
+-- Jeden kontakt může mít více nezávislých oficiálních URL.
+CREATE TABLE IF NOT EXISTS official_contact_evidence (
+ id INTEGER PRIMARY KEY,
+ e164 TEXT NOT NULL,
+ institution TEXT NOT NULL,
+ source_url TEXT NOT NULL,
+ context TEXT,
+ contact_type TEXT NOT NULL DEFAULT 'unverified',
+ first_seen INTEGER NOT NULL,
+ last_checked INTEGER NOT NULL,
+ UNIQUE(e164, source_url)
+);
+CREATE INDEX IF NOT EXISTS ix_official_contact_e164
+ ON official_contact_evidence(e164);
 
 -- Whitelist zůstává záměrně prázdný: vloží se pouze telefonní čísla
 -- ověřená na oficiálním webu příslušné instituce.
