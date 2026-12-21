@@ -20,7 +20,10 @@ import urllib.error
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 
-from base import Rec, Source, SCAM_RE, classify_text, strip_html
+from base import Rec, Source, classify_text, strip_html
+from vocabulary import (
+    SOURCE_RATING_RE, classify_source_label, aggregate_verdicts,
+)
 from normalize import find_numbers, normalize
 
 # ---------------------------------------------------------------- pomocné
@@ -39,10 +42,6 @@ _COMMENT = re.compile(
 )
 _SEARCHES = re.compile(r"Počet hledání[\s|]*(\d[\d\s]*?)\s*x")
 _RISK = re.compile(r"Rizikovost[\s|]*(%s)" % _RATING, re.I)
-
-PRIORITY = {"scam": 8, "spam": 7, "robocall": 6, "telemarketing": 5,
-            "debt_collection": 4, "survey": 3, "safe": 2}
-
 
 def _clean_script(html):
     return re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", html or "")
@@ -101,40 +100,6 @@ def parse_listing(html):
 
 # ---------------------------------------------------------------- detail
 
-def _type_verdict(ctype):
-    """Převod kategorií kdovolal na společný číselník NUMBERSP."""
-    t = (ctype or "").lower()
-    if "hlásí se jako" in t or "podvod" in t or "phishing" in t:
-        return "scam"
-    if "vymáhání dluh" in t or "inkas" in t:
-        return "debt_collection"
-    if "průzkum" in t or "výzkum" in t or "anket" in t:
-        return "survey"
-    if "automatiz" in t or "robocall" in t:
-        return "robocall"
-    if "marketing" in t or "reklam" in t or "prodejní" in t:
-        return "telemarketing"
-    if "bezpečné číslo" in t:
-        return "safe"
-    if "urážliv" in t or "spam" in t:
-        return "spam"
-    return None        # neurčený typ rozhodne pouze strukturované hodnocení
-
-
-def _comment_verdict(rating, ctype, text, cfg):
-    v = _type_verdict(ctype)
-    if v:
-        return v
-    r = rating.lower()
-    if r == "nebezpečné":
-        return "scam"
-    if r == "obtěžující":
-        return "spam"
-    if r in ("bezpečné", "užitečné"):
-        return "safe"
-    c = classify_text(text, None, cfg)          # neutrální: poslední šance z textu
-    return {"ok": "safe", "unclear": None}.get(c, c)
-
 
 def parse_detail(html, cfg=None):
     """Detail čísla -> dict(searches, risk, comments=[{rating,type,ts,text,verdict}])."""
@@ -153,32 +118,32 @@ def parse_detail(html, cfg=None):
 
     hits = list(_COMMENT.finditer(region))
     comments = []
-    for i, h in enumerate(hits):
-        last = i + 1 == len(hits)
-        seg = region[h.end(): len(region) if last else hits[i + 1].start()]
-        seg = seg.strip(" |")
-        if not last and "|" in seg:                 # za textem následuje přezdívka dalšího komentáře
-            seg = seg.rsplit("|", 1)[0]
-        body = seg.strip(" |")
+    for h in hits:
+        # Zpracovávají se pouze strukturované štítky a čas; text komentáře se nečte.
         ctype = h.group("type").strip(" |")
+        rating = h.group("rating").lower()
+        verdict = classify_source_label("kdovolal", ctype)
+        if verdict == "unknown":
+            verdict = classify_source_label("kdovolal", rating)
         comments.append({
-            "rating": h.group("rating").lower(),
+            "rating": rating,
             "type": ctype,
             "ts": _prague_epoch(h.group("dt")),
-            "text": body,
-            "verdict": _comment_verdict(h.group("rating"), ctype, body, cfg),
+            "verdict": verdict,
         })
     return {"searches": searches, "risk": risk, "comments": comments}
 
 
 def aggregate(detail):
-    """Jeden verdikt za číslo: většina hlasů, při shodě platí přísnější."""
-    votes = Counter(c["verdict"] for c in detail["comments"] if c["verdict"])
-    if not votes:
-        return "unclear", None
-    best = max(votes, key=lambda v: (votes[v], PRIORITY.get(v, 0)))
-    ts = max(c["ts"] for c in detail["comments"] if c["verdict"] == best)
-    return best, ts
+    """Jeden verdikt za číslo podle centrální většiny a priority."""
+    verdict = aggregate_verdicts(
+        comment["verdict"] for comment in detail["comments"]
+    )
+    timestamps = [
+        comment["ts"] for comment in detail["comments"]
+        if comment["verdict"] == verdict and comment["ts"] is not None
+    ]
+    return verdict, max(timestamps) if timestamps else None
 
 
 # ---------------------------------------------------------------- blog
