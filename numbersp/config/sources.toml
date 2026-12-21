@@ -113,7 +113,7 @@ urls = []
 # RSS je součástí kontroly Policie ČR. URL se doplní až po ověření oficiálního kanálu.
 [rss_police]
 enabled = true
-urls = []
+urls = ["https://policie.gov.cz/SCRIPT/rss.aspx?nid=30799"]
 item_keywords = "podvod|vishing|smishing|falešn|výstrah|spoof|phishing"
 verdict = "scam"
 max_items = 100
