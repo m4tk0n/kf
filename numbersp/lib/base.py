@@ -27,8 +27,22 @@ class Source:
         self.cfg, self.http, self.state = cfg, http, state
 
     def run(self, max_items=None):
-        """Generátor Rec (od nejnovějších). Při blokaci ať vyhodí http.Blocked."""
+        """Kontrola nejnovějších záznamů; každý zdroj implementuje vlastní parser."""
         raise NotImplementedError
+
+    def collect(self, max_items=None):
+        """Samostatný průchod archivem/listingy pro vyhledávání dalších záznamů."""
+        raise NotImplementedError(
+            "%s: vlastní parser sběru dat (collect) není implementován" %
+            (self.name or self.__class__.__name__)
+        )
+
+    def recheck_stale(self, numbers, max_items=None):
+        """Opětovná kontrola starých čísel; implementuje ji konkrétní zdroj."""
+        raise NotImplementedError(
+            "%s: vlastní parser kontroly starých čísel není implementován" %
+            (self.name or self.__class__.__name__)
+        )
 
 
 SCAM_RE = re.compile(r"podvod|scam|phishing|vishing|smishing|vylák|spoof|falešn", re.I)
@@ -96,16 +110,48 @@ class ListingSource(Source):
             yield tpl.replace("{n}", str(n))
 
     def parse_page(self, html):
-        return heuristic_parse(html, self.cfg)
+        raise NotImplementedError(
+            "%s: chybí vlastní parse_page(); obecný heuristický parser je zakázán" %
+            (self.name or self.__class__.__name__)
+        )
 
-    def run(self, max_items=None):
+    def collection_pages(self):
+        """Archivní URL; konkrétní zdroj je definuje ve své konfiguraci."""
+        tpl = self.cfg.get("collect_url")
+        if not tpl:
+            return
+        maxp = int(self.cfg.get("collect_max_pages", 1)) if "{n}" in tpl else 1
+        for n in range(1, maxp + 1):
+            yield tpl.replace("{n}", str(n))
+
+    def parse_collection_page(self, html):
+        raise NotImplementedError(
+            "%s: chybí vlastní parse_collection_page()" %
+            (self.name or self.__class__.__name__)
+        )
+
+    def _walk(self, urls, parser, max_items=None):
         count = 0
-        for url in self.pages():
-            recs = self.parse_page(self.http.get(url))
+        for url in urls:
+            recs = parser(self.http.get(url))
             if not recs:
                 break
-            for r in recs:
-                yield r
+            for rec in recs:
+                yield rec
                 count += 1
                 if max_items and count >= max_items:
                     return
+
+    def run(self, max_items=None):
+        """Projde pouze nejnovější stránky; vlastní parse_page je povinný."""
+        yield from self._walk(self.pages(), self.parse_page, max_items)
+
+    def collect(self, max_items=None):
+        """Projde samostatný archiv; nepoužívá parser nejnovějších URL."""
+        urls = self.collection_pages()
+        if urls is None:
+            raise NotImplementedError(
+                "%s: v konfiguraci chybí collect_url pro samostatný sběr" %
+                (self.name or self.__class__.__name__)
+            )
+        yield from self._walk(urls, self.parse_collection_page, max_items)
