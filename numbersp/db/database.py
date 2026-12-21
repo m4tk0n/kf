@@ -454,29 +454,71 @@ def recompute_stale(con, cfg, source, days=7, now=None):
     return len(ids)
 
 
-def add_logged(con, cfg, source, rec, show_new=True):
-    """Zapíše hlášení; vypíše nové číslo nebo změnu výsledného verdiktu."""
+def add_logged(con, cfg, source, rec, show_new=True, detail=False):
+    """Zapíše hlášení; --detail vypíše přesný důvod nové nebo změněné evidence."""
     e164 = normalize(rec.number)
     if not e164:
         return "invalid"
 
-    before = con.execute(
+    source_name = str(cfg.get(source, {}).get("name", source)).strip() or source
+    before_number = con.execute(
         """SELECT v.code FROM numbers n
            JOIN verdicts v ON v.id=n.verdict_id WHERE n.e164=?""",
         (e164,),
     ).fetchone()
-    status = add(con, cfg, source, rec)
-    after = con.execute(
-        """SELECT v.code FROM numbers n
-           JOIN verdicts v ON v.id=n.verdict_id WHERE n.e164=?""",
-        (e164,),
+    before_source = con.execute(
+        """SELECT v.code AS verdict,o.first_reported,o.last_reported
+           FROM observations o JOIN sources s ON s.id=o.source_id
+           JOIN verdicts v ON v.id=o.verdict_id
+           JOIN numbers n ON n.id=o.number_id
+           WHERE n.e164=? AND s.name=?""",
+        (e164, source_name),
     ).fetchone()
 
-    if show_new and status == "added" and after is not None:
-        print("+nové %s %s" % (format_number(e164), after["code"]), flush=True)
-    elif before is not None and after is not None and before["code"] != after["code"]:
-        print("-aktu %s %s -> %s" %
-              (format_number(e164), before["code"], after["code"]), flush=True)
+    status = add(con, cfg, source, rec)
+    after_number = con.execute(
+        """SELECT v.code FROM numbers n
+           JOIN verdicts v ON v.id=n.verdict_id WHERE n.e164=?""",
+        (e164,),
+    ).fetchone()
+    after_source = con.execute(
+        """SELECT v.code AS verdict,o.first_reported,o.last_reported
+           FROM observations o JOIN sources s ON s.id=o.source_id
+           JOIN verdicts v ON v.id=o.verdict_id
+           JOIN numbers n ON n.id=o.number_id
+           WHERE n.e164=? AND s.name=?""",
+        (e164, source_name),
+    ).fetchone()
+
+    if detail and status in {"added", "updated"} and after_source is not None:
+        number = format_number(e164)
+        old_source_verdict = before_source["verdict"] if before_source else "—"
+        new_source_verdict = after_source["verdict"]
+        old_total = before_number["code"] if before_number else "—"
+        new_total = after_number["code"] if after_number else "—"
+
+        if before_number is None:
+            prefix, reason = "+nové", "nové číslo"
+        elif before_source is None:
+            prefix, reason = "+zdroj", "první evidence tohoto zdroje"
+        elif old_source_verdict != new_source_verdict:
+            prefix, reason = "~změna", "změna verdiktu zdroje"
+        elif after_source["last_reported"] > before_source["last_reported"]:
+            prefix, reason = "~aktualizace", "novější datum hlášení"
+        elif after_source["first_reported"] < before_source["first_reported"]:
+            prefix, reason = "~aktualizace", "doplněno starší datum hlášení"
+        else:
+            prefix, reason = "~aktualizace", "změna evidence"
+
+        print("%s %s | zdroj: %s | verdikt zdroje: %s -> %s | výsledný: %s -> %s | důvod: %s" %
+              (prefix, number, source_name, old_source_verdict, new_source_verdict,
+               old_total, new_total, reason), flush=True)
+    elif not detail:
+        if show_new and status == "added" and after_number is not None:
+            print("+nové %s %s" % (format_number(e164), after_number["code"]), flush=True)
+        elif before_number is not None and after_number is not None and before_number["code"] != after_number["code"]:
+            print("-aktu %s %s -> %s" %
+                  (format_number(e164), before_number["code"], after_number["code"]), flush=True)
     return status
 
 def load_whitelist(con, path):
