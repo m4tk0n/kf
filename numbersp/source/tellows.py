@@ -166,10 +166,12 @@ class Source(ProfileSource):
         self.last_homepage_count = page_counts[0] if page_counts else 0
         self.last_stats_count = page_counts[1] if len(page_counts) > 1 else 0
         self.last_seed_count = len(found)
+        stats_label = ("nenastaveno" if len(urls) < 2 else
+                       "nedostupná" if self.last_stats_count is None else
+                       str(self.last_stats_count))
         print("-tellows profily: hlavní stránka %s, statistiky %s, celkem %d jedinečných" %
               ("nedostupná" if self.last_homepage_count is None else self.last_homepage_count,
-               "nepoužito" if self.last_stats_count is None else self.last_stats_count,
-               self.last_seed_count), flush=True)
+               stats_label, self.last_seed_count), flush=True)
         return found
 
     def detail_url(self, number):
