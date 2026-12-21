@@ -171,10 +171,12 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                     rec.verdict = "unknown"
                 if kind in db.VALID_VERDICTS:
                     counts["stale_" + db.add_logged(
-                        con, cfg, name, rec, detail=detail
+                        con, cfg, name, rec, detail=detail, show_output=False
                     )] += 1
                 stale_checked += 1
                 con.commit()
+                print("%d. -kontrola %s %s" %
+                      (stale_checked, db.format_number(e164), kind), flush=True)
             counts["stale"] = stale_checked
             print("-znovu ověřeno %d čísel (DB starší než 7 dnů)" % stale_checked, flush=True)
         except NotImplementedError as exc:
