@@ -34,6 +34,12 @@ VERDICT_PRIORITY = {
 # Klíčem je normalizovaný popisek zdroje; hodnotou je interní verdikt.
 SOURCE_RATING_RE = {"kdovolal": r"nebezpečné|obtěžující|neutrální|bezpečné|užitečné"}
 
+SOURCE_LABEL_DISPLAY = {
+    "tellows": {
+        "sms spam": "SMS spam",
+    },
+}
+
 SOURCE_LABELS = {
     "tellows": {
         "finanční past": "scam",
@@ -179,7 +185,8 @@ def extract_source_label_counts(source, section, full_text=None):
             known for known in labels
             if known.casefold() == match.group(1).casefold()
         )
-        counts[label] = counts.get(label, 0) + int(match.group(2))
+        display_label = SOURCE_LABEL_DISPLAY.get(source, {}).get(label, label)
+        counts[display_label] = counts.get(display_label, 0) + int(match.group(2))
 
     # Některé profily Tellows uvádějí pouze věty „Nkrát hodnoceno jako …“.
     if not counts and full_text:
@@ -190,7 +197,8 @@ def extract_source_label_counts(source, section, full_text=None):
                 re.I,
             )
             for match in pattern.finditer(str(full_text)):
-                counts[label] = counts.get(label, 0) + int(match.group(1))
+                display_label = SOURCE_LABEL_DISPLAY.get(source, {}).get(label, label)
+                counts[display_label] = counts.get(display_label, 0) + int(match.group(1))
     return counts
 
 
