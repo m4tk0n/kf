@@ -6,7 +6,6 @@ telefonního čísla; číslo zmíněné v článku se samo o sobě neklasifikuj
 """
 from __future__ import annotations
 
-import hashlib
 import re
 import time
 from datetime import datetime
@@ -14,6 +13,8 @@ from html.parser import HTMLParser
 from urllib.parse import parse_qs, urlencode, urljoin, urlparse, urlunparse
 
 import db
+from base import Rec
+from normalize import find_numbers
 
 POLICE_NAME = "Policie ČR"
 POLICE_ROOTS = (
@@ -146,6 +147,29 @@ def parse_page(html, url):
     return title, text, parse_date(published), links
 
 
+ATTACK_NUMBER_CONTEXT = re.compile(
+    r"(?:podvodník|pachatel|útočník).{0,100}(?:volal|volá|kontaktoval|telefonoval)|"
+    r"(?:volal|volali|kontaktoval|telefonoval|ozval se).{0,80}z (?:telefonního )?čísla|"
+    r"(?:telefonní )?číslo.{0,60}(?:podvodníka|pachatele|útočníka)",
+    re.I,
+)
+OFFICIAL_NUMBER_CONTEXT = re.compile(
+    r"kontaktujte|zavolejte|volejte|tísňová linka|linka 158|ústředna|"
+    r"telefon:\\s|tel\\.\\s",
+    re.I,
+)
+
+
+def extract_attacker_numbers(text):
+    """Vrátí pouze čísla výslovně spojená s voláním pachatele/útočníka."""
+    found = []
+    for number, start, end in find_numbers(text):
+        context = text[max(0, start - 110):min(len(text), end + 90)]
+        if ATTACK_NUMBER_CONTEXT.search(context) and not OFFICIAL_NUMBER_CONTEXT.search(context):
+            found.append((number, context[:220]))
+    return found
+
+
 def _page_url(root, page):
     parsed = urlparse(root)
     query = parse_qs(parsed.query)
@@ -201,7 +225,7 @@ def run_police(con, cfg, full=False, max_items=None):
     now = int(time.time())
     print("Policie ČR: %s průchod archivem" % ("ÚPLNÝ" if full else "aktualizační"), flush=True)
     candidates, listing_pages = _crawl_police(http, full, max_items=max_items)
-    counts = {"added": 0, "updated": 0, "known": 0, "irrelevant": 0, "failed": 0}
+    counts = {"added": 0, "updated": 0, "known": 0, "irrelevant": 0, "failed": 0, "numbers_added": 0, "numbers_updated": 0}
     latest = None
     for index, (url, label) in enumerate(candidates, 1):
         try:
@@ -215,6 +239,16 @@ def run_police(con, cfg, full=False, max_items=None):
                 published_at=published_at, fetched_at=int(time.time()),
             )
             counts[result] += 1
+            for number, evidence in extract_attacker_numbers(content):
+                number_result = db.add(
+                    con, cfg, "policie",
+                    Rec(number, "scam", category=(title or label)[:60],
+                        reported_at=published_at),
+                )
+                if number_result == "added":
+                    counts["numbers_added"] += 1
+                elif number_result == "updated":
+                    counts["numbers_updated"] += 1
             if published_at is not None:
                 latest = published_at if latest is None else max(latest, published_at)
             if index % 20 == 0:
@@ -233,9 +267,10 @@ def run_police(con, cfg, full=False, max_items=None):
         last_item_date=latest, pages_scanned=listing_pages,
     )
     print("Policie ČR: stránky výpisů %d | článků %d | nové %d | změněné %d | beze změny %d | "
-          "nerelevantní %d | chyby %d" %
+          "nová čísla %d | aktualizovaná čísla %d | nerelevantní %d | chyby %d" %
           (listing_pages, len(candidates), counts["added"], counts["updated"],
-           counts["known"], counts["irrelevant"], counts["failed"]), flush=True)
+           counts["known"], counts["numbers_added"], counts["numbers_updated"],
+           counts["irrelevant"], counts["failed"]), flush=True)
     return counts
 
 
