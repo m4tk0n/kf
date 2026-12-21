@@ -254,8 +254,8 @@ def recompute(con, nid, cfg, now=None):
     active_official = [
         r for r in rows
         if int(_source_cfg(cfg, r["source_name"]).get("weight", 3)) >= 10
-        and int(cfg.get(r["source_name"], {}).get("lock_days", 0)) > 0
-        and now < r["last_reported"] + int(cfg.get(r["source_name"], {}).get("lock_days", 0)) * DAY
+        and int(_source_cfg(cfg, r["source_name"]).get("lock_days", 0)) > 0
+        and now < r["last_reported"] + int(_source_cfg(cfg, r["source_name"]).get("lock_days", 0)) * DAY
     ]
     used = active_official if active_official else rows
 
@@ -263,7 +263,7 @@ def recompute(con, nid, cfg, now=None):
     latest = 0
     for r in used:
         totals[r["verdict"]] = totals.get(r["verdict"], 0.0) + _effective(
-            int(cfg.get(r["source_name"], {}).get("weight", 3)), int(cfg.get(r["source_name"], {}).get("half_life", 365)), r["last_reported"], now
+            int(_source_cfg(cfg, r["source_name"]).get("weight", 3)), int(_source_cfg(cfg, r["source_name"]).get("half_life", 365)), r["last_reported"], now
         )
         latest = max(latest, r["last_reported"])
 
