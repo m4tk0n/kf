@@ -33,7 +33,8 @@ class DatabaseTests(unittest.TestCase):
             "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'"
         )}
         self.assertEqual(names, {
-            "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports"
+            "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports",
+            "institution_updates", "institution_state"
         })
 
     def test_schema_seeds_all_configured_sources(self):
@@ -45,6 +46,45 @@ class DatabaseTests(unittest.TestCase):
         }
         actual = {r[0] for r in self.con.execute("SELECT name FROM sources")}
         self.assertEqual(actual, expected)
+
+    def test_institution_update_is_saved_without_phone_number(self):
+        text = "Policie varuje před falešným bankéřem. Nikdy nepřevádějte peníze."
+        self.assertEqual(
+            db.save_institution_update(
+                self.con, "Policie ČR", "https://policie.gov.cz/test",
+                "Falešný bankéř", text, published_at=100, fetched_at=200,
+            ),
+            "added",
+        )
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM numbers").fetchone()[0], 0)
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM institution_updates").fetchone()[0], 1)
+        self.assertEqual(
+            db.save_institution_update(
+                self.con, "Policie ČR", "https://policie.gov.cz/test",
+                "Falešný bankéř", text, published_at=100, fetched_at=300,
+            ),
+            "known",
+        )
+        self.assertEqual(
+            db.save_institution_update(
+                self.con, "Policie ČR", "https://policie.gov.cz/test",
+                "Falešný bankéř – aktualizace", text + " Nové doporučení.",
+                published_at=100, fetched_at=400,
+            ),
+            "updated",
+        )
+        row = self.con.execute("SELECT revision_count FROM institution_updates").fetchone()
+        self.assertEqual(row[0], 2)
+
+    def test_institution_state_persists_last_successful_run(self):
+        db.set_institution_state(
+            self.con, "Policie ČR", checked_at=100, success_at=100,
+            full_scan_at=100, last_item_date=90, pages_scanned=8,
+        )
+        state = db.institution_state(self.con, "Policie ČR")
+        self.assertEqual(state["last_success"], 100)
+        self.assertEqual(state["last_full_scan"], 100)
+        self.assertEqual(state["pages_scanned"], 8)
 
     def test_verdict_lookup_contains_supported_codes(self):
         expected = {
