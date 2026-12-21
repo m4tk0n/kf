@@ -7,7 +7,19 @@ from collections import Counter
 
 import db
 from net import Blocked, Http
-from access import require_source_access
+
+
+def require_source_access(name, cfg):
+    """Ověří přístup podle jediné centrální konfigurace v sources.toml."""
+    policy = cfg.get("authorization", {})
+    required = set(policy.get("required_sources", []))
+    authorized = set(policy.get("authorized_sources", []))
+    if name in required and name not in authorized:
+        raise Blocked(
+            "Zdroj %s vyžaduje předchozí písemný souhlas provozovatele nebo autorizované API; "
+            "oprávnění se nastavuje pouze v sekci [authorization] souboru sources.toml."
+            % name
+        )
 
 
 def log(cfg, name, message):
