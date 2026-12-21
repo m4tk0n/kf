@@ -19,7 +19,10 @@ score_higher_is_worse = true
 
 [kdomivolal]
 name = "kdomivolal.cz"
-enabled = true
+enabled = false
+mode = "official_api_only"
+api_authorized = false
+api_contact = "kontakt provozovatele KdoMiVolal.cz"
 weight = 3
 half_life = 365
 interval_hours = 2
@@ -29,7 +32,6 @@ page_url = "https://www.kdomivolal.cz/"
 max_pages = 1
 score_bad_min = 8
 score_higher_is_worse = true
-
 [telefonnidatabaze]
 name = "telefonnidatabaze.cz"
 enabled = false
