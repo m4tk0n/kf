@@ -31,6 +31,7 @@ def connect(path):
     _migrate_sources_table(con)
     _migrate_spoofing_columns(con)
     _migrate_whitelist_columns(con)
+    _migrate_observation_dates(con)
     return con
 
 
@@ -116,6 +117,45 @@ def _migrate_whitelist_columns(con):
         con.execute("ALTER TABLE whitelist ADD COLUMN last_verified INTEGER")
         con.commit()
 
+
+def _migrate_observation_dates(con):
+    """Povolí NULL u zdrojových dat; neznámé datum se nesmí nahradit časem scrapingu."""
+    columns = {row["name"]: row for row in con.execute("PRAGMA table_info(observations)")}
+    if not columns or not any(
+        columns.get(name) and columns[name]["notnull"]
+        for name in ("first_reported", "last_reported")
+    ):
+        return
+    con.commit()
+    con.execute("PRAGMA foreign_keys=OFF")
+    try:
+        con.execute("BEGIN")
+        con.execute("DROP TABLE IF EXISTS observations_new")
+        con.execute("""
+            CREATE TABLE observations_new (
+                number_id INTEGER NOT NULL REFERENCES numbers(id) ON DELETE CASCADE,
+                source_id INTEGER NOT NULL REFERENCES sources(id),
+                verdict_id INTEGER NOT NULL REFERENCES verdicts(id),
+                first_reported INTEGER,
+                last_reported INTEGER,
+                PRIMARY KEY(number_id,source_id)
+            ) WITHOUT ROWID
+        """)
+        con.execute("""
+            INSERT INTO observations_new
+                (number_id,source_id,verdict_id,first_reported,last_reported)
+            SELECT number_id,source_id,verdict_id,first_reported,last_reported
+            FROM observations
+        """)
+        con.execute("DROP TABLE observations")
+        con.execute("ALTER TABLE observations_new RENAME TO observations")
+        con.execute("CREATE INDEX IF NOT EXISTS ix_observations_source ON observations(source_id)")
+        con.commit()
+    except Exception:
+        con.rollback()
+        raise
+    finally:
+        con.execute("PRAGMA foreign_keys=ON")
 
 
 def record_official_contact(con, number, institution, source_url, context=None,
@@ -299,6 +339,10 @@ def _source_cfg(cfg, source_name):
     return {}
 
 def _effective(trust, half_life, reported, now):
+    # Neznámé datum nezískává falešné stáří ani falešnou aktuálnost.
+    # Do výsledku vstupuje pouze důvěryhodnost zdroje, bez časového útlumu.
+    if reported is None:
+        return float(trust)
     age = max(0.0, (now - reported) / DAY)
     return float(trust) * 0.5 ** (age / max(1, int(half_life)))
 
@@ -321,23 +365,28 @@ def recompute(con, nid, cfg, now=None):
         r for r in rows
         if int(_source_cfg(cfg, r["source_name"]).get("weight", 3)) >= 10
         and int(_source_cfg(cfg, r["source_name"]).get("lock_days", 0)) > 0
+        and r["last_reported"] is not None
         and now < r["last_reported"] + int(_source_cfg(cfg, r["source_name"]).get("lock_days", 0)) * DAY
     ]
     used = active_official if active_official else rows
 
     totals = {}
-    latest = 0
+    latest = None
     for r in used:
         totals[r["verdict"]] = totals.get(r["verdict"], 0.0) + _effective(
             int(_source_cfg(cfg, r["source_name"]).get("weight", 3)), int(_source_cfg(cfg, r["source_name"]).get("half_life", 365)), r["last_reported"], now
         )
-        latest = max(latest, r["last_reported"])
+        if r["last_reported"] is not None:
+            latest = r["last_reported"] if latest is None else max(latest, r["last_reported"])
 
     verdict = max(totals, key=lambda x: (totals[x], VERDICT_PRIORITY.get(x, 0)))
-    con.execute(
-        "UPDATE numbers SET verdict_id=?, last_seen=MAX(last_seen, ?) WHERE id=?",
-        (_verdict_id(con, verdict), latest, nid),
-    )
+    con.execute("UPDATE numbers SET verdict_id=? WHERE id=?", (_verdict_id(con, verdict), nid))
+    if latest is not None:
+        con.execute(
+            "UPDATE numbers SET last_seen=MAX(last_seen, ?) WHERE id=?",
+            (latest, nid),
+        )
+
     return verdict
 
 
@@ -368,7 +417,7 @@ def add(con, cfg, source, rec, now=None):
     source_cfg = cfg.get(source, {})
     trust = int(source_cfg.get("weight", 3))
     official = trust >= 10
-    reported = int(rec.reported_at) if rec.reported_at is not None else now
+    reported = int(rec.reported_at) if rec.reported_at is not None else None
 
     number = con.execute("SELECT id FROM numbers WHERE e164=?", (e164,)).fetchone()
     if number is None:
@@ -389,6 +438,7 @@ def add(con, cfg, source, rec, now=None):
         if any(
             int(_source_cfg(cfg, r["name"]).get("weight", 3)) >= 10
             and int(_source_cfg(cfg, r["name"]).get("lock_days", 0)) > 0
+            and r["last_reported"] is not None
             and now < r["last_reported"] + int(_source_cfg(cfg, r["name"]).get("lock_days", 0)) * DAY
             for r in locked_rows
         ):
@@ -408,20 +458,25 @@ def add(con, cfg, source, rec, now=None):
             (nid, source_id, verdict_id, reported, reported),
         )
         status = "added" if status == "added" else "updated"
-    elif rec.reported_at is None or reported >= old["last_reported"]:
+    else:
+        old_first = old["first_reported"]
+        old_last = old["last_reported"]
+        first_reported = old_first
+        last_reported = old_last
+        if reported is not None:
+            first_reported = reported if old_first is None else min(old_first, reported)
+            last_reported = reported if old_last is None else max(old_last, reported)
         con.execute(
             """UPDATE observations
-               SET verdict_id=?, first_reported=MIN(first_reported, ?),
-                   last_reported=MAX(last_reported, ?)
+               SET verdict_id=?, first_reported=?, last_reported=?
                WHERE number_id=? AND source_id=?""",
-            (verdict_id, reported, reported, nid, source_id),
+            (verdict_id, first_reported, last_reported, nid, source_id),
         )
-        status = "updated" if old["verdict_id"] != verdict_id or reported > old["last_reported"] else "known"
-    elif reported < old["first_reported"]:
-        con.execute(
-            "UPDATE observations SET first_reported=? WHERE number_id=? AND source_id=?",
-            (reported, nid, source_id),
-        )
+        status = "updated" if (
+            old["verdict_id"] != verdict_id
+            or first_reported != old_first
+            or last_reported != old_last
+        ) else "known"
 
     recompute(con, nid, cfg, now)
     con.execute("UPDATE numbers SET last_seen=? WHERE id=?", (now, nid))
