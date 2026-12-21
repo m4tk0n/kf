@@ -106,10 +106,13 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
             print("-uloženo: %d nových, %d aktualizovaných; nejasných nových přeskočeno: %d" %
                   (counts["added"], counts["updated"],
                    counts["unclear_new_skipped"]), flush=True)
-        except Blocked:
+        except Blocked as exc:
             blocked = True
+            print("-%s: kontrola posledních URL pozastavena: %s" %
+                  (name, exc), flush=True)
         except Exception as exc:
-            note = "CHYBA: %s: %s" % (type(exc).__name__, exc)
+            note = "CHYBA kontroly posledních URL: %s: %s" % (type(exc).__name__, exc)
+            print("-%s: %s" % (name, note), flush=True)
 
     if ("stare" in phases):
         phase("kontrola db starších 7 dnů")
@@ -156,7 +159,8 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
         except NotImplementedError as exc:
             print("-kontrola starých čísel zatím nemá vlastní parser: %s" % exc, flush=True)
         except Exception as exc:
-            note = "CHYBA DB: %s: %s" % (type(exc).__name__, exc)
+            note = "CHYBA kontroly starých záznamů: %s: %s" % (type(exc).__name__, exc)
+            print("-%s: %s" % (name, note), flush=True)
 
     if ("sber" in phases):
         phase("sběr dat")
