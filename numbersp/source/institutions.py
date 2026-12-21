@@ -163,7 +163,7 @@ def _crawl_police(http, full, max_items=None):
         page_count = 1 if not full else 200
         empty_pages = 0
         for page in range(1, page_count + 1):
-            listing_url = root if page == 1 else _page_url(root, page)
+            listing_url = root if page == 1 else _page_url(root, page - 1)
             if listing_url in seen_pages:
                 continue
             seen_pages.add(listing_url)
