@@ -29,53 +29,43 @@ def connect(path):
     _migrate_sources_table(con)
     _migrate_spoofing_columns(con)
     _migrate_whitelist_columns(con)
-    _migrate_parser_state_column(con)
     return con
 
 
 class State:
-    """Trvalý stav parseru konkrétního zdroje uložený v tabulce stavů."""
+    """Trvalý stav parseru konkrétního zdroje v samostatném JSON souboru."""
 
     def __init__(self, con=None, source=None):
-        self.con = con
         self.source = str(source or "")
+        safe_source = "".join(ch for ch in self.source if ch.isalnum() or ch in "-_")
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        self.path = os.path.join(root, "data", "state", safe_source + ".json")
         self.data = {}
 
     def _read(self):
-        if self.con is None or not self.source:
+        if not self.source:
             return self.data
-        row = self.con.execute(
-            """SELECT st.parser_state FROM institution_state st
-               JOIN sources s ON s.id=st.source_id WHERE s.name=?""",
-            (self.source,),
-        ).fetchone()
-        if not row or not row["parser_state"]:
-            return {}
         try:
-            value = json.loads(row["parser_state"])
+            with open(self.path, encoding="utf-8") as stream:
+                value = json.load(stream)
             return value if isinstance(value, dict) else {}
-        except (TypeError, ValueError):
+        except (OSError, TypeError, ValueError):
             return {}
 
     def get(self, key, default=None):
         return self._read().get(str(key), default)
 
     def set(self, key, value):
-        if self.con is None or not self.source:
+        if not self.source:
             self.data[str(key)] = value
             return
-        self.con.execute("INSERT OR IGNORE INTO sources(name) VALUES(?)", (self.source,))
-        source_id = self.con.execute(
-            "SELECT id FROM sources WHERE name=?", (self.source,)
-        ).fetchone()["id"]
         state = self._read()
         state[str(key)] = value
-        self.con.execute(
-            """INSERT INTO institution_state(source_id,parser_state) VALUES(?,?)
-               ON CONFLICT(source_id) DO UPDATE SET parser_state=excluded.parser_state""",
-            (source_id, json.dumps(state, ensure_ascii=False)),
-        )
-        self.con.commit()
+        os.makedirs(os.path.dirname(self.path), exist_ok=True)
+        temporary = self.path + ".tmp"
+        with open(temporary, "w", encoding="utf-8") as stream:
+            json.dump(state, stream, ensure_ascii=False)
+        os.replace(temporary, self.path)
 
 
 def _migrate_sources_table(con):
@@ -124,14 +114,6 @@ def _migrate_whitelist_columns(con):
         con.execute("ALTER TABLE whitelist ADD COLUMN last_verified INTEGER")
         con.commit()
 
-
-
-def _migrate_parser_state_column(con):
-    """Doplní trvalý stav parserů bez přidávání další databázové tabulky."""
-    cols = {r["name"] for r in con.execute("PRAGMA table_info(institution_state)")}
-    if "parser_state" not in cols:
-        con.execute("ALTER TABLE institution_state ADD COLUMN parser_state TEXT")
-        con.commit()
 
 
 def record_official_contact(con, number, institution, source_url, context=None,
