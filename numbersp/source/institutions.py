@@ -35,20 +35,19 @@ def _run_bank(con, cfg, key, max_items=None, force=False):
     print("[1/5] Připojení ke zdrojům ... OK", flush=True)
     print("[2/5] Načítání stránek a RSS ...", flush=True)
     counts = Counter()
-    # Pouze ručně ověřené kontakty z oficiálního webu se zapisují jako safe.
-    # Čísla nalezená v bezpečnostních varováních zůstávají odděleně scam.
-    for number in bank.get("official_numbers", []):
-        result = db.add_official_contact(
-            con, number, name,
-            note="Oficiální kontakt ověřený na webu instituce",
-        )
-        counts["official_" + result] += 1
-    print("[3/5] Kontrola bezpečnostních oznámení ...", flush=True)
+    print("[3/5] Kontrola bezpečnostních oznámení a hledání kontaktů ...", flush=True)
     try:
         for rec in source.run(max_items):
             counts["numbers"] += 1
             counts[db.add_logged(con, cfg, key, rec)] += 1
             con.commit()
+        # Oficiální kontakty se zapisují až po dokončení parsování stránek.
+        for number, page_url in source.official_contacts:
+            result = db.add_official_contact(
+                con, number, name,
+                note="Automaticky nalezeno na oficiální kontaktní stránce: " + page_url,
+            )
+            counts["official_" + result] += 1
         pages = source.pages_scanned
         failures = len(source.errors)
         print("[4/5] Další stránky / kanály ... %d úspěšně, %d chyb" % (pages, failures), flush=True)
