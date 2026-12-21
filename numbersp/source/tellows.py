@@ -33,19 +33,19 @@ _TYPE_LABELS = {
     "Legitimní číslo": "safe",
 }
 _LABEL_PATTERN = re.compile(
-    r"(?<![\\w])(" + "|".join(
+    r"(?<![\w])(" + "|".join(
         re.escape(label) for label in sorted(_TYPE_LABELS, key=len, reverse=True)
-    ) + r")\\s*(\\d+)\\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
+    ) + r")\s*(\d+)\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
     re.I,
 )
 _SCORE = re.compile(
-    r"(?:Skóre telefonního čísla|tellows\\s+score)\\s*[:=]\\s*([1-9])",
+    r"(?:Skóre telefonního čísla|tellows\s+score)\s*[:=]\s*([1-9])",
     re.I,
 )
 _REVIEW_PATTERNS = (
-    re.compile(r"Hodnocení\\s*:?\\s*(\\d+)", re.I),
-    re.compile(r"(\\d+)\\s+Hodnocení", re.I),
-    re.compile(r"(\\d+)\\s+(?:reviews?|Bewertungen)", re.I),
+    re.compile(r"Hodnocení\s*:?\s*(\d+)", re.I),
+    re.compile(r"(\d+)\s+Hodnocení", re.I),
+    re.compile(r"(\d+)\s+(?:reviews?|Bewertungen)", re.I),
 )
 
 
@@ -64,8 +64,8 @@ def parse_detail(html_text, number):
     if reviews <= 0:
         return None
 
-    start = re.search(r"Typy hovorů\\s*:?", plain, re.I)
-    end = re.search(r"Jméno volajícího\\s*:?", plain, re.I)
+    start = re.search(r"Typy hovorů\s*:?", plain, re.I)
+    end = re.search(r"Jméno volajícího\s*:?", plain, re.I)
     if not start or not end or end.start() <= start.end():
         return None
     section = plain[start.end():end.start()]
@@ -83,7 +83,7 @@ def parse_detail(html_text, number):
     if not verdict_counts:
         for label, verdict in _TYPE_LABELS.items():
             match = re.search(
-                r"(\\d+)\\s*krát\\s+hodnoceno\\s+jako\\s+" + re.escape(label),
+                r"(\d+)\s*krát\s+hodnoceno\s+jako\s+" + re.escape(label),
                 plain, re.I,
             )
             if match:
