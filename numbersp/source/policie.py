@@ -237,17 +237,13 @@ class Source(BaseSource):
         self.irrelevant = 0
         self.latest_item_date = None
 
-        print("[1/5] Připojení k webu policie.gov.cz ...", flush=True)
         try:
             first_html = self.http.get(POLICE_ROOTS[0])
         except Exception as exc:
             self.errors.append((POLICE_ROOTS[0], "%s: %s" % (type(exc).__name__, exc)))
-            print("[1/5] Připojení k webu policie.gov.cz ... CHYBA: %s: %s"
                   % (type(exc).__name__, exc), flush=True)
             return
 
-        print("[1/5] Připojení k webu policie.gov.cz ... OK", flush=True)
-        print("[2/5] Načítání archivních stránek ...", flush=True)
         try:
             candidates, listing_pages = _crawl_police(
                 self.http, bool(self.cfg.get("full", False)),
@@ -260,11 +256,6 @@ class Source(BaseSource):
             return
 
         self.pages_scanned = listing_pages
-        print("[2/5] Načítání archivních stránek ... OK", flush=True)
-        print("      Stránek načteno: %d" % listing_pages, flush=True)
-        print("      Nalezených oznámení: %d" % len(candidates), flush=True)
-        print("[3/5] Kontrola jednotlivých oznámení ...", flush=True)
-        print("[4/5] Kontrola detailních stránek ...", flush=True)
 
         for index, (url, label) in enumerate(candidates, 1):
             try:
