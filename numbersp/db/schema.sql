@@ -30,7 +30,7 @@ CREATE TABLE IF NOT EXISTS observations (
  number_id INTEGER NOT NULL REFERENCES numbers(id) ON DELETE CASCADE,
  source_id INTEGER NOT NULL REFERENCES sources(id),
  verdict_id INTEGER NOT NULL REFERENCES verdicts(id),
- first_reported INTEGER NOT NULL, last_reported INTEGER NOT NULL,
+ first_reported INTEGER, last_reported INTEGER,
  PRIMARY KEY(number_id,source_id)
 ) WITHOUT ROWID;
 CREATE INDEX IF NOT EXISTS ix_observations_source ON observations(source_id);
