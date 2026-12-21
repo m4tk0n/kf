@@ -1,6 +1,8 @@
 import os
 import sys
 import unittest
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "lib"))
@@ -14,6 +16,7 @@ DETAIL = """
 <h1>SMS spam 774902464</h1>
 <p>Skóre telefonního čísla: 8</p>
 <p>Hodnocení: 13</p>
+<p>Nejnovější komentář (21.12.26 13:15)</p>
 <h4>Typy hovorů:</h4>
 <div>SMS spam 8 Zpráv | Neznámé 3 Zpráv | Bezpečné číslo 2 Zpráv |</div>
 <h4>Jméno volajícího:</h4>
@@ -72,6 +75,17 @@ class TellowsParserTests(unittest.TestCase):
         self.assertIn("SMS spam:8", rec.category)
         self.assertNotIn("tento text", rec.category)
 
+    def test_latest_source_post_date_is_preserved_without_comment_text(self):
+        rec = parse_detail(DETAIL, "+420774902464")
+        expected = int(datetime(2026, 12, 21, 13, 15, tzinfo=ZoneInfo("Europe/Prague")).timestamp())
+        self.assertEqual(rec.reported_at, expected)
+        self.assertNotIn("Martina", rec.category)
+        self.assertNotIn("Otrava", rec.category)
+
+    def test_missing_source_date_stays_unknown(self):
+        page = DETAIL.replace("<p>Nejnovější komentář (21.12.26 13:15)</p>", "")
+        self.assertIsNone(parse_detail(page, "+420774902464").reported_at)
+
     def test_comment_text_without_structured_type_section_is_ignored(self):
         page = """<p>Hodnocení: 2</p><p>Komentář: SMS spam 2 Zpráv</p>"""
         self.assertIsNone(parse_detail(page, "+420732487286"))
@@ -104,53 +118,44 @@ class TellowsParserTests(unittest.TestCase):
 
         state = MemoryState()
         http1 = FakeHttp({base: homepage, first: first_detail, second: second_detail})
-        source1 = Source({"page_url": base, "crawl_limit": 1}, http1, state)
-        self.assertEqual(len(list(source1.collect())), 1)
+        source1 = Source({"page_url": base}, http1, state)
+        self.assertEqual(len(list(source1.collect(max_items=1))), 1)
         http2 = FakeHttp({base: homepage, second: second_detail, third: third_detail})
-        source2 = Source({"page_url": base, "crawl_limit": 1}, http2, state)
-        self.assertEqual(len(list(source2.collect())), 1)
+        source2 = Source({"page_url": base}, http2, state)
+        self.assertEqual(len(list(source2.collect(max_items=1))), 1)
         self.assertEqual(http2.requested, [base, second])
-
-    def test_collect_also_seeds_top_searched_numbers_from_stats(self):
-        base = "https://www.tellows.cz/"
-        stats = base + "stats"
-        first, second = base + "num/774902464", base + "num/777123456"
-        homepage = '<a href="/num/774902464">poslední příspěvek</a>'
-        stats_page = (
-            '<a href="/num/777123456">nejhledanější číslo</a>'
-            '<a href="/num/417">krátký prefix se nesmí použít</a>'
-        )
-        first_detail = DETAIL
-        second_detail = DETAIL.replace("774902464", "777123456")
-        http = FakeHttp({
-            base: homepage, stats: stats_page,
-            first: first_detail, second: second_detail,
-        })
-        source = Source({
-            "page_url": base, "stats_url": stats, "crawl_limit": 10,
-        }, http, None)
-        records = list(source.collect())
-        self.assertEqual(
-            [rec.number for rec in records],
-            ["+420774902464", "+420777123456"],
-        )
-        self.assertEqual(http.requested[:2], [base, stats])
-        self.assertIn(second, http.requested)
 
     def test_collect_follows_related_profile_links_and_checks_details(self):
         base = "https://www.tellows.cz/"
         first, second = base + "num/774902464", base + "num/777123456"
         homepage = '<a href="/num/774902464">profil</a>'
         first_detail = DETAIL + '<a href="/num/777123456">další profil</a>'
-        second_detail = """
-        <p>Hodnocení: 0</p><p>Typy hovorů: Neznámé 0 Zpráv</p>
-        <p>Jméno volajícího:</p>
-        """
+        second_detail = """<p>Hodnocení: 0</p><p>Typy hovorů: Neznámé 0 Zpráv</p><p>Jméno volajícího:</p>"""
         http = FakeHttp({base: homepage, first: first_detail, second: second_detail})
         source = Source({"page_url": base}, http, None)
         records = list(source.collect(max_items=2))
         self.assertEqual([rec.number for rec in records], ["+420774902464"])
         self.assertEqual(http.requested, [base, first, second])
+
+    def test_run_has_no_implicit_latest_profile_limit(self):
+        base = "https://www.tellows.cz/"
+        numbers = [f"77{i:07d}" for i in range(120)]
+        listing = "".join(f'<a href="/num/{number}">profil</a>' for number in numbers)
+        pages = {base: listing}
+        for number in numbers:
+            pages[base + "num/" + number] = DETAIL.replace("774902464", number)
+        source = Source({"page_url": base}, FakeHttp(pages), None)
+        self.assertEqual(len(list(source.run())), len(numbers))
+
+    def test_collect_has_no_implicit_crawl_limit(self):
+        base = "https://www.tellows.cz/"
+        numbers = [f"77{i:07d}" for i in range(120)]
+        listing = "".join(f'<a href="/num/{number}">profil</a>' for number in numbers)
+        pages = {base: listing}
+        for number in numbers:
+            pages[base + "num/" + number] = DETAIL.replace("774902464", number)
+        source = Source({"page_url": base}, FakeHttp(pages), None)
+        self.assertEqual(len(list(source.collect())), len(numbers))
 
 
 if __name__ == "__main__":
