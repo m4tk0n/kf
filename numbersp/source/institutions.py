@@ -5,6 +5,8 @@ RSS je součástí příslušné instituce, nikoli samostatná skupina.
 """
 from __future__ import annotations
 
+from collections import Counter
+
 import db
 from net import Http
 
@@ -28,20 +30,23 @@ def _run_police_rss(con, cfg, max_items=None):
         jitter=rss_cfg.get("jitter", 2.0),
     )
     source = Source(rss_cfg, http, db.State())
-    counts = {"checked": 0, "added": 0, "updated": 0, "known": 0, "invalid": 0}
+    counts = Counter()
     for rec in source.run(max_items):
         counts["checked"] += 1
         verdict = (rec.verdict or "").lower()
         if verdict not in db.VALID_VERDICTS | set(db.ALIASES):
             counts["invalid"] += 1
             continue
-        counts[db.add(con, cfg, "policie", rec)] += 1
+        status = db.add(con, cfg, "policie", rec)
+        counts[status] += 1
         con.commit()
 
     con.commit()
     print(
-        "Policie ČR RSS: zkontrolováno %d | nových %d | aktualizovaných %d | známých %d | neplatných %d"
-        % (counts["checked"], counts["added"], counts["updated"], counts["known"], counts["invalid"]),
+        "Policie ČR RSS: záznamů %d | nových %d | aktualizovaných %d | známých %d | "
+        "přeskočeno %d | whitelist %d | neplatných %d"
+        % (counts["checked"], counts["added"], counts["updated"], counts["known"],
+           counts["skipped"] + counts["locked"], counts["whitelist"], counts["invalid"]),
         flush=True,
     )
 
