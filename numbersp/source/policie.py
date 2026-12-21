@@ -215,5 +215,72 @@ def _crawl_police(http, full, max_items=None):
 
 
 
+
+def run_police(con, cfg, full=False, max_items=None):
+    source_cfg = cfg.get("policie", {})
+    http = _http(cfg, source_cfg)
+    print("Policie ČR: %s průchod archivem" % ("ÚPLNÝ" if full else "aktualizační"), flush=True)
+    candidates, listing_pages = _crawl_police(http, full, max_items=max_items)
+    counts = {"numbers_added": 0, "numbers_updated": 0, "numbers_known": 0, "irrelevant": 0, "failed": 0}
+    latest = None
+    for index, (url, label) in enumerate(candidates, 1):
+        try:
+            html = http.get(url)
+            title, content, published_at, _ = parse_page(html, url)
+            if not RELEVANT.search(title + " " + content):
+                counts["irrelevant"] += 1
+                continue
+            for number, evidence in extract_attacker_numbers(content):
+                result = db.add(
+                    con, cfg, "policie",
+                    Rec(number, "scam", category=(title or label)[:60],
+                        reported_at=published_at),
+                )
+                if result == "added":
+                    counts["numbers_added"] += 1
+                elif result == "updated":
+                    counts["numbers_updated"] += 1
+                elif result == "known":
+                    counts["numbers_known"] += 1
+            if published_at is not None:
+                latest = published_at if latest is None else max(latest, published_at)
+            if index % 20 == 0:
+                con.commit()
+                print(
+                    "Policie ČR: %d/%d | nová čísla %d | aktualizovaná %d | známá %d"
+                    % (index, len(candidates), counts["numbers_added"],
+                       counts["numbers_updated"], counts["numbers_known"]),
+                    flush=True,
+                )
+        except Exception as exc:
+            counts["failed"] += 1
+            print("CHYBA článku %s: %s" % (url, exc), flush=True)
+    con.commit()
+    checked_at = int(time.time())
+    db.set_institution_state(
+        con, POLICE_NAME, checked_at=checked_at, success_at=checked_at,
+        full_scan_at=checked_at if full and not counts["failed"] else None,
+        last_item_date=latest, pages_scanned=listing_pages,
+    )
+    print(
+        "Policie ČR: stránky výpisů %d | článků %d | nová čísla %d | aktualizovaná %d | "
+        "známá %d | nerelevantní %d | chyby %d"
+        % (listing_pages, len(candidates), counts["numbers_added"],
+           counts["numbers_updated"], counts["numbers_known"],
+           counts["irrelevant"], counts["failed"]),
+        flush=True,
+    )
+    return counts
+
+
+def _http(cfg, source_cfg):
+    from net import Http
+    global_cfg = cfg.get("global", {})
+    return Http(
+        global_cfg.get("user_agent", "NUMBERSP/1.0 (+local research)"),
+        delay=source_cfg.get("delay", 3.0),
+        jitter=source_cfg.get("jitter", 2.0),
+    )
+
 # Zachování běžného rozhraní Source pro kompatibilitu s run.py.
 from source.rss_police import Source
