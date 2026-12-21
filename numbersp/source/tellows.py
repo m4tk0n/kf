@@ -3,7 +3,8 @@ import html
 import re
 from collections import Counter
 from datetime import datetime, timedelta, timezone
-from urllib.parse import urljoin
+from html.parser import HTMLParser
+from urllib.parse import unquote, urljoin, urlsplit
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from base import Rec, ProfileSource, strip_html
@@ -11,10 +12,24 @@ from normalize import normalize
 from vocabulary import classify_source_counts, extract_source_label_counts
 
 
-_NUMBER_LINK = re.compile(
-    r"""href\s*=\s*["'](?:https?://(?:www\.)?tellows\.cz)?/num/(?:%2B|\+)?(\d{9,15})/?(?:[?#][^"']*)?["']""",
-    re.I,
-)
+class _NumberLinks(HTMLParser):
+    """Extrahuje pouze úplné telefonní profily z href /num/<číslo>."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.numbers = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "a":
+            return
+        href = dict(attrs).get("href")
+        if not href:
+            return
+        path = unquote(urlsplit(href).path)
+        match = re.fullmatch(r"/num/(?:\\+)?(\\d{9,15})/?", path, re.I)
+        if match:
+            self.numbers.append(match.group(1))
+
 
 _SCORE = re.compile(
     r"(?:Skóre telefonního čísla|tellows\s+score)\s*[:=]\s*([1-9])",
@@ -105,8 +120,11 @@ class Source(ProfileSource):
     name = "tellows"
 
     def _listing_numbers(self, page):
+        """Načte telefonní čísla z reálných odkazů na profily, ne z textu stránky."""
+        parser = _NumberLinks()
+        parser.feed(page or "")
         found, seen = [], set()
-        for raw in _NUMBER_LINK.findall(page or ""):
+        for raw in parser.numbers:
             number = normalize(raw)
             if number and number not in seen:
                 seen.add(number)
