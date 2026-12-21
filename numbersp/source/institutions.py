@@ -180,7 +180,7 @@ def run_institutions(con, cfg, groups, full=False, max_items=None, bank_filter=N
         for key in bank_keys:
             if bank_filter and key != bank_filter:
                 continue
-            if key not in cfg or not cfg[key].get("enabled", True):
+            if key not in cfg:
                 continue
             _run_bank(con, cfg, key, max_items=max_items, force=full)
 
