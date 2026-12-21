@@ -36,6 +36,8 @@ SKIP_PATH = re.compile(
     r"mapa-stranek|vyhledavani|sluzebni-pomery)(/|$)", re.I
 )
 DATE_RE = re.compile(r"(?:Publikováno|Zveřejněno|Aktualizace)\s*:?\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})", re.I)
+CZECH_DATE_RE = re.compile(r"(?:Publikováno|Zveřejněno|Aktualizace)\s*:?\s*(\d{1,2})\.\s*(ledna|února|března|dubna|května|června|července|srpna|září|října|listopadu|prosince)\s+(\d{4})", re.I)
+CZECH_MONTHS = {name: index for index, name in enumerate(("", "ledna", "února", "března", "dubna", "května", "června", "července", "srpna", "září", "října", "listopadu", "prosince")) if name}
 
 
 class PageParser(HTMLParser):
@@ -87,15 +89,23 @@ def parse_date(value):
     except ValueError:
         pass
     match = DATE_RE.search(value)
-    if not match:
-        match = re.search(r"(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})", value)
     if match:
         day, month, year = map(int, match.groups())
-        try:
-            return int(datetime(year, month, day).timestamp())
-        except ValueError:
-            return None
-    return None
+    else:
+        czech = CZECH_DATE_RE.search(value)
+        if czech:
+            day = int(czech.group(1))
+            month = CZECH_MONTHS[czech.group(2).lower()]
+            year = int(czech.group(3))
+        else:
+            numeric = re.search(r"(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})", value)
+            if not numeric:
+                return None
+            day, month, year = map(int, numeric.groups())
+    try:
+        return int(datetime(year, month, day).timestamp())
+    except ValueError:
+        return None
 
 
 def parse_page(html, url):
