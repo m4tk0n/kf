@@ -87,7 +87,7 @@ def parse_listing(html):
         head = head[rec_m.end():]
 
     recent, seen = [], set()
-    for num, comment in re.findall(r"\x00(\+?\d+)\x01([^\x00]*)", head):
+    for num in re.findall(r"\x00(\+?\d+)\x01", head):
         if num in seen:
             continue
         seen.add(num)
@@ -102,7 +102,7 @@ def parse_listing(html):
 
 
 def parse_detail(html, cfg=None):
-    """Detail čísla -> dict(searches, risk, comments=[{rating,type,ts,text,verdict}])."""
+    """Detail čísla -> strukturovaná hodnocení bez textů komentářů."""
     cfg = cfg or {}
     text = _plain(_clean_script(html), sep=" | ")
     m = _SEARCHES.search(text)
@@ -247,18 +247,12 @@ class Source(Source):
                 verdict, ts = aggregate(det)
                 kinds = Counter(c["type"] for c in det["comments"])
                 cat = ", ".join("%s×%d" % kv for kv in kinds.most_common(2)) or det["risk"]
-                if verdict == "unclear" and listing_text:
-                    verdict = {"ok": "safe"}.get(classify_text(listing_text, None, cfg),
-                                                 classify_text(listing_text, None, cfg))
                 yield Rec(e164, verdict, category=cat,
                           score=float(det["searches"]) if det["searches"] else None,
                           reported_at=ts)
             else:
-                if not listing_text:
-                    continue
-                verdict = classify_text(listing_text, None, cfg)
-                yield Rec(e164, "safe" if verdict == "ok" else verdict,
-                          category=listing_text[:60] or None)
+                # Bez detailu není k dispozici strukturovaný důkaz; text komentářů se nesbírá.
+                continue
 
             count += 1
             if max_items and count >= max_items:
