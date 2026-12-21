@@ -9,11 +9,11 @@ from normalize import normalize
 
 
 _NUMBER_LINK = re.compile(
-    r"""<a\\b[^>]*href\\s*=\\s*["'](?:https?://(?:www\\.)?tellows\\.cz)?/num/(\\+?\\d{9,15})/?["'][^>]*>""",
+    r"""<a\b[^>]*href\s*=\s*["'](?:https?://(?:www\.)?tellows\.cz)?/num/(\+?\d{9,15})/?["'][^>]*>""",
     re.I,
 )
-_SCORE = re.compile(r"(?:tellows\\s+)?(?:skóre|score)\\s*(?:pro[^\\d]{0,40})?(?:[:=]?\\s*)([1-9])", re.I)
-_REVIEWS = re.compile(r"(?:Hodnocení|Bewertungen|ratings?)\\s*:?\\s*(\\d+)", re.I)
+_SCORE = re.compile(r"(?:tellows\s+)?(?:skóre|score)\s*(?:pro[^\d]{0,40})?(?:[:=]?\s*)([1-9])", re.I)
+_REVIEWS = re.compile(r"(?:Hodnocení|Bewertungen|ratings?)\s*:?\s*(\d+)", re.I)
 _TYPE_LABELS = {
     "sms spam": "spam",
     "agresivní reklama": "spam",
@@ -30,7 +30,7 @@ _TYPE_LABELS = {
 _LABEL_RE = re.compile(
     r"(SMS spam|Agresivní reklama|Telefonní teror|Ping call|"
     r"Firma vymáhající dluhy|Výzkum veřejného mínění|Horká linka prodejce|"
-    r"Finanční past|Soutěž|Bezpečné číslo|Legitimní číslo)\\s*(\\d+)\\s*(?:Zpráv|Hodnocení)",
+    r"Finanční past|Soutěž|Bezpečné číslo|Legitimní číslo)\s*(\d+)\s*(?:Zpráv|Hodnocení)",
     re.I,
 )
 
@@ -43,7 +43,6 @@ def parse_detail(html_text, number):
     score = float(score_match.group(1)) if score_match else None
     reviews = int(review_match.group(1)) if review_match else 0
 
-    # Typy hovorů jsou v samostatné souhrnné sekci stránky.
     start = re.search(r"Typy hovorů", plain, re.I)
     end = re.search(r"Jméno volajícího", plain, re.I)
     section = plain[start.end():end.start()] if start and end and end.start() > start.end() else plain
@@ -52,10 +51,7 @@ def parse_detail(html_text, number):
         key = _TYPE_LABELS[label.lower()]
         counts[key] += int(amount)
 
-    if reviews <= 0:
-        return None
-    if not counts:
-        # Bez jasného strukturovaného typu se záznam nezakládá jako nejasný.
+    if reviews <= 0 or not counts:
         return None
     verdict = max(counts, key=lambda key: (counts[key], {"scam": 3, "spam": 2, "safe": 1}[key]))
     category = ", ".join("%s:%d" % item for item in counts.most_common(3))
@@ -76,7 +72,6 @@ class Source(ListingSource):
         return found
 
     def parse_page(self, html_text):
-        # ListingSource.run se nepoužívá; detailní data se čtou níže.
         return []
 
     def run(self, max_items=None):
@@ -88,8 +83,7 @@ class Source(ListingSource):
         for number in numbers:
             if done >= limit:
                 break
-            url = urljoin(base, "num/" + number.lstrip("+"))
-            detail_html = self.http.get(url)
+            detail_html = self.http.get(urljoin(base, "num/" + number.lstrip("+")))
             rec = parse_detail(detail_html, number)
             if rec is None:
                 continue
