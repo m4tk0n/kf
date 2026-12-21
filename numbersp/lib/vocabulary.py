@@ -13,13 +13,14 @@ VALID_VERDICTS = frozenset({
 ALIASES = {"ano": "spam", "ok": "safe", "unclear": "unknown"}
 
 VERDICT_PRIORITY = {
+    # Pořadí zachovává historická ID z původního schema.sql.
     "scam": 8,
     "spam": 7,
-    "robocall": 6,
+    "safe": 2,
     "telemarketing": 5,
     "debt_collection": 4,
     "survey": 3,
-    "safe": 2,
+    "robocall": 6,
     "unknown": 1,
 }
 
