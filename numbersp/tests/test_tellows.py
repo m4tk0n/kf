@@ -36,6 +36,35 @@ class FakeHttp:
 
 
 class TellowsParserTests(unittest.TestCase):
+    def test_latest_profile_links_are_extracted_from_real_href_attributes(self):
+        source = Source({"page_url": "https://www.tellows.cz/"}, FakeHttp({}), None)
+        page = """
+        <section>
+          <a class="recent" href="/num/774902464">13 Hodnocení pro 774902464</a>
+          <a href="https://www.tellows.cz/num/604321113?source=latest&amp;x=1">profil</a>
+          <a href="/num/%2B420777123456/">profil s předvolbou</a>
+          <a href="/num/+420777123457#reviews">profil s plus</a>
+          <a href="/num/+420246">neúplný prefix</a>
+          <a href="/other/774902465">jiný odkaz</a>
+        </section>
+        """
+        self.assertEqual(
+            source._listing_numbers(page),
+            ["+420774902464", "+420604321113",
+             "+420777123456", "+420777123457"],
+        )
+
+    def test_seed_numbers_reads_homepage_and_stats_profile_urls(self):
+        home = "https://www.tellows.cz/"
+        stats = "https://www.tellows.cz/stats"
+        http = FakeHttp({
+            home: '<a href="/num/774902464">nejnovější</a>',
+            stats: '<a href="/num/604321113">statistika</a>'
+        })
+        source = Source({"page_url": home, "stats_url": stats}, http, None)
+        self.assertEqual(source.seed_numbers(), ["+420774902464", "+420604321113"])
+        self.assertEqual(http.requested, [home, stats])
+
     def test_tellows_uses_distinct_shared_verdicts(self):
         labels = {
             "Firma vymáhající dluhy": "debt_collection",
