@@ -5,10 +5,9 @@ import sqlite3
 import time
 
 from lib.normalize import format_number, normalize
-from lib.vocabulary import VALID_VERDICTS, ALIASES, VERDICT_PRIORITY
+from lib.vocabulary import VALID_VERDICTS, ALIASES, VERDICT_PRIORITY, SPOOFING_STATUSES
 
 DAY = 86400
-SPOOFING_STATUSES = {"suspected", "confirmed"}
 _SCHEMA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "schema.sql")
 
 
