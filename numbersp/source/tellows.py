@@ -193,6 +193,8 @@ class Source(ProfileSource):
                     seen.add(number)
                     found.append(number)
         self.last_seed_count = len(found)
+        print("-tellows: posledních záznamů ke kontrole: %d" %
+              self.last_seed_count, flush=True)
         self._seeds = list(found)
         return found
 
