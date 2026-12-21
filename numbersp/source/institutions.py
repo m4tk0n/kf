@@ -8,6 +8,7 @@ from collections import Counter
 import time
 
 import db
+from lib.normalize import format_number
 from net import Http
 
 
@@ -49,9 +50,9 @@ def _run_bank(con, cfg, key, max_items=None, force=False):
             )
             counts["official_" + result] += 1
             if result == "added":
-                print("+ NOVÝ OFICIÁLNÍ KONTAKT %s safe | %s" % (number, name), flush=True)
+                print("+ NOVÉ %s safe | %s" % (format_number(number), name), flush=True)
             elif result == "updated":
-                print("- AKT. OFICIÁLNÍ KONTAKT %s safe | %s" % (number, name), flush=True)
+                print("- AKTUALIZACE %s safe | %s" % (format_number(number), name), flush=True)
         pages = source.pages_scanned
         failures = len(source.errors)
         print("[4/5] Další stránky / kanály ... %d úspěšně, %d chyb" % (pages, failures), flush=True)
