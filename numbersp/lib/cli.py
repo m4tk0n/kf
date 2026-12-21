@@ -65,6 +65,8 @@ def main():
     group.add_argument("--policie", action="store_true")
     group.add_argument("--banky", nargs="?", const="menu", metavar="BANKA")
     parser.add_argument("--full", action="store_true")
+    parser.add_argument("--detail", action="store_true",
+                        help="podrobný výpis nových a aktualizovaných záznamů")
     parser.add_argument("--dump", action="store_true")
     parser.add_argument("--init", action="store_true")
     parser.add_argument("--stats", action="store_true")
@@ -157,13 +159,13 @@ def main():
     if not selected:
         return
     if len(selected) == 1:
-        run_source_forever(db_path, cfg, selected[0], args.delay, args.max)
+        run_source_forever(db_path, cfg, selected[0], args.delay, args.max, args.detail)
         return
     import threading
     threads = []
     for name in selected:
         thread = threading.Thread(target=run_source_forever,
-                                  args=(db_path, cfg, name, args.delay, args.max),
+                                  args=(db_path, cfg, name, args.delay, args.max, args.detail),
                                   name="NUMBERSP-" + name)
         thread.start()
         threads.append(thread)
