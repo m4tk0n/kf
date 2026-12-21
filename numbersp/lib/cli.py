@@ -6,8 +6,7 @@ import time
 import tomllib
 
 import db
-from runner import dump_source, log, one_pass, require_source_access, run_source_forever
-from net import Blocked
+from runner import dump_source, log, one_pass, run_source_forever
 from vocabulary import BANK_ALIASES
 
 
@@ -106,10 +105,6 @@ def main():
     for name in selected:
         if name not in cfg or not cfg[name].get("enabled", True):
             parser.error("Zdroj '%s' není v sources.toml nebo je vypnutý." % name)
-        try:
-            require_source_access(name, cfg)
-        except Blocked as exc:
-            parser.error(str(exc))
     if args.delay is not None and args.delay < 0:
         parser.error("--delay nesmí být záporný.")
     phases = (("url",) if args.url else ("stare",) if args.stare else
