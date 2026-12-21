@@ -66,5 +66,40 @@ class BankSourceTests(unittest.TestCase):
         self.assertEqual(source.pages_scanned, 1)
 
 
+    def test_excludes_verified_official_bank_phone(self):
+        url = "https://bank.example/bezpecnost"
+        html = """
+        <p>Podvodník volal z čísla +420 221 210 031.
+        V případě podezření kontaktujte naši infolinku.</p>
+        """
+        source = Source(
+            {"name": "UniCredit Bank", "urls": [url],
+             "official_numbers": ["+420221210031"]},
+            FakeHttp({url: html}), None,
+        )
+        self.assertEqual(list(source.run()), [])
+
+    def test_continues_after_one_unavailable_bank_page(self):
+        first = "https://bank.example/first"
+        second = "https://bank.example/second"
+
+        class PartialHttp(FakeHttp):
+            def get(self, url):
+                self.calls.append(url)
+                if url == first:
+                    raise ConnectionResetError("test reset")
+                return self.pages[url]
+
+        html = "<p>Podvodník volal z čísla +420 777 123 456.</p>"
+        source = Source(
+            {"name": "Test banka", "urls": [first, second]},
+            PartialHttp({second: html}), None,
+        )
+        records = list(source.run())
+        self.assertEqual([r.number for r in records], ["+420777123456"])
+        self.assertEqual(source.pages_scanned, 1)
+        self.assertEqual(len(source.errors), 1)
+
+
 if __name__ == "__main__":
     unittest.main()
