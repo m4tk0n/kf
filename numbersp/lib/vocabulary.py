@@ -44,6 +44,11 @@ SOURCE_LABELS = {
         "bezpečné číslo": "safe",
         "legitimní číslo": "safe",
     },
+    "github_lists": {
+        "scam": "scam", "fraud": "scam", "malicious": "scam", "podvod": "scam",
+        "spam": "spam", "telemarketing": "spam",
+        "safe": "safe", "trusted": "safe", "legitimate": "safe",
+    },
     "kdovolal": {
         "nebezpečné": "scam",
         "obtěžující": "spam",
@@ -101,6 +106,16 @@ def classify_source_label(source, label, score=None, context=None, cfg=None):
         if re.search(pattern, key, re.I):
             return verdict
     return classify_text(context or label, score, cfg)
+
+
+def classify_source_text(source, text, cfg=None):
+    """Klasifikuje zdrojový text podle centrálních slovníků."""
+    value = str(text or "")
+    labels = SOURCE_LABELS.get(source, {})
+    for label, verdict in labels.items():
+        if re.search(r"(?<![\\w])" + re.escape(label) + r"(?![\\w])", value, re.I):
+            return verdict
+    return classify_text(value, None, cfg or {})
 
 
 def classify_source_counts(source, counts, score=None, context=None, cfg=None):
