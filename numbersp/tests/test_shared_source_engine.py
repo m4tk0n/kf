@@ -1,12 +1,17 @@
+import contextlib
+import io
 import re
 import sys
 import unittest
 import urllib.error
+from unittest.mock import patch
 
 sys.path.insert(0, "numbersp/lib")
 sys.path.insert(0, "numbersp")
 
 from base import ListingSource, Rec
+from net import Blocked
+from runner import one_pass
 
 
 class FakeHttp:
@@ -57,6 +62,33 @@ class SharedSourceEngineTests(unittest.TestCase):
             None,
         )
         self.assertEqual(len(list(source.run(max_items=10))), 10)
+
+    def test_latest_url_errors_are_visible_in_terminal(self):
+        class BrokenSource:
+            def run(self, max_items=None):
+                raise RuntimeError("listing request failed")
+
+        output = io.StringIO()
+        with patch("runner.load_source", return_value=BrokenSource()):
+            with contextlib.redirect_stdout(output):
+                one_pass(object(), {"global": {"logs": ""}}, "tellows",
+                         phases=("url",))
+        self.assertIn("CHYBA kontroly posledních URL", output.getvalue())
+        self.assertIn("listing request failed", output.getvalue())
+
+    def test_latest_url_block_is_visible_in_terminal(self):
+        class BlockedSource:
+            def run(self, max_items=None):
+                raise Blocked("HTTP 403: test")
+
+        output = io.StringIO()
+        with patch("runner.load_source", return_value=BlockedSource()):
+            with contextlib.redirect_stdout(output):
+                blocked = one_pass(object(), {"global": {"logs": ""}},
+                                   "tellows", phases=("url",))
+        self.assertTrue(blocked)
+        self.assertIn("kontrola posledních URL pozastavena", output.getvalue())
+        self.assertIn("HTTP 403", output.getvalue())
 
 
 if __name__ == "__main__":
