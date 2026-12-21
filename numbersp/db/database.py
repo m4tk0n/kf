@@ -91,64 +91,34 @@ def _migrate_whitelist_columns(con):
         con.commit()
 
 
-def add_official_contact(con, number, name, note=None, now=None):
-    """Uloží ručně ověřený oficiální kontakt do whitelist a numbers jako safe."""
+def record_official_contact(con, number, institution, source_url, context=None,
+                           contact_type="unverified", now=None):
+    """Uloží doložený institucionální kontakt; nikdy nemění verdict čísla."""
     e164 = normalize(number)
-    name = str(name or "").strip()
-    if not e164 or not name:
+    institution = str(institution or "").strip()
+    source_url = str(source_url or "").strip()
+    if not e164 or not institution or not source_url:
         return "invalid"
 
     now = int(time.time() if now is None else now)
-    existing = con.execute(
-        "SELECT 1 FROM numbers WHERE e164=?", (e164,)
+    old = con.execute(
+        "SELECT id FROM official_contact_evidence WHERE e164=? AND source_url=?",
+        (e164, source_url),
     ).fetchone()
-    whitelist_existing = con.execute(
-        "SELECT 1 FROM whitelist WHERE e164=?", (e164,)
-    ).fetchone()
-
     con.execute(
-        """INSERT INTO whitelist(e164,name,note,last_verified) VALUES(?,?,?,?)
-           ON CONFLICT(e164) DO UPDATE SET
-             name=excluded.name,
-             note=COALESCE(excluded.note, whitelist.note),
-             last_verified=excluded.last_verified""",
-        (e164, name, note, now),
-    )
-
-    safe_id = _verdict_id(con, "safe")
-    con.execute(
-        """INSERT INTO numbers(e164,verdict_id,first_seen,last_seen)
-           VALUES(?,?,?,?)
-           ON CONFLICT(e164) DO UPDATE SET
-             verdict_id=excluded.verdict_id,
-             last_seen=MAX(numbers.last_seen, excluded.last_seen)""",
-        (e164, safe_id, now, now),
-    )
-    number_id = con.execute(
-        "SELECT id FROM numbers WHERE e164=?", (e164,)
-    ).fetchone()["id"]
-
-    # Oficiální kontakt je samostatné bezpečné hlášení zdroje Banky.
-    con.execute("INSERT OR IGNORE INTO sources(id,name) VALUES(12,'Banky')")
-    source_id = con.execute(
-        "SELECT id FROM sources WHERE name='Banky'"
-    ).fetchone()["id"]
-    con.execute(
-        """INSERT INTO observations
-           (number_id,source_id,verdict_id,first_reported,last_reported)
-           VALUES(?,?,?,?,?)
-           ON CONFLICT(number_id,source_id) DO UPDATE SET
-             verdict_id=excluded.verdict_id,
-             last_reported=MAX(observations.last_reported, excluded.last_reported)""",
-        (number_id, source_id, safe_id, now, now),
+        """INSERT INTO official_contact_evidence
+           (e164,institution,source_url,context,contact_type,first_seen,last_checked)
+           VALUES(?,?,?,?,?,?,?)
+           ON CONFLICT(e164,source_url) DO UPDATE SET
+             institution=excluded.institution,
+             context=excluded.context,
+             contact_type=excluded.contact_type,
+             last_checked=excluded.last_checked""",
+        (e164, institution, source_url, (context or "").strip() or None,
+         contact_type or "unverified", now, now),
     )
     con.commit()
-
-    if existing is None:
-        return "added"
-    if whitelist_existing is None:
-        return "updated"
-    return "known"
+    return "updated" if old else "added"
 
 
 def institution_state(con, source_name):
@@ -309,17 +279,6 @@ def _effective(trust, half_life, reported, now):
 def recompute(con, nid, cfg, now=None):
     """Výsledný verdikt vypočítá ze všech samostatných hlášení zdrojů."""
     now = int(now or time.time())
-    number_row = con.execute("SELECT e164 FROM numbers WHERE id=?", (nid,)).fetchone()
-    if number_row and con.execute(
-        "SELECT 1 FROM whitelist WHERE e164=?", (number_row["e164"],)
-    ).fetchone():
-        # Ověřený kontakt zůstává safe; případný spoofing se eviduje odděleně.
-        con.execute(
-            "UPDATE numbers SET verdict_id=? WHERE id=?",
-            (_verdict_id(con, "safe"), nid),
-        )
-        return "safe"
-
     rows = con.execute(
         """SELECT v.code AS verdict, o.last_reported, s.name AS source_name
            FROM observations o
@@ -373,9 +332,6 @@ def add(con, cfg, source, rec, now=None):
     e164 = normalize(rec.number)
     if not e164:
         return "invalid"
-
-    if con.execute("SELECT 1 FROM whitelist WHERE e164=?", (e164,)).fetchone():
-        return "whitelist"
 
     verdict = ALIASES.get((rec.verdict or "").lower(), (rec.verdict or "").lower())
     if verdict not in VALID_VERDICTS:
