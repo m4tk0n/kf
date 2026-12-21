@@ -56,6 +56,17 @@ CREATE TABLE IF NOT EXISTS spoofing_reports (
 ) WITHOUT ROWID;
 CREATE INDEX IF NOT EXISTS ix_spoofing_expires ON spoofing_reports(expires_at);
 
+
+-- Pouze stav kontrol institucí; neukládá se obsah článků ani upozornění.
+CREATE TABLE IF NOT EXISTS institution_state (
+ source_id INTEGER PRIMARY KEY REFERENCES sources(id) ON DELETE CASCADE,
+ last_checked INTEGER,
+ last_success INTEGER,
+ last_full_scan INTEGER,
+ last_item_date INTEGER,
+ pages_scanned INTEGER NOT NULL DEFAULT 0
+);
+
 -- Whitelist zůstává záměrně prázdný: vloží se pouze telefonní čísla
 -- ověřená na oficiálním webu příslušné instituce.
 
