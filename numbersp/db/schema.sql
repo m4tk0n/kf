@@ -19,16 +19,7 @@ INSERT OR IGNORE INTO sources(id,name) VALUES
  (14,'GitHub veřejné seznamy'),
  (15,'nevolejte.cz');
 CREATE TABLE IF NOT EXISTS verdicts (id INTEGER PRIMARY KEY, code TEXT NOT NULL UNIQUE);
--- Povolené výsledné klasifikace telefonních čísel.
-INSERT OR IGNORE INTO verdicts(id,code) VALUES
- (1,'scam'),
- (2,'spam'),
- (3,'safe'),
- (4,'telemarketing'),
- (5,'debt_collection'),
- (6,'survey'),
- (7,'robocall'),
- (8,'unknown');
+-- Kódy verdiktů se při inicializaci načítají z lib/vocabulary.py.
 CREATE TABLE IF NOT EXISTS numbers (
  id INTEGER PRIMARY KEY, e164 TEXT NOT NULL UNIQUE,
  verdict_id INTEGER NOT NULL REFERENCES verdicts(id),
