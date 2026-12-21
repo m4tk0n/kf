@@ -166,3 +166,23 @@ Správa databáze:
     python service.py --createdb
     python service.py --infodb
     python service.py --infodb --tab sources
+
+
+## Oficiální instituce
+
+Oficiální varování se ukládají do `institution_updates` i tehdy, když neobsahují
+telefonní číslo. `institution_state` uchovává čas poslední úspěšné kontroly a
+úplného průchodu. Číslo zmíněné v článku se bez ověření jeho role automaticky
+nepřidává jako podvodné.
+
+První důkladné naplnění policejního archivu:
+
+    python run.py --institutions policie --full
+
+Následné aktualizační kontroly:
+
+    python run.py --institutions policie
+
+Skupiny CLI jsou připravené také pro `banky`, `ostatni` a `all`. Konkrétní
+adresy bankovních a dalších institucionálních zdrojů se přidají až po ověření
+jejich oficiálních archivů a RSS/API.
