@@ -112,6 +112,41 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False):
         note = "CHYBA DB: %s: %s" % (type(exc).__name__, exc)
 
     phase("sber dat")
+    try:
+        collected = Counter()
+        for rec in source.collect(max_items):
+            e164 = db.normalize(rec.number)
+            if not e164:
+                continue
+            kind = db.ALIASES.get((rec.verdict or "").lower(),
+                                  (rec.verdict or "").lower() or "unknown")
+            if kind == "unclear":
+                kind = "unknown"
+            if kind == "unknown":
+                exists = con.execute(
+                    "SELECT 1 FROM numbers WHERE e164=?", (e164,)
+                ).fetchone()
+                if exists is None:
+                    collected["unclear_new_skipped"] += 1
+                    continue
+                rec.verdict = "unknown"
+            if kind in db.VALID_VERDICTS:
+                result = db.add_logged(con, cfg, name, rec, detail=detail)
+                collected[result] += 1
+            collected["checked"] += 1
+            con.commit()
+        print("-prohledáno a zkontrolováno %d záznamů" % collected["checked"], flush=True)
+        print("-uloženo: %d nových, %d aktualizovaných; nejasných nových přeskočeno: %d" %
+              (collected["added"], collected["updated"],
+               collected["unclear_new_skipped"]), flush=True)
+    except NotImplementedError as exc:
+        print("-sběr dat zatím nemá vlastní parser: %s" % exc, flush=True)
+    except Blocked as exc:
+        blocked = True
+        print("-sběr dat pozastaven: %s" % exc, flush=True)
+    except Exception as exc:
+        note = "CHYBA sběru: %s: %s" % (type(exc).__name__, exc)
+
     if note:
         log(cfg, name, note)
     return blocked
