@@ -5,7 +5,10 @@ import sqlite3
 import time
 
 from lib.normalize import format_number, normalize
-from lib.vocabulary import VALID_VERDICTS, ALIASES, VERDICT_PRIORITY, SPOOFING_STATUSES
+from lib.vocabulary import (
+    VALID_VERDICTS, ALIASES, VERDICT_PRIORITY, SPOOFING_STATUSES,
+    verdict_display_name,
+)
 
 DAY = 86400
 _SCHEMA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "schema.sql")
@@ -573,10 +576,10 @@ def add_logged(con, cfg, source, rec, show_new=True, detail=False, show_output=T
 
     if detail and status in {"added", "updated"} and after_source is not None:
         number = format_number(e164)
-        old_source_verdict = before_source["verdict"] if before_source else "—"
-        new_source_verdict = after_source["verdict"]
-        old_total = before_number["code"] if before_number else "—"
-        new_total = after_number["code"] if after_number else "—"
+        old_source_verdict = verdict_display_name(before_source["verdict"]) if before_source else "—"
+        new_source_verdict = verdict_display_name(after_source["verdict"])
+        old_total = verdict_display_name(before_number["code"]) if before_number else "—"
+        new_total = verdict_display_name(after_number["code"]) if after_number else "—"
 
         if before_number is None:
             prefix, reason = "+nové", "nové číslo"
@@ -597,15 +600,15 @@ def add_logged(con, cfg, source, rec, show_new=True, detail=False, show_output=T
     elif not detail and show_output:
         number = format_number(e164)
         if show_new and status == "added" and after_number is not None:
-            print("+nové %s %s" % (number, after_number["code"]), flush=True)
+            print("+nové %s %s" % (number, verdict_display_name(after_number["code"])), flush=True)
         elif status == "updated" and before_source is not None and after_source is not None:
             if before_source["verdict"] != after_source["verdict"]:
                 print("~aktu %s %s -> %s" %
-                      (number, before_source["verdict"], after_source["verdict"]),
+                      (number, verdict_display_name(before_source["verdict"]), verdict_display_name(after_source["verdict"])),
                       flush=True)
             elif after_source["last_reported"] > before_source["last_reported"]:
                 print("~aktu %s %s" %
-                      (number, after_source["verdict"]), flush=True)
+                      (number, verdict_display_name(after_source["verdict"])), flush=True)
     return status
 
 def load_whitelist(con, path):
@@ -642,7 +645,7 @@ def stats(con):
         """SELECT v.code,COUNT(*) AS n FROM numbers p
            JOIN verdicts v ON v.id=p.verdict_id GROUP BY v.code ORDER BY n DESC"""
     ):
-        lines.append("  %-6s %d" % (r["code"], r["n"]))
+        lines.append("  %-24s %d" % (verdict_display_name(r["code"]), r["n"]))
     lines.append("Hlášení podle zdroje:")
     for r in con.execute(
         """SELECT s.name,COUNT(*) AS n FROM observations o
