@@ -30,7 +30,7 @@ SKIP_PATH = re.compile(
     r"mapa-stranek|vyhledavani|sluzebni-pomery)(/|$)", re.I
 )
 DATE_RE = re.compile(r"(?:Publikováno|Zveřejněno|Aktualizace)\s*:?\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})", re.I)
-CZECH_DATE_RE = re.compile(r"(?:Publikováno|Zveřejněno|Aktualizace)\s*:?\s*(\d{1,2})\.\s*(ledna|února|března|dubna|května|června|července|srpna|září|října|listopadu|prosince)\s+(\d{4})", re.I)
+CZECH_DATE_RE = re.compile(r"(?:Publikováno|Zveřejněno|Aktualizace)\s*:?\s*(\d{1,2})\.\s*(" + "|".join(CZECH_MONTHS) + r")\s+(\d{4})", re.I)
 
 
 class PageParser(HTMLParser):
