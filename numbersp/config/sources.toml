@@ -302,3 +302,18 @@ interval_hours = 168
 delay = 2.0
 jitter = 1.0
 urls = []
+
+
+# Nevolejte.cz zakazuje automatizované roboty a sběr dat třetí stranou.
+# Zdroj je registrován, ale zůstává vypnutý do získání výslovného API přístupu.
+[nevolejte]
+name = "nevolejte.cz"
+enabled = false
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 5.0
+jitter = 2.0
+mode = "official_api_only"
+api_authorized = false
+api_contact = "api@nevolejte.cz"
