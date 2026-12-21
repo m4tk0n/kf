@@ -8,6 +8,7 @@ from urllib.parse import urljoin
 
 from base import Rec, ListingSource, strip_html
 from normalize import normalize
+from vocabulary import classify_source_counts
 
 
 _NUMBER_LINK = re.compile(
@@ -15,39 +16,19 @@ _NUMBER_LINK = re.compile(
     re.I,
 )
 
-# Převodník je specifický pro názvosloví Tellows; výsledné kódy jsou společné NUMBERSP.
-_TYPE_LABELS = {
-    "Finanční past": "scam",
-    "Soutěž": "scam",
-    "Nákladová past": "scam",
-    "Podvod": "scam",
-    "SMS spam": "spam",
-    "Agresivní reklama": "telemarketing",
-    "Telefonní teror": "spam",
-    "Ping call": "spam",
-    "Firma vymáhající dluhy": "debt_collection",
-    "Výzkum veřejného mínění": "survey",
-    "Horká linka prodejce": "telemarketing",
-    "Automatizovaný hovor": "robocall",
-    "Bezpečné číslo": "safe",
-    "Legitimní číslo": "safe",
-}
 _LABEL_PATTERN = re.compile(
-    r"(?<![\w])(" + "|".join(
-        re.escape(label) for label in sorted(_TYPE_LABELS, key=len, reverse=True)
-    ) + r")\s*(\d+)\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
+    r"([^|\\d]{2,80}?)\\s*(\\d+)\\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
     re.I,
 )
 _SCORE = re.compile(
-    r"(?:Skóre telefonního čísla|tellows\s+score)\s*[:=]\s*([1-9])",
+    r"(?:Skóre telefonního čísla|tellows\\s+score)\\s*[:=]\\s*([1-9])",
     re.I,
 )
 _REVIEW_PATTERNS = (
-    re.compile(r"Hodnocení\s*:?\s*(\d+)", re.I),
-    re.compile(r"(\d+)\s+Hodnocení", re.I),
-    re.compile(r"(\d+)\s+(?:reviews?|Bewertungen)", re.I),
+    re.compile(r"Hodnocení\\s*:?\\s*(\\d+)", re.I),
+    re.compile(r"(\\d+)\\s+Hodnocení", re.I),
+    re.compile(r"(\\d+)\\s+(?:reviews?|Bewertungen)", re.I),
 )
-
 
 def parse_detail(html_text, number):
     """Vrátí pouze souhrnný verdikt a počty typů; komentáře se ignorují."""
@@ -71,34 +52,15 @@ def parse_detail(html_text, number):
     section = plain[start.end():end.start()]
 
     label_counts = Counter()
-    verdict_counts = Counter()
     for label, amount in _LABEL_PATTERN.findall(section):
-        verdict = next(
-            code for known, code in _TYPE_LABELS.items()
-            if known.lower() == label.lower()
-        )
-        label_counts[label] += int(amount)
-        verdict_counts[verdict] += int(amount)
+        label = label.strip(" :|")
+        if label:
+            label_counts[label] += int(amount)
 
-    if not verdict_counts:
-        for label, verdict in _TYPE_LABELS.items():
-            match = re.search(
-                r"(\d+)\s*krát\s+hodnoceno\s+jako\s+" + re.escape(label),
-                plain, re.I,
-            )
-            if match:
-                amount = int(match.group(1))
-                label_counts[label] += amount
-                verdict_counts[verdict] += amount
-
-    if not verdict_counts:
+    verdict = classify_source_counts("tellows", label_counts, score=score)
+    if verdict == "unknown":
         return None
 
-    priority = {
-        "scam": 8, "spam": 7, "robocall": 6, "telemarketing": 5,
-        "debt_collection": 4, "survey": 3, "safe": 2, "unknown": 1,
-    }
-    verdict = max(verdict_counts, key=lambda code: (verdict_counts[code], priority[code]))
     category = ", ".join("%s:%d" % item for item in label_counts.most_common(3))
     return Rec(number, verdict, category=category, score=score)
 
