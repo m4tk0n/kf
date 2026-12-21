@@ -83,7 +83,7 @@ def one_pass(con, cfg, name, max_items=None, http=None):
                 )
                 counts["spoofing_" + key] += 1
             if (rec.verdict or "").lower() in db.VALID_VERDICTS | set(db.ALIASES):
-                counts[db.add_logged(con, cfg, name, rec, show_new=False)] += 1
+                counts[db.add_logged(con, cfg, name, rec)] += 1
             counts["checked"] += 1
             con.commit()
     if note:
