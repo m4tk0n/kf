@@ -1,5 +1,6 @@
 """Veřejný parser tellows.cz – pouze strukturovaná data, bez textů komentářů."""
 import html
+import json
 import re
 import urllib.error
 from collections import Counter, deque
@@ -150,46 +151,75 @@ class Source(ListingSource):
                 yield rec
 
     def collect(self, max_items=None):
-        """Prohledává síť souvisejících profilů a u každého otevírá detail.
+        """Pokračuje v průchodu profily tam, kde skončilo minulé spuštění.
 
-        Titulní stránka poskytne počáteční profily. Každý detail obsahuje sekci
-        nejhledanějších čísel stejné předvolby a další odkazy na profily; ty se
-        přidávají do fronty. Limit počítá stažené detaily, nikoli jen klasifikované
-        výsledky, takže se sběr nezacyklí na profilech bez hodnocení.
+        Fronta dosud neprobraných čísel a historie navštívených profilů se
+        ukládají do SQLite přes stav zdroje. Opakované spuštění tak nezačíná
+        znovu prvními profily z titulní stránky.
         """
         listing = self.http.get(self.cfg["page_url"])
-        queue = deque(self._listing_numbers(listing))
-        queued = set(queue)
-        visited = set()
+        fresh = self._listing_numbers(listing)
+
+        try:
+            queue_data = json.loads(self.state.get("tellows_queue", "[]"))
+            visited_data = json.loads(self.state.get("tellows_visited", "[]"))
+        except (TypeError, ValueError, AttributeError):
+            queue_data, visited_data = [], []
+
+        queue = deque()
+        queued = set()
+        visited = set(visited_data if isinstance(visited_data, list) else [])
+
+        # Neprobrané profily z předchozího běhu mají přednost.
+        for number in queue_data if isinstance(queue_data, list) else []:
+            if number not in visited and number not in queued:
+                queue.append(number)
+                queued.add(number)
+
+        # Nové profily z titulní stránky doplníme až za rozpracovanou frontu.
+        for number in fresh:
+            if number not in visited and number not in queued:
+                queue.append(number)
+                queued.add(number)
+
         limit = int(max_items) if max_items else int(self.cfg.get("crawl_limit", 100))
         checked = 0
         classified = 0
 
         while queue and checked < limit:
             number = queue.popleft()
+            queued.discard(number)
             if number in visited:
                 continue
-            visited.add(number)
 
             detail_html = self._get_detail(number)
             checked += 1
-            if not detail_html:
-                continue
+            visited.add(number)
 
-            rec = parse_detail(detail_html, number)
-            if rec is not None:
-                classified += 1
-                yield rec
+            if detail_html:
+                rec = parse_detail(detail_html, number)
+                if rec is not None:
+                    classified += 1
+                    yield rec
 
-            # Z detailu se berou jen cílové URL /num/<telefon>; žádné komentáře,
-            # jména, texty recenzí ani údaje o operátorovi.
-            for related in self._listing_numbers(detail_html):
-                if related not in visited and related not in queued:
-                    queue.append(related)
-                    queued.add(related)
+                # Z detailu se přidávají jen odkazy na další telefonní profily.
+                for related in self._listing_numbers(detail_html):
+                    if related not in visited and related not in queued:
+                        queue.append(related)
+                        queued.add(related)
 
-        print("-Tellows: otevřeno detailů %d, jednoznačně klasifikováno %d, bez použitelného hodnocení %d" %
-              (checked, classified, checked - classified), flush=True)
+            # Uložit postup po každém detailu: přerušení běhu nezpůsobí
+            # opakování již otevřených profilů při dalším spuštění.
+            if self.state is not None:
+                self.state.set("tellows_queue", json.dumps(list(queue), ensure_ascii=False))
+                self.state.set("tellows_visited", json.dumps(list(visited)[-10000:], ensure_ascii=False))
+
+        if self.state is not None:
+            self.state.set("tellows_queue", json.dumps(list(queue), ensure_ascii=False))
+            self.state.set("tellows_visited", json.dumps(list(visited)[-10000:], ensure_ascii=False))
+
+        print("-Tellows: otevřeno nových detailů %d, jednoznačně klasifikováno %d, bez použitelného hodnocení %d; ve frontě čeká %d dalších profilů" %
+              (checked, classified, checked - classified, len(queue)), flush=True)
 
     def recheck_stale(self, numbers, max_items=None):
         """Znovu načte detail konkrétních starších čísel."""
