@@ -1,8 +1,9 @@
 import os
 import sys
 import unittest
-from datetime import datetime
-from zoneinfo import ZoneInfo
+from datetime import datetime, timezone
+from unittest.mock import patch
+from zoneinfo import ZoneInfoNotFoundError
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "lib"))
@@ -65,6 +66,24 @@ class TellowsParserTests(unittest.TestCase):
         self.assertEqual(source.seed_numbers(), ["+420774902464", "+420604321113"])
         self.assertEqual(http.requested, [home, stats])
 
+    def test_stats_failure_does_not_discard_latest_homepage_numbers(self):
+        home = "https://www.tellows.cz/"
+        stats = "https://www.tellows.cz/stats"
+
+        class StatsUnavailable(FakeHttp):
+            def get(self, url):
+                self.requested.append(url)
+                if url == stats:
+                    raise TimeoutError("stats timeout")
+                return self.pages[url]
+
+        http = StatsUnavailable({
+            home: '<a href="/num/774902464">nejnovější</a>'
+        })
+        source = Source({"page_url": home, "stats_url": stats}, http, None)
+        self.assertEqual(source.seed_numbers(), ["+420774902464"])
+        self.assertEqual(http.requested, [home, stats])
+
     def test_tellows_uses_distinct_shared_verdicts(self):
         labels = {
             "Firma vymáhající dluhy": "debt_collection",
@@ -106,7 +125,10 @@ class TellowsParserTests(unittest.TestCase):
 
     def test_latest_source_post_date_is_preserved_without_comment_text(self):
         rec = parse_detail(DETAIL, "+420774902464")
-        expected = int(datetime(2026, 12, 21, 13, 15, tzinfo=ZoneInfo("Europe/Prague")).timestamp())
+        expected = int(datetime(2026, 12, 21, 12, 15, tzinfo=timezone.utc).timestamp())
+        with patch("source.tellows.ZoneInfo",
+                   side_effect=ZoneInfoNotFoundError("tzdata missing")):
+            rec = parse_detail(DETAIL, "+420774902464")
         self.assertEqual(rec.reported_at, expected)
         self.assertNotIn("Martina", rec.category)
         self.assertNotIn("Otrava", rec.category)
