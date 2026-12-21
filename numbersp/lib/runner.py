@@ -1,0 +1,148 @@
+"""Společný běhový engine pro nezávislé zdroje NUMBERSP."""
+import importlib
+import os
+import sys
+import time
+from collections import Counter
+
+import db
+from net import Blocked, Http
+
+
+def log(cfg, name, message):
+    line = "%s [%s] %s" % (time.strftime("%Y-%m-%d %H:%M:%S"), name, message)
+    print(line, flush=True)
+    directory = cfg["global"].get("logs", "")
+    if directory:
+        try:
+            directory = os.path.expanduser(directory)
+            os.makedirs(directory, exist_ok=True)
+            with open(os.path.join(directory, name + ".log"), "a", encoding="utf-8") as stream:
+                stream.write(line + "\n")
+        except OSError:
+            pass
+
+
+def make_http(cfg, name, delay=None):
+    section = cfg["global"]
+    source = cfg[name]
+    return Http(
+        section.get("user_agent", "Mozilla/5.0"),
+        delay=source.get("delay", 2.0) if delay is None else delay,
+        jitter=source.get("jitter", 1.0) if delay is None else 0,
+    )
+
+
+def load_source(name, cfg, http):
+    if name not in cfg or name == "global":
+        raise ValueError("Zdroj '%s' není v sources.toml" % name)
+    module = importlib.import_module("source." + name)
+    return module.Source(cfg[name], http, db.State())
+
+
+def one_pass(con, cfg, name, max_items=None, http=None):
+    source = load_source(name, cfg, http or make_http(cfg, name))
+    counts, note, blocked = Counter(), "", False
+    try:
+        for rec in source.run(max_items):
+            if getattr(rec, "spoofing_status", None):
+                key = db.report_spoofing(
+                    con, cfg, name, rec.number,
+                    status=rec.spoofing_status,
+                    details=getattr(rec, "spoofing_details", None),
+                    reported_at=rec.reported_at,
+                )
+                counts["spoofing_" + key] += 1
+            if (rec.verdict or "").lower() in db.VALID_VERDICTS | set(db.ALIASES):
+                counts[db.add_logged(con, cfg, name, rec)] += 1
+            counts["checked"] += 1
+            con.commit()
+    except Blocked as exc:
+        blocked, note = True, "BLOKACE: %s" % exc
+    except Exception as exc:
+        note = "CHYBA: %s: %s" % (type(exc).__name__, exc)
+    finally:
+        con.commit()
+    log(cfg, name,
+        "zkontrolováno %d | nových %d | aktualizováno %d | beze změny %d | "
+        "spoofing nových %d / aktualizovaných %d | zámek %d | přeskočeno %d | "
+        "neplatných %d %s" % (
+            counts["checked"], counts["added"], counts["updated"], counts["known"],
+            counts["spoofing_added"], counts["spoofing_updated"], counts["locked"],
+            counts["skipped"] + counts["whitelist"], counts["invalid"], note))
+    return blocked
+
+
+def dump_source(con, cfg, name, max_items=None):
+    http = make_http(cfg, name)
+    pages, original_get = [], http.get
+
+    def capture(url):
+        body = original_get(url)
+        pages.append((url, body))
+        return body
+
+    http.get = capture
+    source = load_source(name, cfg, http)
+    count = 0
+    try:
+        for rec in source.run(max_items or 15):
+            count += 1
+            print("%-16s %-8s skóre=%-5s %s" %
+                  (rec.number, rec.verdict, rec.score, (rec.category or "")[:50]))
+    except Blocked as exc:
+        print("BLOKACE:", exc)
+    for index, (url, body) in enumerate(pages[:2], 1):
+        path = os.path.join(os.path.dirname(os.path.dirname(__file__)),
+                            "data", "dumps", "%s_%d.html" % (name, index))
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as stream:
+            stream.write(body)
+        print("uloženo:", path, "(%d znaků) <- %s" % (len(body), url))
+    print("nalezeno záznamů: %d (do DB se nic nezapsalo)" % count)
+
+
+def wait_after_block(cfg, name, http, probe_url):
+    """Po HTTP 429/503 drží hodinovou pauzu; stav ověřuje každých 120 s."""
+    started = time.monotonic()
+    log(cfg, name, "HTTP 429/503: pozastavuji sběr na 3600 s; kontrola po 120 s")
+    while True:
+        remaining = 3600 - (time.monotonic() - started)
+        if remaining <= 0:
+            try:
+                http.get(probe_url)
+                log(cfg, name, "zdroj odpovídá; pokračuji v běžném sběru")
+                return
+            except Blocked as exc:
+                log(cfg, name, "zdroj je stále blokovaný (%s)" % exc)
+            except Exception as exc:
+                log(cfg, name, "kontrola dostupnosti selhala (%s)" % exc)
+        else:
+            log(cfg, name, "další kontrola dostupnosti za 120 s; minimální pauza ještě %.0f s" % remaining)
+        time.sleep(120)
+
+
+def run_source_forever(db_path, cfg, name, delay=None, max_items=None):
+    """Samostatný nepřetržitý běh jednoho zdroje; opakovaná kontrola po 12 h."""
+    http = make_http(cfg, name, delay)
+    section = cfg[name]
+    probe_url = section.get("page_url")
+    if not probe_url:
+        urls = section.get("urls", [])
+        probe_url = urls[0] if urls else None
+    log(cfg, name, "samostatný sběr spuštěn; kontrolní cyklus 12 hodin")
+    while True:
+        con = db.connect(db_path)
+        try:
+            blocked = one_pass(con, cfg, name, max_items, http=http)
+        finally:
+            con.close()
+        if blocked:
+            if probe_url:
+                wait_after_block(cfg, name, http, probe_url)
+            else:
+                log(cfg, name, "zdroj nemá kontrolní URL; bezpečnostní pauza 3600 s")
+                time.sleep(3600)
+        else:
+            log(cfg, name, "další kontrola nových a upravených záznamů za 12 hodin")
+            time.sleep(12 * 3600)
