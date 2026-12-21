@@ -67,7 +67,6 @@ def one_pass(con, cfg, name, max_items=None, http=None):
                 print("+ NOVÉ %s %s" % (db.format_number(e164), verdict), flush=True)
     except Blocked:
         blocked = True
-        raise
     except Exception as exc:
         note = "CHYBA: %s: %s" % (type(exc).__name__, exc)
 
