@@ -59,9 +59,6 @@ def _run_bank(con, cfg, key, max_items=None, force=False):
         )
     except Exception as exc:
         con.commit()
-        db.set_institution_state(con, name, checked_at=int(time.time()),
-                                 success_at=(state or {}).get("last_success"),
-                                 pages_scanned=source.pages_scanned)
         print("%s: CHYBA %s: %s" % (name, type(exc).__name__, exc), flush=True)
 
 
