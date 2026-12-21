@@ -102,7 +102,7 @@ def _contact_evidence(html, page_url):
         if not contact_page and not CONTACT_CONTEXT.search(context):
             continue
         seen.add(number)
-        found.append((number, page_url, context, _contact_type(context)))
+        found.append((number, page_url, context, classify_contact_type(context)))
     return found
 
 
