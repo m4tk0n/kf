@@ -64,7 +64,7 @@ def one_pass(con, cfg, name, max_items=None, http=None):
     finally:
         con.commit()
     log(cfg, name,
-        "zkontrolováno %d | nových %d | aktualizováno %d | beze změny %d | "
+        "zkontrolováno %d | nových %d | evidence aktualizována %d | beze změny %d | "
         "spoofing nových %d / aktualizovaných %d | zámek %d | přeskočeno %d | "
         "neplatných %d %s" % (
             counts["checked"], counts["added"], counts["updated"], counts["known"],
