@@ -93,6 +93,34 @@ OK_RE = re.compile(TEXT_PATTERNS[6][0], re.I)
 _COMPILED_TEXT = tuple((re.compile(pattern, re.I), verdict) for pattern, verdict in TEXT_PATTERNS)
 
 
+# Sdílené názvy měsíců a typy ověřených institucionálních kontaktů.
+CZECH_MONTHS = {
+    name: index
+    for index, name in enumerate((
+        "", "ledna", "února", "března", "dubna", "května", "června",
+        "července", "srpna", "září", "října", "listopadu", "prosince",
+    ))
+    if name
+}
+CONTACT_TYPE_PATTERNS = (
+    (r"partner|extern[ií]|smluvn|call.?cent", "official_partner"),
+    (r"blok|ztrát|odcizen|bezpečnostn[ií].{0,30}link|security", "official_security"),
+    (r"odchoz[ií]|voláme|zavoláme|budeme.{0,20}volat|kontaktovat vás", "official_outbound"),
+    (r"klientsk|zákaznick|zakaznick|infolink|kontaktujte|zavolejte|ústředn|ústredn", "official_inbound"),
+)
+_COMPILED_CONTACT_TYPES = tuple(
+    (re.compile(pattern, re.I), label) for pattern, label in CONTACT_TYPE_PATTERNS
+)
+
+
+def classify_contact_type(context):
+    """Jednotné vyhodnocení typu oficiálního institucionálního kontaktu."""
+    for pattern, label in _COMPILED_CONTACT_TYPES:
+        if pattern.search(str(context or "")):
+            return label
+    return "unverified"
+
+
 def _key(value):
     value = unicodedata.normalize("NFKC", str(value or "")).casefold()
     return re.sub(r"\s+", " ", value).strip(" .,:;|")
