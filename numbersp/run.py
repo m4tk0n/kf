@@ -118,7 +118,7 @@ def main():
     institution_group = parser.add_mutually_exclusive_group()
     institution_group.add_argument("--institutions", action="store_true", help="sběr všech institucí včetně jejich RSS")
     institution_group.add_argument("--policie", action="store_true", help="sběr Policie ČR včetně jejího RSS")
-    institution_group.add_argument("--banky", action="store_true", help="sběr bank včetně jejich RSS")
+    institution_group.add_argument("--banky", nargs="?", const="all", metavar="BANKA", help="sběr všech bank, nebo pouze vybrané banky (např. --banky airbank)")
     parser.add_argument("--full", action="store_true", help="počáteční úplný průchod archivem institucí")
     parser.add_argument("--dump", action="store_true")
     parser.add_argument("--init", action="store_true")
@@ -137,7 +137,7 @@ def main():
         selected_institutions = ["policie", "banky", "ostatni"]
     elif args.policie:
         selected_institutions = ["policie"]
-    elif args.banky:
+    elif args.banky is not None:
         selected_institutions = ["banky"]
     if selected_institutions and args.source:
         parser.error("Přepínače institucí nelze kombinovat s názvem běžného zdroje")
@@ -153,7 +153,19 @@ def main():
 
     if selected_institutions:
         from source.institutions import run_institutions
-        run_institutions(con, cfg, selected_institutions, full=args.full, max_items=args.max)
+        bank_filter = None
+        if args.banky not in (None, "all"):
+            aliases = {
+                "csas": "banka_csas", "csob": "banka_csob", "kb": "banka_kb",
+                "airbank": "banka_airbank", "moneta": "banka_moneta",
+                "fio": "banka_fio", "rb": "banka_rb", "mbank": "banka_mbank",
+                "unicredit": "banka_unicredit",
+            }
+            bank_filter = aliases.get(args.banky.lower(), args.banky.lower())
+            configured = cfg.get("banky", {}).get("banks", [])
+            if bank_filter not in configured:
+                parser.error("Neznámá banka %r. Dostupné: %s" % (args.banky, ", ".join(aliases)))
+        run_institutions(con, cfg, selected_institutions, full=args.full, max_items=args.max, bank_filter=bank_filter)
         return
 
     if args.init:
