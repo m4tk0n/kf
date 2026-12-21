@@ -7,6 +7,7 @@ import tomllib
 
 import db
 from runner import dump_source, log, one_pass, run_source_forever
+from vocabulary import BANK_ALIASES
 
 
 def _bank_info(con, cfg, banks):
@@ -129,14 +130,11 @@ def main():
                 from source.institutions import run_institutions
                 bank_filter = None
                 if args.banky is not None:
-                    aliases = {"csas":"banka_csas","csob":"banka_csob","kb":"banka_kb",
-                               "airbank":"banka_airbank","moneta":"banka_moneta","fio":"banka_fio",
-                               "rb":"banka_rb","mbank":"banka_mbank","unicredit":"banka_unicredit"}
                     chosen = _choose_bank(cfg, con) if args.banky == "menu" else args.banky.lower()
                     if chosen is None:
                         return
                     if chosen != "all":
-                        bank_filter = aliases.get(chosen, chosen)
+                        bank_filter = BANK_ALIASES.get(chosen, chosen)
                         if bank_filter not in cfg.get("banky", {}).get("banks", []):
                             parser.error("Neznámá banka: %s" % chosen)
                 run_institutions(con, cfg, institutions, full=args.full,
