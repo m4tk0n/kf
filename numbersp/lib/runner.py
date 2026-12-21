@@ -105,9 +105,47 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False):
 
     phase("kontrola db starších 7 dnů")
     try:
-        counts["stale"] = db.recompute_stale(con, cfg, name)
-        con.commit()
-        print("-zkontrolováno %d čísel" % counts["stale"], flush=True)
+        db.recompute_stale(con, cfg, name)
+        source_name = str(cfg.get(name, {}).get("name", name)).strip() or name
+        cutoff = int(time.time()) - 7 * 86400
+        source_row = con.execute(
+            "SELECT id FROM sources WHERE name=?", (source_name,)
+        ).fetchone()
+        stale_numbers = []
+        if source_row:
+            stale_numbers = [row["e164"] for row in con.execute(
+                """SELECT DISTINCT n.e164 FROM numbers n
+                   JOIN observations o ON o.number_id=n.id
+                   WHERE o.source_id=? AND o.last_reported<?
+                   ORDER BY n.id""", (source_row["id"], cutoff)
+            )]
+        stale_checked = 0
+        for rec in source.recheck_stale(stale_numbers, max_items):
+            e164 = db.normalize(rec.number)
+            if not e164:
+                continue
+            kind = db.ALIASES.get((rec.verdict or "").lower(),
+                                  (rec.verdict or "").lower() or "unknown")
+            if kind == "unclear":
+                kind = "unknown"
+            if kind == "unknown":
+                exists = con.execute(
+                    "SELECT 1 FROM numbers WHERE e164=?", (e164,)
+                ).fetchone()
+                if exists is None:
+                    counts["unclear_new_skipped"] += 1
+                    continue
+                rec.verdict = "unknown"
+            if kind in db.VALID_VERDICTS:
+                counts["stale_" + db.add_logged(
+                    con, cfg, name, rec, detail=detail
+                )] += 1
+            stale_checked += 1
+            con.commit()
+        counts["stale"] = stale_checked
+        print("-znovu ověřeno %d čísel (DB starší než 7 dnů)" % stale_checked, flush=True)
+    except NotImplementedError as exc:
+        print("-kontrola starých čísel zatím nemá vlastní parser: %s" % exc, flush=True)
     except Exception as exc:
         note = "CHYBA DB: %s: %s" % (type(exc).__name__, exc)
 
