@@ -73,8 +73,9 @@ def _reported_at(plain):
         start = _last_sunday(parsed.year, 3).replace(hour=2)
         end = _last_sunday(parsed.year, 10).replace(hour=3)
         offset = 2 if start <= parsed < end else 1
+        # UTC je pevné časové pásmo; nepotřebuje databázi IANA tzdata.
         return int((parsed - timedelta(hours=offset)).replace(
-            tzinfo=ZoneInfo("UTC")
+            tzinfo=timezone.utc
         ).timestamp())
 
 
