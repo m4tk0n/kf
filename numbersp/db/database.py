@@ -25,6 +25,10 @@ def connect(path):
     con.execute("PRAGMA foreign_keys=ON")
     with open(_SCHEMA, encoding="utf-8") as f:
         con.executescript(f.read())
+    # Jediný zdroj pravdy pro verdikty je lib/vocabulary.py.
+    for code in VERDICT_PRIORITY:
+        con.execute("INSERT OR IGNORE INTO verdicts(code) VALUES(?)", (code,))
+    con.commit()
     _migrate_sources_table(con)
     _migrate_spoofing_columns(con)
     _migrate_whitelist_columns(con)
