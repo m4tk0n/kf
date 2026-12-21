@@ -37,8 +37,6 @@ def make_http(cfg, name, delay=None):
 def load_source(name, cfg, http, con=None):
     if name not in cfg or name == "global":
         raise ValueError("Zdroj '%s' není v sources.toml" % name)
-    if not cfg[name].get("enabled", True):
-        raise Blocked("Zdroj %s je vypnutý (enabled = false)." % name)
     module = importlib.import_module("source." + name)
     return module.Source(cfg[name], http, db.State(con, name))
 
@@ -256,9 +254,6 @@ def run_source_forever(db_path, cfg, name, delay=None, max_items=None, detail=Fa
     """Samostatný nepřetržitý běh jednoho zdroje; opakovaná kontrola po 12 h."""
     http = make_http(cfg, name, delay)
     section = cfg[name]
-    if not section.get("enabled", True):
-        log(cfg, name, "automatický sběr je vypnutý (enabled = false)")
-        return
     probe_url = section.get("page_url")
     if not probe_url:
         urls = section.get("urls", [])
