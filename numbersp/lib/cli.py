@@ -60,6 +60,10 @@ def main():
     parser = argparse.ArgumentParser(description="Samostatné nástroje pro sběr NUMBERSP.")
     parser.add_argument("source", nargs="?", help="zpětně kompatibilní název zdroje")
     parser.add_argument("--delay", type=float, default=None)
+    phase_group = parser.add_mutually_exclusive_group()
+    phase_group.add_argument("--url", action="store_true", help="pouze kontrola nejnovějších URL")
+    phase_group.add_argument("--stare", action="store_true", help="pouze kontrola záznamů starších 7 dnů")
+    phase_group.add_argument("--sber", action="store_true", help="pouze sběr nových dat")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--institutions", action="store_true")
     group.add_argument("--policie", action="store_true")
@@ -100,6 +104,8 @@ def main():
             parser.error("Zdroj '%s' není v sources.toml nebo je vypnutý." % name)
     if args.delay is not None and args.delay < 0:
         parser.error("--delay nesmí být záporný.")
+    phases = (("url",) if args.url else ("stare",) if args.stare else
+              ("sber",) if args.sber else ("url", "stare", "sber"))
 
     institutions = (["policie", "banky", "ostatni"] if args.institutions else
                     ["policie"] if args.policie else ["banky"] if args.banky is not None else [])
@@ -159,13 +165,13 @@ def main():
     if not selected:
         return
     if len(selected) == 1:
-        run_source_forever(db_path, cfg, selected[0], args.delay, args.max, args.detail)
+        run_source_forever(db_path, cfg, selected[0], args.delay, args.max, args.detail, phases)
         return
     import threading
     threads = []
     for name in selected:
         thread = threading.Thread(target=run_source_forever,
-                                  args=(db_path, cfg, name, args.delay, args.max, args.detail),
+                                  args=(db_path, cfg, name, args.delay, args.max, args.detail, phases),
                                   name="NUMBERSP-" + name)
         thread.start()
         threads.append(thread)
