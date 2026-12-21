@@ -126,11 +126,13 @@ def parse_detail(html_text, number):
             reviews = int(match.group(1))
             break
     if reviews <= 0:
-        return None
+        return Rec(number, "unknown", score=score,
+                   reported_at=_reported_at(plain))
 
     label_counts = _type_counts(plain)
     if not label_counts:
-        return None
+        return Rec(number, "unknown", score=score,
+                   reported_at=_reported_at(plain))
 
     totals = Counter()
     for label, amount in label_counts.items():
@@ -138,10 +140,14 @@ def parse_detail(html_text, number):
         if verdict != "unknown":
             totals[verdict] += amount
     if not totals:
-        return None
+        return Rec(number, "unknown", category=", ".join(
+            "%s:%d" % item for item in label_counts.most_common(3)
+        ), score=score, reported_at=_reported_at(plain))
     ranked = totals.most_common()
     if len(ranked) > 1 and ranked[0][1] == ranked[1][1]:
-        return None                      # shoda dvou verdiktů = nejednoznačné
+        return Rec(number, "unknown", category=", ".join(
+            "%s:%d" % item for item in label_counts.most_common(3)
+        ), score=score, reported_at=_reported_at(plain))
     verdict = ranked[0][0]
 
     category = ", ".join("%s:%d" % item for item in label_counts.most_common(3))
