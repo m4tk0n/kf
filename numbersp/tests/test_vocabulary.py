@@ -79,7 +79,7 @@ class CentralVocabularyTests(unittest.TestCase):
             with self.subTest(parser=filename):
                 for name in forbidden:
                     self.assertIsNone(
-                        re.search(r"^\\s*" + re.escape(name) + r"\\s*=", source, re.M)
+                        re.search(r"^\s*" + re.escape(name) + r"\s*=", source, re.M)
                     )
 
 
