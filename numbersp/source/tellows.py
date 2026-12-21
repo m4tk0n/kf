@@ -157,6 +157,7 @@ class Source(ListingSource):
         visited = set()
         limit = int(max_items) if max_items else int(self.cfg.get("crawl_limit", 100))
         checked = 0
+        classified = 0
 
         while queue and checked < limit:
             number = queue.popleft()
@@ -171,6 +172,7 @@ class Source(ListingSource):
 
             rec = parse_detail(detail_html, number)
             if rec is not None:
+                classified += 1
                 yield rec
 
             # Z detailu se berou jen cílové URL /num/<telefon>; žádné komentáře,
@@ -179,6 +181,9 @@ class Source(ListingSource):
                 if related not in visited and related not in queued:
                     queue.append(related)
                     queued.add(related)
+
+        print("-Tellows: otevřeno detailů %d, jednoznačně klasifikováno %d, bez použitelného hodnocení %d" %
+              (checked, classified, checked - classified), flush=True)
 
     def recheck_stale(self, numbers, max_items=None):
         """Znovu načte detail konkrétních starších čísel."""
