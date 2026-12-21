@@ -1,7 +1,7 @@
 """Nevolejte.cz – zdrojový adaptér.
 
-Konkrétní získávání dat vyžaduje implementaci oficiálního API klienta.
-Zapnutí/vypnutí zdroje řídí výhradně položka enabled v sources.toml.
+Konkrétní získávání dat zatím vyžaduje doplnění parseru/API klienta.
+Zdroj nemá vlastní autorizační ani přístupovou blokaci.
 """
 
 from base import Source
