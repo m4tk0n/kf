@@ -44,7 +44,7 @@ def phase(name):
     print("%s [%s]" % (time.strftime("%H:%M:%S"), name), flush=True)
 
 
-def one_pass(con, cfg, name, max_items=None, http=None):
+def one_pass(con, cfg, name, max_items=None, http=None, detail=False):
     source = load_source(name, cfg, http or make_http(cfg, name))
     counts, blocked = Counter(), False
     note = ""
@@ -85,7 +85,7 @@ def one_pass(con, cfg, name, max_items=None, http=None):
                     continue
                 rec.verdict = "unknown"
             if kind in db.VALID_VERDICTS:
-                counts[db.add_logged(con, cfg, name, rec)] += 1
+                counts[db.add_logged(con, cfg, name, rec, detail=detail)] += 1
             counts["checked"] += 1
             con.commit()
 
@@ -161,7 +161,7 @@ def wait_after_block(cfg, name, http, probe_url):
         time.sleep(120)
 
 
-def run_source_forever(db_path, cfg, name, delay=None, max_items=None):
+def run_source_forever(db_path, cfg, name, delay=None, max_items=None, detail=False):
     """Samostatný nepřetržitý běh jednoho zdroje; opakovaná kontrola po 12 h."""
     http = make_http(cfg, name, delay)
     section = cfg[name]
@@ -173,7 +173,7 @@ def run_source_forever(db_path, cfg, name, delay=None, max_items=None):
     while True:
         con = db.connect(db_path)
         try:
-            blocked = one_pass(con, cfg, name, max_items, http=http)
+            blocked = one_pass(con, cfg, name, max_items, http=http, detail=detail)
         finally:
             con.close()
         if blocked:
