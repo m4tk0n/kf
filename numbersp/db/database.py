@@ -514,11 +514,17 @@ def add_logged(con, cfg, source, rec, show_new=True, detail=False):
               (prefix, number, source_name, old_source_verdict, new_source_verdict,
                old_total, new_total, reason), flush=True)
     elif not detail:
+        number = format_number(e164)
         if show_new and status == "added" and after_number is not None:
-            print("+nové %s %s" % (format_number(e164), after_number["code"]), flush=True)
-        elif before_number is not None and after_number is not None and before_number["code"] != after_number["code"]:
-            print("-aktu %s %s -> %s" %
-                  (format_number(e164), before_number["code"], after_number["code"]), flush=True)
+            print("+nové %s %s" % (number, after_number["code"]), flush=True)
+        elif status == "updated" and before_source is not None and after_source is not None:
+            if before_source["verdict"] != after_source["verdict"]:
+                print("~aktu %s %s -> %s" %
+                      (number, before_source["verdict"], after_source["verdict"]),
+                      flush=True)
+            elif after_source["last_reported"] > before_source["last_reported"]:
+                print("~aktu %s %s" %
+                      (number, after_source["verdict"]), flush=True)
     return status
 
 def load_whitelist(con, path):
