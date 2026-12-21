@@ -69,6 +69,13 @@ SOURCE_LABELS = {
         "bezpečné": "safe",
         "užitečné": "safe",
     },
+    "vyhledatcislo": {
+        "nebezpečné": "scam",
+        "obtěžující": "spam",
+        "neutrální": "unknown",
+        "bezpečné": "safe",
+        "užitečné": "safe",
+    },
 }
 
 # Výrazy pro volnější kategorie kdovolal.cz. I tyto výjimky jsou centrální.
@@ -175,11 +182,19 @@ def extract_source_label_counts(source, section, full_text=None):
 
     counts = {}
     ordered = sorted(labels, key=len, reverse=True)
-    label_pattern = re.compile(
-        r"(?<![\w])(" + "|".join(re.escape(label) for label in ordered) +
-        r")(?![\w])\s*(\d+)\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
-        re.I,
-    )
+    if source == "vyhledatcislo":
+        labels_re = "|".join(re.escape(label) for label in ordered)
+        label_pattern = re.compile(
+            r"(?<![\\w])(" + labels_re + r")(?![\\w])\\s+(\\d+)"
+            r"(?=\\s*(?:" + labels_re + r"|$))",
+            re.I,
+        )
+    else:
+        label_pattern = re.compile(
+            r"(?<![\\w])(" + "|".join(re.escape(label) for label in ordered) +
+            r")(?![\\w])\\s*(\\d+)\\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
+            re.I,
+        )
     for match in label_pattern.finditer(str(section or "")):
         label = next(
             known for known in labels
