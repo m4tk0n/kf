@@ -60,8 +60,7 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False):
             counts["url_checked"] += 1
             raw_kind = (rec.verdict or "").lower()
             kind = db.ALIASES.get(raw_kind, raw_kind or "unknown")
-            print("-kontr %s %s" % (db.format_number(e164), kind),
-                  flush=True)
+            action_taken = False
 
             if getattr(rec, "spoofing_status", None):
                 key = db.report_spoofing(
@@ -71,6 +70,7 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False):
                     reported_at=rec.reported_at,
                 )
                 counts["spoofing_" + key] += 1
+                action_taken = key in {"added", "updated"}
 
             # Nejasný záznam nikdy nezakládá nové číslo. U již evidovaného
             # čísla ale uloží/obnoví doplňující důkaz tohoto zdroje.
@@ -85,7 +85,12 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False):
                     continue
                 rec.verdict = "unknown"
             if kind in db.VALID_VERDICTS:
-                counts[db.add_logged(con, cfg, name, rec, detail=detail)] += 1
+                result = db.add_logged(con, cfg, name, rec, detail=detail)
+                counts[result] += 1
+                action_taken = action_taken or result in {"added", "updated"}
+            if not action_taken:
+                print("-kontr %s %s" % (db.format_number(e164), kind),
+                      flush=True)
             counts["checked"] += 1
             con.commit()
 
