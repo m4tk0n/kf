@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime
 from email.utils import parsedate_to_datetime
 
-from base import Rec, Source, strip_html
+from base import Rec, Source, strip_html, classify_text
 from normalize import find_numbers
 
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -84,7 +84,6 @@ class Source(Source):
             ),
             re.I,
         )
-        verdict = self.cfg.get("verdict", "scam")
         limit = int(self.cfg.get("max_items", 100))
         count = 0
         seen = set()
@@ -94,6 +93,9 @@ class Source(Source):
             for title, body, ts in parse_feed(self.http.get(url))[:limit]:
                 text = title + " . " + body
                 if not keywords.search(text):
+                    continue
+                verdict = classify_text(text, None, self.cfg)
+                if verdict == "unknown":
                     continue
                 for number in _attacker_numbers(text):
                     key = (number, ts)
