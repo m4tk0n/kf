@@ -154,6 +154,8 @@ class Source(ListingSource):
                     if related not in visited and related not in queued:
                         queue.append(related)
                         queued.add(related)
+            else:
+                print("-Tellows profil nedostupný: %s" % number, flush=True)
             if self.state is not None:
                 self.state.set("tellows_queue", json.dumps(list(queue), ensure_ascii=False))
                 self.state.set("tellows_visited", json.dumps(list(visited)[-10000:], ensure_ascii=False))
