@@ -95,6 +95,9 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                 counts["checked"] += 1
                 con.commit()
 
+            run_stats = getattr(source, "last_run_stats", None)
+            if run_stats:
+                counts["url_checked"] = int(run_stats.get("checked", counts["url_checked"]))
             print("-zkontrolováno %d čísel" % counts["url_checked"], flush=True)
             print("-uloženo: %d nových, %d aktualizovaných; nejasných nových přeskočeno: %d" %
                   (counts["added"], counts["updated"],
