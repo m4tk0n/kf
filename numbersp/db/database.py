@@ -326,8 +326,8 @@ def add(con, cfg, source, rec, now=None):
         ).fetchall()
         if any(
             int(_source_cfg(cfg, r["name"]).get("weight", 3)) >= 10
-            and int(cfg.get(r["name"], {}).get("lock_days", 0)) > 0
-            and now < r["last_reported"] + int(cfg.get(r["name"], {}).get("lock_days", 0)) * DAY
+            and int(_source_cfg(cfg, r["name"]).get("lock_days", 0)) > 0
+            and now < r["last_reported"] + int(_source_cfg(cfg, r["name"]).get("lock_days", 0)) * DAY
             for r in locked_rows
         ):
             return "locked"
