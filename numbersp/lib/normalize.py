@@ -32,6 +32,19 @@ def normalize(raw, default_cc="420"):
     return s
 
 
+def format_number(raw):
+    """Vrátí E.164 číslo v čitelném formátu, např. +420 777 123 456."""
+    e164 = normalize(raw)
+    if not e164:
+        return None
+    digits = e164[1:]
+    if len(digits) == 12 and digits.startswith(("420", "421")):
+        return "+%s %s %s %s" % (
+            digits[:3], digits[3:6], digits[6:9], digits[9:12]
+        )
+    return e164
+
+
 def find_numbers(text):
     """Najde čísla v textu: [(e164, start, end), ...]."""
     out = []
