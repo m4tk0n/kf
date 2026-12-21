@@ -161,6 +161,39 @@ def classify_source_text(source, text, cfg=None):
     return classify_text(value, None, cfg or {})
 
 
+def extract_source_label_counts(source, section, full_text=None):
+    """Vytáhne počty známých štítků; názvy a jejich význam jsou centrální."""
+    labels = SOURCE_LABELS.get(source, {})
+    if not labels:
+        return {}
+
+    counts = {}
+    ordered = sorted(labels, key=len, reverse=True)
+    label_pattern = re.compile(
+        r"(?<![\\w])(" + "|".join(re.escape(label) for label in ordered) +
+        r")(?![\\w])\\s*(\\d+)\\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
+        re.I,
+    )
+    for match in label_pattern.finditer(str(section or "")):
+        label = next(
+            known for known in labels
+            if known.casefold() == match.group(1).casefold()
+        )
+        counts[label] = counts.get(label, 0) + int(match.group(2))
+
+    # Některé profily Tellows uvádějí pouze věty „Nkrát hodnoceno jako …“.
+    if not counts and full_text:
+        for label in ordered:
+            pattern = re.compile(
+                r"(\\d+)\\s*krát\\s+hodnoceno\\s+jako\\s+" +
+                re.escape(label) + r"(?![\\w])",
+                re.I,
+            )
+            for match in pattern.finditer(str(full_text)):
+                counts[label] = counts.get(label, 0) + int(match.group(1))
+    return counts
+
+
 def classify_source_counts(source, counts, score=None, context=None, cfg=None):
     """Vyhodnotí počty štítků jedním společným algoritmem."""
     totals = {}
