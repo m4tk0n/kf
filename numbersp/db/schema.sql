@@ -88,3 +88,13 @@ CREATE INDEX IF NOT EXISTS ix_official_contact_e164
 -- Whitelist zůstává záměrně prázdný: vloží se pouze telefonní čísla
 -- ověřená na oficiálním webu příslušné instituce.
 
+
+
+-- Trvalý postup jednotlivých scraperů; umožňuje pokračovat v průchodu mezi spuštěními.
+CREATE TABLE IF NOT EXISTS source_state (
+ source TEXT NOT NULL,
+ key TEXT NOT NULL,
+ value TEXT NOT NULL,
+ updated_at INTEGER NOT NULL,
+ PRIMARY KEY(source,key)
+) WITHOUT ROWID;
