@@ -367,6 +367,35 @@ def add(con, cfg, source, rec, now=None):
 
 
 
+
+def remove_source_number(con, cfg, source, number):
+    """Odstraní chybné přiřazení čísla jednomu zdroji, jiné zdroje zachová."""
+    e164 = normalize(number)
+    if not e164:
+        return "invalid"
+    source_id = _source_id(con, source, cfg)
+    row = con.execute("SELECT id FROM numbers WHERE e164=?", (e164,)).fetchone()
+    if row is None:
+        return "missing"
+    nid = row["id"]
+    cur = con.execute(
+        "DELETE FROM observations WHERE number_id=? AND source_id=?",
+        (nid, source_id),
+    )
+    if not cur.rowcount:
+        return "missing"
+    remaining = con.execute(
+        "SELECT 1 FROM observations WHERE number_id=? LIMIT 1", (nid,)
+    ).fetchone()
+    if remaining is None:
+        con.execute("DELETE FROM numbers WHERE id=?", (nid,))
+        con.commit()
+        return "deleted"
+    recompute(con, nid, cfg)
+    con.commit()
+    return "detached"
+
+
 def add_logged(con, cfg, source, rec):
     """Zapíše hlášení a vypíše pouze nové číslo nebo změnu výsledné kategorie."""
     e164 = normalize(rec.number)
