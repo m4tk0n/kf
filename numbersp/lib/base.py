@@ -5,10 +5,7 @@ from dataclasses import dataclass
 from typing import Optional
 
 from normalize import find_numbers
-from vocabulary import (
-    SCAM_RE, DEBT_RE, SURVEY_RE, ROBOCALL_RE, TELEMARKETING_RE, SPAM_RE, OK_RE,
-    classify_text,
-)
+from vocabulary import classify_text
 
 
 @dataclass
