@@ -61,23 +61,41 @@ class BankSourceTests(unittest.TestCase):
     def test_respects_max_items(self):
         urls = ["https://bank.example/1", "https://bank.example/2"]
         html = "<p>Podvodník volal z čísla +420 777 123 456.</p>"
-        source = Source({"name": "Test banka", "urls": urls}, FakeHttp({u: html for u in urls}), None)
+        pages = {"https://bank.example/": ""}
+        pages.update({u: html for u in urls})
+        source = Source({"name": "Test banka", "urls": urls}, FakeHttp(pages), None)
         self.assertEqual(len(list(source.run(max_items=1))), 1)
-        self.assertEqual(source.pages_scanned, 1)
+        self.assertEqual(source.pages_scanned, 2)
 
-
-    def test_excludes_verified_official_bank_phone(self):
-        url = "https://bank.example/bezpecnost"
-        html = """
-        <p>Podvodník volal z čísla +420 221 210 031.
-        V případě podezření kontaktujte naši infolinku.</p>
-        """
+    def test_discovers_official_contact_phone_from_contact_page(self):
+        root = "https://bank.example/"
+        security = "https://bank.example/bezpecnost"
+        contact = "https://bank.example/kontakt"
+        pages = {
+            root: '<a href="/kontakt">Kontaktujte nás</a>',
+            security: "<p>Bezpečnostní informace bez telefonních čísel.</p>",
+            contact: "<h1>Kontakt</h1><p>Klientská linka: +420 221 210 031</p>",
+        }
         source = Source(
-            {"name": "UniCredit Bank", "urls": [url],
-             "official_numbers": ["+420221210031"]},
-            FakeHttp({url: html}), None,
+            {"name": "Test banka", "urls": [security], "rss_urls": []},
+            FakeHttp(pages), None,
         )
         self.assertEqual(list(source.run()), [])
+        self.assertEqual(source.official_contacts, [("+420221210031", contact)])
+
+    def test_does_not_collect_fraudster_number_as_official_contact(self):
+        root = "https://bank.example/"
+        contact = "https://bank.example/kontakt"
+        pages = {
+            root: '<a href="/kontakt">Kontakt</a>',
+            contact: "<h1>Kontakt</h1><p>Podvodník volal z čísla +420 777 123 456.</p>",
+        }
+        source = Source(
+            {"name": "Test banka", "urls": [], "rss_urls": []},
+            FakeHttp(pages), None,
+        )
+        self.assertEqual(list(source.run()), [])
+        self.assertEqual(source.official_contacts, [])
 
     def test_continues_after_one_unavailable_bank_page(self):
         first = "https://bank.example/first"
@@ -93,7 +111,7 @@ class BankSourceTests(unittest.TestCase):
         html = "<p>Podvodník volal z čísla +420 777 123 456.</p>"
         source = Source(
             {"name": "Test banka", "urls": [first, second]},
-            PartialHttp({second: html}), None,
+            PartialHttp({"https://bank.example/": "", second: html}), None,
         )
         records = list(source.run())
         self.assertEqual([r.number for r in records], ["+420777123456"])
