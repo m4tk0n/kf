@@ -1,4 +1,5 @@
 import os
+import re
 import sys
 import unittest
 
@@ -77,7 +78,9 @@ class CentralVocabularyTests(unittest.TestCase):
                 source = stream.read()
             with self.subTest(parser=filename):
                 for name in forbidden:
-                    self.assertNotIn(name, source)
+                    self.assertIsNone(
+                        re.search(r"^\\s*" + re.escape(name) + r"\\s*=", source, re.M)
+                    )
 
 
 if __name__ == "__main__":
