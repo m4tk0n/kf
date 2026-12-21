@@ -1,0 +1,73 @@
+import os
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "lib"))
+sys.path.insert(0, ROOT)
+
+from source.tellows import Source, parse_detail
+
+
+DETAIL = """
+<h1>SMS spam 774902464</h1>
+<p>Skóre telefonního čísla: 8</p>
+<p>Hodnocení: 13</p>
+<h4>Typy hovorů:</h4>
+<div>SMS spam 8 Zpráv | Neznámé 3 Zpráv | Bezpečné číslo 2 Zpráv |</div>
+<h4>Jméno volajícího:</h4>
+<div>Pavel 13 Zpráv</div>
+<p>Komentář: tento text se nesmí ukládat</p>
+"""
+
+
+class FakeHttp:
+    def __init__(self, pages):
+        self.pages = pages
+        self.requested = []
+
+    def get(self, url):
+        self.requested.append(url)
+        return self.pages[url]
+
+
+class TellowsParserTests(unittest.TestCase):
+    def test_detail_classifies_from_aggregated_type_counts(self):
+        rec = parse_detail(DETAIL, "+420774902464")
+        self.assertIsNotNone(rec)
+        self.assertEqual(rec.number, "+420774902464")
+        self.assertEqual(rec.verdict, "spam")
+        self.assertEqual(rec.score, 8.0)
+        self.assertIn("SMS spam:8", rec.category)
+        self.assertNotIn("tento text", rec.category)
+
+    def test_unrated_profile_is_skipped(self):
+        page = """
+        <p>Skóre telefonního čísla: 5</p>
+        <p>Dosud nebyly přidány žádné hodnocení.</p>
+        <p>Typy hovorů:</p><p>Neznámé 0 Zpráv</p>
+        <p>Jméno volajícího:</p>
+        """
+        self.assertIsNone(parse_detail(page, "+420732487286"))
+
+    def test_collect_follows_related_profile_links_and_checks_details(self):
+        base = "https://www.tellows.cz/"
+        first = base + "num/774902464"
+        second = base + "num/777123456"
+        homepage = '<a href="/num/774902464">profil</a>'
+        first_detail = DETAIL + '<a href="/num/777123456">další profil</a>'
+        second_detail = """
+        <p>Hodnocení: 0</p><p>Typy hovorů: Neznámé 0 Zpráv</p>
+        <p>Jméno volajícího:</p>
+        """
+        http = FakeHttp({base: homepage, first: first_detail, second: second_detail})
+        source = Source({"page_url": base}, http, None)
+
+        records = list(source.collect(max_items=2))
+
+        self.assertEqual([rec.number for rec in records], ["+420774902464"])
+        self.assertEqual(http.requested, [base, first, second])
+
+
+if __name__ == "__main__":
+    unittest.main()
