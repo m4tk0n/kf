@@ -139,6 +139,7 @@ class Source(ProfileSource):
         stats_url = self.cfg.get("stats_url")
         if stats_url and stats_url not in urls:
             urls.append(stats_url)
+        page_counts = []
         for index, url in enumerate(urls):
             try:
                 page = self.http.get(url)
@@ -150,16 +151,25 @@ class Source(ProfileSource):
                     raise
                 print("-tellows doplňková statistika nedostupná: %s: %s" %
                       (type(exc).__name__, exc), flush=True)
+                page_counts.append(None)
                 continue
-            for number in self._listing_numbers(page):
+            page_numbers = self._listing_numbers(page)
+            page_counts.append(len(page_numbers))
+            for number in page_numbers:
                 if number not in seen:
                     seen.add(number)
                     found.append(number)
-            if index == 0:
-                self.last_seed_count = len(found)
-                print("-tellows poslední výpis: nalezeno %d profilů" %
-                      self.last_seed_count, flush=True)
+
+        # Až po načtení všech výpisů vypíšeme skutečný součet.
+        # Počty jednotlivých stránek zahrnují i profily, které se mezi
+        # stránkami opakují; celkový počet je deduplikovaný.
+        self.last_homepage_count = page_counts[0] if page_counts else 0
+        self.last_stats_count = page_counts[1] if len(page_counts) > 1 else 0
         self.last_seed_count = len(found)
+        print("-tellows profily: hlavní stránka %s, statistiky %s, celkem %d jedinečných" %
+              ("nedostupná" if self.last_homepage_count is None else self.last_homepage_count,
+               "nepoužito" if self.last_stats_count is None else self.last_stats_count,
+               self.last_seed_count), flush=True)
         return found
 
     def detail_url(self, number):
