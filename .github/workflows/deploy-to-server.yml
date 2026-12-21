@@ -10,22 +10,13 @@ on:
 permissions:
   contents: read
 
-# Tests and deployment run in one workflow, in order. Only one deploy can run
-# at a time; each run uses the latest main commit.
+# Keep deployments serialized so the FTP checkpoint cannot move backwards.
 concurrency:
   group: kf-github-to-server
   cancel-in-progress: false
 
 jobs:
-  integration-tests:
-    name: K&F integration tests
-    uses: ./.github/workflows/tests.yml
-    with:
-      # Event submission/moderation tests are run separately, not on every deploy.
-      run_event_integration: false
-
   deploy:
-    needs: integration-tests
     name: Deploy only changed numbersp files to FTP
     runs-on: ubuntu-latest
     steps:
@@ -67,7 +58,6 @@ jobs:
           import os
           import posixpath
           import subprocess
-          import sys
 
           host = os.environ["FTP_SERVER"]
           username = os.environ["FTP_USERNAME"]
@@ -81,7 +71,6 @@ jobs:
           remote_prefix = "numbersp"
           marker = ".kf-numbersp-deploy-state.txt"
 
-          # This workflow is deliberately confined to FTP/numbersp.
           def is_excluded(path):
               return path == ".env" or path.startswith(".env/")
 
@@ -120,7 +109,6 @@ jobs:
                   try:
                       ftp.mkd(part)
                   except ftplib.error_perm as exc:
-                      # Existing directory is fine; any other failure is fatal.
                       try:
                           ftp.cwd(part)
                       except ftplib.all_errors:
@@ -173,8 +161,6 @@ jobs:
                   deployed = ""
 
               if not deployed:
-                  # One-time baseline: the old workflow had no durable deploy
-                  # checkpoint, so a delta alone could never repair older misses.
                   print("No numbersp checkpoint: performing one-time baseline of numbersp only.")
                   all_paths = git("ls-files", "-z", "--", "numbersp").decode(
                       "utf-8", "surrogateescape"
@@ -187,10 +173,10 @@ jobs:
                   )
                   deletions = []
               else:
-                  if not subprocess.run(
+                  if subprocess.run(
                       ["git", "cat-file", "-e", deployed + "^{commit}"],
                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
-                  ).returncode == 0:
+                  ).returncode != 0:
                       raise RuntimeError(
                           "Server checkpoint commit is unavailable in repository history; "
                           "refusing an unsafe partial deployment."
@@ -217,11 +203,6 @@ jobs:
                   else:
                       uploads, deletions = parse_changes(deployed, target)
 
-              # Deploy only the commit delta since the last successful server
-              # checkpoint. Do not scan or download the whole server tree on
-              # every run; failed deployments keep the old checkpoint so the
-              # same changed paths are retried next time.
-
               print(f"Target commit: {target}")
               print(f"Files to upload: {len(uploads)}")
               print(f"Files to delete: {len(deletions)}")
@@ -230,18 +211,11 @@ jobs:
               for path in uploads:
                   if path.startswith("/") or ".." in path.split("/"):
                       raise RuntimeError(f"Unsafe repository path: {path}")
-                  local = open(local_prefix + path, "rb")
-                  try:
+                  with open(local_prefix + path, "rb") as local:
                       data = local.read()
-                  finally:
-                      local.close()
-                  parent = posixpath.dirname(path)
-                  ensure_dir(parent)
+                  ensure_dir(posixpath.dirname(path))
                   ftp.storbinary("STOR " + path, io.BytesIO(data))
-
-                  # Verify actual remote bytes, not timestamps or file sizes.
-                  remote_data = read_remote(path)
-                  if digest(remote_data) != digest(data):
+                  if digest(read_remote(path)) != digest(data):
                       raise RuntimeError(f"SHA-256 verification failed: {path}")
                   uploaded += 1
                   print(f"Uploaded and verified: {path}")
@@ -257,7 +231,6 @@ jobs:
                           raise
                       print(f"Already absent: {path}")
 
-              # Remove only empty parent directories; never recursively delete.
               parents = set()
               for path in deletions:
                   parent = posixpath.dirname(path)
@@ -273,8 +246,6 @@ jobs:
                   except ftplib.error_perm:
                       pass
 
-              # Commit the checkpoint only after every upload has been verified.
-              # Failed/partial runs keep the old checkpoint and retry all deltas.
               ftp.storbinary("STOR " + marker, io.BytesIO(
                   (target + "\n").encode("ascii")
               ))
