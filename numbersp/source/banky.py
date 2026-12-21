@@ -3,7 +3,7 @@ from html.parser import HTMLParser
 import re
 from urllib.parse import urljoin, urlparse
 
-from base import Rec, Source, strip_html
+from base import Rec, Source, strip_html, classify_text
 from normalize import find_numbers, normalize
 from source.rss_police import _attacker_numbers, parse_feed
 
@@ -179,9 +179,12 @@ class Source(Source):
                     if not key or key in seen:
                         continue
                     seen.add(key)
+                    verdict = classify_text(text, None, self.cfg)
+                    if verdict == "unknown":
+                        continue
                     yield Rec(
                         key,
-                        "scam",
+                        verdict,
                         category=(self.cfg.get("name", "Banka") + " – bezpečnostní upozornění")[:60],
                     )
                     count += 1
@@ -228,9 +231,12 @@ class Source(Source):
                     if not key or item_key in seen:
                         continue
                     seen.add(item_key)
+                    verdict = classify_text(text, None, self.cfg)
+                    if verdict == "unknown":
+                        continue
                     yield Rec(
                         key,
-                        "scam",
+                        verdict,
                         category=(self.cfg.get("name", "Banka") + " – " + title)[:60],
                         reported_at=published,
                     )
