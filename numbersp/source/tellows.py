@@ -70,13 +70,15 @@ def parse_detail(html_text, number):
     else:
         section = plain
 
-    counts = Counter()
+    label_counts = Counter()
+    verdict_counts = Counter()
     for label, amount in _LABEL_PATTERN.findall(section):
         key = next(
             verdict for known, verdict in _TYPE_LABELS.items()
             if known.lower() == label.lower()
         )
-        counts[key] += int(amount)
+        label_counts[label] += int(amount)
+        verdict_counts[key] += int(amount)
 
     # Některé profily uvádějí kategorii také v krátkém souhrnu nad statistikou.
     if not counts:
@@ -112,7 +114,10 @@ class Source(ListingSource):
 
     def _detail_url(self, number):
         base = self.cfg["page_url"].rstrip("/") + "/"
-        return urljoin(base, "num/" + number.lstrip("+"))
+        digits = normalize(number).lstrip("+")
+        if digits.startswith("420") and len(digits) == 12:
+            digits = digits[3:]
+        return urljoin(base, "num/" + digits)
 
     def _get_detail(self, number):
         try:
