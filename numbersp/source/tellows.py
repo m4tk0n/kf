@@ -4,7 +4,9 @@ import json
 import re
 import urllib.error
 from collections import Counter, deque
+from datetime import datetime, timedelta
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from base import Rec, ListingSource, strip_html
 from normalize import normalize
@@ -16,10 +18,6 @@ _NUMBER_LINK = re.compile(
     re.I,
 )
 
-_LABEL_PATTERN = re.compile(
-    r"([^|\d]{2,80}?)\s*(\d+)\s*(?:Zpráv|Hodnocení|Bewertungen|ratings?)",
-    re.I,
-)
 _SCORE = re.compile(
     r"(?:Skóre telefonního čísla|tellows\s+score)\s*[:=]\s*([1-9])",
     re.I,
@@ -29,9 +27,46 @@ _REVIEW_PATTERNS = (
     re.compile(r"(\d+)\s+Hodnocení", re.I),
     re.compile(r"(\d+)\s+(?:reviews?|Bewertungen)", re.I),
 )
+_LATEST_DATE = re.compile(
+    r"Nejnovější komentář\s*\((\d{1,2}\.\d{1,2}\.\d{2,4}\s+\d{1,2}:\d{2})\)",
+    re.I,
+)
+
+
+def _last_sunday(year, month):
+    day = datetime(year, month, 31)
+    return day - timedelta(days=(day.weekday() + 1) % 7)
+
+
+def _reported_at(plain):
+    """Datum nejnovějšího příspěvku; text příspěvku ani autor se nezpracovává."""
+    match = _LATEST_DATE.search(plain or "")
+    if not match:
+        return None
+    value = match.group(1)
+    parsed = None
+    for fmt in ("%d.%m.%Y %H:%M", "%d.%m.%y %H:%M"):
+        try:
+            parsed = datetime.strptime(value, fmt)
+            break
+        except ValueError:
+            continue
+    if parsed is None:
+        return None
+    try:
+        return int(parsed.replace(tzinfo=ZoneInfo("Europe/Prague")).timestamp())
+    except ZoneInfoNotFoundError:
+        # Záložní výpočet CET/CEST pro Termux bez nainstalovaných tzdata.
+        start = _last_sunday(parsed.year, 3).replace(hour=2)
+        end = _last_sunday(parsed.year, 10).replace(hour=3)
+        offset = 2 if start <= parsed < end else 1
+        return int((parsed - timedelta(hours=offset)).replace(
+            tzinfo=ZoneInfo("UTC")
+        ).timestamp())
+
 
 def parse_detail(html_text, number):
-    """Vrátí pouze souhrnný verdikt a počty typů; komentáře se ignorují."""
+    """Vrátí pouze souhrnný verdikt, počty typů a datum nejnovějšího příspěvku."""
     plain = strip_html(html.unescape(html_text or ""))
     score_match = _SCORE.search(plain)
     score = float(score_match.group(1)) if score_match else None
@@ -62,7 +97,10 @@ def parse_detail(html_text, number):
         return None
 
     category = ", ".join("%s:%d" % item for item in label_counts.most_common(3))
-    return Rec(number, verdict, category=category, score=score)
+    return Rec(
+        number, verdict, category=category, score=score,
+        reported_at=_reported_at(plain),
+    )
 
 
 class Source(ListingSource):
@@ -113,10 +151,9 @@ class Source(ListingSource):
 
     def run(self, max_items=None):
         numbers = self._seed_numbers()
-        limit = int(max_items) if max_items else int(self.cfg.get("latest_limit", 75))
         checked = classified = 0
         for number in numbers:
-            if checked >= limit:
+            if max_items is not None and checked >= max_items:
                 break
             detail_html = self._get_detail(number)
             checked += 1
@@ -147,9 +184,8 @@ class Source(ListingSource):
                 queue.append(number)
                 queued.add(number)
 
-        limit = int(max_items) if max_items else int(self.cfg.get("crawl_limit", 100))
         checked = classified = 0
-        while queue and checked < limit:
+        while queue and (max_items is None or checked < max_items):
             number = queue.popleft()
             queued.discard(number)
             if number in visited:
@@ -172,19 +208,19 @@ class Source(ListingSource):
                 print("-Tellows profil nedostupný: %s" % number, flush=True)
             if self.state is not None:
                 self.state.set("tellows_queue", json.dumps(list(queue), ensure_ascii=False))
-                self.state.set("tellows_visited", json.dumps(list(visited)[-10000:], ensure_ascii=False))
+                self.state.set("tellows_visited", json.dumps(sorted(visited), ensure_ascii=False))
 
         if self.state is not None:
             self.state.set("tellows_queue", json.dumps(list(queue), ensure_ascii=False))
-            self.state.set("tellows_visited", json.dumps(list(visited)[-10000:], ensure_ascii=False))
+            self.state.set("tellows_visited", json.dumps(sorted(visited), ensure_ascii=False))
+        self.last_run_stats = {"checked": checked, "classified": classified, "queued": len(queue)}
         print("-Tellows: otevřeno nových detailů %d, jednoznačně klasifikováno %d, bez použitelného hodnocení %d; ve frontě čeká %d dalších profilů" %
               (checked, classified, checked - classified, len(queue)), flush=True)
 
     def recheck_stale(self, numbers, max_items=None):
-        limit = int(max_items) if max_items else len(numbers)
         checked = 0
         for number in numbers:
-            if checked >= limit:
+            if max_items is not None and checked >= max_items:
                 break
             e164 = normalize(number)
             if not e164:
