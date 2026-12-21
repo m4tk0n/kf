@@ -3,6 +3,7 @@ import sys
 import unittest
 from datetime import datetime
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(__file__)), "lib"))
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 from source.institutions import parse_date, parse_page, _page_url, extract_attacker_numbers
 
