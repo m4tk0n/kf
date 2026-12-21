@@ -113,7 +113,8 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
     if "stare" in phases:
         phase("kontrola db starších 7 dnů")
     try:
-        if "stare" in phases:\n            db.recompute_stale(con, cfg, name)
+        if "stare" in phases:
+            db.recompute_stale(con, cfg, name)
         source_name = str(cfg.get(name, {}).get("name", name)).strip() or name
         cutoff = int(time.time()) - 7 * 86400
         source_row = con.execute(
@@ -157,7 +158,8 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
     except Exception as exc:
         note = "CHYBA DB: %s: %s" % (type(exc).__name__, exc)
 
-    if "sber" in phases:\n        phase("sběr dat")
+    if "sber" in phases:
+        phase("sběr dat")
     try:
         collected = Counter()
         for rec in source.collect(max_items):
