@@ -5,7 +5,6 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from urllib.parse import urljoin
 
 from base import Rec, ProfileSource, strip_html
-from net import Blocked
 from normalize import normalize
 from vocabulary import extract_source_label_counts, classify_source_counts
 
@@ -75,8 +74,7 @@ class Source(ProfileSource):
         return found
 
     def seed_numbers(self):
-        if self.cfg.get("consent_required") and not self.cfg.get("api_authorized", False):
-            raise Blocked("vyhledatcislo.cz vyžaduje předchozí písemný souhlas provozovatele")
+        self._require_authorized()
         return self._listing_numbers(self.http.get(self.cfg["page_url"]))
 
     def detail_url(self, number):

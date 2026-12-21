@@ -1,17 +1,8 @@
-"""kdovolal.cz – nejnovější komentáře, nejhledanější čísla a detail čísla.
+"""Parser kdovolal.cz pro autorizované použití.
 
-Titulní stránka dává seznam čísel (komentáře za 30 dní + nejhledanější za 14 dní),
-ale bez typu. Typ hovoru, hodnocení a datum jsou až na detailu
-https://www.kdovolal.cz/<číslo>, proto se detail stahuje pro každé číslo zvlášť.
-
-Volitelné klíče v [kdovolal] (výchozí hodnoty fungují bez úpravy TOML):
-  fetch_detail = true   # stáhnout detail každého čísla (typ, hodnocení, datum)
-  fetch_top    = true   # zahrnout i nejhledanější čísla za 14 dní
-  top_limit    = 50     # kolik nejhledanějších čísel zpracovat
-  fetch_blog   = true   # sbírat čísla i z článků na blogu (jen zdroj čísel; verdikt dává detail)
-  detail_budget = 60    # max. nových detailů za jeden průchod (zbytek se doběhne příště)
-  blog_budget  = 15     # max. nových článků blogu za jeden průchod
-  recheck_hours = 12    # jak dlouho se číslo znovu nestahuje (během běhu procesu)
+Z detailů se čtou pouze strukturované štítky hodnocení a jejich datum.
+Text komentářů ani jména autorů se neukládají. Automatický přístup je
+zablokovaný, dokud není v konfiguraci potvrzeno písemné oprávnění.
 """
 import html as htmlmod
 import json
