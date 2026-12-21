@@ -34,7 +34,7 @@ class DatabaseTests(unittest.TestCase):
         )}
         self.assertEqual(names, {
             "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports",
-            "institution_updates", "institution_state"
+            "institution_state"
         })
 
     def test_schema_seeds_all_configured_sources(self):
@@ -46,35 +46,6 @@ class DatabaseTests(unittest.TestCase):
         }
         actual = {r[0] for r in self.con.execute("SELECT name FROM sources")}
         self.assertEqual(actual, expected)
-
-    def test_institution_update_is_saved_without_phone_number(self):
-        text = "Policie varuje před falešným bankéřem. Nikdy nepřevádějte peníze."
-        self.assertEqual(
-            db.save_institution_update(
-                self.con, "Policie ČR", "https://policie.gov.cz/test",
-                "Falešný bankéř", text, published_at=100, fetched_at=200,
-            ),
-            "added",
-        )
-        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM numbers").fetchone()[0], 0)
-        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM institution_updates").fetchone()[0], 1)
-        self.assertEqual(
-            db.save_institution_update(
-                self.con, "Policie ČR", "https://policie.gov.cz/test",
-                "Falešný bankéř", text, published_at=100, fetched_at=300,
-            ),
-            "known",
-        )
-        self.assertEqual(
-            db.save_institution_update(
-                self.con, "Policie ČR", "https://policie.gov.cz/test",
-                "Falešný bankéř – aktualizace", text + " Nové doporučení.",
-                published_at=100, fetched_at=400,
-            ),
-            "updated",
-        )
-        row = self.con.execute("SELECT revision_count FROM institution_updates").fetchone()
-        self.assertEqual(row[0], 2)
 
     def test_institution_state_persists_last_successful_run(self):
         db.set_institution_state(
