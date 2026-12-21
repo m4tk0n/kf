@@ -6,6 +6,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "lib"))
 sys.path.insert(0, ROOT)
 
+from base import classify_text
 from source.tellows import Source, parse_detail
 
 
@@ -32,6 +33,36 @@ class FakeHttp:
 
 
 class TellowsParserTests(unittest.TestCase):
+    def test_tellows_uses_distinct_shared_verdicts(self):
+        labels = {
+            "Firma vymáhající dluhy": "debt_collection",
+            "Výzkum veřejného mínění": "survey",
+            "Horká linka prodejce": "telemarketing",
+            "Agresivní reklama": "telemarketing",
+            "Automatizovaný hovor": "robocall",
+        }
+        for label, expected in labels.items():
+            page = """
+            <p>Hodnocení: 3</p>
+            <p>Typy hovorů:</p><div>%s 3 Zpráv</div>
+            <p>Jméno volajícího:</p>
+            """ % label
+            with self.subTest(label=label):
+                self.assertEqual(parse_detail(page, "+420774902464").verdict, expected)
+
+    def test_shared_text_classifier_preserves_specific_categories(self):
+        cfg = {"score_bad_min": 8, "score_higher_is_worse": True}
+        cases = {
+            "vymáhání dluhů": "debt_collection",
+            "výzkum veřejného mínění": "survey",
+            "automatizovaný hovor": "robocall",
+            "telemarketing": "telemarketing",
+            "phishing": "scam",
+        }
+        for text, expected in cases.items():
+            with self.subTest(text=text):
+                self.assertEqual(classify_text(text, None, cfg), expected)
+
     def test_detail_classifies_from_aggregated_type_counts(self):
         rec = parse_detail(DETAIL, "+420774902464")
         self.assertIsNotNone(rec)
@@ -56,9 +87,8 @@ class TellowsParserTests(unittest.TestCase):
 
     def test_collect_resumes_from_saved_queue_without_reopening_old_profiles(self):
         base = "https://www.tellows.cz/"
-        first = base + "num/774902464"
-        second = base + "num/777123456"
-        third = base + "num/778123456"
+        first, second, third = (base + "num/" + value for value in
+                                ("774902464", "777123456", "778123456"))
         homepage = '<a href="/num/774902464">první</a>'
         first_detail = DETAIL + '<a href="/num/777123456">druhý</a><a href="/num/778123456">třetí</a>'
         second_detail = DETAIL.replace("774902464", "777123456")
@@ -76,7 +106,6 @@ class TellowsParserTests(unittest.TestCase):
         http1 = FakeHttp({base: homepage, first: first_detail, second: second_detail})
         source1 = Source({"page_url": base, "crawl_limit": 1}, http1, state)
         self.assertEqual(len(list(source1.collect())), 1)
-
         http2 = FakeHttp({base: homepage, second: second_detail, third: third_detail})
         source2 = Source({"page_url": base, "crawl_limit": 1}, http2, state)
         self.assertEqual(len(list(source2.collect())), 1)
@@ -84,8 +113,7 @@ class TellowsParserTests(unittest.TestCase):
 
     def test_collect_follows_related_profile_links_and_checks_details(self):
         base = "https://www.tellows.cz/"
-        first = base + "num/774902464"
-        second = base + "num/777123456"
+        first, second = base + "num/774902464", base + "num/777123456"
         homepage = '<a href="/num/774902464">profil</a>'
         first_detail = DETAIL + '<a href="/num/777123456">další profil</a>'
         second_detail = """
@@ -94,9 +122,7 @@ class TellowsParserTests(unittest.TestCase):
         """
         http = FakeHttp({base: homepage, first: first_detail, second: second_detail})
         source = Source({"page_url": base}, http, None)
-
         records = list(source.collect(max_items=2))
-
         self.assertEqual([rec.number for rec in records], ["+420774902464"])
         self.assertEqual(http.requested, [base, first, second])
 
