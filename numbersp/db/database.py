@@ -5,10 +5,9 @@ import sqlite3
 import time
 
 from lib.normalize import format_number, normalize
+from lib.vocabulary import VALID_VERDICTS, ALIASES, VERDICT_PRIORITY
 
 DAY = 86400
-VALID_VERDICTS = {"scam", "spam", "safe", "telemarketing", "debt_collection", "survey", "robocall", "unknown"}
-ALIASES = {"ano": "spam", "ok": "safe"}
 SPOOFING_STATUSES = {"suspected", "confirmed"}
 _SCHEMA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "schema.sql")
 
@@ -331,8 +330,7 @@ def recompute(con, nid, cfg, now=None):
         )
         latest = max(latest, r["last_reported"])
 
-    priority = {"scam": 8, "spam": 7, "robocall": 6, "telemarketing": 5, "debt_collection": 4, "survey": 3, "safe": 2, "unknown": 1}
-    verdict = max(totals, key=lambda x: (totals[x], priority.get(x, 0)))
+    verdict = max(totals, key=lambda x: (totals[x], VERDICT_PRIORITY.get(x, 0)))
     con.execute(
         "UPDATE numbers SET verdict_id=?, last_seen=MAX(last_seen, ?) WHERE id=?",
         (_verdict_id(con, verdict), latest, nid),
