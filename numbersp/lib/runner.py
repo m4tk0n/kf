@@ -10,7 +10,7 @@ from net import Blocked, Http
 
 
 def log(cfg, name, message):
-    line = "%s [%s] %s" % (time.strftime("%Y-%m-%d %H:%M:%S"), name, message)
+    line = "%s [%s] %s" % (time.strftime("%H:%M:%S"), name, message)
     print(line, flush=True)
     directory = cfg["global"].get("logs", "")
     if directory:
@@ -130,6 +130,7 @@ def run_source_forever(db_path, cfg, name, delay=None, max_items=None):
     if not probe_url:
         urls = section.get("urls", [])
         probe_url = urls[0] if urls else None
+    print("[%s]" % name, flush=True)
     log(cfg, name, "samostatný sběr spuštěn; kontrolní cyklus 12 hodin")
     while True:
         con = db.connect(db_path)
