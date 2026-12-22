@@ -44,6 +44,10 @@ _LATEST_DATE = re.compile(
     r"Nejnovější komentář\s*\((\d{1,2}\.\d{1,2}\.\d{2,4}\s+\d{1,2}:\d{2})\)",
     re.I,
 )
+_FIRST_DATE = re.compile(
+    r"První komentář\s*\((\d{1,2}\.\d{1,2}\.\d{2,4}\s+\d{1,2}:\d{2})\)",
+    re.I,
+)
 
 
 def _last_sunday(year, month):
@@ -53,7 +57,10 @@ def _last_sunday(year, month):
 
 def _reported_at(plain):
     """Datum nejnovějšího příspěvku; text příspěvku ani autor se nezpracovává."""
-    match = _LATEST_DATE.search(plain or "")
+    return _parse_comment_date(_LATEST_DATE.search(plain or ""))
+
+
+def _parse_comment_date(match):
     if not match:
         return None
     value = match.group(1)
@@ -69,11 +76,9 @@ def _reported_at(plain):
     try:
         return int(parsed.replace(tzinfo=ZoneInfo("Europe/Prague")).timestamp())
     except ZoneInfoNotFoundError:
-        # Záložní výpočet CET/CEST pro Termux bez nainstalovaných tzdata.
         start = _last_sunday(parsed.year, 3).replace(hour=2)
         end = _last_sunday(parsed.year, 10).replace(hour=3)
         offset = 2 if start <= parsed < end else 1
-        # UTC je pevné časové pásmo; nepotřebuje databázi IANA tzdata.
         return int((parsed - timedelta(hours=offset)).replace(
             tzinfo=timezone.utc
         ).timestamp())
@@ -145,9 +150,13 @@ def parse_detail(html_text, number):
     verdict = ranked[0][0]
 
     category = ", ".join("%s:%d" % item for item in label_counts.most_common(3))
+    first_comment_at = _parse_comment_date(_FIRST_DATE.search(plain))
+    last_comment_at = _reported_at(plain)
     return Rec(
         number, verdict, category=category, score=score,
-        reported_at=_reported_at(plain),
+        reported_at=last_comment_at,
+        first_comment_at=first_comment_at,
+        last_comment_at=last_comment_at,
     )
 
 
