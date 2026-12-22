@@ -87,6 +87,15 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
 
                 # Nejasný záznam nikdy nezakládá nové číslo. U již evidovaného
                 # čísla ale uloží/obnoví doplňující důkaz tohoto zdroje.
+                db.record_source_check(con, cfg, name, e164,
+                    first_comment_at=getattr(rec, "first_comment_at", None),
+                    last_comment_at=getattr(rec, "last_comment_at", None) or rec.reported_at)
+                db.record_source_check(con, cfg, name, e164,
+                    first_comment_at=getattr(rec, "first_comment_at", None),
+                    last_comment_at=getattr(rec, "last_comment_at", None) or rec.reported_at)
+                db.record_source_check(con, cfg, name, e164,
+                    first_comment_at=getattr(rec, "first_comment_at", None),
+                    last_comment_at=getattr(rec, "last_comment_at", None) or rec.reported_at)
                 if kind == "unclear":
                     kind = "unknown"
                 if kind == "unknown":
@@ -143,9 +152,9 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
             stale_numbers = []
             if source_row:
                 stale_numbers = [row["e164"] for row in con.execute(
-                    """SELECT DISTINCT n.e164 FROM numbers n
-                       JOIN observations o ON o.number_id=n.id
-                       WHERE o.source_id=? AND o.last_reported<?
+                    """SELECT n.e164 FROM numbers n
+                       LEFT JOIN source_checks sc ON sc.number_id=n.id AND sc.source_id=?
+                       WHERE sc.last_checked_at IS NULL OR sc.last_checked_at<?
                        ORDER BY n.id""", (source_row["id"], cutoff)
                 )]
             stale_target = len(stale_numbers)
