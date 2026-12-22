@@ -76,11 +76,30 @@ class State:
 
 
 def _migrate_source_checks(con):
-    con.execute("""CREATE TABLE IF NOT EXISTS source_checks (
-        e164 TEXT NOT NULL, source_id INTEGER NOT NULL REFERENCES sources(id),
-        first_comment_at INTEGER, last_comment_at INTEGER,
-        last_checked_at INTEGER NOT NULL,
-        PRIMARY KEY(e164,source_id)) WITHOUT ROWID""")
+    """Vytvoří historii kontrol a bezpečně převede případnou starší variantu."""
+    columns = {row["name"] for row in con.execute("PRAGMA table_info(source_checks)")}
+    if "number_id" in columns and "e164" not in columns:
+        con.commit()
+        con.execute("BEGIN")
+        con.execute("""CREATE TABLE source_checks_new (
+            e164 TEXT NOT NULL, source_id INTEGER NOT NULL REFERENCES sources(id),
+            first_comment_at INTEGER, last_comment_at INTEGER,
+            last_checked_at INTEGER NOT NULL,
+            PRIMARY KEY(e164,source_id)) WITHOUT ROWID""")
+        con.execute("""INSERT OR REPLACE INTO source_checks_new
+            (e164,source_id,first_comment_at,last_comment_at,last_checked_at)
+            SELECT n.e164,sc.source_id,sc.first_comment_at,sc.last_comment_at,sc.last_checked_at
+            FROM source_checks sc JOIN numbers n ON n.id=sc.number_id""")
+        con.execute("DROP TABLE source_checks")
+        con.execute("ALTER TABLE source_checks_new RENAME TO source_checks")
+        con.commit()
+    else:
+        con.execute("""CREATE TABLE IF NOT EXISTS source_checks (
+            e164 TEXT NOT NULL, source_id INTEGER NOT NULL REFERENCES sources(id),
+            first_comment_at INTEGER, last_comment_at INTEGER,
+            last_checked_at INTEGER NOT NULL,
+            PRIMARY KEY(e164,source_id)) WITHOUT ROWID""")
+        con.commit()
     con.execute("CREATE INDEX IF NOT EXISTS ix_source_checks_source_checked ON source_checks(source_id,last_checked_at)")
     con.commit()
 
