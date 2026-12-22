@@ -131,9 +131,11 @@ def aggregate(detail):
     )
     timestamps = [
         comment["ts"] for comment in detail["comments"]
-        if comment["verdict"] == verdict and comment["ts"] is not None
+        if comment["ts"] is not None
     ]
-    return verdict, max(timestamps) if timestamps else None
+    first = min(timestamps) if timestamps else None
+    last = max(timestamps) if timestamps else None
+    return verdict, first, last
 
 
 # ---------------------------------------------------------------- blog
@@ -212,12 +214,15 @@ class Source(ProfileSource):
 
     def parse_detail(self, html_text, number):
         detail = parse_detail(html_text, self.cfg)
-        verdict, reported_at = aggregate(detail)
+        verdict, first_comment_at, last_comment_at = aggregate(detail)
         kinds = Counter(comment["type"] for comment in detail["comments"])
         category = ", ".join("%s×%d" % item for item in kinds.most_common(3))
         if not category:
             category = detail.get("risk")
-        return Rec(number, verdict, category=category, reported_at=reported_at)
+        return Rec(number, verdict, category=category,
+                   reported_at=last_comment_at,
+                   first_comment_at=first_comment_at,
+                   last_comment_at=last_comment_at)
 
     def related_numbers(self, html_text):
         return _NUM_HREF.findall(html_text or "")
