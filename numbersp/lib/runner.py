@@ -168,6 +168,9 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                     continue
                 kind = db.ALIASES.get((rec.verdict or "").lower(),
                                       (rec.verdict or "").lower() or "unknown")
+                db.record_source_check(con, cfg, name, e164,
+                    first_comment_at=getattr(rec, "first_comment_at", None),
+                    last_comment_at=getattr(rec, "last_comment_at", None) or rec.reported_at)
                 if kind == "unclear":
                     kind = "unknown"
                 if kind == "unknown":
@@ -205,6 +208,9 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                     continue
                 kind = db.ALIASES.get((rec.verdict or "").lower(),
                                       (rec.verdict or "").lower() or "unknown")
+                db.record_source_check(con, cfg, name, e164,
+                    first_comment_at=getattr(rec, "first_comment_at", None),
+                    last_comment_at=getattr(rec, "last_comment_at", None) or rec.reported_at)
                 if kind == "unclear":
                     kind = "unknown"
                 if kind == "unknown":
