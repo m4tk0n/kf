@@ -147,7 +147,7 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
             if source_row:
                 stale_numbers = [row["e164"] for row in con.execute(
                     """SELECT n.e164 FROM numbers n
-                       LEFT JOIN source_checks sc ON sc.number_id=n.id AND sc.source_id=?
+                       LEFT JOIN source_checks sc ON sc.e164=n.e164 AND sc.source_id=?
                        WHERE sc.last_checked_at IS NULL OR sc.last_checked_at<?
                        ORDER BY n.id""", (source_row["id"], cutoff)
                 )]
