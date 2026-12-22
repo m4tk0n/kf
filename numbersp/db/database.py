@@ -35,6 +35,7 @@ def connect(path):
     _migrate_spoofing_columns(con)
     _migrate_whitelist_columns(con)
     _migrate_observation_dates(con)
+    _migrate_source_checks(con)
     return con
 
 
@@ -72,6 +73,41 @@ class State:
         with open(temporary, "w", encoding="utf-8") as stream:
             json.dump(state, stream, ensure_ascii=False)
         os.replace(temporary, self.path)
+
+
+def _migrate_source_checks(con):
+    con.execute("""CREATE TABLE IF NOT EXISTS source_checks (
+        number_id INTEGER NOT NULL REFERENCES numbers(id) ON DELETE CASCADE,
+        source_id INTEGER NOT NULL REFERENCES sources(id),
+        first_comment_at INTEGER, last_comment_at INTEGER,
+        last_checked_at INTEGER NOT NULL,
+        PRIMARY KEY(number_id,source_id)) WITHOUT ROWID""")
+    con.execute("CREATE INDEX IF NOT EXISTS ix_source_checks_source_checked ON source_checks(source_id,last_checked_at)")
+    con.commit()
+
+
+def record_source_check(con, cfg, source, number, first_comment_at=None,
+                        last_comment_at=None, checked_at=None):
+    """Eviduje kontrolu zdroje i bez použitelného hodnocení."""
+    e164 = normalize(number)
+    if not e164:
+        return "invalid"
+    row = con.execute("SELECT id FROM numbers WHERE e164=?", (e164,)).fetchone()
+    if row is None:
+        return "unknown_number"
+    sid = _source_id(con, source, cfg)
+    checked_at = int(time.time() if checked_at is None else checked_at)
+    first_comment_at = int(first_comment_at) if first_comment_at is not None else None
+    last_comment_at = int(last_comment_at) if last_comment_at is not None else None
+    old = con.execute("SELECT first_comment_at,last_comment_at FROM source_checks WHERE number_id=? AND source_id=?", (row["id"],sid)).fetchone()
+    if old is None:
+        con.execute("INSERT INTO source_checks VALUES(?,?,?,?,?)", (row["id"],sid,first_comment_at,last_comment_at,checked_at))
+        return "added"
+    first, last = old["first_comment_at"], old["last_comment_at"]
+    if first_comment_at is not None: first = first_comment_at if first is None else min(first,first_comment_at)
+    if last_comment_at is not None: last = last_comment_at if last is None else max(last,last_comment_at)
+    con.execute("UPDATE source_checks SET first_comment_at=?,last_comment_at=?,last_checked_at=? WHERE number_id=? AND source_id=?", (first,last,checked_at,row["id"],sid))
+    return "updated"
 
 
 def _migrate_sources_table(con):
