@@ -199,7 +199,7 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(db.record_source_check(self.con, CFG, "kdovolal", number, 850, 1200, 3000), "updated")
         row = self.con.execute(
             """SELECT first_comment_at,last_comment_at,last_checked_at
-               FROM source_checks WHERE number_id=?""", (first,)
+               FROM source_checks WHERE e164=?""", (number,)
         ).fetchone()
         self.assertEqual(tuple(row), (850, 1200, 3000))
 
