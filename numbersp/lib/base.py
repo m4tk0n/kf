@@ -2,6 +2,7 @@
 import html as htmlmod
 import json
 import re
+import time
 import urllib.error
 from collections import deque
 from dataclasses import dataclass
@@ -97,7 +98,7 @@ class ProfileSource(Source):
         if self.state is None:
             return
         self.state.set("%s_queue" % self.name, json.dumps(list(queue), ensure_ascii=False))
-        visited_data = visited if isinstance(visited, dict) else {number: int(__import__("time").time()) for number in visited}
+        visited_data = visited if isinstance(visited, dict) else {number: int(time.time()) for number in visited}
         self.state.set("%s_visited" % self.name, json.dumps(visited_data, ensure_ascii=False))
 
     def run(self, max_items=None):
