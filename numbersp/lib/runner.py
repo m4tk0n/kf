@@ -90,12 +90,6 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                 db.record_source_check(con, cfg, name, e164,
                     first_comment_at=getattr(rec, "first_comment_at", None),
                     last_comment_at=getattr(rec, "last_comment_at", None) or rec.reported_at)
-                db.record_source_check(con, cfg, name, e164,
-                    first_comment_at=getattr(rec, "first_comment_at", None),
-                    last_comment_at=getattr(rec, "last_comment_at", None) or rec.reported_at)
-                db.record_source_check(con, cfg, name, e164,
-                    first_comment_at=getattr(rec, "first_comment_at", None),
-                    last_comment_at=getattr(rec, "last_comment_at", None) or rec.reported_at)
                 if kind == "unclear":
                     kind = "unknown"
                 if kind == "unknown":
