@@ -80,5 +80,5 @@ CREATE INDEX IF NOT EXISTS ix_official_contact_e164
 -- ověřená na oficiálním webu příslušné instituce.
 
 -- Evidence kontroly zdroje nezávislá na hodnocení.
-CREATE TABLE IF NOT EXISTS source_checks (number_id INTEGER NOT NULL REFERENCES numbers(id) ON DELETE CASCADE, source_id INTEGER NOT NULL REFERENCES sources(id), first_comment_at INTEGER, last_comment_at INTEGER, last_checked_at INTEGER NOT NULL, PRIMARY KEY(number_id,source_id)) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS source_checks (e164 TEXT NOT NULL, source_id INTEGER NOT NULL REFERENCES sources(id), first_comment_at INTEGER, last_comment_at INTEGER, last_checked_at INTEGER NOT NULL, PRIMARY KEY(e164,source_id)) WITHOUT ROWID;
 CREATE INDEX IF NOT EXISTS ix_source_checks_source_checked ON source_checks(source_id,last_checked_at);
