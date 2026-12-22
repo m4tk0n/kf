@@ -168,7 +168,7 @@ class ProfileSource(Source):
                 detail_html = self._get_detail(number)
             except Exception:
                 queue.appendleft(number)
-                self._save_state(queue, visited)
+                self._save_state(queue, visited_at)
                 raise
 
             checked += 1
