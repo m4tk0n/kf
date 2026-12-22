@@ -193,12 +193,12 @@ class ProfileSource(Source):
 
 
 def strip_html(s):
-    s = re.sub(r"(?is)<(script|style)\\b.*?</\\1>", " ", s or "")
+    s = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", s or "")
     s = re.sub(r"(?s)<[^>]+>", " ", s)
-    return re.sub(r"\\s+", " ", htmlmod.unescape(s)).strip()
+    return re.sub(r"\s+", " ", htmlmod.unescape(s)).strip()
 
 
-SCORE_RE = re.compile(r"(\\d{1,2}(?:[.,]\\d)?)\\s*/\\s*10")
+SCORE_RE = re.compile(r"(\d{1,2}(?:[.,]\d)?)\s*/\s*10")
 
 
 def heuristic_parse(html, cfg):

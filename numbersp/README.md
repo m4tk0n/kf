@@ -21,17 +21,14 @@ Připravené samostatné zdroje a skupiny:
 8. veřejné open-source seznamy z GitHubu.
 
 Každý zdroj má vlastní modul v `source/` a vlastní sekci v `config/sources.toml`.
-Aplikace nepoužívá vlastní autorizační ani konfigurační blokace přístupu ke zdrojům.
 Referenční číslovací plán ČTÚ zůstává mimo běžnou sběrnou smyčku; slouží k ověření
 rozsahů, operátorů a typu linky.
 
-### Chování při síťových odpovědích
+### Síťové chyby a data
 
-- NUMBERSP nevyžaduje vlastní autorizační příznaky ani ruční povolování zdrojů.
-- Pokud vzdálený server vrátí chybu nebo odmítne požadavek (například HTTP 403,
-  429 nebo CAPTCHA), aplikace nemůže změnit rozhodnutí vzdáleného serveru.
-  Taková odpověď se zaznamená; aplikace ji nesmí obcházet ani opakovanými
-  požadavky vynucovat přístup.
+- Při HTTP 429, 503 nebo CAPTCHA zdroj čeká, každých 120 s zkusí stejnou stránku
+  (déle, pokud to server žádá v Retry-After) a po uvolnění sám pokračuje.
+- Jiná chyba serveru se vypíše a zdroj se zkusí znovu po svém intervalu.
 - U GitHub datasetů se kontroluje licence konkrétního repozitáře, původ dat,
   země a formát čísel. Neznámý seznam se nesmí automaticky vydávat za ověřený
   český seznam podvodných čísel.
@@ -68,9 +65,7 @@ Společná pravidla a jejich jediné umístění:
   nezapisují.
 - všechny zdroje používají jediný číselník:
   `scam`, `spam`, `safe`, `telemarketing`, `debt_collection`,
-  `survey`, `robocall`, `unknown`. Uživatelské české názvy jsou centrálně
-  definované v `VERDICT_DISPLAY_NAMES`; `debt_collection` se zobrazuje jako
-  „Vymáhání dluhů“ a zůstává samostatnou kategorií, nikoli podvodem nebo spamem.
+  `survey`, `robocall`, `unknown`.
 - `unknown` nesmí založit nové číslo; může doplnit evidenci již známého čísla.
 - komentáře uživatelů se nestahují ani neukládají; telefonní operátoři se
   nesbírají. Ukládají se pouze povolené strukturované údaje potřebné pro evidenci.

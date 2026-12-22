@@ -117,7 +117,7 @@ def main():
     if args.full and not institutions:
         parser.error("--full lze použít pouze s přepínačem institucí.")
     if args.list:
-        print(" ".join(source_names))
+        print(" ".join(n for n in source_names if cfg[n].get("enabled", True)))
         return
     if not selected and not institutions and not (args.init or args.stats or args.recompute):
         parser.print_help()

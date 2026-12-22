@@ -1,7 +1,6 @@
 """Nevolejte.cz – zdrojový adaptér.
 
-Konkrétní získávání dat zatím vyžaduje doplnění parseru/API klienta.
-Zdroj nemá vlastní autorizační ani přístupovou blokaci.
+Parser struktury webu zatím není doplněn.
 """
 
 from base import Source

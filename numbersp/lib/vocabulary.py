@@ -87,6 +87,18 @@ SOURCE_LABELS = {
         "spam": "spam", "telemarketing": "spam",
         "safe": "safe", "trusted": "safe", "legitimate": "safe",
     },
+    "muzutozvednout": {
+        "podvodný hovor": "scam",
+        "obtěžující hovor": "spam",
+        "nevyžádaný hovor": "spam",
+        "tichý hovor / prozvánění": "spam",
+        "žertovný hovor": "spam",
+        "telemarketing": "telemarketing",
+        "call centrum": "telemarketing",
+        "dluhová služba": "debt_collection",
+        "průzkum": "survey",
+        "automat": "robocall",
+    },
     "kdovolal": {
         "nebezpečné": "scam",
         "obtěžující": "spam",
@@ -289,4 +301,15 @@ def classify_text(text, score=None, cfg=None):
             return verdict
     if bad:
         return "spam"
+    return "unknown"
+
+
+# Věta z oficiálního upozornění: číslo se uloží jen s výslovnou vazbou na podvod.
+OFFICIAL_CALL_RE = re.compile(r"volá|volají|volal|hovor|sms|zpráv", re.I)
+OFFICIAL_SCAM_RE = re.compile(r"podvod|vishing|smishing|útočn", re.I)
+
+
+def classify_official_sentence(sentence):
+    if OFFICIAL_CALL_RE.search(sentence) and OFFICIAL_SCAM_RE.search(sentence):
+        return "scam"
     return "unknown"

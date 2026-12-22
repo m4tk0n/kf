@@ -6,7 +6,7 @@ import time
 from collections import Counter
 
 import db
-from net import Blocked, Http
+from net import Http
 
 
 
@@ -47,7 +47,7 @@ def phase(name):
 
 def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("url", "stare", "sber")):
     source = load_source(name, cfg, http or make_http(cfg, name), con)
-    counts, blocked = Counter(), False
+    counts = Counter()
     note = ""
     if ("url" in phases):
         try:
@@ -128,10 +128,6 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
             print("-uloženo: %d nových, %d aktualizovaných; nejasných nových přeskočeno: %d" %
                   (counts["added"], counts["updated"],
                    counts["unclear_new_skipped"]), flush=True)
-        except Blocked as exc:
-            blocked = True
-            print("-%s: kontrola posledních URL pozastavena: %s" %
-                  (name, exc), flush=True)
         except Exception as exc:
             note = "CHYBA kontroly posledních URL: %s: %s" % (type(exc).__name__, exc)
             print("-%s: %s" % (name, note), flush=True)
@@ -221,15 +217,11 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
                    collected["unclear_new_skipped"]), flush=True)
         except NotImplementedError as exc:
             print("-sběr dat zatím nemá vlastní parser: %s" % exc, flush=True)
-        except Blocked as exc:
-            blocked = True
-            print("-sběr dat pozastaven: %s" % exc, flush=True)
         except Exception as exc:
             note = "CHYBA sběru: %s: %s" % (type(exc).__name__, exc)
 
     if note:
         log(cfg, name, note)
-    return blocked
 
 
 def dump_source(con, cfg, name, max_items=None):
@@ -249,8 +241,8 @@ def dump_source(con, cfg, name, max_items=None):
             count += 1
             print("%-16s %-8s skóre=%-5s %s" %
                   (rec.number, rec.verdict, rec.score, (rec.category or "")[:50]))
-    except Blocked as exc:
-        print("BLOKACE:", exc)
+    except Exception as exc:
+        print("CHYBA:", exc)
     for index, (url, body) in enumerate(pages[:2], 1):
         path = os.path.join(os.path.dirname(os.path.dirname(__file__)),
                             "data", "dumps", "%s_%d.html" % (name, index))
@@ -261,46 +253,15 @@ def dump_source(con, cfg, name, max_items=None):
     print("nalezeno záznamů: %d (do DB se nic nezapsalo)" % count)
 
 
-def wait_after_block(cfg, name, http, probe_url):
-    """Po HTTP 429/503 drží hodinovou pauzu; stav ověřuje každých 120 s."""
-    started = time.monotonic()
-    log(cfg, name, "HTTP 429/503: pozastavuji sběr na 3600 s; kontrola po 120 s")
-    while True:
-        remaining = 3600 - (time.monotonic() - started)
-        if remaining <= 0:
-            try:
-                http.get(probe_url)
-                log(cfg, name, "zdroj odpovídá; pokračuji v běžném sběru")
-                return
-            except Blocked as exc:
-                log(cfg, name, "zdroj je stále blokovaný (%s)" % exc)
-            except Exception as exc:
-                log(cfg, name, "kontrola dostupnosti selhala (%s)" % exc)
-        else:
-            log(cfg, name, "další kontrola dostupnosti za 120 s; minimální pauza ještě %.0f s" % remaining)
-        time.sleep(120)
-
-
 def run_source_forever(db_path, cfg, name, delay=None, max_items=None, detail=False, phases=("url", "stare", "sber")):
     """Samostatný nepřetržitý běh jednoho zdroje; opakovaná kontrola po 12 h."""
     http = make_http(cfg, name, delay)
     section = cfg[name]
-    probe_url = section.get("page_url")
-    if not probe_url:
-        urls = section.get("urls", [])
-        probe_url = urls[0] if urls else None
     print("[%s]" % name, flush=True)
     while True:
         con = db.connect(db_path)
         try:
-            blocked = one_pass(con, cfg, name, max_items, http=http, detail=detail, phases=phases)
+            one_pass(con, cfg, name, max_items, http=http, detail=detail, phases=phases)
         finally:
             con.close()
-        if blocked:
-            if probe_url:
-                wait_after_block(cfg, name, http, probe_url)
-            else:
-                log(cfg, name, "zdroj nemá kontrolní URL; bezpečnostní pauza 3600 s")
-                time.sleep(3600)
-        else:
-            time.sleep(max(60, int(section.get("interval_hours", 1)) * 3600))
+        time.sleep(max(60, int(section.get("interval_hours", 1)) * 3600))

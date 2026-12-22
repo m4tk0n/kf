@@ -1,4 +1,4 @@
-"""Slušné HTTP stahování (stdlib): pauzy, jitter, gzip, detekce blokace."""
+"""HTTP stahování (stdlib): pauzy, jitter, gzip."""
 import gzip
 import random
 import re
@@ -8,11 +8,23 @@ import urllib.request
 import zlib
 
 
-class Blocked(Exception):
-    """Server nás blokuje (403/429/503/CAPTCHA) -> zpomalit."""
+class MustWait(Exception):
+    """Server žádá čekání (429/503) nebo ukázal CAPTCHA."""
+
+    def __init__(self, reason, seconds=0):
+        super().__init__(reason)
+        self.seconds = seconds
 
 
 CAPTCHA_RE = re.compile(r"g-recaptcha|hcaptcha|cf-challenge|Just a moment|captcha", re.I)
+PROBE_SECONDS = 120
+
+
+def _retry_after(headers):
+    try:
+        return max(0, int(headers.get("Retry-After")))
+    except (AttributeError, TypeError, ValueError):
+        return 0
 
 
 class Http:
@@ -31,6 +43,23 @@ class Http:
             time.sleep(left)
 
     def get(self, url):
+        """Stáhne stránku; když server žádá čekání, počká a zkouší po 120 s."""
+        waiting = False
+        while True:
+            try:
+                text = self._get_once(url)
+            except MustWait as exc:
+                waiting = True
+                pause = max(PROBE_SECONDS, exc.seconds)
+                print("%s %s; další zkouška za %d s: %s" %
+                      (time.strftime("%H:%M:%S"), exc, pause, url), flush=True)
+                time.sleep(pause)
+                continue
+            if waiting:
+                print("%s cesta je volná, pokračuji" % time.strftime("%H:%M:%S"), flush=True)
+            return text
+
+    def _get_once(self, url):
         last_err = None
         for attempt in range(self.retries + 1):
             self._pause()
@@ -52,15 +81,14 @@ class Http:
                     raw = zlib.decompress(raw)
                 text = raw.decode(charset, "replace")
                 if len(text) < 20000 and CAPTCHA_RE.search(text):
-                    raise Blocked("CAPTCHA/challenge: " + url)
+                    raise MustWait("server vyžaduje CAPTCHA")
                 return text
             except urllib.error.HTTPError as e:
                 self._last = time.time()
-                if e.code in (403, 429):
-                    raise Blocked("HTTP %s: %s" % (e.code, url))
                 last_err = e
-                # 503 je dočasná nedostupnost serveru, ne trvalá blokace.
-                if (e.code == 503 or e.code >= 500) and attempt < self.retries:
+                if e.code in (429, 503):
+                    raise MustWait("HTTP %d" % e.code, _retry_after(e.headers))
+                if e.code >= 500 and attempt < self.retries:
                     retry_after = e.headers.get("Retry-After") if e.headers else None
                     try:
                         wait = min(60, max(1, int(retry_after))) if retry_after else 5 * (attempt + 1)
@@ -70,8 +98,6 @@ class Http:
                           % (e.code, wait, url), flush=True)
                     time.sleep(wait)
                     continue
-                if e.code == 503:
-                    raise Blocked("HTTP 503 po opakovaných pokusech: " + url)
                 raise
             except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
                 self._last = time.time()

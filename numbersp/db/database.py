@@ -587,9 +587,9 @@ def add_logged(con, cfg, source, rec, show_new=True, detail=False, show_output=T
             prefix, reason = "+zdroj", "první evidence tohoto zdroje"
         elif old_source_verdict != new_source_verdict:
             prefix, reason = "~změna", "změna verdiktu zdroje"
-        elif after_source["last_reported"] > before_source["last_reported"]:
+        elif (after_source["last_reported"] or 0) > (before_source["last_reported"] or 0):
             prefix, reason = "~aktualizace", "novější datum hlášení"
-        elif after_source["first_reported"] < before_source["first_reported"]:
+        elif (after_source["first_reported"] or 0) < (before_source["first_reported"] or 0):
             prefix, reason = "~aktualizace", "doplněno starší datum hlášení"
         else:
             prefix, reason = "~aktualizace", "změna evidence"
@@ -606,7 +606,7 @@ def add_logged(con, cfg, source, rec, show_new=True, detail=False, show_output=T
                 print("~aktu %s %s -> %s" %
                       (number, verdict_display_name(before_source["verdict"]), verdict_display_name(after_source["verdict"])),
                       flush=True)
-            elif after_source["last_reported"] > before_source["last_reported"]:
+            elif (after_source["last_reported"] or 0) > (before_source["last_reported"] or 0):
                 print("~aktu %s %s" %
                       (number, verdict_display_name(after_source["verdict"])), flush=True)
     return status

@@ -12,6 +12,12 @@ vytvoreni db
 vypis tabulky sources
    python3 service.py --infodb --tab sources
 
+.....
+    python3 run.py 
+   --list.    vypis zdroju
+   --url      Kontrola nejnovějších URL
+   --stare  Kontrola záznamů starších 7 dnů
+   --sber   Sběr nových dat
 ... 
 Všechny instituce včetně jejich RSS
    python3 run.py --institutions

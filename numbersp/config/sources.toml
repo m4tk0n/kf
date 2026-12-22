@@ -15,8 +15,6 @@ jitter = 1.0
 page_url = "https://www.kdovolal.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
-mode = "web"
-api_contact = ""
 
 [kdomivolal]
 name = "kdomivolal.cz"
@@ -29,8 +27,6 @@ jitter = 1.5
 page_url = "https://www.kdomivolal.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
-mode = "web"
-api_contact = ""
 
 [telefonnidatabaze]
 name = "telefonnidatabaze.cz"
@@ -43,8 +39,6 @@ jitter = 1.5
 page_url = "https://www.telefonnidatabaze.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
-mode = "web"
-api_contact = ""
 
 [muzutozvednout]
 name = "muzutozvednout.cz"
@@ -57,8 +51,6 @@ jitter = 1.5
 page_url = "https://www.muzutozvednout.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
-mode = "web"
-api_contact = ""
 
 [vyhledatcislo]
 name = "vyhledatcislo.cz"
@@ -71,8 +63,6 @@ jitter = 1.5
 page_url = "https://www.vyhledatcislo.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
-mode = "web"
-api_contact = ""
 
 [tellows]
 name = "tellows.cz"
@@ -86,8 +76,6 @@ page_url = "https://www.tellows.cz/"
 stats_url = "https://www.tellows.cz/stats"
 score_bad_min = 8
 score_higher_is_worse = true
-mode = "web"
-api_contact = ""
 
 [zmeskane]
 name = "zmeskane.cz"
@@ -100,8 +88,6 @@ jitter = 1.5
 page_url = "https://www.zmeskane.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
-mode = "web"
-api_contact = ""
 
 [neznamicislo]
 name = "neznamicislo.cz"
@@ -114,8 +100,6 @@ jitter = 1.5
 page_url = "https://www.neznamicislo.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
-mode = "web"
-api_contact = ""
 
 [policie]
 name = "Policie ČR"
@@ -321,7 +305,6 @@ delay = 2.0
 jitter = 1.0
 urls = []
 
-# Nevolejte.cz: adaptér čeká na implementaci oficiálního API klienta.
 [nevolejte]
 name = "nevolejte.cz"
 enabled = true
@@ -330,8 +313,6 @@ half_life = 365
 interval_hours = 24
 delay = 5.0
 jitter = 2.0
-page_url = ""
+page_url = "https://www.nevolejte.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
-mode = "official_api_only"
-api_contact = "api@nevolejte.cz"
