@@ -18,6 +18,8 @@ class Rec:
     category: Optional[str] = None
     score: Optional[float] = None
     reported_at: Optional[int] = None
+    first_comment_at: Optional[int] = None
+    last_comment_at: Optional[int] = None
     review: bool = False
     spoofing_status: Optional[str] = None
     spoofing_details: Optional[str] = None
