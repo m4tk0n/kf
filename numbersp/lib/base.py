@@ -97,7 +97,8 @@ class ProfileSource(Source):
         if self.state is None:
             return
         self.state.set("%s_queue" % self.name, json.dumps(list(queue), ensure_ascii=False))
-        self.state.set("%s_visited" % self.name, json.dumps(sorted(visited), ensure_ascii=False))
+        visited_data = visited if isinstance(visited, dict) else {number: int(__import__("time").time()) for number in visited}
+        self.state.set("%s_visited" % self.name, json.dumps(visited_data, ensure_ascii=False))
 
     def run(self, max_items=None):
         """Kontrola profilů z nejnovějších výpisů; bez implicitního limitu."""
@@ -130,7 +131,20 @@ class ProfileSource(Source):
         queue_data = self._state_value("queue", [])
         visited_data = self._state_value("visited", [])
         queue, queued = deque(), set()
-        visited = set(visited_data if isinstance(visited_data, list) else [])
+        now = int(__import__("time").time())
+        if isinstance(visited_data, dict):
+            visited_at = {
+                normalize(number): int(stamp)
+                for number, stamp in visited_data.items()
+                if normalize(number) and str(stamp).isdigit() and now - int(stamp) <= 7 * 86400
+            }
+        elif isinstance(visited_data, list):
+            # Starší JSON obsahoval pouze seznam; při migraci mu přidělíme
+            # aktuální čas, aby se existující fronta neprocházela znovu hned.
+            visited_at = {normalize(number): now for number in visited_data if normalize(number)}
+        else:
+            visited_at = {}
+        visited = set(visited_at)
 
         for raw_number in queue_data if isinstance(queue_data, list) else []:
             number = normalize(raw_number)
@@ -158,6 +172,7 @@ class ProfileSource(Source):
 
             checked += 1
             visited.add(number)
+            visited_at[number] = int(__import__("time").time())
             if detail_html:
                 record = self.parse_detail(detail_html, number)
                 if record is not None:
@@ -170,9 +185,9 @@ class ProfileSource(Source):
                         queued.add(related)
             else:
                 print("-%s profil nedostupný: %s" % (self.name, number), flush=True)
-            self._save_state(queue, visited)
+            self._save_state(queue, visited_at)
 
-        self._save_state(queue, visited)
+        self._save_state(queue, visited_at)
         self.last_run_stats = {"checked": checked, "classified": classified, "queued": len(queue)}
         print("-%s: otevřeno nových detailů %d, klasifikováno %d, bez použitelného hodnocení %d; ve frontě čeká %d dalších profilů" %
               (self.name, checked, classified, checked - classified, len(queue)), flush=True)
