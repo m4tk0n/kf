@@ -5,7 +5,7 @@ CREATE TABLE IF NOT EXISTS sources (id INTEGER PRIMARY KEY, name TEXT NOT NULL U
 INSERT OR IGNORE INTO sources(id,name) VALUES
  (1,'kdovolal.cz'),
  (2,'kdomivolal.cz'),
- (3,'telefonnidatabaze.cz'),
+ (3,'callinsider.cz'),
  (4,'muzutozvednout.cz'),
  (5,'vyhledatcislo.cz'),
  (6,'tellows.cz'),
