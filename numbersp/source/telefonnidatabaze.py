@@ -106,7 +106,7 @@ class _SectionLinks(HTMLParser):
             if not href:
                 return
             path = unquote(urlsplit(href).path)
-            match = re.fullmatch(r"/[a-z]{2}/(?:\\+)?(\\d{9,15})/?", path, re.I)
+            match = re.fullmatch(r"/[a-z]{2}/(?:\+)?(\d{9,15})/?", path, re.I)
             if match:
                 self.numbers.append(match.group(1))
 
