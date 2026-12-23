@@ -48,7 +48,7 @@ class DatabaseTests(unittest.TestCase):
 
     def test_schema_seeds_all_configured_sources(self):
         expected = {
-            "kdovolal.cz", "kdomivolal.cz", "telefonnidatabaze.cz",
+            "kdovolal.cz", "kdomivolal.cz", "callinsider.cz",
             "muzutozvednout.cz", "vyhledatcislo.cz", "tellows.cz",
             "zmeskane.cz", "neznamicislo.cz", "Policie ČR", "NÚKIB",
             "ČOI", "Banky", "Operátoři", "GitHub veřejné seznamy", "nevolejte.cz",
