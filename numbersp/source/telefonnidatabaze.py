@@ -5,7 +5,7 @@ web služby je nyní Call Insider. Parser čte pouze strukturovaná počítadla
 hodnocení a data komentářů; text komentářů ani jména autorů neukládá.
 """
 import re
-from datetime import date, datetime, time, timezone
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib.parse import unquote, urljoin, urlsplit
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
