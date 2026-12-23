@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - "numbersp/source/telefonnidatabaze.py"
+      - "numbersp/lib/base.py"
+      - "numbersp/lib/normalize.py"
+      - "numbersp/lib/vocabulary.py"
       - "numbersp/config/sources.toml"
       - "numbersp/tests/test_telefonnidatabaze.py"
       - ".github/workflows/numbersp-telefonnidatabaze-tests.yml"
@@ -12,7 +15,9 @@ on:
     branches: [main]
     paths:
       - "numbersp/source/telefonnidatabaze.py"
-      - "numbersp/data/td_parser.py"
+      - "numbersp/lib/base.py"
+      - "numbersp/lib/normalize.py"
+      - "numbersp/lib/vocabulary.py"
       - "numbersp/config/sources.toml"
       - "numbersp/tests/test_telefonnidatabaze.py"
       - ".github/workflows/numbersp-telefonnidatabaze-tests.yml"
