@@ -80,45 +80,55 @@ def _comment_dates(plain):
     return sorted(set(found))
 
 
-class _ProfileLinks(HTMLParser):
-    """Extrahuje pouze odkazy na číselné profily Call Insider."""
+class _SectionLinks(HTMLParser):
+    """Extrahuje odkazy pouze z bloku začínajícího zadaným nadpisem."""
 
-    def __init__(self):
+    def __init__(self, heading_pattern):
         super().__init__(convert_charrefs=True)
+        self.heading_pattern = heading_pattern
+        self.heading_tag = None
+        self.heading_text = []
+        self.active = False
         self.numbers = []
 
     def handle_starttag(self, tag, attrs):
-        if tag.lower() != "a":
+        tag = tag.lower()
+        if tag in {"h1", "h2", "h3", "h4"}:
+            if self.heading_tag is not None:
+                return
+            if self.active:
+                self.active = False
+            self.heading_tag = tag
+            self.heading_text = []
             return
-        href = dict(attrs).get("href")
-        if not href:
-            return
-        path = unquote(urlsplit(href).path)
-        match = re.fullmatch(r"/[a-z]{2}/(?:\+)?(\d{9,15})/?", path, re.I)
-        if match:
-            self.numbers.append(match.group(1))
+        if tag == "a" and self.active:
+            href = dict(attrs).get("href")
+            if not href:
+                return
+            path = unquote(urlsplit(href).path)
+            match = re.fullmatch(r"/[a-z]{2}/(?:\\+)?(\\d{9,15})/?", path, re.I)
+            if match:
+                self.numbers.append(match.group(1))
+
+    def handle_data(self, data):
+        if self.heading_tag is not None:
+            self.heading_text.append(data)
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if self.heading_tag == tag:
+            text = " ".join(self.heading_text)
+            if self.heading_pattern.search(text):
+                self.active = True
+            self.heading_tag = None
+            self.heading_text = []
 
 
 def _numbers_in_section(html_text, heading_pattern):
-    """Načte profilové odkazy pouze z konkrétní sekce stránky."""
-    raw = html_text or ""
-    plain = strip_html(raw)
-    heading = heading_pattern.search(plain)
-    if not heading:
-        return []
-    section = raw
-    # HTML parser vybere odkazy ze stránky; následné omezení podle pořadí
-    # odkazů zachovává sekční kontext i při různém HTML formátování.
-    parser = _ProfileLinks()
-    parser.feed(section)
-    all_numbers = parser.numbers
-    if not all_numbers:
-        return []
-
-    # V současném HTML je seznam posledních hodnocení za příslušným nadpisem.
-    # Pro homepage a profil je tato sekce poslední číselný výpis před patičkou.
+    parser = _SectionLinks(heading_pattern)
+    parser.feed(html_text or "")
     found, seen = [], set()
-    for raw_number in all_numbers:
+    for raw_number in parser.numbers:
         number = normalize(raw_number)
         if number and number not in seen:
             seen.add(number)
@@ -138,7 +148,6 @@ def parse_related(html_text):
     return _numbers_in_section(
         html_text, re.compile(r"Naposledy hodnocená čísla", re.I)
     )
-
 
 def parse_detail(html_text, number):
     """Převede souhrn profilu na verdikt a skutečná data komentářů."""
