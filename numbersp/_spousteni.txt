@@ -18,6 +18,9 @@ vypis tabulky sources
    --url      Kontrola nejnovějších URL
    --stare  Kontrola záznamů starších 7 dnů
    --sber   Sběr nových dat
+
+Telefonní databáze / Call Insider (nejnovější hodnocení + průběžný sběr návazných profilů)
+   python3 run.py --telefonnidatabaze
 ... 
 Všechny instituce včetně jejich RSS
    python3 run.py --institutions
