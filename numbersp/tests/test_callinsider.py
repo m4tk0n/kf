@@ -41,7 +41,7 @@ DETAIL = """
 """
 
 
-class TelefonnidatabazeTests(unittest.TestCase):
+class CallinsiderTests(unittest.TestCase):
     def test_latest_numbers_are_taken_from_latest_section(self):
         self.assertEqual(
             parse_latest(HOME),
