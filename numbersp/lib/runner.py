@@ -45,6 +45,17 @@ def phase(name):
     print("%s [%s]" % (time.strftime("%H:%M:%S"), name), flush=True)
 
 
+def latest_commented(con, cfg, name, limit=200):
+    """Čísla zdroje s nejnovějšími komentáři podle DB."""
+    source_name = str(cfg.get(name, {}).get("name", name)).strip() or name
+    return [row["e164"] for row in con.execute(
+        """SELECT n.e164 FROM observations o
+           JOIN numbers n ON n.id=o.number_id
+           JOIN sources s ON s.id=o.source_id
+           WHERE s.name=? AND o.last_reported IS NOT NULL
+           ORDER BY o.last_reported DESC LIMIT ?""", (source_name, limit))]
+
+
 def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("url", "stare", "sber")):
     source = load_source(name, cfg, http or make_http(cfg, name), con)
     counts = Counter()
@@ -196,6 +207,8 @@ def one_pass(con, cfg, name, max_items=None, http=None, detail=False, phases=("u
         phase("sběr dat")
         try:
             collected = Counter()
+            if hasattr(source, "db_start"):
+                source.db_start = latest_commented(con, cfg, name)
             for rec in source.collect(max_items):
                 e164 = db.normalize(rec.number)
                 if not e164:

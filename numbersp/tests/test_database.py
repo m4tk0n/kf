@@ -36,7 +36,7 @@ class DatabaseTests(unittest.TestCase):
         )}
         self.assertEqual(names, {
             "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports",
-            "institution_state", "official_contact_evidence", "source_checks"
+            "institution_state", "official_contact_evidence"
         })
 
     def test_e164_is_stored_and_displayed_without_country_column(self):
@@ -190,18 +190,6 @@ class DatabaseTests(unittest.TestCase):
                WHERE sources.name='policie'"""
         ).fetchone()
         self.assertIsNone(row["last_reported"])
-
-    def test_source_check_history_is_independent_and_updates_last_checked(self):
-        number = "+420777123456"
-        db.add(self.con, CFG, "kdovolal", rec(number, "spam", 1000), 1100)
-        first = self.con.execute("SELECT id FROM numbers WHERE e164=?", (number,)).fetchone()["id"]
-        self.assertEqual(db.record_source_check(self.con, CFG, "kdovolal", number, 900, 1000, 2000), "added")
-        self.assertEqual(db.record_source_check(self.con, CFG, "kdovolal", number, 850, 1200, 3000), "updated")
-        row = self.con.execute(
-            """SELECT first_comment_at,last_comment_at,last_checked_at
-               FROM source_checks WHERE e164=?""", (number,)
-        ).fetchone()
-        self.assertEqual(tuple(row), (850, 1200, 3000))
 
     def test_sources_table_has_only_id_and_name(self):
         columns = [r[1] for r in self.con.execute("PRAGMA table_info(sources)")]

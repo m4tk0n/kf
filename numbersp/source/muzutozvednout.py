@@ -1,5 +1,7 @@
 """Parser muzutozvednout.cz – pouze souhrnné počty a datum, bez textů recenzí."""
+import random
 import re
+import time
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
@@ -8,9 +10,13 @@ from normalize import normalize
 from vocabulary import classify_source_counts
 
 _LINK = re.compile(
-    r"""href\s*=\s*["'](?:https?://(?:www\.)?muzutozvednout\.cz)?/telefonni-cislo/\+?(\d{9,14})/?["']""",
+    r"""(?:href|data-href|data-url)\s*=\s*["']?"""
+    r"""(?:(?:https?:)?//(?:www\.)?muzutozvednout\.cz)?(?:\./|/)?"""
+    r"""telefonni-cislo/(?:\+|%2B)?(\d{9,14})/?(?=["'?#\s>])""",
     re.I,
 )
+# Výchozí profil pro sběr, když titulní stránka žádné číslo nenabídne.
+_START_NUMBERS = ("774902464",)
 _RATINGS = re.compile(r'(?is)<div class="ratings">(.*?)</div>')
 _CATEGORIES = re.compile(r'(?is)<div class="categories">(.*?)</div>')
 _ITEM = re.compile(r"(?is)<li>\s*<b>\s*(\d+)\s*[x×]\s*(.*?)</b>")
@@ -68,8 +74,28 @@ class Source(ProfileSource):
     def seed_numbers(self):
         cached = self.__dict__.get("_seeds")
         if cached is None:
-            cached = self._seeds = self._listing_numbers(self.http.get(self.cfg["page_url"]))
+            page = self.http.get(self.cfg["page_url"])
+            cached = self._seeds = self._listing_numbers(page)
         return list(cached)
+
+    db_start = ()  # čísla z DB s nejnovějšími komentáři, doplní runner
+
+    def collect(self, max_items=None):
+        """Bez čísel z titulní stránky začne náhodnými čísly z DB."""
+        if not self.seed_numbers():
+            pool = list(self.db_start)
+            start = random.sample(pool, min(5, len(pool))) or self.cfg.get("start_numbers", _START_NUMBERS)
+            start = list(dict.fromkeys(n for n in map(normalize, start) if n))
+            # Výchozí profily se otevřou znovu a jako první, i když už byly navštíveny.
+            visited = self._state_value("visited", {})
+            visited = visited if isinstance(visited, dict) else dict.fromkeys(visited, int(time.time()))
+            for number in start:
+                visited.pop(number, None)
+            queue = [n for n in self._state_value("queue", []) if n not in start]
+            self._save_state(start + queue, visited)
+            self._seeds = start
+            print("-muzutozvednout: sběr začíná od " + ", ".join(start), flush=True)
+        yield from super().collect(max_items)
 
     def detail_url(self, number):
         digits = normalize(number).lstrip("+")

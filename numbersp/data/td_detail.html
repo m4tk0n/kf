@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Call Insider">
+  <!--[if IE]>
+  <meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'>
+  <![endif]-->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>403</title>
+  <link rel="stylesheet" type="text/css" href="https://www.duto.cz/403/css/template.css"/>
+  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+  <script>
+      var lang = navigator.language || navigator.userLanguage;
+      var version = 3;
+  </script>
+  <script src="https://www.duto.cz/403/js/403.js"></script>
+</head>
+<body>
+
+<div id="line">
+  <div id="selectWrapper">
+    <select id="langSelect">
+      <option value="cs">Čeština</option>
+      <option value="da">Dansk</option>
+      <option value="de">Deutsch</option>
+      <option value="el">Ελληνικά</option>
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="hu">Magyar</option>
+      <option value="nl">Nederlands</option>
+      <option value="nb">Norsk</option>
+      <option value="pl">Polski</option>
+      <option value="pt">Português</option>
+      <option value="ru">Pусский</option>
+      <option value="ro">Românã</option>
+      <option value="sk">Slovenčina</option>
+      <option value="fi">Suomi</option>
+      <option value="sv">Svenska</option>
+      <option value="tr">Türkçe</option>
+      <option value="uk">Український</option>
+    </select>
+  </div>
+</div>
+
+<div id="errorWrapper">
+  <img id="left" src="https://www.duto.cz/403/img/robot.png" alt="">
+
+  <div id="right">
+    <h1 id="heading"></h1>
+    <p id="text"></p>
+    <h2 id="continue"></h2>
+
+    <form method="post" action="https://www.duto.cz/403/" id="formWrapper">
+      <input id="lang" name="lang" type="hidden" value="">
+      <input id="url" name="url" type="hidden" value="">
+      <input id="version" name="version" type="hidden" value="">
+
+      <input type="email" id="email" name="email" placeholder="E-mail" required>
+      <textarea id="message" name="message" placeholder="Zpráva" minlength="3" required></textarea>
+
+      <div id='recaptcha' class="g-recaptcha"></div>
+      <input type="submit" id="submitBtn" name="submitBtn" onclick="validateForm(event)" value="Odeslat">
+    </form>
+  </div>
+
+  <div class="clear"></div>
+</div>
+
+<script>
+    WebFontConfig = {
+        google: {
+            families: ["Roboto:500,700:greek,greek-ext,cyrillic,cyrillic-ext,latin-ext"]
+        }
+    };
+    (function (d) {
+        var wf = d.createElement('script'), s = d.scripts[0];
+        wf.src = 'https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js';
+        wf.async = true;
+        s.parentNode.insertBefore(wf, s);
+    })(document);
+</script>
+<script src="https://www.google.com/recaptcha/api.js?onload=onloadCallback&render=explicit" async defer></script>
+</body>
+</html>
