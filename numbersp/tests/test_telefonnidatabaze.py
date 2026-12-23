@@ -1,7 +1,6 @@
 import unittest
 from datetime import datetime
 from zoneinfo import ZoneInfo
-from unittest.mock import patch
 
 from source.telefonnidatabaze import Source, parse_detail, parse_latest, parse_related
 
@@ -80,6 +79,11 @@ class TelefonnidatabazeTests(unittest.TestCase):
             parse_related(DETAIL),
             ["+420210012240", "+420371650804"],
         )
+
+    def test_saved_403_samples_are_not_mistaken_for_phone_records(self):
+        blocked = "<title>403</title><h1>Forbidden</h1>"
+        self.assertEqual(parse_latest(blocked), [])
+        self.assertIsNone(parse_detail(blocked, "+420270018145"))
 
     def test_homepage_seeds_are_cached_for_one_run(self):
         http = FakeHttp({"https://www.callinsider.cz/": HOME})
