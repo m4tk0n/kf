@@ -1,5 +1,6 @@
 import unittest
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from unittest.mock import patch
 
 from source.telefonnidatabaze import Source, parse_detail, parse_latest, parse_related
@@ -16,10 +17,13 @@ class FakeHttp:
 
 
 HOME = """
+<a href="/cz/111111111">search example</a>
 <h2>Nejnovější hodnocení telefonních čísel</h2>
 <a href="/cz/270018145">270 018 145</a>
 <a href="/cz/210012240">210 012 240</a>
 <a href="/cz/371650804">371 650 804</a>
+<h2>Nenašli jste odpověď?</h2>
+<a href="/cz/999999999">unrelated</a>
 """
 
 DETAIL = """
@@ -51,11 +55,11 @@ class TelefonnidatabazeTests(unittest.TestCase):
         self.assertEqual(rec.verdict, "spam")
         self.assertEqual(rec.category, "negative:2")
         self.assertEqual(
-            datetime.fromtimestamp(rec.first_comment_at).date().isoformat(),
+            datetime.fromtimestamp(rec.first_comment_at, ZoneInfo('Europe/Prague')).date().isoformat(),
             "2026-05-18",
         )
         self.assertEqual(
-            datetime.fromtimestamp(rec.last_comment_at).date().isoformat(),
+            datetime.fromtimestamp(rec.last_comment_at, ZoneInfo('Europe/Prague')).date().isoformat(),
             "2026-05-22",
         )
         self.assertEqual(rec.reported_at, rec.last_comment_at)
