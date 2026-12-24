@@ -9,14 +9,19 @@ import zlib
 
 
 class MustWait(Exception):
-    """Server žádá čekání (429/503) nebo ukázal CAPTCHA."""
+    """Server žádá čekání (429/503) nebo vrátil skutečnou challenge stránku."""
 
     def __init__(self, reason, seconds=0):
         super().__init__(reason)
         self.seconds = seconds
 
 
-CAPTCHA_RE = re.compile(r"g-recaptcha|hcaptcha|cf-challenge|Just a moment|captcha", re.I)
+CAPTCHA_RE = re.compile(
+    r"cf-challenge|cf-browser-verification|verify you are human|robot check|"
+    r"unusual traffic|captcha.{0,100}(?:required|verification|challenge)|"
+    r"(?:required|verification|challenge).{0,100}captcha",
+    re.I,
+)
 PROBE_SECONDS = 120
 
 
@@ -81,7 +86,7 @@ class Http:
                     raw = zlib.decompress(raw)
                 text = raw.decode(charset, "replace")
                 if len(text) < 20000 and CAPTCHA_RE.search(text):
-                    raise MustWait("server vyžaduje CAPTCHA")
+                    raise MustWait("server vrátil ověřovací challenge")
                 return text
             except urllib.error.HTTPError as e:
                 self._last = time.time()
