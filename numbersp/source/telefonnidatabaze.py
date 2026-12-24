@@ -10,12 +10,12 @@ from normalize import normalize
 from vocabulary import classify_source_counts
 
 
-_LINK_NUMBER = re.compile(r"/cislo/(?:%2B|\\+)?(\\d{9,15})/?", re.I)
+_LINK_NUMBER = re.compile(r"/cislo/(?:%2B|\+)?(\d{9,15})/?", re.I)
 _COMMENT_HEAD = re.compile(r"Komentáře k číslu", re.I)
 _COMMENT_END = re.compile(r"Další komentáře k číslu|Přidání komentáře|Často kladené otázky", re.I)
 _COMMENT_ITEM = re.compile(
-    r"(?<![\\w])(?P<label>Nebezpečné|Obtěžující|Neutrální|Bezpečné)"
-    r"\\s+(?P<day>\\d{1,2})\\.\\s*(?P<month>\\d{1,2})\\.\\s*(?P<year>\\d{4})",
+    r"(?<![\w])(?P<label>Nebezpečné|Obtěžující|Neutrální|Bezpečné)"
+    r"\s+(?P<day>\d{1,2})\.\s*(?P<month>\d{1,2})\.\s*(?P<year>\d{4})",
     re.I,
 )
 
@@ -41,7 +41,7 @@ class _ProfileLinks(HTMLParser):
         tag = tag.lower()
         if tag in {"h1", "h2", "h3", "h4"}:
             if self.heading_tag is None:
-                if self.active:
+                if self.heading_pattern is not None and self.active:
                     self.active = False
                 self.heading_tag = tag
                 self.heading_text = []
