@@ -2,6 +2,7 @@ import contextlib
 import io
 import sys
 import tempfile
+import tomllib
 import unittest
 from unittest.mock import patch
 
@@ -31,6 +32,14 @@ page_url = "https://www.kdovolal.cz/"
 
     def test_source_is_listed_when_enabled_without_authorization_settings(self):
         self.assertIn("kdovolal", self._list_sources(True))
+
+    def test_default_database_path_is_the_established_private_database(self):
+        config_path = os.path.join(
+            os.path.dirname(os.path.dirname(__file__)), "config", "sources.toml"
+        )
+        with open(config_path, "rb") as stream:
+            config = tomllib.load(stream)
+        self.assertEqual(config["global"]["db"], "~/numbersp/numbers.db")
 
     def test_config_disabled_source_is_not_listed(self):
         self.assertNotIn("kdovolal", self._list_sources(False))
