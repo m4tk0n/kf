@@ -42,6 +42,14 @@ page_url = "https://www.kdovolal.cz/"
                 main()
         self.assertIn("nukib", output.getvalue())
 
+    def test_callinsider_is_listed_from_its_own_config_section(self):
+        output = io.StringIO()
+        with patch.object(sys, "argv", ["run.py", "--list"]):
+            with contextlib.redirect_stdout(output):
+                main()
+        self.assertIn("callinsider", output.getvalue())
+        self.assertIn("telefonnidatabaze", output.getvalue())
+
     def test_start_all_loop_flag_is_accepted(self):
         output = io.StringIO()
         with patch.object(sys, "argv", ["run.py", "--list", "--loop"]):
