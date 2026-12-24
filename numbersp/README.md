@@ -14,11 +14,12 @@ Připravené samostatné zdroje a skupiny:
 1. komunitní web kdovolal.cz,
 2. komunitní web kdomivolal.cz,
 3. telefonnidatabaze.cz (komunitní hodnocení a komentáře k číslům),
-4. muzutozvednout.cz,
-5. vyhledatcislo.cz nebo tellows.cz (záložně zmeskane.cz / neznamicislo.cz),
-6. oficiální varování Policie ČR, NÚKIB a ČOI,
-7. bezpečnostní upozornění bank a operátorů,
-8. veřejné open-source seznamy z GitHubu.
+4. callinsider.cz (samostatné profily a hodnocení telefonních čísel),
+5. muzutozvednout.cz,
+6. vyhledatcislo.cz nebo tellows.cz (záložně zmeskane.cz / neznamicislo.cz),
+7. oficiální varování Policie ČR, NÚKIB a ČOI,
+8. bezpečnostní upozornění bank a operátorů,
+9. veřejné open-source seznamy z GitHubu.
 
 Každý zdroj má vlastní modul v `source/` a vlastní sekci v `config/sources.toml`.
 Referenční číslovací plán ČTÚ zůstává mimo běžnou sběrnou smyčku; slouží k ověření
