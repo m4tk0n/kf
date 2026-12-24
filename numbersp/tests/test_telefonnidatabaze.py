@@ -76,6 +76,19 @@ class TelefonniDatabazeTests(unittest.TestCase):
         self.assertIsNone(parse_detail(neutral, "+420777123456"))
         self.assertIsNone(parse_detail("<h1>Hodnocení: 0×</h1>", "+420777123456"))
 
+    def test_related_links_cover_both_internal_sections_and_skip_partner_sites(self):
+        page = """
+        <h3>Další čísla v naší databázi</h3>
+        <a href="https://www.vyhledatcislo.cz/cislo/111111111">partner</a>
+        <a href="/cislo/222222222">internal related</a>
+        <h3>Naposledy hodnocená čísla</h3>
+        <a href="/cislo/333333333">recently rated</a>
+        """
+        self.assertEqual(
+            parse_related(page),
+            ["+420222222222", "+420333333333"],
+        )
+
     def test_related_profiles_and_detail_url(self):
         source = Source(
             {"page_url": "https://www.telefonnidatabaze.cz/"},
