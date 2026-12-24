@@ -1,7 +1,6 @@
 """HTTP stahování (stdlib): pauzy, jitter, gzip."""
 import gzip
 import random
-import re
 import time
 import urllib.error
 import urllib.request
@@ -16,12 +15,6 @@ class MustWait(Exception):
         self.seconds = seconds
 
 
-CAPTCHA_RE = re.compile(
-    r"cf-challenge|cf-browser-verification|verify you are human|robot check|"
-    r"unusual traffic|captcha.{0,100}(?:required|verification|challenge)|"
-    r"(?:required|verification|challenge).{0,100}captcha",
-    re.I,
-)
 PROBE_SECONDS = 120
 
 
@@ -85,8 +78,6 @@ class Http:
                 elif enc == "deflate":
                     raw = zlib.decompress(raw)
                 text = raw.decode(charset, "replace")
-                if len(text) < 20000 and CAPTCHA_RE.search(text):
-                    raise MustWait("server vrátil ověřovací challenge")
                 return text
             except urllib.error.HTTPError as e:
                 self._last = time.time()
