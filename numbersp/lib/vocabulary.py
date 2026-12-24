@@ -53,6 +53,12 @@ VERDICT_PRIORITY = {
 SOURCE_RATING_RE = {"kdovolal": r"nebezpečné|obtěžující|neutrální|bezpečné|užitečné"}
 
 SOURCE_LABEL_DISPLAY = {
+    "telefonnidatabaze": {
+        "nebezpečné": "Nebezpečné",
+        "obtěžující": "Obtěžující",
+        "neutrální": "Neutrální",
+        "bezpečné": "Bezpečné",
+    },
     "tellows": {
         "sms spam": "SMS spam",
     },
@@ -66,6 +72,12 @@ SOURCE_LABEL_DISPLAY = {
 }
 
 SOURCE_LABELS = {
+    "telefonnidatabaze": {
+        "nebezpečné": "scam",
+        "obtěžující": "spam",
+        "neutrální": "unknown",
+        "bezpečné": "safe",
+    },
     "tellows": {
         "finanční past": "scam",
         "soutěž": "scam",
