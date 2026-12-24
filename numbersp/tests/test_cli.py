@@ -32,8 +32,8 @@ page_url = "https://www.kdovolal.cz/"
     def test_source_is_listed_when_enabled_without_authorization_settings(self):
         self.assertIn("kdovolal", self._list_sources(True))
 
-    def test_config_disabled_source_is_still_listed(self):
-        self.assertIn("kdovolal", self._list_sources(False))
+    def test_config_disabled_source_is_not_listed(self):
+        self.assertNotIn("kdovolal", self._list_sources(False))
 
     def test_nukib_source_is_selectable(self):
         output = io.StringIO()
