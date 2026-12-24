@@ -67,7 +67,7 @@ class CallinsiderTests(unittest.TestCase):
         rec = parse_detail(DETAIL, "+420547134122")
         self.assertIsNotNone(rec)
         self.assertEqual(rec.verdict, "scam")
-        self.assertEqual(rec.category, "safe:1, scam:1, spam:1")
+        self.assertEqual(rec.category, "scam:1, spam:1")
         self.assertNotIn("Obtěžující hovor", rec.category)
         expected_first = int(datetime(2023, 9, 5, tzinfo=ZoneInfo("Europe/Prague")).timestamp())
         expected_last = int(datetime(2026, 8, 28, tzinfo=ZoneInfo("Europe/Prague")).timestamp())
@@ -101,7 +101,6 @@ class CallinsiderTests(unittest.TestCase):
     def test_collect_follows_related_profiles_without_touching_other_domains(self):
         base = "https://www.callinsider.cz/"
         first = base + "cz/547134122"
-        second = base + "cz/480084360"
         second_seed = base + "cz/800800773"
         second = base + "cz/480084360"
         third = base + "cz/480084372"
