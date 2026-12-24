@@ -32,6 +32,7 @@ def connect(path):
         con.execute("INSERT OR IGNORE INTO verdicts(code) VALUES(?)", (code,))
     con.commit()
     _migrate_sources_table(con)
+    _migrate_source_names(con)
     _migrate_spoofing_columns(con)
     _migrate_whitelist_columns(con)
     _migrate_observation_dates(con)
@@ -156,6 +157,18 @@ def _migrate_sources_table(con):
         raise
     finally:
         con.execute("PRAGMA foreign_keys=ON")
+
+def _migrate_source_names(con):
+    """Přejmenuje dříve chybně zaregistrovaný zdroj na správnou doménu."""
+    con.execute(
+        """UPDATE sources SET name='telefonnidatabaze.cz'
+           WHERE name='callinsider.cz'
+             AND NOT EXISTS (
+                 SELECT 1 FROM sources WHERE name='telefonnidatabaze.cz'
+             )"""
+    )
+    con.commit()
+
 
 def _migrate_spoofing_columns(con):
     """Převede starší DB z reported_at na first_seen/last_seen."""
