@@ -26,7 +26,7 @@ rozsahů, operátorů a typu linky.
 
 ### Síťové chyby a data
 
-- Při HTTP 429, 503 nebo CAPTCHA zdroj čeká, každých 120 s zkusí stejnou stránku
+- Při HTTP 429 nebo 503 zdroj čeká, každých 120 s zkusí stejnou stránku
   (déle, pokud to server žádá v Retry-After) a po uvolnění sám pokračuje.
 - Jiná chyba serveru se vypíše a zdroj se zkusí znovu po svém intervalu.
 - U GitHub datasetů se kontroluje licence konkrétního repozitáře, původ dat,
