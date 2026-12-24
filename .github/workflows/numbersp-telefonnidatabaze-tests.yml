@@ -1,0 +1,48 @@
+name: NUMBERSP telefonnidatabaze tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "numbersp/source/telefonnidatabaze.py"
+      - "numbersp/lib/base.py"
+      - "numbersp/lib/normalize.py"
+      - "numbersp/lib/vocabulary.py"
+      - "numbersp/config/sources.toml"
+      - "numbersp/db/schema.sql"
+      - "numbersp/tests/test_telefonnidatabaze.py"
+      - "numbersp/tests/test_database.py"
+      - ".github/workflows/numbersp-telefonnidatabaze-tests.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "numbersp/source/telefonnidatabaze.py"
+      - "numbersp/lib/base.py"
+      - "numbersp/lib/normalize.py"
+      - "numbersp/lib/vocabulary.py"
+      - "numbersp/config/sources.toml"
+      - "numbersp/db/schema.sql"
+      - "numbersp/tests/test_telefonnidatabaze.py"
+      - "numbersp/tests/test_database.py"
+      - ".github/workflows/numbersp-telefonnidatabaze-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  parser-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test telefonnidatabaze parser and database
+        working-directory: numbersp
+        env:
+          PYTHONPATH: lib
+        run: |
+          python -m unittest tests.test_telefonnidatabaze -v
+          python -m unittest tests.test_database -v
