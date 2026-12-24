@@ -51,7 +51,7 @@ class DatabaseTests(unittest.TestCase):
             "kdovolal.cz", "kdomivolal.cz", "telefonnidatabaze.cz",
             "muzutozvednout.cz", "vyhledatcislo.cz", "tellows.cz",
             "zmeskane.cz", "neznamicislo.cz", "Policie ČR", "NÚKIB",
-            "ČOI", "Banky", "Operátoři", "GitHub veřejné seznamy", "nevolejte.cz",
+            "ČOI", "Banky", "Operátoři", "GitHub veřejné seznamy", "nevolejte.cz", "callinsider.cz",
         }
         actual = {r[0] for r in self.con.execute("SELECT name FROM sources")}
         self.assertEqual(actual, expected)
@@ -76,12 +76,11 @@ class DatabaseTests(unittest.TestCase):
                 ).fetchone()
                 self.assertEqual(row["id"], 3)
                 self.assertEqual(row["name"], "telefonnidatabaze.cz")
-                self.assertEqual(
-                    migrated.execute(
-                        "SELECT COUNT(*) FROM sources WHERE name='callinsider.cz'"
-                    ).fetchone()[0],
-                    0,
-                )
+                callinsider = migrated.execute(
+                    "SELECT id,name FROM sources WHERE name='callinsider.cz'"
+                ).fetchone()
+                self.assertEqual(callinsider["id"], 16)
+                self.assertEqual(callinsider["name"], "callinsider.cz")
             finally:
                 migrated.close()
 
