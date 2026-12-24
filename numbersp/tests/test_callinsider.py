@@ -73,7 +73,7 @@ class CallinsiderTests(unittest.TestCase):
         expected_last = int(datetime(2026, 8, 28, tzinfo=ZoneInfo("Europe/Prague")).timestamp())
         self.assertEqual(rec.first_comment_at, expected_first)
         self.assertEqual(rec.last_comment_at, expected_last)
-        self.assertEqual(rec.reported_at, int(datetime(2026, 8, 1, tzinfo=ZoneInfo("Europe/Prague")).timestamp()))
+        self.assertEqual(rec.reported_at, expected_last)
 
     def test_comments_without_classifiable_evidence_are_unknown_not_safe(self):
         rec = parse_detail(UNKNOWN_DETAIL, "+420777123456")
@@ -102,13 +102,25 @@ class CallinsiderTests(unittest.TestCase):
         base = "https://www.callinsider.cz/"
         first = base + "cz/547134122"
         second = base + "cz/480084360"
-        second_page = DETAIL.replace("547 134 122", "480 084 360").replace(
-            "547134122", "480084360"
-        ).replace(
-            '<h3>Naposledy hodnocená čísla</h3><a href="/cz/480084360">480 084 360</a><a href="/cz/480084372">480 084 372</a>',
-            '<h3>Naposledy hodnocená čísla</h3>',
-        )
-        http = FakeHttp({base: HOME, first: DETAIL, second: second_page})
+        second_seed = base + "cz/800800773"
+        second = base + "cz/480084360"
+        third = base + "cz/480084372"
+        second_seed_page = """
+        <h2>Komentáře (1)</h2>
+        <div>12. května 2025</div><div>Obtěžující hovor.</div>
+        """
+        second_page = """
+        <h2>Komentáře (1)</h2>
+        <div>10. dubna 2025</div><div>Podvodný hovor.</div>
+        """
+        third_page = """
+        <h2>Komentáře (1)</h2>
+        <div>9. dubna 2025</div><div>Neustále obtěžují.</div>
+        """
+        http = FakeHttp({
+            base: HOME, first: DETAIL, second_seed: second_seed_page,
+            second: second_page, third: third_page,
+        })
         source = Source({"page_url": base}, http, None)
         records = list(source.collect())
         self.assertEqual(
@@ -116,7 +128,7 @@ class CallinsiderTests(unittest.TestCase):
             ["+420547134122", "+420800800773", "+420480084360", "+420480084372"],
         )
         self.assertEqual(http.requested[0], base)
-        self.assertEqual(len(http.requested), 4)
+        self.assertEqual(len(http.requested), 5)
 
 
 if __name__ == "__main__":
