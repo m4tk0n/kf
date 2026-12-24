@@ -12,6 +12,8 @@ on:
       - "numbersp/db/schema.sql"
       - "numbersp/db/database.py"
       - "numbersp/tests/test_callinsider.py"
+      - "numbersp/tests/test_telefonnidatabaze.py"
+      - "numbersp/tests/test_cli.py"
       - "numbersp/tests/test_database.py"
       - ".github/workflows/numbersp-callinsider-tests.yml"
   pull_request:
@@ -47,4 +49,6 @@ jobs:
           PYTHONPATH: lib
         run: |
           python -m unittest tests.test_callinsider -v
+          python -m unittest tests.test_telefonnidatabaze -v
+          python -m unittest tests.test_cli -v
           python -m unittest tests.test_database -v
