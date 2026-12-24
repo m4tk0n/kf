@@ -17,7 +17,8 @@ INSERT OR IGNORE INTO sources(id,name) VALUES
  (12,'Banky'),
  (13,'Operátoři'),
  (14,'GitHub veřejné seznamy'),
- (15,'nevolejte.cz');
+ (15,'nevolejte.cz'),
+ (16,'callinsider.cz');
 CREATE TABLE IF NOT EXISTS verdicts (id INTEGER PRIMARY KEY, code TEXT NOT NULL UNIQUE);
 -- Kódy verdiktů se při inicializaci načítají z lib/vocabulary.py.
 CREATE TABLE IF NOT EXISTS numbers (
