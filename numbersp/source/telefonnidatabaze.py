@@ -82,8 +82,13 @@ def _profile_numbers(html_text, heading_pattern=None):
 
 
 def parse_latest(html_text):
-    """Vrátí profily uvedené na titulní stránce (nejnovější, přidaná a hledaná čísla)."""
-    return _profile_numbers(html_text)
+    """Vrátí čísla z veřejných seznamů na titulní stránce."""
+    sections = re.compile(
+        r"Nejnovější hodnocení telefonních čísel|Naposledy přidaná|"
+        r"Naposledy vyhledaná|Nejhledanější a nejdiskutovanější",
+        re.I,
+    )
+    return _profile_numbers(html_text, sections)
 
 
 def parse_related(html_text):
