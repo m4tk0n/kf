@@ -184,7 +184,7 @@ Každý zdroj se spouští samostatně. Fázové přepínače platí stejně pro
     python3 run.py --tellows --delay 2          # všechny fáze
     python3 run.py --tellows --delay 2 --url     # pouze kontrola URL
     python3 run.py --tellows --delay 2 --stare   # pouze kontrola záznamů starších 7 dnů
-    python3 run.py --tellows --delay 2 --sber    # pouze sběr nových dat
+    python3 run.py --tellows --delay 2 --sber    # pouze sběr nových dat\n    python3 run.py --callinsider --delay 2       # samostatný nepřetržitý sběr Callinsider
 
 Bez `--url`, `--stare` nebo `--sber` proběhnou všechny fáze v pořadí URL, staré záznamy, sběr dat. Fázové přepínače jsou vzájemně výlučné.
 
