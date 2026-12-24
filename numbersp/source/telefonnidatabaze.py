@@ -50,7 +50,12 @@ class _ProfileLinks(HTMLParser):
             href = dict(attrs).get("href")
             if not href:
                 return
-            path = unquote(urlsplit(href).path)
+            parsed = urlsplit(href)
+            if parsed.netloc and parsed.netloc.casefold() not in {
+                "telefonnidatabaze.cz", "www.telefonnidatabaze.cz",
+            }:
+                return
+            path = unquote(parsed.path)
             match = _LINK_NUMBER.search(path)
             if match:
                 self.numbers.append(match.group(1))
@@ -94,7 +99,9 @@ def parse_latest(html_text):
 def parse_related(html_text):
     """Vrátí odkazy ze sekce Naposledy hodnocená čísla na detailu."""
     return _profile_numbers(
-        html_text, re.compile(r"Naposledy hodnocená čísla", re.I)
+        html_text, re.compile(
+            r"Další čísla v naší databázi|Naposledy hodnocená čísla", re.I
+        )
     )
 
 
