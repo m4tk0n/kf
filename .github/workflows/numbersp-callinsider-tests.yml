@@ -27,6 +27,8 @@ on:
       - "numbersp/db/schema.sql"
       - "numbersp/db/database.py"
       - "numbersp/tests/test_callinsider.py"
+      - "numbersp/tests/test_telefonnidatabaze.py"
+      - "numbersp/tests/test_cli.py"
       - "numbersp/tests/test_database.py"
       - ".github/workflows/numbersp-callinsider-tests.yml"
 
