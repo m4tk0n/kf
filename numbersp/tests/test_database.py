@@ -30,13 +30,13 @@ class DatabaseTests(unittest.TestCase):
         self.con.close()
         self.tmp.cleanup()
 
-    def test_exactly_seven_tables(self):
+    def test_expected_database_tables_exist(self):
         names = {r[0] for r in self.con.execute(
             "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'"
         )}
         self.assertEqual(names, {
             "numbers", "sources", "verdicts", "observations", "whitelist", "spoofing_reports",
-            "institution_state", "official_contact_evidence"
+            "institution_state", "official_contact_evidence", "source_checks"
         })
 
     def test_e164_is_stored_and_displayed_without_country_column(self):
@@ -55,6 +55,35 @@ class DatabaseTests(unittest.TestCase):
         }
         actual = {r[0] for r in self.con.execute("SELECT name FROM sources")}
         self.assertEqual(actual, expected)
+
+    def test_legacy_callinsider_source_is_renamed_without_losing_id(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = os.path.join(directory, "legacy.db")
+            schema_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "db", "schema.sql")
+            with open(schema_path, "r", encoding="utf-8") as stream:
+                schema = stream.read()
+            legacy_schema = schema.replace(
+                "(3,'telefonnidatabaze.cz')", "(3,'callinsider.cz')",
+            )
+            raw = sqlite3.connect(path)
+            raw.executescript(legacy_schema)
+            raw.close()
+
+            migrated = db.connect(path)
+            try:
+                row = migrated.execute(
+                    "SELECT id,name FROM sources WHERE id=3"
+                ).fetchone()
+                self.assertEqual(row["id"], 3)
+                self.assertEqual(row["name"], "telefonnidatabaze.cz")
+                self.assertEqual(
+                    migrated.execute(
+                        "SELECT COUNT(*) FROM sources WHERE name='callinsider.cz'"
+                    ).fetchone()[0],
+                    0,
+                )
+            finally:
+                migrated.close()
 
     def test_institution_state_persists_last_successful_run(self):
         db.set_institution_state(
