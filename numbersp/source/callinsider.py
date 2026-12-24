@@ -10,18 +10,18 @@ from normalize import normalize
 from vocabulary import CZECH_MONTHS, aggregate_verdicts, classify_text
 
 
-_NUMBER_LINK = re.compile(r"/cz/(?:%2B|\\+)?(\\d{9,15})/?", re.I)
-_COMMENT_HEAD = re.compile(r"\\bKomentáře(?:\\s*\\(\\s*\\d+\\s*\\))?\\b", re.I)
+_NUMBER_LINK = re.compile(r"/cz/(?:%2B|\+)?(\d{9,15})/?", re.I)
+_COMMENT_HEAD = re.compile(r"\bKomentáře(?:\s*\(\s*\d+\s*\))?\b", re.I)
 _COMMENT_END = re.compile(
     r"Tipy na články|Mohlo by vás zajímat|Naposledy hodnocená čísla|"
     r"Často kladené otázky|Podmínky pro přidávání komentářů",
     re.I,
 )
 _DATE = re.compile(
-    r"(?<!\\d)(?P<day>\\d{1,2})\\.\\s*"
+    r"(?<!\d)(?P<day>\d{1,2})\.\s*"
     r"(?P<month>ledna|února|března|dubna|května|června|července|"
-    r"srpna|září|října|listopadu|prosince|\\d{1,2})\\.?\\s*"
-    r"(?P<year>\\d{4})(?!\\d)",
+    r"srpna|září|října|listopadu|prosince|\d{1,2})\.?\s*"
+    r"(?P<year>\d{4})(?!\d)",
     re.I,
 )
 _ALLOWED_VERDICTS = {"scam", "spam", "safe", "telemarketing",
