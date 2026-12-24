@@ -316,3 +316,15 @@ jitter = 2.0
 page_url = "https://www.nevolejte.cz/"
 score_bad_min = 8
 score_higher_is_worse = true
+
+[callinsider]
+name = "callinsider.cz"
+enabled = true
+weight = 3
+half_life = 365
+interval_hours = 24
+delay = 3.0
+jitter = 1.5
+page_url = "https://www.callinsider.cz/"
+score_bad_min = 8
+score_higher_is_worse = true
