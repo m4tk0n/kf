@@ -167,6 +167,8 @@ def _migrate_source_names(con):
                  SELECT 1 FROM sources WHERE name='telefonnidatabaze.cz'
              )"""
     )
+    # Po převodu historického chybného názvu zachovej také samostatný Callinsider.
+    con.execute("INSERT OR IGNORE INTO sources(id,name) VALUES(16,'callinsider.cz')")
     con.commit()
 
 
