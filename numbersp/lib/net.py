@@ -8,7 +8,7 @@ import zlib
 
 
 class MustWait(Exception):
-    """Server žádá čekání (429/503) nebo vrátil skutečnou challenge stránku."""
+    """Server žádá čekání kvůli HTTP 429 nebo 503."""
 
     def __init__(self, reason, seconds=0):
         super().__init__(reason)
