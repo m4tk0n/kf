@@ -21,6 +21,9 @@ vypis tabulky sources
 
 Telefonní databáze (nejnovější hodnocení + průběžný sběr návazných profilů)
    python3 run.py --telefonnidatabaze
+
+Callinsider (samostatný zdroj)
+   python3 run.py --callinsider
 ... 
 Všechny instituce včetně jejich RSS
    python3 run.py --institutions
